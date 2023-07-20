@@ -159,6 +159,7 @@ Used to describe the service the umbilical is designed for (such as "Standard", 
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [TubularUmbilical.1.0.0](../master-data/TubularUmbilical.1.0.0.md) | ServiceTypeID | one |  |
 | Referred to by | [TubularUmbilical.1.0.0](../work-product-component/TubularUmbilical.1.0.0.md) | ServiceTypeID | one |  |
 | Referred to by | [TubularUmbilical.1.1.0](../work-product-component/TubularUmbilical.1.1.0.md) | ServiceTypeID | one |  |
 | Referred to by | [TubularUmbilical.1.2.0](../work-product-component/TubularUmbilical.1.2.0.md) | ServiceTypeID | one |  |

@@ -112,6 +112,14 @@ StorageFacility  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 StorageFacility  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 SurveyProgram  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 SurveyProgram  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+TubularAssembly  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+TubularAssembly  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+TubularComponent  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+TubularComponent  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+TubularExternalComponent  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+TubularExternalComponent  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+TubularUmbilical  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+TubularUmbilical  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 Well  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 Well  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 WellActivity  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
@@ -258,8 +266,12 @@ VelocityModeling  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 VelocityModeling  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 VoidageGroupInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 VoidageGroupInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+WellFluidsReport  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+WellFluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 WellLog  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 WellLog  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 WellboreIntervalSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 WellboreIntervalSet  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 WellboreMarkerSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID

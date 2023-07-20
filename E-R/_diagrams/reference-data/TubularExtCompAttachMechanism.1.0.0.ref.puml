@@ -27,12 +27,19 @@ package "TubularExtCompAttachMechanism Referenced-by View" <<rectangle>>
 class "<size:16>TubularExtCompAttachMechanism</size>" as TubularExtCompAttachMechanism <<reference-data>>
 left to right direction
 class "TubularExtCompAttachMechanism" <<reference-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "TubularExternalComponent" <<master-data>> {
+AttachMechanismID
+}
+}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "TubularExternalComponent" <<work-product-component>> {
 AttachMechanismID
 }
 }
+"MasterData" -->  "TubularExtCompAttachMechanism"
 "WorkProductComponent" -->  "TubularExtCompAttachMechanism"
 abstract "AbstractReferenceType" <<Abstraction>>
 "TubularExtCompAttachMechanism" -right-|>  "AbstractReferenceType"

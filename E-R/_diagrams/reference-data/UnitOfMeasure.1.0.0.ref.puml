@@ -114,6 +114,10 @@ SeismicAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalUni
 SeismicProcessingProject  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 StorageFacility  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 SurveyProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+TubularAssembly  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+TubularComponent  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+TubularExternalComponent  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+TubularUmbilical  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Well  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellActivity  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellActivityProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -315,8 +319,12 @@ VelocityModeling  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 VelocityModeling  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 VoidageGroupInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 VoidageGroupInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+WellFluidsReport  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+WellFluidsReport  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 WellLog  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 WellLog  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+WellOperationsReport  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+WellOperationsReport  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 WellboreIntervalSet  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 WellboreIntervalSet  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 WellboreMarkerSet  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID

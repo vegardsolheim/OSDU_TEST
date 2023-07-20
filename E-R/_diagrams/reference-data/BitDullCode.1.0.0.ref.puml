@@ -34,7 +34,15 @@ BitRecord[].FinalConditionDull
 BitRecord[].InitialConditionDull
 }
 }
-"MasterData" -->  "BitDullCode" 
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "WellOperationsReport" <<work-product-component>> {
+BitRecord[].FinalConditionDull
+BitRecord[].InitialConditionDull
+}
+}
+"MasterData" -->  "BitDullCode"
+"WorkProductComponent" -->  "BitDullCode"
 abstract "AbstractReferenceType" <<Abstraction>>
 "BitDullCode" -right-|>  "AbstractReferenceType"
 }

@@ -71,6 +71,10 @@ SeismicAcquisitionSurvey  →  GeoContexts[].PlayID
 SeismicProcessingProject  →  GeoContexts[].PlayID
 StorageFacility  →  GeoContexts[].PlayID
 SurveyProgram  →  GeoContexts[].PlayID
+TubularAssembly  →  GeoContexts[].PlayID
+TubularComponent  →  GeoContexts[].PlayID
+TubularExternalComponent  →  GeoContexts[].PlayID
+TubularUmbilical  →  GeoContexts[].PlayID
 Well  →  GeoContexts[].PlayID
 WellActivity  →  GeoContexts[].PlayID
 WellActivityProgram  →  GeoContexts[].PlayID
@@ -145,7 +149,9 @@ UnstructuredColumnLayerGridRepresentation  →  GeoContexts[].PlayID
 UnstructuredGridRepresentation  →  GeoContexts[].PlayID
 VelocityModeling  →  GeoContexts[].PlayID
 VoidageGroupInterpretation  →  GeoContexts[].PlayID
+WellFluidsReport  →  GeoContexts[].PlayID
 WellLog  →  GeoContexts[].PlayID
+WellOperationsReport  →  GeoContexts[].PlayID
 WellboreIntervalSet  →  GeoContexts[].PlayID
 WellboreMarkerSet  →  GeoContexts[].PlayID
 WellboreTrajectory  →  GeoContexts[].PlayID

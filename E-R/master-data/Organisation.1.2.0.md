@@ -317,6 +317,8 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [SurveyProgram.1.0.0](SurveyProgram.1.0.0.md) | SurveySections[].SurveyCompanyID | many (as array) |  |
 | Referred to by | [SurveyProgram.1.1.0](SurveyProgram.1.1.0.md) | SurveySections[].SurveyCompanyID | many (as array) |  |
 | Referred to by | [SurveyProgram.1.2.0](SurveyProgram.1.2.0.md) | SurveySections[].SurveyCompanyID | many (as array) |  |
+| Referred to by | [TubularComponent.1.0.0](TubularComponent.1.0.0.md) | ManufacturerID | one |  |
+| Referred to by | [TubularComponent.1.0.0](TubularComponent.1.0.0.md) | SupplierID | one |  |
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | ManufacturerID | one |  |
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | SupplierID | one |  |
 | Referred to by | [TubularComponent.1.1.0](../work-product-component/TubularComponent.1.1.0.md) | ManufacturerID | one |  |
@@ -332,6 +334,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [WellboreTrajectory.1.2.0](../work-product-component/WellboreTrajectory.1.2.0.md) | CompanyID | one |  |
 | Referred to by | [WellboreTrajectory.1.3.0](../work-product-component/WellboreTrajectory.1.3.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellboreTrajectory.1.3.0](../work-product-component/WellboreTrajectory.1.3.0.md) | CompanyID | one |  |
+| Referred to by | [WellFluidsReport.1.0.0](../work-product-component/WellFluidsReport.1.0.0.md) | Fluid[].CompanyID | many (as array) |  |
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | CompanyID | one |  |
@@ -341,6 +344,10 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | CompanyID | one |  |
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | CompanyID | one |  |
+| Referred to by | [WellOperationsReport.1.0.0](../work-product-component/WellOperationsReport.1.0.0.md) | OperationsActivity[].OperatorID | many (as array) |  |
+| Referred to by | [WellOperationsReport.1.0.0](../work-product-component/WellOperationsReport.1.0.0.md) | OperationsActivity[].ServiceProviderID | many (as array) |  |
+| Referred to by | [WellOperationsReport.1.0.0](../work-product-component/WellOperationsReport.1.0.0.md) | Personnel[].OrganizationID | many (as array) |  |
+| Referred to by | [WellOperationsReport.1.0.0](../work-product-component/WellOperationsReport.1.0.0.md) | Incident[].OrganisationID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

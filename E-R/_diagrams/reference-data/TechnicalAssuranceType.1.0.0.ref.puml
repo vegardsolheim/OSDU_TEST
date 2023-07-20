@@ -124,6 +124,14 @@ StorageFacility  →  TechnicalAssuranceTypeID
 StorageFacility  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SurveyProgram  →  TechnicalAssuranceTypeID
 SurveyProgram  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+TubularAssembly  →  TechnicalAssuranceTypeID
+TubularAssembly  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+TubularComponent  →  TechnicalAssuranceTypeID
+TubularComponent  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+TubularExternalComponent  →  TechnicalAssuranceTypeID
+TubularExternalComponent  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+TubularUmbilical  →  TechnicalAssuranceTypeID
+TubularUmbilical  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 Well  →  TechnicalAssuranceTypeID
 Well  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellActivity  →  TechnicalAssuranceTypeID
@@ -211,7 +219,9 @@ UnstructuredColumnLayerGridRepresentation  →  TechnicalAssurances[].TechnicalA
 UnstructuredGridRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 VelocityModeling  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 VoidageGroupInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+WellFluidsReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellLog  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+WellOperationsReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellboreIntervalSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellboreMarkerSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellboreTrajectory  →  TechnicalAssurances[].TechnicalAssuranceTypeID

@@ -264,6 +264,7 @@ Specifies the types of components that can be used in a tubular string. These ar
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [TubularComponent.1.0.0](../master-data/TubularComponent.1.0.0.md) | TubularComponentTypeID | one |  |
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | TubularComponentTypeID | one |  |
 | Referred to by | [TubularComponent.1.1.0](../work-product-component/TubularComponent.1.1.0.md) | TubularComponentTypeID | one |  |
 | Referred to by | [TubularComponent.1.2.0](../work-product-component/TubularComponent.1.2.0.md) | TubularComponentTypeID | one |  |

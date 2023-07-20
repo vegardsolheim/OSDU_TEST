@@ -166,6 +166,7 @@ List of methods used to attach external components to a tubular assembly.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [TubularExternalComponent.1.0.0](../master-data/TubularExternalComponent.1.0.0.md) | AttachMechanismID | one |  |
 | Referred to by | [TubularExternalComponent.1.0.0](../work-product-component/TubularExternalComponent.1.0.0.md) | AttachMechanismID | one |  |
 | Referred to by | [TubularExternalComponent.1.1.0](../work-product-component/TubularExternalComponent.1.1.0.md) | AttachMechanismID | one |  |
 

@@ -35,6 +35,7 @@ Reservoir  →  BusinessAssociate.RoleTypeID
 Risk  →  Mitigations[].Responsibles[].RoleTypeID
 Risk  →  Preventions[].Responsibles[].RoleTypeID
 Risk  →  RiskResponsibles[].RoleTypeID
+WellOperationsReport  →  JobContact[].RoleTypeID
 }
 abstract "AbstractMaster" <<Abstraction>> {
 ActivityPlan  →  TechnicalAssurances[].Reviewers[].RoleTypeID
@@ -78,6 +79,10 @@ SeismicAcquisitionSurvey  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicProcessingProject  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 StorageFacility  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SurveyProgram  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+TubularAssembly  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+TubularComponent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+TubularExternalComponent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+TubularUmbilical  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Well  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellActivity  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellActivityProgram  →  TechnicalAssurances[].Reviewers[].RoleTypeID
@@ -156,7 +161,9 @@ UnstructuredColumnLayerGridRepresentation  →  TechnicalAssurances[].Reviewers[
 UnstructuredGridRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 VelocityModeling  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 VoidageGroupInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+WellFluidsReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellLog  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+WellOperationsReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellboreIntervalSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellboreMarkerSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellboreTrajectory  →  TechnicalAssurances[].Reviewers[].RoleTypeID

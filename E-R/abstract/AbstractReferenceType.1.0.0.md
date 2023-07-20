@@ -375,6 +375,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [TubularComponentPinBoxType.1.0.0](../reference-data/TubularComponentPinBoxType.1.0.0.md) | allOf | one |  |
 | Included by | [TubularComponentType.1.0.0](../reference-data/TubularComponentType.1.0.0.md) | allOf | one |  |
 | Included by | [TubularComponentType.1.1.0](../reference-data/TubularComponentType.1.1.0.md) | allOf | one |  |
+| Included by | [TubularDirection.1.0.0](../reference-data/TubularDirection.1.0.0.md) | allOf | one |  |
 | Included by | [TubularExtCompAttachMechanism.1.0.0](../reference-data/TubularExtCompAttachMechanism.1.0.0.md) | allOf | one |  |
 | Included by | [TubularExtCompAttachPattern.1.0.0](../reference-data/TubularExtCompAttachPattern.1.0.0.md) | allOf | one |  |
 | Included by | [TubularExtCompType.1.0.0](../reference-data/TubularExtCompType.1.0.0.md) | allOf | one |  |

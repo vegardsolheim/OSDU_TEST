@@ -67,6 +67,9 @@ ParentAssemblyID
 class "TubularUmbilical" <<work-product-component>> {
 ParentAssemblyID
 }
+class "WellOperationsReport" <<work-product-component>> {
+OperationsActivity[].TubularID
+}
 }
 "MasterData" -->  "TubularAssembly"
 "WorkProductComponent" -->  "TubularAssembly"

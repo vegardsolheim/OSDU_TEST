@@ -33,7 +33,14 @@ class "OperationsReport" <<master-data>> {
 Cost[].ProductType
 }
 }
-"MasterData" -->  "WellSiteProductType" 
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "WellOperationsReport" <<work-product-component>> {
+Cost[].ProductType
+}
+}
+"MasterData" -->  "WellSiteProductType"
+"WorkProductComponent" -->  "WellSiteProductType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "WellSiteProductType" -right-|>  "AbstractReferenceType"
 }

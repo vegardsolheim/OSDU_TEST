@@ -27,13 +27,20 @@ package "TubularComponentType Referenced-by View" <<rectangle>>
 class "<size:16>TubularComponentType</size>" as TubularComponentType <<reference-data>>
 left to right direction
 class "TubularComponentType" <<reference-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "TubularComponent" <<master-data>> {
+TubularComponentTypeID
+}
+}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "TubularComponent" <<work-product-component>> {
 TubularComponentTypeID
 }
 }
-"WorkProductComponent" -->  "TubularComponentType" 
+"MasterData" -->  "TubularComponentType"
+"WorkProductComponent" -->  "TubularComponentType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "TubularComponentType" -right-|>  "AbstractReferenceType"
 }

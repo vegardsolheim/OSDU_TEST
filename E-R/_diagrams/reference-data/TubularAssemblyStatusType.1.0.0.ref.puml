@@ -27,6 +27,13 @@ package "TubularAssemblyStatusType Referenced-by View" <<rectangle>>
 class "<size:16>TubularAssemblyStatusType</size>" as TubularAssemblyStatusType <<reference-data>>
 left to right direction
 class "TubularAssemblyStatusType" <<reference-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "TubularAssembly" <<master-data>> {
+StatusTypeID
+TubularAssemblyStates[].StatusTypeID
+}
+}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "TubularAssembly" <<work-product-component>> {
@@ -34,6 +41,7 @@ StatusTypeID
 TubularAssemblyStates[].StatusTypeID
 }
 }
+"MasterData" -->  "TubularAssemblyStatusType"
 "WorkProductComponent" -->  "TubularAssemblyStatusType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "TubularAssemblyStatusType" -right-|>  "AbstractReferenceType"

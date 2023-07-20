@@ -92,6 +92,10 @@ SeismicAcquisitionSurvey  →  NameAliases[].DefinitionOrganisationID
 SeismicProcessingProject  →  NameAliases[].DefinitionOrganisationID
 StorageFacility  →  NameAliases[].DefinitionOrganisationID
 SurveyProgram  →  NameAliases[].DefinitionOrganisationID
+TubularAssembly  →  NameAliases[].DefinitionOrganisationID
+TubularComponent  →  NameAliases[].DefinitionOrganisationID
+TubularExternalComponent  →  NameAliases[].DefinitionOrganisationID
+TubularUmbilical  →  NameAliases[].DefinitionOrganisationID
 Well  →  NameAliases[].DefinitionOrganisationID
 WellActivity  →  NameAliases[].DefinitionOrganisationID
 WellActivityProgram  →  NameAliases[].DefinitionOrganisationID
@@ -363,6 +367,7 @@ TubularComponentConnectionType  →  NameAlias[].DefinitionOrganisationID
 TubularComponentGrade  →  NameAlias[].DefinitionOrganisationID
 TubularComponentPinBoxType  →  NameAlias[].DefinitionOrganisationID
 TubularComponentType  →  NameAlias[].DefinitionOrganisationID
+TubularDirection  →  NameAlias[].DefinitionOrganisationID
 TubularExtCompAttachMechanism  →  NameAlias[].DefinitionOrganisationID
 TubularExtCompAttachPattern  →  NameAlias[].DefinitionOrganisationID
 TubularExtCompType  →  NameAlias[].DefinitionOrganisationID
@@ -469,7 +474,9 @@ UnstructuredColumnLayerGridRepresentation  →  NameAliases[].DefinitionOrganisa
 UnstructuredGridRepresentation  →  NameAliases[].DefinitionOrganisationID
 VelocityModeling  →  NameAliases[].DefinitionOrganisationID
 VoidageGroupInterpretation  →  NameAliases[].DefinitionOrganisationID
+WellFluidsReport  →  NameAliases[].DefinitionOrganisationID
 WellLog  →  NameAliases[].DefinitionOrganisationID
+WellOperationsReport  →  NameAliases[].DefinitionOrganisationID
 WellboreIntervalSet  →  NameAliases[].DefinitionOrganisationID
 WellboreMarkerSet  →  NameAliases[].DefinitionOrganisationID
 WellboreTrajectory  →  NameAliases[].DefinitionOrganisationID

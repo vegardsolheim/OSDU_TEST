@@ -1536,6 +1536,12 @@
     "LastCommitDate": "2023-06-13T10:55:49+00:00"
   },
   {
+    "kind": "reference-data--TubularDirection:1.0.0",
+    "Key": "TubularDirection.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/TubularDirection.1.0.0.json",
+    "LastCommitDate": "2023-07-20T12:24:54+00:00"
+  },
+  {
     "kind": "reference-data--TubularExtCompAttachMechanism:1.0.0",
     "Key": "TubularExtCompAttachMechanism.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TubularExtCompAttachMechanism.1.0.0.json",
@@ -1767,6 +1773,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-06-29T05:47:19+00:00"
+    "LastCommitDate": "2023-07-20T12:48:29+00:00"
   }
 ]

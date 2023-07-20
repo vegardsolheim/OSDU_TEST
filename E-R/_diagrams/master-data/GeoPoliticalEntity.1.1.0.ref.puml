@@ -71,6 +71,10 @@ SeismicAcquisitionSurvey  →  GeoContexts[].GeoPoliticalEntityID
 SeismicProcessingProject  →  GeoContexts[].GeoPoliticalEntityID
 StorageFacility  →  GeoContexts[].GeoPoliticalEntityID
 SurveyProgram  →  GeoContexts[].GeoPoliticalEntityID
+TubularAssembly  →  GeoContexts[].GeoPoliticalEntityID
+TubularComponent  →  GeoContexts[].GeoPoliticalEntityID
+TubularExternalComponent  →  GeoContexts[].GeoPoliticalEntityID
+TubularUmbilical  →  GeoContexts[].GeoPoliticalEntityID
 Well  →  GeoContexts[].GeoPoliticalEntityID
 WellActivity  →  GeoContexts[].GeoPoliticalEntityID
 WellActivityProgram  →  GeoContexts[].GeoPoliticalEntityID
@@ -145,7 +149,9 @@ UnstructuredColumnLayerGridRepresentation  →  GeoContexts[].GeoPoliticalEntity
 UnstructuredGridRepresentation  →  GeoContexts[].GeoPoliticalEntityID
 VelocityModeling  →  GeoContexts[].GeoPoliticalEntityID
 VoidageGroupInterpretation  →  GeoContexts[].GeoPoliticalEntityID
+WellFluidsReport  →  GeoContexts[].GeoPoliticalEntityID
 WellLog  →  GeoContexts[].GeoPoliticalEntityID
+WellOperationsReport  →  GeoContexts[].GeoPoliticalEntityID
 WellboreIntervalSet  →  GeoContexts[].GeoPoliticalEntityID
 WellboreMarkerSet  →  GeoContexts[].GeoPoliticalEntityID
 WellboreTrajectory  →  GeoContexts[].GeoPoliticalEntityID

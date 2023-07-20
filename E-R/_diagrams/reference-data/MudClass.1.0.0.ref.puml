@@ -36,7 +36,14 @@ class "FluidsReport" <<master-data>> {
 Fluid[].MudClass
 }
 }
-"MasterData" -->  "MudClass" 
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "WellFluidsReport" <<work-product-component>> {
+Fluid[].MudClass
+}
+}
+"MasterData" -->  "MudClass"
+"WorkProductComponent" -->  "MudClass"
 abstract "AbstractReferenceType" <<Abstraction>>
 "MudClass" -right-|>  "AbstractReferenceType"
 }

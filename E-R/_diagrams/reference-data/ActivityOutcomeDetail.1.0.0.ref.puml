@@ -34,7 +34,14 @@ DrillActivity[].ActivityOutcomeDetailID
 OperationsActivity[].ActivityOutcomeDetailID
 }
 }
-"MasterData" -->  "ActivityOutcomeDetail" 
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "WellOperationsReport" <<work-product-component>> {
+OperationsActivity[].ActivityOutcomeDetailID
+}
+}
+"MasterData" -->  "ActivityOutcomeDetail"
+"WorkProductComponent" -->  "ActivityOutcomeDetail"
 abstract "AbstractReferenceType" <<Abstraction>>
 "ActivityOutcomeDetail" -right-|>  "AbstractReferenceType"
 }

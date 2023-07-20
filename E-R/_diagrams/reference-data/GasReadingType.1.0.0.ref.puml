@@ -33,7 +33,14 @@ class "OperationsReport" <<master-data>> {
 GasReading[].ReadingType
 }
 }
-"MasterData" -->  "GasReadingType" 
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "WellOperationsReport" <<work-product-component>> {
+GasReading[].ReadingType
+}
+}
+"MasterData" -->  "GasReadingType"
+"WorkProductComponent" -->  "GasReadingType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "GasReadingType" -right-|>  "AbstractReferenceType"
 }

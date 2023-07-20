@@ -33,7 +33,14 @@ class "OperationsReport" <<master-data>> {
 Weather[].WeatherType
 }
 }
-"MasterData" -->  "WeatherType" 
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "WellOperationsReport" <<work-product-component>> {
+Weather[].WeatherType
+}
+}
+"MasterData" -->  "WeatherType"
+"WorkProductComponent" -->  "WeatherType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "WeatherType" -right-|>  "AbstractReferenceType"
 }

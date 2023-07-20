@@ -35,6 +35,7 @@ Reservoir  →  BusinessAssociate.OrganisationID
 Risk  →  Mitigations[].Responsibles[].OrganisationID
 Risk  →  Preventions[].Responsibles[].OrganisationID
 Risk  →  RiskResponsibles[].OrganisationID
+WellOperationsReport  →  JobContact[].OrganisationID
 }
 abstract "AbstractFacility" <<abstract>> {
 IsolatedInterval  →  CurrentOperatorID
@@ -141,6 +142,14 @@ StorageFacility  →  NameAliases[].DefinitionOrganisationID
 StorageFacility  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SurveyProgram  →  NameAliases[].DefinitionOrganisationID
 SurveyProgram  →  TechnicalAssurances[].Reviewers[].OrganisationID
+TubularAssembly  →  NameAliases[].DefinitionOrganisationID
+TubularAssembly  →  TechnicalAssurances[].Reviewers[].OrganisationID
+TubularComponent  →  NameAliases[].DefinitionOrganisationID
+TubularComponent  →  TechnicalAssurances[].Reviewers[].OrganisationID
+TubularExternalComponent  →  NameAliases[].DefinitionOrganisationID
+TubularExternalComponent  →  TechnicalAssurances[].Reviewers[].OrganisationID
+TubularUmbilical  →  NameAliases[].DefinitionOrganisationID
+TubularUmbilical  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Well  →  NameAliases[].DefinitionOrganisationID
 Well  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellActivity  →  NameAliases[].DefinitionOrganisationID
@@ -465,6 +474,7 @@ TubularComponentConnectionType  →  NameAlias[].DefinitionOrganisationID
 TubularComponentGrade  →  NameAlias[].DefinitionOrganisationID
 TubularComponentPinBoxType  →  NameAlias[].DefinitionOrganisationID
 TubularComponentType  →  NameAlias[].DefinitionOrganisationID
+TubularDirection  →  NameAlias[].DefinitionOrganisationID
 TubularExtCompAttachMechanism  →  NameAlias[].DefinitionOrganisationID
 TubularExtCompAttachPattern  →  NameAlias[].DefinitionOrganisationID
 TubularExtCompType  →  NameAlias[].DefinitionOrganisationID
@@ -641,8 +651,12 @@ VelocityModeling  →  NameAliases[].DefinitionOrganisationID
 VelocityModeling  →  TechnicalAssurances[].Reviewers[].OrganisationID
 VoidageGroupInterpretation  →  NameAliases[].DefinitionOrganisationID
 VoidageGroupInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellFluidsReport  →  NameAliases[].DefinitionOrganisationID
+WellFluidsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellLog  →  NameAliases[].DefinitionOrganisationID
 WellLog  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellOperationsReport  →  NameAliases[].DefinitionOrganisationID
+WellOperationsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellboreIntervalSet  →  NameAliases[].DefinitionOrganisationID
 WellboreIntervalSet  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellboreMarkerSet  →  NameAliases[].DefinitionOrganisationID
@@ -704,6 +718,10 @@ SampleOwnerID
 class "SurveyProgram" <<master-data>> {
 SurveySections[].SurveyCompanyID
 }
+class "TubularComponent" <<master-data>> {
+ManufacturerID
+SupplierID
+}
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
@@ -723,9 +741,18 @@ class "TubularComponent" <<work-product-component>> {
 ManufacturerID
 SupplierID
 }
+class "WellFluidsReport" <<work-product-component>> {
+Fluid[].CompanyID
+}
 class "WellLog" <<work-product-component>> {
 CompanyID
 ServiceCompanyID
+}
+class "WellOperationsReport" <<work-product-component>> {
+Incident[].OrganisationID
+OperationsActivity[].OperatorID
+OperationsActivity[].ServiceProviderID
+Personnel[].OrganizationID
 }
 class "WellboreTrajectory" <<work-product-component>> {
 CompanyID

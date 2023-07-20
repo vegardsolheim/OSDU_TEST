@@ -27,13 +27,20 @@ package "LinerType Referenced-by View" <<rectangle>>
 class "<size:16>LinerType</size>" as LinerType <<reference-data>>
 left to right direction
 class "LinerType" <<reference-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "TubularAssembly" <<master-data>> {
+LinerTypeID
+}
+}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "TubularAssembly" <<work-product-component>> {
 LinerTypeID
 }
 }
-"WorkProductComponent" -->  "LinerType" 
+"MasterData" -->  "LinerType"
+"WorkProductComponent" -->  "LinerType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "LinerType" -right-|>  "AbstractReferenceType"
 }

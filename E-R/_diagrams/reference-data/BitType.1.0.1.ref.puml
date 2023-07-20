@@ -33,7 +33,14 @@ class "OperationsReport" <<master-data>> {
 BitRecord[].TypeBit
 }
 }
-"MasterData" -->  "BitType" 
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "WellOperationsReport" <<work-product-component>> {
+BitRecord[].TypeBit
+}
+}
+"MasterData" -->  "BitType"
+"WorkProductComponent" -->  "BitType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "BitType" -right-|>  "AbstractReferenceType"
 }

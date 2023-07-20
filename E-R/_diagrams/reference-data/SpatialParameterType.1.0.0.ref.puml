@@ -75,6 +75,10 @@ SeismicAcquisitionSurvey  →  SpatialLocation.SpatialParameterTypeID
 SeismicProcessingProject  →  SpatialLocation.SpatialParameterTypeID
 StorageFacility  →  SpatialLocation.SpatialParameterTypeID
 SurveyProgram  →  SpatialLocation.SpatialParameterTypeID
+TubularAssembly  →  SpatialLocation.SpatialParameterTypeID
+TubularComponent  →  SpatialLocation.SpatialParameterTypeID
+TubularExternalComponent  →  SpatialLocation.SpatialParameterTypeID
+TubularUmbilical  →  SpatialLocation.SpatialParameterTypeID
 Well  →  SpatialLocation.SpatialParameterTypeID
 WellActivity  →  SpatialLocation.SpatialParameterTypeID
 WellActivityProgram  →  SpatialLocation.SpatialParameterTypeID
@@ -228,8 +232,12 @@ VelocityModeling  →  SpatialArea.SpatialParameterTypeID
 VelocityModeling  →  SpatialPoint.SpatialParameterTypeID
 VoidageGroupInterpretation  →  SpatialArea.SpatialParameterTypeID
 VoidageGroupInterpretation  →  SpatialPoint.SpatialParameterTypeID
+WellFluidsReport  →  SpatialArea.SpatialParameterTypeID
+WellFluidsReport  →  SpatialPoint.SpatialParameterTypeID
 WellLog  →  SpatialArea.SpatialParameterTypeID
 WellLog  →  SpatialPoint.SpatialParameterTypeID
+WellOperationsReport  →  SpatialArea.SpatialParameterTypeID
+WellOperationsReport  →  SpatialPoint.SpatialParameterTypeID
 WellboreIntervalSet  →  SpatialArea.SpatialParameterTypeID
 WellboreIntervalSet  →  SpatialPoint.SpatialParameterTypeID
 WellboreMarkerSet  →  SpatialArea.SpatialParameterTypeID
