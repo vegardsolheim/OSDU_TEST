@@ -1541,6 +1541,36 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--AliasNameType:EDSConnectedSourceIdentifier",
+      "kind": "osdu:wks:reference-data--AliasNameType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EDS Connected Source Identifier",
+        "Description": "The alias type used when tagging an object in the receiver system instance with the identifier of the corresponding record in the connected, external source system. It is used while ingesting the data into receiver instance to capture associated parent records in the external source and receiver instance.",
+        "Code": "EDSConnectedSourceIdentifier",
+        "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": true,
+        "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:",
+        "Source": "Workbook ReferenceValues/Published/AliasNameType.1.0.0.xlsx; commit SHA f753a472.",
+        "CommitDate": "2023-07-21T06:40:05+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:CWLS",
       "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
       "acl": {
