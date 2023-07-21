@@ -230,7 +230,7 @@ Total number of schemas in this group-type: 50
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 304
+Total number of schemas in this group-type: 310
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -254,6 +254,10 @@ Total number of schemas in this group-type: 304
 * [BasinType.1.0.0](reference-data/BasinType.1.0.0.md) &mdash; _A geologic region where an accumulation of deposited sediments has depressed or is preserved within the crust._
 * [BhaStatus.1.0.0](reference-data/BhaStatus.1.0.0.md) &mdash; _The status of the Bottom Hole Assembly. Proposed reference values: final, progress, plan, unknown_
 * [BinGridDefinitionMethodType.1.0.0](reference-data/BinGridDefinitionMethodType.1.0.0.md) &mdash; _Mathematical model describing generation of nodes for a regular grid.  Either 4 corner points using perspective transformation or P6 for origin and direction using affine operation._
+* [BiostratigraphicCountMethods.1.0.0](reference-data/BiostratigraphicCountMethods.1.0.0.md) &mdash; _Methodology used  for counting fossil occurrences._
+* [BiostratigraphicDiscipline.1.0.0](reference-data/BiostratigraphicDiscipline.1.0.0.md) &mdash; _List of biostratigraphic disciplines which are defined by the fossil group analysed, e.g., palynology._
+* [BiostratigraphicEventType.1.0.0](reference-data/BiostratigraphicEventType.1.0.0.md) &mdash; _Definitions of various types of biostratigraphic events, such as the first downhole occurrence of an event taxa._
+* [Biozone.1.0.0](reference-data/Biozone.1.0.0.md) &mdash; _Biostratigraphically defined type of WellboreIntervalSet defined by marker bio-events. Reference list of published biozones with defined age per zone. Various biozone schemas can be assigned per region._
 * [BitDullCode.1.0.0](reference-data/BitDullCode.1.0.0.md) &mdash; _The IADC bit dull codes_
 * [BitReasonPulled.1.0.0](reference-data/BitReasonPulled.1.0.0.md) &mdash; _The IADC list of reasons why a bit might have been pulled_
 * [BitType.1.0.1](reference-data/BitType.1.0.1.md) &mdash; _The general type of drilling bit used to create a wellbore interval._
@@ -317,6 +321,8 @@ Total number of schemas in this group-type: 304
 * [FormationIntegrityTestResult.1.0.0](reference-data/FormationIntegrityTestResult.1.0.0.md) &mdash; _The set of outcome types from a completed Formation Integrity Test._
 * [FormationIntegrityTestType.1.0.0](reference-data/FormationIntegrityTestType.1.0.0.md) &mdash; _The list of different types of Formation Integrity Tests that can be performed._
 * [FormationPressureTestType.1.0.0](reference-data/FormationPressureTestType.1.0.0.md) &mdash; _FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Off Test, Extended Leak Off Test_
+* [FossilPreservation.1.0.0](reference-data/FossilPreservation.1.0.0.md) &mdash; _Descriptive terms for the quality and condition of fossils within a sample._
+* [FossilRecovery.1.0.0](reference-data/FossilRecovery.1.0.0.md) &mdash; _Descriptive terms for the quantity of fossils within a sample._
 * [GasReadingType.1.0.0](reference-data/GasReadingType.1.0.0.md) &mdash; _Type of gas readings associated with an operations report_
 * [GeologicalFormation.1.0.0](reference-data/GeologicalFormation.1.0.0.md) &mdash; _The name given to a body of rock having a consistent set of physical (litho-stratigraphic), temporal (chrono-stratigraphic) or fossil (bio-stratigraphic) characteristics that distinguishes it from adjacent bodies of rock, and which occupies a particular position in the layers of rock in a geographical region._
 * [GeologicUnitShapeType.1.0.0](reference-data/GeologicUnitShapeType.1.0.0.md) &mdash; _GeologicUnitShapeType holds the values for 3D shape classifications corresponding to the Energistics Shape3dExt._

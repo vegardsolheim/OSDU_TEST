@@ -1770,6 +1770,18 @@
   "osdu:wks:reference-data--BinGridDefinitionMethodType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--BiostratigraphicCountMethods:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--BiostratigraphicDiscipline:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--BiostratigraphicEventType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--Biozone:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--BitDullCode:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -1990,6 +2002,12 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--FormationPressureTestType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--FossilPreservation:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--FossilRecovery:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--GasReadingType:1.0.0": {

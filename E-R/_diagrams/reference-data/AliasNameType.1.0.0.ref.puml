@@ -122,6 +122,10 @@ AzimuthReferenceType  →  NameAlias[].AliasNameTypeID
 BasinType  →  NameAlias[].AliasNameTypeID
 BhaStatus  →  NameAlias[].AliasNameTypeID
 BinGridDefinitionMethodType  →  NameAlias[].AliasNameTypeID
+BiostratigraphicCountMethods  →  NameAlias[].AliasNameTypeID
+BiostratigraphicDiscipline  →  NameAlias[].AliasNameTypeID
+BiostratigraphicEventType  →  NameAlias[].AliasNameTypeID
+Biozone  →  NameAlias[].AliasNameTypeID
 BitDullCode  →  NameAlias[].AliasNameTypeID
 BitReasonPulled  →  NameAlias[].AliasNameTypeID
 BitType  →  NameAlias[].AliasNameTypeID
@@ -184,6 +188,8 @@ FormationIntegritySurfacePressureDataSource  →  NameAlias[].AliasNameTypeID
 FormationIntegrityTestResult  →  NameAlias[].AliasNameTypeID
 FormationIntegrityTestType  →  NameAlias[].AliasNameTypeID
 FormationPressureTestType  →  NameAlias[].AliasNameTypeID
+FossilPreservation  →  NameAlias[].AliasNameTypeID
+FossilRecovery  →  NameAlias[].AliasNameTypeID
 GasReadingType  →  NameAlias[].AliasNameTypeID
 GeoPoliticalEntityType  →  NameAlias[].AliasNameTypeID
 GeoReferencedImageType  →  NameAlias[].AliasNameTypeID
