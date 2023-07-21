@@ -8,6 +8,10 @@
   "osdu:wks:dataset--FileCollection.SEGY:1.1.0": [
     "osdu:wks:dataset--FileCollection.SEGY:1.0.0"
   ],
+  "osdu:wks:dataset--FileCollection.SEGY:1.2.0": [
+    "osdu:wks:dataset--FileCollection.SEGY:1.0.0",
+    "osdu:wks:dataset--FileCollection.SEGY:1.1.0"
+  ],
   "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0": [
     "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0"
   ],

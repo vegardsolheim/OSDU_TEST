@@ -34,6 +34,11 @@ File.CompressedVectorHeaders  →  VectorHeaderMapping[].KeyName
 FileCollection.SEGA  →  VectorHeaderMapping[].KeyName
 FileCollection.SEGB  →  VectorHeaderMapping[].KeyName
 FileCollection.SEGD  →  VectorHeaderMapping[].KeyName
+FileCollection.SEGY  →  BinaryHeaderOverrides[].KeyName
+FileCollection.SEGY  →  TraceHeaderOverrides[].KeyName
+FileCollection.SEGY  →  TraceHeaderOverrides[].OverrideByExpressions[].Input
+FileCollection.SEGY  →  TraceHeaderOverrides[].OverrideByExpressions[].Operand1Variable
+FileCollection.SEGY  →  TraceHeaderOverrides[].OverrideByExpressions[].Operand2Variable
 FileCollection.SEGY  →  VectorHeaderMapping[].KeyName
 SEGY-HeaderMappingTemplate  →  VectorHeaderMapping[].KeyName
 }
