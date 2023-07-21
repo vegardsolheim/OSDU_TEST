@@ -12723,7 +12723,7 @@
       {
         "cardinality": "1",
         "name": "ActivityTypeID",
-        "targetEntity": "ActivityType",
+        "targetEntity": "TubularAssemblyActivityType",
         "targetGroup": "reference-data",
         "type": "relation"
       },

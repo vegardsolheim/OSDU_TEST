@@ -1,4 +1,46 @@
 {
+  "ActivityType": {
+    "Code": "ActivityType",
+    "Description": "Reference value upgrade look-up table and usage references for ActivityType.",
+    "IsComplexUpgrade": true,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--ActivityType:PullTubular:": {
+        "MigrateToKind": "osdu:wks:reference-data--TubularAssemblyActivityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularAssemblyActivityType:PullTubular:"
+      },
+      "{{NAMESPACE}}:reference-data--ActivityType:RunTubular:": {
+        "MigrateToKind": "osdu:wks:reference-data--TubularAssemblyActivityType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularAssemblyActivityType:RunTubular:"
+      }
+    },
+    "Name": "ActivityType",
+    "UsingKinds": {
+      "osdu:wks:work-product-component--TubularAssembly:1.0.0": [
+        {
+          "Path": "data.ActivityTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product-component--TubularAssembly:1.1.0": [
+        {
+          "Path": "data.ActivityTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product-component--TubularAssembly:1.2.0": [
+        {
+          "Path": "data.ActivityTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product-component--TubularAssembly:1.3.0": [
+        {
+          "Path": "data.ActivityTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ]
+    }
+  },
   "AdditiveRole": {
     "Code": "AdditiveRole",
     "Description": "Reference value upgrade look-up table and usage references for AdditiveRole.",
@@ -6608,6 +6650,26 @@
       "osdu:wks:master-data--Coring:1.1.0": [
         {
           "Path": "data.CoreTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ]
+    }
+  },
+  "TubularAssemblyActivityType": {
+    "Code": "TubularAssemblyActivityType",
+    "Description": "Reference value upgrade look-up table and usage references for TubularAssemblyActivityType.",
+    "IsComplexUpgrade": false,
+    "Name": "TubularAssemblyActivityType",
+    "UsingKinds": {
+      "osdu:wks:master-data--TubularAssembly:1.0.0": [
+        {
+          "Path": "data.ActivityTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product-component--TubularAssembly:1.3.0": [
+        {
+          "Path": "data.ActivityTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         }
       ]

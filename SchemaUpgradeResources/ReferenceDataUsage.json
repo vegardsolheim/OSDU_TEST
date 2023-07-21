@@ -394,12 +394,6 @@
     ]
   },
   "ActivityType": {
-    "osdu:wks:master-data--TubularAssembly:1.0.0": [
-      {
-        "Path": "data.ActivityTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      }
-    ],
     "osdu:wks:work-product-component--TubularAssembly:1.0.0": [
       {
         "Path": "data.ActivityTypeID",
@@ -56089,6 +56083,12 @@
     ]
   },
   "TubularAssemblyActivityType": {
+    "osdu:wks:master-data--TubularAssembly:1.0.0": [
+      {
+        "Path": "data.ActivityTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:work-product-component--TubularAssembly:1.3.0": [
       {
         "Path": "data.ActivityTypeID",

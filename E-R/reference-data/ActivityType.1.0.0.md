@@ -127,10 +127,10 @@ Used to describe the type of activity the data results - such as RunActivity, Pu
 * Link to the full reference value manifest for &rarr; [ActivityType](../../ReferenceValues/Manifests/reference-data/LOCAL/ActivityType.1.0.1.json).
 * Link to the reference value workbook for &rarr; [ActivityType.1.0.1.xlsx](../../ReferenceValues/Published/ActivityType.1.0.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ActivityType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|PullTubular|PullTubular|Pull Tubular|-|Pull tubular (casing, liner, production tubing or tie back string) out of hole and lay down joints. A tubular normally includes drillstring, but drillstring is not included in this activity, nor coiled tubing.|POSC|http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html|2.2.2|Workbook ReferenceValues/Published/ActivityType.1.0.1.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
-|RunTubular|RunTubular|Run Tubular|-|Pick up casing/liner joints, make it up to a string and run in hole. Includes casing, liner, tie back string, centre pillar and production tubing Does not include drillstring or coiled tubing.|POSC|http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html|2.2.2|Workbook ReferenceValues/Published/ActivityType.1.0.1.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
+|`id` with prefix `namespace:reference-data--ActivityType:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|PullTubular|~~PullTubular~~|~~Pull Tubular~~|~~-~~|~~DEPRECATED: Please use Code=&quot;TubularAssemblyActivityType:PullTubular&quot; with Name=&quot;Pull Tubular&quot; instead. Pull tubular (casing, liner, production tubing or tie back string) out of hole and lay down joints. A tubular normally includes drillstring, but drillstring is not included in this activity, nor coiled tubing.~~|~~True~~|~~POSC~~|~~http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html~~|~~2.2.2~~|~~Workbook ReferenceValues/Published/ActivityType.1.0.1.xlsx; commit SHA b31090e5.~~|~~2023-07-21T14:31:52+00:00~~|
+|RunTubular|~~RunTubular~~|~~Run Tubular~~|~~-~~|~~DEPRECATED: Please use Code=&quot;TubularAssemblyActivityType:RunTubular&quot; with Name=&quot;Run Tubular&quot; instead. Pick up casing/liner joints, make it up to a string and run in hole. Includes casing, liner, tie back string, centre pillar and production tubing Does not include drillstring or coiled tubing.~~|~~True~~|~~POSC~~|~~http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html~~|~~2.2.2~~|~~Workbook ReferenceValues/Published/ActivityType.1.0.1.xlsx; commit SHA b31090e5.~~|~~2023-07-21T14:31:52+00:00~~|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -153,7 +153,6 @@ Used to describe the type of activity the data results - such as RunActivity, Pu
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [TubularAssembly.1.0.0](../master-data/TubularAssembly.1.0.0.md) | ActivityTypeID | one |  |
 | Referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | ActivityTypeID | one |  |
 | Referred to by | [TubularAssembly.1.1.0](../work-product-component/TubularAssembly.1.1.0.md) | ActivityTypeID | one |  |
 | Referred to by | [TubularAssembly.1.2.0](../work-product-component/TubularAssembly.1.2.0.md) | ActivityTypeID | one |  |

@@ -69,7 +69,7 @@ class "WellboreTrajectory" <<work-product-component>>
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
-"data.ActivityTypeID" → ActivityType
+"data.ActivityTypeID" → TubularAssemblyActivityType
 "data.ArtificialLiftTypeID" → ArtificialLiftType
 ==
 "data.GeoContexts[].GeoTypeID" → BasinType

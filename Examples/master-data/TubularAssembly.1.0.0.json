@@ -38,7 +38,6 @@
       "propertyNames": [
         "VerticalMeasurement.VerticalMeasurement",
         "SuspensionPointMD",
-        "TubularAssemblyNominalSize",
         "TubularAssemblyTotalLength",
         "DriftDiameter",
         "MinimumInnerDiameter",
@@ -48,6 +47,15 @@
         "AssemblyBaseMD",
         "AssemblyTopReportedTVD",
         "AssemblyBaseReportedTVD"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "in",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.0254,\"c\":1.0,\"d\":0.0},\"symbol\":\"in\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:in:",
+      "propertyNames": [
+        "TubularAssemblyNominalSize"
       ]
     }
   ],
@@ -251,14 +259,14 @@
     "TubularAssemblyNumber": 2,
     "TubularAssemblyTypeID": "namespace:reference-data--TubularAssemblyType:CapillaryString:",
     "StringClassID": "namespace:reference-data--StringClass:Drilling:",
-    "ActivityTypeID": "namespace:reference-data--ActivityType:RunTubular:",
-    "ActivityTypeReasonDescription": "Example ActivityTypeReasonDescription",
+    "ActivityTypeID": "namespace:reference-data--TubularAssemblyActivityType:RunTubular:",
+    "ActivityTypeReasonDescription": "Example Activity Type Reason Description",
     "ArtificialLiftTypeID": "namespace:reference-data--ArtificialLiftType:NoArtificialLift:",
     "LinerTypeID": "namespace:reference-data--LinerType:Slotted:",
     "IsMixedString": true,
     "IsActive": true,
     "TubularDirectionID": "namespace:reference-data--TubularDirection:TopDown:",
-    "TubularAssemblyNominalSize": 12345.6,
+    "TubularAssemblyNominalSize": 12.25,
     "TubularAssemblyTotalLength": 12345.6,
     "DriftDiameter": 12345.6,
     "MinimumInnerDiameter": 12345.6,

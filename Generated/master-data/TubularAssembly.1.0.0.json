@@ -101,6 +101,7 @@
           "properties": {
             "Name": {
               "type": "string",
+              "title": "Name",
               "description": "The name of the Tubular Assembly."
             },
             "ParentWellboreID": {
@@ -146,10 +147,12 @@
                 },
                 "Description": {
                   "type": "string",
+                  "title": "Description",
                   "description": "Used to describe the reason of Activity - such as cut/pull, pulling."
                 },
                 "Date": {
                   "type": "string",
+                  "title": "Date",
                   "description": "Date the status has been established.",
                   "format": "date-time",
                   "x-osdu-frame-of-reference": "DateTime"
@@ -182,10 +185,12 @@
                   },
                   "Description": {
                     "type": "string",
+                    "title": "Description",
                     "description": "Used to describe the reason of Activity - such as cut/pull, pulling."
                   },
                   "Date": {
                     "type": "string",
+                    "title": "Date",
                     "description": "Date the status has been established.",
                     "format": "date-time",
                     "x-osdu-frame-of-reference": "DateTime"
@@ -195,10 +200,12 @@
             },
             "VerticalMeasurement": {
               "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+              "title": "Vertical Measurement",
               "description": "Either a self-contained vertical reference for the depths in this TubularAssembly or a reference (VerticalReferenceID) to an element in data.VerticalMeasurements[] in the entity defined by VerticalReferenceEntityID."
             },
             "SuspensionPointMD": {
               "type": "number",
+              "title": "Suspension Point MD",
               "description": "In case of multi-nesting of assemblies, the 'point' is the Measured Depth of the top of the assembly though with PBRs the Suspension Point may not be the top.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
@@ -234,16 +241,17 @@
               "type": "string",
               "title": "Activity Type ID",
               "description": "Used to describe if it belongs to a RunActivity or to a PullActivity",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ActivityType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularAssemblyActivityType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",
-                  "EntityType": "ActivityType"
+                  "EntityType": "TubularAssemblyActivityType"
                 }
               ]
             },
             "ActivityTypeReasonDescription": {
               "type": "string",
+              "title": "Activity Type Reason Description",
               "description": "Used to describe the reason of Activity - such as cut/pull, pulling,\u2026"
             },
             "ArtificialLiftTypeID": {
@@ -272,10 +280,12 @@
             },
             "IsMixedString": {
               "type": "boolean",
+              "title": "Is Mixed String",
               "description": "True if the assembly is a mixed string. The length of the assembly may be made up of joints with different tensile strengths, or collapse resistance and yield strengths."
             },
             "IsActive": {
               "type": "boolean",
+              "title": "Is Active",
               "description": "Indicates if the Assembly is activated or not"
             },
             "TubularDirectionID": {
@@ -292,51 +302,62 @@
             },
             "TubularAssemblyNominalSize": {
               "type": "number",
+              "title": "Tubular Assembly Nominal Size",
               "description": "Nominal size (diameter) describing the whole assembly, e.g. 9.625\", 12.25",
+              "example": "12.25 in",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "TubularAssemblyTotalLength": {
               "type": "number",
+              "title": "Tubular Assembly Total Length",
               "description": "Total Length of the whole assembly.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "DriftDiameter": {
               "type": "number",
+              "title": "DriftDiameter",
               "description": "The drift diameter is the inside diameter (ID) that the pipe manufacturer guarantees per specifications. Note that the nominal inside diameter is not the same as the drift diameter but is always slightly larger. The drift diameter is used by the well planner to determine what size tools or casing strings can later be run through the casing, whereas the nominal inside diameter is used for fluid volume calculations such as mud circulating times and cement slurry placement calculations.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "MinimumInnerDiameter": {
               "type": "number",
+              "title": "Minimum Inner Diameter",
               "description": "This is the minimum inner diameter of the whole assembly.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "PilotHoleSize": {
               "type": "number",
+              "title": "Pilot Hole Size",
               "description": "Diameter of the Pilot Hole",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "SeaFloorPenetrationLength": {
               "type": "number",
+              "title": "Sea Floor Penetration Length",
               "description": "the distance that the assembly has penetrated below the surface of the sea floor.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "AssemblyTopMD": {
               "type": "number",
+              "title": "Assembly Top MD",
               "description": "the distance that the assembly has penetrated below the surface of the sea floor.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "AssemblyBaseMD": {
               "type": "number",
+              "title": "Assembly Base MD",
               "description": "The measured depth of the base from the whole assembly",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "AssemblyTopReportedTVD": {
               "type": "number",
+              "title": "Assembly Top Reported TVD",
               "description": "Depth of the top of the Assembly measured from the Well-Head",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "AssemblyBaseReportedTVD": {
               "type": "number",
+              "title": "Assembly Base Reported TVD",
               "description": "Depth of the base of the Assembly measured from the Well-Head",
               "x-osdu-frame-of-reference": "UOM:length"
             }

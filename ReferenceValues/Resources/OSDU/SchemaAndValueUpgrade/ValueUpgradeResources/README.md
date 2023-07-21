@@ -1,9 +1,10 @@
 # Reference Value Migration Resources
 
-In total 22 reference-value lists provide migration configurations:
+In total 23 reference-value lists provide migration configurations:
 
 | `kind` with Migration Configurations | Number of Configurations |
 |---|---:|
+| [osdu:wks:reference-data--ActivityType](Configurations/ActivityType.json) | 2 |
 | [osdu:wks:reference-data--AdditiveType](Configurations/AdditiveType.json) | 42 |
 | [osdu:wks:reference-data--AgreementType](Configurations/AgreementType.json) | 7 |
 | [osdu:wks:reference-data--BitType](Configurations/BitType.json) | 5 |
