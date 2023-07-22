@@ -251,8 +251,7 @@ class RvConstants(object):
         if ppdm_names:
             names = ', '.join(sorted(ppdm_names, key=str.casefold))
             response.append(f'* This list is curated and governed by PPDM under the name(s): {names}')
-            for link in ppdm_urls:
-                response.append(f'  * {link}')
+            response.extend(f'  * {link}' for link in ppdm_urls)
         return response
 
     @staticmethod
@@ -670,7 +669,8 @@ class WorkbookReader(object):
                         col_name = look_up[cell.column].strip()
                         self.header_set.add(col_name)
                         val = self.__adjust_type_and_handle_relationships(cell, v_types, t_types)
-                        if final_value := self.__make_default_properties_schema_compliant(col_name, val):
+                        final_value = self.__make_default_properties_schema_compliant(col_name, val)
+                        if final_value is not None:
                             record[col_name] = final_value
                 if record:
                     self.table.append(record)
@@ -690,6 +690,8 @@ class WorkbookReader(object):
             val = float(val)
         elif v_type == Constants.INTEGER:
             val = int(val)
+        elif v_type == Constants.BOOLEAN:
+            val = bool(val)
         elif v_type == 'None':
             return val
         if t_type := t_types.get(cell.column):
@@ -1906,10 +1908,12 @@ class ManifestGenerator(object):
                 Logger.log_error_or_warning(f'Error: JSON format error in:\n"{value}"\n{str(e)}')
                 return []
         else:
+            result = []
             parts = trimmed.split(RvConstants.ARRAY_LIST_SEPARATOR)
-            for i in range(len(parts)):
-                parts[i] = parts[i].strip()
-            return parts
+            for part in parts:
+                if not_empty := part.strip():
+                    result.append(not_empty)
+            return result
 
     @staticmethod
     def __create_manifest_record(entity: str, identity: str, data: dict, path: str, sha: str) -> dict:
