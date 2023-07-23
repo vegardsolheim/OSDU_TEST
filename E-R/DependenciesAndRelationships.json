@@ -12654,6 +12654,66 @@
     ],
     "superseded_by_latest": "master-data--SurveyProgram.1.2.0"
   },
+  "master-data--UserProfile.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0"
+    ],
+    "entity_name": "UserProfile",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--UserProfile:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "UserProfilePredecessorID",
+        "targetEntity": "UserProfile",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "UserContactRoleTypeID",
+        "targetEntity": "ContactRoleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "UserCompanyID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UserWorkflowPersonaTypeIDs[]",
+        "targetEntity": "WorkflowPersonaType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UserDataGovernanceRoles[].OrganisationID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UserDataGovernanceRoles[].DataGovernanceRoleTypeID",
+        "targetEntity": "DataGovernanceRoleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "master-data--Well.1.0.0": {
     "dependencies": [
       "AbstractMaster.1.0.0",

@@ -1,0 +1,156 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/UserProfile.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UserProfile",
+  "description": "A user profile for an individual using the OSDU data platform. This profile represents one given instance of the user activation.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.2.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "The common name associated with this UserProfile record."
+        },
+        "UserOSDUID": {
+          "type": "string",
+          "title": "User OSDU ID",
+          "description": "A unique identifier for this individual within the OSDU platform."
+        },
+        "IsUserCurrentlyActive": {
+          "type": "boolean",
+          "title": "Is User Currently Active",
+          "description": "An indicator of whether this User Profile is currently considered active."
+        },
+        "UserActivatedDateTime": {
+          "type": "string",
+          "title": "User Activated Date Time",
+          "description": "The date and time that this User Profile begins to be considered active.",
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime"
+        },
+        "UserDeactivatedDateTime": {
+          "type": "string",
+          "title": "User Deactivated Date Time",
+          "description": "The date and time that this User Profile is considered no longer active.",
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime"
+        },
+        "UserProfilePredecessorID": {
+          "type": "string",
+          "title": "User Profile Predecessor ID",
+          "description": "A reference to the OSDU User Profile representing a previous time of user activation for the same individual.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-UserProfile:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "UserEmailAddress": {
+          "type": "string",
+          "title": "User Email Address",
+          "description": "The individual's full email address."
+        },
+        "UserFullName": {
+          "type": "string",
+          "title": "User Full Name",
+          "description": "The individual's name. Usually this includes first and last name."
+        },
+        "UserPhoneNumber": {
+          "type": "string",
+          "title": "User Phone Number",
+          "description": "The individual's telephone number."
+        },
+        "UserContactRoleTypeID": {
+          "type": "string",
+          "title": "User Contact Role Type ID",
+          "description": "The identifier of a reference value for the role of the contact within the associated organisation, such as Account owner, Sales Representative, Technical Support, Project Manager, Party Chief, Client Representative, Senior Observer.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ContactRoleType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "UserCompanyID": {
+          "type": "string",
+          "title": "User Company ID",
+          "description": "Reference to the company the individual is associated with.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "UserWorkflowPersonaTypeIDs": {
+          "type": "array",
+          "title": "User Workflow Persona Type IDs",
+          "description": "The business workflow roles in which an individual functions.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WorkflowPersonaType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "UserComment": {
+          "type": "string",
+          "title": "User Comment",
+          "description": "Additional information about the individual user."
+        },
+        "UserDataGovernanceRoles": {
+          "type": "array",
+          "title": "DataGovernanceRoles",
+          "x-osdu-indexing": {
+            "type": "nested"
+          },
+          "items": {
+            "type": "object",
+            "title": "DataGovernanceRole",
+            "properties": {
+              "DataGovernanceRoleID": {
+                "type": "string",
+                "title": "Data Governance Role ID",
+                "description": "Internal, unique identifier for an the set of attributes describing and qualifying a specific data governance role."
+              },
+              "OrganisationID": {
+                "type": "string",
+                "title": "Organisation ID",
+                "description": "Reference to the organisation to which this data governance role is associated. For example, a specific business unit.",
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "DataGovernanceRoleTypeID": {
+                "type": "string",
+                "title": "Data Governance Role Type ID",
+                "description": "Reference to a data governance role assigned to this individual in the associated Organisational Unit.",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DataGovernanceRoleType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "DataGovernanceRoleEffectiveDateTime": {
+                "type": "string",
+                "title": "Data Governance Role Effective Date Time",
+                "description": "The date and time that this data governance role in this Organisational Unit begins to be considered active.",
+                "format": "date-time",
+                "x-osdu-frame-of-reference": "DateTime"
+              },
+              "DataGovernanceRoleTerminationDateTime": {
+                "type": "string",
+                "title": "Data Governance Role Termination Date Time",
+                "description": "The date and time that this data governance role in this Organisational Unit begins to be considered inactive.",
+                "format": "date-time",
+                "x-osdu-frame-of-reference": "DateTime"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
