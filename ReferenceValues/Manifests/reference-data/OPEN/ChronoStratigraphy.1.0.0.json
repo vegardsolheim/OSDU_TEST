@@ -34,8 +34,8 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 541,
-        "AgeEnd": 0,
+        "AgeBegin": 541.0,
+        "AgeEnd": 0.0,
         "ChildCodes": [
           "Phanerozoic.Cenozoic",
           "Phanerozoic.Mesozoic",
@@ -44,8 +44,8 @@
         "Colour": "#A1D4E2",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Eonothem:",
         "ParentIDs": [],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 66,
-        "AgeEnd": 0,
+        "AgeBegin": 66.0,
+        "AgeEnd": 0.0,
         "ChildCodes": [
           "Phanerozoic.Cenozoic.Quaternary",
           "Phanerozoic.Cenozoic.Neogene",
@@ -93,8 +93,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -131,7 +131,7 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 2.58,
-        "AgeEnd": 0,
+        "AgeEnd": 0.0,
         "ChildCodes": [
           "Phanerozoic.Cenozoic.Quaternary.Holocene",
           "Phanerozoic.Cenozoic.Quaternary.Holocene.Meghalayan",
@@ -148,8 +148,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Cenozoic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -186,7 +186,7 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 0.0117,
-        "AgeEnd": 0,
+        "AgeEnd": 0.0,
         "ChildCodes": [
           "Phanerozoic.Cenozoic.Quaternary.Holocene.Meghalayan",
           "Phanerozoic.Cenozoic.Quaternary.Holocene.Northgrippian",
@@ -197,8 +197,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Cenozoic.Quaternary:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -235,15 +235,15 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 0.0042,
-        "AgeEnd": 0,
+        "AgeEnd": 0.0,
         "ChildCodes": [],
         "Colour": "#FFF4F0",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Cenozoic.Quaternary.Holocene:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -1115,7 +1115,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 66,
+        "AgeBegin": 66.0,
         "AgeEnd": 23.03,
         "ChildCodes": [
           "Phanerozoic.Cenozoic.Paleogene.Oligocene",
@@ -1136,8 +1136,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Cenozoic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -1311,7 +1311,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 56,
+        "AgeBegin": 56.0,
         "AgeEnd": 33.9,
         "ChildCodes": [
           "Phanerozoic.Cenozoic.Paleogene.Eocene.Priabonian",
@@ -1324,8 +1324,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Cenozoic.Paleogene:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -1496,7 +1496,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 56,
+        "AgeBegin": 56.0,
         "AgeEnd": 47.8,
         "ChildCodes": [],
         "Colour": "#FFB38C",
@@ -1504,8 +1504,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Cenozoic.Paleogene.Eocene:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -1541,8 +1541,8 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 66,
-        "AgeEnd": 56,
+        "AgeBegin": 66.0,
+        "AgeEnd": 56.0,
         "ChildCodes": [
           "Phanerozoic.Cenozoic.Paleogene.Paleocene.Thanetian",
           "Phanerozoic.Cenozoic.Paleogene.Paleocene.Selandian",
@@ -1553,8 +1553,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Cenozoic.Paleogene:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -1591,15 +1591,15 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 59.2,
-        "AgeEnd": 56,
+        "AgeEnd": 56.0,
         "ChildCodes": [],
         "Colour": "#FFC58B",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Cenozoic.Paleogene.Paleocene:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -1680,7 +1680,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 66,
+        "AgeBegin": 66.0,
         "AgeEnd": 61.6,
         "ChildCodes": [],
         "Colour": "#FFBB7E",
@@ -1688,8 +1688,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Cenozoic.Paleogene.Paleocene:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -1726,7 +1726,7 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 251.902,
-        "AgeEnd": 66,
+        "AgeEnd": 66.0,
         "ChildCodes": [
           "Phanerozoic.Mesozoic.Cretaceous",
           "Phanerozoic.Mesozoic.Jurassic",
@@ -1737,8 +1737,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -1774,8 +1774,8 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 145,
-        "AgeEnd": 66,
+        "AgeBegin": 145.0,
+        "AgeEnd": 66.0,
         "ChildCodes": [
           "Phanerozoic.Mesozoic.Cretaceous.UpperCretaceous",
           "Phanerozoic.Mesozoic.Cretaceous.UpperCretaceous.Maastrichtian",
@@ -1797,8 +1797,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Mesozoic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -1835,7 +1835,7 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 100.5,
-        "AgeEnd": 66,
+        "AgeEnd": 66.0,
         "ChildCodes": [
           "Phanerozoic.Mesozoic.Cretaceous.UpperCretaceous.Maastrichtian",
           "Phanerozoic.Mesozoic.Cretaceous.UpperCretaceous.Campanian",
@@ -1849,8 +1849,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Mesozoic.Cretaceous:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -1887,15 +1887,15 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 72.1,
-        "AgeEnd": 66,
+        "AgeEnd": 66.0,
         "ChildCodes": [],
         "Colour": "#F9F1A8",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Mesozoic.Cretaceous.UpperCretaceous:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -2156,7 +2156,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 145,
+        "AgeBegin": 145.0,
         "AgeEnd": 100.5,
         "ChildCodes": [
           "Phanerozoic.Mesozoic.Cretaceous.LowerCretaceous.Albian",
@@ -2171,8 +2171,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Mesozoic.Cretaceous:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -2208,7 +2208,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 113,
+        "AgeBegin": 113.0,
         "AgeEnd": 100.5,
         "ChildCodes": [],
         "Colour": "#CEE7B1",
@@ -2216,8 +2216,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Mesozoic.Cretaceous.LowerCretaceous:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -2253,16 +2253,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 125,
-        "AgeEnd": 113,
+        "AgeBegin": 125.0,
+        "AgeEnd": 113.0,
         "ChildCodes": [],
         "Colour": "#C1E2A8",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Mesozoic.Cretaceous.LowerCretaceous:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -2299,15 +2299,15 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 129.4,
-        "AgeEnd": 125,
+        "AgeEnd": 125.0,
         "ChildCodes": [],
         "Colour": "#B4DE9F",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Mesozoic.Cretaceous.LowerCretaceous:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -2433,7 +2433,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 145,
+        "AgeBegin": 145.0,
         "AgeEnd": 139.8,
         "ChildCodes": [],
         "Colour": "#8ED184",
@@ -2441,8 +2441,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Mesozoic.Cretaceous.LowerCretaceous:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -2479,7 +2479,7 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 201.3,
-        "AgeEnd": 145,
+        "AgeEnd": 145.0,
         "ChildCodes": [
           "Phanerozoic.Mesozoic.Jurassic.UpperJurassic",
           "Phanerozoic.Mesozoic.Jurassic.UpperJurassic.Tithonian",
@@ -2501,8 +2501,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Mesozoic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -2539,7 +2539,7 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 163.5,
-        "AgeEnd": 145,
+        "AgeEnd": 145.0,
         "ChildCodes": [
           "Phanerozoic.Mesozoic.Jurassic.UpperJurassic.Tithonian",
           "Phanerozoic.Mesozoic.Jurassic.UpperJurassic.Kimmeridgian",
@@ -2550,8 +2550,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Mesozoic.Jurassic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -2588,15 +2588,15 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 152.1,
-        "AgeEnd": 145,
+        "AgeEnd": 145.0,
         "ChildCodes": [],
         "Colour": "#D4F3FD",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Mesozoic.Jurassic.UpperJurassic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -3238,7 +3238,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 237,
+        "AgeBegin": 237.0,
         "AgeEnd": 201.3,
         "ChildCodes": [
           "Phanerozoic.Mesozoic.Triassic.UpperTriassic.Rhaetian",
@@ -3250,8 +3250,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Mesozoic.Triassic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -3332,7 +3332,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 227,
+        "AgeBegin": 227.0,
         "AgeEnd": 208.5,
         "ChildCodes": [],
         "Colour": "#D5BBDD",
@@ -3340,8 +3340,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Mesozoic.Triassic.UpperTriassic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -3377,16 +3377,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 237,
-        "AgeEnd": 227,
+        "AgeBegin": 237.0,
+        "AgeEnd": 227.0,
         "ChildCodes": [],
         "Colour": "#C8AFD7",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Mesozoic.Triassic.UpperTriassic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -3423,7 +3423,7 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 247.2,
-        "AgeEnd": 237,
+        "AgeEnd": 237.0,
         "ChildCodes": [
           "Phanerozoic.Mesozoic.Triassic.MiddleTriassic.Ladinian",
           "Phanerozoic.Mesozoic.Triassic.MiddleTriassic.Anisian"
@@ -3433,8 +3433,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Mesozoic.Triassic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -3470,16 +3470,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 242,
-        "AgeEnd": 237,
+        "AgeBegin": 242.0,
+        "AgeEnd": 237.0,
         "ChildCodes": [],
         "Colour": "#C99CCD",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Mesozoic.Triassic.MiddleTriassic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -3516,15 +3516,15 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 247.2,
-        "AgeEnd": 242,
+        "AgeEnd": 242.0,
         "ChildCodes": [],
         "Colour": "#BC90C7",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Mesozoic.Triassic.MiddleTriassic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -3698,7 +3698,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 541,
+        "AgeBegin": 541.0,
         "AgeEnd": 251.902,
         "ChildCodes": [
           "Phanerozoic.Paleozoic.Permian",
@@ -3713,8 +3713,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -4270,7 +4270,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 295,
+        "AgeBegin": 295.0,
         "AgeEnd": 290.1,
         "ChildCodes": [],
         "Colour": "#EA8776",
@@ -4278,8 +4278,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Permian.Cisuralian:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -4316,15 +4316,15 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 298.9,
-        "AgeEnd": 295,
+        "AgeEnd": 295.0,
         "ChildCodes": [],
         "Colour": "#EB7D6B",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Permian.Cisuralian:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -4458,7 +4458,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 307,
+        "AgeBegin": 307.0,
         "AgeEnd": 298.9,
         "ChildCodes": [
           "Phanerozoic.Paleozoic.Carboniferous.Pennsylvanian.UpperPennsylvanian.Gzhelian",
@@ -4469,8 +4469,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Carboniferous.Pennsylvanian:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -4551,7 +4551,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 307,
+        "AgeBegin": 307.0,
         "AgeEnd": 303.7,
         "ChildCodes": [],
         "Colour": "#BBD7D6",
@@ -4559,8 +4559,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Carboniferous.Pennsylvanian.UpperPennsylvanian:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -4597,7 +4597,7 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 315.2,
-        "AgeEnd": 307,
+        "AgeEnd": 307.0,
         "ChildCodes": [
           "Phanerozoic.Paleozoic.Carboniferous.Pennsylvanian.MiddlePennsylvanian.Moscovian"
         ],
@@ -4606,8 +4606,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Carboniferous.Pennsylvanian:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -4644,15 +4644,15 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 315.2,
-        "AgeEnd": 307,
+        "AgeEnd": 307.0,
         "ChildCodes": [],
         "Colour": "#AFD3CC",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Carboniferous.Pennsylvanian.MiddlePennsylvanian:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -5679,7 +5679,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 423,
+        "AgeBegin": 423.0,
         "AgeEnd": 419.2,
         "ChildCodes": [
           "Phanerozoic.Paleozoic.Silurian.Pridoli.Pridoli-Null"
@@ -5689,8 +5689,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Silurian:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -5726,7 +5726,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 423,
+        "AgeBegin": 423.0,
         "AgeEnd": 419.2,
         "ChildCodes": [],
         "Colour": "#E4F5EB",
@@ -5734,8 +5734,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Silurian.Pridoli:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -5772,7 +5772,7 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 427.4,
-        "AgeEnd": 423,
+        "AgeEnd": 423.0,
         "ChildCodes": [
           "Phanerozoic.Paleozoic.Silurian.Ludlow.Ludfordian",
           "Phanerozoic.Paleozoic.Silurian.Ludlow.Gorstian"
@@ -5782,8 +5782,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Silurian:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -5820,15 +5820,15 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 425.6,
-        "AgeEnd": 423,
+        "AgeEnd": 423.0,
         "ChildCodes": [],
         "Colour": "#D6F1EA",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Silurian.Ludlow:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -6381,7 +6381,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 453,
+        "AgeBegin": 453.0,
         "AgeEnd": 445.2,
         "ChildCodes": [],
         "Colour": "#93DAC3",
@@ -6389,8 +6389,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Ordovician.UpperOrdovician:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -6427,15 +6427,15 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 458.4,
-        "AgeEnd": 453,
+        "AgeEnd": 453.0,
         "ChildCodes": [],
         "Colour": "#88D5B1",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Ordovician.UpperOrdovician:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -6471,7 +6471,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 470,
+        "AgeBegin": 470.0,
         "AgeEnd": 458.4,
         "ChildCodes": [
           "Phanerozoic.Paleozoic.Ordovician.MiddleOrdovician.Darriwilian",
@@ -6482,8 +6482,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Ordovician:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -6564,7 +6564,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 470,
+        "AgeBegin": 470.0,
         "AgeEnd": 467.3,
         "ChildCodes": [],
         "Colour": "#5DCBB1",
@@ -6572,8 +6572,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Ordovician.MiddleOrdovician:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -6610,7 +6610,7 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 485.4,
-        "AgeEnd": 470,
+        "AgeEnd": 470.0,
         "ChildCodes": [
           "Phanerozoic.Paleozoic.Ordovician.LowerOrdovician.Floian",
           "Phanerozoic.Paleozoic.Ordovician.LowerOrdovician.Tremadocian"
@@ -6620,8 +6620,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Ordovician:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -6658,15 +6658,15 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 477.7,
-        "AgeEnd": 470,
+        "AgeEnd": 470.0,
         "ChildCodes": [],
         "Colour": "#34C1A8",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Ordovician.LowerOrdovician:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -6747,7 +6747,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 541,
+        "AgeBegin": 541.0,
         "AgeEnd": 485.4,
         "ChildCodes": [
           "Phanerozoic.Paleozoic.Cambrian.Furongian",
@@ -6770,8 +6770,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -6807,7 +6807,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 497,
+        "AgeBegin": 497.0,
         "AgeEnd": 485.4,
         "ChildCodes": [
           "Phanerozoic.Paleozoic.Cambrian.Furongian.CambrianStage10",
@@ -6819,8 +6819,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Cambrian:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -6901,7 +6901,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 494,
+        "AgeBegin": 494.0,
         "AgeEnd": 489.5,
         "ChildCodes": [],
         "Colour": "#D9EECE",
@@ -6909,8 +6909,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Cambrian.Furongian:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -6946,16 +6946,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 497,
-        "AgeEnd": 494,
+        "AgeBegin": 497.0,
+        "AgeEnd": 494.0,
         "ChildCodes": [],
         "Colour": "#CCE9C4",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Cambrian.Furongian:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -6991,8 +6991,8 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 509,
-        "AgeEnd": 497,
+        "AgeBegin": 509.0,
+        "AgeEnd": 497.0,
         "ChildCodes": [
           "Phanerozoic.Paleozoic.Cambrian.Miaolingian.Guzhangian",
           "Phanerozoic.Paleozoic.Cambrian.Miaolingian.Drumian",
@@ -7003,8 +7003,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Cambrian:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -7041,15 +7041,15 @@
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
         "AgeBegin": 500.5,
-        "AgeEnd": 497,
+        "AgeEnd": 497.0,
         "ChildCodes": [],
         "Colour": "#CCE0BF",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Cambrian.Miaolingian:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -7130,7 +7130,7 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 509,
+        "AgeBegin": 509.0,
         "AgeEnd": 504.5,
         "ChildCodes": [],
         "Colour": "#B2D7AD",
@@ -7138,8 +7138,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Cambrian.Miaolingian:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -7175,8 +7175,8 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 521,
-        "AgeEnd": 509,
+        "AgeBegin": 521.0,
+        "AgeEnd": 509.0,
         "ChildCodes": [
           "Phanerozoic.Paleozoic.Cambrian.CambrianSeries2.CambrianStage4",
           "Phanerozoic.Paleozoic.Cambrian.CambrianSeries2.CambrianStage3"
@@ -7186,8 +7186,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Cambrian:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -7223,16 +7223,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 514,
-        "AgeEnd": 509,
+        "AgeBegin": 514.0,
+        "AgeEnd": 509.0,
         "ChildCodes": [],
         "Colour": "#B3CFA9",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Cambrian.CambrianSeries2:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -7268,16 +7268,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 521,
-        "AgeEnd": 514,
+        "AgeBegin": 521.0,
+        "AgeEnd": 514.0,
         "ChildCodes": [],
         "Colour": "#A6CBA0",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Cambrian.CambrianSeries2:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -7313,8 +7313,8 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 541,
-        "AgeEnd": 521,
+        "AgeBegin": 541.0,
+        "AgeEnd": 521.0,
         "ChildCodes": [
           "Phanerozoic.Paleozoic.Cambrian.Terreneuvian.CambrianStage2",
           "Phanerozoic.Paleozoic.Cambrian.Terreneuvian.Fortunian"
@@ -7324,8 +7324,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Cambrian:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -7361,16 +7361,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 529,
-        "AgeEnd": 521,
+        "AgeBegin": 529.0,
+        "AgeEnd": 521.0,
         "ChildCodes": [],
         "Colour": "#A7C29C",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Cambrian.Terreneuvian:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -7406,16 +7406,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 541,
-        "AgeEnd": 529,
+        "AgeBegin": 541.0,
+        "AgeEnd": 529.0,
         "ChildCodes": [],
         "Colour": "#9ABF93",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Cambrian.Terreneuvian:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -7451,14 +7451,14 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 4567,
-        "AgeEnd": 541,
+        "AgeBegin": 4567.0,
+        "AgeEnd": 541.0,
         "ChildCodes": [],
         "Colour": "#FF6485",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Eonothem:",
         "ParentIDs": [],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -7494,8 +7494,8 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 2500,
-        "AgeEnd": 541,
+        "AgeBegin": 2500.0,
+        "AgeEnd": 541.0,
         "ChildCodes": [
           "Proterozoic.Neoproterozoic",
           "Proterozoic.Mesoproterozoic",
@@ -7504,8 +7504,8 @@
         "Colour": "#EA5B70",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Eonothem:",
         "ParentIDs": [],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -7541,8 +7541,8 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 1000,
-        "AgeEnd": 541,
+        "AgeBegin": 1000.0,
+        "AgeEnd": 541.0,
         "ChildCodes": [
           "Proterozoic.Neoproterozoic.Ediacaran",
           "Proterozoic.Neoproterozoic.Cryogenian",
@@ -7553,8 +7553,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Proterozoic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -7590,16 +7590,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 635,
-        "AgeEnd": 541,
+        "AgeBegin": 635.0,
+        "AgeEnd": 541.0,
         "ChildCodes": [],
         "Colour": "#FFD789",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.System:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Proterozoic.Neoproterozoic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -7635,16 +7635,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 720,
-        "AgeEnd": 635,
+        "AgeBegin": 720.0,
+        "AgeEnd": 635.0,
         "ChildCodes": [],
         "Colour": "#FFCD7C",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.System:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Proterozoic.Neoproterozoic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -7680,16 +7680,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 1000,
-        "AgeEnd": 720,
+        "AgeBegin": 1000.0,
+        "AgeEnd": 720.0,
         "ChildCodes": [],
         "Colour": "#FFC370",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.System:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Proterozoic.Neoproterozoic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -7725,8 +7725,8 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 1600,
-        "AgeEnd": 1000,
+        "AgeBegin": 1600.0,
+        "AgeEnd": 1000.0,
         "ChildCodes": [
           "Proterozoic.Mesoproterozoic.Stenian",
           "Proterozoic.Mesoproterozoic.Ectasian",
@@ -7737,8 +7737,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Proterozoic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -7774,16 +7774,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 1200,
-        "AgeEnd": 1000,
+        "AgeBegin": 1200.0,
+        "AgeEnd": 1000.0,
         "ChildCodes": [],
         "Colour": "#FFDBAE",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.System:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Proterozoic.Mesoproterozoic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -7819,16 +7819,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 1400,
-        "AgeEnd": 1200,
+        "AgeBegin": 1400.0,
+        "AgeEnd": 1200.0,
         "ChildCodes": [],
         "Colour": "#FFD0A1",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.System:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Proterozoic.Mesoproterozoic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -7864,16 +7864,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 1600,
-        "AgeEnd": 1400,
+        "AgeBegin": 1600.0,
+        "AgeEnd": 1400.0,
         "ChildCodes": [],
         "Colour": "#FFC694",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.System:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Proterozoic.Mesoproterozoic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -7909,8 +7909,8 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 2500,
-        "AgeEnd": 1600,
+        "AgeBegin": 2500.0,
+        "AgeEnd": 1600.0,
         "ChildCodes": [
           "Proterozoic.Paleoproterozoic.Statherian",
           "Proterozoic.Paleoproterozoic.Orosirian",
@@ -7922,8 +7922,8 @@
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Proterozoic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -7959,16 +7959,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 1800,
-        "AgeEnd": 1600,
+        "AgeBegin": 1800.0,
+        "AgeEnd": 1600.0,
         "ChildCodes": [],
         "Colour": "#FE90B5",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.System:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Proterozoic.Paleoproterozoic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -8004,16 +8004,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 2050,
-        "AgeEnd": 1800,
+        "AgeBegin": 2050.0,
+        "AgeEnd": 1800.0,
         "ChildCodes": [],
         "Colour": "#FE85A8",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.System:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Proterozoic.Paleoproterozoic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -8049,16 +8049,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 2300,
-        "AgeEnd": 2050,
+        "AgeBegin": 2300.0,
+        "AgeEnd": 2050.0,
         "ChildCodes": [],
         "Colour": "#FF7A9C",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.System:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Proterozoic.Paleoproterozoic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -8094,16 +8094,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 2500,
-        "AgeEnd": 2300,
+        "AgeBegin": 2500.0,
+        "AgeEnd": 2300.0,
         "ChildCodes": [],
         "Colour": "#FF6F90",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.System:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Proterozoic.Paleoproterozoic:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -8139,8 +8139,8 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 4000,
-        "AgeEnd": 2500,
+        "AgeBegin": 4000.0,
+        "AgeEnd": 2500.0,
         "ChildCodes": [
           "Archean.Neoarchean",
           "Archean.Mesoarchean",
@@ -8150,8 +8150,8 @@
         "Colour": "#E72582",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Eonothem:",
         "ParentIDs": [],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -8187,16 +8187,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 2800,
-        "AgeEnd": 2500,
+        "AgeBegin": 2800.0,
+        "AgeEnd": 2500.0,
         "ChildCodes": [],
         "Colour": "#FEAFCB",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Erathem:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Archean:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -8232,16 +8232,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 3200,
-        "AgeEnd": 2800,
+        "AgeBegin": 3200.0,
+        "AgeEnd": 2800.0,
         "ChildCodes": [],
         "Colour": "#FD86B8",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Erathem:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Archean:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -8277,16 +8277,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 3600,
-        "AgeEnd": 3200,
+        "AgeBegin": 3600.0,
+        "AgeEnd": 3200.0,
         "ChildCodes": [],
         "Colour": "#FC67B1",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Erathem:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Archean:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -8322,16 +8322,16 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 4000,
-        "AgeEnd": 3600,
+        "AgeBegin": 4000.0,
+        "AgeEnd": 3600.0,
         "ChildCodes": [],
         "Colour": "#E42F99",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Erathem:",
         "ParentIDs": [
           "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Archean:"
         ],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     },
     {
@@ -8367,14 +8367,14 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
         "AttributionRevision": "ICS 2017/02",
-        "AgeBegin": 4567,
-        "AgeEnd": 4000,
+        "AgeBegin": 4567.0,
+        "AgeEnd": 4000.0,
         "ChildCodes": [],
         "Colour": "#B12A7E",
         "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Eonothem:",
         "ParentIDs": [],
-        "Source": "Workbook Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 873ee80e.",
-        "CommitDate": "2021-12-19T16:15:13+01:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphy.1.0.0.xlsx; commit SHA 9834035c.",
+        "CommitDate": "2023-07-21T15:54:26+00:00"
       }
     }
   ]
