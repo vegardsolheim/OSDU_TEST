@@ -3,7 +3,7 @@
     "kind": "ANT_ANTC_SO",
     "Key": "ANT_ANTC_SO",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ANT_ANTC_SO.json",
-    "LastCommitDate": "2021-12-22T09:23:30+01:00"
+    "LastCommitDate": "2023-07-21T06:40:05+00:00"
   },
   {
     "kind": "reference-data--ActivityLevel:1.0.0",
@@ -1113,19 +1113,19 @@
     "kind": "reference-data--ResourceCurationStatus:1.0.0",
     "Key": "ResourceCurationStatus.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/ResourceCurationStatus.1.0.0.json",
-    "LastCommitDate": "2023-06-27T06:09:39+00:00"
+    "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
     "kind": "reference-data--ResourceLifecycleStatus:1.0.0",
     "Key": "ResourceLifecycleStatus.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/ResourceLifecycleStatus.1.0.0.json",
-    "LastCommitDate": "2023-07-19T09:09:36+00:00"
+    "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
     "kind": "reference-data--ResourceSecurityClassification:1.0.0",
     "Key": "ResourceSecurityClassification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ResourceSecurityClassification.1.0.0.json",
-    "LastCommitDate": "2023-07-14T14:03:54+00:00"
+    "LastCommitDate": "2021-03-16T11:23:02+01:00"
   },
   {
     "kind": "reference-data--RigType:1.0.0",
@@ -1245,13 +1245,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2023-07-19T09:09:36+00:00"
+    "LastCommitDate": "2023-07-17T15:09:28+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2023-07-19T09:09:36+00:00"
+    "LastCommitDate": "2023-07-17T15:09:28+00:00"
   },
   {
     "kind": "reference-data--SecuritySchemeType:1.0.0",
@@ -1767,6 +1767,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-07-19T09:09:36+00:00"
+    "LastCommitDate": "2023-06-29T05:47:19+00:00"
   }
 ]
