@@ -5991,8 +5991,7 @@
             }
           }
         }
-      ],
-      "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::23031_EPSG::1613:"
+      ]
     },
     "AppliedOperations": [
       "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 492 points converted",
