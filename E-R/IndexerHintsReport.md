@@ -97,6 +97,10 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractTechnicalAssurance:1.2.0](abstract/AbstractTechnicalAssurance.1.2.0.md)|AcceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:AbstractTechnicalAssurance:1.2.0](abstract/AbstractTechnicalAssurance.1.2.0.md)|UnacceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:AbstractVectorHeaderMapping:1.0.0](abstract/AbstractVectorHeaderMapping.1.0.0.md)|VectorHeaderMapping[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractVectorHeaderMapping:1.1.0](abstract/AbstractVectorHeaderMapping.1.1.0.md)|VectorHeaderMapping[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractVectorHeaderMapping:1.1.0](abstract/AbstractVectorHeaderMapping.1.1.0.md)|TraceHeaderOverrides[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractVectorHeaderMapping:1.1.0](abstract/AbstractVectorHeaderMapping.1.1.0.md)|TraceHeaderOverrides[].OverrideByExpressions[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractVectorHeaderMapping:1.1.0](abstract/AbstractVectorHeaderMapping.1.1.0.md)|BinaryHeaderOverrides[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractWorkProductComponent:1.0.0](abstract/AbstractWorkProductComponent.1.0.0.md)|GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:AbstractWorkProductComponent:1.0.0](abstract/AbstractWorkProductComponent.1.0.0.md)|LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:AbstractWorkProductComponent:1.1.0](abstract/AbstractWorkProductComponent.1.1.0.md)|GeoContexts[]|nested|-|
@@ -163,6 +167,11 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.0.0](dataset/FileCollection.SEGY.1.0.0.md)|data.VectorHeaderMapping[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.1.0](dataset/FileCollection.SEGY.1.1.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.1.0](dataset/FileCollection.SEGY.1.1.0.md)|data.VectorHeaderMapping[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.2.0](dataset/FileCollection.SEGY.1.2.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.2.0](dataset/FileCollection.SEGY.1.2.0.md)|data.VectorHeaderMapping[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.2.0](dataset/FileCollection.SEGY.1.2.0.md)|data.TraceHeaderOverrides[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.2.0](dataset/FileCollection.SEGY.1.2.0.md)|data.TraceHeaderOverrides[].OverrideByExpressions[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.2.0](dataset/FileCollection.SEGY.1.2.0.md)|data.BinaryHeaderOverrides[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0](dataset/FileCollection.Slb.OpenZGY.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0](dataset/FileCollection.Slb.OpenZGY.1.1.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 

@@ -9,16 +9,14 @@ A generic representation for  SEGY dataset represented as set of files, e.g. rep
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--FileCollection.SEGY:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:dataset--FileCollection.SEGY:1.2.0`](FileCollection.SEGY.1.2.0.md)
+* **Migration Guide (M20)** [`osdu:wks:dataset--FileCollection.SEGY:1.1.0` &rarr; `osdu:wks:dataset--FileCollection.SEGY:1.2.0`](../../Guides/MigrationGuides/M20/dataset--FileCollection.SEGY.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:dataset--FileCollection.SEGY:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.SEGY:1.1.0`](../../Guides/MigrationGuides/M19/dataset--FileCollection.SEGY.1.0.0.md)
 * Link to &rarr; Proposal workbook [FileCollection.SEGY.1.1.0.xlsx](../../Proposals/dataset/FileCollection.SEGY.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.SEGY.1.1.0.json](../../Authoring/dataset/FileCollection.SEGY.1.1.0.json)
 * Link to &rarr; [Generated Schema FileCollection.SEGY.1.1.0.json](../../Generated/dataset/FileCollection.SEGY.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource FileCollection.SEGY.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/FileCollection.SEGY.1.1.0.json)
 * Link to &rarr; [Example Record FileCollection.SEGY.1.1.0.json](../../Examples/dataset/FileCollection.SEGY.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: 4D Seismic Definition & Examples](../../Examples/WorkedExamples/Seismic4D/README.md)
-* Link to worked examples in context &rarr; [Topic: Seismic Line Geometry 'Content'](../../Examples/WorkedExamples/Seismic2DLineNavigation/README.md)
-* Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
-* Link to worked examples in context &rarr; [Topic: Seismic Pre-Stack](../../Examples/WorkedExamples/SeismicPreStack/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
