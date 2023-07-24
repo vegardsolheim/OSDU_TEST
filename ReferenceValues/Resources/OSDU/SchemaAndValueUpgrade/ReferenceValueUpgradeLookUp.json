@@ -2955,6 +2955,12 @@
     },
     "Name": "QuantitativeAccuracyBand",
     "UsingKinds": {
+      "osdu:wks:content--TraceNavigation:1.0.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
       "osdu:wks:master-data--ActivityPlan:1.0.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",

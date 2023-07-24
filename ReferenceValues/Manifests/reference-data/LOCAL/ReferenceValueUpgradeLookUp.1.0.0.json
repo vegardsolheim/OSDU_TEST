@@ -3284,6 +3284,12 @@
         },
         "Name": "QuantitativeAccuracyBand",
         "UsingKinds": {
+          "osdu:wks:content--TraceNavigation:1.0.0": [
+            {
+              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:master-data--ActivityPlan:1.0.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
@@ -6407,8 +6413,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 2de28457.",
-        "CommitDate": "2023-06-29T05:47:19+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 83e177cd.",
+        "CommitDate": "2023-07-24T10:45:52+00:00"
       }
     },
     {
