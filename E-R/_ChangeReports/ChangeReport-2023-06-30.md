@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 580-abstract-wpc-activity-description</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 551-wd-group-type-migrations</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2023-06-30 15:32:35+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [slb]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|49d2bee277bc81ee921fef6cf2b0c7779c4e5d1c|_To be updated manually when publishing to the community repository._|
@@ -279,6 +279,10 @@
 |&rarr; [`osdu:wks:master-data--SurveyProgram:1.0.0`](../master-data/SurveyProgram.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--SurveyProgram:1.1.0`](../master-data/SurveyProgram.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--SurveyProgram:1.2.0`](../master-data/SurveyProgram.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--TubularAssembly:1.0.0`](../master-data/TubularAssembly.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--TubularComponent:1.0.0`](../master-data/TubularComponent.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--TubularExternalComponent:1.0.0`](../master-data/TubularExternalComponent.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--TubularUmbilical:1.0.0`](../master-data/TubularUmbilical.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Well:1.0.0`](../master-data/Well.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Well:1.1.0`](../master-data/Well.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Well:1.2.0`](../master-data/Well.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -612,6 +616,7 @@
 |&rarr; [`osdu:wks:reference-data--TubularComponentPinBoxType:1.0.0`](../reference-data/TubularComponentPinBoxType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--TubularComponentType:1.0.0`](../reference-data/TubularComponentType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--TubularComponentType:1.1.0`](../reference-data/TubularComponentType.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--TubularDirection:1.0.0`](../reference-data/TubularDirection.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--TubularExtCompAttachMechanism:1.0.0`](../reference-data/TubularExtCompAttachMechanism.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--TubularExtCompAttachPattern:1.0.0`](../reference-data/TubularExtCompAttachPattern.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--TubularExtCompType:1.0.0`](../reference-data/TubularExtCompType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -872,11 +877,13 @@
 |&rarr; [`osdu:wks:work-product-component--VoidageGroupInterpretation:1.0.0`](../work-product-component/VoidageGroupInterpretation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--VoidageGroupInterpretation:1.1.0`](../work-product-component/VoidageGroupInterpretation.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--VoidageGroupInterpretation:1.2.0`](../work-product-component/VoidageGroupInterpretation.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--WellFluidsReport:1.0.0`](../work-product-component/WellFluidsReport.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--WellLog:1.0.0`](../work-product-component/WellLog.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellLog:1.1.0`](../work-product-component/WellLog.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellLog:1.2.0`](../work-product-component/WellLog.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellLog:1.3.0`](../work-product-component/WellLog.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellLog:1.4.0`](../work-product-component/WellLog.1.4.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--WellOperationsReport:1.0.0`](../work-product-component/WellOperationsReport.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--WellboreIntervalSet:1.0.0`](../work-product-component/WellboreIntervalSet.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreIntervalSet:1.1.0`](../work-product-component/WellboreIntervalSet.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreIntervalSet:1.2.0`](../work-product-component/WellboreIntervalSet.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -896,22 +903,29 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-
+ 
 # Summary of Changed Schemas
 **Number of changed Schemas: 2**
-
+ 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:1.0.0`](../reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md)|Changes: Differences: Different values for x-osdu-review-status|PUBLISHED|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ReservoirEstimatedVolumeType:1.0.0`](../reference-data/ReservoirEstimatedVolumeType.1.0.0.md)|Changes: Differences: Different values for x-osdu-review-status|PUBLISHED|DEVELOPMENT|
-
+ 
 # Summary of New Schemas
-**Number of new Schemas: 5**
-
+**Number of new Schemas: 12**
+ 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractRemark:1.0.0`](../abstract/AbstractRemark.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractVectorHeaderMapping:1.1.0`](../abstract/AbstractVectorHeaderMapping.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractWPCActivity:1.2.1`](../abstract/AbstractWPCActivity.1.2.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--FileCollection.SEGY:1.2.0`](../dataset/FileCollection.SEGY.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--TubularAssembly:1.0.0`](../master-data/TubularAssembly.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--TubularComponent:1.0.0`](../master-data/TubularComponent.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--TubularExternalComponent:1.0.0`](../master-data/TubularExternalComponent.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--TubularUmbilical:1.0.0`](../master-data/TubularUmbilical.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0`](../reference-data/ParentMatchingRuleSets.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--TubularDirection:1.0.0`](../reference-data/TubularDirection.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--WellFluidsReport:1.0.0`](../work-product-component/WellFluidsReport.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--WellOperationsReport:1.0.0`](../work-product-component/WellOperationsReport.1.0.0.md)|**New schema**|DEVELOPMENT|-|

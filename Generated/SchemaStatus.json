@@ -234,7 +234,7 @@
   "osdu:wks:master-data--SurveyProgram:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--SurveyProgram:1.1.0": "PUBLISHED",
   "osdu:wks:master-data--SurveyProgram:1.2.0": "PUBLISHED",
-  "osdu:wks:master-data--TubularAssembly:1.0.0": "PUBLISHED",
+  "osdu:wks:master-data--TubularAssembly:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--TubularComponent:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--TubularExternalComponent:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--TubularUmbilical:1.0.0": "DEVELOPMENT",
