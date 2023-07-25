@@ -90,7 +90,7 @@ Total number of schemas in this group-type: 67
 * [AbstractVectorHeaderMapping.1.1.0](abstract/AbstractVectorHeaderMapping.1.1.0.md) &mdash; _Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header._
 * [AbstractWellboreDrillingReason.1.1.0](abstract/AbstractWellboreDrillingReason.1.1.0.md) &mdash; _Purpose for drilling a wellbore, which often is an indication of the level of risk._
 * [AbstractWorkProductComponent.1.1.0](abstract/AbstractWorkProductComponent.1.1.0.md) &mdash; _Generic reference object containing the universal properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
-* [AbstractWPCActivity.1.2.0](abstract/AbstractWPCActivity.1.2.0.md) &mdash; _The activity abstraction included by projects (master-data) and work-product-component group-type specialisations._
+* [AbstractWPCActivity.1.2.1](abstract/AbstractWPCActivity.1.2.1.md) &mdash; _The activity abstraction included by work-product-component group-type entities, which want to expose generic 'Activity' behaviour._
 * [AbstractWPCGroupType.1.2.0](abstract/AbstractWPCGroupType.1.2.0.md) &mdash; _Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
 
 ---
