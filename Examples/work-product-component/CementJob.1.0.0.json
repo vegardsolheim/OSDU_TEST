@@ -288,7 +288,6 @@
         "CementStages[].CementingFluid[].FreeFluidPercent",
         "CementStages[].CementingFluid[].SolidVolumeFraction",
         "CementStages[].CementingFluid[].SourceWaterpH",
-        "CasingPressureTest.MaintainPressurePercent",
         "PhROVMeasured"
       ]
     },
@@ -505,6 +504,15 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fm3:",
       "propertyNames": [
         "CementStages[].CementingFluid[].CementPumpSchedules[].ExcessFluidRatio"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "%",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.01,\"c\":1.0,\"d\":0.0},\"symbol\":\"%\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:%25:",
+      "propertyNames": [
+        "CasingPressureTest.MaintainPressurePercent"
       ]
     },
     {
@@ -1168,7 +1176,7 @@
       "CasingTestPressure": 9000.0,
       "CasingTestStableRate": 12345.6,
       "CasingTestDuration": 5.0,
-      "MaintainPressurePercent": 0.9,
+      "MaintainPressurePercent": 90.0,
       "PressureChangePerTime": 12345.6,
       "PackerMeasuredDepth": 12345.6,
       "FluidDensity": 9.2,

@@ -3035,7 +3035,7 @@
               "type": "number",
               "title": "Maintained Pressure Percent",
               "description": "Maintained Pressure % of Initial Test Pressure",
-              "example": 0.9,
+              "example": "90 %",
               "x-osdu-frame-of-reference": "UOM:dimensionless",
               "x-osdu-existing-standard": "N"
             },
