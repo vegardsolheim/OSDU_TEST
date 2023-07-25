@@ -251,8 +251,7 @@ class RvConstants(object):
         if ppdm_names:
             names = ', '.join(sorted(ppdm_names, key=str.casefold))
             response.append(f'* This list is curated and governed by PPDM under the name(s): {names}')
-            for link in ppdm_urls:
-                response.append(f'  * {link}')
+            response.extend(f'  * {link}' for link in ppdm_urls)
         return response
 
     @staticmethod
@@ -319,6 +318,14 @@ class ReferenceValueTypeDependencies(object):
 
     def get_merged_manifest(self, value_type) -> Union[str, None]:
         return self.__merged_manifests.get(value_type, {}).get(Constants.MERGED_MANIFEST)
+
+    def all_merged_manifests(self) -> list[str]:
+        results = []
+        for k, mm in self.__merged_manifests.items():
+            if m_name := mm.get(Constants.MERGED_MANIFEST):
+                if m_name not in results:
+                    results.append(m_name)
+        return results
 
 
 class JsonManifests(object):
@@ -662,7 +669,8 @@ class WorkbookReader(object):
                         col_name = look_up[cell.column].strip()
                         self.header_set.add(col_name)
                         val = self.__adjust_type_and_handle_relationships(cell, v_types, t_types)
-                        if final_value := self.__make_default_properties_schema_compliant(col_name, val):
+                        final_value = self.__make_default_properties_schema_compliant(col_name, val)
+                        if final_value is not None:
                             record[col_name] = final_value
                 if record:
                     self.table.append(record)
@@ -682,6 +690,8 @@ class WorkbookReader(object):
             val = float(val)
         elif v_type == Constants.INTEGER:
             val = int(val)
+        elif v_type == Constants.BOOLEAN:
+            val = bool(val)
         elif v_type == 'None':
             return val
         if t_type := t_types.get(cell.column):
@@ -1267,7 +1277,7 @@ class IntegrityTest(object):
         elif isinstance(value, list):
             self.__check_referential_integrity_list(value)
         elif isinstance(value, str) and RvConstants.REF_DATA in value and RvConstants.GROUP_TYPE_SEPARATOR in value and \
-                not value.startswith(RvConstants.SCHEMA_AUTHORITY_SOURCE):
+                not value.startswith(RvConstants.SCHEMA_AUTHORITY_SOURCE) and value.endswith(':'):
             sid = value[:-1]  # strip the colon
             if sid not in self.known_ids:
                 Logger.log_error_or_warning(
@@ -1290,6 +1300,7 @@ class ReferenceCatalogs(object):
     SOURCE_RE = re.compile('Workbook ([^\]]+); commit SHA ([^\]]+).')
 
     def __init__(self, root=os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES)):
+        self.__dependencies = ReferenceValueTypeDependencies()
         Logger.stage_info_push('Loading ReferenceCatalogs')
         self.community = {}
         all_files = self.find_files(['Manifests', RvConstants.REF_DATA], root)
@@ -1323,6 +1334,7 @@ class ReferenceCatalogs(object):
 
     def scan_and_compare(self):
         MigrationGuide.reset()
+        merged = self.__dependencies.all_merged_manifests()
         count = 'Count'
         values = 'Values'
         changed = "Changed Items"
@@ -1330,6 +1342,8 @@ class ReferenceCatalogs(object):
         new_one = 'New Items'
         changes = {}
         for catalog, c_path in self.community.items():
+            if catalog in merged:
+                continue
             l_path = ReferenceCatalogs.FILES.get(catalog)
             if l_path is not None:
                 Logger.stage_info_push(os.path.basename(l_path))
@@ -1894,10 +1908,12 @@ class ManifestGenerator(object):
                 Logger.log_error_or_warning(f'Error: JSON format error in:\n"{value}"\n{str(e)}')
                 return []
         else:
+            result = []
             parts = trimmed.split(RvConstants.ARRAY_LIST_SEPARATOR)
-            for i in range(len(parts)):
-                parts[i] = parts[i].strip()
-            return parts
+            for part in parts:
+                if not_empty := part.strip():
+                    result.append(not_empty)
+            return result
 
     @staticmethod
     def __create_manifest_record(entity: str, identity: str, data: dict, path: str, sha: str) -> dict:

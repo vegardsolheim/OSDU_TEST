@@ -157,6 +157,8 @@ class MigrationGuide(object):
         superseded = EntityDependencies.ENTITY_DEPENDENCIES.get(entity, {}).get(Constants.SUPERSEDED_BY)
         if not superseded and force:
             superseded = entity
+        if superseded not in EntityDependencies.ENTITY_DEPENDENCIES:  # happens for merged reference value lists
+            return
         if superseded and (superseded != entity or force):
             folder = os.path.dirname(md_path)
             ev = os.path.basename(md_path)

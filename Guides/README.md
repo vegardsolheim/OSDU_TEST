@@ -135,6 +135,7 @@
   * [9.7 SeismicTraceData Content](Chapters/09-SeismicProjectsAndRelatedData.md#97-seismictracedata-content)
     * [9.7.1 Original Content](Chapters/09-SeismicProjectsAndRelatedData.md#971-original-content)
       * [9.7.1.1 Textual Header Recommendation](Chapters/09-SeismicProjectsAndRelatedData.md#9711-textual-header-recommendation)
+      * [9.7.1.2 SEG-Y Parsing Challenges](Chapters/09-SeismicProjectsAndRelatedData.md#9712-seg-y-parsing-challenges)
     * [9.7.2 Optimized Content](Chapters/09-SeismicProjectsAndRelatedData.md#972-optimized-content)
   * [9.8 Seismic Interpretation Representations](Chapters/09-SeismicProjectsAndRelatedData.md#98-seismic-interpretation-representations)
   * [9.9 4D/Timelapse](Chapters/09-SeismicProjectsAndRelatedData.md#99-4dtimelapse)
@@ -227,6 +228,9 @@
     * [Appendix D.4.1 Schema Upgrade](Chapters/93-OSDU-Schemas.md#appendix-d41-schema-upgrade)
     * [Appendix D.4.2 Reference Value Upgrade](Chapters/93-OSDU-Schemas.md#appendix-d42-reference-value-upgrade)
   * [Appendix D.5 Schema Version Management/Configuration](Chapters/93-OSDU-Schemas.md#appendix-d5-schema-version-managementconfiguration)
+  * [Appendix D.6 Index Extensions](Chapters/93-OSDU-Schemas.md#appendix-d6-index-extensions)
+    * [Appendix D.6.1 Entity Schema versus Index Schema](Chapters/93-OSDU-Schemas.md#appendix-d61-entity-schema-versus-index-schema)
+    * [Appendix D.6.2 Index Extensibility](Chapters/93-OSDU-Schemas.md#appendix-d62-index-extensibility)
 
 # Appendix
 

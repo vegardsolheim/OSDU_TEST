@@ -15,6 +15,7 @@ Reference data for header names of standard fields used in storage file formats,
 * Link to &rarr; [Generated Schema HeaderKeyName.1.0.0.json](../../Generated/reference-data/HeaderKeyName.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource HeaderKeyName.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/HeaderKeyName.1.0.0.json)
 * Link to &rarr; [Example Record HeaderKeyName.1.0.0.json](../../Examples/reference-data/HeaderKeyName.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -162,6 +163,12 @@ Reference data for header names of standard fields used in storage file formats,
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping[].KeyName | many (as array) |  |
+| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | VectorHeaderMapping[].KeyName | many (as array) |  |
+| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | TraceHeaderOverrides[].KeyName | many (as array) |  |
+| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | TraceHeaderOverrides[].OverrideByExpressions[].Input | many (as array) |  |
+| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | TraceHeaderOverrides[].OverrideByExpressions[].Operand1Variable | many (as array) |  |
+| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | TraceHeaderOverrides[].OverrideByExpressions[].Operand2Variable | many (as array) |  |
+| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | BinaryHeaderOverrides[].KeyName | many (as array) |  |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |

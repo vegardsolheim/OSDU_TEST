@@ -33,7 +33,7 @@
                 "partition-id:reference-data--FacilityEventType:Spud:"
               ],
               "RelatedConditionProperty": "FacilityEvents[].FacilityEventTypeID",
-              "ValuePath": "FacilityEvents[].FacilityEventTypeID"
+              "ValuePath": "FacilityEvents[].EffectiveDateTime"
             }
           }
         ],
