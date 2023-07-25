@@ -262,6 +262,15 @@ SST0299-05005        1001582613.93N  15046.97E 432642.36478112.9   0.0
 ```
 </details>
 
+Now the generated Wgs84Coordinates can be placed into a GIS viewer or [geojson.io](https://geojson.io/). The resulting
+geometry is put into the context of the 3D Volve dataset as background:
+
+![Overview Map](Illustrations/MapVolveOverview.png)
+**Overview Map**
+
+![](Illustrations/MapVolveDetail.png)
+**Detailed Map**
+
 ## SeismicTraceData
 
 Next the SeismicTraceData:
