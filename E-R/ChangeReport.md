@@ -1520,3 +1520,20 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
        Data Services specific value `EDSConnectedSourceIdentifier`.
     3. ReservoirEstimatedVolumePropertyType and ReservoirEstimatedVolumeType were accidentally in DEVELOPMENT state but
        meant to be published. They are now officially PUBLISHED without a change. 
+
+# Snapshot 2023-08-18 (towards M21)
+
+This is a speculative preview of the group-type migrations:
+
+* master-data &rarr; work-product-component
+  * [master-data--FluidsReport](./master-data/FluidsReport.1.2.0.md) &rarr; [work-product-component--WellFluidsReport](./work-product-component/WellFluidsReport.1.0.0.md)
+  * [master-data--OperationsReport](./master-data/OperationsReport.1.4.0.md) &rarr; [work-product-component--WellOperationsReport](work-product-component/WellOperationsReport.1.0.0.md)
+* work-product-component &rarr; master-data
+  * [work-product-component--TubularAssembly](work-product-component/TubularAssembly.1.3.0.md) &rarr; [master-data--TubularAssembly](master-data/TubularAssembly.1.0.0.md)
+  * [work-product-component--TubularComponent](work-product-component/TubularComponent.1.3.0.md) &rarr; [master-data--TubularComponent](master-data/TubularComponent.1.0.0.md)
+  * [work-product-component--TubularExternalComponent](work-product-component/TubularExternalComponent.1.1.0.md) &rarr; [master-data--TubularExternalComponent](master-data/TubularExternalComponent.1.0.0.md)
+  * [work-product-component--TubularUmbilical](work-product-component/TubularUmbilical.1.2.0.md) &rarr; [master-data--TubularUmbilical](master-data/TubularUmbilical.1.0.0.md)
+* Reference values 
+  * Already in M19: [reference-data--ActivityType](reference-data/ActivityType.1.0.1.md) &rarr; [reference-data--TubularAssemblyActivityType](reference-data/TubularAssemblyActivityType.1.0.0.md)
+  * New [reference-data--TubularDirection](reference-data/TubularDirection.1.0.0.md)
+  
