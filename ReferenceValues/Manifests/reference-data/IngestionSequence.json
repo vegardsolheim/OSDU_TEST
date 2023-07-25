@@ -186,10 +186,22 @@
     "LastCommitDate": "2023-07-07T15:52:26+00:00"
   },
   {
+    "kind": "reference-data--CementFluidType:1.0.0",
+    "Key": "CementFluidType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CementFluidType.1.0.0.json",
+    "LastCommitDate": "2023-07-14T09:51:41+00:00"
+  },
+  {
     "kind": "reference-data--CementGasFoamType:1.0.0",
     "Key": "CementGasFoamType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CementGasFoamType.1.0.0.json",
     "LastCommitDate": "2023-07-07T15:52:54+00:00"
+  },
+  {
+    "kind": "reference-data--CementJobQuality:1.0.0",
+    "Key": "CementJobQuality.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CementJobQuality.1.0.0.json",
+    "LastCommitDate": "2023-07-14T09:51:41+00:00"
   },
   {
     "kind": "reference-data--CementJobType:1.0.0",
@@ -274,6 +286,12 @@
     "Key": "CementSqueezeMethod.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CementSqueezeMethod.1.0.0.json",
     "LastCommitDate": "2023-07-07T15:52:54+00:00"
+  },
+  {
+    "kind": "reference-data--CementSqueezeObjective:1.0.0",
+    "Key": "CementSqueezeObjective.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CementSqueezeObjective.1.0.0.json",
+    "LastCommitDate": "2023-07-14T09:51:41+00:00"
   },
   {
     "kind": "reference-data--CementSqueezeType:1.0.0",
@@ -576,6 +594,12 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
+    "kind": "reference-data--FluidAdditiveConcUnitOfMeasure:1.0.0",
+    "Key": "FluidAdditiveConcUnitOfMeasure.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FluidAdditiveConcUnitOfMeasure.1.0.0.json",
+    "LastCommitDate": "2023-07-14T09:51:41+00:00"
+  },
+  {
     "kind": "reference-data--FluidAdditiveConcentrationType:1.0.0",
     "Key": "FluidAdditiveConcentrationType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FluidAdditiveConcentrationType.1.0.0.json",
@@ -592,6 +616,12 @@
     "Key": "FluidAdditiveName.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/FluidAdditiveName.1.0.0.json",
     "LastCommitDate": "2023-07-07T15:52:54+00:00"
+  },
+  {
+    "kind": "reference-data--FluidAdditiveUnitOfMeasure:1.0.0",
+    "Key": "FluidAdditiveUnitOfMeasure.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FluidAdditiveUnitOfMeasure.1.0.0.json",
+    "LastCommitDate": "2023-07-14T09:51:41+00:00"
   },
   {
     "kind": "reference-data--FluidContactType:1.0.0",

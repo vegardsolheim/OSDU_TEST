@@ -105,7 +105,7 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.CementPlugStates[].PlugStatusTypeID" → CementPlugStatusType
 ==
-"data.CementStages[].CementingFluid[].BaseFluidType" → FluidType
+"data.CementStages[].CementingFluid[].BaseFluidTypeID" → FluidType
 ==
 "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveAmountUoM" → FluidAdditiveUnitOfMeasure
 "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveConcentrationUnitOfMeasureID" → FluidAdditiveConcUnitOfMeasure
@@ -120,7 +120,7 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.CementStages[].CementingFluid[].CementPumpSchedules[].PlacementMethod" → CementPlacementMethod
 "data.CementStages[].CementingFluid[].CementPumpSchedules[].PumpEquipmentType" → CementPumpEquipmentType
 ==
-"data.CementStages[].CementingFluid[].DensConstGasMethodID" → CementConstantGasMethod
+"data.CementStages[].CementingFluid[].DensityConstantGasMethodID" → CementConstantGasMethod
 "data.CementStages[].CementingFluid[].DensityMethodID" → FluidDensityMeasurementMethod
 "data.CementStages[].CementingFluid[].DryBlendCementSlurryClassID" → CementSlurryClass
 "data.CementStages[].CementingFluid[].DryBlendName" → CementDryBlendName
@@ -162,7 +162,7 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.PlugBaseSupportTypeID" → CementPlugBaseSupportType
 "data.PlugTypeID" → CementPlugType
 "data.PumpThroughEquipmentID" → CementPumpThroughEquipmentType
-"data.ShoeTestType" → CementShoeTestType
+"data.ShoeTestTypeID" → CementShoeTestType
 ==
 "data.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
@@ -184,7 +184,6 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.SqueezeMethodID" → CementSqueezeMethod
 "data.SqueezeTypeID" → CementSqueezeType
-"data.TOCLocateMethod" → CementTOCLocateMethod
 ==
 "data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
 "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
@@ -207,6 +206,8 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID" → WorkflowPersonaType
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID" → WorkflowUsageType
+==
+"data.TopOfCementLocateMethodID" → CementTOCLocateMethod
 ==
 "data.VerticalMeasurement.VerticalCRSID" → CoordinateReferenceSystem
 "data.VerticalMeasurement.VerticalMeasurementPathID" → VerticalMeasurementPath

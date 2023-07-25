@@ -248,10 +248,122 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Cell Shape Type**<br>
   (OSDU entity type **CellShapeType** in group-type reference-data) Description: _An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, pyramidal, prism, hexahedral, polyhedral._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--CellShapeType](../../E-R/reference-data/CellShapeType.1.0.0.md)
+<a name="Cement-Constant-Gas-Method"></a>
+* **Cement Constant Gas Method**<br>
+  (OSDU entity type **CementConstantGasMethod** in group-type reference-data) Description: _Constant gas ratio method for measuring average density._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementConstantGasMethod](../../E-R/reference-data/CementConstantGasMethod.1.0.0.md)
+<a name="Cement-Dry-Blend-Name"></a>
+* **Cement Dry Blend Name**<br>
+  (OSDU entity type **CementDryBlendName** in group-type reference-data) Description: _Vendor name for Cement dry blend used in Cement slurry._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementDryBlendName](../../E-R/reference-data/CementDryBlendName.1.0.0.md)
+<a name="Cement-Eval-Log-Type"></a>
+* **Cement Eval Log Type**<br>
+  (OSDU entity type **CementEvalLogType** in group-type reference-data) Description: _The type of Cement evaluation logging tool._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementEvalLogType](../../E-R/reference-data/CementEvalLogType.1.0.0.md)
+<a name="Cement-Excess-Vol-Calc-Method"></a>
+* **Cement Excess Vol Calc Method**<br>
+  (OSDU entity type **CementExcessVolCalcMethod** in group-type reference-data) Description: _The method used to derive the planned excess volume of Cement slurry pumped. The method is not limited to measurements or software simulations._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementExcessVolCalcMethod](../../E-R/reference-data/CementExcessVolCalcMethod.1.0.0.md)
+<a name="Cement-Fluid-Product-Name"></a>
+* **Cement Fluid Product Name**<br>
+  (OSDU entity type **CementFluidProductName** in group-type reference-data) Description: _The vendor product name of the Cementing Fluid._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementFluidProductName](../../E-R/reference-data/CementFluidProductName.1.0.0.md)
+<a name="Cement-Fluid-Type"></a>
+* **Cement Fluid Type**<br>
+  (OSDU entity type **CementFluidType** in group-type reference-data) Description: _High-level type definition of the main fluid types used during a Cement job (includes circulation pre- and post-pumping of Cement slurry)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementFluidType](../../E-R/reference-data/CementFluidType.1.0.0.md)
+<a name="Cement-Gas-Foam-Type"></a>
+* **Cement Gas Foam Type**<br>
+  (OSDU entity type **CementGasFoamType** in group-type reference-data) Description: _Type of Gas foam Cement (for foam Cementing jobs)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementGasFoamType](../../E-R/reference-data/CementGasFoamType.1.0.0.md)
+<a name="Cement-Job"></a>
+* **Cement Job**<br>
+  (OSDU entity type **CementJob** in group-type work-product-component) Description: _An actual single cement job post-job report/description/summary._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--CementJob](../../E-R/work-product-component/CementJob.1.0.0.md)
+<a name="Cement-Job-Quality"></a>
+* **Cement Job Quality**<br>
+  (OSDU entity type **CementJobQuality** in group-type reference-data) Description: _Cement Job Quality Assessment - A post-job assessment of the quality of the cement job (open assessment method)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementJobQuality](../../E-R/reference-data/CementJobQuality.1.0.0.md)
 <a name="Cement-Job-Type"></a>
 * **Cement Job Type**<br>
   (OSDU entity type **CementJobType** in group-type reference-data) Description: _A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--CementJobType](../../E-R/reference-data/CementJobType.1.0.0.md)
+<a name="Cement-Mass-Unit-Type"></a>
+* **Cement Mass Unit Type**<br>
+  (OSDU entity type **CementMassUnitType** in group-type reference-data) Description: _Cement Mass unit type to be defined to give necessary context to other volume and mass calculations._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementMassUnitType](../../E-R/reference-data/CementMassUnitType.1.0.0.md)
+<a name="Cement-Mix-Fluid-Type"></a>
+* **Cement Mix Fluid Type**<br>
+  (OSDU entity type **CementMixFluidType** in group-type reference-data) Description: _High-level definition of the Cement slurry mixing fluid type._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementMixFluidType](../../E-R/reference-data/CementMixFluidType.1.0.0.md)
+<a name="Cement-Mud-Type"></a>
+* **Cement Mud Type**<br>
+  (OSDU entity type **CementMudType** in group-type reference-data) Description: _Sub-level type definition of one (of potentially several) mud systems used during the cement job._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementMudType](../../E-R/reference-data/CementMudType.1.0.0.md)
+<a name="Cement-Placement-Method"></a>
+* **Cement Placement Method**<br>
+  (OSDU entity type **CementPlacementMethod** in group-type reference-data) Description: _Further details on the Cement plug placement methods (pump and pull, or balanced)  or chosen circulation path (reverse or forward)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementPlacementMethod](../../E-R/reference-data/CementPlacementMethod.1.0.0.md)
+<a name="Cement-Plug-Base-Support-Type"></a>
+* **Cement Plug Base Support Type**<br>
+  (OSDU entity type **CementPlugBaseSupportType** in group-type reference-data) Description: _The technology used to support the base of the Plug slurry._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementPlugBaseSupportType](../../E-R/reference-data/CementPlugBaseSupportType.1.0.0.md)
+<a name="Cement-Plug-Status-Type"></a>
+* **Cement Plug Status Type**<br>
+  (OSDU entity type **CementPlugStatusType** in group-type reference-data) Description: _A status attribute of the Cement plug (whether it is installed in place or has since changed status, including drill out, dressed, etc.)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementPlugStatusType](../../E-R/reference-data/CementPlugStatusType.1.0.0.md)
+<a name="Cement-Plug-Type"></a>
+* **Cement Plug Type**<br>
+  (OSDU entity type **CementPlugType** in group-type reference-data) Description: _The type of stage Cement if of type 'plug'. Closely tied with the Cement plug objective._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementPlugType](../../E-R/reference-data/CementPlugType.1.0.0.md)
+<a name="Cement-Pump-Equipment-Type"></a>
+* **Cement Pump Equipment Type**<br>
+  (OSDU entity type **CementPumpEquipmentType** in group-type reference-data) Description: _Equipment pumping the fluid (whether stationary or mobile)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementPumpEquipmentType](../../E-R/reference-data/CementPumpEquipmentType.1.0.0.md)
+<a name="Cement-Pump-Through-Equipment-Type"></a>
+* **Cement Pump Through Equipment Type**<br>
+  (OSDU entity type **CementPumpThroughEquipmentType** in group-type reference-data) Description: _Main surface pump-through equipment (also referred to as 'line-up')._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementPumpThroughEquipmentType](../../E-R/reference-data/CementPumpThroughEquipmentType.1.0.0.md)
+<a name="Cement-Shoe-Test-Type"></a>
+* **Cement Shoe Test Type**<br>
+  (OSDU entity type **CementShoeTestType** in group-type reference-data) Description: _Type of (pressure) test to determine the strength of the Cement surrounding the shoe (after drill-out)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementShoeTestType](../../E-R/reference-data/CementShoeTestType.1.0.0.md)
+<a name="Cement-Slurry-Class"></a>
+* **Cement Slurry Class**<br>
+  (OSDU entity type **CementSlurryClass** in group-type reference-data) Description: _Cement slurry classes from Class A-H and unique blends like Diacell, Microsphere Blend._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementSlurryClass](../../E-R/reference-data/CementSlurryClass.1.0.0.md)
+<a name="Cement-Slurry-Mix-Method"></a>
+* **Cement Slurry Mix Method**<br>
+  (OSDU entity type **CementSlurryMixMethod** in group-type reference-data) Description: _The method used to mix the Cement Slurry._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementSlurryMixMethod](../../E-R/reference-data/CementSlurryMixMethod.1.0.0.md)
+<a name="Cement-Slurry-Type"></a>
+* **Cement Slurry Type**<br>
+  (OSDU entity type **CementSlurryType** in group-type reference-data) Description: _High-level definition of the slurry type, which often relates to the objective of the Cement slurry._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementSlurryType](../../E-R/reference-data/CementSlurryType.1.0.0.md)
+<a name="Cement-Squeeze-Method"></a>
+* **Cement Squeeze Method**<br>
+  (OSDU entity type **CementSqueezeMethod** in group-type reference-data) Description: _Method used to achieve squeeze._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementSqueezeMethod](../../E-R/reference-data/CementSqueezeMethod.1.0.0.md)
+<a name="Cement-Squeeze-Objective"></a>
+* **Cement Squeeze Objective**<br>
+  (OSDU entity type **CementSqueezeObjective** in group-type reference-data) Description: _Cement Squeeze Objective - Defines the objective of the Cement Squeeze job._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementSqueezeObjective](../../E-R/reference-data/CementSqueezeObjective.1.0.0.md)
+<a name="Cement-Squeeze-Type"></a>
+* **Cement Squeeze Type**<br>
+  (OSDU entity type **CementSqueezeType** in group-type reference-data) Description: _The method used to perform the Cement squeeze._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementSqueezeType](../../E-R/reference-data/CementSqueezeType.1.0.0.md)
+<a name="Cement-Stage-Type"></a>
+* **Cement Stage Type**<br>
+  (OSDU entity type **CementStageType** in group-type reference-data) Description: _Defines the Cement job stage(s). Allows combination of several stages for one Cement Job. Most conventional jobs constitute one stage._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementStageType](../../E-R/reference-data/CementStageType.1.0.0.md)
+<a name="Cement-TOC-Locate-Method"></a>
+* **Cement TOC Locate Method**<br>
+  (OSDU entity type **CementTOCLocateMethod** in group-type reference-data) Description: _Method of determining/measuring or estimating/calculating the Top Of Cement (TOC). TOC is the top of the Cement column._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementTOCLocateMethod](../../E-R/reference-data/CementTOCLocateMethod.1.0.0.md)
+<a name="Cement-Tool-Type"></a>
+* **Cement Tool Type**<br>
+  (OSDU entity type **CementToolType** in group-type reference-data) Description: _Tool type used during Cementing._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementToolType](../../E-R/reference-data/CementToolType.1.0.0.md)
 <a name="Channel"></a>
 * **Channel**<br>
   (ProspectType) Reservoir is sand fill in a river channel. Channel is represented as ProspectType in OSDU.<br>
@@ -370,10 +482,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Coordinate-Reference-System-CRS"></a>
 * **Coordinate Reference System (CRS)**
   * **Coordinate Reference System (CRS)**<br>
-    (IOGP/EPSG) Coordinate system that is related to an object by a datum.
-      1. Note: for 'geodetic datum' and 'vertical datum', the object will be the Earth.
-      2. Note: 'coordinate reference system' is normally abbreviated to CRS.
-      3. Note: types of CRS distinguished in ISO 19111 are: 'geodetic CRS', 'projected CRS', 'vertical CRS', and 'engineering CRS'. In the EPSG Dataset 'geodetic CRS' is sub-divided into 'geocentric CRS', 'geographic 3D CRS', and 'geographic 2D CRS'.
+    (IOGP/EPSG) Coordinate system that is related to an object by a datum.      1. Note: for 'geodetic datum' and 'vertical datum', the object will be the Earth.      2. Note: 'coordinate reference system' is normally abbreviated to CRS.      3. Note: types of CRS distinguished in ISO 19111 are: 'geodetic CRS', 'projected CRS', 'vertical CRS', and 'engineering CRS'. In the EPSG Dataset 'geodetic CRS' is sub-divided into 'geocentric CRS', 'geographic 3D CRS', and 'geographic 2D CRS'.
   * **Coordinate Reference System (CRS)**<br>
     (OSDU) Along the IOGP/EPSG definition of Coordinate Reference System, in OSDU represented as a reference-data schema and their values or records.<br>
       &rarr; _Schema Usage Guide:_ [4.3.3 Conventions for CoordinateReferenceSystem and CoordinateTransformation](04-FrameOfReference.md#433-conventions-for-coordinatereferencesystem-and-coordinatetransformation)   <br>&rarr; _OSDU types/schemas:_ [reference-data--CoordinateReferenceSystem](../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md)
@@ -788,6 +897,26 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **FIXED**<br>
   (OSDU Reference Value Governance) A reference value governance mode for enumeration-like reference value lists, which are not intended to be extended.<br>
     &rarr; _Schema Usage Guide:_ [2.2 Reference Data](02-GroupType.md#22-reference-data), [Appendix D.3.6 Reference Value Governance Definition](93-OSDU-Schemas.md#appendix-d36-reference-value-governance-definition)
+<a name="Fluid-Additive-Conc-Unit-Of-Measure"></a>
+* **Fluid Additive Conc Unit Of Measure**<br>
+  (OSDU entity type **FluidAdditiveConcUnitOfMeasure** in group-type reference-data) Description: _Fluid Additive Concentration Unit of Measure - Unit of measurement for the selected Additive concentration._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidAdditiveConcUnitOfMeasure](../../E-R/reference-data/FluidAdditiveConcUnitOfMeasure.1.0.0.md)
+<a name="Fluid-Additive-Concentration-Type"></a>
+* **Fluid Additive Concentration Type**<br>
+  (OSDU entity type **FluidAdditiveConcentrationType** in group-type reference-data) Description: _Fluid Additive Concentration Type - Percentage concentration of additive in fluid and basis for that percentage representation._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidAdditiveConcentrationType](../../E-R/reference-data/FluidAdditiveConcentrationType.1.0.0.md)
+<a name="Fluid-Additive-Formulation-Type"></a>
+* **Fluid Additive Formulation Type**<br>
+  (OSDU entity type **FluidAdditiveFormulationType** in group-type reference-data) Description: _Fluid Additive Formulation Type - Whether wet or dry._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidAdditiveFormulationType](../../E-R/reference-data/FluidAdditiveFormulationType.1.0.0.md)
+<a name="Fluid-Additive-Name"></a>
+* **Fluid Additive Name**<br>
+  (OSDU entity type **FluidAdditiveName** in group-type reference-data) Description: _Any additive added to any fluid defined as part of the cement job._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidAdditiveName](../../E-R/reference-data/FluidAdditiveName.1.0.0.md)
+<a name="Fluid-Additive-Unit-Of-Measure"></a>
+* **Fluid Additive Unit Of Measure**<br>
+  (OSDU entity type **FluidAdditiveUnitOfMeasure** in group-type reference-data) Description: _Fluid Additive Unit Of Measure - Definition of the additive unit of measure._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidAdditiveUnitOfMeasure](../../E-R/reference-data/FluidAdditiveUnitOfMeasure.1.0.0.md)
 <a name="Fluid-Boundary-Interpretation"></a>
 * **Fluid Boundary Interpretation**<br>
   (OSDU entity type **FluidBoundaryInterpretation** in group-type work-product-component) Description: _FluidBoundary information  associated to Fluid boundary-related objects  (planes, triangulated surfaces)_<br>
@@ -796,6 +925,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Fluid Contact Type**<br>
   (OSDU entity type **FluidContactType** in group-type reference-data) Description: _Describes the kind of contact of this boundary._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--FluidContactType](../../E-R/reference-data/FluidContactType.1.0.0.md)
+<a name="Fluid-Density-Measurement-Method"></a>
+* **Fluid Density Measurement Method**<br>
+  (OSDU entity type **FluidDensityMeasurementMethod** in group-type reference-data) Description: _Fluid density measurement methods whether downhole or surface, automatic or manual._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidDensityMeasurementMethod](../../E-R/reference-data/FluidDensityMeasurementMethod.1.0.0.md)
 <a name="Fluid-Phase-Type"></a>
 * **Fluid Phase Type**<br>
   (OSDU entity type **FluidPhaseType** in group-type reference-data) Description: _The fluid phase present in a geological unit's pore space. Examples: aquifer, gas cap, oil column, etc._<br>
@@ -812,6 +945,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Fluid Rheological Model Type**<br>
   (OSDU entity type **FluidRheologicalModelType** in group-type reference-data) Description: _Mathematical model used in cement calculations_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--FluidRheologicalModelType](../../E-R/reference-data/FluidRheologicalModelType.1.0.1.md)
+<a name="Fluid-Rheometer-Temp-Direction"></a>
+* **Fluid Rheometer Temp Direction**<br>
+  (OSDU entity type **FluidRheometerTempDirection** in group-type reference-data) Description: _The temperature trend when rheometer readings are taken._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidRheometerTempDirection](../../E-R/reference-data/FluidRheometerTempDirection.1.0.0.md)
 <a name="Fluid-Role"></a>
 * **Fluid Role**<br>
   (OSDU entity type **FluidRole** in group-type reference-data) Description: _Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid_<br>

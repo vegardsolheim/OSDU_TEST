@@ -42,7 +42,7 @@ TestSteps[].TestFluids[].TestFluidTypeID
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "CementJob" <<work-product-component>> {
-CementStages[].CementingFluid[].BaseFluidType
+CementStages[].CementingFluid[].BaseFluidTypeID
 }
 }
 "MasterData" -->  "FluidType"
