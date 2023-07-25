@@ -108,7 +108,7 @@
           "title": "Job Start Date/time",
           "description": "Job Start Date/time",
           "format": "date-time",
-          "example": "\"2020-04-20T08:00:00+0000\"",
+          "example": "2020-04-20T08:00:00+0000",
           "x-osdu-existing-standard": "N"
         },
         "JobEndDatetime": {
@@ -116,7 +116,7 @@
           "title": "Job End Date/time",
           "description": "Job End Date/time",
           "format": "date-time",
-          "example": "\"2020-04-20T12:30:00+0000\"",
+          "example": "2020-04-20T12:30:00+0000",
           "x-osdu-existing-standard": "N"
         },
         "JobConfiguration": {
@@ -179,10 +179,10 @@
           "example": "Performed 9 5/8\u201d cement job as per Halliburton Procedure: Total Spacer: 60 bbls of 9.2 ppg tuned spacer lll. Cement recipe as follows; 177 sks at 1.59 cuft/sk for 281 cu/ft (50 bbls) of 15.6 ppg Class A cement. 0.07% EZ-FLO II, 2.3 lb/sk KCl, 0.12 gps Halad 344, 0.01 gps SA-640L, 0.14 gps HR-6L, 35% SS-200. Water requirement-6.42 gps, total mix fluid-6.69 gps. Total cement volume-50 bbls, 281 cu/ft. Shoe depth: 11,141\u2019 MD, 10,219\u2019 TVD. CML maintaining 9.2 ppg DHMW throughout cement job.",
           "x-osdu-existing-standard": "N"
         },
-        "IsReturningToSeabed": {
+        "IsReturnsToSeabed": {
           "type": "boolean",
-          "title": "Is Returning To Seabed",
-          "description": "Returns to seabed. Values are \"true\" (or \"1\") and \"false\" (or \"0\").",
+          "title": "Is Returns To Seabed",
+          "description": "Were fluid circulated/returned to seabed. Values are \"true\" (or \"1\") and \"false\" (or \"0\").",
           "example": false,
           "x-osdu-attribution-authority": "Energistics",
           "x-osdu-attribution-publication": "WITSML CementJob.ReturnsToSeabed",
@@ -478,7 +478,7 @@
         "IsCoilTubing": {
           "type": "boolean",
           "title": "Is Coil Tubing",
-          "description": "Coiled Tubing Used (true=CTU used). Values are \"true\" (or \"1\") and \"false\" (or \"0\").",
+          "description": "Coiled Tubing Used in the job (true=CTU used). Values are \"true\" (or \"1\") and \"false\" (or \"0\").",
           "example": false,
           "x-osdu-attribution-authority": "Energistics",
           "x-osdu-attribution-publication": "WITSML CementJob.CoilTubing",
@@ -503,7 +503,7 @@
         "IsPipePulledWet": {
           "type": "boolean",
           "title": "Pipe Pulled Wet",
-          "description": "Pipe Pulled Wet for Plugs",
+          "description": "Is Pipe Pulled Wet for Plugs",
           "example": false,
           "x-osdu-existing-standard": "N"
         },
@@ -517,7 +517,7 @@
         "IsViscousPillUsed": {
           "type": "boolean",
           "title": "Viscous Pilled Used",
-          "description": "Viscous Pilled Used",
+          "description": "Is Viscous Pilled Used",
           "example": false,
           "x-osdu-existing-standard": "N"
         },
@@ -706,7 +706,7 @@
               "DisplacementFlowrateMax": {
                 "type": "number",
                 "title": "Displacement Flowrate Maximum",
-                "description": "Maximum displacement rate.",
+                "description": "Maximum displacement rate",
                 "example": "2 bbl/min",
                 "x-osdu-frame-of-reference": "UOM:volume per time",
                 "x-osdu-attribution-authority": "Energistics",
@@ -714,10 +714,10 @@
                 "x-osdu-attribution-revision": "v2.0",
                 "x-osdu-existing-standard": "N"
               },
-              "FinalDisplacementFlowrate": {
+              "DisplacementFlowrateFinal": {
                 "type": "number",
                 "title": "Final Displacement Flowrate",
-                "description": "Final displacement rate.",
+                "description": "Final displacement rate",
                 "example": "2 bbl/min",
                 "x-osdu-frame-of-reference": "UOM:volume per time",
                 "x-osdu-attribution-authority": "Energistics",
@@ -725,10 +725,10 @@
                 "x-osdu-attribution-revision": "v2.0",
                 "x-osdu-existing-standard": "N"
               },
-              "FinalDisplacementPressure": {
+              "DisplacementPressureFinal": {
                 "type": "number",
                 "title": "Final Displacement Pressure",
-                "description": "Final displacement pressure.",
+                "description": "Final displacement pressure",
                 "example": "230 psi",
                 "x-osdu-frame-of-reference": "UOM:pressure",
                 "x-osdu-attribution-authority": "Energistics",
@@ -747,7 +747,7 @@
               "MudCirculationPressure": {
                 "type": "number",
                 "title": "Mud Circulation Pressure",
-                "description": "Mud circulation pressure.",
+                "description": "Mud circulation pressure",
                 "example": "300 psi",
                 "x-osdu-frame-of-reference": "UOM:pressure",
                 "x-osdu-attribution-authority": "Energistics",
@@ -1274,9 +1274,9 @@
                       "x-osdu-frame-of-reference": "UOM:pressure",
                       "x-osdu-existing-standard": "N"
                     },
-                    "BaseFluidType": {
+                    "BaseFluidTypeID": {
                       "type": "string",
-                      "title": "Base Fluid Type",
+                      "title": "Base Fluid Type ID",
                       "description": "Drilling fluid base type",
                       "example": "namespace:reference-data--FluidType:WBM-Synthetic:",
                       "x-osdu-attribution-authority": "Energistics",
@@ -1390,7 +1390,7 @@
                     },
                     "CementYield": {
                       "type": "number",
-                      "title": "Cement Yield",
+                      "title": "Cement Slurry Yield",
                       "description": "Cement Yield per Unit",
                       "example": "1.59 ft3/sk",
                       "x-osdu-frame-of-reference": "UOM:volume",
@@ -1398,7 +1398,7 @@
                     },
                     "YieldVolume": {
                       "type": "number",
-                      "title": "Yield Volume",
+                      "title": "Slurry Yield Volume",
                       "description": "Slurry Yield Volume. Calculated - Sacks Used * CementYield",
                       "example": "50 bbl",
                       "x-osdu-frame-of-reference": "UOM:volume",
@@ -1454,9 +1454,9 @@
                       "x-osdu-attribution-revision": "v2.0",
                       "x-osdu-existing-standard": "N"
                     },
-                    "DensConstGasMethodID": {
+                    "DensityConstantGasMethodID": {
                       "type": "string",
-                      "title": "Constant Gas Ratio Method",
+                      "title": "Density Constant Gas Ratio Method",
                       "description": "Constant gas ratio method for measuring average density.",
                       "x-osdu-attribution-authority": "Energistics",
                       "x-osdu-attribution-publication": "WITSML CementingFluid.DensConstGasMethod",
@@ -1618,7 +1618,7 @@
                             "x-osdu-attribution-revision": "v2.0",
                             "x-osdu-existing-standard": "N"
                           },
-                          "TestThickeningElapsedTime": {
+                          "ThickeningTestElapsedTime": {
                             "type": "number",
                             "title": "Thickening Test Elapsed Time",
                             "description": "Thickening Test Elapsed Time",
@@ -1937,7 +1937,7 @@
                           "AdditiveMSDSID": {
                             "type": "string",
                             "title": "Additive MSDS ID",
-                            "description": "URL to Material Safety Data Sheet",
+                            "description": "ID of or URL to Material Safety Data Sheet",
                             "x-osdu-existing-standard": "N"
                           },
                           "AdditiveRemark": {
@@ -2184,14 +2184,14 @@
               "CoilTubingMeasuredDepth": {
                 "type": "number",
                 "title": "Coil Tubing Measured Depth",
-                "description": "Measured depth of CoilTubing (multi-stage cement job.",
+                "description": "Measured depth of Coiled Tubing (multi-stage cement job)",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-existing-standard": "N"
               },
               "InsideCasingVolume": {
                 "type": "number",
                 "title": "Inside Casing Volume",
-                "description": "Estimated volume inside casing.",
+                "description": "Estimated volume inside casing",
                 "example": "218 bbl",
                 "x-osdu-frame-of-reference": "UOM:volume",
                 "x-osdu-attribution-authority": "Energistics",
@@ -2202,7 +2202,7 @@
               "OutsideCasingVolume": {
                 "type": "number",
                 "title": "Outside Casing Volume",
-                "description": "Estimated volume outside casing for this stage placement.",
+                "description": "Estimated volume outside casing for this stage placement",
                 "example": "112 bbl",
                 "x-osdu-frame-of-reference": "UOM:volume",
                 "x-osdu-attribution-authority": "Energistics",
@@ -2213,7 +2213,7 @@
               "OriginalMudTypeID": {
                 "type": "string",
                 "title": "Type Original Mud",
-                "description": "Type of mud in hole.",
+                "description": "Type of mud in hole",
                 "example": "namespace:reference-data--MudBaseType:Synthetic:",
                 "x-osdu-attribution-authority": "Energistics",
                 "x-osdu-attribution-publication": "WITSML AbstractCementStage.TypeOriginalMud",
@@ -2984,7 +2984,118 @@
           "type": "object",
           "title": "Casing Pressure Test",
           "description": "Casing Pressure Test",
-          "x-osdu-existing-standard": "N"
+          "x-osdu-existing-standard": "N",
+          "properties": {
+            "CasingTestDate": {
+              "type": "string",
+              "title": "Test Date",
+              "description": "Test Date/time",
+              "format": "date-time",
+              "example": "2020-04-21T17:30:00+0000",
+              "x-osdu-existing-standard": "N"
+            },
+            "CasingTestElapsedTime": {
+              "type": "number",
+              "title": "Casing Test Elapsed Time",
+              "description": "Casing Test Elapsed Time following end of cement job",
+              "example": "12 hours",
+              "x-osdu-frame-of-reference": "UOM:time",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "WITSML CementEvaluation.ETimPitStart",
+              "x-osdu-attribution-revision": "v2.0",
+              "x-osdu-existing-standard": "N"
+            },
+            "CasingTestPressure": {
+              "type": "number",
+              "title": "Test Pressure",
+              "description": "Test Pressure",
+              "example": "9000 psi",
+              "x-osdu-frame-of-reference": "UOM:pressure",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "WITSML CementEvaluation.PresTest",
+              "x-osdu-attribution-revision": "v2.0",
+              "x-osdu-existing-standard": "N"
+            },
+            "CasingTestStableRate": {
+              "type": "number",
+              "title": "Casing Test Stable Rate",
+              "description": "Casing Test Stable Flow Rate",
+              "x-osdu-frame-of-reference": "UOM:volume per time",
+              "x-osdu-existing-standard": "N"
+            },
+            "CasingTestDuration": {
+              "type": "number",
+              "title": "Test Duration",
+              "description": "Test Duration",
+              "example": "5 min",
+              "x-osdu-frame-of-reference": "UOM:time",
+              "x-osdu-existing-standard": "N"
+            },
+            "MaintainPressurePercent": {
+              "type": "number",
+              "title": "Maintained Pressure Percent",
+              "description": "Maintained Pressure % of Initial Test Pressure",
+              "example": 0.9,
+              "x-osdu-frame-of-reference": "UOM:dimensionless",
+              "x-osdu-existing-standard": "N"
+            },
+            "PressureChangePerTime": {
+              "type": "number",
+              "title": "Pressure Change/Time",
+              "description": "Incremental Pressure Over Defined Time Interval",
+              "x-osdu-frame-of-reference": "UOM:pressure per time",
+              "x-osdu-existing-standard": "N"
+            },
+            "PackerMeasuredDepth": {
+              "type": "number",
+              "title": "Packer Measured Depth",
+              "description": "Packer Depth",
+              "x-osdu-frame-of-reference": "UOM:length",
+              "x-osdu-existing-standard": "N"
+            },
+            "FluidDensity": {
+              "type": "number",
+              "title": "Fluid Density",
+              "description": "Fluid Density",
+              "example": "9.2 lbm/gal[US]",
+              "x-osdu-frame-of-reference": "UOM:mass per volume",
+              "x-osdu-existing-standard": "N"
+            },
+            "FloatMeasuredDepth": {
+              "type": "number",
+              "title": "Float Measured Depth",
+              "description": "Float Depth",
+              "x-osdu-frame-of-reference": "UOM:length",
+              "x-osdu-existing-standard": "N"
+            },
+            "PumpedVolume": {
+              "type": "number",
+              "title": "Pumped Volume",
+              "description": "Pumped Volume",
+              "x-osdu-frame-of-reference": "UOM:volume",
+              "x-osdu-existing-standard": "N"
+            },
+            "BledBackVolume": {
+              "type": "number",
+              "title": "BledBackVolume",
+              "description": "Bled Back Volume",
+              "x-osdu-frame-of-reference": "UOM:volume",
+              "x-osdu-existing-standard": "N"
+            },
+            "TestCriteria": {
+              "type": "string",
+              "title": "Test Criteria",
+              "description": "Test Criteria",
+              "x-osdu-existing-standard": "N"
+            },
+            "Remarks": {
+              "type": "string",
+              "title": "Remarks",
+              "description": "Comments or Remarks",
+              "example": "Set the seal assembly as per FMC direction. Closed the MPR and apply 9,000 psi to set seal assembly. Held for 5 minutes to verify the seal integrity. Bled pressure off and open the MPR. tank.",
+              "x-osdu-existing-standard": "N"
+            }
+          }
         },
         "LogEvaluation": {
           "type": "array",
@@ -3000,6 +3111,7 @@
                 "type": "string",
                 "title": "Evaluation Date",
                 "description": "Evaluation Date/time",
+                "format": "date-time",
                 "x-osdu-existing-standard": "N"
               },
               "LogType": {
@@ -3055,9 +3167,9 @@
                 "x-osdu-attribution-revision": "v2.0",
                 "x-osdu-existing-standard": "N"
               },
-              "ElapsedTimeBeforeLog": {
+              "BeforeLogElapsedTime": {
                 "type": "number",
-                "title": "BeforeLogElapsedTime",
+                "title": "Elapsed Time Before Log",
                 "description": "Elapsed Time Before Log from end of Cement Job",
                 "x-osdu-frame-of-reference": "UOM:time",
                 "x-osdu-attribution-authority": "Energistics",
@@ -3082,15 +3194,15 @@
                   "title": "Log Evaluation Depth",
                   "description": "Log Evaluation Depth",
                   "properties": {
-                    "EvalIntervalMdTop": {
+                    "EvaluatedIntervalMeasuredDepthTop": {
                       "type": "number",
-                      "title": "Evaluated Interval Top MD",
+                      "title": "Evaluated Interval Top Measured Depth",
                       "description": "Evaluated Interval Top Measured Depth",
                       "x-osdu-frame-of-reference": "UOM:length"
                     },
-                    "EvalIntervalMdBase": {
+                    "EvaluatedIntervalMeasuredDepthBase": {
                       "type": "number",
-                      "title": "Evaluated Interval  Base MD",
+                      "title": "Evaluated Interval  Base Measured Depth",
                       "description": "Evaluated Interval Base Measured Depth",
                       "x-osdu-frame-of-reference": "UOM:length"
                     },
@@ -3119,7 +3231,7 @@
               "IsCementFoundBetweenShoeCollar": {
                 "type": "boolean",
                 "title": "Cement Found Between Shoe Collar",
-                "description": "Cement Found Between Shoe Collar?",
+                "description": "Cement Found Between Shoe Collar",
                 "x-osdu-attribution-authority": "Energistics",
                 "x-osdu-attribution-publication": "WITSML CementEvaluation.CementShoeCollar",
                 "x-osdu-attribution-revision": "v2.0",
@@ -3140,11 +3252,12 @@
           "description": "Shoe Test",
           "x-osdu-existing-standard": "N",
           "properties": {
-            "ShoeTestEMW": {
-              "type": "boolean",
+            "ShoeTestEquivalentMudWeight": {
+              "type": "number",
               "title": "Shoe Test Equivalent Mud Weight",
               "description": "Shoe Test Equivalent Mud Weight",
               "example": "9.39 lbm/gal[US]",
+              "x-osdu-frame-of-reference": "UOM:mass per volume",
               "x-osdu-attribution-authority": "Energistics",
               "x-osdu-attribution-publication": "WITSML 2.0 CementEvaluation.FormPit",
               "x-osdu-attribution-revision": "v2.0",
@@ -3165,10 +3278,10 @@
               "example": true,
               "x-osdu-existing-standard": "N"
             },
-            "ElapsedTimeBeforeShoeTest": {
+            "ShoeTestElapsedTime": {
               "type": "number",
-              "title": "Time Before Shoe Test",
-              "description": "Time Before Shoe Test following end of cement job",
+              "title": "Elapsed Time Before Shoe Test",
+              "description": "Elapsed Time Before Shoe Test following end of cement job",
               "example": "72 h",
               "x-osdu-frame-of-reference": "UOM:time",
               "x-osdu-attribution-authority": "Energistics",
@@ -3176,12 +3289,12 @@
               "x-osdu-attribution-revision": "v2.0",
               "x-osdu-existing-standard": "N"
             },
-            "ShoeTestType": {
+            "ShoeTestTypeID": {
               "type": "string",
               "title": "Shoe Test Type",
               "description": "Shoe Test Type",
               "example": "namespace:reference-data--CementShoeTestType:FIT:",
-              "x-osdu-existing-standard": "Y",
+              "x-osdu-existing-standard": "N",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CementShoeTestType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
             },
             "ShoeTestComments": {
@@ -3199,33 +3312,33 @@
           "description": "TOC Interpretation",
           "x-osdu-existing-standard": "N",
           "properties": {
-            "TOCMD": {
+            "TopOfCementMeasuredDepth": {
               "type": "number",
-              "title": "TOC MD",
-              "description": "Top of Cement Measured Depth",
+              "title": "Top of Cement Measured Depth",
+              "description": "Top of Cement (TOC) Measured Depth",
               "x-osdu-frame-of-reference": "UOM:length",
               "x-osdu-attribution-authority": "Energistics",
               "x-osdu-attribution-publication": "WITSML CementEvaluation.MdCementTop",
               "x-osdu-attribution-revision": "v2.0",
               "x-osdu-existing-standard": "N"
             },
-            "PlannedTopMD": {
+            "PlannedTopMeasuredDepth": {
               "type": "number",
-              "title": "Planned TOC MD",
-              "description": "Planned Top of Cement MD",
+              "title": "Planned Top of Cement Measured Depth",
+              "description": "Planned Top of Cement (TOC) Measured Depth",
               "x-osdu-frame-of-reference": "UOM:length",
               "x-osdu-existing-standard": "N"
             },
-            "TOCTVD": {
+            "TopOfCementTrueVerticalDepth": {
               "type": "number",
-              "title": "TOC TVD",
-              "description": "Top of Cement True Vertical Depth",
+              "title": "Top of Cement True Vertical Depth",
+              "description": "Top of Cement (TOC) True Vertical Depth",
               "x-osdu-frame-of-reference": "UOM:length",
               "x-osdu-existing-standard": "N"
             },
-            "IsTOCSufficient": {
+            "IsTopOfCementSufficient": {
               "type": "boolean",
-              "title": "TOC Sufficient",
+              "title": "Top of Cement Sufficient",
               "description": "TOC Sufficient?",
               "x-osdu-attribution-authority": "Energistics",
               "x-osdu-attribution-publication": "WITSML CementEvaluation.TocOK",
@@ -3256,9 +3369,9 @@
               "description": "Remedial Type",
               "x-osdu-existing-standard": "N"
             },
-            "TOCLocateMethod": {
+            "TopOfCementLocateMethodID": {
               "type": "string",
-              "title": "TOC Locate Method",
+              "title": "Top of Cement Locate Method",
               "description": "Top of Cement Locate Method",
               "x-osdu-attribution-authority": "Energistics",
               "x-osdu-attribution-publication": "WITSML CementEvaluation.TopCementMethod",
@@ -3290,13 +3403,178 @@
           "type": "object",
           "title": "Liner Top Test",
           "description": "Liner Top Test",
-          "x-osdu-existing-standard": "N"
+          "x-osdu-existing-standard": "N",
+          "properties": {
+            "TestTopMeasuredDepth": {
+              "type": "number",
+              "title": "Test Top Measured Depth",
+              "description": "Test Top Measured Depth",
+              "x-osdu-frame-of-reference": "UOM:length",
+              "x-osdu-existing-standard": "N"
+            },
+            "TestTopTrueVerticalDepth": {
+              "type": "number",
+              "title": "Test Top True Vertical Depth",
+              "description": "Test Top True Vertical Depth",
+              "x-osdu-frame-of-reference": "UOM:length",
+              "x-osdu-existing-standard": "N"
+            },
+            "TestBaseMeasuredDepth": {
+              "type": "number",
+              "title": "Test Base Measured Depth",
+              "description": "Test Base Measured Depth",
+              "x-osdu-frame-of-reference": "UOM:length",
+              "x-osdu-existing-standard": "N"
+            },
+            "TestBaseTrueVerticalDepth": {
+              "type": "number",
+              "title": "Test Base True Vertical Depth",
+              "description": "Test Base True Vertical Depth",
+              "x-osdu-frame-of-reference": "UOM:length",
+              "x-osdu-existing-standard": "N"
+            },
+            "LinerOverlap": {
+              "type": "number",
+              "title": "Liner Overlap",
+              "description": "Liner Overlap",
+              "x-osdu-frame-of-reference": "UOM:length",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "WITSML 2.0 CementEvaluation.LinerLap",
+              "x-osdu-attribution-revision": "v2.0",
+              "x-osdu-existing-standard": "N"
+            },
+            "LinerTopTestElapsedTime": {
+              "type": "number",
+              "title": "Elapsed Time Before Test",
+              "description": "Elapsed Time Before Test following end of cement job",
+              "x-osdu-frame-of-reference": "UOM:time",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "WITSML 2.0 CementEvaluation.ETimBeforeTest",
+              "x-osdu-attribution-revision": "v2.0",
+              "x-osdu-existing-standard": "N"
+            },
+            "LinerNegativeTestTool": {
+              "type": "string",
+              "title": "Liner Negative Test Tool",
+              "description": "Liner Negative Test Tool",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "WITSML 2.0 CementEvaluation.TestNegativeTool",
+              "x-osdu-attribution-revision": "v2.0",
+              "x-osdu-existing-standard": "N"
+            },
+            "NegativeTestEquivalentMudWeight": {
+              "type": "number",
+              "title": "Liner Negative Test Equivalent Mud Weight",
+              "description": "Liner Negative Test Equivalent Mud Weight",
+              "x-osdu-frame-of-reference": "UOM:mass per volume",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "WITSML 2.0 CementEvaluation.TestNegativeEmw",
+              "x-osdu-attribution-revision": "v2.0",
+              "x-osdu-existing-standard": "N"
+            },
+            "LinerPositiveTestTool": {
+              "type": "string",
+              "title": "Liner Positive Test Tool",
+              "description": "Liner Positive Test Tool",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "WITSML 2.0 CementEvaluation.TestPositiveTool",
+              "x-osdu-attribution-revision": "v2.0",
+              "x-osdu-existing-standard": "N"
+            },
+            "PositiveTestEquivalentMudWeight": {
+              "type": "number",
+              "title": "Liner Positive Test Equivalent Mud Weight",
+              "description": "Liner Positive Test Equivalent Mud Weight",
+              "x-osdu-frame-of-reference": "UOM:mass per volume",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "WITSML 2.0 CementEvaluation.TestPositiveEmw",
+              "x-osdu-attribution-revision": "v2.0",
+              "x-osdu-existing-standard": "N"
+            },
+            "IsCementFoundOnTool": {
+              "type": "boolean",
+              "title": "Cement Found On Tool",
+              "description": "Cement Found On Tool?",
+              "x-osdu-attribution-authority": "Energistics",
+              "x-osdu-attribution-publication": "WITSML 2.0 CementEvaluation.CblBondQual",
+              "x-osdu-attribution-revision": "v2.0",
+              "x-osdu-existing-standard": "N"
+            },
+            "LinerTopTestRemarks": {
+              "type": "string",
+              "title": "Remarks",
+              "description": "Comments or Remarks",
+              "x-osdu-existing-standard": "N"
+            }
+          }
         },
         "ShoetrackCement": {
           "type": "object",
           "title": "Shoetrack Cement",
           "description": "Shoetrack Cement",
-          "x-osdu-existing-standard": "N"
+          "x-osdu-existing-standard": "N",
+          "properties": {
+            "ShoetrackMeasuredDepth": {
+              "type": "number",
+              "title": "Shoetrack Measured Depth",
+              "description": "Shoetrack Measured Depth",
+              "example": "11121 ft",
+              "x-osdu-frame-of-reference": "UOM:length",
+              "x-osdu-existing-standard": "N"
+            },
+            "ShoetrackTrueVerticalDepth": {
+              "type": "number",
+              "title": "Shoetrack True Vertical Depth",
+              "description": "Shoetrack True Vertical Depth",
+              "x-osdu-frame-of-reference": "UOM:length",
+              "x-osdu-existing-standard": "N"
+            },
+            "ShoetrackLength": {
+              "type": "number",
+              "title": "Shoetrack Length",
+              "description": "Shoetrack Length",
+              "example": "20 ft",
+              "x-osdu-frame-of-reference": "UOM:length",
+              "x-osdu-existing-standard": "N"
+            },
+            "IsHardCement": {
+              "type": "boolean",
+              "title": "Is Hard Cement",
+              "description": "Is Hard Cement?",
+              "example": true,
+              "x-osdu-existing-standard": "N"
+            },
+            "ShoetrackDrillDate": {
+              "type": "string",
+              "title": "Shoetrack Drill Date",
+              "description": "Shoetrack Drill Date",
+              "format": "date-time",
+              "example": "2020-04-26T21:30:00+0000",
+              "x-osdu-existing-standard": "N"
+            },
+            "ShoetrackDrillMeasuredDepth": {
+              "type": "number",
+              "title": "Shoetrack Drill Measured Depth",
+              "description": "Shoetrack Drill Measured Depth",
+              "example": "11121 ft",
+              "x-osdu-frame-of-reference": "UOM:length",
+              "x-osdu-existing-standard": "N"
+            },
+            "ShoetrackDrillTrueVerticalDepth": {
+              "type": "number",
+              "title": "Shoetrack Drill True Vertical Depth",
+              "description": "Shoetrack Drill True Vertical Depth",
+              "x-osdu-frame-of-reference": "UOM:length",
+              "x-osdu-existing-standard": "N"
+            },
+            "ShoetrackCementTestRemarks": {
+              "type": "string",
+              "title": "Shoetrack Cement Test Remarks",
+              "description": "Comments or Remarks",
+              "example": "Drill cement and shoe track F/ 11,121\u2019 T/ 11,141\u2019. Circulated 9.2ppg SMW DIF at 500gpm, 1,200psi. Rotated 50rpm, 9-11k torque. 15-20k WOB. P/U-515k S/O-470k. Boosted riser with 400gpm, 250psi. Top Fill pump at 160gpm.",
+              "x-osdu-existing-standard": "N"
+            }
+          }
         },
         "CementJobRating": {
           "type": "string",

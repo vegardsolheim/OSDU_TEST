@@ -38,11 +38,12 @@
       "propertyNames": [
         "WaitOnCementDuration",
         "CementStages[].MudCirculationElapsedTime",
-        "CementStages[].CementingFluid[].ThickeningTimeTest[].TestThickeningElapsedTime",
+        "CementStages[].CementingFluid[].ThickeningTimeTest[].ThickeningTestElapsedTime",
         "CementStages[].CementingFluid[].FluidLossElapsedTime",
         "CementStages[].CementingFluid[].CementPumpSchedules[].ElapsedTime",
         "CementStages[].PressureHeldTime",
-        "CementStages[].TotalPumpingTime"
+        "CementStages[].TotalPumpingTime",
+        "CasingPressureTest.CasingTestDuration"
       ]
     },
     {
@@ -64,7 +65,10 @@
         "CementStages[].CementingFluid[].BaseMeasuredDepth",
         "CementStages[].CementingFluid[].SlurryPlacementInterval",
         "CementStages[].ShoeTrackLength",
-        "ShoeTest.OpenHoleLength"
+        "ShoeTest.OpenHoleLength",
+        "ShoetrackCement.ShoetrackMeasuredDepth",
+        "ShoetrackCement.ShoetrackLength",
+        "ShoetrackCement.ShoetrackDrillMeasuredDepth"
       ]
     },
     {
@@ -98,11 +102,20 @@
         "CementStages[].WorkstringTrueVerticalDepth",
         "CementStages[].SqueezeToolMeasuredDepth",
         "CementStages[].SqueezeToolTrueVerticalDepth",
-        "LogEvaluation[].LogEvaluationDepths[].EvalIntervalMdTop",
-        "LogEvaluation[].LogEvaluationDepths[].EvalIntervalMdBase",
-        "TOCInterpretation.TOCMD",
-        "TOCInterpretation.PlannedTopMD",
-        "TOCInterpretation.TOCTVD"
+        "CasingPressureTest.PackerMeasuredDepth",
+        "CasingPressureTest.FloatMeasuredDepth",
+        "LogEvaluation[].LogEvaluationDepths[].EvaluatedIntervalMeasuredDepthTop",
+        "LogEvaluation[].LogEvaluationDepths[].EvaluatedIntervalMeasuredDepthBase",
+        "TOCInterpretation.TopOfCementMeasuredDepth",
+        "TOCInterpretation.PlannedTopMeasuredDepth",
+        "TOCInterpretation.TopOfCementTrueVerticalDepth",
+        "LinerTopTest.TestTopMeasuredDepth",
+        "LinerTopTest.TestTopTrueVerticalDepth",
+        "LinerTopTest.TestBaseMeasuredDepth",
+        "LinerTopTest.TestBaseTrueVerticalDepth",
+        "LinerTopTest.LinerOverlap",
+        "ShoetrackCement.ShoetrackTrueVerticalDepth",
+        "ShoetrackCement.ShoetrackDrillTrueVerticalDepth"
       ]
     },
     {
@@ -187,7 +200,9 @@
         "CementStages[].CementingFluid[].DesignDensity",
         "CementStages[].CementingFluid[].Density",
         "CementStages[].CementingFluid[].BaseFluidDensity",
-        "CementStages[].MudDensity"
+        "CementStages[].MudDensity",
+        "CasingPressureTest.FluidDensity",
+        "ShoeTest.ShoeTestEquivalentMudWeight"
       ]
     },
     {
@@ -218,7 +233,7 @@
       "propertyNames": [
         "CementStages[].DisplacementFlowrateAvg",
         "CementStages[].DisplacementFlowrateMax",
-        "CementStages[].FinalDisplacementFlowrate",
+        "CementStages[].DisplacementFlowrateFinal",
         "CementStages[].MudCirculationFlowRate",
         "CementStages[].CementingFluid[].CementPumpSchedules[].PumpRateMin",
         "CementStages[].CementingFluid[].CementPumpSchedules[].PumpRateMax",
@@ -234,7 +249,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":4.4482216152605,\"c\":0.00064516,\"d\":0.0},\"symbol\":\"psi\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:psi:",
       "propertyNames": [
-        "CementStages[].FinalDisplacementPressure",
+        "CementStages[].DisplacementPressureFinal",
         "CementStages[].MudCirculationPressure",
         "CementStages[].CementingFluid[].CompressiveStrengthTest[].CompressiveStrengthTestPressure",
         "CementStages[].CementingFluid[].ThickeningTimeTest[].ThickeningTestPressure",
@@ -243,7 +258,8 @@
         "CementStages[].TopDartShearPressure",
         "CementStages[].BottomDartShearPressure",
         "CementStages[].HeldPressure",
-        "CementStages[].PumpPressureAverage"
+        "CementStages[].PumpPressureAverage",
+        "CasingPressureTest.CasingTestPressure"
       ]
     },
     {
@@ -272,6 +288,7 @@
         "CementStages[].CementingFluid[].FreeFluidPercent",
         "CementStages[].CementingFluid[].SolidVolumeFraction",
         "CementStages[].CementingFluid[].SourceWaterpH",
+        "CasingPressureTest.MaintainPressurePercent",
         "PhROVMeasured"
       ]
     },
@@ -330,7 +347,9 @@
         "CementStages[].CementingFluid[].DensityPressure",
         "CementStages[].CementingFluid[].DryBlendDensity",
         "CementStages[].CementingFluid[].ConstantGasFoamDensity",
-        "CementStages[].CementingFluid[].CementAdditives[].AdditiveDensity"
+        "CementStages[].CementingFluid[].CementAdditives[].AdditiveDensity",
+        "LinerTopTest.NegativeTestEquivalentMudWeight",
+        "LinerTopTest.PositiveTestEquivalentMudWeight"
       ]
     },
     {
@@ -375,7 +394,9 @@
         "CementStages[].SqueezeReverseVolume",
         "CementStages[].UnderDisplacementVolumePlanned",
         "CementStages[].UnderDisplacementVolumeActual",
-        "CementStages[].BehindCementSpacerVolume"
+        "CementStages[].BehindCementSpacerVolume",
+        "CasingPressureTest.PumpedVolume",
+        "CasingPressureTest.BledBackVolume"
       ]
     },
     {
@@ -385,7 +406,7 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:h:",
       "propertyNames": [
         "CementStages[].CementingFluid[].CompressiveStrengthTest[].CompressiveStrengthElapsedTime",
-        "ShoeTest.ElapsedTimeBeforeShoeTest"
+        "ShoeTest.ShoeTestElapsedTime"
       ]
     },
     {
@@ -406,7 +427,9 @@
         "CementStages[].MaxStaticTimeSurface",
         "CementStages[].MaxStaticTimeDuringPlacement",
         "CementStages[].MaxStaticTimeAfterDisplacement",
-        "LogEvaluation[].ElapsedTimeBeforeLog"
+        "CasingPressureTest.CasingTestElapsedTime",
+        "LogEvaluation[].BeforeLogElapsedTime",
+        "LinerTopTest.LinerTopTestElapsedTime"
       ]
     },
     {
@@ -462,7 +485,8 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
       "propertyNames": [
         "CementStages[].CementingFluid[].CementPumpSchedules[].MixRate",
-        "CementStages[].BreakdownFlowRate"
+        "CementStages[].BreakdownFlowRate",
+        "CasingPressureTest.CasingTestStableRate"
       ]
     },
     {
@@ -481,6 +505,15 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fm3:",
       "propertyNames": [
         "CementStages[].CementingFluid[].CementPumpSchedules[].ExcessFluidRatio"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "Pa/s",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Pa/s\",\"baseMeasurement\":{\"ancestry\":\"M/LT3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Pa%2Fs:",
+      "propertyNames": [
+        "CasingPressureTest.PressureChangePerTime"
       ]
     }
   ],
@@ -784,8 +817,8 @@
     "HoleSectionID": "namespace:master-data--HoleSection:11000091175501.12_14HoleSect:",
     "WorkStringID": "namespace:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "JobTypeID": "namespace:reference-data--CementJobType:Primary:",
-    "JobStartDatetime": "\"2020-04-20T08:00:00+0000\"",
-    "JobEndDatetime": "\"2020-04-20T12:30:00+0000\"",
+    "JobStartDatetime": "2020-04-20T08:00:00+0000",
+    "JobEndDatetime": "2020-04-20T12:30:00+0000",
     "JobConfiguration": "Example Job Configuration",
     "PlannedCementJobID": "namespace:master-data--PlannedCementJob:SomeUniquePlannedCementJobID:",
     "PumpThroughEquipmentID": "namespace:reference-data--CementPumpThroughEquipmentType:CementHead:",
@@ -794,7 +827,7 @@
     "OperatorRepresentative": "Jane Bloggs",
     "ContractorJobID": "H099999",
     "OperatorRepresentativeRemarks": "Performed 9 5/8\u201d cement job as per Halliburton Procedure: Total Spacer: 60 bbls of 9.2 ppg tuned spacer lll. Cement recipe as follows; 177 sks at 1.59 cuft/sk for 281 cu/ft (50 bbls) of 15.6 ppg Class A cement. 0.07% EZ-FLO II, 2.3 lb/sk KCl, 0.12 gps Halad 344, 0.01 gps SA-640L, 0.14 gps HR-6L, 35% SS-200. Water requirement-6.42 gps, total mix fluid-6.69 gps. Total cement volume-50 bbls, 281 cu/ft. Shoe depth: 11,141\u2019 MD, 10,219\u2019 TVD. CML maintaining 9.2 ppg DHMW throughout cement job.",
-    "IsReturningToSeabed": false,
+    "IsReturnsToSeabed": false,
     "IsReciprocating": false,
     "IsRotating": false,
     "WaitOnCementDuration": 180.0,
@@ -862,8 +895,8 @@
         "DisplacementFluidVolume": 50.0,
         "DisplacementFlowrateAvg": 2.0,
         "DisplacementFlowrateMax": 2.0,
-        "FinalDisplacementFlowrate": 2.0,
-        "FinalDisplacementPressure": 230.0,
+        "DisplacementFlowrateFinal": 2.0,
+        "DisplacementPressureFinal": 230.0,
         "MudCirculationFlowRate": 2.38,
         "MudCirculationPressure": 300.0,
         "CementingFluid": [
@@ -927,7 +960,7 @@
             "Gel10MinStrength": 12345.6,
             "Gel30MinReading": 12345.6,
             "Gel30MinStrength": 12345.6,
-            "BaseFluidType": "namespace:reference-data--FluidType:WBM-Synthetic:",
+            "BaseFluidTypeID": "namespace:reference-data--FluidType:WBM-Synthetic:",
             "BaseFluidDensity": 9.2,
             "MixFluidTypeID": "namespace:reference-data--CementMixFluidType:Water:",
             "DryBlendName": "namespace:reference-data--CementDryBlendName:ClassA:",
@@ -946,7 +979,7 @@
             "GasFoamVolume": 12345.6,
             "FoamInjectionPressure": 12345.6,
             "ConstantGasFoamDensity": 12345.6,
-            "DensConstGasMethodID": "namespace:reference-data--CementConstantGasMethod:SomeUniqueCementConstantGasMethodID:",
+            "DensityConstantGasMethodID": "namespace:reference-data--CementConstantGasMethod:SomeUniqueCementConstantGasMethodID:",
             "GasMethodAverageRatio": 12345.6,
             "GasMethodStartRatio": 12345.6,
             "GasMethodEndRatio": 12345.6,
@@ -966,7 +999,7 @@
                 "ThickeningTestConsistency": 28,
                 "ThickeningTestTemperature": 60.0,
                 "ThickeningTestPressure": 5232.0,
-                "TestThickeningElapsedTime": 90.0
+                "ThickeningTestElapsedTime": 90.0
               }
             ],
             "ZeroGelElapsedTime": 12345.6,
@@ -1129,22 +1162,37 @@
         "StageRemarks": "Circulating rates were established prior to the start of the cement job. Controlled Mud Level was \nmaintained at a Downhole Mud Weight of 9.2 ppg for the entire circulation and cement job."
       }
     ],
-    "CasingPressureTest": {},
+    "CasingPressureTest": {
+      "CasingTestDate": "2020-04-21T17:30:00+0000",
+      "CasingTestElapsedTime": 12.0,
+      "CasingTestPressure": 9000.0,
+      "CasingTestStableRate": 12345.6,
+      "CasingTestDuration": 5.0,
+      "MaintainPressurePercent": 0.9,
+      "PressureChangePerTime": 12345.6,
+      "PackerMeasuredDepth": 12345.6,
+      "FluidDensity": 9.2,
+      "FloatMeasuredDepth": 12345.6,
+      "PumpedVolume": 12345.6,
+      "BledBackVolume": 12345.6,
+      "TestCriteria": "Example Test Criteria",
+      "Remarks": "Set the seal assembly as per FMC direction. Closed the MPR and apply 9,000 psi to set seal assembly. Held for 5 minutes to verify the seal integrity. Bled pressure off and open the MPR. tank."
+    },
     "LogEvaluation": [
       {
-        "EvaluationDate": "Example Evaluation Date",
+        "EvaluationDate": "2020-02-13T09:13:15.55Z",
         "LogType": "namespace:reference-data--CementEvalLogType:CEL:",
         "IsBHTRun": true,
         "IsCETRun": true,
         "IsCBLRun": true,
         "CBLPressure": 12345.6,
         "CBLLogQuality": "Example CBL Log Quality",
-        "ElapsedTimeBeforeLog": 12345.6,
+        "BeforeLogElapsedTime": 12345.6,
         "LogID": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
         "LogEvaluationDepths": [
           {
-            "EvalIntervalMdTop": 12345.6,
-            "EvalIntervalMdBase": 12345.6,
+            "EvaluatedIntervalMeasuredDepthTop": 12345.6,
+            "EvaluatedIntervalMeasuredDepthBase": 12345.6,
             "IsIsolated": true,
             "Remarks": "Example Remarks"
           }
@@ -1155,28 +1203,50 @@
       }
     ],
     "ShoeTest": {
-      "ShoeTestEMW": true,
+      "ShoeTestEquivalentMudWeight": 9.39,
       "OpenHoleLength": 10.0,
       "IsShoeTestToolUsed": true,
-      "ElapsedTimeBeforeShoeTest": 72.0,
-      "ShoeTestType": "namespace:reference-data--CementShoeTestType:FIT:",
+      "ShoeTestElapsedTime": 72.0,
+      "ShoeTestTypeID": "namespace:reference-data--CementShoeTestType:FIT:",
       "ShoeTestComments": "Perform FIT on 9 5/8\u201d casing shoe. Shoe depth, 11,141\u2019 MD/ 10,219\u2019 TVD. XACT downhole static MW was 9.39 ppg. Cement unit began pumping at .5 bbl/min and pumped a total of .9 bbls. Wellhead pressure increased from 390 psi to 490 psi (100 psi Increase) and pump was stopped. Xact ECD recorded a maximum of 9.58 EMW (45 second delay). Pressure was bled off .9 bbls back.  FIT result = 9.39 ppg 100 psi applied at 10,219\u2019 TVD. PWD pumped up 9.62 EMW."
     },
     "TOCInterpretation": {
-      "TOCMD": 12345.6,
-      "PlannedTopMD": 12345.6,
-      "TOCTVD": 12345.6,
-      "IsTOCSufficient": true,
+      "TopOfCementMeasuredDepth": 12345.6,
+      "PlannedTopMeasuredDepth": 12345.6,
+      "TopOfCementTrueVerticalDepth": 12345.6,
+      "IsTopOfCementSufficient": true,
       "IsRemedialCementRequired": true,
       "NumberOfRemedial": 2,
       "RemedialType": "Example Remedial Type",
-      "TOCLocateMethod": "namespace:reference-data--CementTOCLocateMethod:Calculated:",
+      "TopOfCementLocateMethodID": "namespace:reference-data--CementTOCLocateMethod:Calculated:",
       "Interpreter": "Example Interpreter",
       "Interpretation": "Example Interpretation",
       "InterpretationRemarks": "Example Remarks"
     },
-    "LinerTopTest": {},
-    "ShoetrackCement": {},
+    "LinerTopTest": {
+      "TestTopMeasuredDepth": 12345.6,
+      "TestTopTrueVerticalDepth": 12345.6,
+      "TestBaseMeasuredDepth": 12345.6,
+      "TestBaseTrueVerticalDepth": 12345.6,
+      "LinerOverlap": 12345.6,
+      "LinerTopTestElapsedTime": 12345.6,
+      "LinerNegativeTestTool": "Example Liner Negative Test Tool",
+      "NegativeTestEquivalentMudWeight": 12345.6,
+      "LinerPositiveTestTool": "Example Liner Positive Test Tool",
+      "PositiveTestEquivalentMudWeight": 12345.6,
+      "IsCementFoundOnTool": true,
+      "LinerTopTestRemarks": "Example Remarks"
+    },
+    "ShoetrackCement": {
+      "ShoetrackMeasuredDepth": 11121.0,
+      "ShoetrackTrueVerticalDepth": 12345.6,
+      "ShoetrackLength": 20.0,
+      "IsHardCement": true,
+      "ShoetrackDrillDate": "2020-04-26T21:30:00+0000",
+      "ShoetrackDrillMeasuredDepth": 11121.0,
+      "ShoetrackDrillTrueVerticalDepth": 12345.6,
+      "ShoetrackCementTestRemarks": "Drill cement and shoe track F/ 11,121\u2019 T/ 11,141\u2019. Circulated 9.2ppg SMW DIF at 500gpm, 1,200psi. Rotated 50rpm, 9-11k torque. 15-20k WOB. P/U-515k S/O-470k. Boosted riser with 400gpm, 250psi. Top Fill pump at 160gpm."
+    },
     "CementJobRating": "namespace:reference-data--CementJobQuality:Good:",
     "PhROVMeasured": 6.0,
     "CementFluidLineConfiguration": "Example Cement Fluid Line Configuration",
