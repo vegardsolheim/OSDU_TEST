@@ -288,6 +288,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ResourceCurationStatus.1.0.0](../reference-data/ResourceCurationStatus.1.0.0.md) | allOf | one |  |
 | Included by | [ResourceLifecycleStatus.1.0.0](../reference-data/ResourceLifecycleStatus.1.0.0.md) | allOf | one |  |
 | Included by | [ResourceSecurityClassification.1.0.0](../reference-data/ResourceSecurityClassification.1.0.0.md) | allOf | one |  |
+| Included by | [ResourceSecurityClassification.1.0.1](../reference-data/ResourceSecurityClassification.1.0.1.md) | allOf | one | Deprecated |
 | Included by | [RigType.1.0.0](../reference-data/RigType.1.0.0.md) | allOf | one |  |
 | Included by | [RiskCategory.1.0.0](../reference-data/RiskCategory.1.0.0.md) | allOf | one |  |
 | Included by | [RiskCategory.1.0.1](../reference-data/RiskCategory.1.0.1.md) | allOf | one |  |
