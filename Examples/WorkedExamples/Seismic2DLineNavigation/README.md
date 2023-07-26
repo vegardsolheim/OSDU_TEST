@@ -312,5 +312,5 @@ closest trace.
 # Notes:
 
 Download commands for AWS s3 content:
-1. SEG-Y file:<br>`aws s3 cp s3://osdu-seismic-test-data/volve/seismic/st0299/navigation_2D/ST0299-CMP-05005.p190 --no-sign-request`
+1. SEG-Y file:<br>`aws s3 cp s3://osdu-seismic-test-data/volve/seismic/st0299/ST0299-05005+MIG_FIN.segy ST0299-05005_MIG_FIN.segy --no-sign-request`
 2. p1/90 navigation:<br>`aws s3 ls s3://osdu-seismic-test-data/volve/seismic/st0299/ST0299-05005+MIG_FIN.p190 --no-sign-request`
