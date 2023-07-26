@@ -188,12 +188,15 @@ work-product-component records. The state `Ordered` includes a number of differe
 * Replication of content in the local instance with data served via external, connected sources.
 * Commercially delivered content made available after a commercial transaction.
 
-Once the content is available, work-product-component and dataset records change to status `Completed`, (W4), (D2).
+Once the content is available, work-product-component and dataset records change to status `Completed`, (W3), (D2).
 
 When work-product-component content is added as optimized content via Domain Data Management Services, the state can
-change to `Optimized`. This state implies `Completed`. It is not mandatory, though, that work-product-components have
-relationships to content via dataset. There is a transition path from `Loading` (optionally via `Ordered`)
-to `Optimized` if the content is loaded directly into a DDMS.
+change to `Optimized`, (W4). This state implies `Completed`. It is not mandatory, though, that work-product-components 
+have relationships to content via dataset. There is also a transition path from `Loading` (optionally via `Ordered`)
+to `Optimized` if the content is loaded directly into a DDMS. Neither is the `Loading` state mandatory: there are known
+so called 'content first' use cases involving DDMSs, which publish their content simultaneously with creating the
+work-product-component records with ResourceLifecycleStatus `Optimized` from the very start. In this case the initial
+version of the record starts with (W4).
 
 ### 6.2.2 ResourceCurationStatus
 
