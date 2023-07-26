@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/UserProfile.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "UserProfile",
@@ -33,11 +33,11 @@
         "Name": {
           "type": "string",
           "title": "Name",
-          "description": "The common name associated with this UserProfile record."
+          "description": "The individual's name. Usually this includes first and last name."
         },
-        "UserOSDUID": {
+        "UserOSDUIdentifier": {
           "type": "string",
-          "title": "User OSDU ID",
+          "title": "User OSDU Identifier",
           "description": "A unique identifier for this individual within the OSDU platform."
         },
         "IsUserCurrentlyActive": {
@@ -68,12 +68,8 @@
         "UserEmailAddress": {
           "type": "string",
           "title": "User Email Address",
-          "description": "The individual's full email address."
-        },
-        "UserFullName": {
-          "type": "string",
-          "title": "User Full Name",
-          "description": "The individual's name. Usually this includes first and last name."
+          "description": "The individual's full email address.",
+          "format": "email"
         },
         "UserPhoneNumber": {
           "type": "string",
@@ -101,14 +97,15 @@
             "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WorkflowPersonaType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         },
-        "UserComment": {
+        "Remark": {
           "type": "string",
-          "title": "User Comment",
+          "title": "Remark",
           "description": "Additional information about the individual user."
         },
         "UserDataGovernanceRoles": {
           "type": "array",
           "title": "DataGovernanceRoles",
+          "description": "A list of Data Governance roles held by this individual, with the ability to qualify and timebox those roles.",
           "x-osdu-indexing": {
             "type": "nested"
           },
@@ -116,10 +113,10 @@
             "type": "object",
             "title": "DataGovernanceRole",
             "properties": {
-              "DataGovernanceRoleID": {
+              "DataGovernanceRoleIdentifier": {
                 "type": "string",
-                "title": "Data Governance Role ID",
-                "description": "Internal, unique identifier for an the set of attributes describing and qualifying a specific data governance role."
+                "title": "Data Governance Role Identifier",
+                "description": "Internal, unique identifier for the set of attributes describing and qualifying a specific data governance role."
               },
               "OrganisationID": {
                 "type": "string",
@@ -130,20 +127,20 @@
               "DataGovernanceRoleTypeID": {
                 "type": "string",
                 "title": "Data Governance Role Type ID",
-                "description": "Reference to a data governance role assigned to this individual in the associated Organisational Unit.",
+                "description": "Reference to a data governance role assigned to this individual in the associated Organisation.",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DataGovernanceRoleType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "DataGovernanceRoleEffectiveDateTime": {
                 "type": "string",
                 "title": "Data Governance Role Effective Date Time",
-                "description": "The date and time that this data governance role in this Organisational Unit begins to be considered active.",
+                "description": "The date and time that this data governance role in this Organisation begins to be considered active.",
                 "format": "date-time",
                 "x-osdu-frame-of-reference": "DateTime"
               },
               "DataGovernanceRoleTerminationDateTime": {
                 "type": "string",
                 "title": "Data Governance Role Termination Date Time",
-                "description": "The date and time that this data governance role in this Organisational Unit begins to be considered inactive.",
+                "description": "The date and time that this data governance role in this Organisation begins to be considered inactive.",
                 "format": "date-time",
                 "x-osdu-frame-of-reference": "DateTime"
               }
