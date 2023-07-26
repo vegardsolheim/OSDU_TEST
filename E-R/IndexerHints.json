@@ -166,6 +166,12 @@
     "SoftwareSpecifications[]": "flattened",
     "ActivityStates[]": "flattened"
   },
+  "osdu:wks:AbstractWPCActivity:1.2.1": {
+    "Parameters[]": "nested",
+    "Parameters[].Keys[]": "object",
+    "SoftwareSpecifications[]": "flattened",
+    "ActivityStates[]": "flattened"
+  },
   "osdu:wks:AbstractWPCGroupType:1.0.0": {
     "Artefacts[]": "flattened",
     "TechnicalAssurances[]": "nested",

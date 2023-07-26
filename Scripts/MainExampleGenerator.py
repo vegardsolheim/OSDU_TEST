@@ -118,9 +118,10 @@ class MainExampleGenerator(object):
 
     def __auto_generate_entities(self, arguments, entities):
         Logger.stage_info_push('Auto-generated example')
+        skip = not (arguments.auto_generate_examples and arguments.validate_worked_examples) # thorough if both flags
         for entity in entities:
             kind = Constants.kind_from_file_path(entity)
-            if SchemaInfo.is_in_remote(kind):
+            if SchemaInfo.is_in_remote(kind) and skip:
                 Progress.increment_examples()
                 continue
             print(f"Working with {os.path.basename(entity).replace(Constants.JSON_EXTENSION, '')}")

@@ -116,6 +116,10 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractWPCActivity:1.2.0](abstract/AbstractWPCActivity.1.2.0.md)|Parameters[].Keys[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractWPCActivity:1.2.0](abstract/AbstractWPCActivity.1.2.0.md)|SoftwareSpecifications[]|flattened|-|
 |&rarr; [osdu:wks:AbstractWPCActivity:1.2.0](abstract/AbstractWPCActivity.1.2.0.md)|ActivityStates[]|flattened|-|
+|&rarr; [osdu:wks:AbstractWPCActivity:1.2.1](abstract/AbstractWPCActivity.1.2.1.md)|Parameters[]|nested|-|
+|&rarr; [osdu:wks:AbstractWPCActivity:1.2.1](abstract/AbstractWPCActivity.1.2.1.md)|Parameters[].Keys[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractWPCActivity:1.2.1](abstract/AbstractWPCActivity.1.2.1.md)|SoftwareSpecifications[]|flattened|-|
+|&rarr; [osdu:wks:AbstractWPCActivity:1.2.1](abstract/AbstractWPCActivity.1.2.1.md)|ActivityStates[]|flattened|-|
 |&rarr; [osdu:wks:AbstractWPCGroupType:1.0.0](abstract/AbstractWPCGroupType.1.0.0.md)|Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:AbstractWPCGroupType:1.0.0](abstract/AbstractWPCGroupType.1.0.0.md)|TechnicalAssurances[]|nested|-|
 |&rarr; [osdu:wks:AbstractWPCGroupType:1.0.0](abstract/AbstractWPCGroupType.1.0.0.md)|TechnicalAssurances[].Reviewers[]|object (default)|-|
