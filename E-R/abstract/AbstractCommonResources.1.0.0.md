@@ -9,6 +9,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractCommonResources:1.0.0`
 * Schema status: PUBLISHED
 * **Superseded by** &rarr; [`osdu:wks:AbstractCommonResources:1.0.1`](AbstractCommonResources.1.0.1.md)
+* **Migration Guide (M20)** [`osdu:wks:AbstractCommonResources:1.0.0` &rarr; `osdu:wks:AbstractCommonResources:1.0.1`](../../Guides/MigrationGuides/M20/abstract--AbstractCommonResources.1.0.0.md)
 * **Migration Guide (M12)** [`osdu:wks:AbstractCommonResources:1.0.0`](../../Guides/MigrationGuides/M12/AbstractCommonResources.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractCommonResources.1.0.0.xlsx](../../Proposals/abstract/AbstractCommonResources.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractCommonResources.1.0.0.json](../../Authoring/abstract/AbstractCommonResources.1.0.0.json)
