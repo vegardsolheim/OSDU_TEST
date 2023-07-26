@@ -383,7 +383,7 @@
         "Keys": [
           {
             "ObjectParameterKey": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
-            "TimeIndexParameterKey": "2020-02-13",
+            "TimeIndexParameterKey": "11:13:15.55+02:00",
             "ParameterKey": "Example Internal Parameter Key",
             "IntegerParameterKey": 2,
             "StringParameterKey": "Example String Parameter Key"
@@ -450,7 +450,7 @@
               "SpecificationDateTime": "2020-02-13T09:13:15.55Z",
               "SpecificationIndicator": true,
               "SpecificationText": "Example SpecificationText",
-              "SpecificationTime": "2020-02-13",
+              "SpecificationTime": "11:13:15.55+02:00",
               "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
               "ParameterTypeID": "namespace:reference-data--ParameterType:SlotName:"
             }
