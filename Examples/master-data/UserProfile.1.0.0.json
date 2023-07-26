@@ -203,7 +203,7 @@
     "UserActivatedDateTime": "2020-02-13T09:13:15.55Z",
     "UserDeactivatedDateTime": "2020-02-13T09:13:15.55Z",
     "UserProfilePredecessorID": "namespace:master-data--UserProfile:SomeUniqueUserProfileID:",
-    "UserEmailAddress": "2020-02-13",
+    "UserEmailAddress": "James.Jackson@company.com",
     "UserPhoneNumber": "Example User Phone Number",
     "UserContactRoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
     "UserCompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
