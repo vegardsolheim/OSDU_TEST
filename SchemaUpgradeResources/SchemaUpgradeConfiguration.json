@@ -380,6 +380,9 @@
     "osdu:wks:reference-data--QualityDataRuleSet:1.0.0",
     "osdu:wks:reference-data--QualityDataRuleSet:2.0.0"
   ],
+  "osdu:wks:reference-data--ResourceSecurityClassification:1.0.1": [
+    "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0"
+  ],
   "osdu:wks:reference-data--RiskCategory:1.0.1": [
     "osdu:wks:reference-data--RiskCategory:1.0.0"
   ],
