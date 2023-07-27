@@ -54,6 +54,17 @@
                 "type": "string",
                 "pattern": "^[\\w\\-\\.]+:(dataset\\-\\-File.Image.JPEG|dataset\\-\\-File.Image.PNG|dataset\\-\\-File.Image.TIFF):[\\w\\-\\.\\:\\%]+:[0-9]*$"
               }
+            },
+            "NameAliases": {
+              "type": "array",
+              "title": "Name Aliases",
+              "description": "Optional identifiers or names for this PhysicalMedia as used in the platform.",
+              "x-osdu-indexing": {
+                "type": "nested"
+              },
+              "items": {
+                "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
+              }
             }
           }
         }

@@ -37,6 +37,9 @@ class "Organisation" <<master-data>>
 abstract "CurrentStorageLocation" <<nested>>
 "PhysicalMedia" *-- "1" "CurrentStorageLocation"
 "CurrentStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
+abstract "NameAliases[]" <<nested array>>
+"PhysicalMedia" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
 abstract "StorageLocations[]" <<nested array>>
 "PhysicalMedia" *-- "*" "StorageLocations[]"
 "StorageLocations[]" --> "1" "Organisation" : "StorageOrganisationID"
@@ -47,6 +50,10 @@ class "StorageFacility" <<master-data>>
 class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.EncodingFormatTypeID" → EncodingFormatType
+==
+"data.NameAliases[].AliasNameTypeID" → AliasNameType
+"data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
+==
 "data.SchemaFormatTypeID" → SchemaFormatType
 }
 "PhysicalMedia" .up.> "Reference Data Relationships"

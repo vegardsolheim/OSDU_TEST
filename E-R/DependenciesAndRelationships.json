@@ -4731,7 +4731,8 @@
   "dataset--PhysicalMedia.1.0.0": {
     "dependencies": [
       "AbstractDataset.1.0.0",
-      "AbstractStorageLocation.1.0.0"
+      "AbstractStorageLocation.1.0.0",
+      "AbstractAliasNames.1.0.0"
     ],
     "entity_name": "PhysicalMedia",
     "group": "dataset",
@@ -4791,6 +4792,13 @@
         "targetEntity": "File.Image.TIFF",
         "targetGroup": "dataset",
         "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "NameAliases[]",
+        "targetEntity": "AbstractAliasNames.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
