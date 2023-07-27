@@ -152,7 +152,7 @@ to request a digitization or loading of the tape data.
 
 The diagram above tells multiple stories:
 
-1. Registration Phase
+1. **Registration Phase**
     1. Large datasets can spread over multiple physical media, e.g. tape cassettes. The sequence of media is then
        represented as linked list of multiple dataset--PhysicalMedia, linked via the `NextPhysicalMediaID` relationship.
     2. One dataset--PhysicalMedia instance may contain multiple business objects. This would be expressed by multiple
@@ -161,11 +161,11 @@ The diagram above tells multiple stories:
     3. Physical media may first be created as 'orphaned' dataset--PhysicalMedia. Pictures of the media labels or table
        of contents are added to the dataset--PhysicalMedia as image datasets, via `data.Previews[]`.
 
-3. Digitization Phase
-    4. In the dataset analysis and enrichment, data managers can then decipher the images or labels and create
+2. **Digitization Phase**
+    1. In the dataset analysis and enrichment, data managers can then decipher the images or labels and create
        appropriate work-product-component business object placeholders.
-    5. Paper prints and maps become discoverable as, e.g., generic work-product-component--Document records.
-    6. Other physical media may be further classified into, e.g., work-product-component--Document--WellLog if the tape
+    2. Paper prints and maps become discoverable as, e.g., generic work-product-component--Document records.
+    3. Other physical media may be further classified into, e.g., work-product-component--Document--WellLog if the tape
        cassette is known to contain a LAS file, or, work-product-component--SeismicTraceData if the tape reels contain
        a seismic dataset. Often it is possible to relate the work-product-component to the logical 'parent' master-data.
        This is indicated in the example by the relationship to master-data--Wellbore.
@@ -174,12 +174,12 @@ At this point, data are still not digitally accessible online. Once such a place
 the interest of a prospective consumer, the dataset can be requested for loading and parsing.
 
 3. Parsing Phase
-    7. In the example, the tape is physically retrieved from the warehouse and parsed. Details can be captured by an
+    1. In the example, the tape is physically retrieved from the warehouse and parsed. Details can be captured by an
        Activity record.
-    8. Assuming a standard formatted LAS File was read from the tape, the work-product-component--WellLog instance is
+    2. Assuming a standard formatted LAS File was read from the tape, the work-product-component--WellLog instance is
        augmented with a second member in `data.Datasets[]` referring to the local version of the ingested
        LAS `dataset--File.Generic`.
-    9. For application consumption, that dataset can now be transformed into optimized content and recorded
+    3. For application consumption, that dataset can now be transformed into optimized content and recorded
        in `data.DDMSDatasets[]`.
 
 ## 2.4 Work Product Component
