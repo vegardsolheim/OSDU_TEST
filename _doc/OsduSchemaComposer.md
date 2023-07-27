@@ -146,6 +146,14 @@ If the checkbox next to the label is
 2. disabled, then the example validation/creation is skipped. This is useful in the early phases of the schema
    proposal work.
 
+Two additional checkboxes control whether to
+
+* Validate WorkedExamples
+* Create auto-generated examples
+
+If both options are selected all auto-generated examples are re-created, otherwise auto-generated examples are only
+created for new schemas, which have not been published to the OSDU mirror site (new schemas for the current milestone).
+
 ### 4. Documentation
 
 If the checkbox next to the label is
