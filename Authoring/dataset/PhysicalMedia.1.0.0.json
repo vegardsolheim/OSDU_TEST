@@ -40,10 +40,10 @@
                 "$ref": "../abstract/AbstractStorageLocation.1.0.0.json"
               }
             },
-            "PrecedingPhysicalMediaID": {
+            "NextPhysicalMediaID": {
               "type": "string",
-              "title": "Preceding Physical Media ID",
-              "description": "In case the object (e.g., file) did not fit into a single storage medium, this relationship to another PhysicalMedia record identifies the preceding PhysicalMedia record.",
+              "title": "Next Physical Media ID",
+              "description": "In case the object (e.g., file) did not fit into a single storage medium, this relationship to another PhysicalMedia record identifies the continuation PhysicalMedia record.",
               "pattern": "^[\\w\\-\\.]+:dataset\\-\\-PhysicalMedia:[\\w\\-\\.\\:\\%]+:[0-9]*$"
             },
             "Previews": {

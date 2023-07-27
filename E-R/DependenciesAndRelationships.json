@@ -4767,7 +4767,7 @@
       },
       {
         "cardinality": "1",
-        "name": "PrecedingPhysicalMediaID",
+        "name": "NextPhysicalMediaID",
         "targetEntity": "PhysicalMedia",
         "targetGroup": "dataset",
         "type": "relation"

@@ -32,7 +32,7 @@ class "File·Image·PNG" <<dataset>>
 class "File·Image·TIFF" <<dataset>>
 "PhysicalMedia" --> "*" "File·Image·TIFF" : "Previews[]"
 class "PhysicalMedia" <<dataset>>
-"PhysicalMedia" --> "1" "PhysicalMedia" : "PrecedingPhysicalMediaID"
+"PhysicalMedia" --> "1" "PhysicalMedia" : "NextPhysicalMediaID"
 class "Organisation" <<master-data>>
 abstract "CurrentStorageLocation" <<nested>>
 "PhysicalMedia" *-- "1" "CurrentStorageLocation"

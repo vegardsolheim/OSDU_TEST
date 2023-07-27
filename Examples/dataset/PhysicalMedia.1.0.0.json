@@ -65,7 +65,7 @@
           "SampleIdentifier": "Example SampleIdentifier"
         }
       ],
-      "PrecedingPhysicalMediaID": "namespace:dataset--PhysicalMedia:SomeUniquePhysicalMediaID:",
+      "NextPhysicalMediaID": "namespace:dataset--PhysicalMedia:SomeUniquePhysicalMediaID:",
       "Previews": [
         "namespace:dataset--File.Image.TIFF:SomeUniqueFile.Image.TIFFID:"
       ],

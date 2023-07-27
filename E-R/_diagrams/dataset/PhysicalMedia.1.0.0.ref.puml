@@ -30,7 +30,7 @@ class "PhysicalMedia" <<dataset>>
 package "dataset Entities" as Dataset <<frame>>
 {
 class "PhysicalMedia" <<dataset>> {
-PrecedingPhysicalMediaID
+NextPhysicalMediaID
 }
 }
 "Dataset" -->  "PhysicalMedia"
