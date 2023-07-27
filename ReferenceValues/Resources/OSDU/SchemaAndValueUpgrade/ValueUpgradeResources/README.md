@@ -1,6 +1,6 @@
 # Reference Value Migration Resources
 
-In total 22 reference-value lists provide migration configurations:
+In total 23 reference-value lists provide migration configurations:
 
 | `kind` with Migration Configurations | Number of Configurations |
 |---|---:|
@@ -11,6 +11,7 @@ In total 22 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--ConventionalCoreType](Configurations/ConventionalCoreType.json) | 2 |
 | [osdu:wks:reference-data--CorePreservationType](Configurations/CorePreservationType.json) | 7 |
 | [osdu:wks:reference-data--DrillingReasonType](Configurations/DrillingReasonType.json) | 8 |
+| [osdu:wks:reference-data--GeoPoliticalEntityType](Configurations/GeoPoliticalEntityType.json) | 1 |
 | [osdu:wks:reference-data--MarkerType](Configurations/MarkerType.json) | 5 |
 | [osdu:wks:reference-data--PerforationGunPhasingType](Configurations/PerforationGunPhasingType.json) | 6 |
 | [osdu:wks:reference-data--ProspectType](Configurations/ProspectType.json) | 2 |

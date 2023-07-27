@@ -11,6 +11,7 @@ Used to describe the type of geopolitical entities.
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [GeoPoliticalEntityType.1.0.0.xlsx](../../ReferenceValues/Published/GeoPoliticalEntityType.1.0.0.xlsx)
+* **Migration Guide (M20)** [`osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--GeoPoliticalEntityType.1.0.0.md)
 * Link to &rarr; [Authoring Schema GeoPoliticalEntityType.1.0.0.json](../../Authoring/reference-data/GeoPoliticalEntityType.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoPoliticalEntityType.1.0.0.json](../../Generated/reference-data/GeoPoliticalEntityType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource GeoPoliticalEntityType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/GeoPoliticalEntityType.1.0.0.json)
@@ -121,7 +122,7 @@ Used to describe the type of geopolitical entities.
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 50 values in the reference-values repository's manifest.
+* The table below shows all 52 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [GeoPoliticalEntityType](../../ReferenceValues/Manifests/reference-data/OPEN/GeoPoliticalEntityType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [GeoPoliticalEntityType.1.0.0.xlsx](../../ReferenceValues/Published/GeoPoliticalEntityType.1.0.0.xlsx).
 
@@ -131,10 +132,12 @@ Used to describe the type of geopolitical entities.
 |AssociatedState|AssociatedState|Associated State|-|Area governed by a Associated State-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |AutonomousCommunity|AutonomousCommunity|Autonomous Community|-|Area governed by a Autonomous Community-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Barony|Barony|Barony|-|Area governed by a Barony-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Block|Block|Block|-|A geographical unit defined by governments, for hydrocarbon leasing and administration activities, including exploration and production.|OSDU|Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 358e3b31.|2023-07-27T16:27:11+00:00|
 |Canton|Canton|Canton|-|Area governed by a Canton-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |CapitalCity|CapitalCity|Capital City|-|Area governed by a Capital City-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |City|City|City|-|Area governed by a City-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Community|Community|Community|-|Area governed by a Community-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|ConcessionLease|ConcessionLease|Concession/Lease|-|The geographical area referenced in a permit or contract, within which a company can explore for and produce oil, gas or mineral resources.|OSDU|Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 358e3b31.|2023-07-27T16:27:11+00:00|
 |ConfederatedState|ConfederatedState|Confederated State|-|Area governed by a Confederated State-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Constituency|Constituency|Constituency|-|Area governed by a Constituency-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Country|Country|Country|-|Area governed by a Country-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
@@ -152,7 +155,7 @@ Used to describe the type of geopolitical entities.
 |IndianReservation|IndianReservation|Indian Reservation|-|Area governed by a Indian Reservation-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |InsularArea|InsularArea|Insular Area|-|Area governed by a Insular Area-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Kingdom|Kingdom|Kingdom|-|Area governed by a Kingdom-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|LicenseBlock|LicenseBlock|License Block|-|Area governed by the Licence/Block related terms definition|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|LicenseBlock|LicenseBlock|License Block|-|DEPRECATED: Please use Code=&quot;Block&quot; with Name=&quot;Block&quot; instead. Area governed by the Licence/Block related terms definition.|OSDU|Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 358e3b31.|2023-07-27T16:27:11+00:00|
 |LocalCouncil|LocalCouncil|Local Council|-|Area governed by a Local Council-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |LocalGovernmentArea|LocalGovernmentArea|Local Government Area|-|Area governed by a Local Government Area-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |MetropolitanArea|MetropolitanArea|Metropolitan Area|-|Area governed by a Metropolitan Area-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
