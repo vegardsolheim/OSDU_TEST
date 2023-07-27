@@ -105,6 +105,10 @@ the business content of the dataset, only the computer science aspects. There ar
 `dataset` group-type. The common denominator is the inclusion of [AbstractDataset](../../E-R/abstract/AbstractDataset.1.0.0.md),
 mandating a defined object structure `data.DatasetProperties`, to be filled by the variants.
 
+Dataset group-type records are referenced by work-product-component records holding the discoverable metadata about
+the 'business object', see section [2.4 Work Product Component](#24-work-product-component)
+and [2.4.1 Content References](#241-content-references).
+
 ### 2.3.1 File, FileCollection on the Platform
 
 This dataset variant includes [AbstractFile](../../E-R/abstract/AbstractFile.1.0.0.md) or
@@ -163,22 +167,28 @@ The diagram above tells multiple stories:
 
 2. **Digitization Phase**
     1. In the dataset analysis and enrichment, data managers can then decipher the images or labels and create
-       appropriate work-product-component business object placeholders.
-    2. Paper prints and maps become discoverable as, e.g., generic work-product-component--Document records.
-    3. Other physical media may be further classified into, e.g., work-product-component--Document--WellLog if the tape
+       appropriate work-product-component business object placeholders. Details can be captured by an 
+       [Activity](../../E-R/work-product-component/Activity.1.4.0.md) record.
+    2. Paper prints and maps become discoverable as, e.g., generic 
+       [work-product-component--Document](../../E-R/work-product-component/Document.1.2.0.md) records.
+    3. Other physical media may be further classified into, e.g., 
+       [work-product-component--Document--WellLog](../../E-R/work-product-component/WellLog.1.4.0.md) if the tape
        cassette is known to contain a LAS file, or, work-product-component--SeismicTraceData if the tape reels contain
        a seismic dataset. Often it is possible to relate the work-product-component to the logical 'parent' master-data.
-       This is indicated in the example by the relationship to master-data--Wellbore.
+       This is indicated in the example by the relationship to 
+       [master-data--Wellbore](../../E-R/master-data/Wellbore.1.4.0.md).
 
 At this point, data are still not digitally accessible online. Once such a placeholder work-product-component attracted 
 the interest of a prospective consumer, the dataset can be requested for loading and parsing.
 
 3. **Parsing Phase**
     1. In the example, the tape is physically retrieved from the warehouse and parsed. Details can be captured by an
-       Activity record.
-    2. Assuming a standard formatted LAS File was read from the tape, the work-product-component--WellLog instance is
+       [Activity](../../E-R/work-product-component/Activity.1.4.0.md) record.
+    2. Assuming a standard formatted LAS File was read from the tape, the 
+       [work-product-component--WellLog](../../E-R/work-product-component/WellLog.1.4.0.md) instance is
        augmented with a second member in `data.Datasets[]` referring to the local version of the ingested
-       a LAS file behind `dataset--File.Generic`, identical to [2.3.1 File, FileCollection on the Platform](#231-file-filecollection-on-the-platform).
+       a LAS file behind `dataset--File.Generic`, identical to 
+       [2.3.1 File, FileCollection on the Platform](#231-file-filecollection-on-the-platform).
     3. For application consumption, that dataset can now be transformed into optimized content and recorded
        in `data.DDMSDatasets[]`.
 
