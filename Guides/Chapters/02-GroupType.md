@@ -160,7 +160,8 @@ The diagram above tells multiple stories:
        in `data.Datasets[]`.
     3. Physical media may first be created as 'orphaned' dataset--PhysicalMedia. Pictures of the media labels or table
        of contents are added to the dataset--PhysicalMedia as image datasets, via `data.Previews[]`.
-2. Digitization Phase
+
+3. Digitization Phase
     4. In the dataset analysis and enrichment, data managers can then decipher the images or labels and create
        appropriate work-product-component business object placeholders.
     5. Paper prints and maps become discoverable as, e.g., generic work-product-component--Document records.
