@@ -102,7 +102,7 @@ entity using the JSON schema extension property `x-osdu-governance-model`, see [
 
 The `dataset` group-type gives metadata about digital Files, FileCollections or external datasets. It does not describe
 the business content of the dataset, only the computer science aspects. There are a number of variants covered by the
-`dataset` group-type. The common denominator is the inclusion of [AbstractDataset](../../E-R/abstract/AbstractDataset.1.0.0.md)
+`dataset` group-type. The common denominator is the inclusion of [AbstractDataset](../../E-R/abstract/AbstractDataset.1.0.0.md),
 mandating a defined object structure `data.DatasetProperties`, to be filled by the variants.
 
 ### 2.3.1 File, FileCollection on the Platform
@@ -122,7 +122,7 @@ Key characteristics about datasets are:
     - [dataset--File.GeoJSON](../../E-R/dataset/File.GeoJSON.1.0.0.md): a dataset schema representing a geographic shape
       on earth.
     - [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.2.0.md): a dataset schema for seismic files
-      in the SEGY Rev 0 Format
+      in the SEGY Format
       (see [Appendix A.1 External Document References](../Chapters/90-References.md#appendix-a1-external-document-references))
       will be useful to include the specialized properties needed for reading non-standard variants - without re-writing
       the content file.
@@ -130,7 +130,7 @@ Key characteristics about datasets are:
 ### 2.3.2 Connected External Data Sources
 
 The objectives of the External Data Service (EDS) functionality are to retrieve metadata from a registered External Data
-Source and ingest it into the Administrator’s OSDU Platform so that the data can be discoverable and accessible to
+Source and ingest it into the administrator’s OSDU Platform so that the data can be discoverable and accessible to
 consuming OSDU applications through the OSDU Search API. EDS uses its own dataset variant,
 [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md).
 
@@ -173,12 +173,12 @@ The diagram above tells multiple stories:
 At this point, data are still not digitally accessible online. Once such a placeholder work-product-component attracted 
 the interest of a prospective consumer, the dataset can be requested for loading and parsing.
 
-3. Parsing Phase
+3. **Parsing Phase**
     1. In the example, the tape is physically retrieved from the warehouse and parsed. Details can be captured by an
        Activity record.
     2. Assuming a standard formatted LAS File was read from the tape, the work-product-component--WellLog instance is
        augmented with a second member in `data.Datasets[]` referring to the local version of the ingested
-       LAS `dataset--File.Generic`.
+       a LAS file behind `dataset--File.Generic`, identical to [2.3.1 File, FileCollection on the Platform](#231-file-filecollection-on-the-platform).
     3. For application consumption, that dataset can now be transformed into optimized content and recorded
        in `data.DDMSDatasets[]`.
 
