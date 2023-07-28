@@ -1418,7 +1418,9 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--CatalogMapStateType:1.0.0](reference-data/CatalogMapStateType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CellShapeType:1.0.0](reference-data/CellShapeType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CementJobType:1.0.0](reference-data/CementJobType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--ChronoStratigraphicScheme:1.0.0](reference-data/ChronoStratigraphicScheme.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ChronoStratigraphy:1.0.0](reference-data/ChronoStratigraphy.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--ChronoStratigraphy:1.1.0](reference-data/ChronoStratigraphy.1.1.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CollectionPurpose:1.0.0](reference-data/CollectionPurpose.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ColumnBasedTableType:1.0.0](reference-data/ColumnBasedTableType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ColumnBasedTableType:1.0.0](reference-data/ColumnBasedTableType.1.0.0.md)|data.KeyColumns[]|object (default)|-|
@@ -1694,6 +1696,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--SpatialParameterType:1.0.0](reference-data/SpatialParameterType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--StandardsOrganisation:1.0.0](reference-data/StandardsOrganisation.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0](reference-data/StratigraphicColumnRankUnitType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0](reference-data/StratigraphicColumnRankUnitType.1.1.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--StratigraphicColumnValidityAreaType:1.0.0](reference-data/StratigraphicColumnValidityAreaType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--StratigraphicRoleType:1.0.0](reference-data/StratigraphicRoleType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--StringClass:1.0.0](reference-data/StringClass.1.0.0.md)|data.NameAlias[]|nested|-|

@@ -136,6 +136,7 @@ CalculationMethodType  →  NameAlias[].AliasNameTypeID
 CatalogMapStateType  →  NameAlias[].AliasNameTypeID
 CellShapeType  →  NameAlias[].AliasNameTypeID
 CementJobType  →  NameAlias[].AliasNameTypeID
+ChronoStratigraphicScheme  →  NameAlias[].AliasNameTypeID
 ChronoStratigraphy  →  NameAlias[].AliasNameTypeID
 CollectionPurpose  →  NameAlias[].AliasNameTypeID
 ColumnBasedTableType  →  NameAlias[].AliasNameTypeID

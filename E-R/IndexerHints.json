@@ -1827,7 +1827,13 @@
   "osdu:wks:reference-data--CementJobType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--ChronoStratigraphicScheme:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--ChronoStratigraphy:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ChronoStratigraphy:1.1.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--CollectionPurpose:1.0.0": {
@@ -2605,6 +2611,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--StratigraphicColumnValidityAreaType:1.0.0": {
