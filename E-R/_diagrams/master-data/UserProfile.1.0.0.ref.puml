@@ -1,0 +1,40 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "UserProfile Referenced-by View" <<rectangle>>
+{
+class "<size:16>UserProfile</size>" as UserProfile <<master-data>>
+left to right direction
+class "UserProfile" <<master-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "UserProfile" <<master-data>> {
+UserProfilePredecessorID
+}
+}
+"MasterData" -->  "UserProfile"
+abstract "AbstractMaster" <<Abstraction>>
+"UserProfile" -right-|>  "AbstractMaster"
+}
+@enduml

@@ -163,6 +163,12 @@
     "SoftwareSpecifications[]": "flattened",
     "ActivityStates[]": "flattened"
   },
+  "osdu:wks:AbstractWPCActivity:1.2.1": {
+    "Parameters[]": "nested",
+    "Parameters[].Keys[]": "object",
+    "SoftwareSpecifications[]": "flattened",
+    "ActivityStates[]": "flattened"
+  },
   "osdu:wks:AbstractWPCGroupType:1.0.0": {
     "Artefacts[]": "flattened",
     "TechnicalAssurances[]": "nested",
@@ -1418,6 +1424,15 @@
     "data.ProjectSpecifications[]": "flattened",
     "data.ProjectStates[]": "flattened",
     "data.SurveySections[]": "object"
+  },
+  "osdu:wks:master-data--UserProfile:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.UserDataGovernanceRoles[]": "nested"
   },
   "osdu:wks:master-data--Well:1.0.0": {
     "data.NameAliases[]": "nested",
