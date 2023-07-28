@@ -280,6 +280,7 @@
 |&rarr; [`osdu:wks:master-data--SurveyProgram:1.0.0`](../master-data/SurveyProgram.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--SurveyProgram:1.1.0`](../master-data/SurveyProgram.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--SurveyProgram:1.2.0`](../master-data/SurveyProgram.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--UserProfile:1.0.0`](../master-data/UserProfile.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--Well:1.0.0`](../master-data/Well.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Well:1.1.0`](../master-data/Well.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Well:1.2.0`](../master-data/Well.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -908,8 +909,8 @@
 |&rarr; [`osdu:wks:reference-data--ReservoirEstimatedVolumeType:1.0.0`](../reference-data/ReservoirEstimatedVolumeType.1.0.0.md)|Changes: Differences: Different values for x-osdu-review-status|PUBLISHED|DEVELOPMENT|
  
 # Summary of New Schemas
-**Number of new Schemas: 7**
- 
+**Number of new Schemas: 8**
+
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractCommonResources:1.0.1`](../abstract/AbstractCommonResources.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
@@ -917,5 +918,6 @@
 |&rarr; [`osdu:wks:AbstractVectorHeaderMapping:1.1.0`](../abstract/AbstractVectorHeaderMapping.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractWPCActivity:1.2.1`](../abstract/AbstractWPCActivity.1.2.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--FileCollection.SEGY:1.2.0`](../dataset/FileCollection.SEGY.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--UserProfile:1.0.0`](../master-data/UserProfile.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0`](../reference-data/ParentMatchingRuleSets.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ResourceSecurityClassification:1.0.1`](../reference-data/ResourceSecurityClassification.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

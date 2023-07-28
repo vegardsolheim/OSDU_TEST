@@ -77,6 +77,7 @@ SeismicAcquisitionSurvey  →  TechnicalAssurances[].Reviewers[].DataGovernanceR
 SeismicProcessingProject  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 StorageFacility  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 SurveyProgram  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+UserProfile  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Well  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellActivity  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellActivityProgram  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
@@ -157,7 +158,14 @@ WellboreMarkerSet  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleType
 WellboreTrajectory  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 }
 }
+package "master-data Entities" as MasterData <<frame>>
+{
+class "UserProfile" <<master-data>> {
+UserDataGovernanceRoles[].DataGovernanceRoleTypeID
+}
+}
 "Abstract" -->  "DataGovernanceRoleType"
+"MasterData" -->  "DataGovernanceRoleType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "DataGovernanceRoleType" -right-|>  "AbstractReferenceType"
 }

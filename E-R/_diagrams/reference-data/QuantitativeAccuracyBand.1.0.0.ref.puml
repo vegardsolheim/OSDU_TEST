@@ -75,6 +75,7 @@ SeismicAcquisitionSurvey  →  SpatialLocation.QuantitativeAccuracyBandID
 SeismicProcessingProject  →  SpatialLocation.QuantitativeAccuracyBandID
 StorageFacility  →  SpatialLocation.QuantitativeAccuracyBandID
 SurveyProgram  →  SpatialLocation.QuantitativeAccuracyBandID
+UserProfile  →  SpatialLocation.QuantitativeAccuracyBandID
 Well  →  SpatialLocation.QuantitativeAccuracyBandID
 WellActivity  →  SpatialLocation.QuantitativeAccuracyBandID
 WellActivityProgram  →  SpatialLocation.QuantitativeAccuracyBandID
