@@ -1,17 +1,25 @@
 import os
 import csv
+import pathlib
 from typing import Tuple, Union
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.EntityDependencies import EntityDependencies
 
 
-class Domain(object):
+class DomainConstants(object):
     NAME = 'Name'
     CODE = 'Code'
     DESCRIPTION = 'Description'
     PARENT_DOMAIN = 'ParentDomain'
     SUB_DOMAINS = 'SubDomains'
+    GT_ET = 'group-type--EntityType'
+    CONSUMED = 'Consumed'
+    L1 = 'L1'
+    L2 = 'L2'
+
+    
+class Domain(object):
 
     def __init__(self, name: str, code: str, description: str, parent_domain: Tuple[str, None]):
         self.__name = name
@@ -26,12 +34,12 @@ class Domain(object):
 
     def to_dict(self) -> dict:
         sub_domains = [dom.to_dict() for dom in self.__sub_domains]
-        result = {self.NAME: self.__name,
-                  self.DESCRIPTION: self.__description}
+        result = {DomainConstants.NAME: self.__name,
+                  DomainConstants.DESCRIPTION: self.__description}
         if self.__parent_domain:
-            result[self.PARENT_DOMAIN] = self.__parent_domain
+            result[DomainConstants.PARENT_DOMAIN] = self.__parent_domain
         if sub_domains:
-            result[self.SUB_DOMAINS] = sub_domains
+            result[DomainConstants.SUB_DOMAINS] = sub_domains
         return result
 
     def is_root(self) -> bool:
@@ -76,9 +84,9 @@ class DomainDescriptions(object):
             rid = record.get(Constants.SYS_ID)
             if data := record.get(Constants.SYS_DATA):
                 parent_id = data.get('ParentID')
-                name = data.get(Domain.NAME)
-                code = data.get(Domain.CODE)
-                description = data.get(Domain.DESCRIPTION)
+                name = data.get(DomainConstants.NAME)
+                code = data.get(DomainConstants.CODE)
+                description = data.get(DomainConstants.DESCRIPTION)
                 parent_id = parent_id[:-1] if parent_id else parent_id  # strip trailing :
                 domain = Domain(name, code, description, parent_id)
                 domains[rid] = domain
@@ -107,7 +115,7 @@ class DomainDescriptions(object):
         for domain in domains:
             DomainDescriptions.__report_sub_domain(domain)
             dom_path = DomainDescriptions.__sub_domain_path(domain.code)
-            rel_path = Utility.get_relative_path(dom_path, path)
+            rel_path = pathlib.Path(Utility.get_relative_path(dom_path, path)).as_posix()
             cells = [f'[{domain.name}]({rel_path})', domain.description.replace('\n', '<br>')]
             cell = DomainDescriptions.__sub_domains_to_cell(domain, path)
             cells.append(cell)
@@ -139,7 +147,7 @@ class DomainDescriptions(object):
         sds = []
         for sd in domain.sub_domains:
             target_path = DomainDescriptions.__sub_domain_path(sd.code)
-            rel_path = Utility.get_relative_path(target_path, path)
+            rel_path = pathlib.Path(Utility.get_relative_path(target_path, path)).as_posix()
             sds.append(f'<li>[{sd.name}]({rel_path})</li>')
         ul = f'<ul>{"".join(sds)}</ul>'
         return DomainDescriptions.COLLAPSIBLE.format(f'Sub Domains for {domain.name}', ul)
@@ -154,16 +162,16 @@ class DomainAssignment(object):
         return self.__e_t
 
     def data_domain_l1(self) -> str:
-        return self.__d_a.get(EntityDomainAssignments._L1, '')
+        return self.__d_a.get(DomainConstants.L1, '')
 
     def data_domain_l2(self) -> str:
-        return self.__d_a.get(EntityDomainAssignments._L2, '')
+        return self.__d_a.get(DomainConstants.L2, '')
 
     def data_domain(self) -> str:
         return self.data_domain_l2() or self.data_domain_l1()
 
     def consuming_domains(self) -> list[str]:
-        return self.__d_a.get(EntityDomainAssignments._CONSUMED, [])
+        return self.__d_a.get(DomainConstants.CONSUMED, [])
 
     def __str__(self):
         return f'{self.group_type__entity_type()}' \
@@ -177,7 +185,6 @@ class DomainAssignment(object):
 class EntityDomainAssignments(object):
     __GT = 'group-type'
     __NM = 'EntityType'
-    _GT_ET = 'group-type--EntityType'
     __ST = 'Status'
     __GC = 'Generated Comments'
     __MC = 'Manual Comments'
@@ -187,12 +194,9 @@ class EntityDomainAssignments(object):
     __P = 'P'
     __C = 'C'
     __CU = 'Cu'
-    _CONSUMED = 'Consumed'
     __CONSUMED_UNI = 'ConsumedUniversally'
     __SEP = '; '
     __DUPLICATION = ' duplication: '
-    _L1 = 'L1'
-    _L2 = 'L2'
 
     def __init__(self):
         path = os.path.join(Constants.SCHEMA_ROOT, '_doc', '_Domain', 'Domains-and-datatypes-Registry.csv')
@@ -260,16 +264,16 @@ class EntityDomainAssignments(object):
             else:
                 record[level] = domain
         elif cell == self.__C:
-            consumed = record.get(self._CONSUMED, [])
+            consumed = record.get(DomainConstants.CONSUMED, [])
             consumed.append(domain)
-            record[self._CONSUMED] = consumed
+            record[DomainConstants.CONSUMED] = consumed
         elif cell == self.__CU:
             consumed = record.get(self.__CONSUMED_UNI, [])
             consumed.append(domain)
             record[self.__CONSUMED_UNI] = consumed
 
     def __check_uniformly_consumed(self, record: dict):
-        consumed = record.get(self._CONSUMED, [])
+        consumed = record.get(DomainConstants.CONSUMED, [])
         for key, values in record.items():
             if key == self.__CONSUMED_UNI:
                 for value in values:
@@ -277,7 +281,7 @@ class EntityDomainAssignments(object):
                         if domain != value and domain.split('.')[0] == value and domain not in consumed:
                             consumed.append(domain)
         if consumed:
-            record[self._CONSUMED] = consumed
+            record[DomainConstants.CONSUMED] = consumed
 
     def save(self, path):
         with open(path, 'w', newline='') as csv_file:
@@ -300,7 +304,7 @@ class EntityDomainAssignments(object):
                 i = self.__columns[v]
                 row[i] = self.__P
                 ok = True
-            elif k == self._CONSUMED:
+            elif k == DomainConstants.CONSUMED:
                 for d in v:
                     if d in self.__header.values():
                         i = self.__columns[d]
