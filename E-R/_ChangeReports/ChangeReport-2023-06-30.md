@@ -910,7 +910,7 @@
  
 # Summary of New Schemas
 **Number of new Schemas: 8**
-
+ 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractCommonResources:1.0.1`](../abstract/AbstractCommonResources.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
