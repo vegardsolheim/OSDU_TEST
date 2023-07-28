@@ -92,6 +92,7 @@ SeismicAcquisitionSurvey  →  NameAliases[].AliasNameTypeID
 SeismicProcessingProject  →  NameAliases[].AliasNameTypeID
 StorageFacility  →  NameAliases[].AliasNameTypeID
 SurveyProgram  →  NameAliases[].AliasNameTypeID
+UserProfile  →  NameAliases[].AliasNameTypeID
 Well  →  NameAliases[].AliasNameTypeID
 WellActivity  →  NameAliases[].AliasNameTypeID
 WellActivityProgram  →  NameAliases[].AliasNameTypeID

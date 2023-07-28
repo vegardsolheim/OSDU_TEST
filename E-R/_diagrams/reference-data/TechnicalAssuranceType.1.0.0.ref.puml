@@ -124,6 +124,8 @@ StorageFacility  →  TechnicalAssuranceTypeID
 StorageFacility  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SurveyProgram  →  TechnicalAssuranceTypeID
 SurveyProgram  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+UserProfile  →  TechnicalAssuranceTypeID
+UserProfile  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 Well  →  TechnicalAssuranceTypeID
 Well  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellActivity  →  TechnicalAssuranceTypeID
