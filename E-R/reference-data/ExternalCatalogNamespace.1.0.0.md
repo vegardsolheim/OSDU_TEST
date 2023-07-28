@@ -16,6 +16,7 @@ A namespace for a group of catalog records. This is used in conjunction with ext
 * Link to &rarr; [Generated Schema ExternalCatalogNamespace.1.0.0.json](../../Generated/reference-data/ExternalCatalogNamespace.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ExternalCatalogNamespace.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ExternalCatalogNamespace.1.0.0.json)
 * Link to &rarr; [Example Record ExternalCatalogNamespace.1.0.0.json](../../Examples/reference-data/ExternalCatalogNamespace.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
 * Link to worked examples in context &rarr; [Topic: UnitOfMeasure Look-Up/Association](../../Examples/WorkedExamples/UnitOfMeasureLookUp/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -164,6 +165,7 @@ A namespace for a group of catalog records. This is used in conjunction with ext
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [ParentMatchingRuleSets.1.0.0](ParentMatchingRuleSets.1.0.0.md) | NamespaceID | one |  |
+| Referred to by | [ParentMatchingRuleSets.1.1.0](ParentMatchingRuleSets.1.1.0.md) | NamespaceID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

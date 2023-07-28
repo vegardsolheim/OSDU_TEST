@@ -114,6 +114,7 @@ class ExampleGenerator(object):
         return parts[len(parts) - 1]
 
     def __get_typed_example(self, key: str, d_ref, p_type, p_example):
+        entity = os.path.splitext(os.path.basename(self.__schema_id))[0]
         if isinstance(p_type, dict) and Constants.TYPE in p_type:
             p_type = p_type[Constants.TYPE]
         if p_type == Constants.STRING:
@@ -132,14 +133,23 @@ class ExampleGenerator(object):
                 self.__handle_meta_candidates(key, unit)
             except ValueError as err:
                 if self.__report_warnings:
-                    entity = os.path.splitext(os.path.basename(self.__schema_id))[0]
                     Logger.log_error_or_warning(f'Error in {entity}: converting example value: {err}')
                 v = -123.0
             return v
         elif p_type == 'integer':
-            return int(p_example)
+            try:
+                return int(p_example)
+            except ValueError as err:
+                if self.__report_warnings:
+                    Logger.log_error_or_warning(f'Error in {entity}: converting example value: {err}')
+                return -999
         elif p_type == 'boolean':
-            return bool(p_example)
+            try:
+                return bool(p_example)
+            except ValueError as err:
+                if self.__report_warnings:
+                    Logger.log_error_or_warning(f'Error in {entity}: converting example value: {err}')
+                return False
         return p_example
 
     def __get_definition_by_ref(self, reference):
@@ -246,13 +256,38 @@ class ExampleGenerator(object):
             return s_fragment[Constants.ENUM][0]
         elif Constants.FORMAT in s_fragment:
             fmt = s_fragment[Constants.FORMAT]
-            return '2020-02-13T09:13:15.55Z' if fmt == 'date-time' else '2020-02-13'
+            return self.__create_example_for_format(fmt)
         elif Constants.TITLE in s_fragment:
             return f'Example {s_fragment[Constants.TITLE]}'
         else:
             kps = key.split('.')
             k = kps[len(kps) - 1].replace('[]', '')
             return f'Example {k}'
+
+
+    @staticmethod
+    def __create_example_for_format(fmt: str) -> str:
+        if fmt == 'date-time':
+            return '2020-02-13T09:13:15.55Z'
+        elif fmt == 'date':
+            return '2020-02-13'
+        elif fmt == 'time':
+            return '11:13:15.55+02:00'
+        elif 'email' in fmt:
+            return 'James.Jackson@company.com'
+        elif 'host' in fmt or fmt == 'ipv4':
+            return '192.168.123.132'
+        elif fmt == 'ipv6':
+            return '2001:0db8:85a3:0000:0000:8a2e:0370:7334'
+        elif fmt == 'uri' or fmt == 'iri':
+            return 'http://www.ietf.org/rfc/rfc2396.txt'
+        elif 'ri-reference' in fmt:
+            return 'http://www.example.org/D%C3%BCrst'
+        elif 'template' in fmt:
+            return 'http://www.example.com/foo{?query,number}'
+        elif fmt == 'regex':
+            return '^[0-9a-fA-F]{32}'
+        return f'Example {fmt}'
 
     @staticmethod
     def __is_base_type_array_item(schema_fragment):

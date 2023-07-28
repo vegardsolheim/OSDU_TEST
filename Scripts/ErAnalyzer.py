@@ -22,10 +22,11 @@ from Scripts.EntityInfo import EntityInfo
 from Scripts.LocalRepo import LocalRepo
 from Scripts.ChangeReport import ChangeReport
 
-class ErAnalyzerArguments(object):
+class ErAnalyzerArguments(argparse.Namespace):
     SUPPRESS_V = 'AbstractCommonResources,AbstractFeatureCollection,AbstractAnyCrsFeatureCollection,AbstractMetaItem'
 
     def __init__(self):
+        super().__init__()
         self.e = None
         self.priority = 'Published,Authoring'
         self.g = False
@@ -33,6 +34,8 @@ class ErAnalyzerArguments(object):
         self.ref_val_workbooks = False
         self.review_template = None
         self.suppress = self.SUPPRESS_V
+        self.drop_diagrams = False
+        self.only_milestone = False
 
 
 class ErAnalyzer(object):
@@ -60,6 +63,10 @@ class ErAnalyzer(object):
                                 help=f'suppress property expansion for this comma-separated type list. '
                                      f'Default: {ErAnalyzerArguments.SUPPRESS_V}',
                                 default=ErAnalyzerArguments.SUPPRESS_V)
+            parser.add_argument('-drop_diagrams', type=str, help='Drop the generation if diagrams.',
+                                default=None)
+            parser.add_argument('-only_milestone', type=str, help='Only update markdown for new entities in milestone.',
+                                default=None)
 
             arguments = parser.parse_args()
         elif isinstance(in_app, ErAnalyzerArguments):
@@ -77,6 +84,7 @@ class ErAnalyzer(object):
         self.main_entity = None
         self.group_type = None
         self.abstract_type = False
+        self.arguments = arguments
         self.pub_proposed_priority = arguments.priority.split(',')
         if arguments.skip:
             match = arguments.skip.replace('*', '.+')
@@ -85,11 +93,13 @@ class ErAnalyzer(object):
             self.skip_filter = re.compile('.+Type')  # drop all entities with Type in the name
         self.do_all = arguments.e is None
         entities = self.__all_entities() if self.do_all else arguments.e.split(',')
-        Progress.DOCUMENTATIONS_RANGE = 2 * len(entities)
+        multiplier = 1 if arguments.drop_diagrams else 2
+        Progress.DOCUMENTATIONS_RANGE = multiplier * len(entities)
         # round 1, make e-r puml
-        Logger.stage_info_push('E-R Diagrams')
-        self.__create_e_r_diagrams(entities)
-        Logger.stage_info_pop()
+        if not arguments.drop_diagrams:
+            Logger.stage_info_push('E-R Diagrams')
+            self.__create_e_r_diagrams(entities)
+            Logger.stage_info_pop()
         Logger.stage_info_push('Markdown')
         self.__create_reports(entities)
         Logger.stage_info_pop()
@@ -121,13 +131,14 @@ class ErAnalyzer(object):
             Report.ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
             workbook_reader = ReferenceValueManifestReader(self.pub_proposed_priority)
             for entity in entities:
-                if not Constants.skip_this(entity):
+                if self.__do_reporting(entity):
                     print(f'Working on markdown for {entity}')
                     dependencies = self.entity_dependencies.get(entity, None)
                     Report(entity, dependencies, workbook_reader, self.suppressed_items)
                 Progress.increment_documentations()
-            IndexerHintsReport.save(Report.ENTITY_TYPE_TO_MD)
-            VirtualPropertiesReport.save(Report.ENTITY_TYPE_TO_MD)
+            if not self.arguments.only_milestone:
+                IndexerHintsReport.save(Report.ENTITY_TYPE_TO_MD)
+                VirtualPropertiesReport.save(Report.ENTITY_TYPE_TO_MD)
             do_reporting = Report.ENTITY_TYPE_TO_MD.re_run_flag and count < 2
             if do_reporting:
                 Logger.report(report_spelling=False)
@@ -135,6 +146,14 @@ class ErAnalyzer(object):
                 count += 1  # emergency break
         Report.create_e_r_readme()
         ChangeReport.update_change_report_links()  # now that we have the md files, make the missing links
+
+    def __do_reporting(self, entity_version: str) -> bool:
+        if Constants.skip_this(entity_version):
+            return False
+        if self.arguments.only_milestone:
+            if kind := self.entity_dependencies.get(entity_version, {}).get(Constants.SYS_KIND, ''):
+                return not SchemaInfo.is_in_remote(kind)
+        return True
 
     @staticmethod
     def __all_entities():

@@ -370,7 +370,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Coordinate-Reference-System-CRS"></a>
 * **Coordinate Reference System (CRS)**
   * **Coordinate Reference System (CRS)**<br>
-    (IOGP/EPSG) Coordinate system that is related to an object by a datum.      1. Note: for 'geodetic datum' and 'vertical datum', the object will be the Earth.      2. Note: 'coordinate reference system' is normally abbreviated to CRS.      3. Note: types of CRS distinguished in ISO 19111 are: 'geodetic CRS', 'projected CRS', 'vertical CRS', and 'engineering CRS'. In the EPSG Dataset 'geodetic CRS' is sub-divided into 'geocentric CRS', 'geographic 3D CRS', and 'geographic 2D CRS'.
+    (IOGP/EPSG) Coordinate system that is related to an object by a datum.
+      1. Note: for 'geodetic datum' and 'vertical datum', the object will be the Earth.
+      2. Note: 'coordinate reference system' is normally abbreviated to CRS.
+      3. Note: types of CRS distinguished in ISO 19111 are: 'geodetic CRS', 'projected CRS', 'vertical CRS', and 'engineering CRS'. In the EPSG Dataset 'geodetic CRS' is sub-divided into 'geocentric CRS', 'geographic 3D CRS', and 'geographic 2D CRS'.
   * **Coordinate Reference System (CRS)**<br>
     (OSDU) Along the IOGP/EPSG definition of Coordinate Reference System, in OSDU represented as a reference-data schema and their values or records.<br>
       &rarr; _Schema Usage Guide:_ [4.3.3 Conventions for CoordinateReferenceSystem and CoordinateTransformation](04-FrameOfReference.md#433-conventions-for-coordinatereferencesystem-and-coordinatetransformation)   <br>&rarr; _OSDU types/schemas:_ [reference-data--CoordinateReferenceSystem](../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md)
@@ -720,7 +723,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="File-Collection-SEGY"></a>
 * **File Collection SEGY**<br>
   (OSDU entity type **FileCollection.SEGY** in group-type dataset) Description: _A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.2.0.md)
 <a name="File-Collection-Slb-Open-ZGY"></a>
 * **File Collection Slb Open ZGY**<br>
   (OSDU entity type **FileCollection.Slb.OpenZGY** in group-type dataset) Description: _The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation._<br>
@@ -1056,6 +1059,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **In SAR Processing Type**<br>
   (OSDU entity type **InSARProcessingType** in group-type reference-data) Description: _Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--InSARProcessingType](../../E-R/reference-data/InSARProcessingType.1.0.0.md)
+<a name="Index-Extensions"></a>
+* **Index Extensions**<br>
+  (Configuration) Indexing is based on the entity schema definitions. Schema defined properties are automatically indexed, except for arrays of objects (see `x-osdu-indexing`).<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.6.2 Index Extensibility](93-OSDU-Schemas.md#appendix-d62-index-extensibility)   <br>&rarr; _OSDU types/schemas:_ [reference-data--IndexPropertyPathConfiguration](../../E-R/reference-data/IndexPropertyPathConfiguration.1.0.0.md)
 <a name="Index-Property-Path-Configuration"></a>
 * **Index Property Path Configuration**<br>
   (OSDU entity type **IndexPropertyPathConfiguration** in group-type reference-data) Description: _IndexPropertyPathConfiguration contains the de-normalization configuration settings for the Search index. The record id contains the kind so that there is a unique relationship between the kind and the kind's index extensions._<br>
@@ -1423,7 +1430,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Parent-Matching-Rule-Sets"></a>
 * **Parent Matching Rule Sets**<br>
   (OSDU entity type **ParentMatchingRuleSets** in group-type reference-data) Description: _Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ParentMatchingRuleSets](../../E-R/reference-data/ParentMatchingRuleSets.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--ParentMatchingRuleSets](../../E-R/reference-data/ParentMatchingRuleSets.1.1.0.md)
 <a name="Parish"></a>
 * **Parish**<br>
   (GeoPoliticalEntityType) Area governed by a Parish-like related system. Parish is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -2533,6 +2540,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Urban area**<br>
   (GeoPoliticalEntityType) Area governed by a Urban area-like related system. Urban Area is represented as GeoPoliticalEntityType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.1.0.md)
+<a name="User-Profile"></a>
+* **User Profile**<br>
+  (OSDU entity type **UserProfile** in group-type master-data) Description: _A user profile for an individual using the OSDU data platform. This profile represents one given instance of the user activation._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--UserProfile](../../E-R/master-data/UserProfile.1.0.0.md)
 
 Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 

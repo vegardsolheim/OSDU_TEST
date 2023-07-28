@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# ReservoirEstimatedVolumeType [Status: Pending]
+# ReservoirEstimatedVolumeType [Status: Accepted]
 The discriminator type to scope work-product-component--ReservoirEstimatedVolumes to either in-place or technical recoverable volume.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReservoirEstimatedVolumeType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [ReservoirEstimatedVolumeType.1.0.0.xlsx](../../ReferenceValues/Authoring/ReservoirEstimatedVolumeType.1.0.0.xlsx)

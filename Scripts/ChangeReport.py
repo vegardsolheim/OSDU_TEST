@@ -157,6 +157,8 @@ class MigrationGuide(object):
         superseded = EntityDependencies.ENTITY_DEPENDENCIES.get(entity, {}).get(Constants.SUPERSEDED_BY)
         if not superseded and force:
             superseded = entity
+        if superseded not in EntityDependencies.ENTITY_DEPENDENCIES:  # happens for merged reference value lists
+            return
         if superseded and (superseded != entity or force):
             folder = os.path.dirname(md_path)
             ev = os.path.basename(md_path)
@@ -709,10 +711,13 @@ class ChangeReport(object):
         result = ''
         comparer = SemanticVersionComparison(older, younger)
         if older != '' and comparer.is_versioned():
-            print(f'Checking {comparer.report_context()}')
-            Logger.stage_info_push(f'Checking {comparer.report_context()}')
-            errors = BreakingChangeDetection.execute_comparison(older, younger)
-            if len(errors) > 0:
+            kind = Constants.kind_from_file_path(younger)
+            skip = SchemaInfo.is_in_remote(kind)
+            action = 'Skipping' if skip else 'Checking'
+            print(f'{action} {comparer.report_context()}')
+            Logger.stage_info_push(f'{action} {comparer.report_context()}')
+            errors = BreakingChangeDetection.execute_comparison(older, younger) if not skip else []
+            if errors:
                 result = f'Error: breaking change: {comparer.report_context()}'
                 Logger.log_error_or_warning(result)
                 all_errors = '\n'.join(errors)

@@ -69,6 +69,8 @@ One step/interval in an Activity's or ProjectActivity's state.
 | Included by | [AbstractWPCActivity.1.1.0](AbstractWPCActivity.1.1.0.md) | LastActivityState | one |  |
 | Included by | [AbstractWPCActivity.1.2.0](AbstractWPCActivity.1.2.0.md) | ActivityStates[] | many (as array) |  |
 | Included by | [AbstractWPCActivity.1.2.0](AbstractWPCActivity.1.2.0.md) | LastActivityState | one |  |
+| Included by | [AbstractWPCActivity.1.2.1](AbstractWPCActivity.1.2.1.md) | ActivityStates[] | many (as array) |  |
+| Included by | [AbstractWPCActivity.1.2.1](AbstractWPCActivity.1.2.1.md) | LastActivityState | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

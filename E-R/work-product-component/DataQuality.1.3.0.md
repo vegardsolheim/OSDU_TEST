@@ -12,6 +12,7 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 * Supported formats: `csv`
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--DataQuality:2.0.0`](DataQuality.2.0.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--DataQuality:1.3.0` &rarr; `osdu:wks:work-product-component--DataQuality:2.0.0`](../../Guides/MigrationGuides/M19/work-product-component--DataQuality.1.3.0.md)
+* **Migration Guide (M19)** [`osdu:wks:work-product-component--DataQuality:1.2.0` &rarr; `osdu:wks:work-product-component--DataQuality:1.3.0`](../../Guides/MigrationGuides/M19/work-product-component--DataQuality.1.2.0.md)
 * Link to &rarr; Proposal workbook [DataQuality.1.3.0.xlsx](../../Proposals/work-product-component/DataQuality.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DataQuality.1.3.0.json](../../Authoring/work-product-component/DataQuality.1.3.0.json)
 * Link to &rarr; [Generated Schema DataQuality.1.3.0.json](../../Generated/work-product-component/DataQuality.1.3.0.json)
@@ -248,6 +249,8 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

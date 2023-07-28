@@ -70,6 +70,7 @@ The next controls are checkboxes regarding the proposal parsing, example record 
        during normal operation.
     2. unchecked means **_only uncommitted workbooks_** are parsed. If a proposal was committed before the schema
        generation was started, the checked option will make sure that the committed workbooks is re-parsed.
+    3. This option also forces a thorough testing of **all** schema upgrade resources. 
 
 2. **Proposal parsing is speculative**
     1. checked means that proposed properties with status Pending or blank (=unreviewed) are included in the schema
@@ -97,11 +98,24 @@ The next controls are checkboxes regarding the proposal parsing, example record 
     1. If checked, run integrity tests on all records in all manifests. This includes checking that no list refers to
        not-yet-existing records, duplicate record ids and checking the manifests against the schema kinds.
 
+### 4. Documentation Controls
+
+7. **Skip E-R diagram generation**
+    1. If checked, the entire generation of E-R diagrams (plantuml) is skipped.
+    2. This option should not be checked if new schemas are added or relationships of existing schemas are changed: This
+       will impact also diagrams of schemas not changed in this milestone.
+8. **Only md new in milestone**
+    1. If checked, only markdown pages for new schemas in a given milestone (not yet existing in the community mirror
+       site). **Use with care - for incremental schema versions it is required to run unchecked at least once to create
+       and link to the migration pages.**
+    2. If checked, this option also skips thorough testing of schema upgrade resources, which are not new in this
+       milestone.
+
 Back to the [TOC](#TOC)
 
 ## Schema Generation Phases
 
-There are 4 phases, which can be enabled or disabled individually by checkboxes.
+There are 6 phases, which can be enabled or disabled individually by checkboxes.
 
 ### 1. Run Schema Generation
 
@@ -132,6 +146,14 @@ If the checkbox next to the label is
 2. disabled, then the example validation/creation is skipped. This is useful in the early phases of the schema
    proposal work.
 
+Two additional checkboxes control whether to
+
+* Validate WorkedExamples
+* Create auto-generated examples
+
+If both options are selected all auto-generated examples are re-created, otherwise auto-generated examples are only
+created for new schemas, which have not been published to the OSDU mirror site (new schemas for the current milestone).
+
 ### 4. Documentation
 
 If the checkbox next to the label is
@@ -150,14 +172,12 @@ If the checkbox next to the label is
 
 ### 6. Schema Upgrades
 
-If the checkbox is enabled,
-
-1. enabled, then
+1. If the checkbox is enabled then
     1. default schema upgrade resources are created if they do not exist (JOLT instructions to change the record kind to
        the next version). Manually overwritten JOLT instructions are kept;
     2. the schema update resources are tested and the resulting upgraded record is validated against the (new) schema.
     3. Reference-value look-up tables are created for lists, which contain deprecated values and superseded values.
-2. disabled, then this step is skipped.
+2. If disabled, then this step is skipped.
 
 ---
 

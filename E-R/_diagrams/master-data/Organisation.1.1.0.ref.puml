@@ -141,6 +141,8 @@ StorageFacility  →  NameAliases[].DefinitionOrganisationID
 StorageFacility  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SurveyProgram  →  NameAliases[].DefinitionOrganisationID
 SurveyProgram  →  TechnicalAssurances[].Reviewers[].OrganisationID
+UserProfile  →  NameAliases[].DefinitionOrganisationID
+UserProfile  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Well  →  NameAliases[].DefinitionOrganisationID
 Well  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellActivity  →  NameAliases[].DefinitionOrganisationID
@@ -704,6 +706,10 @@ SampleOwnerID
 }
 class "SurveyProgram" <<master-data>> {
 SurveySections[].SurveyCompanyID
+}
+class "UserProfile" <<master-data>> {
+UserCompanyID
+UserDataGovernanceRoles[].OrganisationID
 }
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>

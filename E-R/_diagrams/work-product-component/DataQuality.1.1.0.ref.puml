@@ -112,6 +112,8 @@ StorageFacility  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 StorageFacility  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 SurveyProgram  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 SurveyProgram  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+UserProfile  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+UserProfile  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 Well  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 Well  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 WellActivity  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
