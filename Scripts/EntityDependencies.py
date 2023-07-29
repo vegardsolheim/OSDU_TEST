@@ -1,6 +1,7 @@
 import itertools
 import json
 import os
+import pathlib
 import re
 import copy
 from typing import Union, Tuple
@@ -440,6 +441,29 @@ class EntityDependencies(object):
                         return result
         return result
 
+
+    @staticmethod
+    def get_e_r_markdown_path_for_kind(kind: str) -> str:
+        ei = EntityInfo.from_kind(kind)
+        if ei.is_ok():
+            fn = f'{ei.name_with_version()}.md'
+            path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, ei.group_type, fn)
+            return path
+        return ''
+
+    @staticmethod
+    def get_latest_e_r_mds_for_entity_key(group_type__entity_type: str, path: str) -> dict[str, str]:
+        result = {}
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
+        for key, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
+            key_wo_version = '.'.join(key.split('.')[:-3])
+            if key_wo_version == group_type__entity_type:
+                if latest_kind := EntityDependencies.latest_superseded_minor_version_kind(dep.get(Constants.SYS_KIND, '')):
+                    md_path = EntityDependencies.get_e_r_markdown_path_for_kind(latest_kind)
+                    rel_path = pathlib.Path(Utility.get_relative_path(md_path, path)).as_posix()
+                    result[latest_kind] = rel_path
+        return result
 
 class DomainAssociation(object):
     OTHER_DOMAINS = 'OtherDomains'

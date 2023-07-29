@@ -68,112 +68,6 @@ class Domain(object):
         return f'Domain {self.__code}'
 
 
-class DomainDescriptions(object):
-    ROOT_REPORT = 'Domains.md'
-    ROOT_PATH = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, ROOT_REPORT)
-    DOMAIN_FOLDER = '_SubDomains'
-    COLLAPSIBLE = '<details><summary>{}</summary>{}</details>'
-    __TABLE_HDR = ['# OSDU Domains', '',
-                   '| Domain Name | Description | Sub Domains |',
-                   '|-------------|-------------|-------------|']
-    NO_SUB_DOMAINS = 'No subdomains.'
-
-    def __init__(self):
-        path = os.path.join(Constants.REFERENCE_VALUES_REPO, *Constants.MANIFESTS_FOLDER,
-                            Constants.REFERENCE_DATA_GROUP_TYPE, 'FIXED', 'OsduDomain.1.0.0.json')
-        root_domains = []
-        self.root_domains = []
-        if not os.path.isfile(path):
-            return  # silently give up
-        records = Utility.load_json(path).get(Constants.MANIFEST_REF_DATA, [])
-        domains = {}
-        for record in records:
-            rid = record.get(Constants.SYS_ID)
-            if data := record.get(Constants.SYS_DATA):
-                parent_id = data.get('ParentID')
-                name = data.get(DomainConstants.NAME)
-                code = data.get(DomainConstants.CODE)
-                description = data.get(DomainConstants.DESCRIPTION)
-                parent_id = parent_id[:-1] if parent_id else parent_id  # strip trailing :
-                domain = Domain(name, code, description, parent_id)
-                domains[rid] = domain
-                if parent_id:
-                    if pd := domains.get(parent_id):
-                        pd.add_sub_domain(domain)
-                else:
-                    root_domains.append(domain)
-        self.root_domains = root_domains
-
-    def report(self):
-        lines = []
-        lines.extend(self.__TABLE_HDR)
-        self.__loop_over_subdomains(self.root_domains, os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER), lines)
-        path = os.path.join(self.ROOT_PATH)
-        Utility.save_md(lines, path)
-        # if self.root_domains:
-        #     lines.extend(self.__TABLE_HDR)
-        #     self.__loop_over_subdomains(self.root_domains, os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER),
-        #                                 lines)
-        #     path = os.path.join(self.ROOT_PATH)
-        #     Utility.save_md(lines, path)
-
-    @staticmethod
-    def __loop_over_subdomains(domains: list[Domain], path: str, lines: list[str]) -> bool:
-        sub_domain_found = False
-        for domain in domains:
-            DomainDescriptions.__report_sub_domain(domain)
-            dom_path = DomainDescriptions.__sub_domain_path(domain.code)
-            rel_path = pathlib.Path(Utility.get_relative_path(dom_path, path)).as_posix()
-            cells = [f'[{domain.name}]({rel_path})', domain.description.replace('\n', '<br>')]
-            cell = DomainDescriptions.__sub_domains_to_cell(domain, path)
-            if cell != DomainDescriptions.NO_SUB_DOMAINS:
-                cells.append(cell)
-                sub_domain_found = True
-            lines.append(f'| {" | ".join(cells)} |')
-        return sub_domain_found
-
-    @staticmethod
-    def __report_sub_domain(domain: Domain):
-        details = False
-        if domain.sub_domains:
-            lines = [f'# Domain {domain.name}', '']
-            path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, DomainDescriptions.DOMAIN_FOLDER)
-            table = []
-            if DomainDescriptions.__loop_over_subdomains(domain.sub_domains, path, table):
-                with_sub_domains = ['| Subdomain Name | Description | Sub Domains |',
-                                    '|----------------|-------------|-------------|']
-                lines.extend(with_sub_domains)
-            else:
-                without_sub_domains = ['| Subdomain Name | Description |',
-                                       '|----------------|-------------|']
-                lines.extend(without_sub_domains)
-            lines.extend(table)
-        else:
-            details = True
-            lines = [f'# Sub Domain {domain.name}', '', f'**Description:** {domain.description}']
-        if details:
-            lines.extend(['', 'Details to follow.'])
-        path = DomainDescriptions.__sub_domain_path(domain.code)
-        Utility.save_md(lines, path)
-
-    @staticmethod
-    def __sub_domain_path(code: str) -> str:
-        return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, DomainDescriptions.DOMAIN_FOLDER,
-                            f'Domain-{code}.md')
-
-    @staticmethod
-    def __sub_domains_to_cell(domain: Domain, path: str) -> str:
-        if not domain.sub_domains:
-            return DomainDescriptions.NO_SUB_DOMAINS
-        sds = []
-        for sd in domain.sub_domains:
-            target_path = DomainDescriptions.__sub_domain_path(sd.code)
-            rel_path = pathlib.Path(Utility.get_relative_path(target_path, path)).as_posix()
-            sds.append(f'<li>[{sd.name}]({rel_path})</li>')
-        ul = f'<ul>{"".join(sds)}</ul>'
-        return DomainDescriptions.COLLAPSIBLE.format(f'Sub Domains for {domain.name}', ul)
-
-
 class DomainAssignment(object):
     def __init__(self, group_type__entity_type: str, from_dict: dict):
         self.__e_t = group_type__entity_type
@@ -200,7 +94,7 @@ class DomainAssignment(object):
                f';ConsumedBy={",".join(self.consuming_domains())}'
 
     def __repr__(self):
-        return 'DomainAssignment'
+        return f'DomainAssignment {self.group_type__entity_type()}'
 
 
 class EntityDomainAssignments(object):
@@ -218,6 +112,8 @@ class EntityDomainAssignments(object):
     __CONSUMED_UNI = 'ConsumedUniversally'
     __SEP = '; '
     __DUPLICATION = ' duplication: '
+    __LINK = '[{}]({})'
+
 
     def __init__(self):
         path = os.path.join(Constants.SCHEMA_ROOT, '_doc', '_Domain', 'Domains-and-datatypes-Registry.csv')
@@ -236,6 +132,23 @@ class EntityDomainAssignments(object):
                         self.__set_header(row)
                     else:
                         self.__set_entity_row(row)
+
+    def report_entity(self, domain: Domain, path: str) -> list[str]:
+        lines = []
+        for da in self.__domain_assignments.values():
+            if domain.code == da.data_domain():
+                if kind_path_dict := \
+                        EntityDependencies.get_latest_e_r_mds_for_entity_key(da.group_type__entity_type(),
+                                                                             os.path.dirname(path)):
+                    lines.extend(
+                        f'* {self.__LINK.format(kind, path)}'
+                        for kind, path in kind_path_dict.items()
+                    )
+        if lines:
+            lines = ['', f'## Types Governed by the "{domain.name}" Data Domain', '', *lines]
+        return lines
+
+    def augment_domain_assignment(self):
         p = f'{self.__path}.csv'
         self.__augment_entity_list()
         self.save(p)
@@ -369,6 +282,118 @@ class EntityDomainAssignments(object):
             if i > 0 and gt_to_process and et not in self.__assignments:
                 self.__assignments[et] = {}
                 self.__domain_assignments[et] = DomainAssignment(et, {})
+
+
+class DomainDescriptions(object):
+    __E_D_ASSIGNMENTS = EntityDomainAssignments()
+    ROOT_REPORT = 'Domains.md'
+    ROOT_PATH = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, ROOT_REPORT)
+    DOMAIN_FOLDER = '_SubDomains'
+    COLLAPSIBLE = '<details><summary>{}</summary>{}</details>'
+    __TABLE_HDR = ['# OSDU Domains', '',
+                   '| Domain Name | Description | Sub Domains |',
+                   '|-------------|-------------|-------------|']
+    NO_SUB_DOMAINS = 'No subdomains.'
+
+    def __init__(self):
+        path = os.path.join(Constants.REFERENCE_VALUES_REPO, *Constants.MANIFESTS_FOLDER,
+                            Constants.REFERENCE_DATA_GROUP_TYPE, 'FIXED', 'OsduDomain.1.0.0.json')
+        root_domains = []
+        self.root_domains = []
+        if not os.path.isfile(path):
+            return  # silently give up
+        records = Utility.load_json(path).get(Constants.MANIFEST_REF_DATA, [])
+        domains = {}
+        for record in records:
+            rid = record.get(Constants.SYS_ID)
+            if data := record.get(Constants.SYS_DATA):
+                parent_id = data.get('ParentID')
+                name = data.get(DomainConstants.NAME)
+                code = data.get(DomainConstants.CODE)
+                description = data.get(DomainConstants.DESCRIPTION)
+                parent_id = parent_id[:-1] if parent_id else parent_id  # strip trailing :
+                domain = Domain(name, code, description, parent_id)
+                domains[rid] = domain
+                if parent_id:
+                    if pd := domains.get(parent_id):
+                        pd.add_sub_domain(domain)
+                else:
+                    root_domains.append(domain)
+        self.root_domains = root_domains
+        DomainDescriptions.__E_D_ASSIGNMENTS = EntityDomainAssignments()
+
+    def report(self):
+        lines = []
+        lines.extend(self.__TABLE_HDR)
+        self.__loop_over_subdomains(self.root_domains, os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER), lines)
+        path = os.path.join(self.ROOT_PATH)
+        Utility.save_md(lines, path)
+        # if self.root_domains:
+        #     lines.extend(self.__TABLE_HDR)
+        #     self.__loop_over_subdomains(self.root_domains, os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER),
+        #                                 lines)
+        #     path = os.path.join(self.ROOT_PATH)
+        #     Utility.save_md(lines, path)
+
+    @staticmethod
+    def __loop_over_subdomains(domains: list[Domain], path: str, lines: list[str]) -> bool:
+        sub_domain_found = False
+        for domain in domains:
+            DomainDescriptions.__report_sub_domain(domain)
+            dom_path = DomainDescriptions.__sub_domain_path(domain.code)
+            rel_path = pathlib.Path(Utility.get_relative_path(dom_path, path)).as_posix()
+            cells = [f'[{domain.name}]({rel_path})', domain.description.replace('\n', '<br>')]
+            cell = DomainDescriptions.__sub_domains_to_cell(domain, path)
+            if cell != DomainDescriptions.NO_SUB_DOMAINS:
+                cells.append(cell)
+                sub_domain_found = True
+            lines.append(f'| {" | ".join(cells)} |')
+        return sub_domain_found
+
+    @staticmethod
+    def __report_sub_domain(domain: Domain):
+        details = False
+        if domain.sub_domains:
+            lines = [f'# Domain {domain.name}', '']
+            path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, DomainDescriptions.DOMAIN_FOLDER)
+            table = []
+            if DomainDescriptions.__loop_over_subdomains(domain.sub_domains, path, table):
+                with_sub_domains = ['| Subdomain Name | Description | Sub Domains |',
+                                    '|----------------|-------------|-------------|']
+                lines.extend(with_sub_domains)
+            else:
+                without_sub_domains = ['| Subdomain Name | Description |',
+                                       '|----------------|-------------|']
+                lines.extend(without_sub_domains)
+            lines.extend(table)
+        else:
+            details = True
+            lines = [f'# Sub Domain {domain.name}', '', f'**Description:** {domain.description}']
+        path = DomainDescriptions.__sub_domain_path(domain.code)
+        if details:
+            if er_lines := DomainDescriptions.__E_D_ASSIGNMENTS.report_entity(domain, path):
+                lines.extend(er_lines)
+            else:
+                lines.extend(['', f'No specific types are defined for {domain.name}.'])
+
+        Utility.save_md(lines, path)
+
+    @staticmethod
+    def __sub_domain_path(code: str) -> str:
+        return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, DomainDescriptions.DOMAIN_FOLDER,
+                            f'Domain-{code}.md')
+
+    @staticmethod
+    def __sub_domains_to_cell(domain: Domain, path: str) -> str:
+        if not domain.sub_domains:
+            return DomainDescriptions.NO_SUB_DOMAINS
+        sds = []
+        for sd in domain.sub_domains:
+            target_path = DomainDescriptions.__sub_domain_path(sd.code)
+            rel_path = pathlib.Path(Utility.get_relative_path(target_path, path)).as_posix()
+            sds.append(f'<li>[{sd.name}]({rel_path})</li>')
+        ul = f'<ul>{"".join(sds)}</ul>'
+        return DomainDescriptions.COLLAPSIBLE.format(f'Sub Domains for {domain.name}', ul)
 
 
 if __name__ == '__main__':
