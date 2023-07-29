@@ -1,4 +1,4 @@
-# Sub Domain Well
+# Domain Well
 
 | Subdomain Name | Description |
 |----------------|-------------|
@@ -9,5 +9,3 @@
 | [Well Activity](Domain-Well.WellActivity.md) | An operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well.  |
 | [Materials](Domain-Well.Materials.md) | Consumable supplies that are physically used up or permanently altered during well construction or operations activities.  |
 | [Well Equipment](Domain-Well.WellEquipment.md) | Manufactured, non consumable and uniquely identifiable objects permanently installed in a well. |
-
-Details to follow.

@@ -134,8 +134,9 @@ class DomainDescriptions(object):
 
     @staticmethod
     def __report_sub_domain(domain: Domain):
+        details = False
         if domain.sub_domains:
-            lines = [f'# Sub Domain {domain.name}', '']
+            lines = [f'# Domain {domain.name}', '']
             path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, DomainDescriptions.DOMAIN_FOLDER)
             table = []
             if DomainDescriptions.__loop_over_subdomains(domain.sub_domains, path, table):
@@ -148,8 +149,10 @@ class DomainDescriptions(object):
                 lines.extend(without_sub_domains)
             lines.extend(table)
         else:
+            details = True
             lines = [f'# Sub Domain {domain.name}', '', f'**Description:** {domain.description}']
-        lines.extend(['', 'Details to follow.'])
+        if details:
+            lines.extend(['', 'Details to follow.'])
         path = DomainDescriptions.__sub_domain_path(domain.code)
         Utility.save_md(lines, path)
 

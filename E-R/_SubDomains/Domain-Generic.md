@@ -1,4 +1,4 @@
-# Sub Domain Generic
+# Domain Generic
 
 | Subdomain Name | Description |
 |----------------|-------------|
@@ -11,5 +11,3 @@
 | [Process Safety](Domain-Generic.ProcessSafety.md) | A disciplined framework for managing the integrity of operating systems and processes handling hazardous substances by applying good design principles, engineering, and operating practices. (AiCHE) |
 | [Project/Activity/Study Lifecycle](Domain-Generic.ProjectActivityStudyLifecycle.md) | Represents generic activities, projects, studies including involvements with data, physical facilities, business associates, etc.   |
 | [Catalogs](Domain-Generic.Catalogs.md) | Universal reference data that is not specific to a particular domain. |
-
-Details to follow.
