@@ -18,7 +18,7 @@ class DomainConstants(object):
     L1 = 'L1'
     L2 = 'L2'
 
-    
+
 class Domain(object):
 
     def __init__(self, name: str, code: str, description: str, parent_domain: Tuple[str, None]):
@@ -61,6 +61,12 @@ class Domain(object):
     def sub_domains(self) -> list:
         return self.__sub_domains
 
+    def __str__(self):
+        return self.__code
+
+    def __repr__(self):
+        return f'Domain {self.__code}'
+
 
 class DomainDescriptions(object):
     ROOT_REPORT = 'Domains.md'
@@ -70,6 +76,7 @@ class DomainDescriptions(object):
     __TABLE_HDR = ['# OSDU Domains', '',
                    '| Domain Name | Description | Sub Domains |',
                    '|-------------|-------------|-------------|']
+    NO_SUB_DOMAINS = 'No subdomains.'
 
     def __init__(self):
         path = os.path.join(Constants.REFERENCE_VALUES_REPO, *Constants.MANIFESTS_FOLDER,
@@ -111,24 +118,35 @@ class DomainDescriptions(object):
         #     Utility.save_md(lines, path)
 
     @staticmethod
-    def __loop_over_subdomains(domains: list[Domain], path: str, lines: list[str]):
+    def __loop_over_subdomains(domains: list[Domain], path: str, lines: list[str]) -> bool:
+        sub_domain_found = False
         for domain in domains:
             DomainDescriptions.__report_sub_domain(domain)
             dom_path = DomainDescriptions.__sub_domain_path(domain.code)
             rel_path = pathlib.Path(Utility.get_relative_path(dom_path, path)).as_posix()
             cells = [f'[{domain.name}]({rel_path})', domain.description.replace('\n', '<br>')]
             cell = DomainDescriptions.__sub_domains_to_cell(domain, path)
-            cells.append(cell)
+            if cell != DomainDescriptions.NO_SUB_DOMAINS:
+                cells.append(cell)
+                sub_domain_found = True
             lines.append(f'| {" | ".join(cells)} |')
+        return sub_domain_found
 
     @staticmethod
     def __report_sub_domain(domain: Domain):
         if domain.sub_domains:
-            lines = [f'# Sub Domain {domain.name}', '',
-                     '| Subdomain Name | Description | Sub Domains |',
-                     '|----------------|-------------|-------------|']
+            lines = [f'# Sub Domain {domain.name}', '']
             path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, DomainDescriptions.DOMAIN_FOLDER)
-            DomainDescriptions.__loop_over_subdomains(domain.sub_domains, path, lines)
+            table = []
+            if DomainDescriptions.__loop_over_subdomains(domain.sub_domains, path, table):
+                with_sub_domains = ['| Subdomain Name | Description | Sub Domains |',
+                                    '|----------------|-------------|-------------|']
+                lines.extend(with_sub_domains)
+            else:
+                without_sub_domains = ['| Subdomain Name | Description |',
+                                       '|----------------|-------------|']
+                lines.extend(without_sub_domains)
+            lines.extend(table)
         else:
             lines = [f'# Sub Domain {domain.name}', '', f'**Description:** {domain.description}']
         lines.extend(['', 'Details to follow.'])
@@ -143,7 +161,7 @@ class DomainDescriptions(object):
     @staticmethod
     def __sub_domains_to_cell(domain: Domain, path: str) -> str:
         if not domain.sub_domains:
-            return 'No subdomains.'
+            return DomainDescriptions.NO_SUB_DOMAINS
         sds = []
         for sd in domain.sub_domains:
             target_path = DomainDescriptions.__sub_domain_path(sd.code)
