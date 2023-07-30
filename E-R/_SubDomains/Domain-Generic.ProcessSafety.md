@@ -2,9 +2,12 @@
 
 [[_TOC_]]
 
-# Sub Domain Process Safety
+# Subdomain "Process Safety"
 
 **Description:** A disciplined framework for managing the integrity of operating systems and processes handling hazardous substances by applying good design principles, engineering, and operating practices. (AiCHE)
+
+* This subdomain belongs to the parent [Generic](Domain-Generic.md).
+* Back to [Domain overview](../Domains.md).
 
 ## Types Governed by the "Process Safety" Data Domain
 

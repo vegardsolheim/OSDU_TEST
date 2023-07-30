@@ -2,9 +2,12 @@
 
 [[_TOC_]]
 
-# Sub Domain Data Quality
+# Subdomain "Data Quality"
 
 **Description:** Covers all management aspects of the degree of usability of the enterprise’s data, including analysis and metrics, accuracy, assurance, governance, completeness and corrective/sustaining actions.
+
+* This subdomain belongs to the parent [Generic](Domain-Generic.md).
+* Back to [Domain overview](../Domains.md).
 
 ## Types Governed by the "Data Quality" Data Domain
 

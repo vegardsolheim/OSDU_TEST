@@ -2,9 +2,12 @@
 
 [[_TOC_]]
 
-# Sub Domain Well Equipment
+# Subdomain "Well Equipment"
 
 **Description:** Manufactured, non consumable and uniquely identifiable objects permanently installed in a well.
+
+* This subdomain belongs to the parent [Well](Domain-Well.md).
+* Back to [Domain overview](../Domains.md).
 
 ## Types Governed by the "Well Equipment" Data Domain
 

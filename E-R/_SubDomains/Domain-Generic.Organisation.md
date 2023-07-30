@@ -2,9 +2,12 @@
 
 [[_TOC_]]
 
-# Sub Domain Organisation
+# Subdomain "Organisation"
 
 **Description:** It is a company, person, consortium or regulatory body such as a jurisdiction, agency or government department.
+
+* This subdomain belongs to the parent [Generic](Domain-Generic.md).
+* Back to [Domain overview](../Domains.md).
 
 ## Types Governed by the "Organisation" Data Domain
 

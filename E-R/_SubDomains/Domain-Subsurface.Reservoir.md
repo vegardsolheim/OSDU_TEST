@@ -2,9 +2,12 @@
 
 [[_TOC_]]
 
-# Sub Domain Reservoir
+# Subdomain "Reservoir"
 
 **Description:** A network of porous and permeable subsurface rock bodies that store and transmit fluids within a natural pressure system.
+
+* This subdomain belongs to the parent [Subsurface](Domain-Subsurface.md).
+* Back to [Domain overview](../Domains.md).
 
 ## Types Governed by the "Reservoir" Data Domain
 

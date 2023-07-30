@@ -2,9 +2,12 @@
 
 [[_TOC_]]
 
-# Sub Domain Production Accounting
+# Subdomain "Production Accounting"
 
 **Description:** Production accounting involves the allocated reporting of all forms of material or energy production or generation, such as volumetric, mass, and energy data.
+
+* This subdomain belongs to the parent [Production](Domain-Production.md).
+* Back to [Domain overview](../Domains.md).
 
 ## Types Consumed by the "Production Accounting" Data Domain
 

@@ -2,9 +2,12 @@
 
 [[_TOC_]]
 
-# Sub Domain Production Optimization
+# Subdomain "Production Optimization"
 
 **Description:** Production optimization focuses on arranging of all forms of material or energy production in a manner that balances efficiency, cost & profits through proper planning and scheduling and operations.
+
+* This subdomain belongs to the parent [Production](Domain-Production.md).
+* Back to [Domain overview](../Domains.md).
 
 ## Types Consumed by the "Production Optimization" Data Domain
 

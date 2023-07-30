@@ -2,9 +2,12 @@
 
 [[_TOC_]]
 
-# Sub Domain Location
+# Subdomain "Location"
 
 **Description:** Describes the geodetic data (coordinates, datum, projection system) and the definition and data structures for geographically and/or political bounded areas.
+
+* This subdomain belongs to the parent [Generic](Domain-Generic.md).
+* Back to [Domain overview](../Domains.md).
 
 ## Types Governed by the "Location" Data Domain
 

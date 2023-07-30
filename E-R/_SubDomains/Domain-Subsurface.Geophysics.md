@@ -2,9 +2,12 @@
 
 [[_TOC_]]
 
-# Sub Domain Geophysics
+# Subdomain "Geophysics"
 
 **Description:** The physics of the Earth, especially its electrical, gravitational and magnetic fields and propagation of elastic (seismic) waves within it.
+
+* This subdomain belongs to the parent [Subsurface](Domain-Subsurface.md).
+* Back to [Domain overview](../Domains.md).
 
 ## Types Governed by the "Geophysics" Data Domain
 

@@ -2,9 +2,12 @@
 
 [[_TOC_]]
 
-# Sub Domain Geology / Petrophysics
+# Subdomain "Geology / Petrophysics"
 
 **Description:** The physical history of the earth and its life as recorded in the rocks, including petrophysical measurements.
+
+* This subdomain belongs to the parent [Subsurface](Domain-Subsurface.md).
+* Back to [Domain overview](../Domains.md).
 
 ## Types Governed by the "Geology / Petrophysics" Data Domain
 

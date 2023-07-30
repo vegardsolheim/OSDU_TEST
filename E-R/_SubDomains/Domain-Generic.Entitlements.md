@@ -2,9 +2,12 @@
 
 [[_TOC_]]
 
-# Sub Domain Entitlements
+# Subdomain "Entitlements"
 
 **Description:** Covers the issues relating to data access and security – which enables users to control of access to data, and what can be done with it.
+
+* This subdomain belongs to the parent [Generic](Domain-Generic.md).
+* Back to [Domain overview](../Domains.md).
 
 ## Types Consumed by the "Entitlements" Data Domain
 

@@ -2,9 +2,12 @@
 
 [[_TOC_]]
 
-# Sub Domain Materials
+# Subdomain "Materials"
 
 **Description:** Consumable supplies that are physically used up or permanently altered during well construction or operations activities.
+
+* This subdomain belongs to the parent [Well](Domain-Well.md).
+* Back to [Domain overview](../Domains.md).
 
 ## Types Consumed by the "Materials" Data Domain
 

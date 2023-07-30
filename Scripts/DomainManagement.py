@@ -1,7 +1,7 @@
 import os
 import csv
 import pathlib
-from typing import Tuple, Union
+from typing import Tuple, Union #, Self in 3.11
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.EntityDependencies import EntityDependencies
@@ -58,8 +58,14 @@ class Domain(object):
         return self.__description
 
     @property
-    def sub_domains(self) -> list:
+    def sub_domains(self) -> list:  # list[Self]:
         return self.__sub_domains
+
+    @property
+    def parent_domain(self) -> Union[str, None]:
+        if isinstance(self.__parent_domain, str):
+            return ':'.join(self.__parent_domain.split(':')[2:])
+        return None
 
     def __str__(self):
         return self.__code
@@ -312,8 +318,8 @@ class DomainDescriptions(object):
     DOMAIN_FOLDER = '_SubDomains'
     COLLAPSIBLE = '<details><summary>{}</summary>{}</details>'
     __TABLE_HDR = ['# OSDU Domains', '',
-                   '| Domain Name | Description | Sub Domains |',
-                   '|-------------|-------------|-------------|']
+                   '| Domain Name | Description | Subdomains |',
+                   '|-------------|-------------|------------|']
     NO_SUB_DOMAINS = 'No subdomains.'
     TOC_PRELUDE = ['<a name="TOC"></a>**Table of Contents**', '', '[[_TOC_]]', '']
 
@@ -374,18 +380,22 @@ class DomainDescriptions(object):
             path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, DomainDescriptions.DOMAIN_FOLDER)
             table = []
             if DomainDescriptions.__loop_over_subdomains(domain.sub_domains, path, table):
-                with_sub_domains = ['| Subdomain Name | Description | Sub Domains |',
-                                    '|----------------|-------------|-------------|']
+                with_sub_domains = ['| Subdomain Name | Description | Subdomains |',
+                                    '|----------------|-------------|------------|']
                 lines.extend(with_sub_domains)
             else:
                 without_sub_domains = ['| Subdomain Name | Description |',
                                        '|----------------|-------------|']
                 lines.extend(without_sub_domains)
             lines.extend(table)
+            lines.append('')
         else:
             details = True
             lines = [*DomainDescriptions.TOC_PRELUDE,
-                     f'# Sub Domain {domain.name}', '', f'**Description:** {domain.description}']
+                     f'# Subdomain "{domain.name}"', '', f'**Description:** {domain.description}']
+        if parent_domain := domain.parent_domain:
+            lines.extend(['', f'* This subdomain belongs to the parent [{parent_domain}](Domain-{parent_domain}.md).'])
+        lines.append('* Back to [Domain overview](../Domains.md).')
         path = DomainDescriptions.__sub_domain_path(domain.code)
         if details:
             if er_lines := DomainDescriptions.__E_D_ASSIGNMENTS.report_entity(domain, path):
@@ -410,7 +420,7 @@ class DomainDescriptions(object):
             rel_path = pathlib.Path(Utility.get_relative_path(target_path, path)).as_posix()
             sds.append(f'<li>[{sd.name}]({rel_path})</li>')
         ul = f'<ul>{"".join(sds)}</ul>'
-        return DomainDescriptions.COLLAPSIBLE.format(f'Sub Domains for {domain.name}', ul)
+        return DomainDescriptions.COLLAPSIBLE.format(f'Subdomains for {domain.name}', ul)
 
 
 if __name__ == '__main__':

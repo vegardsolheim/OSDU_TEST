@@ -2,9 +2,12 @@
 
 [[_TOC_]]
 
-# Sub Domain Project/Activity/Study Lifecycle
+# Subdomain "Project/Activity/Study Lifecycle"
 
 **Description:** Represents generic activities, projects, studies including involvements with data, physical facilities, business associates, etc.
+
+* This subdomain belongs to the parent [Generic](Domain-Generic.md).
+* Back to [Domain overview](../Domains.md).
 
 ## Types Governed by the "Project/Activity/Study Lifecycle" Data Domain
 

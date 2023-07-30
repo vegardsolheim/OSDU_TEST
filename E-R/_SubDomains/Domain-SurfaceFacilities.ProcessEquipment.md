@@ -2,9 +2,12 @@
 
 [[_TOC_]]
 
-# Sub Domain Process Equipment
+# Subdomain "Process Equipment"
 
 **Description:** Manufactured, non consumable and uniquely identifiable objects that are of importance to the enterprise to track at the individual instance level. This represents the technical or 'physical' part of the Plant Maintenance Asset structure as opposed to Functional Locations. Instrument is a subtype of equipment, used directly or indirectly to measure and/or control a variable.
+
+* This subdomain belongs to the parent [SurfaceFacilities](Domain-SurfaceFacilities.md).
+* Back to [Domain overview](../Domains.md).
 
 ## Types Consumed by the "Process Equipment" Data Domain
 

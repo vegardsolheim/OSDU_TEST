@@ -2,9 +2,12 @@
 
 [[_TOC_]]
 
-# Sub Domain Facility & Equipment Operations & Maintenance
+# Subdomain "Facility & Equipment Operations & Maintenance"
 
 **Description:** Covers the equipment maintenance and inspection strategies based on risk, availability requirements, reliability information, degradation mechanisms and failure modes, resulting in planned/preventive maintenance and inspection details, programs and schedules.
+
+* This subdomain belongs to the parent [SurfaceFacilities](Domain-SurfaceFacilities.md).
+* Back to [Domain overview](../Domains.md).
 
 ## Types Consumed by the "Facility & Equipment Operations & Maintenance" Data Domain
 
