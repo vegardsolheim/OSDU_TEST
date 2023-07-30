@@ -113,6 +113,7 @@ class EntityDomainAssignments(object):
     __SEP = '; '
     __DUPLICATION = ' duplication: '
     __LINK = '**{}** &mdash; [{}]({})<br>_{}_'
+    __BACK_TO_TOC = ['', '[Back to TOC](#TOC)', '', '---']
 
 
     def __init__(self):
@@ -134,20 +135,39 @@ class EntityDomainAssignments(object):
                         self.__set_entity_row(row)
 
     def report_entity(self, domain: Domain, path: str) -> list[str]:
+        gov_lines = self.__report_entities_governed_by(domain, path)
+        use_lines = self.__report_entities_consumed_by(domain, path)
+        if gov_lines:
+            gov_lines = ['', f'## Types Governed by the "{domain.name}" Data Domain', '', *gov_lines,
+                         *self.__BACK_TO_TOC]
+        if use_lines:
+            use_lines = ['', f'## Types Consumed by the "{domain.name}" Data Domain', '', *use_lines,
+                         *self.__BACK_TO_TOC]
+        return [*gov_lines, *use_lines] if gov_lines or use_lines else []
+
+    def __report_entities_governed_by(self, domain, path):
         lines = []
         for da in self.__domain_assignments.values():
             if domain.code == da.data_domain():
-                if kind_path_dict := \
-                        EntityDependencies.get_latest_description_and_e_r_md_for_entity_key(
-                            da.group_type__entity_type(),
-                            os.path.dirname(path)):
-                    lines.extend(
-                        f'* {self.__LINK.format(da.group_type__entity_type(), kind, description_and_path.get(Constants.RELATIVE_PATH, ""), description_and_path.get(Constants.DESCRIPTION, ""))}'
-                        for kind, description_and_path in kind_path_dict.items()
-                    )
-        if lines:
-            lines = ['', f'## Types Governed by the "{domain.name}" Data Domain', '', *lines]
+                self.__add_entity_kind_description_report(da, path, lines)
         return lines
+
+    def __report_entities_consumed_by(self, domain, path):
+        lines = []
+        for da in self.__domain_assignments.values():
+            if domain.code in da.consuming_domains():
+                self.__add_entity_kind_description_report(da, path, lines)
+        return lines
+
+    def __add_entity_kind_description_report(self, da, path, lines):
+        if kind_path_dict := \
+                EntityDependencies.get_latest_description_and_e_r_md_for_entity_key(
+                    da.group_type__entity_type(),
+                    os.path.dirname(path)):
+            lines.extend(
+                f'* {self.__LINK.format(da.group_type__entity_type(), kind, description_and_path.get(Constants.RELATIVE_PATH, ""), description_and_path.get(Constants.DESCRIPTION, ""))}'
+                for kind, description_and_path in kind_path_dict.items()
+            )
 
     def augment_domain_assignment(self):
         p = f'{self.__path}.csv'
@@ -295,6 +315,7 @@ class DomainDescriptions(object):
                    '| Domain Name | Description | Sub Domains |',
                    '|-------------|-------------|-------------|']
     NO_SUB_DOMAINS = 'No subdomains.'
+    TOC_PRELUDE = ['<a name="TOC"></a>**Table of Contents**', '', '[[_TOC_]]', '']
 
     def __init__(self):
         path = os.path.join(Constants.REFERENCE_VALUES_REPO, *Constants.MANIFESTS_FOLDER,
@@ -329,12 +350,6 @@ class DomainDescriptions(object):
         self.__loop_over_subdomains(self.root_domains, os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER), lines)
         path = os.path.join(self.ROOT_PATH)
         Utility.save_md(lines, path)
-        # if self.root_domains:
-        #     lines.extend(self.__TABLE_HDR)
-        #     self.__loop_over_subdomains(self.root_domains, os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER),
-        #                                 lines)
-        #     path = os.path.join(self.ROOT_PATH)
-        #     Utility.save_md(lines, path)
 
     @staticmethod
     def __loop_over_subdomains(domains: list[Domain], path: str, lines: list[str]) -> bool:
@@ -369,13 +384,14 @@ class DomainDescriptions(object):
             lines.extend(table)
         else:
             details = True
-            lines = [f'# Sub Domain {domain.name}', '', f'**Description:** {domain.description}']
+            lines = [*DomainDescriptions.TOC_PRELUDE,
+                     f'# Sub Domain {domain.name}', '', f'**Description:** {domain.description}']
         path = DomainDescriptions.__sub_domain_path(domain.code)
         if details:
             if er_lines := DomainDescriptions.__E_D_ASSIGNMENTS.report_entity(domain, path):
                 lines.extend(er_lines)
             else:
-                lines.extend(['', f'No specific types are defined for {domain.name}.'])
+                lines.extend(['', f'No specific types are defined for {domain.name} just yet.'])
 
         Utility.save_md(lines, path)
 

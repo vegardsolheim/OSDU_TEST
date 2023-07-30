@@ -1,3 +1,7 @@
+<a name="TOC"></a>**Table of Contents**
+
+[[_TOC_]]
+
 # Sub Domain Geophysics
 
 **Description:** The physics of the Earth, especially its electrical, gravitational and magnetic fields and propagation of elastic (seismic) waves within it.
@@ -18,3 +22,33 @@
 * **work-product-component--SeismicLineGeometry** &mdash; [osdu:wks:work-product-component--SeismicLineGeometry:1.2.0](../work-product-component/SeismicLineGeometry.1.2.0.md)<br>_The 2D processing geometry of a 2D seismic line.  This is not the navigation (acquisition surface geometry). The fully sampled geometry is contained in the work product component's file.  This shows the relationship between CMP, X, Y, and station label. The ends and bends version for mapping purposes is in the work product component's spatial area.  The Name universal property is essential for describing the Line Name._
 * **work-product-component--SeismicTraceData** &mdash; [osdu:wks:work-product-component--SeismicTraceData:1.5.0](../work-product-component/SeismicTraceData.1.5.0.md)<br>_A single logical dataset containing seismic samples._
 * **work-product-component--VelocityModeling** &mdash; [osdu:wks:work-product-component--VelocityModeling:1.3.0](../work-product-component/VelocityModeling.1.3.0.md)<br>_An earth model describing seismic velocities._
+
+[Back to TOC](#TOC)
+
+---
+
+## Types Consumed by the "Geophysics" Data Domain
+
+* **master-data--Agreement** &mdash; [osdu:wks:master-data--Agreement:1.1.0](../master-data/Agreement.1.1.0.md)<br>_A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data._
+* **master-data--Basin** &mdash; [osdu:wks:master-data--Basin:1.1.0](../master-data/Basin.1.1.0.md)<br>_A natural geographic area covering a single depositional system._
+* **master-data--Field** &mdash; [osdu:wks:master-data--Field:1.1.0](../master-data/Field.1.1.0.md)<br>_A mineral deposit that has been exploited for commercial purposes._
+* **master-data--Play** &mdash; [osdu:wks:master-data--Play:1.1.0](../master-data/Play.1.1.0.md)<br>_A named area that likely contains a combination of certain geological factors making it prospective for mineral exploration. It is often considered to be a set of prospects with a common set of characteristics._
+* **master-data--Prospect** &mdash; [osdu:wks:master-data--Prospect:1.1.0](../master-data/Prospect.1.1.0.md)<br>_A named area or location, likely containing commercial deposits of a mineral, that is a candidate for extraction.  This normally means a candidate drilling location.._
+* **master-data--ReferenceLevel** &mdash; [osdu:wks:master-data--ReferenceLevel:1.1.0](../master-data/ReferenceLevel.1.1.0.md)<br>_A reference level or horizontal reference surface, which can be re-used by many other entities. The area of use is indicated by data.SpatialLocation - as a polygon or as a point if used in context of a Well or Wellbore._
+* **master-data--Reservoir** &mdash; [osdu:wks:master-data--Reservoir:0.0.0](../master-data/Reservoir.0.0.0.md)<br>_Preliminary placeholder for the Reservoir schema._
+* **master-data--Reservoir** &mdash; [osdu:wks:master-data--Reservoir:1.0.0](../master-data/Reservoir.1.0.0.md)<br>_A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal._
+* **master-data--ReservoirSegment** &mdash; [osdu:wks:master-data--ReservoirSegment:0.0.0](../master-data/ReservoirSegment.0.0.0.md)<br>_Preliminary placeholder for the ReservoirSegment schema._
+* **master-data--ReservoirSegment** &mdash; [osdu:wks:master-data--ReservoirSegment:1.0.0](../master-data/ReservoirSegment.1.0.0.md)<br>_A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.A comprehensive set of Segments can be built with a PersistedCollection._
+* **master-data--Risk** &mdash; [osdu:wks:master-data--Risk:1.1.0](../master-data/Risk.1.1.0.md)<br>_Possible risk potentially encountered during the run of a drilling program or a single string run._
+* **master-data--RockVolumeFeature** &mdash; [osdu:wks:master-data--RockVolumeFeature:1.1.0](../master-data/RockVolumeFeature.1.1.0.md)<br>_A volume of rock that is identified based on some specific attribute, like its mineral content or other physical characteristic. It exists typically in the scope of a model._
+* **work-product-component--Activity** &mdash; [osdu:wks:work-product-component--Activity:1.4.0](../work-product-component/Activity.1.4.0.md)<br>_Instance of a given activity_
+* **work-product-component--DataQuality** &mdash; [osdu:wks:work-product-component--DataQuality:1.3.0](../work-product-component/DataQuality.1.3.0.md)<br>_This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._
+* **work-product-component--DataQuality** &mdash; [osdu:wks:work-product-component--DataQuality:2.0.0](../work-product-component/DataQuality.2.0.0.md)<br>_This is used to store the result from a run of a Data Quality Metric Evaluation engine. Captures summary information, such as which rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed results may be associated with a dataset._
+* **work-product-component--Document** &mdash; [osdu:wks:work-product-component--Document:1.2.0](../work-product-component/Document.1.2.0.md)<br>_A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
+* **work-product-component--FaultInterpretation** &mdash; [osdu:wks:work-product-component--FaultInterpretation:1.2.0](../work-product-component/FaultInterpretation.1.2.0.md)<br>_Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)_
+* **work-product-component--FaultSystem** &mdash; [osdu:wks:work-product-component--FaultSystem:1.4.0](../work-product-component/FaultSystem.1.4.0.md)<br>_A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items._
+* **work-product-component--HorizonInterpretation** &mdash; [osdu:wks:work-product-component--HorizonInterpretation:1.2.0](../work-product-component/HorizonInterpretation.1.2.0.md)<br>_Geologic information associated to horizon-related object types (marker, seismic picks, modeled objects etc…)_
+
+[Back to TOC](#TOC)
+
+---

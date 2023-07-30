@@ -1,3 +1,7 @@
+<a name="TOC"></a>**Table of Contents**
+
+[[_TOC_]]
+
 # Sub Domain Well Activity
 
 **Description:** An operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well.
@@ -13,3 +17,22 @@
 * **master-data--WellActivity** &mdash; [osdu:wks:master-data--WellActivity:1.2.0](../master-data/WellActivity.1.2.0.md)<br>_A Well Activity is a operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well._
 * **master-data--WellActivityProgram** &mdash; [osdu:wks:master-data--WellActivityProgram:1.1.0](../master-data/WellActivityProgram.1.1.0.md)<br>_A complete description of an Activity Program for a unique or a set of Well(s) and/or Wellbore(s)_
 * **work-product-component--FormationIntegrityTest** &mdash; [osdu:wks:work-product-component--FormationIntegrityTest:1.2.0](../work-product-component/FormationIntegrityTest.1.2.0.md)<br>_A downhole pressure test performed in open hole to measure formation strength._
+
+[Back to TOC](#TOC)
+
+---
+
+## Types Consumed by the "Well Activity" Data Domain
+
+* **master-data--Coring** &mdash; [osdu:wks:master-data--Coring:1.1.0](../master-data/Coring.1.1.0.md)<br>_The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling._
+* **master-data--ReferenceLevel** &mdash; [osdu:wks:master-data--ReferenceLevel:1.1.0](../master-data/ReferenceLevel.1.1.0.md)<br>_A reference level or horizontal reference surface, which can be re-used by many other entities. The area of use is indicated by data.SpatialLocation - as a polygon or as a point if used in context of a Well or Wellbore._
+* **master-data--Rig** &mdash; [osdu:wks:master-data--Rig:1.2.0](../master-data/Rig.1.2.0.md)<br>_Definition of a drilling rig._
+* **master-data--Risk** &mdash; [osdu:wks:master-data--Risk:1.1.0](../master-data/Risk.1.1.0.md)<br>_Possible risk potentially encountered during the run of a drilling program or a single string run._
+* **master-data--Well** &mdash; [osdu:wks:master-data--Well:1.3.0](../master-data/Well.1.3.0.md)<br>_The origin of a set of wellbores._
+* **work-product-component--Activity** &mdash; [osdu:wks:work-product-component--Activity:1.4.0](../work-product-component/Activity.1.4.0.md)<br>_Instance of a given activity_
+* **work-product-component--DataQuality** &mdash; [osdu:wks:work-product-component--DataQuality:1.3.0](../work-product-component/DataQuality.1.3.0.md)<br>_This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._
+* **work-product-component--DataQuality** &mdash; [osdu:wks:work-product-component--DataQuality:2.0.0](../work-product-component/DataQuality.2.0.0.md)<br>_This is used to store the result from a run of a Data Quality Metric Evaluation engine. Captures summary information, such as which rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed results may be associated with a dataset._
+
+[Back to TOC](#TOC)
+
+---
