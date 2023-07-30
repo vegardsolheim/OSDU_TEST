@@ -4,4 +4,4 @@
 
 ## Types Governed by the "Well" Data Domain
 
-* [osdu:wks:master-data--Well:1.3.0](../master-data/Well.1.3.0.md)
+* **master-data--Well** &mdash; [osdu:wks:master-data--Well:1.3.0](../master-data/Well.1.3.0.md)<br>_The origin of a set of wellbores._

@@ -4,8 +4,8 @@
 
 ## Types Governed by the "Wellbore" Data Domain
 
-* [osdu:wks:master-data--SurveyProgram:1.2.0](../master-data/SurveyProgram.1.2.0.md)
-* [osdu:wks:master-data--Wellbore:1.4.0](../master-data/Wellbore.1.4.0.md)
-* [osdu:wks:master-data--WellboreArchitecture:1.1.0](../master-data/WellboreArchitecture.1.1.0.md)
-* [osdu:wks:master-data--WellboreOpening:1.2.0](../master-data/WellboreOpening.1.2.0.md)
-* [osdu:wks:work-product-component--WellboreTrajectory:1.3.0](../work-product-component/WellboreTrajectory.1.3.0.md)
+* **master-data--SurveyProgram** &mdash; [osdu:wks:master-data--SurveyProgram:1.2.0](../master-data/SurveyProgram.1.2.0.md)<br>_The plan for obtaining directional survey data by survey sections, acquired during a drilling campaign or later post-drilling work._
+* **master-data--Wellbore** &mdash; [osdu:wks:master-data--Wellbore:1.4.0](../master-data/Wellbore.1.4.0.md)<br>_A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
+* **master-data--WellboreArchitecture** &mdash; [osdu:wks:master-data--WellboreArchitecture:1.1.0](../master-data/WellboreArchitecture.1.1.0.md)<br>_Describes the physical structures for a borehole_
+* **master-data--WellboreOpening** &mdash; [osdu:wks:master-data--WellboreOpening:1.2.0](../master-data/WellboreOpening.1.2.0.md)<br>_A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._
+* **work-product-component--WellboreTrajectory** &mdash; [osdu:wks:work-product-component--WellboreTrajectory:1.3.0](../work-product-component/WellboreTrajectory.1.3.0.md)<br>_Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space._

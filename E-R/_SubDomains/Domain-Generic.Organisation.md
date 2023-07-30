@@ -4,4 +4,4 @@
 
 ## Types Governed by the "Organisation" Data Domain
 
-* [osdu:wks:master-data--Organisation:1.2.0](../master-data/Organisation.1.2.0.md)
+* **master-data--Organisation** &mdash; [osdu:wks:master-data--Organisation:1.2.0](../master-data/Organisation.1.2.0.md)<br>_A legal or administrative body, institution, or company, or any of its divisions._

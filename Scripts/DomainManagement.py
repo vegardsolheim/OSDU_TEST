@@ -112,7 +112,7 @@ class EntityDomainAssignments(object):
     __CONSUMED_UNI = 'ConsumedUniversally'
     __SEP = '; '
     __DUPLICATION = ' duplication: '
-    __LINK = '[{}]({})'
+    __LINK = '**{}** &mdash; [{}]({})<br>_{}_'
 
 
     def __init__(self):
@@ -138,11 +138,12 @@ class EntityDomainAssignments(object):
         for da in self.__domain_assignments.values():
             if domain.code == da.data_domain():
                 if kind_path_dict := \
-                        EntityDependencies.get_latest_e_r_mds_for_entity_key(da.group_type__entity_type(),
-                                                                             os.path.dirname(path)):
+                        EntityDependencies.get_latest_description_and_e_r_md_for_entity_key(
+                            da.group_type__entity_type(),
+                            os.path.dirname(path)):
                     lines.extend(
-                        f'* {self.__LINK.format(kind, path)}'
-                        for kind, path in kind_path_dict.items()
+                        f'* {self.__LINK.format(da.group_type__entity_type(), kind, description_and_path.get(Constants.RELATIVE_PATH, ""), description_and_path.get(Constants.DESCRIPTION, ""))}'
+                        for kind, description_and_path in kind_path_dict.items()
                     )
         if lines:
             lines = ['', f'## Types Governed by the "{domain.name}" Data Domain', '', *lines]

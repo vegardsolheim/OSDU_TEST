@@ -4,4 +4,4 @@
 
 ## Types Governed by the "Legal Agreement" Data Domain
 
-* [osdu:wks:master-data--Agreement:1.1.0](../master-data/Agreement.1.1.0.md)
+* **master-data--Agreement** &mdash; [osdu:wks:master-data--Agreement:1.1.0](../master-data/Agreement.1.1.0.md)<br>_A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data._

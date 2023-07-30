@@ -4,4 +4,4 @@
 
 ## Types Governed by the "Process Facility" Data Domain
 
-* [osdu:wks:master-data--Rig:1.2.0](../master-data/Rig.1.2.0.md)
+* **master-data--Rig** &mdash; [osdu:wks:master-data--Rig:1.2.0](../master-data/Rig.1.2.0.md)<br>_Definition of a drilling rig._

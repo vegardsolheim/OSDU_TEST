@@ -4,12 +4,12 @@
 
 ## Types Governed by the "Well Activity" Data Domain
 
-* [osdu:wks:master-data--ActivityPlan:1.2.0](../master-data/ActivityPlan.1.2.0.md)
-* [osdu:wks:master-data--BHARun:1.1.0](../master-data/BHARun.1.1.0.md)
-* [osdu:wks:master-data--FluidsReport:1.2.0](../master-data/FluidsReport.1.2.0.md)
-* [osdu:wks:master-data--OperationsReport:1.4.0](../master-data/OperationsReport.1.4.0.md)
-* [osdu:wks:master-data--PerforationJob:1.1.0](../master-data/PerforationJob.1.1.0.md)
-* [osdu:wks:master-data--RigUtilization:1.1.0](../master-data/RigUtilization.1.1.0.md)
-* [osdu:wks:master-data--WellActivity:1.2.0](../master-data/WellActivity.1.2.0.md)
-* [osdu:wks:master-data--WellActivityProgram:1.1.0](../master-data/WellActivityProgram.1.1.0.md)
-* [osdu:wks:work-product-component--FormationIntegrityTest:1.2.0](../work-product-component/FormationIntegrityTest.1.2.0.md)
+* **master-data--ActivityPlan** &mdash; [osdu:wks:master-data--ActivityPlan:1.2.0](../master-data/ActivityPlan.1.2.0.md)<br>_Information about a series of well-planning activities._
+* **master-data--BHARun** &mdash; [osdu:wks:master-data--BHARun:1.1.0](../master-data/BHARun.1.1.0.md)<br>_A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole._
+* **master-data--FluidsReport** &mdash; [osdu:wks:master-data--FluidsReport:1.2.0](../master-data/FluidsReport.1.2.0.md)<br>_Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._
+* **master-data--OperationsReport** &mdash; [osdu:wks:master-data--OperationsReport:1.4.0](../master-data/OperationsReport.1.4.0.md)<br>_A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._
+* **master-data--PerforationJob** &mdash; [osdu:wks:master-data--PerforationJob:1.1.0](../master-data/PerforationJob.1.1.0.md)<br>_A Perforation Job describes an activity performed on a well for the purpose of firing perforation guns or puncher inside Casing, Liner or Tubing to create a flow path between the reservoir outside the pipe and the production annulus within the pipe. A Squeeze job is a remedial effort performed to create a temporary flow path to allow cement to be pumped outside the casing to repair the annular seal. Perf Intervals result in the creation of equivalent Wellbore Openings where they are managed as part of the Completion. A Squeeze job would not result in creation of Wellbore Openings as these are temporary to better seal that interval._
+* **master-data--RigUtilization** &mdash; [osdu:wks:master-data--RigUtilization:1.1.0](../master-data/RigUtilization.1.1.0.md)<br>_The utilization of a rig during the drilling phase of a section_
+* **master-data--WellActivity** &mdash; [osdu:wks:master-data--WellActivity:1.2.0](../master-data/WellActivity.1.2.0.md)<br>_A Well Activity is a operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well._
+* **master-data--WellActivityProgram** &mdash; [osdu:wks:master-data--WellActivityProgram:1.1.0](../master-data/WellActivityProgram.1.1.0.md)<br>_A complete description of an Activity Program for a unique or a set of Well(s) and/or Wellbore(s)_
+* **work-product-component--FormationIntegrityTest** &mdash; [osdu:wks:work-product-component--FormationIntegrityTest:1.2.0](../work-product-component/FormationIntegrityTest.1.2.0.md)<br>_A downhole pressure test performed in open hole to measure formation strength._

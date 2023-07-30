@@ -4,4 +4,4 @@
 
 ## Types Governed by the "Process Safety" Data Domain
 
-* [osdu:wks:master-data--Risk:1.1.0](../master-data/Risk.1.1.0.md)
+* **master-data--Risk** &mdash; [osdu:wks:master-data--Risk:1.1.0](../master-data/Risk.1.1.0.md)<br>_Possible risk potentially encountered during the run of a drilling program or a single string run._
