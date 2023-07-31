@@ -858,11 +858,11 @@
         ],
         "Description": "In stratigraphy and geology, a supereonothem is a chronostratigraphic rank, group of successive eonothems",
         "Code": "Chronostratigraphic.GTS2012.SuperEonothem",
-        "ChronoStratigraphicSchemeID": "{{NAMESPACE}}:reference-data--ChronoStratigraphicScheme:GTS2012:",
+        "ChronoStratigraphicScheme": "GTS2012",
         "Rank": 0,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
       }
     },
     {
@@ -893,11 +893,11 @@
         ],
         "Description": "In stratigraphy and geology, a subseries is a chronostratigraphic unit ranking immediately above stages and below a series",
         "Code": "Chronostratigraphic.GTS2012.SubSeries",
-        "ChronoStratigraphicSchemeID": "{{NAMESPACE}}:reference-data--ChronoStratigraphicScheme:GTS2012:",
-        "Rank": 6,
+        "ChronoStratigraphicScheme": "GTS2012",
+        "Rank": 5,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
       }
     },
     {
@@ -928,46 +928,11 @@
         ],
         "Description": "In stratigraphy and geology, a substage is a subdivision of a stage whose equivalent geochronologic term is subage",
         "Code": "Chronostratigraphic.GTS2012.SubStage",
-        "ChronoStratigraphicSchemeID": "{{NAMESPACE}}:reference-data--ChronoStratigraphicScheme:GTS2012:",
-        "Rank": 8,
+        "ChronoStratigraphicScheme": "GTS2012",
+        "Rank": 7,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.GTS2012.SubSystem",
-      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "SubSystem",
-        "NameAlias": [
-          {
-            "AliasName": "SubPeriod"
-          }
-        ],
-        "Description": "In stratigraphy and geology, a subsystem represents the set of rocks formed during a geological subperiod",
-        "Code": "Chronostratigraphic.GTS2012.SubSystem",
-        "ChronoStratigraphicSchemeID": "{{NAMESPACE}}:reference-data--ChronoStratigraphicScheme:GTS2012:",
-        "Rank": 4,
-        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
       }
     },
     {
@@ -998,11 +963,11 @@
         ],
         "Description": "In stratigraphy and geology, an eonothem is the totality of rock strata laid down in the stratigraphic record deposited during a certain eon of the continuous geologic timescale.",
         "Code": "Chronostratigraphic.GTS2012.Eonothem",
-        "ChronoStratigraphicSchemeID": "{{NAMESPACE}}:reference-data--ChronoStratigraphicScheme:GTS2012:",
+        "ChronoStratigraphicScheme": "GTS2012",
         "Rank": 1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
       }
     },
     {
@@ -1033,11 +998,11 @@
         ],
         "Description": "In stratigraphy, paleontology, geology, and geobiology an erathem is the total stratigraphic unit deposited during a certain corresponding span of time during an era in the geologic timescale.",
         "Code": "Chronostratigraphic.GTS2012.Erathem",
-        "ChronoStratigraphicSchemeID": "{{NAMESPACE}}:reference-data--ChronoStratigraphicScheme:GTS2012:",
+        "ChronoStratigraphicScheme": "GTS2012",
         "Rank": 2,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
       }
     },
     {
@@ -1068,11 +1033,11 @@
         ],
         "Description": "A system in stratigraphy is a unit of rock layers that were laid down together within the same corresponding geological period. The associated period is a chronological time unit, a part of the geological time scale, while the system is a unit of chronostratigraphy. Systems are unrelated to lithostratigraphy, which subdivides rock layers on their lithology. Systems are subdivisions of erathems and are themselves divided into series and stages.",
         "Code": "Chronostratigraphic.GTS2012.System",
-        "ChronoStratigraphicSchemeID": "{{NAMESPACE}}:reference-data--ChronoStratigraphicScheme:GTS2012:",
+        "ChronoStratigraphicScheme": "GTS2012",
         "Rank": 3,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
       }
     },
     {
@@ -1103,11 +1068,11 @@
         ],
         "Description": "Series are subdivisions of rock layers based on the age of the rock and formally defined by international conventions of the geological timescale. A series is therefore a sequence of strata defining a chronostratigraphic unit. Series are subdivisions of systems and are themselves divided into stages.",
         "Code": "Chronostratigraphic.GTS2012.Series",
-        "ChronoStratigraphicSchemeID": "{{NAMESPACE}}:reference-data--ChronoStratigraphicScheme:GTS2012:",
-        "Rank": 5,
+        "ChronoStratigraphicScheme": "GTS2012",
+        "Rank": 4,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
       }
     },
     {
@@ -1138,11 +1103,1096 @@
         ],
         "Description": "In chronostratigraphy, a stage is a succession of rock strata laid down in a single age on the geologic timescale, which usually represents millions of years of deposition. A given stage of rock and the corresponding age of time will by convention have the same name, and the same boundaries.",
         "Code": "Chronostratigraphic.GTS2012.Stage",
-        "ChronoStratigraphicSchemeID": "{{NAMESPACE}}:reference-data--ChronoStratigraphicScheme:GTS2012:",
+        "ChronoStratigraphicScheme": "GTS2012",
+        "Rank": 6,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.GTS2016.SuperEonothem",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SuperEonothem",
+        "NameAlias": [
+          {
+            "AliasName": "SuperEon"
+          }
+        ],
+        "Description": "In stratigraphy and geology, a supereonothem is a chronostratigraphic rank, group of successive eonothems",
+        "Code": "Chronostratigraphic.GTS2016.SuperEonothem",
+        "ChronoStratigraphicScheme": "GTS2016",
+        "Rank": 0,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.GTS2016.SubSeries",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SubSeries",
+        "NameAlias": [
+          {
+            "AliasName": "SubEpoch"
+          }
+        ],
+        "Description": "In stratigraphy and geology, a subseries is a chronostratigraphic unit ranking immediately above stages and below a series",
+        "Code": "Chronostratigraphic.GTS2016.SubSeries",
+        "ChronoStratigraphicScheme": "GTS2016",
+        "Rank": 5,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.GTS2016.SubStage",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SubStage",
+        "NameAlias": [
+          {
+            "AliasName": "SubAge"
+          }
+        ],
+        "Description": "In stratigraphy and geology, a substage is a subdivision of a stage whose equivalent geochronologic term is subage",
+        "Code": "Chronostratigraphic.GTS2016.SubStage",
+        "ChronoStratigraphicScheme": "GTS2016",
         "Rank": 7,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.GTS2016.Eonothem",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Eonothem",
+        "NameAlias": [
+          {
+            "AliasName": "Eon"
+          }
+        ],
+        "Description": "In stratigraphy and geology, an eonothem is the totality of rock strata laid down in the stratigraphic record deposited during a certain eon of the continuous geologic timescale.",
+        "Code": "Chronostratigraphic.GTS2016.Eonothem",
+        "ChronoStratigraphicScheme": "GTS2016",
+        "Rank": 1,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.GTS2016.Erathem",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Erathem",
+        "NameAlias": [
+          {
+            "AliasName": "Era"
+          }
+        ],
+        "Description": "In stratigraphy, paleontology, geology, and geobiology an erathem is the total stratigraphic unit deposited during a certain corresponding span of time during an era in the geologic timescale.",
+        "Code": "Chronostratigraphic.GTS2016.Erathem",
+        "ChronoStratigraphicScheme": "GTS2016",
+        "Rank": 2,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.GTS2016.System",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "System",
+        "NameAlias": [
+          {
+            "AliasName": "Period"
+          }
+        ],
+        "Description": "A system in stratigraphy is a unit of rock layers that were laid down together within the same corresponding geological period. The associated period is a chronological time unit, a part of the geological time scale, while the system is a unit of chronostratigraphy. Systems are unrelated to lithostratigraphy, which subdivides rock layers on their lithology. Systems are subdivisions of erathems and are themselves divided into series and stages.",
+        "Code": "Chronostratigraphic.GTS2016.System",
+        "ChronoStratigraphicScheme": "GTS2016",
+        "Rank": 3,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.GTS2016.Series",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Series",
+        "NameAlias": [
+          {
+            "AliasName": "Epoch"
+          }
+        ],
+        "Description": "Series are subdivisions of rock layers based on the age of the rock and formally defined by international conventions of the geological timescale. A series is therefore a sequence of strata defining a chronostratigraphic unit. Series are subdivisions of systems and are themselves divided into stages.",
+        "Code": "Chronostratigraphic.GTS2016.Series",
+        "ChronoStratigraphicScheme": "GTS2016",
+        "Rank": 4,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.GTS2016.Stage",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stage",
+        "NameAlias": [
+          {
+            "AliasName": "Age"
+          }
+        ],
+        "Description": "In chronostratigraphy, a stage is a succession of rock strata laid down in a single age on the geologic timescale, which usually represents millions of years of deposition. A given stage of rock and the corresponding age of time will by convention have the same name, and the same boundaries.",
+        "Code": "Chronostratigraphic.GTS2016.Stage",
+        "ChronoStratigraphicScheme": "GTS2016",
+        "Rank": 6,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.GTS2020.SubSeries",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SubSeries",
+        "NameAlias": [
+          {
+            "AliasName": "SubEpoch"
+          }
+        ],
+        "Description": "In stratigraphy and geology, a subseries is a chronostratigraphic unit ranking immediately above stages and below a series",
+        "Code": "Chronostratigraphic.GTS2020.SubSeries",
+        "ChronoStratigraphicScheme": "GTS2020",
+        "Rank": 4,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.GTS2020.SubStage",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SubStage",
+        "NameAlias": [
+          {
+            "AliasName": "SubAge"
+          }
+        ],
+        "Description": "In stratigraphy and geology, a substage is a subdivision of a stage whose equivalent geochronologic term is subage",
+        "Code": "Chronostratigraphic.GTS2020.SubStage",
+        "ChronoStratigraphicScheme": "GTS2020",
+        "Rank": 6,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.GTS2020.Eonothem",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Eonothem",
+        "NameAlias": [
+          {
+            "AliasName": "Eon"
+          }
+        ],
+        "Description": "In stratigraphy and geology, an eonothem is the totality of rock strata laid down in the stratigraphic record deposited during a certain eon of the continuous geologic timescale.",
+        "Code": "Chronostratigraphic.GTS2020.Eonothem",
+        "ChronoStratigraphicScheme": "GTS2020",
+        "Rank": 0,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.GTS2020.Erathem",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Erathem",
+        "NameAlias": [
+          {
+            "AliasName": "Era"
+          }
+        ],
+        "Description": "In stratigraphy, paleontology, geology, and geobiology an erathem is the total stratigraphic unit deposited during a certain corresponding span of time during an era in the geologic timescale.",
+        "Code": "Chronostratigraphic.GTS2020.Erathem",
+        "ChronoStratigraphicScheme": "GTS2020",
+        "Rank": 1,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.GTS2020.System",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "System",
+        "NameAlias": [
+          {
+            "AliasName": "Period"
+          }
+        ],
+        "Description": "A system in stratigraphy is a unit of rock layers that were laid down together within the same corresponding geological period. The associated period is a chronological time unit, a part of the geological time scale, while the system is a unit of chronostratigraphy. Systems are unrelated to lithostratigraphy, which subdivides rock layers on their lithology. Systems are subdivisions of erathems and are themselves divided into series and stages.",
+        "Code": "Chronostratigraphic.GTS2020.System",
+        "ChronoStratigraphicScheme": "GTS2020",
+        "Rank": 2,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.GTS2020.Series",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Series",
+        "NameAlias": [
+          {
+            "AliasName": "Epoch"
+          }
+        ],
+        "Description": "Series are subdivisions of rock layers based on the age of the rock and formally defined by international conventions of the geological timescale. A series is therefore a sequence of strata defining a chronostratigraphic unit. Series are subdivisions of systems and are themselves divided into stages.",
+        "Code": "Chronostratigraphic.GTS2020.Series",
+        "ChronoStratigraphicScheme": "GTS2020",
+        "Rank": 3,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.GTS2020.Stage",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stage",
+        "NameAlias": [
+          {
+            "AliasName": "Age"
+          }
+        ],
+        "Description": "In chronostratigraphy, a stage is a succession of rock strata laid down in a single age on the geologic timescale, which usually represents millions of years of deposition. A given stage of rock and the corresponding age of time will by convention have the same name, and the same boundaries.",
+        "Code": "Chronostratigraphic.GTS2020.Stage",
+        "ChronoStratigraphicScheme": "GTS2020",
+        "Rank": 5,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Harland1989.SuperEonothem",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SuperEonothem",
+        "NameAlias": [
+          {
+            "AliasName": "SuperEon"
+          }
+        ],
+        "Description": "In stratigraphy and geology, a supereonothem is a chronostratigraphic rank, group of successive eonothems",
+        "Code": "Chronostratigraphic.Harland1989.SuperEonothem",
+        "ChronoStratigraphicScheme": "Harland1989",
+        "Rank": 0,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Harland1989.SubSeries",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SubSeries",
+        "NameAlias": [
+          {
+            "AliasName": "SubEpoch"
+          }
+        ],
+        "Description": "In stratigraphy and geology, a subseries is a chronostratigraphic unit ranking immediately above stages and below a series",
+        "Code": "Chronostratigraphic.Harland1989.SubSeries",
+        "ChronoStratigraphicScheme": "Harland1989",
+        "Rank": 6,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Harland1989.SubSystem",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SubSystem",
+        "NameAlias": [
+          {
+            "AliasName": "SubPeriod"
+          }
+        ],
+        "Description": "In stratigraphy and geology, a subsystem represents the set of rocks formed during a geological subperiod",
+        "Code": "Chronostratigraphic.Harland1989.SubSystem",
+        "ChronoStratigraphicScheme": "Harland1989",
+        "Rank": 4,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Harland1989.Eonothem",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Eonothem",
+        "NameAlias": [
+          {
+            "AliasName": "Eon"
+          }
+        ],
+        "Description": "In stratigraphy and geology, an eonothem is the totality of rock strata laid down in the stratigraphic record deposited during a certain eon of the continuous geologic timescale.",
+        "Code": "Chronostratigraphic.Harland1989.Eonothem",
+        "ChronoStratigraphicScheme": "Harland1989",
+        "Rank": 1,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Harland1989.Erathem",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Erathem",
+        "NameAlias": [
+          {
+            "AliasName": "Era"
+          }
+        ],
+        "Description": "In stratigraphy, paleontology, geology, and geobiology an erathem is the total stratigraphic unit deposited during a certain corresponding span of time during an era in the geologic timescale.",
+        "Code": "Chronostratigraphic.Harland1989.Erathem",
+        "ChronoStratigraphicScheme": "Harland1989",
+        "Rank": 2,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Harland1989.System",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "System",
+        "NameAlias": [
+          {
+            "AliasName": "Period"
+          }
+        ],
+        "Description": "A system in stratigraphy is a unit of rock layers that were laid down together within the same corresponding geological period. The associated period is a chronological time unit, a part of the geological time scale, while the system is a unit of chronostratigraphy. Systems are unrelated to lithostratigraphy, which subdivides rock layers on their lithology. Systems are subdivisions of erathems and are themselves divided into series and stages.",
+        "Code": "Chronostratigraphic.Harland1989.System",
+        "ChronoStratigraphicScheme": "Harland1989",
+        "Rank": 3,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Harland1989.Series",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Series",
+        "NameAlias": [
+          {
+            "AliasName": "Epoch"
+          }
+        ],
+        "Description": "Series are subdivisions of rock layers based on the age of the rock and formally defined by international conventions of the geological timescale. A series is therefore a sequence of strata defining a chronostratigraphic unit. Series are subdivisions of systems and are themselves divided into stages.",
+        "Code": "Chronostratigraphic.Harland1989.Series",
+        "ChronoStratigraphicScheme": "Harland1989",
+        "Rank": 5,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Harland1989.Stage",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stage",
+        "NameAlias": [
+          {
+            "AliasName": "Age"
+          }
+        ],
+        "Description": "In chronostratigraphy, a stage is a succession of rock strata laid down in a single age on the geologic timescale, which usually represents millions of years of deposition. A given stage of rock and the corresponding age of time will by convention have the same name, and the same boundaries.",
+        "Code": "Chronostratigraphic.Harland1989.Stage",
+        "ChronoStratigraphicScheme": "Harland1989",
+        "Rank": 7,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Hardenbol1998.SubStage",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SubStage",
+        "NameAlias": [
+          {
+            "AliasName": "SubAge"
+          }
+        ],
+        "Description": "In stratigraphy and geology, a substage is a subdivision of a stage whose equivalent geochronologic term is subage",
+        "Code": "Chronostratigraphic.Hardenbol1998.SubStage",
+        "ChronoStratigraphicScheme": "Hardenbol1998",
+        "Rank": 7,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Hardenbol1998.SubSeries",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SubSeries",
+        "NameAlias": [
+          {
+            "AliasName": "SubEpoch"
+          }
+        ],
+        "Description": "In stratigraphy and geology, a subseries is a chronostratigraphic unit ranking immediately above stages and below a series",
+        "Code": "Chronostratigraphic.Hardenbol1998.SubSeries",
+        "ChronoStratigraphicScheme": "Hardenbol1998",
+        "Rank": 5,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Hardenbol1998.SubSystem",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SubSystem",
+        "NameAlias": [
+          {
+            "AliasName": "SubPeriod"
+          }
+        ],
+        "Description": "In stratigraphy and geology, a subsystem represents the set of rocks formed during a geological subperiod",
+        "Code": "Chronostratigraphic.Hardenbol1998.SubSystem",
+        "ChronoStratigraphicScheme": "Hardenbol1998",
+        "Rank": 3,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Hardenbol1998.Eonothem",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Eonothem",
+        "NameAlias": [
+          {
+            "AliasName": "Eon"
+          }
+        ],
+        "Description": "In stratigraphy and geology, an eonothem is the totality of rock strata laid down in the stratigraphic record deposited during a certain eon of the continuous geologic timescale.",
+        "Code": "Chronostratigraphic.Hardenbol1998.Eonothem",
+        "ChronoStratigraphicScheme": "Hardenbol1998",
+        "Rank": 0,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Hardenbol1998.Erathem",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Erathem",
+        "NameAlias": [
+          {
+            "AliasName": "Era"
+          }
+        ],
+        "Description": "In stratigraphy, paleontology, geology, and geobiology an erathem is the total stratigraphic unit deposited during a certain corresponding span of time during an era in the geologic timescale.",
+        "Code": "Chronostratigraphic.Hardenbol1998.Erathem",
+        "ChronoStratigraphicScheme": "Hardenbol1998",
+        "Rank": 1,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Hardenbol1998.System",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "System",
+        "NameAlias": [
+          {
+            "AliasName": "Period"
+          }
+        ],
+        "Description": "A system in stratigraphy is a unit of rock layers that were laid down together within the same corresponding geological period. The associated period is a chronological time unit, a part of the geological time scale, while the system is a unit of chronostratigraphy. Systems are unrelated to lithostratigraphy, which subdivides rock layers on their lithology. Systems are subdivisions of erathems and are themselves divided into series and stages.",
+        "Code": "Chronostratigraphic.Hardenbol1998.System",
+        "ChronoStratigraphicScheme": "Hardenbol1998",
+        "Rank": 2,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Hardenbol1998.Series",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Series",
+        "NameAlias": [
+          {
+            "AliasName": "Epoch"
+          }
+        ],
+        "Description": "Series are subdivisions of rock layers based on the age of the rock and formally defined by international conventions of the geological timescale. A series is therefore a sequence of strata defining a chronostratigraphic unit. Series are subdivisions of systems and are themselves divided into stages.",
+        "Code": "Chronostratigraphic.Hardenbol1998.Series",
+        "ChronoStratigraphicScheme": "Hardenbol1998",
+        "Rank": 4,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Hardenbol1998.Stage",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stage",
+        "NameAlias": [
+          {
+            "AliasName": "Age"
+          }
+        ],
+        "Description": "In chronostratigraphy, a stage is a succession of rock strata laid down in a single age on the geologic timescale, which usually represents millions of years of deposition. A given stage of rock and the corresponding age of time will by convention have the same name, and the same boundaries.",
+        "Code": "Chronostratigraphic.Hardenbol1998.Stage",
+        "ChronoStratigraphicScheme": "Hardenbol1998",
+        "Rank": 6,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
+        "CommitDate": "2023-07-31T09:39:58+00:00"
       }
     }
   ]

@@ -171,13 +171,13 @@
     "kind": "reference-data--StratigraphicColumnRankUnitType:1.1.0",
     "Key": "StratigraphicColumnRankUnitType.1.1.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StratigraphicColumnRankUnitType.1.1.0.json",
-    "LastCommitDate": "2023-07-28T15:16:38+00:00"
+    "LastCommitDate": "2023-07-31T09:39:58+00:00"
   },
   {
     "kind": "reference-data--ChronoStratigraphy:1.1.0",
     "Key": "ChronoStratigraphy.1.1.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ChronoStratigraphy.1.1.0.json",
-    "LastCommitDate": "2023-07-28T15:16:38+00:00"
+    "LastCommitDate": "2023-07-31T09:37:12+00:00"
   },
   {
     "kind": "reference-data--CollectionPurpose:1.0.0",
