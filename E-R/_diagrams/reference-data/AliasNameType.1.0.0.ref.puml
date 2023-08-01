@@ -394,6 +394,8 @@ WellBusinessIntention  →  NameAlias[].AliasNameTypeID
 WellBusinessIntentionOutcome  →  NameAlias[].AliasNameTypeID
 WellCondition  →  NameAlias[].AliasNameTypeID
 WellFluidDirection  →  NameAlias[].AliasNameTypeID
+WellFluidRole  →  NameAlias[].AliasNameTypeID
+WellFluidType  →  NameAlias[].AliasNameTypeID
 WellInterestType  →  NameAlias[].AliasNameTypeID
 WellLogSamplingDomainType  →  NameAlias[].AliasNameTypeID
 WellProductType  →  NameAlias[].AliasNameTypeID

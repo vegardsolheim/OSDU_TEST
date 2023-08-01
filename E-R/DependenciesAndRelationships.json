@@ -18100,7 +18100,35 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--FluidRole.1.0.1",
+    "superseded_by_latest": "reference-data--FluidRole.1.0.1"
+  },
+  "reference-data--FluidRole.1.0.1": {
+    "DEPRECATED": true,
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "FluidRole",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--FluidRole:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--FluidRole.1.0.1"
   },
   "reference-data--FluidType.1.0.0": {
     "dependencies": [
@@ -18125,7 +18153,7 @@
       }
     ],
     "superseded_by": "reference-data--FluidType.1.0.1",
-    "superseded_by_latest": "reference-data--FluidType.1.0.1"
+    "superseded_by_latest": "reference-data--FluidType.1.0.2"
   },
   "reference-data--FluidType.1.0.1": {
     "dependencies": [
@@ -18149,7 +18177,34 @@
         "type": "composition"
       }
     ],
-    "superseded_by_latest": "reference-data--FluidType.1.0.1"
+    "superseded_by": "reference-data--FluidType.1.0.2",
+    "superseded_by_latest": "reference-data--FluidType.1.0.2"
+  },
+  "reference-data--FluidType.1.0.2": {
+    "DEPRECATED": true,
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "FluidType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--FluidType:1.0.2",
+    "relations": [
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--FluidType.1.0.2"
   },
   "reference-data--FormationIntegrityPressureDataSource.1.0.0": {
     "dependencies": [
@@ -24174,6 +24229,52 @@
       }
     ],
     "kind": "osdu:wks:reference-data--WellFluidDirection:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--WellFluidRole.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellFluidRole",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellFluidRole:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--WellFluidType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellFluidType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellFluidType:1.0.0",
     "relations": [
       {
         "cardinality": "1",

@@ -160,8 +160,10 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [FluidRheologicalModelType.1.0.0](../reference-data/FluidRheologicalModelType.1.0.0.md) | allOf | one |  |
 | Included by | [FluidRheologicalModelType.1.0.1](../reference-data/FluidRheologicalModelType.1.0.1.md) | allOf | one |  |
 | Included by | [FluidRole.1.0.0](../reference-data/FluidRole.1.0.0.md) | allOf | one |  |
+| Included by | [FluidRole.1.0.1](../reference-data/FluidRole.1.0.1.md) | allOf | one | Deprecated |
 | Included by | [FluidType.1.0.0](../reference-data/FluidType.1.0.0.md) | allOf | one |  |
 | Included by | [FluidType.1.0.1](../reference-data/FluidType.1.0.1.md) | allOf | one |  |
+| Included by | [FluidType.1.0.2](../reference-data/FluidType.1.0.2.md) | allOf | one | Deprecated |
 | Included by | [FormationIntegrityPressureDataSource.1.0.0](../reference-data/FormationIntegrityPressureDataSource.1.0.0.md) | allOf | one |  |
 | Included by | [FormationIntegritySurfacePressureDataSource.1.0.0](../reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.md) | allOf | one |  |
 | Included by | [FormationIntegrityTestResult.1.0.0](../reference-data/FormationIntegrityTestResult.1.0.0.md) | allOf | one |  |
@@ -413,6 +415,8 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [WellBusinessIntentionOutcome.1.0.0](../reference-data/WellBusinessIntentionOutcome.1.0.0.md) | allOf | one |  |
 | Included by | [WellCondition.1.0.0](../reference-data/WellCondition.1.0.0.md) | allOf | one |  |
 | Included by | [WellFluidDirection.1.0.0](../reference-data/WellFluidDirection.1.0.0.md) | allOf | one |  |
+| Included by | [WellFluidRole.1.0.0](../reference-data/WellFluidRole.1.0.0.md) | allOf | one |  |
+| Included by | [WellFluidType.1.0.0](../reference-data/WellFluidType.1.0.0.md) | allOf | one |  |
 | Included by | [WellheadConnection.1.0.0](../reference-data/WellheadConnection.1.0.0.md) | allOf | one |  |
 | Included by | [WellInterestType.1.0.0](../reference-data/WellInterestType.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogSamplingDomainType.1.0.0](../reference-data/WellLogSamplingDomainType.1.0.0.md) | allOf | one |  |

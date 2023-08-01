@@ -394,6 +394,8 @@ WellBusinessIntention  →  NameAlias[].DefinitionOrganisationID
 WellBusinessIntentionOutcome  →  NameAlias[].DefinitionOrganisationID
 WellCondition  →  NameAlias[].DefinitionOrganisationID
 WellFluidDirection  →  NameAlias[].DefinitionOrganisationID
+WellFluidRole  →  NameAlias[].DefinitionOrganisationID
+WellFluidType  →  NameAlias[].DefinitionOrganisationID
 WellInterestType  →  NameAlias[].DefinitionOrganisationID
 WellLogSamplingDomainType  →  NameAlias[].DefinitionOrganisationID
 WellProductType  →  NameAlias[].DefinitionOrganisationID

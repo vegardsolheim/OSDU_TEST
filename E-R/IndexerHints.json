@@ -2019,10 +2019,16 @@
   "osdu:wks:reference-data--FluidRole:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--FluidRole:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--FluidType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--FluidType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--FluidType:1.0.2": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--FormationIntegrityPressureDataSource:1.0.0": {
@@ -2774,6 +2780,12 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellFluidDirection:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellFluidRole:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellFluidType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellInterestType:1.0.0": {
