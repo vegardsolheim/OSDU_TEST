@@ -1425,38 +1425,14 @@
     "data.ProjectStates[]": "flattened",
     "data.SurveySections[]": "object"
   },
-  "osdu:wks:master-data--TubularAssembly:1.0.0": {
+  "osdu:wks:master-data--UserProfile:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "flattened",
     "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
-    "data.TubularAssemblyStates[]": "nested"
-  },
-  "osdu:wks:master-data--TubularComponent:1.0.0": {
-    "data.NameAliases[]": "nested",
-    "data.GeoContexts[]": "nested",
-    "data.TechnicalAssurances[]": "nested",
-    "data.TechnicalAssurances[].Reviewers[]": "flattened",
-    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
-    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
-  },
-  "osdu:wks:master-data--TubularExternalComponent:1.0.0": {
-    "data.NameAliases[]": "nested",
-    "data.GeoContexts[]": "nested",
-    "data.TechnicalAssurances[]": "nested",
-    "data.TechnicalAssurances[].Reviewers[]": "flattened",
-    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
-    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
-  },
-  "osdu:wks:master-data--TubularUmbilical:1.0.0": {
-    "data.NameAliases[]": "nested",
-    "data.GeoContexts[]": "nested",
-    "data.TechnicalAssurances[]": "nested",
-    "data.TechnicalAssurances[].Reviewers[]": "flattened",
-    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
-    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
+    "data.UserDataGovernanceRoles[]": "nested"
   },
   "osdu:wks:master-data--Well:1.0.0": {
     "data.NameAliases[]": "nested",
@@ -2668,9 +2644,6 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--TubularComponentType:1.1.0": {
-    "data.NameAlias[]": "nested"
-  },
-  "osdu:wks:reference-data--TubularDirection:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--TubularExtCompAttachMechanism:1.0.0": {
@@ -4943,19 +4916,6 @@
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened"
   },
-  "osdu:wks:work-product-component--WellFluidsReport:1.0.0": {
-    "data.Artefacts[]": "flattened",
-    "data.TechnicalAssurances[]": "nested",
-    "data.TechnicalAssurances[].Reviewers[]": "flattened",
-    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
-    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
-    "data.NameAliases[]": "nested",
-    "data.GeoContexts[]": "nested",
-    "data.LineageAssertions[]": "flattened",
-    "data.Fluid[]": "object",
-    "data.Fluid[].Rheometer[]": "object",
-    "data.Fluid[].Rheometer[].RheometerViscosities[]": "object"
-  },
   "osdu:wks:work-product-component--WellLog:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
@@ -5007,33 +4967,6 @@
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened",
     "data.Curves[]": "nested"
-  },
-  "osdu:wks:work-product-component--WellOperationsReport:1.0.0": {
-    "data.Artefacts[]": "flattened",
-    "data.TechnicalAssurances[]": "nested",
-    "data.TechnicalAssurances[].Reviewers[]": "flattened",
-    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
-    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
-    "data.NameAliases[]": "nested",
-    "data.GeoContexts[]": "nested",
-    "data.LineageAssertions[]": "flattened",
-    "data.BitRecord[]": "object",
-    "data.OperationsActivity[]": "object",
-    "data.OperationsActivity[].ProprietaryActivityCode[]": "object",
-    "data.WellboreAlias[]": "object",
-    "data.StatusInfo[]": "object",
-    "data.TimedComments[]": "object",
-    "data.Weather[]": "object",
-    "data.Personnel[]": "object",
-    "data.PumpOp[]": "object",
-    "data.MudVolume[]": "object",
-    "data.Inventory[]": "object",
-    "data.Cost[]": "object",
-    "data.HSE[]": "object",
-    "data.Incident[]": "object",
-    "data.MudLosses[]": "object",
-    "data.JobContact[]": "object",
-    "data.GasReading[]": "object"
   },
   "osdu:wks:work-product-component--WellboreIntervalSet:1.0.0": {
     "data.Artefacts[]": "flattened",
