@@ -63,7 +63,7 @@
         "EstimatedCementTopMeasuredDepth",
         "CementStages[].CementingFluid[].TopMeasuredDepth",
         "CementStages[].CementingFluid[].BaseMeasuredDepth",
-        "CementStages[].CementingFluid[].SlurryPlacementInterval",
+        "CementStages[].CementingFluid[].SlurryHeight",
         "CementStages[].ShoeTrackLength",
         "ShoeTest.OpenHoleLength",
         "ShoetrackCement.ShoetrackMeasuredDepth",
@@ -77,10 +77,10 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
-        "PluggedTopMeasuredDepth",
-        "PluggedTopTrueVerticalDepth",
-        "PluggedBaseMeasuredDepth",
-        "PluggedBaseTrueVerticalDepth",
+        "PlugTopMeasuredDepth",
+        "PlugTopTrueVerticalDepth",
+        "PlugBaseMeasuredDepth",
+        "PlugBaseTrueVerticalDepth",
         "PlugTaggedMeasuredDepth",
         "CementPlugStates[].PlugStatusTopMeasuredDepth",
         "CementPlugStates[].PlugStatusBaseMeasuredDepth",
@@ -89,7 +89,7 @@
         "CementStages[].IntervalBaseMeasuredDepth",
         "CementStages[].IntervalTopTrueVerticalDepth",
         "CementStages[].IntervalBaseTrueVerticalDepth",
-        "CementStages[].StageIntervalMeasuredDepth",
+        "CementStages[].StageIntervalLength",
         "CementStages[].StringMeasuredDepth",
         "CementStages[].CementToolMeasuredDepth",
         "CementStages[].CementToolTrueVerticalDepth",
@@ -157,6 +157,7 @@
         "PlugPositiveTestPressure",
         "PlugNegativeTestPressure",
         "CementStages[].CementingFluid[].Rheometer[].ViscometerPressure",
+        "CementStages[].CementingFluid[].DensityPressure",
         "CementStages[].CementingFluid[].YieldPoint",
         "CementStages[].CementingFluid[].Gel10SecReading",
         "CementStages[].CementingFluid[].Gel10SecStrength",
@@ -167,7 +168,6 @@
         "CementStages[].CementingFluid[].Gel30MinReading",
         "CementStages[].CementingFluid[].Gel30MinStrength",
         "CementStages[].CementingFluid[].FoamInjectionPressure",
-        "CementStages[].CementingFluid[].CompressiveStrengthTest[].CompressiveStrength",
         "CementStages[].CementingFluid[].CementPumpSchedules[].PumpPressureMin",
         "CementStages[].CementingFluid[].CementPumpSchedules[].PumpPressureMax",
         "CementStages[].CementingFluid[].CementPumpSchedules[].PumpPressureAvg",
@@ -212,12 +212,12 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:bbl:",
       "propertyNames": [
         "CementStages[].DisplacementFluidVolume",
-        "CementStages[].CementingFluid[].FluidVolume",
-        "CementStages[].CementingFluid[].ExcessSlurryVolume",
+        "CementStages[].CementingFluid[].TotalFluidVolume",
         "CementStages[].CementingFluid[].PumpedVolume",
         "CementStages[].CementingFluid[].DesignVolume",
         "CementStages[].CementingFluid[].ReservedVolume",
         "CementStages[].CementingFluid[].TotalSlurryVolume",
+        "CementStages[].CementingFluid[].ExcessSlurryVolume",
         "CementStages[].CementingFluid[].YieldVolume",
         "CementStages[].InsideCasingVolume",
         "CementStages[].OutsideCasingVolume",
@@ -252,6 +252,7 @@
         "CementStages[].DisplacementPressureFinal",
         "CementStages[].MudCirculationPressure",
         "CementStages[].CementingFluid[].CompressiveStrengthTest[].CompressiveStrengthTestPressure",
+        "CementStages[].CementingFluid[].CompressiveStrengthTest[].CompressiveStrength",
         "CementStages[].CementingFluid[].ThickeningTimeTest[].ThickeningTestPressure",
         "CementStages[].CementingFluid[].FluidLossPressure",
         "CementStages[].BumpPlugPressure",
@@ -280,7 +281,6 @@
         "CementStages[].CementingFluid[].Rheometer[].Viscometer300RPMDialReading",
         "CementStages[].CementingFluid[].Rheometer[].Viscometer600RPMDialReading",
         "CementStages[].CementingFluid[].N",
-        "CementStages[].CementingFluid[].K",
         "CementStages[].CementingFluid[].GasMethodAverageRatio",
         "CementStages[].CementingFluid[].GasMethodStartRatio",
         "CementStages[].CementingFluid[].GasMethodEndRatio",
@@ -339,25 +339,12 @@
     },
     {
       "kind": "Unit",
-      "name": "kg/m3",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg/m3\",\"baseMeasurement\":{\"ancestry\":\"M/L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fm3:",
-      "propertyNames": [
-        "CementStages[].CementingFluid[].DensityPressure",
-        "CementStages[].CementingFluid[].DryBlendDensity",
-        "CementStages[].CementingFluid[].ConstantGasFoamDensity",
-        "CementStages[].CementingFluid[].CementAdditives[].AdditiveDensity",
-        "LinerTopTest.NegativeTestEquivalentMudWeight",
-        "LinerTopTest.PositiveTestEquivalentMudWeight"
-      ]
-    },
-    {
-      "kind": "Unit",
       "name": "Pa.s",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Pa.s\",\"baseMeasurement\":{\"ancestry\":\"M/LT\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Pa.s:",
       "propertyNames": [
         "CementStages[].CementingFluid[].Viscosity",
+        "CementStages[].CementingFluid[].K",
         "CementStages[].MudPlasticViscosity"
       ]
     },
@@ -371,6 +358,19 @@
         "CementStages[].CementingFluid[].DryBlendMassPerUnit",
         "CementStages[].CementingFluid[].CementAdditives[].AdditiveAmount",
         "CementStages[].CementingFluid[].CementAdditives[].AdditiveSackMass"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "kg/m3",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg/m3\",\"baseMeasurement\":{\"ancestry\":\"M/L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fm3:",
+      "propertyNames": [
+        "CementStages[].CementingFluid[].DryBlendDensity",
+        "CementStages[].CementingFluid[].ConstantGasFoamDensity",
+        "CementStages[].CementingFluid[].CementAdditives[].AdditiveDensity",
+        "LinerTopTest.NegativeTestEquivalentMudWeight",
+        "LinerTopTest.PositiveTestEquivalentMudWeight"
       ]
     },
     {
@@ -847,10 +847,10 @@
     "RatholeLength": 21.0,
     "PreviousShoeMeasuredDepth": 10120.0,
     "PreviousShoeTrueVerticalDepth": 9916.4,
-    "PluggedTopMeasuredDepth": 12345.6,
-    "PluggedTopTrueVerticalDepth": 12345.6,
-    "PluggedBaseMeasuredDepth": 12345.6,
-    "PluggedBaseTrueVerticalDepth": 12345.6,
+    "PlugTopMeasuredDepth": 12345.6,
+    "PlugTopTrueVerticalDepth": 12345.6,
+    "PlugBaseMeasuredDepth": 12345.6,
+    "PlugBaseTrueVerticalDepth": 12345.6,
     "PlugInclinationAverage": 86.0,
     "PlugInclinationMaximum": 12345.6,
     "PlugTaggedMeasuredDepth": 12345.6,
@@ -892,7 +892,7 @@
         "IntervalBaseMeasuredDepth": 11162.0,
         "IntervalTopTrueVerticalDepth": 12345.6,
         "IntervalBaseTrueVerticalDepth": 12345.6,
-        "StageIntervalMeasuredDepth": 11007.0,
+        "StageIntervalLength": 11007.0,
         "MixStartDate": "2020-04-20T06:30:00+0000",
         "PumpStartDate": "2020-04-20T08:15:00+0000",
         "PumpEndDate": "2020-04-20T11:15:00+0000",
@@ -916,23 +916,23 @@
             "FluidCommercialNameID": "namespace:reference-data--CementFluidProductName:TXI:",
             "FluidDescription": "Example Fluid Description",
             "FluidSupplier": "namespace:master-data--Organisation:Halliburton:",
-            "Purpose": "Primary cementation, seal off formation.",
+            "FluidPurpose": "Primary cementation, seal off formation.",
             "SlurryTypeID": "namespace:reference-data--CementSlurryType:ProductionSlurry:",
             "TopMeasuredDepth": 10507.0,
             "BaseMeasuredDepth": 11162.0,
-            "SlurryPlacementInterval": 665.0,
-            "FluidVolume": 50.0,
+            "SlurryHeight": 665.0,
             "MixFluidRatio": 12345.6,
             "SlurryMixMethodID": "namespace:reference-data--CementSlurryMixMethod:Batch:",
             "MixFluidConcentration": 6.42,
             "OpenHoleExcessPercent": 0.05,
             "CasedHoleExcessPercent": 0.0,
-            "ExcessSlurryVolume": 2.5,
-            "ExcessSlurryVolumeMeasureTypeID": "namespace:reference-data--CementExcessVolCalcMethod:Estimate:",
+            "TotalFluidVolume": 50.0,
             "PumpedVolume": 50.0,
             "DesignVolume": 50.0,
             "ReservedVolume": 0.0,
             "TotalSlurryVolume": 50.0,
+            "ExcessSlurryVolume": 2.5,
+            "ExcessSlurryVolumeMeasureTypeID": "namespace:reference-data--CementExcessVolCalcMethod:Estimate:",
             "GaugeHoleSize": 12.25,
             "FluidRheologicalModelID": "namespace:reference-data--FluidRheologicalModelType:Newtonian:",
             "Rheometer": [
@@ -994,11 +994,11 @@
             "CompressiveStrengthTest": [
               {
                 "CompressiveStrengthIndex": 1,
-                "CompressiveStrengthTestPressure": 5232.0,
-                "CompressiveStrengthTemperature": 72.0,
-                "CompressiveStrengthElapsedTime": 12.0,
-                "CompressiveStrengthTransitTime": 12345.6,
-                "CompressiveStrength": 117.0
+                "CompressiveStrengthTestPressure": 4600.0,
+                "CompressiveStrengthTemperature": 60.0,
+                "CompressiveStrengthElapsedTime": 15.0,
+                "CompressiveStrengthTransitTime": 13.0,
+                "CompressiveStrength": 400.0
               }
             ],
             "ThickeningTimeTest": [
@@ -1051,6 +1051,8 @@
             "CementPumpSchedules": [
               {
                 "SequenceNumber": 2,
+                "StartDatetime": "2020-04-20T08:15:00+0000",
+                "EndDatetime": "2020-04-20T08:27:30+0000",
                 "ElapsedTime": 12.5,
                 "PlacementMethod": "namespace:reference-data--CementPlacementMethod:ForwardCirculation:",
                 "PumpEquipmentType": "namespace:reference-data--CementPumpEquipmentType:CementUnit:",
