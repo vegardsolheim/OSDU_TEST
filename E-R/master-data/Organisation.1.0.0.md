@@ -183,6 +183,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [AbstractStorageLocation.1.0.0](../abstract/AbstractStorageLocation.1.0.0.md) | StorageOrganisationID | one |  |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [Agreement.1.0.0](Agreement.1.0.0.md) | Counterparties[] | many (as array) |  |
 | Referred to by | [Agreement.1.1.0](Agreement.1.1.0.md) | Counterparties[] | many (as array) |  |
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | ContractorID | one |  |
@@ -296,6 +297,8 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [TubularComponent.1.2.0](../work-product-component/TubularComponent.1.2.0.md) | SupplierID | one |  |
 | Referred to by | [TubularComponent.1.3.0](../work-product-component/TubularComponent.1.3.0.md) | ManufacturerID | one |  |
 | Referred to by | [TubularComponent.1.3.0](../work-product-component/TubularComponent.1.3.0.md) | SupplierID | one |  |
+| Referred to by | [UserProfile.1.0.0](UserProfile.1.0.0.md) | UserCompanyID | one |  |
+| Referred to by | [UserProfile.1.0.0](UserProfile.1.0.0.md) | UserDataGovernanceRoles[].OrganisationID | many (as array) |  |
 | Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | CompanyID | one |  |

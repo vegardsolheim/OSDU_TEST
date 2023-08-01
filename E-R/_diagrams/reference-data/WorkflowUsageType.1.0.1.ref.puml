@@ -194,6 +194,10 @@ SurveyProgram  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 SurveyProgram  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 SurveyProgram  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 SurveyProgram  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+UserProfile  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+UserProfile  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+UserProfile  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+UserProfile  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 Well  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 Well  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 Well  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage

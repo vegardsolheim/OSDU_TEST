@@ -71,6 +71,7 @@ SeismicAcquisitionSurvey  →  GeoContexts[].PlayID
 SeismicProcessingProject  →  GeoContexts[].PlayID
 StorageFacility  →  GeoContexts[].PlayID
 SurveyProgram  →  GeoContexts[].PlayID
+UserProfile  →  GeoContexts[].PlayID
 Well  →  GeoContexts[].PlayID
 WellActivity  →  GeoContexts[].PlayID
 WellActivityProgram  →  GeoContexts[].PlayID

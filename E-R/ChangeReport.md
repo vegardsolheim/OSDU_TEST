@@ -1495,7 +1495,11 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
 
 Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-2023-06-30.md).
 
-1. **Seismic Domain**<br>
+1. **Generic Domain**<br>
+    1. New [`osdu:wks:master-data--UserProfile:1.0.0`](./master-data/UserProfile.1.0.0.md) taking the
+       existing [AbstractContact](./abstract/AbstractContact.1.1.0.md) further, enabling standalone records, which can
+       be reused and referred by other objects.
+2. **Seismic Domain**<br>
    Adding support for corrections of SEG-Y trace and binary header values during SEG-Y parsing. Extensions have been
    made to
     1. [AbstractVectorHeaderMapping](./abstract/AbstractVectorHeaderMapping.1.1.0.md) is augmented by two
@@ -1506,10 +1510,12 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
        decision, which header locations to inspect. A relationship to StorageFacility allows references to physical
        storage of e.g. tapes and their tape and box labels. All changes
        are [summarised in the migration guide](../Guides/MigrationGuides/M20/dataset--FileCollection.SEGY.1.1.0.md).
-2. **Schema Fragment** (abstract)
+3. **Schema Fragment** (abstract)
     1. [`osdu:wks:AbstractRemark:1.0.0`](./abstract/AbstractRemark.1.0.0.md) is a re-usable fragment, which can be
        included as single object or as part of an array of remarks.
-3. **Reference Data**
+    2. Corrected descriptions
+       in [AbstractWPCActivity:1.2.1](../Guides/MigrationGuides/M20/abstract--AbstractWPCActivity.1.2.0.md).
+4. **Reference Data**
     1. [`osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0`](../Guides/MigrationGuides/M20/reference-data--ParentMatchingRuleSets.1.0.0.md)
        is extended with definitions how attribute values are to be replaced during successful matches.
        The [example reference values](../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.1.0.json)

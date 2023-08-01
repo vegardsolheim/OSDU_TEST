@@ -1,0 +1,55 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "AbstractWPCActivity Outgoing Relationships View" <<rectangle>>
+{
+abstract "<size:24>AbstractWPCActivity</size>" as AbstractWPCActivity <<Abstraction>>
+class "AnyGroupTypeObject" <<any-group-type>>
+abstract "Parameters[]" <<nested array>>
+"AbstractWPCActivity" *-- "*" "Parameters[]"
+"Parameters[]" --> "1" "AnyGroupTypeObject" : "DataObjectParameter"
+abstract "Keys[]" <<nested array>>
+"Parameters[]" *-- "*" "Keys[]"
+"Keys[]" --> "1" "AnyGroupTypeObject" : "ObjectParameterKey"
+class "ActivityTemplate" <<master-data>>
+"AbstractWPCActivity" --> "1" "ActivityTemplate" : "ActivityTemplateID"
+class "AnyMasterData" <<master-data>>
+"AbstractWPCActivity" --> "1" "AnyMasterData" : "ParentProjectID"
+class "AnyWorkProductComponent" <<work-product-component>>
+"AbstractWPCActivity" --> "1" "AnyWorkProductComponent" : "ParentActivityID"
+"AbstractWPCActivity" --> "*" "AnyWorkProductComponent" : "PriorActivityIDs[]"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.ActivityStates[].ActivityStatusID" → ActivityStatus
+==
+"data.LastActivityState.ActivityStatusID" → ActivityStatus
+==
+"data.Parameters[].DataQuantityParameterUOMID" → UnitOfMeasure
+"data.Parameters[].ParameterKindID" → ParameterKind
+"data.Parameters[].ParameterRoleID" → ParameterRole
+}
+"AbstractWPCActivity" .up.> "Reference Data Relationships"
+}
+@enduml
