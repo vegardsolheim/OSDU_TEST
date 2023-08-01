@@ -96,6 +96,7 @@ TubularAssembly  →  NameAliases[].DefinitionOrganisationID
 TubularComponent  →  NameAliases[].DefinitionOrganisationID
 TubularExternalComponent  →  NameAliases[].DefinitionOrganisationID
 TubularUmbilical  →  NameAliases[].DefinitionOrganisationID
+UserProfile  →  NameAliases[].DefinitionOrganisationID
 Well  →  NameAliases[].DefinitionOrganisationID
 WellActivity  →  NameAliases[].DefinitionOrganisationID
 WellActivityProgram  →  NameAliases[].DefinitionOrganisationID

@@ -75,6 +75,7 @@ TubularAssembly  →  GeoContexts[].PlayID
 TubularComponent  →  GeoContexts[].PlayID
 TubularExternalComponent  →  GeoContexts[].PlayID
 TubularUmbilical  →  GeoContexts[].PlayID
+UserProfile  →  GeoContexts[].PlayID
 Well  →  GeoContexts[].PlayID
 WellActivity  →  GeoContexts[].PlayID
 WellActivityProgram  →  GeoContexts[].PlayID

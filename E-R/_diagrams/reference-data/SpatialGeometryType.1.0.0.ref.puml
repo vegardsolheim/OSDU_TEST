@@ -79,6 +79,7 @@ TubularAssembly  →  SpatialLocation.SpatialGeometryTypeID
 TubularComponent  →  SpatialLocation.SpatialGeometryTypeID
 TubularExternalComponent  →  SpatialLocation.SpatialGeometryTypeID
 TubularUmbilical  →  SpatialLocation.SpatialGeometryTypeID
+UserProfile  →  SpatialLocation.SpatialGeometryTypeID
 Well  →  SpatialLocation.SpatialGeometryTypeID
 WellActivity  →  SpatialLocation.SpatialGeometryTypeID
 WellActivityProgram  →  SpatialLocation.SpatialGeometryTypeID

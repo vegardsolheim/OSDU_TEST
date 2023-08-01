@@ -120,6 +120,8 @@ TubularExternalComponent  →  TechnicalAssurances[].AcceptableUsage[].ValueChai
 TubularExternalComponent  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 TubularUmbilical  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 TubularUmbilical  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+UserProfile  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+UserProfile  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 Well  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 Well  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 WellActivity  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID

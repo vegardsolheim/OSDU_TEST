@@ -75,6 +75,7 @@ TubularAssembly  →  GeoContexts[].GeoTypeID
 TubularComponent  →  GeoContexts[].GeoTypeID
 TubularExternalComponent  →  GeoContexts[].GeoTypeID
 TubularUmbilical  →  GeoContexts[].GeoTypeID
+UserProfile  →  GeoContexts[].GeoTypeID
 Well  →  GeoContexts[].GeoTypeID
 WellActivity  →  GeoContexts[].GeoTypeID
 WellActivityProgram  →  GeoContexts[].GeoTypeID

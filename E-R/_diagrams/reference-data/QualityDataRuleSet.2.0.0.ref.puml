@@ -123,6 +123,8 @@ TubularExternalComponent  →  TechnicalAssurances[].AcceptableUsage[].QualityDa
 TubularExternalComponent  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 TubularUmbilical  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 TubularUmbilical  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+UserProfile  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+UserProfile  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 Well  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 Well  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 WellActivity  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID

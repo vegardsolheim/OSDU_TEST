@@ -24,7 +24,7 @@ skinparam class {
 }
 package "ContactRoleType Referenced-by View" <<rectangle>>
 {
-class "<size:16>ContactRoleType</size>" as ContactRoleType <<reference-data>>
+class "<size:24>ContactRoleType</size>" as ContactRoleType <<reference-data>>
 left to right direction
 class "ContactRoleType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
@@ -83,6 +83,7 @@ TubularAssembly  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 TubularComponent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 TubularExternalComponent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 TubularUmbilical  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+UserProfile  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Well  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellActivity  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellActivityProgram  →  TechnicalAssurances[].Reviewers[].RoleTypeID
@@ -169,7 +170,14 @@ WellboreMarkerSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellboreTrajectory  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 }
 }
+package "master-data Entities" as MasterData <<frame>>
+{
+class "UserProfile" <<master-data>> {
+UserContactRoleTypeID
+}
+}
 "Abstract" -->  "ContactRoleType"
+"MasterData" -->  "ContactRoleType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "ContactRoleType" -right-|>  "AbstractReferenceType"
 }

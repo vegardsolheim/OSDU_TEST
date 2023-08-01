@@ -79,6 +79,7 @@ TubularAssembly  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 TubularComponent  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 TubularExternalComponent  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 TubularUmbilical  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+UserProfile  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Well  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellActivity  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellActivityProgram  →  SpatialLocation.QualitativeSpatialAccuracyTypeID

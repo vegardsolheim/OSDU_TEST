@@ -96,6 +96,7 @@ TubularAssembly  →  NameAliases[].AliasNameTypeID
 TubularComponent  →  NameAliases[].AliasNameTypeID
 TubularExternalComponent  →  NameAliases[].AliasNameTypeID
 TubularUmbilical  →  NameAliases[].AliasNameTypeID
+UserProfile  →  NameAliases[].AliasNameTypeID
 Well  →  NameAliases[].AliasNameTypeID
 WellActivity  →  NameAliases[].AliasNameTypeID
 WellActivityProgram  →  NameAliases[].AliasNameTypeID

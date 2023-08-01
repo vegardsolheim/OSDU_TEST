@@ -150,6 +150,8 @@ TubularExternalComponent  →  NameAliases[].DefinitionOrganisationID
 TubularExternalComponent  →  TechnicalAssurances[].Reviewers[].OrganisationID
 TubularUmbilical  →  NameAliases[].DefinitionOrganisationID
 TubularUmbilical  →  TechnicalAssurances[].Reviewers[].OrganisationID
+UserProfile  →  NameAliases[].DefinitionOrganisationID
+UserProfile  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Well  →  NameAliases[].DefinitionOrganisationID
 Well  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellActivity  →  NameAliases[].DefinitionOrganisationID
@@ -721,6 +723,10 @@ SurveySections[].SurveyCompanyID
 class "TubularComponent" <<master-data>> {
 ManufacturerID
 SupplierID
+}
+class "UserProfile" <<master-data>> {
+UserCompanyID
+UserDataGovernanceRoles[].OrganisationID
 }
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>

@@ -24,7 +24,7 @@ skinparam class {
 }
 package "WorkflowPersonaType Referenced-by View" <<rectangle>>
 {
-class "<size:16>WorkflowPersonaType</size>" as WorkflowPersonaType <<reference-data>>
+class "<size:24>WorkflowPersonaType</size>" as WorkflowPersonaType <<reference-data>>
 left to right direction
 class "WorkflowPersonaType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
@@ -262,6 +262,11 @@ TubularUmbilical  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTy
 TubularUmbilical  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 TubularUmbilical  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 TubularUmbilical  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+UserProfile  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+UserProfile  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+UserProfile  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+UserProfile  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+UserProfile  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 Well  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 Well  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 Well  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
@@ -662,7 +667,14 @@ WellboreTrajectory  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPerso
 WellboreTrajectory  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 }
 }
+package "master-data Entities" as MasterData <<frame>>
+{
+class "UserProfile" <<master-data>> {
+UserWorkflowPersonaTypeIDs[]
+}
+}
 "Abstract" -->  "WorkflowPersonaType"
+"MasterData" -->  "WorkflowPersonaType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "WorkflowPersonaType" -right-|>  "AbstractReferenceType"
 }

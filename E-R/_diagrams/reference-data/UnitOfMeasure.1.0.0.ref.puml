@@ -118,6 +118,7 @@ TubularAssembly  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 TubularComponent  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 TubularExternalComponent  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 TubularUmbilical  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+UserProfile  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Well  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellActivity  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellActivityProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID

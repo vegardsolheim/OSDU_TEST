@@ -1133,6 +1133,31 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--SurveyProgram:1.2.0](master-data/SurveyProgram.1.2.0.md)|data.ProjectSpecifications[]|flattened|-|
 |&rarr; [osdu:wks:master-data--SurveyProgram:1.2.0](master-data/SurveyProgram.1.2.0.md)|data.ProjectStates[]|flattened|-|
 |&rarr; [osdu:wks:master-data--SurveyProgram:1.2.0](master-data/SurveyProgram.1.2.0.md)|data.SurveySections[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--TubularAssembly:1.0.0](master-data/TubularAssembly.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularAssembly:1.0.0](master-data/TubularAssembly.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularAssembly:1.0.0](master-data/TubularAssembly.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularAssembly:1.0.0](master-data/TubularAssembly.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularAssembly:1.0.0](master-data/TubularAssembly.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularAssembly:1.0.0](master-data/TubularAssembly.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularAssembly:1.0.0](master-data/TubularAssembly.1.0.0.md)|data.TubularAssemblyStates[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularComponent:1.0.0](master-data/TubularComponent.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularComponent:1.0.0](master-data/TubularComponent.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularComponent:1.0.0](master-data/TubularComponent.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularComponent:1.0.0](master-data/TubularComponent.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularComponent:1.0.0](master-data/TubularComponent.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularComponent:1.0.0](master-data/TubularComponent.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularExternalComponent:1.0.0](master-data/TubularExternalComponent.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularExternalComponent:1.0.0](master-data/TubularExternalComponent.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularExternalComponent:1.0.0](master-data/TubularExternalComponent.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularExternalComponent:1.0.0](master-data/TubularExternalComponent.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularExternalComponent:1.0.0](master-data/TubularExternalComponent.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularExternalComponent:1.0.0](master-data/TubularExternalComponent.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularUmbilical:1.0.0](master-data/TubularUmbilical.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularUmbilical:1.0.0](master-data/TubularUmbilical.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularUmbilical:1.0.0](master-data/TubularUmbilical.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularUmbilical:1.0.0](master-data/TubularUmbilical.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularUmbilical:1.0.0](master-data/TubularUmbilical.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularUmbilical:1.0.0](master-data/TubularUmbilical.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--UserProfile:1.0.0](master-data/UserProfile.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--UserProfile:1.0.0](master-data/UserProfile.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--UserProfile:1.0.0](master-data/UserProfile.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
@@ -1707,6 +1732,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--TubularComponentPinBoxType:1.0.0](reference-data/TubularComponentPinBoxType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularComponentType:1.0.0](reference-data/TubularComponentType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularComponentType:1.1.0](reference-data/TubularComponentType.1.1.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--TubularDirection:1.0.0](reference-data/TubularDirection.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularExtCompAttachMechanism:1.0.0](reference-data/TubularExtCompAttachMechanism.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularExtCompAttachPattern:1.0.0](reference-data/TubularExtCompAttachPattern.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularExtCompType:1.0.0](reference-data/TubularExtCompType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -3626,6 +3652,17 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.3.0](work-product-component/WellboreTrajectory.1.3.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.3.0](work-product-component/WellboreTrajectory.1.3.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.3.0](work-product-component/WellboreTrajectory.1.3.0.md)|data.AvailableTrajectoryStationProperties[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:1.0.0](work-product-component/WellFluidsReport.1.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:1.0.0](work-product-component/WellFluidsReport.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:1.0.0](work-product-component/WellFluidsReport.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:1.0.0](work-product-component/WellFluidsReport.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:1.0.0](work-product-component/WellFluidsReport.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:1.0.0](work-product-component/WellFluidsReport.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:1.0.0](work-product-component/WellFluidsReport.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:1.0.0](work-product-component/WellFluidsReport.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:1.0.0](work-product-component/WellFluidsReport.1.0.0.md)|data.Fluid[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:1.0.0](work-product-component/WellFluidsReport.1.0.0.md)|data.Fluid[].Rheometer[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:1.0.0](work-product-component/WellFluidsReport.1.0.0.md)|data.Fluid[].Rheometer[].RheometerViscosities[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--WellLog:1.0.0](work-product-component/WellLog.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--WellLog:1.0.0](work-product-component/WellLog.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--WellLog:1.0.0](work-product-component/WellLog.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|
@@ -3668,5 +3705,30 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--WellLog:1.4.0](work-product-component/WellLog.1.4.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--WellLog:1.4.0](work-product-component/WellLog.1.4.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--WellLog:1.4.0](work-product-component/WellLog.1.4.0.md)|data.Curves[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.BitRecord[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.OperationsActivity[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.OperationsActivity[].ProprietaryActivityCode[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.WellboreAlias[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.StatusInfo[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.TimedComments[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.Weather[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.Personnel[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.PumpOp[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.MudVolume[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.Inventory[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.Cost[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.HSE[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.Incident[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.MudLosses[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.JobContact[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.md)|data.GasReading[]|object (default)|-|
 
 [Back to TOC](#TOC)
