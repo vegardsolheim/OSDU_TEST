@@ -10,10 +10,6 @@
 # helper utility
 GitChecker.py
 
-# Excel opened spreadsheet temporary files
-*/*/~$*.xls*
-*/~$*.xls*
-
 # words, which have not passed spell checking
 /Proposals/osdu-spelling.new.dictionary
 osdu-spelling-error-report.txt
@@ -45,8 +41,8 @@ Proposals/*/ProposalTest.xlsx
 /ReferenceValues/CompareToArea/
 /ReferenceValues/Compare.py
 
-# Excel opened spreadsheet temporary files
-~$*
+# Opened office temporary files, Excel, Word, PowerPoint
+**/~$*
 
 # Spelling mistakes?
 /ReferenceValues/Resources/osdu-spelling-error-report.txt
@@ -56,3 +52,6 @@ Proposals/*/ProposalTest.xlsx
 /ReferenceValues/Resources/IOGP/.http_cache/
 
 .DS_Store
+
+# draw.io backup files
+**/.$*.bkp

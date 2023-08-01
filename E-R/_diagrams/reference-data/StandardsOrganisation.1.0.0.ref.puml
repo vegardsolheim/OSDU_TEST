@@ -93,6 +93,7 @@ SeismicAcquisitionSurvey  →  NameAliases[].DefinitionOrganisationID
 SeismicProcessingProject  →  NameAliases[].DefinitionOrganisationID
 StorageFacility  →  NameAliases[].DefinitionOrganisationID
 SurveyProgram  →  NameAliases[].DefinitionOrganisationID
+UserProfile  →  NameAliases[].DefinitionOrganisationID
 Well  →  NameAliases[].DefinitionOrganisationID
 WellActivity  →  NameAliases[].DefinitionOrganisationID
 WellActivityProgram  →  NameAliases[].DefinitionOrganisationID
