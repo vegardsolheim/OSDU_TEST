@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--FluidRole:Cement%20Displacement",
-      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -22,17 +22,16 @@
       },
       "data": {
         "Name": "Cement Displacement",
-        "Description": "Cement Displacement",
+        "Description": "DEPRECATED: Please use Code=\"WellFluidRole:CementDisplacement\" with Name=\"Cement Displacement\" instead.",
         "AttributionAuthority": "OSDU",
-        "ID": "Cement%20Displacement",
         "Code": "Cement Displacement",
-        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.",
+        "CommitDate": "2023-08-01T08:27:02+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FluidRole:Chemical%20Wash",
-      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -51,17 +50,16 @@
       },
       "data": {
         "Name": "Chemical Wash",
-        "Description": "Chemical Wash",
+        "Description": "DEPRECATED: Please use Code=\"WellFluidRole:ChemicalWash\" with Name=\"Chemical Wash\" instead.",
         "AttributionAuthority": "OSDU",
-        "ID": "Chemical%20Wash",
         "Code": "Chemical Wash",
-        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.",
+        "CommitDate": "2023-08-01T08:27:02+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FluidRole:Completion%20Fluid",
-      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -80,17 +78,16 @@
       },
       "data": {
         "Name": "Completion Fluid",
-        "Description": "Completion Fluid",
+        "Description": "DEPRECATED: Please use Code=\"WellFluidRole:CompletionFluid\" with Name=\"Completion Fluid\" instead.",
         "AttributionAuthority": "OSDU",
-        "ID": "Completion%20Fluid",
         "Code": "Completion Fluid",
-        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.",
+        "CommitDate": "2023-08-01T08:27:02+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FluidRole:Drilling%20Fluid",
-      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -109,17 +106,16 @@
       },
       "data": {
         "Name": "Drilling Fluid",
-        "Description": "Drilling Fluid",
+        "Description": "DEPRECATED: Please use Code=\"WellFluidRole:DrillingFluid\" with Name=\"Drilling Fluid\" instead.",
         "AttributionAuthority": "OSDU",
-        "ID": "Drilling%20Fluid",
         "Code": "Drilling Fluid",
-        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.",
+        "CommitDate": "2023-08-01T08:27:02+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FluidRole:Flush",
-      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -138,17 +134,16 @@
       },
       "data": {
         "Name": "Flush",
-        "Description": "Flush",
+        "Description": "DEPRECATED: Please use Code=\"WellFluidRole:Flush\" with Name=\"Flush\" instead.",
         "AttributionAuthority": "OSDU",
-        "ID": "Flush",
         "Code": "Flush",
-        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.",
+        "CommitDate": "2023-08-01T08:27:02+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FluidRole:Hole%20Cleaning%20Sweep",
-      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -167,17 +162,16 @@
       },
       "data": {
         "Name": "Hole Cleaning Sweep",
-        "Description": "Hole Cleaning Sweep",
+        "Description": "DEPRECATED: Please use Code=\"WellFluidRole:HoleCleaningSweep\" with Name=\"Hole Cleaning Sweep\" instead.",
         "AttributionAuthority": "OSDU",
-        "ID": "Hole%20Cleaning%20Sweep",
         "Code": "Hole Cleaning Sweep",
-        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.",
+        "CommitDate": "2023-08-01T08:27:02+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FluidRole:Pipe%20Release%20Pill",
-      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -196,17 +190,16 @@
       },
       "data": {
         "Name": "Pipe Release Pill",
-        "Description": "Pipe Release Pill",
+        "Description": "DEPRECATED: Please use Code=\"WellFluidRole:PipeReleasePill\" with Name=\"Pipe Release Pill\" instead.",
         "AttributionAuthority": "OSDU",
-        "ID": "Pipe%20Release%20Pill",
         "Code": "Pipe Release Pill",
-        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.",
+        "CommitDate": "2023-08-01T08:27:02+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FluidRole:Plug",
-      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -225,17 +218,16 @@
       },
       "data": {
         "Name": "Plug",
-        "Description": "Plug",
+        "Description": "DEPRECATED: Please use Code=\"WellFluidRole:Plug\" with Name=\"Plug\" instead.",
         "AttributionAuthority": "OSDU",
-        "ID": "Plug",
         "Code": "Plug",
-        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.",
+        "CommitDate": "2023-08-01T08:27:02+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FluidRole:Spacer",
-      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -254,17 +246,16 @@
       },
       "data": {
         "Name": "Spacer",
-        "Description": "Spacer",
+        "Description": "DEPRECATED: Please use Code=\"WellFluidRole:Spacer\" with Name=\"Spacer\" instead.",
         "AttributionAuthority": "OSDU",
-        "ID": "Spacer",
         "Code": "Spacer",
-        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.",
+        "CommitDate": "2023-08-01T08:27:02+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FluidRole:Suspension%20Fluid",
-      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -283,17 +274,16 @@
       },
       "data": {
         "Name": "Suspension Fluid",
-        "Description": "Suspension Fluid",
+        "Description": "DEPRECATED: Please use Code=\"WellFluidRole:SuspensionFluid\" with Name=\"Suspension Fluid\" instead.",
         "AttributionAuthority": "OSDU",
-        "ID": "Suspension%20Fluid",
         "Code": "Suspension Fluid",
-        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.",
+        "CommitDate": "2023-08-01T08:27:02+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FluidRole:Packer%20Fluid",
-      "kind": "osdu:wks:reference-data--FluidRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FluidRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -312,12 +302,11 @@
       },
       "data": {
         "Name": "Packer Fluid",
-        "Description": "Packer Fluid",
+        "Description": "DEPRECATED: Please use Code=\"WellFluidRole:PackerFluid\" with Name=\"Packer Fluid\" instead.",
         "AttributionAuthority": "OSDU",
-        "ID": "Packer%20Fluid",
         "Code": "Packer Fluid",
-        "Source": "Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.",
+        "CommitDate": "2023-08-01T08:27:02+00:00"
       }
     }
   ]

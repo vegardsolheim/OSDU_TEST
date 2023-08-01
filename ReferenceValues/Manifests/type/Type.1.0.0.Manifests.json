@@ -5524,14 +5524,14 @@
       },
       "data": {
         "Name": "FluidRole",
-        "Description": "Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid",
+        "Description": "DEPRECATED: Superseded by reference-data--WellFluidRole: Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidRole.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--FluidRole:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidRole.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--FluidRole:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "osdu"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -5561,10 +5561,10 @@
       },
       "data": {
         "Name": "FluidType",
-        "Description": "Type of drilling or completions fluid",
+        "Description": "DEPRECATED: Superseded by reference-data--WellFluidType. Type of drilling or completions fluid.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidType.1.0.1.json",
-        "SchemaKind": "osdu:wks:reference-data--FluidType:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidType.1.0.2.json",
+        "SchemaKind": "osdu:wks:reference-data--FluidType:1.0.2",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -13379,6 +13379,80 @@
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
           "PPDM"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:WellFluidRole",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellFluidRole",
+        "Description": "Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellFluidRole.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--WellFluidRole:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:WellFluidType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellFluidType",
+        "Description": "Type of drilling or completions fluid.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellFluidType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--WellFluidType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",

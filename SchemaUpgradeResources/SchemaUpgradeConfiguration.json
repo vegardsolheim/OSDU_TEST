@@ -339,8 +339,15 @@
   "osdu:wks:reference-data--FluidRheologicalModelType:1.0.1": [
     "osdu:wks:reference-data--FluidRheologicalModelType:1.0.0"
   ],
+  "osdu:wks:reference-data--FluidRole:1.0.1": [
+    "osdu:wks:reference-data--FluidRole:1.0.0"
+  ],
   "osdu:wks:reference-data--FluidType:1.0.1": [
     "osdu:wks:reference-data--FluidType:1.0.0"
+  ],
+  "osdu:wks:reference-data--FluidType:1.0.2": [
+    "osdu:wks:reference-data--FluidType:1.0.0",
+    "osdu:wks:reference-data--FluidType:1.0.1"
   ],
   "osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1": [
     "osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0"
