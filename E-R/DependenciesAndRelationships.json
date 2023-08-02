@@ -502,7 +502,68 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "abstract--AbstractCommonResources.1.0.1",
+    "superseded_by_latest": "abstract--AbstractCommonResources.1.0.1"
+  },
+  "abstract--AbstractCommonResources.1.0.1": {
+    "dependencies": [],
+    "entity_name": "AbstractCommonResources",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractCommonResources:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "ResourceHomeRegionID",
+        "targetEntity": "OSDURegion",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ResourceHostRegionIDs[]",
+        "targetEntity": "OSDURegion",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ResourceCurationStatus",
+        "targetEntity": "ResourceCurationStatus",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ResourceLifecycleStatus",
+        "targetEntity": "ResourceLifecycleStatus",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ResourceSecurityClassification",
+        "targetEntity": "ResourceSecurityClassification",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ExistenceKind",
+        "targetEntity": "ExistenceKind",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TechnicalAssuranceID",
+        "targetEntity": "TechnicalAssuranceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "abstract--AbstractCommonResources.1.0.1"
   },
   "abstract--AbstractCompressionInfo.1.0.0": {
     "dependencies": [],
@@ -20957,7 +21018,35 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--ResourceSecurityClassification.1.0.1",
+    "superseded_by_latest": "reference-data--ResourceSecurityClassification.1.0.1"
+  },
+  "reference-data--ResourceSecurityClassification.1.0.1": {
+    "DEPRECATED": true,
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ResourceSecurityClassification",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--ResourceSecurityClassification.1.0.1"
   },
   "reference-data--RigType.1.0.0": {
     "dependencies": [
