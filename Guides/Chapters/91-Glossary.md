@@ -1963,10 +1963,6 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Resource Lifecycle Status**<br>
   (OSDU entity type **ResourceLifecycleStatus** in group-type reference-data) Description: _Used to describe the resource lifecycle statuses, where the resource is in the process to ingest and release it._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ResourceLifecycleStatus](../../E-R/reference-data/ResourceLifecycleStatus.1.0.0.md)
-<a name="Resource-Security-Classification"></a>
-* **Resource Security Classification**<br>
-  (OSDU entity type **ResourceSecurityClassification** in group-type reference-data) Description: _Used to describe the resource security classifications._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ResourceSecurityClassification](../../E-R/reference-data/ResourceSecurityClassification.1.0.0.md)
 <a name="Resource-Type"></a>
 * **Resource Type**<br>
   (OSDU) Also called `ResourceTypeID`, a term referring to a schema kind or schema definition. The record's system property `kind` carries the resource type, see `AbstractSystemProperties`, included by every storable record.<br>
