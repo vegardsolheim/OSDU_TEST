@@ -1,0 +1,11 @@
+{
+  "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CREATED:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:Created:"
+  },
+  "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CURATED:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:Curated:"
+  },
+  "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CURATING:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:Curating:"
+  }
+}

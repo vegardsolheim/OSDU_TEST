@@ -1,0 +1,8 @@
+{
+  "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:CONFIDENTIAL:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:Confidential:"
+  },
+  "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:MOST-CONFIDENTIAL:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:Secret:"
+  }
+}
