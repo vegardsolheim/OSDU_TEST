@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 286 configurations defined.
+There are 287 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -19,6 +19,7 @@ There are 286 configurations defined.
 |[osdu:wks:master-data--Agreement:1.1.0](master-data/Agreement.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--BHARun:1.1.0](master-data/BHARun.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Basin:1.1.0](master-data/Basin.1.1.0.json)|_Default_|
+|[osdu:wks:master-data--Basin:1.2.0](master-data/Basin.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--BoundaryFeature:1.1.0](master-data/BoundaryFeature.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--CasingDesign:1.1.0](master-data/CasingDesign.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--ConnectedSourceDataJob:1.1.0](master-data/ConnectedSourceDataJob.1.1.0.json)|_Default_|
