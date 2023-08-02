@@ -85,6 +85,10 @@
   "osdu:wks:master-data--FluidsProgram:1.1.0": [
     "osdu:wks:master-data--FluidsProgram:1.0.0"
   ],
+  "osdu:wks:master-data--FluidsProgram:1.2.0": [
+    "osdu:wks:master-data--FluidsProgram:1.0.0",
+    "osdu:wks:master-data--FluidsProgram:1.1.0"
+  ],
   "osdu:wks:master-data--FluidsReport:1.1.0": [
     "osdu:wks:master-data--FluidsReport:1.0.0"
   ],
@@ -270,6 +274,10 @@
   ],
   "osdu:wks:master-data--WellBarrierElementTest:1.1.0": [
     "osdu:wks:master-data--WellBarrierElementTest:1.0.0"
+  ],
+  "osdu:wks:master-data--WellBarrierElementTest:1.2.0": [
+    "osdu:wks:master-data--WellBarrierElementTest:1.0.0",
+    "osdu:wks:master-data--WellBarrierElementTest:1.1.0"
   ],
   "osdu:wks:master-data--WellPlanningWell:1.1.0": [
     "osdu:wks:master-data--WellPlanningWell:1.0.0"

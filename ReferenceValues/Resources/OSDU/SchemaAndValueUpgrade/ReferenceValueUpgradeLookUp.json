@@ -645,6 +645,12 @@
           "Path": "data.FluidIntervals[].FluidsSystem.FluidPurposeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         }
+      ],
+      "osdu:wks:master-data--FluidsProgram:1.2.0": [
+        {
+          "Path": "data.FluidIntervals[].FluidsSystem.FluidPurposeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
       ]
     }
   },
@@ -776,6 +782,12 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         }
       ],
+      "osdu:wks:master-data--FluidsProgram:1.2.0": [
+        {
+          "Path": "data.FluidIntervals[].FluidTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ],
       "osdu:wks:master-data--FluidsReport:1.0.0": [
         {
           "Path": "data.Fluid[].Type",
@@ -801,6 +813,12 @@
         }
       ],
       "osdu:wks:master-data--WellBarrierElementTest:1.1.0": [
+        {
+          "Path": "data.TestSteps[].TestFluids[].TestFluidTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ],
+      "osdu:wks:master-data--WellBarrierElementTest:1.2.0": [
         {
           "Path": "data.TestSteps[].TestFluids[].TestFluidTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -1154,6 +1172,12 @@
         }
       ],
       "osdu:wks:master-data--FluidsProgram:1.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
+      "osdu:wks:master-data--FluidsProgram:1.2.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -1690,6 +1714,12 @@
         }
       ],
       "osdu:wks:master-data--WellBarrierElementTest:1.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
+      "osdu:wks:master-data--WellBarrierElementTest:1.2.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -3481,6 +3511,12 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         }
       ],
+      "osdu:wks:master-data--FluidsProgram:1.2.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
       "osdu:wks:master-data--FluidsReport:1.0.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
@@ -4020,6 +4056,12 @@
         }
       ],
       "osdu:wks:master-data--WellBarrierElementTest:1.1.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:master-data--WellBarrierElementTest:1.2.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -8072,6 +8114,46 @@
         {
           "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ]
+    }
+  },
+  "WellFluidRole": {
+    "Code": "WellFluidRole",
+    "Description": "Reference value upgrade look-up table and usage references for WellFluidRole.",
+    "IsComplexUpgrade": false,
+    "Name": "WellFluidRole",
+    "UsingKinds": {
+      "osdu:wks:master-data--FluidsProgram:1.2.0": [
+        {
+          "Path": "data.FluidIntervals[].FluidsSystem.FluidPurposeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ]
+    }
+  },
+  "WellFluidType": {
+    "Code": "WellFluidType",
+    "Description": "Reference value upgrade look-up table and usage references for WellFluidType.",
+    "IsComplexUpgrade": false,
+    "Name": "WellFluidType",
+    "UsingKinds": {
+      "osdu:wks:master-data--FluidsProgram:1.2.0": [
+        {
+          "Path": "data.FluidIntervals[].FluidTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ],
+      "osdu:wks:master-data--WellBarrierElementTest:1.2.0": [
+        {
+          "Path": "data.TestSteps[].TestFluids[].TestFluidTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ],
+      "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+        {
+          "Path": "data.Fluid[].Type",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         }
       ]
     }
