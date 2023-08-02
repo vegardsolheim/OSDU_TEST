@@ -40,12 +40,12 @@ abstract "CurrentStorageLocation" <<nested>>
 abstract "NameAliases[]" <<nested array>>
 "PhysicalMedia" *-- "*" "NameAliases[]"
 "NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
-abstract "StorageLocations[]" <<nested array>>
-"PhysicalMedia" *-- "*" "StorageLocations[]"
-"StorageLocations[]" --> "1" "Organisation" : "StorageOrganisationID"
+abstract "PreviousStorageLocations[]" <<nested array>>
+"PhysicalMedia" *-- "*" "PreviousStorageLocations[]"
+"PreviousStorageLocations[]" --> "1" "Organisation" : "StorageOrganisationID"
 class "StorageFacility" <<master-data>>
 "CurrentStorageLocation" --> "1" "StorageFacility" : "StorageFacilityID"
-"StorageLocations[]" --> "1" "StorageFacility" : "StorageFacilityID"
+"PreviousStorageLocations[]" --> "1" "StorageFacility" : "StorageFacilityID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==

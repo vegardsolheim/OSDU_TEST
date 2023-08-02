@@ -31,7 +31,7 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractStorageLocation" <<abstract>> {
 PhysicalMedia  →  CurrentStorageLocation.StorageFacilityID
-PhysicalMedia  →  StorageLocations[].StorageFacilityID
+PhysicalMedia  →  PreviousStorageLocations[].StorageFacilityID
 RockSample  →  SampleStorageLocations[].StorageFacilityID
 }
 }

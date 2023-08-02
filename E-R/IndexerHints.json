@@ -259,7 +259,7 @@
     "data.DatasetProperties.FileSourceInfos[]": "object"
   },
   "osdu:wks:dataset--PhysicalMedia:1.0.0": {
-    "data.DatasetProperties.StorageLocations[]": "object",
+    "data.DatasetProperties.PreviousStorageLocations[]": "object",
     "data.DatasetProperties.NameAliases[]": "nested"
   },
   "osdu:wks:work-product--GenericWorkProduct:1.0.0": {

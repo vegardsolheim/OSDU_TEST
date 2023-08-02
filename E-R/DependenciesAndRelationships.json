@@ -4821,7 +4821,7 @@
       },
       {
         "cardinality": "*",
-        "name": "StorageLocations[]",
+        "name": "PreviousStorageLocations[]",
         "targetEntity": "AbstractStorageLocation.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
