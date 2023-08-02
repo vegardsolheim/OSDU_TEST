@@ -131,18 +131,19 @@ The technology used to support the base of the Plug slurry.
 
 * Status: Authoring
 * Governance: OPEN
-* The table below shows all 6 values in the reference-values repository's manifest.
+* The table below shows all 7 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CementPlugBaseSupportType](../../ReferenceValues/Manifests/reference-data/OPEN/CementPlugBaseSupportType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [CementPlugBaseSupportType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementPlugBaseSupportType.1.0.0.xlsx).
 
-|`id` with prefix `namespace:reference-data--CementPlugBaseSupportType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|BridgePlug|BridgePlug|Bridge Plug|-|Bridge Plug|OSDU|Workbook ReferenceValues/Authoring/CementPlugBaseSupportType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|CementSupportTool|CementSupportTool|Cement Support Tool|-|Cement Support Tool|OSDU|Workbook ReferenceValues/Authoring/CementPlugBaseSupportType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|ChemicalReactivePill|ChemicalReactivePill|Chemical Reactive Pill|-|Chemical Reactive Pill|OSDU|Workbook ReferenceValues/Authoring/CementPlugBaseSupportType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|ExpandablePacker|ExpandablePacker|Expandable Packer|-|Expandable Packer|OSDU|Workbook ReferenceValues/Authoring/CementPlugBaseSupportType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|HeavyFluid|HeavyFluid|Heavy Fluid|-|Heavy Fluid|OSDU|Workbook ReferenceValues/Authoring/CementPlugBaseSupportType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|HighViscousPill|HighViscousPill|High Viscous Pill|-|High Viscous Pill|OSDU|Workbook ReferenceValues/Authoring/CementPlugBaseSupportType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
+|`id` with prefix `namespace:reference-data--CementPlugBaseSupportType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|BridgePlug|BridgePlug|Bridge Plug|-|Bridge Plug|OSDU|Workbook ReferenceValues/Authoring/CementPlugBaseSupportType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|-|
+|CementSupportTool|CementSupportTool|Cement Support Tool|-|Cement Support Tool|OSDU|Workbook ReferenceValues/Authoring/CementPlugBaseSupportType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|-|
+|ChemicalReactivePill|ChemicalReactivePill|Chemical Reactive Pill|-|Chemical Reactive Pill|OSDU|Workbook ReferenceValues/Authoring/CementPlugBaseSupportType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|-|
+|ExpandablePacker|ExpandablePacker|Expandable Packer|-|Expandable Packer|OSDU|Workbook ReferenceValues/Authoring/CementPlugBaseSupportType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|-|
+|HeavyFluid|HeavyFluid|Heavy Fluid|-|Heavy Fluid|OSDU|Workbook ReferenceValues/Authoring/CementPlugBaseSupportType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|-|
+|HighViscousPill|HighViscousPill|High Viscous Pill|-|High Viscous Pill|OSDU|Workbook ReferenceValues/Authoring/CementPlugBaseSupportType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|-|
+|HoleTD|HoleTD|Hole TD|-|Hole/Wellbore Total Depth|OSDU|Workbook ReferenceValues/Authoring/CementPlugBaseSupportType.1.0.0.xlsx; commit SHA a83e1f2e.|2023-08-02T02:53:00+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"BH&nbsp;MD"<br>&nbsp;&nbsp;}<br>]|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

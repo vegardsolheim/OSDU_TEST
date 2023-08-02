@@ -198,6 +198,39 @@
         "Source": "Workbook ReferenceValues/Authoring/FluidAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.",
         "CommitDate": "2023-07-14T09:51:41+00:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidAdditiveUnitOfMeasure:kg",
+      "kind": "osdu:wks:reference-data--FluidAdditiveUnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "kg",
+        "NameAlias": [
+          {
+            "AliasName": "kilogram"
+          }
+        ],
+        "Description": "kilogram",
+        "Code": "kg",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/FluidAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA 7761c1b2.",
+        "CommitDate": "2023-08-02T02:55:06+00:00"
+      }
     }
   ]
 }
