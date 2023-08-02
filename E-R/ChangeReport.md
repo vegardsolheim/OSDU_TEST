@@ -1537,7 +1537,16 @@ This is a speculative preview of the group-type migrations:
   * [work-product-component--TubularComponent](work-product-component/TubularComponent.1.3.0.md) &rarr; [master-data--TubularComponent](master-data/TubularComponent.1.0.0.md)
   * [work-product-component--TubularExternalComponent](work-product-component/TubularExternalComponent.1.1.0.md) &rarr; [master-data--TubularExternalComponent](master-data/TubularExternalComponent.1.0.0.md)
   * [work-product-component--TubularUmbilical](work-product-component/TubularUmbilical.1.2.0.md) &rarr; [master-data--TubularUmbilical](master-data/TubularUmbilical.1.0.0.md)
-* Reference values 
-  * Already in M19: [reference-data--ActivityType](reference-data/ActivityType.1.0.1.md) &rarr; [reference-data--TubularAssemblyActivityType](reference-data/TubularAssemblyActivityType.1.0.0.md)
-  * New [reference-data--TubularDirection](reference-data/TubularDirection.1.0.0.md)
+* Reference values
+    * Already in M19: [reference-data--ActivityType](reference-data/ActivityType.1.0.1.md)
+      &rarr; [reference-data--TubularAssemblyActivityType](reference-data/TubularAssemblyActivityType.1.0.0.md)
+    * New [reference-data--TubularDirection](reference-data/TubularDirection.1.0.0.md)
+    * Deprecated and
+      renamed [reference-data--FluidType](../Guides/MigrationGuides/M20/reference-data--FluidType.1.0.1.md)
+      &rarr; [reference-data--WellFluidType](./reference-data/WellFluidType.1.0.0.md). Types previously referring to
+      FluidType are updated to also permit relationships to the new WellFluidType.
+    * Deprecated and
+      renamed [reference-data--FluidRole](../Guides/MigrationGuides/M20/reference-data--FluidRole.1.0.0.md)
+      &rarr; [reference-data--WellFluidRole](./reference-data/WellFluidRole.1.0.0.md). Types previously referring to
+      FluidRole are updated to also permit relationships to the new WellFluidRole.
   
