@@ -7411,7 +7411,7 @@
       }
     ],
     "superseded_by": "master-data--FluidsProgram.1.1.0",
-    "superseded_by_latest": "master-data--FluidsProgram.1.1.0"
+    "superseded_by_latest": "master-data--FluidsProgram.1.2.0"
   },
   "master-data--FluidsProgram.1.1.0": {
     "dependencies": [
@@ -7514,7 +7514,125 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "master-data--FluidsProgram.1.1.0"
+    "superseded_by": "master-data--FluidsProgram.1.2.0",
+    "superseded_by_latest": "master-data--FluidsProgram.1.2.0"
+  },
+  "master-data--FluidsProgram.1.2.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0"
+    ],
+    "entity_name": "FluidsProgram",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--FluidsProgram:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "FluidIntervals[].HoleSectionID",
+        "targetEntity": "HoleSection",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "FluidIntervals[].InstalledTubularAssemblyID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "FluidIntervals[].FluidTypeID",
+        "targetEntity": "WellFluidType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "FluidIntervals[].FluidTypeID",
+        "targetEntity": "FluidType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "FluidIntervals[].FluidsSystem.FluidPurposeID",
+        "targetEntity": "WellFluidRole",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "FluidIntervals[].FluidsSystem.FluidPurposeID",
+        "targetEntity": "FluidRole",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "FluidIntervals[].FluidsSystem.FluidProperties[].FluidPropertyNameID",
+        "targetEntity": "FluidPropertyName",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].FluidPropertyFacetNameID",
+        "targetEntity": "FluidPropertyFacetName",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].FluidPropertyUnit",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].MeasuredPropertyID",
+        "targetEntity": "UnitQuantity",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "FluidIntervals[].FluidsSystem.BarrelFormulation[].ConcentrationUnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "FluidIntervals[].FluidsSystem.BarrelFormulation[].ProductUnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FluidsSupplierID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "master-data--FluidsProgram.1.2.0"
   },
   "master-data--FluidsReport.1.0.0": {
     "dependencies": [
@@ -13986,7 +14104,7 @@
       }
     ],
     "superseded_by": "master-data--WellBarrierElementTest.1.1.0",
-    "superseded_by_latest": "master-data--WellBarrierElementTest.1.1.0"
+    "superseded_by_latest": "master-data--WellBarrierElementTest.1.2.0"
   },
   "master-data--WellBarrierElementTest.1.1.0": {
     "dependencies": [
@@ -14074,7 +14192,103 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "master-data--WellBarrierElementTest.1.1.0"
+    "superseded_by": "master-data--WellBarrierElementTest.1.2.0",
+    "superseded_by_latest": "master-data--WellBarrierElementTest.1.2.0"
+  },
+  "master-data--WellBarrierElementTest.1.2.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0",
+      "AbstractProject.1.0.0"
+    ],
+    "entity_name": "WellBarrierElementTest",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
+      }
+    ],
+    "kind": "osdu:wks:master-data--WellBarrierElementTest:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "RigUtilizationID",
+        "targetEntity": "RigUtilization",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "WellPlanningWellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellActivityProgramID",
+        "targetEntity": "WellActivityProgram",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreArchitectureID",
+        "targetEntity": "WellboreArchitecture",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TestTypeID",
+        "targetEntity": "TestType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TestSubTypeID",
+        "targetEntity": "TestSubType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "TestSteps[].SchematicID",
+        "targetEntity": "Document",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "TestSteps[].TestFluids[].TestFluidTypeID",
+        "targetEntity": "WellFluidType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "TestSteps[].TestFluids[].TestFluidTypeID",
+        "targetEntity": "FluidType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "master-data--WellBarrierElementTest.1.2.0"
   },
   "master-data--WellPlanningWell.1.0.0": {
     "dependencies": [],
@@ -41306,6 +41520,13 @@
         "targetEntity": "AbstractWorkProductComponent.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Fluid[].Type",
+        "targetEntity": "WellFluidType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       },
       {
         "cardinality": "*",

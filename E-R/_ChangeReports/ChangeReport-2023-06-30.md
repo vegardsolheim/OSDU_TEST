@@ -207,6 +207,7 @@
 |&rarr; [`osdu:wks:master-data--Field:1.1.0`](../master-data/Field.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--FluidsProgram:1.0.0`](../master-data/FluidsProgram.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--FluidsProgram:1.1.0`](../master-data/FluidsProgram.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--FluidsProgram:1.2.0`](../master-data/FluidsProgram.1.2.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--FluidsReport:1.0.0`](../master-data/FluidsReport.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--FluidsReport:1.1.0`](../master-data/FluidsReport.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--FluidsReport:1.2.0`](../master-data/FluidsReport.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -295,6 +296,7 @@
 |&rarr; [`osdu:wks:master-data--WellActivityProgram:1.1.0`](../master-data/WellActivityProgram.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--WellBarrierElementTest:1.0.0`](../master-data/WellBarrierElementTest.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--WellBarrierElementTest:1.1.0`](../master-data/WellBarrierElementTest.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--WellBarrierElementTest:1.2.0`](../master-data/WellBarrierElementTest.1.2.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellPlanningWell:1.0.0`](../master-data/WellPlanningWell.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--WellPlanningWell:1.1.0`](../master-data/WellPlanningWell.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--WellPlanningWellbore:1.0.0`](../master-data/WellPlanningWellbore.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -908,29 +910,31 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
- 
+
 # Summary of Changed Schemas
 **Number of changed Schemas: 2**
- 
+
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:1.0.0`](../reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md)|Changes: Differences: Different values for x-osdu-review-status|PUBLISHED|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ReservoirEstimatedVolumeType:1.0.0`](../reference-data/ReservoirEstimatedVolumeType.1.0.0.md)|Changes: Differences: Different values for x-osdu-review-status|PUBLISHED|DEVELOPMENT|
- 
+
 # Summary of New Schemas
-**Number of new Schemas: 17**
- 
+**Number of new Schemas: 19**
+
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractRemark:1.0.0`](../abstract/AbstractRemark.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractVectorHeaderMapping:1.1.0`](../abstract/AbstractVectorHeaderMapping.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractWPCActivity:1.2.1`](../abstract/AbstractWPCActivity.1.2.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--FileCollection.SEGY:1.2.0`](../dataset/FileCollection.SEGY.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--FluidsProgram:1.2.0`](../master-data/FluidsProgram.1.2.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--TubularAssembly:1.0.0`](../master-data/TubularAssembly.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--TubularComponent:1.0.0`](../master-data/TubularComponent.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--TubularExternalComponent:1.0.0`](../master-data/TubularExternalComponent.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--TubularUmbilical:1.0.0`](../master-data/TubularUmbilical.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--UserProfile:1.0.0`](../master-data/UserProfile.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--WellBarrierElementTest:1.2.0`](../master-data/WellBarrierElementTest.1.2.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--FluidRole:1.0.1`](../reference-data/FluidRole.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--FluidType:1.0.2`](../reference-data/FluidType.1.0.2.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0`](../reference-data/ParentMatchingRuleSets.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

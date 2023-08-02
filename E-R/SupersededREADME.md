@@ -77,7 +77,7 @@ Total number of schemas in this group-type: 5
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 82
+Total number of schemas in this group-type: 84
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -101,6 +101,7 @@ Total number of schemas in this group-type: 82
 * [EvaluationPlan.1.0.0](master-data/EvaluationPlan.1.0.0.md) &mdash; _A planned evaluation on a drilling operation_
 * [Field.1.0.0](master-data/Field.1.0.0.md) &mdash; _A mineral deposit that has been exploited for commercial purposes._
 * [FluidsProgram.1.0.0](master-data/FluidsProgram.1.0.0.md) &mdash; _Description of the fluids program design_
+* [FluidsProgram.1.1.0](master-data/FluidsProgram.1.1.0.md) &mdash; _The planned or actual drilling fluid program per hole section or depth interval._
 * [FluidsReport.1.0.0](master-data/FluidsReport.1.0.0.md) &mdash; _Used to capture an analysis of the drilling mud._
 * [FluidsReport.1.1.0](master-data/FluidsReport.1.1.0.md) &mdash; _Used to capture an analysis of the drilling mud._
 * [GeometricTargetSet.1.0.0](master-data/GeometricTargetSet.1.0.0.md) &mdash; _Targets (in the geometrical point of view) for a drilling plan_
@@ -153,6 +154,7 @@ Total number of schemas in this group-type: 82
 * [WellActivity.1.1.0](master-data/WellActivity.1.1.0.md) &mdash; _A Well Activity is a operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well._
 * [WellActivityProgram.1.0.0](master-data/WellActivityProgram.1.0.0.md) &mdash; _A complete description of an Activity Program for a unique or a set of Well(s) and/or Wellbore(s)_
 * [WellBarrierElementTest.1.0.0](master-data/WellBarrierElementTest.1.0.0.md) &mdash; _Describes a complete sequence to test for the Well Integrity_
+* [WellBarrierElementTest.1.1.0](master-data/WellBarrierElementTest.1.1.0.md) &mdash; _Describes a complete sequence to test for the Well Integrity_
 * [Wellbore.1.0.0](master-data/Wellbore.1.0.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [Wellbore.1.1.0](master-data/Wellbore.1.1.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [Wellbore.1.1.1](master-data/Wellbore.1.1.1.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._

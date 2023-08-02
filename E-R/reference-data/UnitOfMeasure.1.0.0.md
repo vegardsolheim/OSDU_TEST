@@ -389,6 +389,9 @@ Used to describe the unit of measures.
 | Referred to by | [FluidsProgram.1.1.0](../master-data/FluidsProgram.1.1.0.md) | FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].FluidPropertyUnit | many (as array) |  |
 | Referred to by | [FluidsProgram.1.1.0](../master-data/FluidsProgram.1.1.0.md) | FluidIntervals[].FluidsSystem.BarrelFormulation[].ConcentrationUnitOfMeasure | many (as array) |  |
 | Referred to by | [FluidsProgram.1.1.0](../master-data/FluidsProgram.1.1.0.md) | FluidIntervals[].FluidsSystem.BarrelFormulation[].ProductUnitOfMeasure | many (as array) |  |
+| Referred to by | [FluidsProgram.1.2.0](../master-data/FluidsProgram.1.2.0.md) | FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].FluidPropertyUnit | many (as array) |  |
+| Referred to by | [FluidsProgram.1.2.0](../master-data/FluidsProgram.1.2.0.md) | FluidIntervals[].FluidsSystem.BarrelFormulation[].ConcentrationUnitOfMeasure | many (as array) |  |
+| Referred to by | [FluidsProgram.1.2.0](../master-data/FluidsProgram.1.2.0.md) | FluidIntervals[].FluidsSystem.BarrelFormulation[].ProductUnitOfMeasure | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

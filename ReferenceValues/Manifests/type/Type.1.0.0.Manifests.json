@@ -1467,8 +1467,8 @@
         "Name": "FluidsProgram",
         "Description": "The planned or actual drilling fluid program per hole section or depth interval.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/FluidsProgram.1.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--FluidsProgram:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/FluidsProgram.1.2.0.json",
+        "SchemaKind": "osdu:wks:master-data--FluidsProgram:1.2.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -2515,8 +2515,8 @@
         "Name": "WellBarrierElementTest",
         "Description": "Describes a complete sequence to test for the Well Integrity",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellBarrierElementTest.1.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--WellBarrierElementTest:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellBarrierElementTest.1.2.0.json",
+        "SchemaKind": "osdu:wks:master-data--WellBarrierElementTest:1.2.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

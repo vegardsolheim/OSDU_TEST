@@ -186,7 +186,7 @@ Total number of schemas in this group-type: 55
 * [Coring.1.1.0](master-data/Coring.1.1.0.md) &mdash; _The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling._
 * [EvaluationPlan.1.1.0](master-data/EvaluationPlan.1.1.0.md) &mdash; _A planned evaluation on a drilling operation_
 * [Field.1.1.0](master-data/Field.1.1.0.md) &mdash; _A mineral deposit that has been exploited for commercial purposes._
-* [FluidsProgram.1.1.0](master-data/FluidsProgram.1.1.0.md) &mdash; _The planned or actual drilling fluid program per hole section or depth interval._
+* [FluidsProgram.1.2.0](master-data/FluidsProgram.1.2.0.md) &mdash; _The planned or actual drilling fluid program per hole section or depth interval._
 * [FluidsReport.1.2.0](master-data/FluidsReport.1.2.0.md) &mdash; _Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._
 * [GeometricTargetSet.1.1.0](master-data/GeometricTargetSet.1.1.0.md) &mdash; _Targets (in the geometrical point of view) for a drilling plan_
 * [GeoPoliticalEntity.1.1.0](master-data/GeoPoliticalEntity.1.1.0.md) &mdash; _A named geographical area which is defined and administered by an official entity._
@@ -222,7 +222,7 @@ Total number of schemas in this group-type: 55
 * [Well.1.3.0](master-data/Well.1.3.0.md) &mdash; _The origin of a set of wellbores._
 * [WellActivity.1.2.0](master-data/WellActivity.1.2.0.md) &mdash; _A Well Activity is a operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well._
 * [WellActivityProgram.1.1.0](master-data/WellActivityProgram.1.1.0.md) &mdash; _A complete description of an Activity Program for a unique or a set of Well(s) and/or Wellbore(s)_
-* [WellBarrierElementTest.1.1.0](master-data/WellBarrierElementTest.1.1.0.md) &mdash; _Describes a complete sequence to test for the Well Integrity_
+* [WellBarrierElementTest.1.2.0](master-data/WellBarrierElementTest.1.2.0.md) &mdash; _Describes a complete sequence to test for the Well Integrity_
 * [Wellbore.1.4.0](master-data/Wellbore.1.4.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [WellboreArchitecture.1.1.0](master-data/WellboreArchitecture.1.1.0.md) &mdash; _Describes the physical structures for a borehole_
 * [WellboreOpening.1.2.0](master-data/WellboreOpening.1.2.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._

@@ -27,6 +27,23 @@ package "WellFluidType Referenced-by View" <<rectangle>>
 class "<size:16>WellFluidType</size>" as WellFluidType <<reference-data>>
 left to right direction
 class "WellFluidType" <<reference-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "FluidsProgram" <<master-data>> {
+FluidIntervals[].FluidTypeID
+}
+class "WellBarrierElementTest" <<master-data>> {
+TestSteps[].TestFluids[].TestFluidTypeID
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "WellFluidsReport" <<work-product-component>> {
+Fluid[].Type
+}
+}
+"MasterData" -->  "WellFluidType"
+"WorkProductComponent" -->  "WellFluidType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "WellFluidType" -right-|>  "AbstractReferenceType"
 }

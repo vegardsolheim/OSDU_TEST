@@ -74,6 +74,7 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.Fluid[].MudClass" → MudClass
 "data.Fluid[].Type" → FluidType
+"data.Fluid[].Type" → WellFluidType
 ==
 "data.GeoContexts[].GeoTypeID" → BasinType
 "data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType

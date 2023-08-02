@@ -27,6 +27,13 @@ package "WellFluidRole Referenced-by View" <<rectangle>>
 class "<size:16>WellFluidRole</size>" as WellFluidRole <<reference-data>>
 left to right direction
 class "WellFluidRole" <<reference-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "FluidsProgram" <<master-data>> {
+FluidIntervals[].FluidsSystem.FluidPurposeID
+}
+}
+"MasterData" -->  "WellFluidRole"
 abstract "AbstractReferenceType" <<Abstraction>>
 "WellFluidRole" -right-|>  "AbstractReferenceType"
 }

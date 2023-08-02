@@ -679,6 +679,18 @@
     "data.FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[]": "object",
     "data.FluidIntervals[].FluidsSystem.BarrelFormulation[]": "object"
   },
+  "osdu:wks:master-data--FluidsProgram:1.2.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.FluidIntervals[]": "object",
+    "data.FluidIntervals[].FluidsSystem.FluidProperties[]": "object",
+    "data.FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[]": "object",
+    "data.FluidIntervals[].FluidsSystem.BarrelFormulation[]": "object"
+  },
   "osdu:wks:master-data--FluidsReport:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -1603,6 +1615,27 @@
     "data.TestSteps[].TestFluids[]": "object"
   },
   "osdu:wks:master-data--WellBarrierElementTest:1.1.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.ProjectNames[]": "object",
+    "data.FundsAuthorizations[]": "nested",
+    "data.Contractors[]": "nested",
+    "data.Personnel[]": "flattened",
+    "data.ProjectSpecifications[]": "flattened",
+    "data.ProjectStates[]": "flattened",
+    "data.TestSteps[]": "object",
+    "data.TestSteps[].HighPressureCriteria[]": "object",
+    "data.TestSteps[].LowPressureCriteria[]": "object",
+    "data.TestSteps[].ComponentVolumesTestSystem[]": "object",
+    "data.TestSteps[].ExpectedVolumesPumped[]": "object",
+    "data.TestSteps[].ExpectedVolumesBledBack[]": "object",
+    "data.TestSteps[].TestFluids[]": "object"
+  },
+  "osdu:wks:master-data--WellBarrierElementTest:1.2.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.TechnicalAssurances[]": "nested",

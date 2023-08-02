@@ -80,7 +80,7 @@
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                "pattern": "^[\\w\\-\\.]+:(reference-data\\-\\-WellFluidType|reference-data\\-\\-FluidType):[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "BrandName": {
                 "type": "string",

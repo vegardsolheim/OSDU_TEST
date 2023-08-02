@@ -231,6 +231,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [PlannedLithology.1.2.0](../work-product-component/PlannedLithology.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [WellBarrierElementTest.1.0.0](WellBarrierElementTest.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellBarrierElementTest.1.1.0](WellBarrierElementTest.1.1.0.md) | WellboreID | one |  |
+| Referred to by | [WellBarrierElementTest.1.2.0](WellBarrierElementTest.1.2.0.md) | WellboreID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

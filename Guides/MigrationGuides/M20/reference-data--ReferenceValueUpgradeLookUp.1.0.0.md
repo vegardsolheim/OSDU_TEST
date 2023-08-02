@@ -28,6 +28,8 @@ Changes between [osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](../
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:TubularAssemblyActivityType | TubularAssemblyActivityType | Reference value upgrade look-up table and usage references for TubularAssemblyActivityType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementPath | VerticalMeasurementPath | Reference value upgrade look-up table and usage references for VerticalMeasurementPath. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementType | VerticalMeasurementType | Reference value upgrade look-up table and usage references for VerticalMeasurementType. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:WellFluidRole | WellFluidRole | Reference value upgrade look-up table and usage references for WellFluidRole. | Value added. |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:WellFluidType | WellFluidType | Reference value upgrade look-up table and usage references for WellFluidType. | Value added. |
 
 # Value Spreadsheet and Manifest
 

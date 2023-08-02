@@ -238,6 +238,7 @@ The utilization of a rig during the drilling phase of a section
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellBarrierElementTest.1.0.0](WellBarrierElementTest.1.0.0.md) | RigUtilizationID | one |  |
 | Referred to by | [WellBarrierElementTest.1.1.0](WellBarrierElementTest.1.1.0.md) | RigUtilizationID | one |  |
+| Referred to by | [WellBarrierElementTest.1.2.0](WellBarrierElementTest.1.2.0.md) | RigUtilizationID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
