@@ -21,6 +21,9 @@ Changes between [osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](../
 | ----- | ----- | ----- | ----- |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ProspectType | ProspectType | Reference value upgrade look-up table and usage references for ProspectType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:QuantitativeAccuracyBand | QuantitativeAccuracyBand | Reference value upgrade look-up table and usage references for QuantitativeAccuracyBand. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceCurationStatus | ResourceCurationStatus | Reference value upgrade look-up table and usage references for ResourceCurationStatus. | Value added. |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceLifecycleStatus | ResourceLifecycleStatus | Reference value upgrade look-up table and usage references for ResourceLifecycleStatus. | Value added. |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceSecurityClassification | ResourceSecurityClassification | Reference value upgrade look-up table and usage references for ResourceSecurityClassification. | Value added. |
 
 # Value Spreadsheet and Manifest
 

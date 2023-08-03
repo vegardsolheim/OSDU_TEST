@@ -6361,7 +6361,7 @@
       }
     ],
     "superseded_by": "master-data--Basin.1.1.0",
-    "superseded_by_latest": "master-data--Basin.1.1.0"
+    "superseded_by_latest": "master-data--Basin.1.2.0"
   },
   "master-data--Basin.1.1.0": {
     "dependencies": [
@@ -6403,7 +6403,50 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "master-data--Basin.1.1.0"
+    "superseded_by": "master-data--Basin.1.2.0",
+    "superseded_by_latest": "master-data--Basin.1.2.0"
+  },
+  "master-data--Basin.1.2.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0",
+      "AbstractAliasNames.1.0.0"
+    ],
+    "entity_name": "Basin",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--Basin:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "isDeprecated": true,
+        "name": "BasinNameAliases[]",
+        "targetEntity": "AbstractAliasNames.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "BasinTypeID",
+        "targetEntity": "BasinType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentBasinID",
+        "targetEntity": "Basin",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "master-data--Basin.1.2.0"
   },
   "master-data--BoundaryFeature.1.0.0": {
     "dependencies": [
