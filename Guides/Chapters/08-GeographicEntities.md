@@ -14,7 +14,7 @@ The geographic objects of principal interest are
 
 * Geo-political
   entities [`master-data--GeoPoliticalEntity`](../../E-R/master-data/GeoPoliticalEntity.1.1.0.md)
-* Basin [`master-data--Basin`](../../E-R/master-data/Basin.1.1.0.md)
+* Basin [`master-data--Basin`](../../E-R/master-data/Basin.1.2.0.md)
 * Field [`master-data--Field`](../../E-R/master-data/Field.1.1.0.md)
 * Play [`master-data--Play`](../../E-R/master-data/Play.1.1.0.md)
 * Prospect [`master-data--Prospect`](../../E-R/master-data/Prospect.1.1.0.md)

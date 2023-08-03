@@ -141,6 +141,8 @@ StorageFacility  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceS
 StorageFacility  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SurveyProgram  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 SurveyProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+UserProfile  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+UserProfile  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Well  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 Well  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 WellActivity  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID

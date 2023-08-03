@@ -71,6 +71,7 @@ SeismicAcquisitionSurvey  →  GeoContexts[].BasinID
 SeismicProcessingProject  →  GeoContexts[].BasinID
 StorageFacility  →  GeoContexts[].BasinID
 SurveyProgram  →  GeoContexts[].BasinID
+UserProfile  →  GeoContexts[].BasinID
 Well  →  GeoContexts[].BasinID
 WellActivity  →  GeoContexts[].BasinID
 WellActivityProgram  →  GeoContexts[].BasinID

@@ -71,6 +71,7 @@ SeismicAcquisitionSurvey  →  GeoContexts[].GeoTypeID
 SeismicProcessingProject  →  GeoContexts[].GeoTypeID
 StorageFacility  →  GeoContexts[].GeoTypeID
 SurveyProgram  →  GeoContexts[].GeoTypeID
+UserProfile  →  GeoContexts[].GeoTypeID
 Well  →  GeoContexts[].GeoTypeID
 WellActivity  →  GeoContexts[].GeoTypeID
 WellActivityProgram  →  GeoContexts[].GeoTypeID

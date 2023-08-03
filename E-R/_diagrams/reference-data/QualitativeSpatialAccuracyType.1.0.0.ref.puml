@@ -75,6 +75,7 @@ SeismicAcquisitionSurvey  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 SeismicProcessingProject  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 StorageFacility  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 SurveyProgram  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+UserProfile  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Well  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellActivity  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellActivityProgram  →  SpatialLocation.QualitativeSpatialAccuracyTypeID

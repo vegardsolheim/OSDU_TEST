@@ -490,6 +490,15 @@
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
     "data.BasinNameAliases[]": "object"
   },
+  "osdu:wks:master-data--Basin:1.2.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.BasinNameAliases[]": "object"
+  },
   "osdu:wks:master-data--BoundaryFeature:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested"
@@ -1430,6 +1439,15 @@
     "data.ProjectSpecifications[]": "flattened",
     "data.ProjectStates[]": "flattened",
     "data.SurveySections[]": "object"
+  },
+  "osdu:wks:master-data--UserProfile:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.UserDataGovernanceRoles[]": "nested"
   },
   "osdu:wks:master-data--Well:1.0.0": {
     "data.NameAliases[]": "nested",
@@ -2377,6 +2395,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ResourceSecurityClassification:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--RigType:1.0.0": {

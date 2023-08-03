@@ -75,6 +75,7 @@ SeismicAcquisitionSurvey  →  SpatialLocation.SpatialGeometryTypeID
 SeismicProcessingProject  →  SpatialLocation.SpatialGeometryTypeID
 StorageFacility  →  SpatialLocation.SpatialGeometryTypeID
 SurveyProgram  →  SpatialLocation.SpatialGeometryTypeID
+UserProfile  →  SpatialLocation.SpatialGeometryTypeID
 Well  →  SpatialLocation.SpatialGeometryTypeID
 WellActivity  →  SpatialLocation.SpatialGeometryTypeID
 WellActivityProgram  →  SpatialLocation.SpatialGeometryTypeID

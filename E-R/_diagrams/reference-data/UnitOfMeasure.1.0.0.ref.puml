@@ -114,6 +114,7 @@ SeismicAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalUni
 SeismicProcessingProject  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 StorageFacility  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 SurveyProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+UserProfile  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Well  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellActivity  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellActivityProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID

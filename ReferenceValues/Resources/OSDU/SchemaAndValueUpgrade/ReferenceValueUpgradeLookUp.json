@@ -753,6 +753,12 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
         }
       ],
+      "osdu:wks:master-data--Basin:1.2.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
       "osdu:wks:master-data--BoundaryFeature:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -1314,6 +1320,12 @@
         }
       ],
       "osdu:wks:master-data--SurveyProgram:1.2.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
+      "osdu:wks:master-data--UserProfile:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -3039,6 +3051,12 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         }
       ],
+      "osdu:wks:master-data--Basin:1.2.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
       "osdu:wks:master-data--BoundaryFeature:1.0.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
@@ -3608,6 +3626,12 @@
         }
       ],
       "osdu:wks:master-data--SurveyProgram:1.2.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:master-data--UserProfile:1.0.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -6080,6 +6104,156 @@
         },
         {
           "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ]
+    }
+  },
+  "ResourceCurationStatus": {
+    "Code": "ResourceCurationStatus",
+    "Description": "Reference value upgrade look-up table and usage references for ResourceCurationStatus.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CREATED:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:Created:"
+      },
+      "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CURATED:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:Curated:"
+      },
+      "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CURATING:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:Curating:"
+      }
+    },
+    "Name": "ResourceCurationStatus",
+    "UsingKinds": {
+      "osdu:wks:dataset--GenericDataset:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:master-data--GenericMasterData:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:reference-data--GenericReferenceData:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product--GenericWorkProduct:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ]
+    }
+  },
+  "ResourceLifecycleStatus": {
+    "Code": "ResourceLifecycleStatus",
+    "Description": "Reference value upgrade look-up table and usage references for ResourceLifecycleStatus.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:ACCEPTED:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Completed:"
+      },
+      "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:LOADING:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Loading:"
+      },
+      "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:RECIEVED:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Received:"
+      },
+      "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:RESCINDED:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Rescinded:"
+      },
+      "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Received:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Completed:"
+      }
+    },
+    "Name": "ResourceLifecycleStatus",
+    "UsingKinds": {
+      "osdu:wks:dataset--GenericDataset:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:master-data--GenericMasterData:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:reference-data--GenericReferenceData:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product--GenericWorkProduct:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ]
+    }
+  },
+  "ResourceSecurityClassification": {
+    "Code": "ResourceSecurityClassification",
+    "Description": "Reference value upgrade look-up table and usage references for ResourceSecurityClassification.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:CONFIDENTIAL:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:Confidential:"
+      },
+      "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:MOST-CONFIDENTIAL:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:Secret:"
+      }
+    },
+    "Name": "ResourceSecurityClassification",
+    "UsingKinds": {
+      "osdu:wks:dataset--GenericDataset:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:master-data--GenericMasterData:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:reference-data--GenericReferenceData:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product--GenericWorkProduct:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         }
       ]

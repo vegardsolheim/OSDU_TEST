@@ -152,6 +152,7 @@ The reference value type describing a record's overall suitability for general b
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) | TechnicalAssuranceID | one |  |
+| Referred to by | [AbstractCommonResources.1.0.1](../abstract/AbstractCommonResources.1.0.1.md) | TechnicalAssuranceID | one |  |
 | Referred to by | [AbstractMaster.1.0.0](../abstract/AbstractMaster.1.0.0.md) | TechnicalAssuranceTypeID | one |  |
 | Referred to by | [AbstractMaster.1.1.0](../abstract/AbstractMaster.1.1.0.md) | TechnicalAssuranceTypeID | one |  |
 | Referred to by | [AbstractMaster.1.2.0](../abstract/AbstractMaster.1.2.0.md) | TechnicalAssuranceTypeID | one |  |
