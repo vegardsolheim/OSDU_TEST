@@ -1239,13 +1239,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2023-07-26T05:45:30+00:00"
+    "LastCommitDate": "2023-08-02T12:22:14+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2023-07-26T05:45:30+00:00"
+    "LastCommitDate": "2023-08-02T12:22:14+00:00"
   },
   {
     "kind": "reference-data--SecuritySchemeType:1.0.0",
@@ -1761,6 +1761,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-08-02T09:08:03+00:00"
+    "LastCommitDate": "2023-08-02T12:22:14+00:00"
   }
 ]

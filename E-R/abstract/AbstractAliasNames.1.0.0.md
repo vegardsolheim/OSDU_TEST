@@ -73,6 +73,7 @@ A list of alternative names for an object.  The preferred name is in a separate,
 | Included by | [AbstractWPCGroupType.1.2.0](AbstractWPCGroupType.1.2.0.md) | NameAliases[] | many (as array) |  |
 | Included by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | BasinNameAliases[] | many (as array) | Deprecated |
 | Included by | [Basin.1.1.0](../master-data/Basin.1.1.0.md) | BasinNameAliases[] | many (as array) | Deprecated |
+| Included by | [Basin.1.2.0](../master-data/Basin.1.2.0.md) | BasinNameAliases[] | many (as array) | Deprecated |
 | Included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | FieldNameAliases[] | many (as array) | Deprecated |
 | Included by | [Field.1.1.0](../master-data/Field.1.1.0.md) | FieldNameAliases[] | many (as array) | Deprecated |
 | Included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | GeoPoliticalEntityNameAliases[] | many (as array) | Deprecated |

@@ -37,6 +37,10 @@
   "osdu:wks:master-data--Basin:1.1.0": [
     "osdu:wks:master-data--Basin:1.0.0"
   ],
+  "osdu:wks:master-data--Basin:1.2.0": [
+    "osdu:wks:master-data--Basin:1.0.0",
+    "osdu:wks:master-data--Basin:1.1.0"
+  ],
   "osdu:wks:master-data--BoundaryFeature:1.1.0": [
     "osdu:wks:master-data--BoundaryFeature:1.0.0"
   ],
