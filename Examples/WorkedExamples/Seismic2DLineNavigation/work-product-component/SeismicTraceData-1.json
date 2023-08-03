@@ -71,7 +71,6 @@
   "data": {
     "Name": "ST0299-05005+MIG_FIN",
     "Description": "Post Stack Migration 2D Volve Seismic:ST0299-05005+MIG_FIN",
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Equinor Volve Public Data",
     "IsExtendedLoad": false,
     "IsDiscoverable": true,

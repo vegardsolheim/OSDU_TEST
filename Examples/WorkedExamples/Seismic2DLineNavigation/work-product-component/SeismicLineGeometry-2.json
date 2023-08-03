@@ -12,7 +12,6 @@
   },
   "meta": [],
   "data": {
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Equinor Volve Public Data",
     "Datasets": [
       "partition-id:dataset--File.Generic:p190-1bb83877-7016-4c3c-80b6-2ff049fec8fd:"

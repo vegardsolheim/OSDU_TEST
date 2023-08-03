@@ -10,7 +10,6 @@
     "otherRelevantDataCountries": []
   },
   "data": {
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Name": "ST0299-05005+MIG_FIN.segy",
     "Description": "ST0299-05005+MIG_FIN 2D Seismic Volve",
     "TotalSize": "12364000",
