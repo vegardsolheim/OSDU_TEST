@@ -29,6 +29,9 @@ left to right direction
 class "Organisation" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
+abstract "AbstractAliasNames" <<abstract>> {
+PhysicalMedia  →  NameAliases[].DefinitionOrganisationID
+}
 abstract "AbstractContact" <<abstract>> {
 OperationsReport  →  JobContact[].OrganisationID
 Reservoir  →  BusinessAssociate.OrganisationID
@@ -510,6 +513,8 @@ WorkflowPersonaType  →  NameAlias[].DefinitionOrganisationID
 WorkflowUsageType  →  NameAlias[].DefinitionOrganisationID
 }
 abstract "AbstractStorageLocation" <<abstract>> {
+PhysicalMedia  →  CurrentStorageLocation.StorageOrganisationID
+PhysicalMedia  →  PreviousStorageLocations[].StorageOrganisationID
 RockSample  →  SampleStorageLocations[].StorageOrganisationID
 }
 abstract "AbstractTechnicalAssurance" <<abstract>> {

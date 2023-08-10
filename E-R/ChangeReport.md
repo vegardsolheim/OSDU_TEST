@@ -1502,6 +1502,9 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
     2. Updated [`osdu:wks:master-data--Basin:1.2.0`](../Guides/MigrationGuides/M20/master-data--Basin.1.1.0.md) to
        include `EffectiveDate` and `TerminationDate` like all the other master-data entities participating
        in [AbstractGeoContext](./abstract/AbstractGeoContext.1.0.0.md).
+    3. New [`osdu:wks:dataset--PhysicalMedia:1.0.0`](./dataset/PhysicalMedia.1.0.0.md) representing content, which is
+       not (yet) available in digital form. Intended to be used as placeholders for on-demand retrieval from
+       StorageFacility. More details in the [Schema Usage Guide](../Guides/Chapters/02-GroupType.md#233-physical-media).
 2. **Seismic Domain**<br>
    Adding support for corrections of SEG-Y trace and binary header values during SEG-Y parsing. Extensions have been
    made to

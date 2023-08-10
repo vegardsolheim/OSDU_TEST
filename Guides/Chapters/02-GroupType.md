@@ -100,18 +100,97 @@ entity using the JSON schema extension property `x-osdu-governance-model`, see [
 
 ## 2.3 Dataset
 
-The `dataset` group type gives metadata about digital Files, FileCollections or external datasets. It does not describe
-the business content of the dataset, only the computer science aspects of the string of bytes that are stored on a
-computer system; for example, it has properties like `Filesize`, the number of bytes comprising the file, or `Checksum`,
-a hash of the file using the MD5 digest expressed in 32 hexadecimal characters. Key characteristics about datasets are:
+The `dataset` group-type gives metadata about digital Files, FileCollections or external datasets. It does not describe
+the business content of the dataset, only the computer science aspects. There are a number of variants covered by the
+`dataset` group-type. The common denominator is the inclusion of [AbstractDataset](../../E-R/abstract/AbstractDataset.1.0.0.md),
+mandating a defined object structure `data.DatasetProperties`, to be filled by the variants.
 
-- They are immutable; the underlying binary file is not updated or replaced, and only new dataset objects are created
-- There are two entities defined in this group type, which is meant to cover all kinds of files, and specialized schemas
-  for specific file types will be developed. For example:
-    - File.GeoJSON: a dataset schema for a circular shape position on earth.
-    - FileCollection.SEGY: a dataset schema for seismic files in the SEGY Rev 0 Format
+Dataset group-type records are referenced by work-product-component records holding the discoverable metadata about
+the 'business object', see section [2.4 Work Product Component](#24-work-product-component)
+and [2.4.1 Content References](#241-content-references).
+
+### 2.3.1 File, FileCollection on the Platform
+
+This dataset variant includes [AbstractFile](../../E-R/abstract/AbstractFile.1.0.0.md) or
+[AbstractFileCollection](../../E-R/abstract/AbstractFileCollection.1.0.0.md). It enables the association of a 'string
+of bytes' that are stored on a computer system. For example, it has properties like `Filesize`, the number of bytes
+comprising the file, or `Checksum`, a hash of the file using the MD5 digest expressed in 32 hexadecimal characters.
+Key characteristics about datasets are:
+
+- They are typically immutable; the underlying binary file is not updated or replaced, and only new dataset objects are
+  created
+- There are generic entities defined in this group type, which are meant to cover all kinds of files,
+  [dataset--File.Generic](../../E-R/dataset/File.Generic.1.0.0.md) and
+  [dataset--FileCollection.Generic](../../E-R/dataset/FileCollection.Generic.1.0.0.md).
+- And there are a growing number of specialized schemas for specific file types. For example:
+    - [dataset--File.GeoJSON](../../E-R/dataset/File.GeoJSON.1.0.0.md): a dataset schema representing a geographic shape
+      on earth.
+    - [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.2.0.md): a dataset schema for seismic files
+      in the SEGY Format
       (see [Appendix A.1 External Document References](../Chapters/90-References.md#appendix-a1-external-document-references))
-      will be useful to include the specialized properties needed for reading non-standard variants.
+      will be useful to include the specialized properties needed for reading non-standard variants - without re-writing
+      the content file.
+
+### 2.3.2 Connected External Data Sources
+
+The objectives of the External Data Service (EDS) functionality are to retrieve metadata from a registered External Data
+Source and ingest it into the administrator’s OSDU Platform so that the data can be discoverable and accessible to
+consuming OSDU applications through the OSDU Search API. EDS uses its own dataset variant,
+[dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md).
+
+For more details, please refer to the
+[EDS worked examples](../../Examples/WorkedExamples/ExternalDataServices/README.md) and the
+[OSDU External Data Service](https://community.opengroup.org/osdu/platform/data-flow/ingestion/external-data-sources/eds-dms).
+
+### 2.3.3 Physical Media
+
+Legacy data may often be stored as physical media in warehouses. OSDU aims to make even those data discoverable,
+provided they have been registered with minimal metadata on the platform.
+
+The [dataset--PhysicalMedia](../../E-R/dataset/PhysicalMedia.1.0.0.md) provides the stand-in for the not yet
+online-available physical media, like tape reels, tape cassettes, maps, drawings, printed reports, etc. The business
+object metadata may be very incomplete, should however provide enough hints to let prospective consumers decide whether
+to request a digitization or loading of the tape data.
+
+![PhysicalMedia workflow](Illustrations/02/PhysicalMedia.drawio.png)
+
+The diagram above tells multiple stories:
+
+1. **Registration Phase**
+    1. Large datasets can spread over multiple physical media, e.g. tape cassettes. The sequence of media is then
+       represented as linked list of multiple dataset--PhysicalMedia, linked via the `NextPhysicalMediaID` relationship.
+    2. One dataset--PhysicalMedia instance may contain multiple business objects. This would be expressed by multiple
+       master-data or work-product-component records referring to the same dataset--PhysicalMedia record
+       in `data.Datasets[]`.
+    3. Physical media may first be created as 'orphaned' dataset--PhysicalMedia. Pictures of the media labels or table
+       of contents are added to the dataset--PhysicalMedia as image datasets, via `data.Previews[]`.
+
+2. **Digitization Phase**
+    1. In the dataset analysis and enrichment, data managers can then decipher the images or labels and create
+       appropriate work-product-component business object placeholders. Details can be captured by an 
+       [Activity](../../E-R/work-product-component/Activity.1.4.0.md) record.
+    2. Paper prints and maps become discoverable as, e.g., generic 
+       [work-product-component--Document](../../E-R/work-product-component/Document.1.2.0.md) records.
+    3. Other physical media may be further classified into, e.g., 
+       [work-product-component--Document--WellLog](../../E-R/work-product-component/WellLog.1.4.0.md) if the tape
+       cassette is known to contain a LAS file, or, work-product-component--SeismicTraceData if the tape reels contain
+       a seismic dataset. Often it is possible to relate the work-product-component to the logical 'parent' master-data.
+       This is indicated in the example by the relationship to 
+       [master-data--Wellbore](../../E-R/master-data/Wellbore.1.4.0.md).
+
+At this point, data are still not digitally accessible online. Once such a placeholder work-product-component attracted 
+the interest of a prospective consumer, the dataset can be requested for loading and parsing.
+
+3. **Parsing Phase**
+    1. In the example, the tape is physically retrieved from the warehouse and parsed. Details can be captured by an
+       [Activity](../../E-R/work-product-component/Activity.1.4.0.md) record.
+    2. Assuming a standard formatted LAS File was read from the tape, the 
+       [work-product-component--WellLog](../../E-R/work-product-component/WellLog.1.4.0.md) instance is
+       augmented with a second member in `data.Datasets[]` referring to the local version of the ingested
+       a LAS file behind `dataset--File.Generic`, identical to 
+       [2.3.1 File, FileCollection on the Platform](#231-file-filecollection-on-the-platform).
+    3. For application consumption, that dataset can now be transformed into optimized content and recorded
+       in `data.DDMSDatasets[]`.
 
 ## 2.4 Work Product Component
 
