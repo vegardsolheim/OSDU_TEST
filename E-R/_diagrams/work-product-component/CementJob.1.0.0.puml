@@ -123,7 +123,6 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.CementStages[].CementingFluid[].DensityConstantGasMethodID" → CementConstantGasMethod
 "data.CementStages[].CementingFluid[].DensityMethodID" → FluidDensityMeasurementMethod
 "data.CementStages[].CementingFluid[].DryBlendCementSlurryClassID" → CementSlurryClass
-"data.CementStages[].CementingFluid[].DryBlendName" → CementDryBlendName
 "data.CementStages[].CementingFluid[].ExcessSlurryVolumeMeasureTypeID" → CementExcessVolCalcMethod
 "data.CementStages[].CementingFluid[].FluidCommercialNameID" → CementFluidProductName
 "data.CementStages[].CementingFluid[].FluidRheologicalModelID" → FluidRheologicalModelType

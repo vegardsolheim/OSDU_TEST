@@ -1905,6 +1905,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--CementJob:1.0.0](work-product-component/CementJob.1.0.0.md)|data.CementStages[].CementingFluid[].ThickeningTimeTest[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--CementJob:1.0.0](work-product-component/CementJob.1.0.0.md)|data.CementStages[].CementingFluid[].CementAdditives[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--CementJob:1.0.0](work-product-component/CementJob.1.0.0.md)|data.CementStages[].CementingFluid[].CementPumpSchedules[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.0.0](work-product-component/CementJob.1.0.0.md)|data.CementStages[].HesitationSqueeze[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--CementJob:1.0.0](work-product-component/CementJob.1.0.0.md)|data.LogEvaluation[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--CementJob:1.0.0](work-product-component/CementJob.1.0.0.md)|data.LogEvaluation[].LogEvaluationDepths[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.0.0](work-product-component/ColumnBasedTable.1.0.0.md)|data.Artefacts[]|flattened|-|

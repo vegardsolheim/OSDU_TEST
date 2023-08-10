@@ -91,8 +91,6 @@
         "CementStages[].IntervalBaseTrueVerticalDepth",
         "CementStages[].StageIntervalLength",
         "CementStages[].StringMeasuredDepth",
-        "CementStages[].CementToolMeasuredDepth",
-        "CementStages[].CementToolTrueVerticalDepth",
         "CementStages[].StageToolMeasuredDepth",
         "CementStages[].StageToolTrueVerticalDepth",
         "CementStages[].CoilTubingMeasuredDepth",
@@ -143,9 +141,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"N\",\"baseMeasurement\":{\"ancestry\":\"LM/T2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:N:",
       "propertyNames": [
-        "PlugTaggedWeight",
-        "CementStages[].ReciprocationOverpull",
-        "CementStages[].ReciprocationSlackoff"
+        "PlugTaggedWeight"
       ]
     },
     {
@@ -175,6 +171,8 @@
         "CementStages[].MudYieldPoint",
         "CementStages[].MudGel10Sec",
         "CementStages[].MudGel10Min",
+        "CementStages[].HesitationSqueeze[].InitialPressure",
+        "CementStages[].HesitationSqueeze[].FinalPressure",
         "CementStages[].BackPressure",
         "CementStages[].InitialCasingPressure",
         "CementStages[].FinalCasingPressure",
@@ -357,7 +355,9 @@
         "CementStages[].CementingFluid[].DryBlendMass",
         "CementStages[].CementingFluid[].DryBlendMassPerUnit",
         "CementStages[].CementingFluid[].CementAdditives[].AdditiveAmount",
-        "CementStages[].CementingFluid[].CementAdditives[].AdditiveSackMass"
+        "CementStages[].CementingFluid[].CementAdditives[].AdditiveSackMass",
+        "CementStages[].ReciprocationOverpull",
+        "CementStages[].ReciprocationSlackoff"
       ]
     },
     {
@@ -383,6 +383,7 @@
         "CementStages[].CementingFluid[].GasFoamVolume",
         "CementStages[].CementingFluid[].CementAdditives[].AdditiveLiquidVolume",
         "CementStages[].CementingFluid[].CementPumpSchedules[].PumpVolume",
+        "CementStages[].HesitationSqueeze[].Volume",
         "CementStages[].BottomDartLandVolume",
         "CementStages[].TopDartLandVolume",
         "CementStages[].ReturnsVolume",
@@ -419,6 +420,7 @@
         "CementStages[].CementingFluid[].TransitionElapsedTime",
         "CementStages[].CementingFluid[].CementPumpSchedules[].ShutdownElapsedTime",
         "CementStages[].MudFunnelViscosity",
+        "CementStages[].HesitationSqueeze[].HesitationTime",
         "CementStages[].SqueezeHeldPressureDuration",
         "CementStages[].TotalOperatingTime",
         "CementStages[].MinWOCTimeBeforeTagging",
@@ -971,7 +973,7 @@
             "BaseFluidTypeID": "namespace:reference-data--FluidType:WBM-Synthetic:",
             "BaseFluidDensity": 9.2,
             "MixFluidTypeID": "namespace:reference-data--CementMixFluidType:Water:",
-            "DryBlendName": "namespace:reference-data--CementDryBlendName:ClassA:",
+            "DryBlendName": "Microsphere Blend",
             "DryBlendDescription": "Class A",
             "DryBlendCementSlurryClassID": "namespace:reference-data--CementSlurryClass:A:",
             "DryBlendMass": 12345.6,
@@ -1078,8 +1080,6 @@
           }
         ],
         "StringMeasuredDepth": 12345.6,
-        "CementToolMeasuredDepth": 12345.6,
-        "CementToolTrueVerticalDepth": 12345.6,
         "StageToolMeasuredDepth": 12345.6,
         "StageToolTrueVerticalDepth": 12345.6,
         "CoilTubingMeasuredDepth": 12345.6,
@@ -1106,6 +1106,16 @@
         "IsPlugCatcher": true,
         "IsHesitation": true,
         "HesitationReason": "Example Hesitation Reason",
+        "HesitationSqueeze": [
+          {
+            "SequenceNo": 2,
+            "InitialPressure": 12345.6,
+            "FinalPressure": 12345.6,
+            "Volume": 12345.6,
+            "HesitationTime": 12345.6,
+            "Remarks": "Example Remarks"
+          }
+        ],
         "PlugManufacturer": "namespace:master-data--Organisation:Weatherford:",
         "BottomDartLandVolume": 12345.6,
         "TopDartLandVolume": 12345.6,
@@ -1138,8 +1148,8 @@
         "IsTailPipePerforated": true,
         "WorkstringMeasuredDepth": 12345.6,
         "WorkstringTrueVerticalDepth": 12345.6,
-        "ReciprocationOverpull": 12345.6,
-        "ReciprocationSlackoff": 12345.6,
+        "ReciprocationOverpull": 10.0,
+        "ReciprocationSlackoff": 10.0,
         "SqueezeObjective": "namespace:reference-data--CementSqueezeObjective:GasProduction:",
         "SqueezeToolMeasuredDepth": 12345.6,
         "SqueezeToolTrueVerticalDepth": 12345.6,

@@ -1308,12 +1308,11 @@
                       "type": "string",
                       "title": "Dry Blend Name",
                       "description": "Name of dry blend.",
-                      "example": "namespace:reference-data--CementDryBlendName:ClassA:",
+                      "example": "Microsphere Blend",
                       "x-osdu-attribution-authority": "Energistics",
                       "x-osdu-attribution-publication": "WITSML CementingFluid.DensBlendName",
                       "x-osdu-attribution-revision": "v2.0",
-                      "x-osdu-existing-standard": "N",
-                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CementDryBlendName:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                      "x-osdu-existing-standard": "N"
                     },
                     "DryBlendDescription": {
                       "type": "string",
@@ -2172,38 +2171,24 @@
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-existing-standard": "N"
               },
-              "CementToolMeasuredDepth": {
-                "type": "number",
-                "title": "Cement Tool Measured Depth",
-                "description": "Mop Measured depth of cement tool (multi-stage cement job).",
-                "x-osdu-frame-of-reference": "UOM:length",
-                "x-osdu-existing-standard": "N"
-              },
-              "CementToolTrueVerticalDepth": {
-                "type": "number",
-                "title": "Cement Tool True Vertical Depth",
-                "description": "Mid true vertical depth of cement tool (multi-stage cement job).",
-                "x-osdu-frame-of-reference": "UOM:length",
-                "x-osdu-existing-standard": "N"
-              },
               "StageToolMeasuredDepth": {
                 "type": "number",
                 "title": "Stage Tool Measured Depth",
-                "description": "Mid measured depth of stage tool (multi-stage cement job).",
+                "description": "Mid measured depth of stage tool (multi-stage cement job) e.g. circulation port.",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-existing-standard": "N"
               },
               "StageToolTrueVerticalDepth": {
                 "type": "number",
                 "title": "Stage Tool True Vertical Depth",
-                "description": "Mid true vertical depth of stage tool (multi-stage cement job)",
+                "description": "Mid true vertical depth of stage tool (multi-stage cement job) e.g. circulation port.",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-existing-standard": "N"
               },
               "CoilTubingMeasuredDepth": {
                 "type": "number",
                 "title": "Coil Tubing Measured Depth",
-                "description": "Bottom Measured depth of Coiled Tubing (multi-stage cement job)",
+                "description": "Bottom Measured depth of Coiled Tubing",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-existing-standard": "N"
               },
@@ -2318,7 +2303,7 @@
               "IsAnnularFlowAfter": {
                 "type": "boolean",
                 "title": "Annular Flow After",
-                "description": "Annular flow present after the stage was completed?",
+                "description": "Annular flow (back flow) present after the stage was completed?",
                 "example": false,
                 "x-osdu-attribution-authority": "Energistics",
                 "x-osdu-attribution-publication": "WITSML AbstractCementStage.AnnularFlowAfter",
@@ -2433,8 +2418,61 @@
               "HesitationReason": {
                 "type": "string",
                 "title": "Hesitation Reason",
-                "description": "Hesitation Reason",
+                "description": "Hesitation Reason during operation",
                 "x-osdu-existing-standard": "N"
+              },
+              "HesitationSqueeze": {
+                "type": "array",
+                "title": "Hesitation Squeeze",
+                "description": "Hesitation Squeeze array",
+                "x-osdu-existing-standard": "N",
+                "items": {
+                  "type": "object",
+                  "title": "Hesitation Squeeze History",
+                  "description": "Hesitation Squeeze History",
+                  "properties": {
+                    "SequenceNo": {
+                      "type": "integer",
+                      "title": "Sequence Number",
+                      "description": "Sequence Number",
+                      "x-osdu-existing-standard": "N"
+                    },
+                    "InitialPressure": {
+                      "type": "number",
+                      "title": "Initial Pressure",
+                      "description": "Initial Pressure",
+                      "x-osdu-frame-of-reference": "UOM:pressure",
+                      "x-osdu-existing-standard": "N"
+                    },
+                    "FinalPressure": {
+                      "type": "number",
+                      "title": "Final Pressure",
+                      "description": "Final Pressure",
+                      "x-osdu-frame-of-reference": "UOM:pressure",
+                      "x-osdu-existing-standard": "N"
+                    },
+                    "Volume": {
+                      "type": "number",
+                      "title": "Volume Pumped",
+                      "description": "Volume Pumped",
+                      "x-osdu-frame-of-reference": "UOM:volume",
+                      "x-osdu-existing-standard": "N"
+                    },
+                    "HesitationTime": {
+                      "type": "number",
+                      "title": "Hesitation Time",
+                      "description": "Duration between pumping stages",
+                      "x-osdu-frame-of-reference": "UOM:time",
+                      "x-osdu-existing-standard": "N"
+                    },
+                    "Remarks": {
+                      "type": "string",
+                      "title": "Remarks",
+                      "description": "Remarks",
+                      "x-osdu-existing-standard": "N"
+                    }
+                  }
+                }
               },
               "PlugManufacturer": {
                 "type": "string",
@@ -2733,15 +2771,16 @@
               "WorkstringTrueVerticalDepth": {
                 "type": "number",
                 "title": "Workstring True Vertical Depth",
-                "description": "Workstring True Bottom Vertical Depth during displacement for Plugs & Squeezes",
+                "description": "Workstring Bottom True Vertical Depth during displacement for Plugs & Squeezes",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-existing-standard": "N"
               },
               "ReciprocationOverpull": {
                 "type": "number",
                 "title": "ReciprocationOverpull",
-                "description": "Max overpull (force) applied during reciprocating",
-                "x-osdu-frame-of-reference": "UOM:force",
+                "description": "Maximum overpull applied during reciprocating",
+                "example": "10 tons",
+                "x-osdu-frame-of-reference": "UOM:mass",
                 "x-osdu-attribution-authority": "Energistics",
                 "x-osdu-attribution-publication": "WITSML AbstractCementStage.ReciprocationOverpull",
                 "x-osdu-attribution-revision": "v2.0",
@@ -2750,8 +2789,9 @@
               "ReciprocationSlackoff": {
                 "type": "number",
                 "title": "ReciprocationSlackoff",
-                "description": "Minimum slackoff applied during reciprocating",
-                "x-osdu-frame-of-reference": "UOM:force",
+                "description": "Maximum slackoff applied during reciprocating",
+                "example": "10 tons",
+                "x-osdu-frame-of-reference": "UOM:mass",
                 "x-osdu-attribution-authority": "Energistics",
                 "x-osdu-attribution-publication": "WITSML AbstractCementStage.ReciprocationSlackoff",
                 "x-osdu-attribution-revision": "v2.0",
@@ -2770,14 +2810,14 @@
               "SqueezeToolMeasuredDepth": {
                 "type": "number",
                 "title": "Squeeze Tool Measured Depth",
-                "description": "Squeeze Tool Measured Depth",
+                "description": "Squeeze Tool Measured Depth e.g. Packer or Retainer",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-existing-standard": "N"
               },
               "SqueezeToolTrueVerticalDepth": {
                 "type": "number",
                 "title": "Squeeze Tool True Vertical Depth",
-                "description": "Squeeze Tool True Vertical Depth",
+                "description": "Squeeze Tool True Vertical Depth e.g. Packer or Retainer",
                 "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-existing-standard": "N"
               },
@@ -2903,14 +2943,14 @@
               "FluidTemperatureIn": {
                 "type": "number",
                 "title": "Fluid Temperature In",
-                "description": "Fluid Temperature In (Pit)",
+                "description": "Pre-circulation Fluid Temperature In (Pit)",
                 "x-osdu-frame-of-reference": "UOM:thermodynamic temperature",
                 "x-osdu-existing-standard": "N"
               },
               "FluidTemperatureOut": {
                 "type": "number",
                 "title": "Fluid Temperature Out",
-                "description": "Fluid Temperature Out (Return Line)",
+                "description": "Pre-circulation Fluid Temperature Out (Return Line)",
                 "x-osdu-frame-of-reference": "UOM:thermodynamic temperature",
                 "x-osdu-existing-standard": "N"
               },

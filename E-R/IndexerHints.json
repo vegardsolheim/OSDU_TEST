@@ -3018,6 +3018,7 @@
     "data.CementStages[].CementingFluid[].ThickeningTimeTest[]": "object",
     "data.CementStages[].CementingFluid[].CementAdditives[]": "object",
     "data.CementStages[].CementingFluid[].CementPumpSchedules[]": "object",
+    "data.CementStages[].HesitationSqueeze[]": "object",
     "data.LogEvaluation[]": "object",
     "data.LogEvaluation[].LogEvaluationDepths[]": "object"
   },

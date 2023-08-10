@@ -26039,13 +26039,6 @@
       },
       {
         "cardinality": "*",
-        "name": "CementStages[].CementingFluid[].DryBlendName",
-        "targetEntity": "CementDryBlendName",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
         "name": "CementStages[].CementingFluid[].DryBlendCementSlurryClassID",
         "targetEntity": "CementSlurryClass",
         "targetGroup": "reference-data",
