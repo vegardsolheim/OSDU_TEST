@@ -27,6 +27,13 @@ package "File·Image·PNG Referenced-by View" <<rectangle>>
 class "<size:16>File·Image·PNG</size>" as File·Image·PNG <<dataset>>
 left to right direction
 class "File·Image·PNG" <<dataset>>
+package "dataset Entities" as Dataset <<frame>>
+{
+class "PhysicalMedia" <<dataset>> {
+Previews[]
+}
+}
+"Dataset" -->  "File·Image·PNG"
 abstract "AbstractDataset" <<Abstraction>>
 "File·Image·PNG" -right-|>  "AbstractDataset"
 abstract "AbstractFile" <<Abstraction>>
