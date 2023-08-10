@@ -1421,7 +1421,6 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--CatalogMapStateType:1.0.0](reference-data/CatalogMapStateType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CellShapeType:1.0.0](reference-data/CellShapeType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CementConstantGasMethod:1.0.0](reference-data/CementConstantGasMethod.1.0.0.md)|data.NameAlias[]|nested|-|
-|&rarr; [osdu:wks:reference-data--CementDryBlendName:1.0.0](reference-data/CementDryBlendName.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CementEvalLogType:1.0.0](reference-data/CementEvalLogType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CementExcessVolCalcMethod:1.0.0](reference-data/CementExcessVolCalcMethod.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CementFluidProductName:1.0.0](reference-data/CementFluidProductName.1.0.0.md)|data.NameAlias[]|nested|-|

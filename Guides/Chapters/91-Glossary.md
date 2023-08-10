@@ -252,10 +252,6 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Cement Constant Gas Method**<br>
   (OSDU entity type **CementConstantGasMethod** in group-type reference-data) Description: _Constant gas ratio method for measuring average density._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--CementConstantGasMethod](../../E-R/reference-data/CementConstantGasMethod.1.0.0.md)
-<a name="Cement-Dry-Blend-Name"></a>
-* **Cement Dry Blend Name**<br>
-  (OSDU entity type **CementDryBlendName** in group-type reference-data) Description: _Vendor name for Cement dry blend used in Cement slurry._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--CementDryBlendName](../../E-R/reference-data/CementDryBlendName.1.0.0.md)
 <a name="Cement-Eval-Log-Type"></a>
 * **Cement Eval Log Type**<br>
   (OSDU entity type **CementEvalLogType** in group-type reference-data) Description: _The type of Cement evaluation logging tool._<br>

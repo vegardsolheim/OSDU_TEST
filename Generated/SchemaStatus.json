@@ -296,7 +296,6 @@
   "osdu:wks:reference-data--CatalogMapStateType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--CellShapeType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--CementConstantGasMethod:1.0.0": "DEVELOPMENT",
-  "osdu:wks:reference-data--CementDryBlendName:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--CementEvalLogType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--CementExcessVolCalcMethod:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--CementFluidProductName:1.0.0": "DEVELOPMENT",

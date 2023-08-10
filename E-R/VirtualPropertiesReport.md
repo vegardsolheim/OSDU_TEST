@@ -221,7 +221,6 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--CatalogMapStateType:1.0.0](reference-data/CatalogMapStateType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--CellShapeType:1.0.0](reference-data/CellShapeType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--CementConstantGasMethod:1.0.0](reference-data/CementConstantGasMethod.1.0.0.md) |  - | data.Name | No location defined in schema|
-|&rarr; [osdu:wks:reference-data--CementDryBlendName:1.0.0](reference-data/CementDryBlendName.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--CementEvalLogType:1.0.0](reference-data/CementEvalLogType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--CementExcessVolCalcMethod:1.0.0](reference-data/CementExcessVolCalcMethod.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--CementFluidProductName:1.0.0](reference-data/CementFluidProductName.1.0.0.md) |  - | data.Name | No location defined in schema|

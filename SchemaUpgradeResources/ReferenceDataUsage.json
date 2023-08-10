@@ -1758,7 +1758,7 @@
     "osdu:wks:reference-data--CementDryBlendName:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
     "osdu:wks:reference-data--CementEvalLogType:1.0.0": [
@@ -8555,14 +8555,7 @@
       }
     ]
   },
-  "CementDryBlendName": {
-    "osdu:wks:work-product-component--CementJob:1.0.0": [
-      {
-        "Path": "data.CementStages[].CementingFluid[].DryBlendName",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ]
-  },
+  "CementDryBlendName": {},
   "CementEvalLogType": {
     "osdu:wks:work-product-component--CementJob:1.0.0": [
       {
@@ -50829,7 +50822,7 @@
     "osdu:wks:reference-data--CementDryBlendName:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
     "osdu:wks:reference-data--CementEvalLogType:1.0.0": [

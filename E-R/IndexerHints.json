@@ -1824,9 +1824,6 @@
   "osdu:wks:reference-data--CementConstantGasMethod:1.0.0": {
     "data.NameAlias[]": "nested"
   },
-  "osdu:wks:reference-data--CementDryBlendName:1.0.0": {
-    "data.NameAlias[]": "nested"
-  },
   "osdu:wks:reference-data--CementEvalLogType:1.0.0": {
     "data.NameAlias[]": "nested"
   },

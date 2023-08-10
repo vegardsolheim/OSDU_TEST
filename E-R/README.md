@@ -231,7 +231,7 @@ Total number of schemas in this group-type: 51
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 338
+Total number of schemas in this group-type: 337
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -264,7 +264,6 @@ Total number of schemas in this group-type: 338
 * [CatalogMapStateType.1.0.0](reference-data/CatalogMapStateType.1.0.0.md) &mdash; _A qualification of a mapping between catalog items. Mappings can be between 'identical' items, similar but not identical items or not supported._
 * [CellShapeType.1.0.0](reference-data/CellShapeType.1.0.0.md) &mdash; _An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, pyramidal, prism, hexahedral, polyhedral._
 * [CementConstantGasMethod.1.0.0](reference-data/CementConstantGasMethod.1.0.0.md) &mdash; _Constant gas ratio method for measuring average density._
-* [CementDryBlendName.1.0.0](reference-data/CementDryBlendName.1.0.0.md) &mdash; _Vendor name for Cement dry blend used in Cement slurry._
 * [CementEvalLogType.1.0.0](reference-data/CementEvalLogType.1.0.0.md) &mdash; _The type of Cement evaluation logging tool._
 * [CementExcessVolCalcMethod.1.0.0](reference-data/CementExcessVolCalcMethod.1.0.0.md) &mdash; _The method used to derive the planned excess volume of Cement slurry pumped. The method is not limited to measurements or software simulations._
 * [CementFluidProductName.1.0.0](reference-data/CementFluidProductName.1.0.0.md) &mdash; _The vendor product name of the Cementing Fluid._
