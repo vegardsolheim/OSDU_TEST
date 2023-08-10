@@ -19,9 +19,9 @@ Changes between [osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0](../../..
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
-| partition-id:reference-data--GeoPoliticalEntityType:Block | Block | A geographical unit defined by governments, for hydrocarbon leasing and administration activities, including exploration and production. | Value added. |
-| partition-id:reference-data--GeoPoliticalEntityType:ConcessionLease | Concession/Lease | The geographical area referenced in a permit or contract, within which a company can explore for and produce oil, gas or mineral resources. | Value added. |
-| partition-id:reference-data--GeoPoliticalEntityType:LicenseBlock | License Block | DEPRECATED: Please use Code="Block" with Name="Block" instead. Area governed by the Licence/Block related terms definition. | **DEPRECATED, superseded by Code: Block**<br>Changes in Description |
+| partition-id:reference-data--GeoPoliticalEntityType:Block | Block | A geographical unit defined by governments, for hydrocarbon leasing and administration activities, including exploration and production.  Also see the related type 'Concession'. | Value added. |
+| partition-id:reference-data--GeoPoliticalEntityType:ConcessionLease | Concession/Lease | Also known as License.  The geographical area referenced in a permit or contract, within which a company can explore for and produce oil, gas or mineral resources. Also see related type 'Block'. | Value added. |
+| partition-id:reference-data--GeoPoliticalEntityType:LicenseBlock | License Block | DEPRECATED: Please use Code="Block" with Name="Block" instead. Area governed by the Licence/Block related terms definition. | **DEPRECATED, superseded by Code: Block**<br>Changes in InactiveIndicator, Description |
 
 # Value Spreadsheet and Manifest
 
