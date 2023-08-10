@@ -177,7 +177,7 @@ Total number of schemas in this group-type: 51
 * [ActivityTemplate.1.1.0](master-data/ActivityTemplate.1.1.0.md) &mdash; _Description of one type of activity, e.g., a work-step in a workflow._
 * [ActivityTemplateArc.1.1.0](master-data/ActivityTemplateArc.1.1.0.md) &mdash; _An 'arc' establishing a link between ActivityTemplate output and input parameters._
 * [Agreement.1.1.0](master-data/Agreement.1.1.0.md) &mdash; _A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data._
-* [Basin.1.1.0](master-data/Basin.1.1.0.md) &mdash; _A natural geographic area covering a single depositional system._
+* [Basin.1.2.0](master-data/Basin.1.2.0.md) &mdash; _A natural geographic area covering a single depositional system._
 * [BHARun.1.1.0](master-data/BHARun.1.1.0.md) &mdash; _A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole._
 * [BoundaryFeature.1.1.0](master-data/BoundaryFeature.1.1.0.md) &mdash; _An interface between two geological objects, such as horizons and faults. It is a surface object._
 * [CasingDesign.1.1.0](master-data/CasingDesign.1.1.0.md) &mdash; _The design of the Casing in a wellbore_
