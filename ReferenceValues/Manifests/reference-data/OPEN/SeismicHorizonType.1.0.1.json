@@ -24,7 +24,7 @@
         "Name": "Envelope",
         "Code": "Envelope",
         "Description": "Picked on peak of energy envelope.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/SeismicHorizonType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -52,7 +52,7 @@
         "Name": "Peak",
         "Code": "Peak",
         "Description": "Picked on local maximum.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/SeismicHorizonType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -80,7 +80,7 @@
         "Name": "Trough",
         "Code": "Trough",
         "Description": "Picked on local minimum.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/SeismicHorizonType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -115,7 +115,7 @@
         ],
         "Code": "ZeroDown",
         "Description": "Picked on zero crossing, low to high.",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/SeismicHorizonType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -150,7 +150,7 @@
         ],
         "Code": "ZeroUp",
         "Description": "Picked on zero crossing, high to low.",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/SeismicHorizonType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -179,7 +179,7 @@
         "Code": "Env",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"Envelope\" with Name=\"Envelope\" instead. Picked on peak of energy envelope.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/SeismicHorizonType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
