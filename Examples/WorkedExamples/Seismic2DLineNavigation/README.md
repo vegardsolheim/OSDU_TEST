@@ -58,7 +58,7 @@ SeismicTraceData trace numbering and trace locations. Parsing the original files
 ### 5. SeismicLineGeometry CRS
 
 The p1/90 claims that the numbers are CMP numbers `H0800 CO-ORDINATE LOCATION      CMP Position` - the numbers, however
-match the SEG-Y files' short point numbers (byte 17). The parsing must therefore accept the correction from CMP to shot
+match the SEG-Y files' shot point numbers (byte 17). The parsing must therefore accept the correction from CMP to shot
 point numbering, i.e., the location card key `C` must be changed to a `S`, or parsed as `S`. Roughly only every 5th shot
 point is represented with a position. Shot point range is 1001-1468, in total 468 shot points.
 
