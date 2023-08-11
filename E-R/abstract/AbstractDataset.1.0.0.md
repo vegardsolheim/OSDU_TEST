@@ -95,6 +95,7 @@ Schema fragment holding properties common for all datasets.
 | Included by | [FileCollection.SEGY.1.2.0](../dataset/FileCollection.SEGY.1.2.0.md) | allOf | one |  |
 | Included by | [FileCollection.Slb.OpenZGY.1.0.0](../dataset/FileCollection.Slb.OpenZGY.1.0.0.md) | allOf | one |  |
 | Included by | [FileCollection.Slb.OpenZGY.1.1.0](../dataset/FileCollection.Slb.OpenZGY.1.1.0.md) | allOf | one |  |
+| Included by | [PhysicalMedia.1.0.0](../dataset/PhysicalMedia.1.0.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -55,6 +55,7 @@ FileCollection.SEGB  →  EncodingFormatTypeID
 FileCollection.SEGD  →  EncodingFormatTypeID
 FileCollection.SEGY  →  EncodingFormatTypeID
 FileCollection.Slb.OpenZGY  →  EncodingFormatTypeID
+PhysicalMedia  →  EncodingFormatTypeID
 }
 abstract "AbstractFile" <<Abstraction>> {
 File.CompressedVectorHeaders  →  FileSourceInfo.EncodingFormatTypeID

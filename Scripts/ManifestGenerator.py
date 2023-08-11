@@ -2324,12 +2324,13 @@ class ManifestGenerator(object):
     def __get_last_commit_from_manifest(path: str) -> datetime:
         full_path = os.path.join(Constants.SCHEMA_ROOT, path)
         last_commit = RvConstants.OSDU_R3_DATE
-        records = Utility.load_json(full_path).get(RvConstants.REFERENCE_DATA, [])
-        for record in records:
-            if cdt_string := record.get(RvConstants.SYS_DATA, {}).get(RvConstants.COMMIT_DATE):
-                cdt = datetime.datetime.fromisoformat(cdt_string)
-                if cdt > last_commit:
-                    last_commit = cdt
+        if os.path.isfile(full_path):
+            records = Utility.load_json(full_path).get(RvConstants.REFERENCE_DATA, [])
+            for record in records:
+                if cdt_string := record.get(RvConstants.SYS_DATA, {}).get(RvConstants.COMMIT_DATE):
+                    cdt = datetime.datetime.fromisoformat(cdt_string)
+                    if cdt > last_commit:
+                        last_commit = cdt
         return last_commit
 
     def __merge_manifests(self):
