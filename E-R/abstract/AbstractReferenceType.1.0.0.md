@@ -189,7 +189,11 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [InSARPolarisation.1.0.0](../reference-data/InSARPolarisation.1.0.0.md) | allOf | one |  |
 | Included by | [InSARProcessingType.1.0.0](../reference-data/InSARProcessingType.1.0.0.md) | allOf | one |  |
 | Included by | [InterpolationMethod.1.0.0](../reference-data/InterpolationMethod.1.0.0.md) | allOf | one |  |
+| Included by | [IsolatedIntervalCementOption.1.0.0](../reference-data/IsolatedIntervalCementOption.1.0.0.md) | allOf | one |  |
+| Included by | [IsolatedIntervalClassification.1.0.0](../reference-data/IsolatedIntervalClassification.1.0.0.md) | allOf | one |  |
+| Included by | [IsolatedIntervalIsolationMechanism.1.0.0](../reference-data/IsolatedIntervalIsolationMechanism.1.0.0.md) | allOf | one |  |
 | Included by | [IsolatedIntervalType.1.0.0](../reference-data/IsolatedIntervalType.1.0.0.md) | allOf | one |  |
+| Included by | [IsolatedIntervalZoneAccessMechanism.1.0.0](../reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.md) | allOf | one |  |
 | Included by | [KDirectionType.1.0.0](../reference-data/KDirectionType.1.0.0.md) | allOf | one |  |
 | Included by | [LaheeClass.1.0.0](../reference-data/LaheeClass.1.0.0.md) | allOf | one |  |
 | Included by | [LegalStatus.1.0.0](../reference-data/LegalStatus.1.0.0.md) | allOf | one |  |

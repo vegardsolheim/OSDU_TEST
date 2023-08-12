@@ -1090,12 +1090,46 @@
         "Name": "osdu:wks:master-data--IsolatedInterval:1.1.0",
         "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:master-data--IsolatedInterval:1.1.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
         "Code": "osdu:wks:master-data--IsolatedInterval:1.1.0",
-        "SchemaUpgradeSpecificationIDs": [],
+        "SchemaUpgradeSpecificationIDs": [
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--IsolatedInterval:1.2.0:"
+        ],
         "SourceKinds": [
           "osdu:wks:master-data--IsolatedInterval:1.0.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 9a9199fb.",
-        "CommitDate": "2023-07-17T15:09:28+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 5053d359.",
+        "CommitDate": "2023-08-12T10:17:01+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:master-data--IsolatedInterval:1.2.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--IsolatedInterval:1.2.0",
+        "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:master-data--IsolatedInterval:1.2.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
+        "Code": "osdu:wks:master-data--IsolatedInterval:1.2.0",
+        "SchemaUpgradeSpecificationIDs": [],
+        "SourceKinds": [
+          "osdu:wks:master-data--IsolatedInterval:1.0.0",
+          "osdu:wks:master-data--IsolatedInterval:1.1.0"
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 5053d359.",
+        "CommitDate": "2023-08-12T10:17:01+00:00"
       }
     },
     {
@@ -10068,10 +10102,11 @@
         "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:master-data--IsolatedInterval:1.0.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
         "Code": "osdu:wks:master-data--IsolatedInterval:1.0.0",
         "SchemaUpgradeSpecificationIDs": [
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--IsolatedInterval:1.1.0:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--IsolatedInterval:1.1.0:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--IsolatedInterval:1.2.0:"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 45d38a18.",
-        "CommitDate": "2023-05-18T10:33:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 5053d359.",
+        "CommitDate": "2023-08-12T10:17:01+00:00"
       }
     },
     {

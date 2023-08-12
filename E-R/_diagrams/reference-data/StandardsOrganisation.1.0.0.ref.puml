@@ -206,7 +206,11 @@ InSARProcessingType  →  NameAlias[].DefinitionOrganisationID
 IndexPropertyPathConfiguration  →  NameAlias[].DefinitionOrganisationID
 IndexableElement  →  NameAlias[].DefinitionOrganisationID
 InterpolationMethod  →  NameAlias[].DefinitionOrganisationID
+IsolatedIntervalCementOption  →  NameAlias[].DefinitionOrganisationID
+IsolatedIntervalClassification  →  NameAlias[].DefinitionOrganisationID
+IsolatedIntervalIsolationMechanism  →  NameAlias[].DefinitionOrganisationID
 IsolatedIntervalType  →  NameAlias[].DefinitionOrganisationID
+IsolatedIntervalZoneAccessMechanism  →  NameAlias[].DefinitionOrganisationID
 KDirectionType  →  NameAlias[].DefinitionOrganisationID
 LaheeClass  →  NameAlias[].DefinitionOrganisationID
 LegalStatus  →  NameAlias[].DefinitionOrganisationID
