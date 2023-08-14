@@ -31,10 +31,10 @@
         ],
         "Code": "CarbonCaptureAndStorage",
         "Description": "A Carbon Capture and Storage (CCS) Play Type describes an intention or development to sequester and/or store CO2 in the subsurface.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/PlayType.1.0.0.xlsx; commit SHA 5d3daef7.",
+        "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
     {
@@ -67,10 +67,10 @@
         ],
         "Code": "CoalbedMethane",
         "Description": "A Coalbed Methane (CBM) Play Type describes an intention or development to produce hydrocarbons from an impermeable matrix of coal beds.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/PlayType.1.0.0.xlsx; commit SHA 5d3daef7.",
+        "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
     {
@@ -96,10 +96,10 @@
         "Name": "Conventional",
         "Code": "Conventional",
         "Description": "A Conventional Play Type describes an intention or development to produce hydrocarbons from a typical, porous and permeable reservoir.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/PlayType.1.0.0.xlsx; commit SHA 5d3daef7.",
+        "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
     {
@@ -125,10 +125,10 @@
         "Name": "Gas Hydrate",
         "Code": "GasHydrate",
         "Description": "A Gas Hydrate Play Type describes an intention or development to produce methane trapped within the molecular structure of solid water (ice.)",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/PlayType.1.0.0.xlsx; commit SHA 5d3daef7.",
+        "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
     {
@@ -154,10 +154,10 @@
         "Name": "Oil sands.In Situ",
         "Code": "OilSands.InSitu",
         "Description": "Oil sands in situ describes using special technology to mobilize the oil with heat or solvent.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/PlayType.1.0.0.xlsx; commit SHA 5d3daef7.",
+        "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
     {
@@ -183,10 +183,10 @@
         "Name": "Oil sands.Mineable",
         "Code": "OilSands.Mineable",
         "Description": "Oil sands mineable describes using surface mining techniques.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/PlayType.1.0.0.xlsx; commit SHA 5d3daef7.",
+        "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
     {
@@ -212,10 +212,10 @@
         "Name": "Non-hydrocarbon",
         "Code": "NonHydrocarbon",
         "Description": "A Non-hydrocarbon Play Type does not have hydrocarbons as the main objective. Examples are geothermal, potash, uranium and sulfur.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/PlayType.1.0.0.xlsx; commit SHA 5d3daef7.",
+        "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
     {
@@ -241,10 +241,10 @@
         "Name": "Oil sands",
         "Code": "OilSands",
         "Description": "An Oil Sands Play Type describes an intention or development to produce bitumen or very heavy oil from a sand reservoir.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/PlayType.1.0.0.xlsx; commit SHA 5d3daef7.",
+        "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
     {
@@ -270,10 +270,10 @@
         "Name": "Shale",
         "Code": "Shale",
         "Description": "A Shale Play Type describes an intention or development to produce hydrocarbons from shale, using special methods to release the hydrocarbons from the very low permeability mudrock.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/PlayType.1.0.0.xlsx; commit SHA 5d3daef7.",
+        "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
     {
@@ -299,10 +299,10 @@
         "Name": "Shale.Shale gas",
         "Code": "Shale.ShaleGas",
         "Description": "Shale gas plays primarily produce gas from shale formations.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/PlayType.1.0.0.xlsx; commit SHA 5d3daef7.",
+        "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
     {
@@ -328,10 +328,10 @@
         "Name": "Shale.Shale oil",
         "Code": "Shale.ShaleOil",
         "Description": "Shale oil plays primarily produce oil from shale formations.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/PlayType.1.0.0.xlsx; commit SHA 5d3daef7.",
+        "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
     {
@@ -364,10 +364,10 @@
         ],
         "Code": "SubSalt",
         "Description": "A Sub-salt Play Type describes an intention or development to produce hydrocarbons from beneath a salt layer.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/PlayType.1.0.0.xlsx; commit SHA 5d3daef7.",
+        "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
     {
@@ -393,10 +393,10 @@
         "Name": "Tight Sand",
         "Code": "TightSand",
         "Description": "A Tight Sand Play Type describes an intention or development to produce hydrocarbons from a low-permeability reservoir using special completion techniques.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/PlayType.1.0.0.xlsx; commit SHA 5d3daef7.",
+        "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
     {
@@ -430,10 +430,10 @@
         "Code": "CarbonCaptureStorage",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: please use CarbonCaptureAndStorage instead. A Carbon Capture and Storage (CCS) Play Type describes an intention or development to sequester and/or store CO2 in the subsurface.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/PlayType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/PlayType.1.0.0.xlsx; commit SHA 5d3daef7.",
+        "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     }
   ]

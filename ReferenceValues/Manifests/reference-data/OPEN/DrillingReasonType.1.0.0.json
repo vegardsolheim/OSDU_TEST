@@ -25,9 +25,9 @@
         "Code": "DeeperPoolTest",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"LaheeClass:DeeperPoolTest\" with Name=\"DeeperPoolTest\" instead. Exploratory well within known production but deeper than deepest test",
-        "AttributionAuthority": "AAPG",
-        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.",
-        "CommitDate": "2022-10-21T12:23:39+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/DrillingReasonType.1.0.0.xlsx; commit SHA 387f65ed.",
+        "CommitDate": "2023-02-15T16:34:22+00:00"
       }
     },
     {
@@ -54,9 +54,9 @@
         "Code": "Development",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"LaheeClass:Development\" with Name=\"Development\" instead. A wellbore drilled in a zone in an area already proved productive. (POSC definition \u2013 Development)",
-        "AttributionAuthority": "AAPG",
-        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.",
-        "CommitDate": "2022-10-21T12:23:39+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/DrillingReasonType.1.0.0.xlsx; commit SHA 387f65ed.",
+        "CommitDate": "2023-02-15T16:34:22+00:00"
       }
     },
     {
@@ -83,9 +83,9 @@
         "Code": "Extension",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"LaheeClass:Extension\" with Name=\"Extension\" instead. Well to significantly extend partly developed pool",
-        "AttributionAuthority": "AAPG",
-        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.",
-        "CommitDate": "2022-10-21T12:23:39+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/DrillingReasonType.1.0.0.xlsx; commit SHA 387f65ed.",
+        "CommitDate": "2023-02-15T16:34:22+00:00"
       }
     },
     {
@@ -112,9 +112,9 @@
         "Code": "NewFieldWildcat",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"LaheeClass:NewFieldWildcat\" with Name=\"NewFieldWildcat\" instead. Exploratory well on untested structure",
-        "AttributionAuthority": "AAPG",
-        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.",
-        "CommitDate": "2022-10-21T12:23:39+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/DrillingReasonType.1.0.0.xlsx; commit SHA 387f65ed.",
+        "CommitDate": "2023-02-15T16:34:22+00:00"
       }
     },
     {
@@ -141,9 +141,9 @@
         "Code": "NewPoolWildcat",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"LaheeClass:NewFieldWildcat\" with Name=\"NewFieldWildcat\" instead. Exploratory well on tested structure outside known production",
-        "AttributionAuthority": "AAPG",
-        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.",
-        "CommitDate": "2022-10-21T12:23:39+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/DrillingReasonType.1.0.0.xlsx; commit SHA 387f65ed.",
+        "CommitDate": "2023-02-15T16:34:22+00:00"
       }
     },
     {
@@ -170,9 +170,9 @@
         "Code": "Service",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"LaheeClass:Service\" with Name=\"Service\" instead. Well to support production (injection, disposal, observation)",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.",
-        "CommitDate": "2022-10-21T12:23:39+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/DrillingReasonType.1.0.0.xlsx; commit SHA 387f65ed.",
+        "CommitDate": "2023-02-15T16:34:22+00:00"
       }
     },
     {
@@ -199,9 +199,9 @@
         "Code": "ShallowerPoolTest",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"LaheeClass:ShallowerPoolTest\" with Name=\"ShallowerPoolTest\" instead. Exploratory well within known production but shallower than deepest test",
-        "AttributionAuthority": "AAPG",
-        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.",
-        "CommitDate": "2022-10-21T12:23:39+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/DrillingReasonType.1.0.0.xlsx; commit SHA 387f65ed.",
+        "CommitDate": "2023-02-15T16:34:22+00:00"
       }
     },
     {
@@ -228,9 +228,9 @@
         "Code": "StratigraphicTest",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"LaheeClass:StratigraphicTest\" with Name=\"StratigraphicTest\" instead. Wellbore drilled to test geology.",
-        "AttributionAuthority": "AAPG",
-        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 52b6c8b9.",
-        "CommitDate": "2022-10-21T12:23:39+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/DrillingReasonType.1.0.0.xlsx; commit SHA 387f65ed.",
+        "CommitDate": "2023-02-15T16:34:22+00:00"
       }
     }
   ]
