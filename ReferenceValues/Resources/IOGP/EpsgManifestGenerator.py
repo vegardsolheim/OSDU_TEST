@@ -1855,7 +1855,6 @@ class EpsgManifestGenerator(object):
             usages.append(usage)
         if usages:
             if len(usages) > 1:
-                print(f'Multi-Usage {family} {len(usages)}')
                 preferred = self.__merge_multi_usage(family, usages)
             target_object.usages = usages
             target_object.preferred_usage = family.PreferredUsage.from_dict(preferred.to_dict())
