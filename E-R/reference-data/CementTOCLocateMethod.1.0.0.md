@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# CementTOCLocateMethod [Status: Pending]
+# CementTOCLocateMethod [Status: Accepted]
 Method of determining/measuring or estimating/calculating the Top Of Cement (TOC). TOC is the top of the Cement column.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementTOCLocateMethod:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementTOCLocateMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/CementTOCLocateMethod.1.0.0.xlsx)
+* Reference value workbook [CementTOCLocateMethod.1.0.0.xlsx](../../ReferenceValues/Published/CementTOCLocateMethod.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementTOCLocateMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-CementTOCLocateMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementTOCLocateMethod.1.0.0.json](../../Authoring/reference-data/CementTOCLocateMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema CementTOCLocateMethod.1.0.0.json](../../Generated/reference-data/CementTOCLocateMethod.1.0.0.json)
@@ -129,19 +129,21 @@ Method of determining/measuring or estimating/calculating the Top Of Cement (TOC
 
 # Reference Values for CementTOCLocateMethod.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
-* The table below shows all 5 values in the reference-values repository's manifest.
+* The table below shows all 7 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CementTOCLocateMethod](../../ReferenceValues/Manifests/reference-data/OPEN/CementTOCLocateMethod.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementTOCLocateMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/CementTOCLocateMethod.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [CementTOCLocateMethod.1.0.0.xlsx](../../ReferenceValues/Published/CementTOCLocateMethod.1.0.0.xlsx).
 
-|`id` with prefix `namespace:reference-data--CementTOCLocateMethod:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|AcousticLog|AcousticLog|Acoustic Log|-|Acoustic Log|OSDU|Workbook ReferenceValues/Authoring/CementTOCLocateMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|Calculated|Calculated|Calculated|-|Calculated|OSDU|Workbook ReferenceValues/Authoring/CementTOCLocateMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|CementReturns|CementReturns|Cement Returns|-|Cement Returns|OSDU|Workbook ReferenceValues/Authoring/CementTOCLocateMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|PressureMatching|PressureMatching|Pressure Matching|-|Pressure Matching|OSDU|Workbook ReferenceValues/Authoring/CementTOCLocateMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|TemperatureLog|TemperatureLog|Temperature Log|-|Temperature Log|OSDU|Workbook ReferenceValues/Authoring/CementTOCLocateMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
+|`id` with prefix `namespace:reference-data--CementTOCLocateMethod:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|AcousticLog|AcousticLog|Acoustic Log|-|Acoustic Log|OSDU|Workbook Published/CementTOCLocateMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|Calculated|Calculated|Calculated|-|Calculated|OSDU|Workbook Published/CementTOCLocateMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|CementReturns|CementReturns|Cement Returns|-|Cement Returns|OSDU|Workbook Published/CementTOCLocateMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|PressureMatching|PressureMatching|Pressure Matching|-|Pressure Matching|OSDU|Workbook Published/CementTOCLocateMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|RadioActiveTracer|RadioActiveTracer|Radio-active Tracer|-|Radio-active tracer is added to the front batch of cement slurry measurable from a logging tool|OSDU|Workbook ReferenceValues/Published/CementTOCLocateMethod.1.0.0.xlsx; commit SHA c4a2db74.|2023-08-15T08:14:52+00:00|-|
+|Tag|Tag|Tag|-|Top of Cement tagged with a work-string|OSDU|Workbook ReferenceValues/Published/CementTOCLocateMethod.1.0.0.xlsx; commit SHA c4a2db74.|2023-08-15T08:14:52+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Tagged"<br>&nbsp;&nbsp;}<br>]|
+|TemperatureLog|TemperatureLog|Temperature Log|-|Temperature Log|OSDU|Workbook Published/CementTOCLocateMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

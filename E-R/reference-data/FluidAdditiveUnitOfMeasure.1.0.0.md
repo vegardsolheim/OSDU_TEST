@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# FluidAdditiveUnitOfMeasure [Status: Pending]
+# FluidAdditiveUnitOfMeasure [Status: Accepted]
 Fluid Additive Unit Of Measure - Definition of the additive unit of measure.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidAdditiveUnitOfMeasure:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [FluidAdditiveUnitOfMeasure.1.0.0.xlsx](../../ReferenceValues/Authoring/FluidAdditiveUnitOfMeasure.1.0.0.xlsx)
+* Reference value workbook [FluidAdditiveUnitOfMeasure.1.0.0.xlsx](../../ReferenceValues/Published/FluidAdditiveUnitOfMeasure.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-FluidAdditiveUnitOfMeasure.1.0.0.xlsx](../../Proposals/reference-data/schema-FluidAdditiveUnitOfMeasure.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidAdditiveUnitOfMeasure.1.0.0.json](../../Authoring/reference-data/FluidAdditiveUnitOfMeasure.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidAdditiveUnitOfMeasure.1.0.0.json](../../Generated/reference-data/FluidAdditiveUnitOfMeasure.1.0.0.json)
@@ -129,21 +129,21 @@ Fluid Additive Unit Of Measure - Definition of the additive unit of measure.
 
 # Reference Values for FluidAdditiveUnitOfMeasure.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FluidAdditiveUnitOfMeasure](../../ReferenceValues/Manifests/reference-data/OPEN/FluidAdditiveUnitOfMeasure.1.0.0.json).
-* Link to the reference value workbook for &rarr; [FluidAdditiveUnitOfMeasure.1.0.0.xlsx](../../ReferenceValues/Authoring/FluidAdditiveUnitOfMeasure.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [FluidAdditiveUnitOfMeasure.1.0.0.xlsx](../../ReferenceValues/Published/FluidAdditiveUnitOfMeasure.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--FluidAdditiveUnitOfMeasure:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|cc|cc|cc|-|cubic centimetre|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"cubic&nbsp;centimetre"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|cu%20ft|cu ft|cu ft|-|cubic foot|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"cubic&nbsp;foot"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|gal|gal|gal|-|gallon|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"gallon"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|kg|kg|kg|-|kilogram|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"kilogram"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA 7761c1b2.|2023-08-02T02:55:06+00:00|
-|lb|lb|lb|-|pound|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"pound"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|litre|litre|litre|-|L|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"L"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|scf|scf|scf|-|standard cubic foot|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"standard&nbsp;cubic&nbsp;foot"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
+|cc|cc|cc|-|cubic centimetre|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"cubic&nbsp;centimetre"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/FluidAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|cu%20ft|cu ft|cu ft|-|cubic foot|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"cubic&nbsp;foot"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/FluidAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|gal|gal|gal|-|gallon|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"gallon"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/FluidAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|kg|kg|kg|-|kilogram|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"kilogram"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/FluidAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|lb|lb|lb|-|pound|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"pound"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/FluidAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|litre|litre|litre|-|L|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"L"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/FluidAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|scf|scf|scf|-|standard cubic foot|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"standard&nbsp;cubic&nbsp;foot"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/FluidAdditiveUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

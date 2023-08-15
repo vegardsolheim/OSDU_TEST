@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# CementSqueezeObjective [Status: Pending]
+# CementSqueezeObjective [Status: Accepted]
 Cement Squeeze Objective - Defines the objective of the Cement Squeeze job.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementSqueezeObjective:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementSqueezeObjective.1.0.0.xlsx](../../ReferenceValues/Authoring/CementSqueezeObjective.1.0.0.xlsx)
+* Reference value workbook [CementSqueezeObjective.1.0.0.xlsx](../../ReferenceValues/Published/CementSqueezeObjective.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementSqueezeObjective.1.0.0.xlsx](../../Proposals/reference-data/schema-CementSqueezeObjective.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementSqueezeObjective.1.0.0.json](../../Authoring/reference-data/CementSqueezeObjective.1.0.0.json)
 * Link to &rarr; [Generated Schema CementSqueezeObjective.1.0.0.json](../../Generated/reference-data/CementSqueezeObjective.1.0.0.json)
@@ -129,21 +129,21 @@ Cement Squeeze Objective - Defines the objective of the Cement Squeeze job.
 
 # Reference Values for CementSqueezeObjective.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CementSqueezeObjective](../../ReferenceValues/Manifests/reference-data/OPEN/CementSqueezeObjective.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementSqueezeObjective.1.0.0.xlsx](../../ReferenceValues/Authoring/CementSqueezeObjective.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [CementSqueezeObjective.1.0.0.xlsx](../../ReferenceValues/Published/CementSqueezeObjective.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementSqueezeObjective:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|AbandonWell|AbandonWell|Abandon Well|-|Abandon Well|OSDU|Workbook ReferenceValues/Authoring/CementSqueezeObjective.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|AbandonZone|AbandonZone|Abandon Zone|-|Abandon Zone|OSDU|Workbook ReferenceValues/Authoring/CementSqueezeObjective.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|ClosePerforation|ClosePerforation|Close Perfs|-|Close Perforation|OSDU|Workbook ReferenceValues/Authoring/CementSqueezeObjective.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|GasProduction|GasProduction|Gas Production|-|Gas Production|OSDU|Workbook ReferenceValues/Authoring/CementSqueezeObjective.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|H2OProduction|H2OProduction|H2O Production|-|H2O Production|OSDU|Workbook ReferenceValues/Authoring/CementSqueezeObjective.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|RepairCasing|RepairCasing|Repair Casing|-|Repair Casing|OSDU|Workbook ReferenceValues/Authoring/CementSqueezeObjective.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|RepairLeak|RepairLeak|Repair Leak|-|Repair Leak|OSDU|Workbook ReferenceValues/Authoring/CementSqueezeObjective.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
+|AbandonWell|AbandonWell|Abandon Well|-|Abandon Well|OSDU|Workbook Published/CementSqueezeObjective.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|AbandonZone|AbandonZone|Abandon Zone|-|Abandon Zone|OSDU|Workbook Published/CementSqueezeObjective.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|ClosePerforation|ClosePerforation|Close Perfs|-|Close Perforation|OSDU|Workbook Published/CementSqueezeObjective.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|GasProduction|GasProduction|Gas Production|-|Gas Production|OSDU|Workbook Published/CementSqueezeObjective.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|H2OProduction|H2OProduction|H2O Production|-|H2O Production|OSDU|Workbook Published/CementSqueezeObjective.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|RepairCasing|RepairCasing|Repair Casing|-|Repair Casing|OSDU|Workbook Published/CementSqueezeObjective.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|RepairLeak|RepairLeak|Repair Leak|-|Repair Leak|OSDU|Workbook Published/CementSqueezeObjective.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

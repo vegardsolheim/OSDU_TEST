@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# CementMassUnitType [Status: Pending]
+# CementMassUnitType [Status: Accepted]
 Cement Mass unit type to be defined to give necessary context to other volume and mass calculations.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementMassUnitType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementMassUnitType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementMassUnitType.1.0.0.xlsx)
+* Reference value workbook [CementMassUnitType.1.0.0.xlsx](../../ReferenceValues/Published/CementMassUnitType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementMassUnitType.1.0.0.xlsx](../../Proposals/reference-data/schema-CementMassUnitType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementMassUnitType.1.0.0.json](../../Authoring/reference-data/CementMassUnitType.1.0.0.json)
 * Link to &rarr; [Generated Schema CementMassUnitType.1.0.0.json](../../Generated/reference-data/CementMassUnitType.1.0.0.json)
@@ -129,16 +129,16 @@ Cement Mass unit type to be defined to give necessary context to other volume an
 
 # Reference Values for CementMassUnitType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CementMassUnitType](../../ReferenceValues/Manifests/reference-data/OPEN/CementMassUnitType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementMassUnitType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementMassUnitType.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [CementMassUnitType.1.0.0.xlsx](../../ReferenceValues/Published/CementMassUnitType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementMassUnitType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Sacks|Sacks|Sacks|-|Sacks|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Sx"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/CementMassUnitType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|Tonnes|Tonnes|Tonnes|-|Tonnes|-|OSDU|Workbook ReferenceValues/Authoring/CementMassUnitType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
+|Sacks|Sacks|Sacks|-|Sacks|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Sx"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/CementMassUnitType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Tonnes|Tonnes|Tonnes|-|Tonnes|-|OSDU|Workbook Published/CementMassUnitType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

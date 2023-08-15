@@ -19,11 +19,15 @@ Changes between [osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](../
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:AdditiveRole | AdditiveRole | Reference value upgrade look-up table and usage references for AdditiveRole. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:AdditiveType | AdditiveType | Reference value upgrade look-up table and usage references for AdditiveType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ProspectType | ProspectType | Reference value upgrade look-up table and usage references for ProspectType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:QuantitativeAccuracyBand | QuantitativeAccuracyBand | Reference value upgrade look-up table and usage references for QuantitativeAccuracyBand. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceCurationStatus | ResourceCurationStatus | Reference value upgrade look-up table and usage references for ResourceCurationStatus. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceLifecycleStatus | ResourceLifecycleStatus | Reference value upgrade look-up table and usage references for ResourceLifecycleStatus. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceSecurityClassification | ResourceSecurityClassification | Reference value upgrade look-up table and usage references for ResourceSecurityClassification. | Value added. |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementPath | VerticalMeasurementPath | Reference value upgrade look-up table and usage references for VerticalMeasurementPath. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementType | VerticalMeasurementType | Reference value upgrade look-up table and usage references for VerticalMeasurementType. | Changes in UsingKinds |
 
 # Value Spreadsheet and Manifest
 

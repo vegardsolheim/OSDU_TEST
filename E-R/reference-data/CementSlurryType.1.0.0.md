@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# CementSlurryType [Status: Pending]
+# CementSlurryType [Status: Accepted]
 High-level definition of the slurry type, which often relates to the objective of the Cement slurry.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementSlurryType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [CementSlurryType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementSlurryType.1.0.0.xlsx)
+* Reference value workbook [CementSlurryType.1.0.0.xlsx](../../ReferenceValues/Published/CementSlurryType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementSlurryType.1.0.0.xlsx](../../Proposals/reference-data/schema-CementSlurryType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementSlurryType.1.0.0.json](../../Authoring/reference-data/CementSlurryType.1.0.0.json)
 * Link to &rarr; [Generated Schema CementSlurryType.1.0.0.json](../../Generated/reference-data/CementSlurryType.1.0.0.json)
@@ -129,20 +129,20 @@ High-level definition of the slurry type, which often relates to the objective o
 
 # Reference Values for CementSlurryType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: LOCAL
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CementSlurryType](../../ReferenceValues/Manifests/reference-data/LOCAL/CementSlurryType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementSlurryType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementSlurryType.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [CementSlurryType.1.0.0.xlsx](../../ReferenceValues/Published/CementSlurryType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementSlurryType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|EngineeredBlend|EngineeredBlend|Engineered Blend|-|Engineered Blend|OSDU|Workbook ReferenceValues/Authoring/CementSlurryType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|LCMSqueezeSlurry|LCMSqueezeSlurry|LCM/Squeeze Slurry|-|LCM/Squeeze Slurry used for remedial cement job|OSDU|Workbook ReferenceValues/Authoring/CementSlurryType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|MidTierSlurry|MidTierSlurry|Mid-Tier Slurry|-|Mid-Tier Slurry|OSDU|Workbook ReferenceValues/Authoring/CementSlurryType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|NeatSlurry|NeatSlurry|Neat Slurry|-|Neat Slurry|OSDU|Workbook ReferenceValues/Authoring/CementSlurryType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|PlugSlurry|PlugSlurry|Plug Slurry|-|Any slurry used to perform a plug job|OSDU|Workbook ReferenceValues/Authoring/CementSlurryType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|ProductionSlurry|ProductionSlurry|Production Slurry|-|Production Slurry|OSDU|Workbook ReferenceValues/Authoring/CementSlurryType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
+|EngineeredBlend|EngineeredBlend|Engineered Blend|-|Engineered Blend|OSDU|Workbook Published/CementSlurryType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|LCMSqueezeSlurry|LCMSqueezeSlurry|LCM/Squeeze Slurry|-|LCM/Squeeze Slurry used for remedial cement job|OSDU|Workbook Published/CementSlurryType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|MidTierSlurry|MidTierSlurry|Mid-Tier Slurry|-|Mid-Tier Slurry|OSDU|Workbook Published/CementSlurryType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|NeatSlurry|NeatSlurry|Neat Slurry|-|Neat Slurry|OSDU|Workbook Published/CementSlurryType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|PlugSlurry|PlugSlurry|Plug Slurry|-|Any slurry used to perform a plug job|OSDU|Workbook Published/CementSlurryType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|ProductionSlurry|ProductionSlurry|Production Slurry|-|Production Slurry|OSDU|Workbook Published/CementSlurryType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

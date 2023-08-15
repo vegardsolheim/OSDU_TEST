@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# FluidAdditiveConcentrationType [Status: Pending]
+# FluidAdditiveConcentrationType [Status: Accepted]
 Fluid Additive Concentration Type - Percentage concentration of additive in fluid and basis for that percentage representation.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidAdditiveConcentrationType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [FluidAdditiveConcentrationType.1.0.0.xlsx](../../ReferenceValues/Authoring/FluidAdditiveConcentrationType.1.0.0.xlsx)
+* Reference value workbook [FluidAdditiveConcentrationType.1.0.0.xlsx](../../ReferenceValues/Published/FluidAdditiveConcentrationType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-FluidAdditiveConcentrationType.1.0.0.xlsx](../../Proposals/reference-data/schema-FluidAdditiveConcentrationType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidAdditiveConcentrationType.1.0.0.json](../../Authoring/reference-data/FluidAdditiveConcentrationType.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidAdditiveConcentrationType.1.0.0.json](../../Generated/reference-data/FluidAdditiveConcentrationType.1.0.0.json)
@@ -129,18 +129,18 @@ Fluid Additive Concentration Type - Percentage concentration of additive in flui
 
 # Reference Values for FluidAdditiveConcentrationType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FluidAdditiveConcentrationType](../../ReferenceValues/Manifests/reference-data/OPEN/FluidAdditiveConcentrationType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [FluidAdditiveConcentrationType.1.0.0.xlsx](../../ReferenceValues/Authoring/FluidAdditiveConcentrationType.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [FluidAdditiveConcentrationType.1.0.0.xlsx](../../ReferenceValues/Published/FluidAdditiveConcentrationType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--FluidAdditiveConcentrationType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|%25BWOBF|%BWOBF|%BWOBF|-|Percent by weight of base fluid|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveConcentrationType.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|%25BWOB|%BWOB|%BWOB|-|Percent by weight of blend|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveConcentrationType.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|%25BWOC|%BWOC|%BWOC|-|Percent by weight of cement|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveConcentrationType.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|%25BWOW|%BWOW|%BWOW|-|Percent by weight of water. Normally only used for Salt. (NaCL).|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveConcentrationType.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
+|%25BWOBF|%BWOBF|%BWOBF|-|Percent by weight of base fluid|OSDU|Workbook Published/FluidAdditiveConcentrationType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|%25BWOB|%BWOB|%BWOB|-|Percent by weight of blend|OSDU|Workbook Published/FluidAdditiveConcentrationType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|%25BWOC|%BWOC|%BWOC|-|Percent by weight of cement|OSDU|Workbook Published/FluidAdditiveConcentrationType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|%25BWOW|%BWOW|%BWOW|-|Percent by weight of water. Normally only used for Salt. (NaCL).|OSDU|Workbook Published/FluidAdditiveConcentrationType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

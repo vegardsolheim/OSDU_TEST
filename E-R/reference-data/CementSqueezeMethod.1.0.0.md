@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# CementSqueezeMethod [Status: Pending]
+# CementSqueezeMethod [Status: Accepted]
 Method used to achieve squeeze.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementSqueezeMethod:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementSqueezeMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/CementSqueezeMethod.1.0.0.xlsx)
+* Reference value workbook [CementSqueezeMethod.1.0.0.xlsx](../../ReferenceValues/Published/CementSqueezeMethod.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementSqueezeMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-CementSqueezeMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementSqueezeMethod.1.0.0.json](../../Authoring/reference-data/CementSqueezeMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema CementSqueezeMethod.1.0.0.json](../../Generated/reference-data/CementSqueezeMethod.1.0.0.json)
@@ -129,19 +129,19 @@ Method used to achieve squeeze.
 
 # Reference Values for CementSqueezeMethod.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CementSqueezeMethod](../../ReferenceValues/Manifests/reference-data/OPEN/CementSqueezeMethod.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementSqueezeMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/CementSqueezeMethod.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [CementSqueezeMethod.1.0.0.xlsx](../../ReferenceValues/Published/CementSqueezeMethod.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementSqueezeMethod:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|BradenheadSqueeze|BradenheadSqueeze|Bradenhead Squeeze|-|Bradenhead Squeeze|OSDU|Workbook ReferenceValues/Authoring/CementSqueezeMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|DrillableCementRetainerSqueeze|DrillableCementRetainerSqueeze|Drillable Cement Retainer Squeeze|-|Drillable Cement Retainer Squeeze|OSDU|Workbook ReferenceValues/Authoring/CementSqueezeMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|HesitationSqueeze|HesitationSqueeze|Hesitation Squeeze|-|Hesitation Squeeze|OSDU|Workbook ReferenceValues/Authoring/CementSqueezeMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|RetrievableSqueezePacker|RetrievableSqueezePacker|Retrievable Squeeze Packer|-|Retrievable Squeeze Packer|OSDU|Workbook ReferenceValues/Authoring/CementSqueezeMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|RunningSqueeze|RunningSqueeze|Running Squeeze|-|Running Squeeze|OSDU|Workbook ReferenceValues/Authoring/CementSqueezeMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
+|BradenheadSqueeze|BradenheadSqueeze|Bradenhead Squeeze|-|Bradenhead Squeeze|OSDU|Workbook Published/CementSqueezeMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|DrillableCementRetainerSqueeze|DrillableCementRetainerSqueeze|Drillable Cement Retainer Squeeze|-|Drillable Cement Retainer Squeeze|OSDU|Workbook Published/CementSqueezeMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|HesitationSqueeze|HesitationSqueeze|Hesitation Squeeze|-|Hesitation Squeeze|OSDU|Workbook Published/CementSqueezeMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|RetrievableSqueezePacker|RetrievableSqueezePacker|Retrievable Squeeze Packer|-|Retrievable Squeeze Packer|OSDU|Workbook Published/CementSqueezeMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|RunningSqueeze|RunningSqueeze|Running Squeeze|-|Running Squeeze|OSDU|Workbook Published/CementSqueezeMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

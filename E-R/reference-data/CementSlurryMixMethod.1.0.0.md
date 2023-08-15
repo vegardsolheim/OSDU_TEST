@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# CementSlurryMixMethod [Status: Pending]
+# CementSlurryMixMethod [Status: Accepted]
 The method used to mix the Cement Slurry.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementSlurryMixMethod:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementSlurryMixMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/CementSlurryMixMethod.1.0.0.xlsx)
+* Reference value workbook [CementSlurryMixMethod.1.0.0.xlsx](../../ReferenceValues/Published/CementSlurryMixMethod.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementSlurryMixMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-CementSlurryMixMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementSlurryMixMethod.1.0.0.json](../../Authoring/reference-data/CementSlurryMixMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema CementSlurryMixMethod.1.0.0.json](../../Generated/reference-data/CementSlurryMixMethod.1.0.0.json)
@@ -129,16 +129,16 @@ The method used to mix the Cement Slurry.
 
 # Reference Values for CementSlurryMixMethod.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CementSlurryMixMethod](../../ReferenceValues/Manifests/reference-data/OPEN/CementSlurryMixMethod.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementSlurryMixMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/CementSlurryMixMethod.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [CementSlurryMixMethod.1.0.0.xlsx](../../ReferenceValues/Published/CementSlurryMixMethod.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementSlurryMixMethod:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Batch|Batch|Batch|-|Slurry pre-made prior to job|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Pre-Mix"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/CementSlurryMixMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|OnTheFly|OnTheFly|On The Fly|-|Slurry made up during the job|-|OSDU|Workbook ReferenceValues/Authoring/CementSlurryMixMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
+|Batch|Batch|Batch|-|Slurry pre-made prior to job|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Pre-Mix"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/CementSlurryMixMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|OnTheFly|OnTheFly|On The Fly|-|Slurry made up during the job|-|OSDU|Workbook Published/CementSlurryMixMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

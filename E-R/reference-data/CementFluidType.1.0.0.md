@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# CementFluidType [Status: Pending]
+# CementFluidType [Status: Accepted]
 High-level type definition of the main fluid types used during a Cement job (includes circulation pre- and post-pumping of Cement slurry).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementFluidType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementFluidType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementFluidType.1.0.0.xlsx)
+* Reference value workbook [CementFluidType.1.0.0.xlsx](../../ReferenceValues/Published/CementFluidType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementFluidType.1.0.0.xlsx](../../Proposals/reference-data/schema-CementFluidType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementFluidType.1.0.0.json](../../Authoring/reference-data/CementFluidType.1.0.0.json)
 * Link to &rarr; [Generated Schema CementFluidType.1.0.0.json](../../Generated/reference-data/CementFluidType.1.0.0.json)
@@ -129,19 +129,19 @@ High-level type definition of the main fluid types used during a Cement job (inc
 
 # Reference Values for CementFluidType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CementFluidType](../../ReferenceValues/Manifests/reference-data/OPEN/CementFluidType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementFluidType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementFluidType.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [CementFluidType.1.0.0.xlsx](../../ReferenceValues/Published/CementFluidType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementFluidType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Cement|Cement|Cement|-|Cement Slurry|OSDU|Workbook ReferenceValues/Authoring/CementFluidType.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|DisplacementFluid|DisplacementFluid|Displacement Fluid|-|Displacement Fluid|OSDU|Workbook ReferenceValues/Authoring/CementFluidType.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|OriginalMud|OriginalMud|Original Mud|-|Original Mud in hole at start of Cement Job|OSDU|Workbook ReferenceValues/Authoring/CementFluidType.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|Spacer|Spacer|Spacer|-|Spacer fluid to separate slurry from mud|OSDU|Workbook ReferenceValues/Authoring/CementFluidType.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|Wash|Wash|Wash|-|Wash fluid to clean/stabilise wellbore before cement placement|OSDU|Workbook ReferenceValues/Authoring/CementFluidType.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
+|Cement|Cement|Cement|-|Cement Slurry|OSDU|Workbook Published/CementFluidType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|DisplacementFluid|DisplacementFluid|Displacement Fluid|-|Displacement Fluid|OSDU|Workbook Published/CementFluidType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|OriginalMud|OriginalMud|Original Mud|-|Original Mud in hole at start of Cement Job|OSDU|Workbook Published/CementFluidType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Spacer|Spacer|Spacer|-|Spacer fluid to separate slurry from mud|OSDU|Workbook Published/CementFluidType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Wash|Wash|Wash|-|Wash fluid to clean/stabilise wellbore before cement placement|OSDU|Workbook Published/CementFluidType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

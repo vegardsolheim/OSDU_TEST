@@ -4,11 +4,12 @@
 
 [[_TOC_]]
 
-# CementJob [Status: Pending]
+# CementJob [Status: Accepted]
 An actual single cement job post-job report/description/summary.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--CementJob:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* Supported formats: `WITSML`
 * Link to &rarr; Proposal workbook [CementJob.1.0.0.xlsx](../../Proposals/work-product-component/CementJob.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementJob.1.0.0.json](../../Authoring/work-product-component/CementJob.1.0.0.json)
 * Link to &rarr; [Generated Schema CementJob.1.0.0.json](../../Generated/work-product-component/CementJob.1.0.0.json)

@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# CementPlugStatusType [Status: Pending]
+# CementPlugStatusType [Status: Accepted]
 A status attribute of the Cement plug (whether it is installed in place or has since changed status, including drill out, dressed, etc.).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementPlugStatusType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementPlugStatusType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementPlugStatusType.1.0.0.xlsx)
+* Reference value workbook [CementPlugStatusType.1.0.0.xlsx](../../ReferenceValues/Published/CementPlugStatusType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementPlugStatusType.1.0.0.xlsx](../../Proposals/reference-data/schema-CementPlugStatusType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementPlugStatusType.1.0.0.json](../../Authoring/reference-data/CementPlugStatusType.1.0.0.json)
 * Link to &rarr; [Generated Schema CementPlugStatusType.1.0.0.json](../../Generated/reference-data/CementPlugStatusType.1.0.0.json)
@@ -129,17 +129,17 @@ A status attribute of the Cement plug (whether it is installed in place or has s
 
 # Reference Values for CementPlugStatusType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CementPlugStatusType](../../ReferenceValues/Manifests/reference-data/OPEN/CementPlugStatusType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementPlugStatusType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementPlugStatusType.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [CementPlugStatusType.1.0.0.xlsx](../../ReferenceValues/Published/CementPlugStatusType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementPlugStatusType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Installed|Installed|Installed|-|Plug has been set|OSDU|Workbook ReferenceValues/Authoring/CementPlugStatusType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|PartialDrillOut|PartialDrillOut|Partial Drill Out|-|Plug has been partially drilled out|OSDU|Workbook ReferenceValues/Authoring/CementPlugStatusType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|TotalDrilledOut|TotalDrilledOut|Drilled Out|-|Plug has been totally drilled out|OSDU|Workbook ReferenceValues/Authoring/CementPlugStatusType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
+|Installed|Installed|Installed|-|Plug has been set|OSDU|Workbook Published/CementPlugStatusType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|PartialDrillOut|PartialDrillOut|Partial Drill Out|-|Plug has been partially drilled out|OSDU|Workbook Published/CementPlugStatusType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|TotalDrilledOut|TotalDrilledOut|Drilled Out|-|Plug has been totally drilled out|OSDU|Workbook Published/CementPlugStatusType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

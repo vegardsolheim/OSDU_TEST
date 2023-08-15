@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# CementStageType [Status: Pending]
+# CementStageType [Status: Accepted]
 Defines the Cement job stage(s). Allows combination of several stages for one Cement Job. Most conventional jobs constitute one stage.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementStageType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementStageType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementStageType.1.0.0.xlsx)
+* Reference value workbook [CementStageType.1.0.0.xlsx](../../ReferenceValues/Published/CementStageType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementStageType.1.0.0.xlsx](../../Proposals/reference-data/schema-CementStageType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementStageType.1.0.0.json](../../Authoring/reference-data/CementStageType.1.0.0.json)
 * Link to &rarr; [Generated Schema CementStageType.1.0.0.json](../../Generated/reference-data/CementStageType.1.0.0.json)
@@ -129,21 +129,21 @@ Defines the Cement job stage(s). Allows combination of several stages for one Ce
 
 # Reference Values for CementStageType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CementStageType](../../ReferenceValues/Manifests/reference-data/OPEN/CementStageType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementStageType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementStageType.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [CementStageType.1.0.0.xlsx](../../ReferenceValues/Published/CementStageType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementStageType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|CasedHoleSqueeze|CasedHoleSqueeze|Cased Hole Squeeze|-|-|OSDU|Workbook ReferenceValues/Authoring/CementStageType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|Casing|Casing|Casing|-|-|OSDU|Workbook ReferenceValues/Authoring/CementStageType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|CementedCompletion|CementedCompletion|Cemented Completion|-|-|OSDU|Workbook ReferenceValues/Authoring/CementStageType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|Liner|Liner|Liner|-|-|OSDU|Workbook ReferenceValues/Authoring/CementStageType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|OpenHoleSqueeze|OpenHoleSqueeze|Open Hole Squeeze|-|-|OSDU|Workbook ReferenceValues/Authoring/CementStageType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|Plug|Plug|Plug|-|-|OSDU|Workbook ReferenceValues/Authoring/CementStageType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|TopFill|TopFill|Top Fill|-|-|OSDU|Workbook ReferenceValues/Authoring/CementStageType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
+|CasedHoleSqueeze|CasedHoleSqueeze|Cased Hole Squeeze|-|-|OSDU|Workbook Published/CementStageType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Casing|Casing|Casing|-|-|OSDU|Workbook Published/CementStageType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|CementedCompletion|CementedCompletion|Cemented Completion|-|-|OSDU|Workbook Published/CementStageType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Liner|Liner|Liner|-|-|OSDU|Workbook Published/CementStageType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|OpenHoleSqueeze|OpenHoleSqueeze|Open Hole Squeeze|-|-|OSDU|Workbook Published/CementStageType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Plug|Plug|Plug|-|-|OSDU|Workbook Published/CementStageType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|TopFill|TopFill|Top Fill|-|-|OSDU|Workbook Published/CementStageType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

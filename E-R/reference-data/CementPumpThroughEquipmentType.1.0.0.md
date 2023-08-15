@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# CementPumpThroughEquipmentType [Status: Pending]
+# CementPumpThroughEquipmentType [Status: Accepted]
 Main surface pump-through equipment (also referred to as 'line-up').
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementPumpThroughEquipmentType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementPumpThroughEquipmentType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementPumpThroughEquipmentType.1.0.0.xlsx)
+* Reference value workbook [CementPumpThroughEquipmentType.1.0.0.xlsx](../../ReferenceValues/Published/CementPumpThroughEquipmentType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementPumpThroughEquipmentType.1.0.0.xlsx](../../Proposals/reference-data/schema-CementPumpThroughEquipmentType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementPumpThroughEquipmentType.1.0.0.json](../../Authoring/reference-data/CementPumpThroughEquipmentType.1.0.0.json)
 * Link to &rarr; [Generated Schema CementPumpThroughEquipmentType.1.0.0.json](../../Generated/reference-data/CementPumpThroughEquipmentType.1.0.0.json)
@@ -129,17 +129,17 @@ Main surface pump-through equipment (also referred to as 'line-up').
 
 # Reference Values for CementPumpThroughEquipmentType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CementPumpThroughEquipmentType](../../ReferenceValues/Manifests/reference-data/OPEN/CementPumpThroughEquipmentType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementPumpThroughEquipmentType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementPumpThroughEquipmentType.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [CementPumpThroughEquipmentType.1.0.0.xlsx](../../ReferenceValues/Published/CementPumpThroughEquipmentType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementPumpThroughEquipmentType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|CementHead|CementHead|Cement Head|-|Cement Head|OSDU|Workbook ReferenceValues/Authoring/CementPumpThroughEquipmentType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|PumpInSub|PumpInSub|Pump-In Sub|-|Pump-In Sub|OSDU|Workbook ReferenceValues/Authoring/CementPumpThroughEquipmentType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|TopDrive|TopDrive|Top Drive|-|Top Drive|OSDU|Workbook ReferenceValues/Authoring/CementPumpThroughEquipmentType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
+|CementHead|CementHead|Cement Head|-|Cement Head|OSDU|Workbook Published/CementPumpThroughEquipmentType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|PumpInSub|PumpInSub|Pump-In Sub|-|Pump-In Sub|OSDU|Workbook Published/CementPumpThroughEquipmentType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|TopDrive|TopDrive|Top Drive|-|Top Drive|OSDU|Workbook Published/CementPumpThroughEquipmentType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

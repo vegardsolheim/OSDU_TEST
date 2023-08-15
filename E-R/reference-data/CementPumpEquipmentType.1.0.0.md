@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# CementPumpEquipmentType [Status: Pending]
+# CementPumpEquipmentType [Status: Accepted]
 Equipment pumping the fluid (whether stationary or mobile).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementPumpEquipmentType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementPumpEquipmentType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementPumpEquipmentType.1.0.0.xlsx)
+* Reference value workbook [CementPumpEquipmentType.1.0.0.xlsx](../../ReferenceValues/Published/CementPumpEquipmentType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementPumpEquipmentType.1.0.0.xlsx](../../Proposals/reference-data/schema-CementPumpEquipmentType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementPumpEquipmentType.1.0.0.json](../../Authoring/reference-data/CementPumpEquipmentType.1.0.0.json)
 * Link to &rarr; [Generated Schema CementPumpEquipmentType.1.0.0.json](../../Generated/reference-data/CementPumpEquipmentType.1.0.0.json)
@@ -129,19 +129,19 @@ Equipment pumping the fluid (whether stationary or mobile).
 
 # Reference Values for CementPumpEquipmentType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CementPumpEquipmentType](../../ReferenceValues/Manifests/reference-data/OPEN/CementPumpEquipmentType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementPumpEquipmentType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementPumpEquipmentType.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [CementPumpEquipmentType.1.0.0.xlsx](../../ReferenceValues/Published/CementPumpEquipmentType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementPumpEquipmentType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|CementUnit|CementUnit|CementUnit|-|Cement Unit|OSDU|Workbook ReferenceValues/Authoring/CementPumpEquipmentType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|CoiledTubingPumpingUnit|CoiledTubingPumpingUnit|Coiled Tubing Pumping Unit|-|Coiled Tubing Pumping Unit|OSDU|Workbook ReferenceValues/Authoring/CementPumpEquipmentType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|Other|Other|Other|-|Other|OSDU|Workbook ReferenceValues/Authoring/CementPumpEquipmentType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|PortablePumpingUnit|PortablePumpingUnit|Portable Pumping Unit|-|Portable Pumping Unit|OSDU|Workbook ReferenceValues/Authoring/CementPumpEquipmentType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|RigPumps|RigPumps|Rig Pumps|-|Rig Pumps|OSDU|Workbook ReferenceValues/Authoring/CementPumpEquipmentType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
+|CementUnit|CementUnit|CementUnit|-|Cement Unit|OSDU|Workbook Published/CementPumpEquipmentType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|CoiledTubingPumpingUnit|CoiledTubingPumpingUnit|Coiled Tubing Pumping Unit|-|Coiled Tubing Pumping Unit|OSDU|Workbook Published/CementPumpEquipmentType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Other|Other|Other|-|Other|OSDU|Workbook Published/CementPumpEquipmentType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|PortablePumpingUnit|PortablePumpingUnit|Portable Pumping Unit|-|Portable Pumping Unit|OSDU|Workbook Published/CementPumpEquipmentType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|RigPumps|RigPumps|Rig Pumps|-|Rig Pumps|OSDU|Workbook Published/CementPumpEquipmentType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

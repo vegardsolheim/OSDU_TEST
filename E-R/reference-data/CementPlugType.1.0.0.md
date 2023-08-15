@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# CementPlugType [Status: Pending]
+# CementPlugType [Status: Accepted]
 The type of stage Cement if of type 'plug'. Closely tied with the Cement plug objective.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementPlugType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementPlugType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementPlugType.1.0.0.xlsx)
+* Reference value workbook [CementPlugType.1.0.0.xlsx](../../ReferenceValues/Published/CementPlugType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementPlugType.1.0.0.xlsx](../../Proposals/reference-data/schema-CementPlugType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementPlugType.1.0.0.json](../../Authoring/reference-data/CementPlugType.1.0.0.json)
 * Link to &rarr; [Generated Schema CementPlugType.1.0.0.json](../../Generated/reference-data/CementPlugType.1.0.0.json)
@@ -129,19 +129,19 @@ The type of stage Cement if of type 'plug'. Closely tied with the Cement plug ob
 
 # Reference Values for CementPlugType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CementPlugType](../../ReferenceValues/Manifests/reference-data/OPEN/CementPlugType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementPlugType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementPlugType.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [CementPlugType.1.0.0.xlsx](../../ReferenceValues/Published/CementPlugType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementPlugType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Abandonment|Abandonment|Abandonment|-|Plug has been set to permanently abandon the wellbore|OSDU|Workbook ReferenceValues/Authoring/CementPlugType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|KickOff|KickOff|Kick Off|-|Kick Off plug set to support a sidetrack|OSDU|Workbook ReferenceValues/Authoring/CementPlugType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|LostCirculation|LostCirculation|Lost Circulation|-|Lost Circulation plug to remediate mud losses|OSDU|Workbook ReferenceValues/Authoring/CementPlugType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|PlugBack|PlugBack|Plug Back|-|Plug Back to a shallower interval in the wellbore|OSDU|Workbook ReferenceValues/Authoring/CementPlugType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|Suspension|Suspension|Suspension|-|Plug has been set to temporarily suspend the wellbore|OSDU|Workbook ReferenceValues/Authoring/CementPlugType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
+|Abandonment|Abandonment|Abandonment|-|Plug has been set to permanently abandon the wellbore|OSDU|Workbook Published/CementPlugType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|KickOff|KickOff|Kick Off|-|Kick Off plug set to support a sidetrack|OSDU|Workbook Published/CementPlugType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|LostCirculation|LostCirculation|Lost Circulation|-|Lost Circulation plug to remediate mud losses|OSDU|Workbook Published/CementPlugType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|PlugBack|PlugBack|Plug Back|-|Plug Back to a shallower interval in the wellbore|OSDU|Workbook Published/CementPlugType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Suspension|Suspension|Suspension|-|Plug has been set to temporarily suspend the wellbore|OSDU|Workbook Published/CementPlugType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

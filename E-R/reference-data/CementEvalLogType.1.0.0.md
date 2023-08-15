@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# CementEvalLogType [Status: Pending]
+# CementEvalLogType [Status: Accepted]
 The type of Cement evaluation logging tool.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementEvalLogType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementEvalLogType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementEvalLogType.1.0.0.xlsx)
+* Reference value workbook [CementEvalLogType.1.0.0.xlsx](../../ReferenceValues/Published/CementEvalLogType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementEvalLogType.1.0.0.xlsx](../../Proposals/reference-data/schema-CementEvalLogType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementEvalLogType.1.0.0.json](../../Authoring/reference-data/CementEvalLogType.1.0.0.json)
 * Link to &rarr; [Generated Schema CementEvalLogType.1.0.0.json](../../Generated/reference-data/CementEvalLogType.1.0.0.json)
@@ -129,16 +129,16 @@ The type of Cement evaluation logging tool.
 
 # Reference Values for CementEvalLogType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CementEvalLogType](../../ReferenceValues/Manifests/reference-data/OPEN/CementEvalLogType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementEvalLogType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementEvalLogType.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [CementEvalLogType.1.0.0.xlsx](../../ReferenceValues/Published/CementEvalLogType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementEvalLogType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CBL|CBL|Cement Bond Log|-|Cement Bond Log|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CBL"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/CementEvalLogType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|CEL|CEL|Cement Evaluation Log|-|Cement Evaluation Log|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CEL"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/CementEvalLogType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
+|CBL|CBL|Cement Bond Log|-|Cement Bond Log|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CBL"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/CementEvalLogType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|CEL|CEL|Cement Evaluation Log|-|Cement Evaluation Log|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CEL"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/CementEvalLogType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

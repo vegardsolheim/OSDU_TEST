@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# FluidAdditiveFormulationType [Status: Pending]
+# FluidAdditiveFormulationType [Status: Accepted]
 Fluid Additive Formulation Type - Whether wet or dry.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidAdditiveFormulationType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [FluidAdditiveFormulationType.1.0.0.xlsx](../../ReferenceValues/Authoring/FluidAdditiveFormulationType.1.0.0.xlsx)
+* Reference value workbook [FluidAdditiveFormulationType.1.0.0.xlsx](../../ReferenceValues/Published/FluidAdditiveFormulationType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-FluidAdditiveFormulationType.1.0.0.xlsx](../../Proposals/reference-data/schema-FluidAdditiveFormulationType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidAdditiveFormulationType.1.0.0.json](../../Authoring/reference-data/FluidAdditiveFormulationType.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidAdditiveFormulationType.1.0.0.json](../../Generated/reference-data/FluidAdditiveFormulationType.1.0.0.json)
@@ -129,16 +129,16 @@ Fluid Additive Formulation Type - Whether wet or dry.
 
 # Reference Values for FluidAdditiveFormulationType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FluidAdditiveFormulationType](../../ReferenceValues/Manifests/reference-data/OPEN/FluidAdditiveFormulationType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [FluidAdditiveFormulationType.1.0.0.xlsx](../../ReferenceValues/Authoring/FluidAdditiveFormulationType.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [FluidAdditiveFormulationType.1.0.0.xlsx](../../ReferenceValues/Published/FluidAdditiveFormulationType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--FluidAdditiveFormulationType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Dry|Dry|Dry|-|Additive is a powder or other solid form|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveFormulationType.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|Wet|Wet|Wet|-|Additive is a liquid|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveFormulationType.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
+|Dry|Dry|Dry|-|Additive is a powder or other solid form|OSDU|Workbook Published/FluidAdditiveFormulationType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Wet|Wet|Wet|-|Additive is a liquid|OSDU|Workbook Published/FluidAdditiveFormulationType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# CementMudType [Status: Pending]
+# CementMudType [Status: Accepted]
 Sub-level type definition of one (of potentially several) mud systems used during the cement job.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementMudType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementMudType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementMudType.1.0.0.xlsx)
+* Reference value workbook [CementMudType.1.0.0.xlsx](../../ReferenceValues/Published/CementMudType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementMudType.1.0.0.xlsx](../../Proposals/reference-data/schema-CementMudType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementMudType.1.0.0.json](../../Authoring/reference-data/CementMudType.1.0.0.json)
 * Link to &rarr; [Generated Schema CementMudType.1.0.0.json](../../Generated/reference-data/CementMudType.1.0.0.json)
@@ -129,29 +129,29 @@ Sub-level type definition of one (of potentially several) mud systems used durin
 
 # Reference Values for CementMudType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 15 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CementMudType](../../ReferenceValues/Manifests/reference-data/OPEN/CementMudType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementMudType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementMudType.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [CementMudType.1.0.0.xlsx](../../ReferenceValues/Published/CementMudType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementMudType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|BaseBlend|BaseBlend|Base Blend|-|Base Blend|OSDU|Workbook ReferenceValues/Authoring/CementMudType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|-|
-|Brine|Brine|Brine|-|Brine|OSDU|Workbook ReferenceValues/Authoring/CementMudType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|-|
-|ChemicalWash|ChemicalWash|Chemical Wash|-|Chemical Wash|OSDU|Workbook ReferenceValues/Authoring/CementMudType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Wash"<br>&nbsp;&nbsp;}<br>]|
-|LaminarSurfactant|LaminarSurfactant|Laminar + Surfactant|-|Laminar + Surfactant|OSDU|Workbook ReferenceValues/Authoring/CementMudType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|-|
-|Laminar|Laminar|Laminar|-|Laminar|OSDU|Workbook ReferenceValues/Authoring/CementMudType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|-|
-|LeadSlurry|LeadSlurry|Lead Slurry|-|Lead Slurry|OSDU|Workbook ReferenceValues/Authoring/CementMudType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Lead"<br>&nbsp;&nbsp;}<br>]|
-|OilBasedMud|OilBasedMud|Oil Based Mud|-|Oil Based Mud|OSDU|Workbook ReferenceValues/Authoring/CementMudType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OBM"<br>&nbsp;&nbsp;}<br>]|
-|Spacer|Spacer|Spacer|-|Spacer|OSDU|Workbook ReferenceValues/Authoring/CementMudType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|-|
-|SyntheticBasedMud|SyntheticBasedMud|Synthetic Based Mud|-|Synthetic Based Mud|OSDU|Workbook ReferenceValues/Authoring/CementMudType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SBM"<br>&nbsp;&nbsp;}<br>]|
-|TailSlurry|TailSlurry|Tail Slurry|-|Taily Slurry|OSDU|Workbook ReferenceValues/Authoring/CementMudType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Tail"<br>&nbsp;&nbsp;}<br>]|
-|TurbulentSurfactant|TurbulentSurfactant|Turbulent + Surfactant|-|Turbulent + Surfactant|OSDU|Workbook ReferenceValues/Authoring/CementMudType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|-|
-|Turbulent|Turbulent|Turbulent|-|Turbulent|OSDU|Workbook ReferenceValues/Authoring/CementMudType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|-|
-|WaterBasedMud|WaterBasedMud|Water Based Mud|-|Water Based Mud|OSDU|Workbook ReferenceValues/Authoring/CementMudType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WBM"<br>&nbsp;&nbsp;}<br>]|
-|WaterSurfactant|WaterSurfactant|Water + Surfactant|-|Water + Surfactant|OSDU|Workbook ReferenceValues/Authoring/CementMudType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|-|
-|Water|Water|Water|-|Water|OSDU|Workbook ReferenceValues/Authoring/CementMudType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|-|
+|BaseBlend|BaseBlend|Base Blend|-|Base Blend|OSDU|Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|Brine|Brine|Brine|-|Brine|OSDU|Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|ChemicalWash|ChemicalWash|Chemical Wash|-|Chemical Wash|OSDU|Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Wash"<br>&nbsp;&nbsp;}<br>]|
+|LaminarSurfactant|LaminarSurfactant|Laminar + Surfactant|-|Laminar + Surfactant|OSDU|Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|Laminar|Laminar|Laminar|-|Laminar|OSDU|Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|LeadSlurry|LeadSlurry|Lead Slurry|-|Lead Slurry|OSDU|Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Lead"<br>&nbsp;&nbsp;}<br>]|
+|OilBasedMud|OilBasedMud|Oil Based Mud|-|Oil Based Mud|OSDU|Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OBM"<br>&nbsp;&nbsp;}<br>]|
+|Spacer|Spacer|Spacer|-|Spacer|OSDU|Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|SyntheticBasedMud|SyntheticBasedMud|Synthetic Based Mud|-|Synthetic Based Mud|OSDU|Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SBM"<br>&nbsp;&nbsp;}<br>]|
+|TailSlurry|TailSlurry|Tail Slurry|-|Taily Slurry|OSDU|Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Tail"<br>&nbsp;&nbsp;}<br>]|
+|TurbulentSurfactant|TurbulentSurfactant|Turbulent + Surfactant|-|Turbulent + Surfactant|OSDU|Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|Turbulent|Turbulent|Turbulent|-|Turbulent|OSDU|Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|WaterBasedMud|WaterBasedMud|Water Based Mud|-|Water Based Mud|OSDU|Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WBM"<br>&nbsp;&nbsp;}<br>]|
+|WaterSurfactant|WaterSurfactant|Water + Surfactant|-|Water + Surfactant|OSDU|Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|Water|Water|Water|-|Water|OSDU|Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# CementSqueezeType [Status: Pending]
+# CementSqueezeType [Status: Accepted]
 The method used to perform the Cement squeeze.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementSqueezeType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementSqueezeType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementSqueezeType.1.0.0.xlsx)
+* Reference value workbook [CementSqueezeType.1.0.0.xlsx](../../ReferenceValues/Published/CementSqueezeType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementSqueezeType.1.0.0.xlsx](../../Proposals/reference-data/schema-CementSqueezeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementSqueezeType.1.0.0.json](../../Authoring/reference-data/CementSqueezeType.1.0.0.json)
 * Link to &rarr; [Generated Schema CementSqueezeType.1.0.0.json](../../Generated/reference-data/CementSqueezeType.1.0.0.json)
@@ -129,16 +129,16 @@ The method used to perform the Cement squeeze.
 
 # Reference Values for CementSqueezeType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CementSqueezeType](../../ReferenceValues/Manifests/reference-data/OPEN/CementSqueezeType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementSqueezeType.1.0.0.xlsx](../../ReferenceValues/Authoring/CementSqueezeType.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [CementSqueezeType.1.0.0.xlsx](../../ReferenceValues/Published/CementSqueezeType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementSqueezeType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|HighPressureSqueeze|HighPressureSqueeze|High Pressure Squeeze|-|High Pressure Squeeze - The bottom hole treating pressure exceeds the formation fracturing pressure.|OSDU|Workbook ReferenceValues/Authoring/CementSqueezeType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|LowPressureSqueeze|LowPressureSqueeze|Low-Pressure Squeeze|-|Low-Pressure Squeeze - The bottom hole treating pressure is maintained below the formation fracturing pressure.|OSDU|Workbook ReferenceValues/Authoring/CementSqueezeType.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
+|HighPressureSqueeze|HighPressureSqueeze|High Pressure Squeeze|-|High Pressure Squeeze - The bottom hole treating pressure exceeds the formation fracturing pressure.|OSDU|Workbook Published/CementSqueezeType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|LowPressureSqueeze|LowPressureSqueeze|Low-Pressure Squeeze|-|Low-Pressure Squeeze - The bottom hole treating pressure is maintained below the formation fracturing pressure.|OSDU|Workbook Published/CementSqueezeType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

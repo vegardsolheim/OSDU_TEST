@@ -11,6 +11,7 @@ The type of measurement used to calculate the mass of solid material within a sa
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [GrainDensityMeasurementType.1.0.1.xlsx](../../ReferenceValues/Published/GrainDensityMeasurementType.1.0.1.xlsx)
+* **Migration Guide (M20)** [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--GrainDensityMeasurementType.1.0.1.md)
 * **Migration Guide (M18)** [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0` &rarr; `osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1`](../../Guides/MigrationGuides/M18/GrainDensityMeasurementType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-GrainDensityMeasurementType.1.0.1.xlsx](../../Proposals/reference-data/schema-GrainDensityMeasurementType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GrainDensityMeasurementType.1.0.1.json](../../Authoring/reference-data/GrainDensityMeasurementType.1.0.1.json)
@@ -140,8 +141,8 @@ The type of measurement used to calculate the mass of solid material within a sa
 
 |`id` with prefix `namespace:reference-data--GrainDensityMeasurementType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|BoylesLaw|BoylesLaw|Boyles law|-|Grain density is calculated by using the expansion of gas and Boyle&#x27;s law to determine the grain volume and a scale for mass.|OSDU|Workbook ReferenceValues/Published/GrainDensityMeasurementType.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|
-|Buoyancy|Buoyancy|Buoyancy|-|A technique for measuring the bulk volume of a core sample by submerging it in a bath of mercury or other liquid and observing the increase in weight of the bath, following Archimedes principle.|OSDU|Workbook ReferenceValues/Published/GrainDensityMeasurementType.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|
+|BoylesLaw|BoylesLaw|Boyles law|-|Grain density is calculated by using the expansion of gas and Boyle&#x27;s law to determine the grain volume and a scale for mass.|PPDM Association|Workbook ReferenceValues/Published/GrainDensityMeasurementType.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|
+|Buoyancy|Buoyancy|Buoyancy|-|A technique for measuring the bulk volume of a core sample by submerging it in a bath of mercury or other liquid and observing the increase in weight of the bath, following Archimedes principle.|PPDM Association|Workbook ReferenceValues/Published/GrainDensityMeasurementType.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

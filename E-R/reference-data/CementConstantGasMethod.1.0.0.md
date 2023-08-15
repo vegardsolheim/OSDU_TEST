@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# CementConstantGasMethod [Status: Pending]
+# CementConstantGasMethod [Status: Accepted]
 Constant gas ratio method for measuring average density.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementConstantGasMethod:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementConstantGasMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/CementConstantGasMethod.1.0.0.xlsx)
+* Reference value workbook [CementConstantGasMethod.1.0.0.xlsx](../../ReferenceValues/Published/CementConstantGasMethod.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementConstantGasMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-CementConstantGasMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementConstantGasMethod.1.0.0.json](../../Authoring/reference-data/CementConstantGasMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema CementConstantGasMethod.1.0.0.json](../../Generated/reference-data/CementConstantGasMethod.1.0.0.json)

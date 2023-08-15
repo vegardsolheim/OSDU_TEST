@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# CementSlurryClass [Status: Pending]
+# CementSlurryClass [Status: Accepted]
 Cement slurry classes from Class A-H and unique blends like Diacell, Microsphere Blend.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementSlurryClass:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementSlurryClass.1.0.0.xlsx](../../ReferenceValues/Authoring/CementSlurryClass.1.0.0.xlsx)
+* Reference value workbook [CementSlurryClass.1.0.0.xlsx](../../ReferenceValues/Published/CementSlurryClass.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementSlurryClass.1.0.0.xlsx](../../Proposals/reference-data/schema-CementSlurryClass.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementSlurryClass.1.0.0.json](../../Authoring/reference-data/CementSlurryClass.1.0.0.json)
 * Link to &rarr; [Generated Schema CementSlurryClass.1.0.0.json](../../Generated/reference-data/CementSlurryClass.1.0.0.json)
@@ -129,30 +129,30 @@ Cement slurry classes from Class A-H and unique blends like Diacell, Microsphere
 
 # Reference Values for CementSlurryClass.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 16 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CementSlurryClass](../../ReferenceValues/Manifests/reference-data/OPEN/CementSlurryClass.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementSlurryClass.1.0.0.xlsx](../../ReferenceValues/Authoring/CementSlurryClass.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [CementSlurryClass.1.0.0.xlsx](../../ReferenceValues/Published/CementSlurryClass.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementSlurryClass:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|ClassA|ClassA|Class A|-|Class A|OSDU|Workbook ReferenceValues/Authoring/CementSlurryClass.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|ClassB|ClassB|Class B|-|Class B|OSDU|Workbook ReferenceValues/Authoring/CementSlurryClass.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|ClassC|ClassC|Class C|-|Class C|OSDU|Workbook ReferenceValues/Authoring/CementSlurryClass.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|ClassD|ClassD|Class D|-|Class D|OSDU|Workbook ReferenceValues/Authoring/CementSlurryClass.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|ClassE|ClassE|Class E|-|Class E|OSDU|Workbook ReferenceValues/Authoring/CementSlurryClass.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|ClassF|ClassF|Class F|-|Class F|OSDU|Workbook ReferenceValues/Authoring/CementSlurryClass.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|ClassG|ClassG|Class G|-|Class G|OSDU|Workbook ReferenceValues/Authoring/CementSlurryClass.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|ClassH|ClassH|Class H|-|Class H|OSDU|Workbook ReferenceValues/Authoring/CementSlurryClass.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|Diacell|Diacell|Diacell|-|Diacell|OSDU|Workbook ReferenceValues/Authoring/CementSlurryClass.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|Diesel-Oil|Diesel-Oil|Diesel-Oil|-|Diesel-Oil|OSDU|Workbook ReferenceValues/Authoring/CementSlurryClass.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|Gypsum|Gypsum|Gypsum|-|Gypsum|OSDU|Workbook ReferenceValues/Authoring/CementSlurryClass.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|Latex|Latex|Latex|-|Latex|OSDU|Workbook ReferenceValues/Authoring/CementSlurryClass.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|MicrosphereBlend|MicrosphereBlend|Microsphere Blend|-|Microsphere Blend|OSDU|Workbook ReferenceValues/Authoring/CementSlurryClass.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|Oil-in-H2O|Oil-in-H2O|Oil-in-H2O|-|Oil-in-H2O|OSDU|Workbook ReferenceValues/Authoring/CementSlurryClass.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|Pozzolan|Pozzolan|Pozzolan|-|Pozzolan|OSDU|Workbook ReferenceValues/Authoring/CementSlurryClass.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|Resin|Resin|Resin|-|Resin|OSDU|Workbook ReferenceValues/Authoring/CementSlurryClass.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
+|ClassA|ClassA|Class A|-|Class A|OSDU|Workbook Published/CementSlurryClass.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|ClassB|ClassB|Class B|-|Class B|OSDU|Workbook Published/CementSlurryClass.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|ClassC|ClassC|Class C|-|Class C|OSDU|Workbook Published/CementSlurryClass.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|ClassD|ClassD|Class D|-|Class D|OSDU|Workbook Published/CementSlurryClass.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|ClassE|ClassE|Class E|-|Class E|OSDU|Workbook Published/CementSlurryClass.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|ClassF|ClassF|Class F|-|Class F|OSDU|Workbook Published/CementSlurryClass.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|ClassG|ClassG|Class G|-|Class G|OSDU|Workbook Published/CementSlurryClass.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|ClassH|ClassH|Class H|-|Class H|OSDU|Workbook Published/CementSlurryClass.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Diacell|Diacell|Diacell|-|Diacell|OSDU|Workbook Published/CementSlurryClass.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Diesel-Oil|Diesel-Oil|Diesel-Oil|-|Diesel-Oil|OSDU|Workbook Published/CementSlurryClass.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Gypsum|Gypsum|Gypsum|-|Gypsum|OSDU|Workbook Published/CementSlurryClass.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Latex|Latex|Latex|-|Latex|OSDU|Workbook Published/CementSlurryClass.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|MicrosphereBlend|MicrosphereBlend|Microsphere Blend|-|Microsphere Blend|OSDU|Workbook Published/CementSlurryClass.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Oil-in-H2O|Oil-in-H2O|Oil-in-H2O|-|Oil-in-H2O|OSDU|Workbook Published/CementSlurryClass.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Pozzolan|Pozzolan|Pozzolan|-|Pozzolan|OSDU|Workbook Published/CementSlurryClass.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Resin|Resin|Resin|-|Resin|OSDU|Workbook Published/CementSlurryClass.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

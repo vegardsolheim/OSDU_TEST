@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# CementPlacementMethod [Status: Pending]
+# CementPlacementMethod [Status: Accepted]
 Further details on the Cement plug placement methods (pump and pull, or balanced)  or chosen circulation path (reverse or forward).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementPlacementMethod:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementPlacementMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/CementPlacementMethod.1.0.0.xlsx)
+* Reference value workbook [CementPlacementMethod.1.0.0.xlsx](../../ReferenceValues/Published/CementPlacementMethod.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementPlacementMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-CementPlacementMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementPlacementMethod.1.0.0.json](../../Authoring/reference-data/CementPlacementMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema CementPlacementMethod.1.0.0.json](../../Generated/reference-data/CementPlacementMethod.1.0.0.json)
@@ -129,19 +129,19 @@ Further details on the Cement plug placement methods (pump and pull, or balanced
 
 # Reference Values for CementPlacementMethod.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CementPlacementMethod](../../ReferenceValues/Manifests/reference-data/OPEN/CementPlacementMethod.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementPlacementMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/CementPlacementMethod.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [CementPlacementMethod.1.0.0.xlsx](../../ReferenceValues/Published/CementPlacementMethod.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementPlacementMethod:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|BalancedPlug|BalancedPlug|Balanced Plug|-|Balanced Plug|OSDU|Workbook ReferenceValues/Authoring/CementPlacementMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|EnhancedBalancedPlug|EnhancedBalancedPlug|Enhanced Balanced Plug|-|Enhanced Balanced Plug|OSDU|Workbook ReferenceValues/Authoring/CementPlacementMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|ForwardCirculation|ForwardCirculation|Forward Circulation|-|Forward Circulation|OSDU|Workbook ReferenceValues/Authoring/CementPlacementMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|PumpAndPull|PumpAndPull|Pump and Pull|-|Pump and Pull|OSDU|Workbook ReferenceValues/Authoring/CementPlacementMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|ReverseCirculation|ReverseCirculation|Reverse Circulation|-|Reverse Circulation|OSDU|Workbook ReferenceValues/Authoring/CementPlacementMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
+|BalancedPlug|BalancedPlug|Balanced Plug|-|Balanced Plug|OSDU|Workbook Published/CementPlacementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|EnhancedBalancedPlug|EnhancedBalancedPlug|Enhanced Balanced Plug|-|Enhanced Balanced Plug|OSDU|Workbook Published/CementPlacementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|ForwardCirculation|ForwardCirculation|Forward Circulation|-|Forward Circulation|OSDU|Workbook Published/CementPlacementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|PumpAndPull|PumpAndPull|Pump and Pull|-|Pump and Pull|OSDU|Workbook Published/CementPlacementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|ReverseCirculation|ReverseCirculation|Reverse Circulation|-|Reverse Circulation|OSDU|Workbook Published/CementPlacementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

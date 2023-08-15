@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# CementExcessVolCalcMethod [Status: Pending]
+# CementExcessVolCalcMethod [Status: Accepted]
 The method used to derive the planned excess volume of Cement slurry pumped. The method is not limited to measurements or software simulations.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementExcessVolCalcMethod:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementExcessVolCalcMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/CementExcessVolCalcMethod.1.0.0.xlsx)
+* Reference value workbook [CementExcessVolCalcMethod.1.0.0.xlsx](../../ReferenceValues/Published/CementExcessVolCalcMethod.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementExcessVolCalcMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-CementExcessVolCalcMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementExcessVolCalcMethod.1.0.0.json](../../Authoring/reference-data/CementExcessVolCalcMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema CementExcessVolCalcMethod.1.0.0.json](../../Generated/reference-data/CementExcessVolCalcMethod.1.0.0.json)
@@ -129,17 +129,17 @@ The method used to derive the planned excess volume of Cement slurry pumped. The
 
 # Reference Values for CementExcessVolCalcMethod.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CementExcessVolCalcMethod](../../ReferenceValues/Manifests/reference-data/OPEN/CementExcessVolCalcMethod.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementExcessVolCalcMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/CementExcessVolCalcMethod.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [CementExcessVolCalcMethod.1.0.0.xlsx](../../ReferenceValues/Published/CementExcessVolCalcMethod.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementExcessVolCalcMethod:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Caliper|Caliper|Caliper|-|Hole Size outside pipe measured from caliper log to calculate an average diameter|OSDU|Workbook ReferenceValues/Authoring/CementExcessVolCalcMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|Estimate|Estimate|Estimate|-|Hole Size estimates e.g. from cuttings, mud log, drilling behaviour|OSDU|Workbook ReferenceValues/Authoring/CementExcessVolCalcMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
-|Offset|Offset|Offset|-|Hole Size estimated from nearby offset wells|OSDU|Workbook ReferenceValues/Authoring/CementExcessVolCalcMethod.1.0.0.xlsx; commit SHA 1e6e2a9b.|2023-07-07T15:52:54+00:00|
+|Caliper|Caliper|Caliper|-|Hole Size outside pipe measured from caliper log to calculate an average diameter|OSDU|Workbook Published/CementExcessVolCalcMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Estimate|Estimate|Estimate|-|Hole Size estimates e.g. from cuttings, mud log, drilling behaviour|OSDU|Workbook Published/CementExcessVolCalcMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Offset|Offset|Offset|-|Hole Size estimated from nearby offset wells|OSDU|Workbook Published/CementExcessVolCalcMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

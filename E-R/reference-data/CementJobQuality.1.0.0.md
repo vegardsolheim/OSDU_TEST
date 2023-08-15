@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# CementJobQuality [Status: Pending]
+# CementJobQuality [Status: Accepted]
 Cement Job Quality Assessment - A post-job assessment of the quality of the cement job (open assessment method).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementJobQuality:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementJobQuality.1.0.0.xlsx](../../ReferenceValues/Authoring/CementJobQuality.1.0.0.xlsx)
+* Reference value workbook [CementJobQuality.1.0.0.xlsx](../../ReferenceValues/Published/CementJobQuality.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementJobQuality.1.0.0.xlsx](../../Proposals/reference-data/schema-CementJobQuality.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementJobQuality.1.0.0.json](../../Authoring/reference-data/CementJobQuality.1.0.0.json)
 * Link to &rarr; [Generated Schema CementJobQuality.1.0.0.json](../../Generated/reference-data/CementJobQuality.1.0.0.json)
@@ -129,18 +129,18 @@ Cement Job Quality Assessment - A post-job assessment of the quality of the ceme
 
 # Reference Values for CementJobQuality.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CementJobQuality](../../ReferenceValues/Manifests/reference-data/OPEN/CementJobQuality.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementJobQuality.1.0.0.xlsx](../../ReferenceValues/Authoring/CementJobQuality.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [CementJobQuality.1.0.0.xlsx](../../ReferenceValues/Published/CementJobQuality.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementJobQuality:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Excellent|Excellent|Excellent|-|Excellent|OSDU|Workbook ReferenceValues/Authoring/CementJobQuality.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|Good|Good|Good|-|Good|OSDU|Workbook ReferenceValues/Authoring/CementJobQuality.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|Poor|Poor|Poor|-|Poor|OSDU|Workbook ReferenceValues/Authoring/CementJobQuality.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
-|Satisfactory|Satisfactory|Satisfactory|-|Satisfactory|OSDU|Workbook ReferenceValues/Authoring/CementJobQuality.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|
+|Excellent|Excellent|Excellent|-|Excellent|OSDU|Workbook Published/CementJobQuality.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Good|Good|Good|-|Good|OSDU|Workbook Published/CementJobQuality.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Poor|Poor|Poor|-|Poor|OSDU|Workbook Published/CementJobQuality.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Satisfactory|Satisfactory|Satisfactory|-|Satisfactory|OSDU|Workbook Published/CementJobQuality.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

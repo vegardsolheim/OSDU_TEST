@@ -4,13 +4,13 @@
 
 [[_TOC_]]
 
-# FluidAdditiveConcUnitOfMeasure [Status: Pending]
+# FluidAdditiveConcUnitOfMeasure [Status: Accepted]
 Fluid Additive Concentration Unit of Measure - Unit of measurement for the selected Additive concentration.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidAdditiveConcUnitOfMeasure:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx](../../ReferenceValues/Authoring/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx)
+* Reference value workbook [FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx](../../ReferenceValues/Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx](../../Proposals/reference-data/schema-FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidAdditiveConcUnitOfMeasure.1.0.0.json](../../Authoring/reference-data/FluidAdditiveConcUnitOfMeasure.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidAdditiveConcUnitOfMeasure.1.0.0.json](../../Generated/reference-data/FluidAdditiveConcUnitOfMeasure.1.0.0.json)
@@ -129,29 +129,29 @@ Fluid Additive Concentration Unit of Measure - Unit of measurement for the selec
 
 # Reference Values for FluidAdditiveConcUnitOfMeasure.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 15 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FluidAdditiveConcUnitOfMeasure](../../ReferenceValues/Manifests/reference-data/OPEN/FluidAdditiveConcUnitOfMeasure.1.0.0.json).
-* Link to the reference value workbook for &rarr; [FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx](../../ReferenceValues/Authoring/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx](../../ReferenceValues/Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--FluidAdditiveConcUnitOfMeasure:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|bblpersk|bblpersk|bbl/sk|-|barrels per sack|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|-|
-|ftcubedpersk|ftcubedpersk|ft³/sk|-|Cubic feet per sack|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|-|
-|galperbbl|galperbbl|gal/bbl|-|gallons per barrel|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|-|
-|galpersk|galpersk|gal/sk|-|gallons per sack|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|-|
-|K%2Fm%C2%B3wt|K/m³wt|K/m³wt|-|K/m³wt|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|-|
-|kgperm3|kgperm3|kg/m3|-|kilogram per cubic metre|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|-|
-|lbperbbl|lbperbbl|lb/bbl|-|pounds per barrel|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|-|
-|lbpergal|lbpergal|lb/gal|-|pounds per gallon (ppg)|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ppg"<br>&nbsp;&nbsp;}<br>]|
-|lbpersk|lbpersk|lb/sk|-|Pound per sack|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|-|
-|lbs|lbs|lbs|-|pounds|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|-|
-|Lpercubicmetrewt|Lpercubicmetrewt|L/m³wt|-|L/m³wt|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|-|
-|lperHkg|lperHkg|l/Hkg|-|Litres per hundred kilograms|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|-|
-|ltspermr|ltspermr|lts/mr|-|lts/mr|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|-|
-|percentbwoc|percentbwoc|%bwoc|-|percent by weight of cement|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|-|
-|percentbwow|percentbwow|%bwow|-|percent by weight of water|OSDU|Workbook ReferenceValues/Authoring/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA 9e835bc1.|2023-07-14T09:51:41+00:00|-|
+|bblpersk|bblpersk|bbl/sk|-|barrels per sack|OSDU|Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|ftcubedpersk|ftcubedpersk|ft³/sk|-|Cubic feet per sack|OSDU|Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|galperbbl|galperbbl|gal/bbl|-|gallons per barrel|OSDU|Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|galpersk|galpersk|gal/sk|-|gallons per sack|OSDU|Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|K%2Fm%C2%B3wt|K/m³wt|K/m³wt|-|K/m³wt|OSDU|Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|kgperm3|kgperm3|kg/m3|-|kilogram per cubic metre|OSDU|Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|lbperbbl|lbperbbl|lb/bbl|-|pounds per barrel|OSDU|Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|lbpergal|lbpergal|lb/gal|-|pounds per gallon (ppg)|OSDU|Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ppg"<br>&nbsp;&nbsp;}<br>]|
+|lbpersk|lbpersk|lb/sk|-|Pound per sack|OSDU|Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|lbs|lbs|lbs|-|pounds|OSDU|Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|Lpercubicmetrewt|Lpercubicmetrewt|L/m³wt|-|L/m³wt|OSDU|Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|lperHkg|lperHkg|l/Hkg|-|Litres per hundred kilograms|OSDU|Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|ltspermr|ltspermr|lts/mr|-|lts/mr|OSDU|Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|percentbwoc|percentbwoc|%bwoc|-|percent by weight of cement|OSDU|Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|percentbwow|percentbwow|%bwow|-|percent by weight of water|OSDU|Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
