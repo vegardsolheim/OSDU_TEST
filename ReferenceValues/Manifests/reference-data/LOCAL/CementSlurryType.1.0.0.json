@@ -25,8 +25,8 @@
         "Description": "Engineered Blend",
         "Code": "EngineeredBlend",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/CementSlurryType.1.0.0.xlsx; commit SHA 1e6e2a9b.",
-        "CommitDate": "2023-07-07T15:52:54+00:00"
+        "Source": "Workbook Published/CementSlurryType.1.0.0.xlsx; commit SHA b0b307dd.",
+        "CommitDate": "2023-08-15T05:28:53+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Mid-Tier Slurry",
         "Code": "MidTierSlurry",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/CementSlurryType.1.0.0.xlsx; commit SHA 1e6e2a9b.",
-        "CommitDate": "2023-07-07T15:52:54+00:00"
+        "Source": "Workbook Published/CementSlurryType.1.0.0.xlsx; commit SHA b0b307dd.",
+        "CommitDate": "2023-08-15T05:28:53+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "Neat Slurry",
         "Code": "NeatSlurry",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/CementSlurryType.1.0.0.xlsx; commit SHA 1e6e2a9b.",
-        "CommitDate": "2023-07-07T15:52:54+00:00"
+        "Source": "Workbook Published/CementSlurryType.1.0.0.xlsx; commit SHA b0b307dd.",
+        "CommitDate": "2023-08-15T05:28:53+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "Any slurry used to perform a plug job",
         "Code": "PlugSlurry",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/CementSlurryType.1.0.0.xlsx; commit SHA 1e6e2a9b.",
-        "CommitDate": "2023-07-07T15:52:54+00:00"
+        "Source": "Workbook Published/CementSlurryType.1.0.0.xlsx; commit SHA b0b307dd.",
+        "CommitDate": "2023-08-15T05:28:53+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "Production Slurry",
         "Code": "ProductionSlurry",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/CementSlurryType.1.0.0.xlsx; commit SHA 1e6e2a9b.",
-        "CommitDate": "2023-07-07T15:52:54+00:00"
+        "Source": "Workbook Published/CementSlurryType.1.0.0.xlsx; commit SHA b0b307dd.",
+        "CommitDate": "2023-08-15T05:28:53+00:00"
       }
     },
     {
@@ -165,8 +165,8 @@
         "Description": "LCM/Squeeze Slurry used for remedial cement job",
         "Code": "LCMSqueezeSlurry",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/CementSlurryType.1.0.0.xlsx; commit SHA 1e6e2a9b.",
-        "CommitDate": "2023-07-07T15:52:54+00:00"
+        "Source": "Workbook Published/CementSlurryType.1.0.0.xlsx; commit SHA b0b307dd.",
+        "CommitDate": "2023-08-15T05:28:53+00:00"
       }
     }
   ]

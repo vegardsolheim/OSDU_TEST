@@ -1055,6 +1055,7 @@ bbe
 bbl
 bblm
 bblp
+bblpersk
 bbp
 bbpm
 bbpp
@@ -1375,6 +1376,7 @@ bqp
 bqs
 bqt
 br
+bradenhead
 bradw
 brakepos
 brax
@@ -1492,6 +1494,10 @@ bvwt
 bw
 bwat
 bwk
+bwob
+bwobf
+bwoc
+bwow
 bwp
 bwt
 bwx
@@ -3096,6 +3102,7 @@ denresiduals
 densgrad
 densgraderr
 densilog
+densitometer
 depa
 depassivation
 depc
@@ -5249,6 +5256,7 @@ ftav
 ftc
 ftck
 ftcn
+ftcubedpersk
 ftcx
 ftd
 ftdc
@@ -5285,6 +5293,7 @@ ftx
 ftxt
 ftyp
 ftype
+ft³
 fufd
 fuip
 fuit
@@ -5355,6 +5364,8 @@ gafa
 gafu
 gagdt
 galloway
+galperbbl
+galpersk
 gambia
 gaod
 gapi
@@ -6079,6 +6090,7 @@ hj
 hjls
 hk
 hkd
+hkg
 hkl
 hkla
 hkld
@@ -7048,6 +7060,7 @@ kgauss
 kgd
 kgf
 kgfm
+kgperm
 kgs
 kh
 khmc
@@ -7272,6 +7285,9 @@ lbora
 lborm
 lbors
 lbp
+lbperbbl
+lbpergal
+lbpersk
 lbpm
 lbs
 lc
@@ -7286,6 +7302,7 @@ lci
 lcix
 lciy
 lciz
+lcm
 lcol
 lcomp
 lcp
@@ -7531,6 +7548,8 @@ lpav
 lpc
 lpc`
 lpe
+lper
+lpercubicmetrewt
 lpff
 lpg
 lphi
@@ -7641,6 +7660,7 @@ lton
 ltov
 ltrpm
 lts
+ltspermr
 ltt
 ltvo
 lubricity
@@ -8014,6 +8034,7 @@ microradian
 microresistivity
 microscopy
 microsiemens
+microsphere
 microstrain
 microvolt
 microwatt
@@ -8568,6 +8589,7 @@ myr
 mzn
 mzp
 mzrf
+m³wt
 n
 nac
 nacl
@@ -9587,6 +9609,8 @@ pept
 peq
 peqe
 perb
+percentbwoc
+percentbwow
 perflength
 perforator
 performacidtreatment
@@ -10212,6 +10236,7 @@ preb
 precnum
 predte
 preflush
+prehydrated
 preparerigtoskidorwalk
 preparerigtospud
 prepensity
