@@ -1423,11 +1423,11 @@
       },
       "data": {
         "Name": "Block",
-        "Description": "A geographical unit defined by governments, for hydrocarbon leasing and administration activities, including exploration and production.  Also see the related type 'Concession'.",
+        "Description": "A geographical unit defined by governments, for hydrocarbon leasing and administration activities, including exploration and production.  Also see the related type 'ConcessionLease'.",
         "Code": "Block",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA ac146bc8.",
-        "CommitDate": "2023-08-10T09:09:45+00:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 77192403.",
+        "CommitDate": "2023-08-15T16:34:59+00:00"
       }
     },
     {
