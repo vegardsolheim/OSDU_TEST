@@ -475,6 +475,12 @@
     ]
   },
   "AliasNameType": {
+    "osdu:wks:dataset--PhysicalMedia:1.0.0": [
+      {
+        "Path": "data.NameAliases[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
     "osdu:wks:master-data--ActivityPlan:1.0.0": [
       {
         "Path": "data.NameAliases[].AliasNameTypeID",
@@ -20569,6 +20575,12 @@
       }
     ],
     "osdu:wks:dataset--GenericDataset:1.0.0": [
+      {
+        "Path": "data.EncodingFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:dataset--PhysicalMedia:1.0.0": [
       {
         "Path": "data.EncodingFormatTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -42075,6 +42087,12 @@
         "Path": "data.SchemaFormatTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
+    ],
+    "osdu:wks:dataset--PhysicalMedia:1.0.0": [
+      {
+        "Path": "data.SchemaFormatTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
     ]
   },
   "SchemaUpgradeChain": {},
@@ -49539,6 +49557,12 @@
     ]
   },
   "StandardsOrganisation": {
+    "osdu:wks:dataset--PhysicalMedia:1.0.0": [
+      {
+        "Path": "data.NameAliases[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
     "osdu:wks:master-data--ActivityPlan:1.0.0": [
       {
         "Path": "data.NameAliases[].DefinitionOrganisationID",

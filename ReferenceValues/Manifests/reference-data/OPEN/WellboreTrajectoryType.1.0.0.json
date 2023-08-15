@@ -24,10 +24,10 @@
         "Name": "Vertical",
         "Code": "Vertical",
         "Description": "Does not deviate significantly from the vertical plane.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -53,10 +53,10 @@
         "Name": "Inclined",
         "Code": "Inclined",
         "Description": "Deviates significantly from the vertical plane but is not Horizontal.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -82,10 +82,10 @@
         "Name": "Inclined.Deep inclined",
         "Code": "Inclined.DeepInclined",
         "Description": "The wellbore is vertical for a significant distance near the surface and deviates from vertical before the terminus.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -111,10 +111,10 @@
         "Name": "Inclined.Slant hole",
         "Code": "Inclined.SlantHole",
         "Description": "The wellbore deviates from vertical for a significant distance near the surface. The path near the terminus may be deviated or vertical.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -147,10 +147,10 @@
         ],
         "Code": "Inclined.SType",
         "Description": "An S-type hole has an S-shaped path.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -176,10 +176,10 @@
         "Name": "Horizontal",
         "Code": "Horizontal",
         "Description": "A general L-shape and a significant distance near the terminus is generally perpendicular to the vertical plane.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -205,10 +205,10 @@
         "Name": "Horizontal.Level",
         "Code": "Horizontal.Level",
         "Description": "A Level Horizontal wellbore is approximately 90 degrees from the heel to the toe.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -234,10 +234,10 @@
         "Name": "Horizontal.Toe-down",
         "Code": "Horizontal.ToeDown",
         "Description": "A Toe-down Horizontal wellbore is inclined slightly downwards from the heel to the toe.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -263,10 +263,10 @@
         "Name": "Horizontal.Toe-up",
         "Code": "Horizontal.ToeUp",
         "Description": "A Toe-up Horizontal wellbore is inclined slightly upwards from the heel to the toe.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -292,10 +292,10 @@
         "Name": "Horizontal.Undulating",
         "Code": "Horizontal.Undulating",
         "Description": "An Undulating Horizontal wellbore has a wave-like shape from the heel to the toe. This value overrides Toe-up, Toe-down or Level.",
-        "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -322,9 +322,9 @@
         "Code": "Directional",
         "InactiveIndicator": true,
         "Description": "A wellbore path that is drilled into the earth and is guided, purposeful, and deliberately steered with greater than 5 degrees deviation is a Directional wellbore. A wellbore path may deviate 5 or more degrees, for example, because of the dip of a drilled formation.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     }
   ]

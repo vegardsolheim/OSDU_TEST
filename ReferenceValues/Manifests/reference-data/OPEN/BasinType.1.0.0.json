@@ -31,10 +31,10 @@
         ],
         "Code": "ArcWrenchOceanContinent",
         "Description": "Pull apart (strike slip) basin developed on margin of continental crust that is obliquely overriding subducting oceanic plate.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -67,10 +67,10 @@
         ],
         "Code": "ArcWrenchOceanOcean",
         "Description": "Pull apart (strike slip) basin developed on oceanic arc that is obliquely overriding another subducting oceanic plate.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -103,10 +103,10 @@
         ],
         "Code": "ForearcOceanContinent",
         "Description": "Structural basin developed on top of accretionary prism in front of oceanic arc developed on leading edge of continental plate that is overriding subducting oceanic plate .",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -139,10 +139,10 @@
         ],
         "Code": "ForearcOceanOcean",
         "Description": "Structural basin developed on top of accretionary prism in front of oceanic arc developed on leading edge of oceanic plate that is overriding subducting oceanic plate .",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -175,10 +175,10 @@
         ],
         "Code": "ForearcPiggybackOceanContinent",
         "Description": "Fore-arc with basin carried on thrust sheet at continental margin.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -211,10 +211,10 @@
         ],
         "Code": "ForearcPiggybackOceanOcean",
         "Description": "Fore-arc with basin carried on thrust sheet in front of oceanic arc.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -247,9 +247,9 @@
         ],
         "Code": "ForelandBasin",
         "Description": "Basin developed immediately in front of advancing thrust or transgressional strike slip belt by loading/depression of (continental) crust by overriding crustal material (e.g. thrust sheets).",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -282,10 +282,10 @@
         ],
         "Code": "IntracratonicPostwrenchSag",
         "Description": "A depression entirely within continental crust caused by thermal subsidence following strike-slip pull apart within the continental crust.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -318,10 +318,10 @@
         ],
         "Code": "IntracratonicSag",
         "Description": "A depression entirely within continental crust caused by thermal subsidence and/or sediment loading in a region of crustal weakness.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -354,10 +354,10 @@
         ],
         "Code": "IntracratonicWrench",
         "Description": "Pull apart (strike-slip) basin formed at extensional (non-restraining) offset in strike slip fault entirely within continental crust.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -390,10 +390,10 @@
         ],
         "Code": "IntramontaneWrenchContinentContinent",
         "Description": "Pull apart (strike slip) basin developed within mountainous collision zone where continental crust is obliquely colliding with another continental plate.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -426,10 +426,10 @@
         ],
         "Code": "LatePostorogenicExtensionContinentContinent",
         "Description": "Extensional basin formed by crustal delamination and/or crustal relaxation and thermal subsidence following collision between two continental plates.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -462,10 +462,10 @@
         ],
         "Code": "PassiveMargin",
         "Description": "Shallow to deep marine sediments deposited on trailing continental margin, across transition from extended continental to newer oceanic crust.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -498,10 +498,10 @@
         ],
         "Code": "MassiveMarginInversion",
         "Description": "Redeposition of passive margin basin sediments on margins of uplift caused by later reverse movement on one or more continental margin extension faults.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -534,10 +534,10 @@
         ],
         "Code": "PeripheralForelandContinentContinent",
         "Description": "Basin developed on one or both sides of mountainous collision massif developed in continent-continent collision zone.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -570,9 +570,9 @@
         ],
         "Code": "Piggyback",
         "Description": "Local topographic basin typically developed on top of active thrust and fold belt.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -605,10 +605,10 @@
         ],
         "Code": "PostriftSag",
         "Description": "Basin localized by thermal subsidence of failed or inactive continental rift.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -641,10 +641,10 @@
         ],
         "Code": "PostriftSagInversion",
         "Description": "Redeposition of post-rift sag deposits on margins of uplift caused by later reverse motion on one or more rift-bounding extension faults.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -677,10 +677,10 @@
         ],
         "Code": "RetroarcExtensionalOceanContinent",
         "Description": "Extensional basin occurring behind arc developed on continental margin above subducting oceanic slab.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -713,10 +713,10 @@
         ],
         "Code": "RetroarcExtensionalOceanContinentInversion",
         "Description": "Redeposition of retro-arc sediments adjacent to uplift caused by reverse motion on extensional basin occurring behind arc developed on continental margin above subducting oceanic slab.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -749,10 +749,10 @@
         ],
         "Code": "RetroarcExtensionalOceanOcean",
         "Description": "Extensional basin occurring behind volcanic arc developed on overriding oceanic crust above subducting oceanic slab.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -785,10 +785,10 @@
         ],
         "Code": "RetroarcForelandOceanContinent",
         "Description": "Basin developed behind volcanic arc superimposed on continental crust that is being thrust over itself, loading and depressing the adjacent continental crust.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -821,10 +821,10 @@
         ],
         "Code": "RetroarcForelandOceanOcean",
         "Description": "Basin developed behind volcanic arc superimposed on oceanic crust that is being thrust over itself, loading and depressing the adjacent oceanic crust.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -857,10 +857,10 @@
         ],
         "Code": "RetroarcPostextensionalSagOceanContinent",
         "Description": "Later thermal subsidence of extensional basin occurring behind arc developed on continental margin above subducting oceanic slab.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -893,10 +893,10 @@
         ],
         "Code": "RetroarcPostextensionalSagOceanContinentInversion",
         "Description": "Redeposition of retro-arc post-extensional sediments adjacent to uplift caused by reverse motion on earlier extension faults near ocean-continent margin.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -929,10 +929,10 @@
         ],
         "Code": "RetroarcPostextensionalSagOceanOcean",
         "Description": "Later thermal subsidence of extensional basin occurring behind volcanic arc developed on overriding oceanic crust above subducting oceanic slab.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -965,10 +965,10 @@
         ],
         "Code": "Rift",
         "Description": "Typically a somewhat linear feature where continental crust has been pulled apart (extended).",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -1001,10 +1001,10 @@
         ],
         "Code": "SynorogenicExtensionalContinentContinent",
         "Description": "Basin developed on extended top of mountainous collision massif developed in continent-continent collision zone.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -1037,10 +1037,10 @@
         ],
         "Code": "TrappedOceanicCrustalSagContinentContinent",
         "Description": "Mechanical and thermal subsidence of (narrow) ocean basin trapped between two convergent continental masses.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -1073,10 +1073,10 @@
         ],
         "Code": "WrenchOceanContinent",
         "Description": "Pull apart (strike-slip) basin formed at extensional (non-restraining) offset in strike slip fault system at margin between continental and oceanic crustal blocks.",
-        "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/BasinType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     }
   ]

@@ -871,7 +871,8 @@ class PPDMWorkbook(object):
                             self.parent_property = value
                             self.parent_property_set = True
                         elif key in [self.PPDM_NAME, self.PPDM_TBL_NAME, self.ALTERNATE_NAME]:
-                            mapping[value] = {RvConstants.ALIAS_NAME: self.PPDM_CONTEXT[key], 'OSDU': self.osdu_entity_type_name}
+                            mapping[value] = {RvConstants.ALIAS_NAME: self.PPDM_CONTEXT[key],
+                                              'OSDU': self.osdu_entity_type_name}
                         break
         self.parent_property = (
             f'{self.entity_type_name}ID'
@@ -942,8 +943,6 @@ class PPDMWorkbook(object):
                 elif value == self.VST_DEPRECATED:
                     record[WorkbookReader.INACTIVE_INDICATOR] = True
                 # else leave it - default is INACTIVE_INDICATOR = False
-            elif self.look_up[cell.column] == self.SOURCE:
-                record[WorkbookReader.DEFAULT_PRP[WorkbookReader.ATTRIBUTION_AUTHORITY]] = value
             elif self.look_up[cell.column] == self.RESOURCE:
                 record[WorkbookReader.DEFAULT_PRP[WorkbookReader.ATTRIBUTION_PUBLICATION]] = value
             elif self.look_up[cell.column] == self.LAST_UPDATED:
@@ -953,6 +952,8 @@ class PPDMWorkbook(object):
             elif self.look_up[cell.column] == self.SUPERSEDED_BY:
                 self.__add_change_log(value, RvConstants.SYS_SUPERSEDED_BY, record)
         if record:
+            # ATTRIBUTION_AUTHORITY is constant for PPDM, derived from self.list_authority
+            record[WorkbookReader.DEFAULT_PRP[WorkbookReader.ATTRIBUTION_AUTHORITY]] = self.list_authority
             if hierarchy_parent is not None:
                 record[
                     WorkbookReader.DEFAULT_PRP[WorkbookReader.NAME]

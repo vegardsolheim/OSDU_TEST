@@ -1664,6 +1664,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Petroleum System Element Type**<br>
   (OSDU entity type **PetroleumSystemElementType** in group-type reference-data) Description: _Petroleum system risk element such as Reservoir, Source, Seal, Structure (geometry)._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--PetroleumSystemElementType](../../E-R/reference-data/PetroleumSystemElementType.1.0.0.md)
+<a name="Physical-Media"></a>
+* **Physical Media**<br>
+  (OSDU entity type **PhysicalMedia** in group-type dataset) Description: _A dataset record representing physical (non-digital) media, for example tape reels, tape cassettes, paper hard copies, prints, which are located in some warehouse represented by a StorageFacility._<br>
+    &rarr; _OSDU types/schemas:_ [dataset--PhysicalMedia](../../E-R/dataset/PhysicalMedia.1.0.0.md)
 <a name="Piggyback"></a>
 * **Piggyback**<br>
   (BasinType) Local topographic basin typically developed on top of active thrust and fold belt. Piggyback is represented as BasinType in OSDU.<br>
@@ -2727,6 +2731,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 
 ## W
 
+<a name="Warehouse"></a>
+* **Warehouse**<br>
+  (OSDU) A generic storage facility for artefacts like samples, documents, tapes, etc. In OSDU represented by master-data--StorageFacility.<br>
+    &rarr; _OSDU types/schemas:_ [master-data--StorageFacility](../../E-R/master-data/StorageFacility.1.2.0.md)
 <a name="Weather-Type"></a>
 * **Weather Type**<br>
   (OSDU entity type **WeatherType** in group-type reference-data) Description: _Type of weather observed during the operations reporting period_<br>
