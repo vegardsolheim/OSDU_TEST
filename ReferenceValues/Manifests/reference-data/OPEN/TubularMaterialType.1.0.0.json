@@ -24,9 +24,9 @@
         "Name": "Steel",
         "Code": "Steel",
         "Description": "Tubular Component made from 'Steel' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -52,9 +52,9 @@
         "Name": "Brass",
         "Code": "Brass",
         "Description": "Tubular Component made from 'Brass' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -80,9 +80,9 @@
         "Name": "Monel",
         "Code": "Monel",
         "Description": "Tubular Component made from 'Monel' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -108,9 +108,9 @@
         "Name": "Stainless Steel",
         "Code": "StainlessSteel",
         "Description": "Tubular Component made from 'StainlessSteel' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -136,9 +136,9 @@
         "Name": "253525Cr32Ni3Mo",
         "Code": "253525Cr32Ni3Mo",
         "Description": "Tubular Component made from '253525Cr32Ni3Mo' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -164,9 +164,9 @@
         "Name": "Super13Cr5Ni1Mo",
         "Code": "Super13Cr5Ni1Mo",
         "Description": "Tubular Component made from 'Super13Cr5Ni1Mo' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -192,9 +192,9 @@
         "Name": "9CrL80 Casing & Tubing",
         "Code": "9CrL80Casing&Tubing",
         "Description": "Tubular Component made from '9CrL80Casing&Tubing' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA c8784395.",
-        "CommitDate": "2022-04-05T05:52:27+00:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -220,9 +220,9 @@
         "Name": "Steel Drill Collar",
         "Code": "SteelDrillCollar",
         "Description": "Tubular Component made from 'SteelDrillCollar' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -248,9 +248,9 @@
         "Name": "Super 13Cr4Ni1Mo",
         "Code": "Super13Cr4Ni1Mo",
         "Description": "Tubular Component made from 'Super13Cr4Ni1Mo' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -276,9 +276,9 @@
         "Name": "Alloy 25 Drill Collar",
         "Code": "Alloy25DrillCollar",
         "Description": "Tubular Component made from 'Alloy25DrillCollar' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -304,9 +304,9 @@
         "Name": "Alloy 2827Cr31Ni4Mo",
         "Code": "Alloy2827Cr31Ni4Mo",
         "Description": "Tubular Component made from 'Alloy2827Cr31Ni4Mo' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -332,9 +332,9 @@
         "Name": "13Cr1Ni",
         "Code": "13Cr1Ni",
         "Description": "Tubular Component made from '13Cr1Ni' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -360,9 +360,9 @@
         "Name": "Super Duplex 26Cr6Ni3Mo",
         "Code": "SuperDuplex26Cr6Ni3Mo",
         "Description": "Tubular Component made from 'SuperDuplex26Cr6Ni3Mo' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -388,9 +388,9 @@
         "Name": "Super Duplex 25Cr7Ni4Mo",
         "Code": "SuperDuplex25Cr7Ni4Mo",
         "Description": "Tubular Component made from 'SuperDuplex25Cr7Ni4Mo' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -416,9 +416,9 @@
         "Name": "Steel Line Pipe ASTM",
         "Code": "SteelLinePipeASTM",
         "Description": "Tubular Component made from 'SteelLinePipeASTM' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -444,9 +444,9 @@
         "Name": "Steel Casing & Tubing",
         "Code": "SteelCasing&Tubing",
         "Description": "Tubular Component made from 'SteelCasing&Tubing' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA c8784395.",
-        "CommitDate": "2022-04-05T05:52:27+00:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -472,9 +472,9 @@
         "Name": "Steel Drill Pipe",
         "Code": "SteelDrillPipe",
         "Description": "Tubular Component made from 'SteelDrillPipe' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -500,9 +500,9 @@
         "Name": "Steel Line Pipe",
         "Code": "SteelLinePipe",
         "Description": "Tubular Component made from 'SteelLinePipe' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -528,9 +528,9 @@
         "Name": "Steel Coiled Tubing",
         "Code": "SteelCoiledTubing",
         "Description": "Tubular Component made from 'SteelCoiledTubing' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -556,9 +556,9 @@
         "Name": "1515LC Drill Collar",
         "Code": "1515LCDrillCollar",
         "Description": "Tubular Component made from '1515LCDrillCollar' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -584,9 +584,9 @@
         "Name": "1515LC",
         "Code": "1515LC",
         "Description": "Tubular Component made from '1515LC' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -612,9 +612,9 @@
         "Name": "CRAC27615 Cr60Ni16Mo",
         "Code": "CRAC27615Cr60Ni16Mo",
         "Description": "Tubular Component made from 'CRAC27615Cr60Ni16Mo' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -640,9 +640,9 @@
         "Name": "13CrL80 Casing & Tubing",
         "Code": "13CrL80Casing&Tubing",
         "Description": "Tubular Component made from '13CrL80Casing&Tubing' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA c8784395.",
-        "CommitDate": "2022-04-05T05:52:27+00:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -668,9 +668,9 @@
         "Name": "Steel Low Alloy Steel",
         "Code": "SteelLowAlloySteel",
         "Description": "Tubular Component made from 'SteelLowAlloySteel' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -696,9 +696,9 @@
         "Name": "13Cr",
         "Code": "13Cr",
         "Description": "Tubular Component made from '13Cr' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -724,9 +724,9 @@
         "Name": "Duplex 25 Cr7Ni3Mo",
         "Code": "Duplex25Cr7Ni3Mo",
         "Description": "Tubular Component made from 'Duplex25Cr7Ni3Mo' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -752,9 +752,9 @@
         "Name": "Super 13 Cr5Ni2Mo",
         "Code": "Super13Cr5Ni2Mo",
         "Description": "Tubular Component made from 'Super13Cr5Ni2Mo' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -780,9 +780,9 @@
         "Name": "Super 13 Cr5Ni3Mo",
         "Code": "Super13Cr5Ni3Mo",
         "Description": "Tubular Component made from 'Super13Cr5Ni3Mo' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -808,9 +808,9 @@
         "Name": "Duplex 22 Cr5Ni3Mo",
         "Code": "Duplex22Cr5Ni3Mo",
         "Description": "Tubular Component made from 'Duplex22Cr5Ni3Mo' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -836,9 +836,9 @@
         "Name": "203522 Cr35Ni4Mo",
         "Code": "203522Cr35Ni4Mo",
         "Description": "Tubular Component made from '203522Cr35Ni4Mo' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -864,9 +864,9 @@
         "Name": "255025 Cr50Ni6Mo",
         "Code": "255025Cr50Ni6Mo",
         "Description": "Tubular Component made from '255025Cr50Ni6Mo' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -892,9 +892,9 @@
         "Name": "82521 Cr42Ni3Mo",
         "Code": "82521Cr42Ni3Mo",
         "Description": "Tubular Component made from '82521Cr42Ni3Mo' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -920,9 +920,9 @@
         "Name": "G322 Cr50Ni7Mo",
         "Code": "G322Cr50Ni7Mo",
         "Description": "Tubular Component made from 'G322Cr50Ni7Mo' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -948,9 +948,9 @@
         "Name": "9Cr1Mo",
         "Code": "9Cr1Mo",
         "Description": "Tubular Component made from '9Cr1Mo' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -976,9 +976,9 @@
         "Name": "CS",
         "Code": "CS",
         "Description": "Tubular Component made from 'CS' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -1004,9 +1004,9 @@
         "Name": "SST",
         "Code": "SST",
         "Description": "Tubular Component made from 'SST' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -1032,9 +1032,9 @@
         "Name": "718",
         "Code": "718",
         "Description": "Tubular Component made from '718' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -1060,9 +1060,9 @@
         "Name": "925",
         "Code": "925",
         "Description": "Tubular Component made from '925' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -1088,9 +1088,9 @@
         "Name": "174PH",
         "Code": "174PH",
         "Description": "Tubular Component made from '174PH' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -1116,9 +1116,9 @@
         "Name": "4140",
         "Code": "4140",
         "Description": "Tubular Component made from '4140' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -1144,9 +1144,9 @@
         "Name": "42Cr4Mo",
         "Code": "42Cr4Mo",
         "Description": "Tubular Component made from '42Cr4Mo' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     },
     {
@@ -1172,9 +1172,9 @@
         "Name": "4140110",
         "Code": "4140110",
         "Description": "Tubular Component made from '4140110' based material",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularMaterialType.1.0.0.xlsx; commit SHA 7f338771.",
-        "CommitDate": "2022-03-26T07:44:30+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     }
   ]

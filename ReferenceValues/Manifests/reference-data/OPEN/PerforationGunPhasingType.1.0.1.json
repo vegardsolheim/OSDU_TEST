@@ -31,7 +31,7 @@
         ],
         "Code": "0Degrees",
         "Description": "Successive shots have zero offset, i.e. all shots are aligned on one side of the casing.",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.",
         "CommitDate": "2023-04-23T15:50:09+00:00"
       }
@@ -66,7 +66,7 @@
         ],
         "Code": "5Degrees",
         "Description": "Successive shots are offset by 5 degrees, i.e. 6 shots in sequence before repeating.",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.",
         "CommitDate": "2023-04-23T15:50:09+00:00"
       }
@@ -101,7 +101,7 @@
         ],
         "Code": "8Degrees",
         "Description": "Successive shots are offset by 8 degrees, i.e. 6 shots in sequence before repeating.",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.",
         "CommitDate": "2023-04-23T15:50:09+00:00"
       }
@@ -136,7 +136,7 @@
         ],
         "Code": "20Degrees",
         "Description": "Successive shots are offset by 20 degrees, i.e. 6 shots in sequence before repeating.",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.",
         "CommitDate": "2023-04-23T15:50:09+00:00"
       }
@@ -171,7 +171,7 @@
         ],
         "Code": "30Degrees",
         "Description": "Successive shots are offset by 30 degrees, i.e. 6 shots in sequence before repeating.",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.",
         "CommitDate": "2023-04-23T15:50:09+00:00"
       }
@@ -206,7 +206,7 @@
         ],
         "Code": "45Degrees",
         "Description": "Successive shots are offset by 45 degrees, i.e. 6 shots in sequence before repeating.",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.",
         "CommitDate": "2023-04-23T15:50:09+00:00"
       }
@@ -241,7 +241,7 @@
         ],
         "Code": "50Degrees",
         "Description": "Successive shots are offset by 50 degrees, i.e. 6 shots in sequence before repeating.",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.",
         "CommitDate": "2023-04-23T15:50:09+00:00"
       }
@@ -276,7 +276,7 @@
         ],
         "Code": "60Degrees",
         "Description": "Successive shots are offset by 60 degrees, i.e. 6 shots in sequence before repeating.",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.",
         "CommitDate": "2023-04-23T15:50:09+00:00"
       }
@@ -311,7 +311,7 @@
         ],
         "Code": "72Degrees",
         "Description": "Successive shots are offset by 72 degrees, i.e. 6 shots in sequence before repeating.",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.",
         "CommitDate": "2023-04-23T15:50:09+00:00"
       }
@@ -346,7 +346,7 @@
         ],
         "Code": "90Degrees",
         "Description": "Successive shots are offset by 90 degrees, i.e. 3 shots in sequence before repeating.",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.",
         "CommitDate": "2023-04-23T15:50:09+00:00"
       }
@@ -381,7 +381,7 @@
         ],
         "Code": "120Degrees",
         "Description": "Successive shots are offset by 120 degrees, i.e. 4 shots in sequence before repeating.",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.",
         "CommitDate": "2023-04-23T15:50:09+00:00"
       }
@@ -416,7 +416,7 @@
         ],
         "Code": "180Degrees",
         "Description": "Successive shots are offset by 180 degrees, i.e. 2 shots on opposite sides of the wellbore.",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.",
         "CommitDate": "2023-04-23T15:50:09+00:00"
       }
@@ -445,7 +445,7 @@
         "Code": "5-deg",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"5Degrees\" with Name=\"5Degrees\" instead. Successive shots are offset by 5 degrees, i.e. 6 shots in sequence before repeating.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.",
         "CommitDate": "2023-04-23T15:50:09+00:00"
       }
@@ -474,7 +474,7 @@
         "Code": "8-deg",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"8Degrees\" with Name=\"8Degrees\" instead. Successive shots are offset by 8 degrees, i.e. 6 shots in sequence before repeating.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.",
         "CommitDate": "2023-04-23T15:50:09+00:00"
       }
@@ -503,7 +503,7 @@
         "Code": "20-deg",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"20Degrees\" with Name=\"20Degrees\" instead. Successive shots are offset by 20 degrees, i.e. 6 shots in sequence before repeating.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.",
         "CommitDate": "2023-04-23T15:50:09+00:00"
       }
@@ -532,7 +532,7 @@
         "Code": "30-deg",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"30Degrees\" with Name=\"30Degrees\" instead. Successive shots are offset by 30 degrees, i.e. 6 shots in sequence before repeating.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.",
         "CommitDate": "2023-04-23T15:50:09+00:00"
       }
@@ -561,7 +561,7 @@
         "Code": "45-deg",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"45Degrees\" with Name=\"45Degrees\" instead. Successive shots are offset by 45 degrees, i.e. 6 shots in sequence before repeating.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.",
         "CommitDate": "2023-04-23T15:50:09+00:00"
       }
@@ -590,7 +590,7 @@
         "Code": "72-deg",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"72Degrees\" with Name=\"72Degrees\" instead. Successive shots are offset by 72 degrees, i.e. 6 shots in sequence before repeating.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx; commit SHA 7e7b41b8.",
         "CommitDate": "2023-04-23T15:50:09+00:00"
       }

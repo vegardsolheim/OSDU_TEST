@@ -24,10 +24,10 @@
         "Name": "Acceleration",
         "Code": "Acceleration",
         "Description": "Utilizes the angles at the top and bottom of the course length and from these generates a curve on the assumption that the measured angles change smoothly from top to bottom of the measured course as though under the influence of a constant force of acceleration. The results obtained are the same as the \"Balanced Tangential\" \"Trapezoidal\" and \"Vector Averaging\" Methods.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "API_Bulletin_D20_DSRV_Calc_Methods_Terms.pdf [PDF page 9]",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -60,10 +60,10 @@
         ],
         "Code": "AverageAngle",
         "Description": "Uses the average of the inclinations and azimuths measured at the upper and lower survey stations. The average of the two sets of angles is assumed to be the inclination and the azimuth over the incremental measured depth. The wellbore path is then calculated using simple trigonometric functions.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://orkustofnun.is/gogn/unu-gtp-report/UNU-GTP-2013-27.pdf [PDF page 12]",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -89,10 +89,10 @@
         "Name": "Backward Station",
         "Code": "BackwardStation",
         "Description": "Refer to Tangential Method",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "API_Bulletin_D20_DSRV_Calc_Methods_Terms.pdf [PDF page 9]",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -118,10 +118,10 @@
         "Name": "Balanced Tangential",
         "Code": "BalancedTangential",
         "Description": "Uses the inclination and direction angles at the top and bottom of the course length in a manner so as to tangentially balance the two sets of measured angles over the course length. Results obtained are the same as the \"Acceleration\" \"Trapezoidal\" and \"Vector Averaging\" Methods.  The balanced tangential method is rarely used but is the basis for the minimum curvature method.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "API_Bulletin_D20_DSRV_Calc_Methods_Terms.pdf [PDF page 9]\nhttps://orkustofnun.is/gogn/unu-gtp-report/UNU-GTP-2013-27.pdf [PDF page 11]",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -147,10 +147,10 @@
         "Name": "Circular Arc",
         "Code": "CircularArc",
         "Description": "Uses both sets of measured angles associated with each course length to recreate the wellbore path as a sequence of circular arcs constrained by the measured angles to pass through the end points with inclination and direction angles as measured.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "API_Bulletin_D20_DSRV_Calc_Methods_Terms.pdf [PDF page 9]",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -176,10 +176,10 @@
         "Name": "Combined",
         "Code": "Combined",
         "Description": "Refer to \"Mercury\" Method.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "API_Bulletin_D20_DSRV_Calc_Methods_Terms.pdf [PDF page 9]",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -205,10 +205,10 @@
         "Name": "Compensated Acceleration",
         "Code": "CompensatedAcceleration",
         "Description": "Refer to \"Mercury\" Method.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "API_Bulletin_D20_DSRV_Calc_Methods_Terms.pdf [PDF page 9]",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -234,10 +234,10 @@
         "Name": "Constant Curvature",
         "Code": "ConstantCurvature",
         "Description": "The constant-curvature method developed is based on drilling tendencies of the bottom hole assembly and the technical advancement in directional drilling. It yields a trajectory with less maximum dogleg severity, less drag, and less torque in the drill string compared to the conventional radius-of-curvature and constant-turn-rate methods. The equations for the constant-curvature method can easily be used during directional drilling and are especially useful for horizontal drilling where a constant build rate is desired.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://www.osti.gov/biblio/6561093",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -263,10 +263,10 @@
         "Name": "Great Circle",
         "Code": "GreatCircle",
         "Description": "Refer to \"Minimum Curvature\" Method",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "API_Bulletin_D20_DSRV_Calc_Methods_Terms.pdf [PDF page 9]",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -292,10 +292,10 @@
         "Name": "Mercury",
         "Code": "Mercury",
         "Description": "A combination of the Tangential and Balanced Tangential Methods, so as to treat that portion of the measured course length defined by the length of the measuring tool in a straight line (tangentially) and the remainder of the measured course in a Balanced Tangential manner (trapezoidially). The name, Mercury Method, originated from the common use of this method at the Atomic Energy Commission's test site, Mercury, Nevada.  As can be seen from the expression in the definition, the method is basically the Balanced Tangential Method with corrections made for the rigid length of the survey instrument.  It should be pointed out that other methods can be utilized to replace the Balanced Tangential portion of this method and not create any error involved in the system, and may, in fact, improve on the accuracy of the computations.   Also, refer to \"Compensated Acceleration Method\" and \"Combined Method\". (API Bulletin D20, pages 6 and 9)",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "API_Bulletin_D20_DSRV_Calc_Methods_Terms.pdf [PDF pages 6 and 9]",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -328,10 +328,10 @@
         ],
         "Code": "MinimumCurvature",
         "Description": "Uses the sets of angles measured at the top and bottom of the course length to establish coordinate velocities through which a space curve (which represents the calculated path of the wellbore) passes in a manner that minimizes its total curvature.  This model takes the space vectors defined by inclination and direction measurements and smooths them onto the wellbore curve (Figure 13). This method is really a modification of the balanced tangential method. Instead of approximating the wellbore path with two straight lines, the minimum curvature replaces these lines with a circular arc. This arc is calculated by using a dogleg scale factor based on the amount of angular change over the course length.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "API_Bulletin_D20_DSRV_Calc_Methods_Terms.pdf [PDF page 9]\nhttps://orkustofnun.is/gogn/unu-gtp-report/UNU-GTP-2013-27.pdf [PDF page 14]",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -357,10 +357,10 @@
         "Name": "Quadratic",
         "Code": "Quadratic",
         "Description": "A method in math modeling considering the wellbore as a curve: the projections into three vertical planes are quadratic functions.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "API_Bulletin_D20_DSRV_Calc_Methods_Terms.pdf [PDF page 9]",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -386,10 +386,10 @@
         "Name": "Radius of curvature",
         "Code": "RadiusOfCurvature",
         "Description": "Uses the inclination and azimuth measured at the upper and lower ends of the course length to generate a circular arc when viewed in both the vertical and horizontal planes. This method assumes that the well path lies on a cylinder whose axis is vertical, and has a radius equal to the radius of curvature in the horizontal plane. It determines the length of the arc between the upper and lower ends of the course length in the horizontal plane. The cylinder can then be \u201cunwrapped\u201d to calculate the length of the circular arc along the cylinder surface. Consequently the incremental TVD is unaffected by changes in azimuth.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://orkustofnun.is/gogn/unu-gtp-report/UNU-GTP-2013-27.pdf [PDF page 13]",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -415,10 +415,10 @@
         "Name": "Secant",
         "Code": "Secant",
         "Description": "Has been used with two different meanings: 1) the \"Trapezoidal Method\" and 2)  the \"Average Angle Method\".",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "API_Bulletin_D20_DSRV_Calc_Methods_Terms.pdf [PDF page 9]",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -444,10 +444,10 @@
         "Name": "Simpsons Rule",
         "Code": "SimpsonsRule",
         "Description": "Uses as many measured angle values as are available (a minimum of three sets) to recreate the wellbore path through Simpson's rule for numeric integration which approximates by passing a parabola through three points.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "API_Bulletin_D20_DSRV_Calc_Methods_Terms.pdf [PDF page 9]",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -473,10 +473,10 @@
         "Name": "Tangential",
         "Code": "Tangential",
         "Description": "Uses the inclination and azimuth at the lower end of the course length to calculate a straight line that represents the well bore, and passes through the lower end of the course length. The wellbore is assumed to be a straight line throughout the course length. This method is the most inaccurate of the methods discussed and should not be used in the determination of survey results unless the course lengths are not longer than the length of the survey tool. Some legacy surveys have been computed with this method.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://orkustofnun.is/gogn/unu-gtp-report/UNU-GTP-2013-27.pdf [PDF page 12]",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -502,10 +502,10 @@
         "Name": "Ten Chord Method",
         "Code": "TenChordMethod",
         "Description": "The spiral distance between stations is computed in ten equal intervals. For example, a 200 foot ten-chord spiral would be computed at a 20 foot interval.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://www.jerrymahun.com/index.php/home/open-access/viii-curves/76-chapter-e-spirals?showall=1",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -531,10 +531,10 @@
         "Name": "Terminal Angle",
         "Code": "TerminalAngle",
         "Description": "Refer to Tangential method",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "API_Bulletin_D20_DSRV_Calc_Methods_Terms.pdf [PDF page 9]",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -560,10 +560,10 @@
         "Name": "Three-Dimensional Radius of Curvature",
         "Code": "ThreeDimensionalRadiusOfCurvature",
         "Description": "Refer to Minimum Curvature method",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "API_Bulletin_D20_DSRV_Calc_Methods_Terms.pdf [PDF page 9]",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -589,9 +589,9 @@
         "Name": "Unknown",
         "Code": "Unknown",
         "Description": "For some surveys of old wells, the method is unknown.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -617,10 +617,10 @@
         "Name": "Vector Averaging",
         "Code": "VectorAveraging",
         "Description": "Uses inclination and direction measurements at both ends of the measured course to establish vector space directions. It is then assumed that each of these two vectors is projected for one-half the course length in creating the wellbore path.  Each \"half-course length\" segment can be treated tangentially. Results obtained are essentially the same as the \"Acceleration\", \"Balanced Tangential\" and \"Trapezoidal\" Methods.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "API_Bulletin_D20_DSRV_Calc_Methods_Terms.pdf [PDF page 9]",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c380ec49.",
-        "CommitDate": "2022-04-30T16:26:14+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -647,8 +647,8 @@
         "Code": "CurvatureRadius",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"RadiusOfCurvature\" with Name=\"RadiusOfCurvature\" instead. Uses the inclination and azimuth measured at the upper and lower ends of the course length to generate a circular arc when viewed in both the vertical and horizontal planes. This method assumes that the well path lies on a cylinder whose axis is vertical, and has a radius equal to the radius of curvature in the horizontal plane. It determines the length of the arc between the upper and lower ends of the course length in the horizontal plane. The cylinder can then be \u201cunwrapped\u201d to calculate the length of the circular arc along the cylinder surface. Consequently the incremental TVD is unaffected by changes in azimuth.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://orkustofnun.is/gogn/unu-gtp-report/UNU-GTP-2013-27.pdf [PDF page 13]",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
@@ -677,8 +677,8 @@
         "Code": "Radiusofcurvature",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"RadiusOfCurvature\" with Name=\"RadiusOfCurvature\" instead. Uses the inclination and azimuth measured at the upper and lower ends of the course length to generate a circular arc when viewed in both the vertical and horizontal planes. This method assumes that the well path lies on a cylinder whose axis is vertical, and has a radius equal to the radius of curvature in the horizontal plane. It determines the length of the arc between the upper and lower ends of the course length in the horizontal plane. The cylinder can then be \u201cunwrapped\u201d to calculate the length of the circular arc along the cylinder surface. Consequently the incremental TVD is unaffected by changes in azimuth.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://orkustofnun.is/gogn/unu-gtp-report/UNU-GTP-2013-27.pdf [PDF page 13]",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
