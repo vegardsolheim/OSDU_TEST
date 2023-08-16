@@ -19,6 +19,7 @@ Changes between [osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](../
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:GeoPoliticalEntityType | GeoPoliticalEntityType | Reference value upgrade look-up table and usage references for GeoPoliticalEntityType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ProspectType | ProspectType | Reference value upgrade look-up table and usage references for ProspectType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:QuantitativeAccuracyBand | QuantitativeAccuracyBand | Reference value upgrade look-up table and usage references for QuantitativeAccuracyBand. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceCurationStatus | ResourceCurationStatus | Reference value upgrade look-up table and usage references for ResourceCurationStatus. | Value added. |

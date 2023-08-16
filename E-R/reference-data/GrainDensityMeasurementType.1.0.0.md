@@ -141,8 +141,8 @@ The kind of grain density measurement, which is applied in, e.g. routine core an
 
 |`id` with prefix `namespace:reference-data--GrainDensityMeasurementType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|BoylesLaw|BoylesLaw|Boyles law|-|Grain density is calculated by using the expansion of gas and Boyle&#x27;s law to determine the grain volume and a scale for mass.|OSDU|Workbook ReferenceValues/Published/GrainDensityMeasurementType.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|
-|Buoyancy|Buoyancy|Buoyancy|-|A technique for measuring the bulk volume of a core sample by submerging it in a bath of mercury or other liquid and observing the increase in weight of the bath, following Archimedes principle.|OSDU|Workbook ReferenceValues/Published/GrainDensityMeasurementType.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|
+|BoylesLaw|BoylesLaw|Boyles law|-|Grain density is calculated by using the expansion of gas and Boyle&#x27;s law to determine the grain volume and a scale for mass.|PPDM Association|Workbook ReferenceValues/Published/GrainDensityMeasurementType.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|
+|Buoyancy|Buoyancy|Buoyancy|-|A technique for measuring the bulk volume of a core sample by submerging it in a bath of mercury or other liquid and observing the increase in weight of the bath, following Archimedes principle.|PPDM Association|Workbook ReferenceValues/Published/GrainDensityMeasurementType.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

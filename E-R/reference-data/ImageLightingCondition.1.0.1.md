@@ -11,6 +11,7 @@ The light used to illuminate a rock sample.
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [ImageLightingCondition.1.0.1.xlsx](../../ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx)
+* **Migration Guide (M20)** [`osdu:wks:reference-data--ImageLightingCondition:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--ImageLightingCondition.1.0.1.md)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--ImageLightingCondition:1.0.0` &rarr; `osdu:wks:reference-data--ImageLightingCondition:1.0.1`](../../Guides/MigrationGuides/M17/ImageLightingCondition.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ImageLightingCondition.1.0.1.xlsx](../../Proposals/reference-data/schema-ImageLightingCondition.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ImageLightingCondition.1.0.1.json](../../Authoring/reference-data/ImageLightingCondition.1.0.1.json)
@@ -140,10 +141,10 @@ The light used to illuminate a rock sample.
 
 |`id` with prefix `namespace:reference-data--ImageLightingCondition:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CrossPolar|CrossPolar|Cross-polar|-|A process wherein two polarisers with perpendicular orientation to one another are used on the incident and reflected lights.|PPDM Members|Workbook ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx; commit SHA 5934185f.|2023-03-09T09:47:25+00:00|https://pubmed.ncbi.nlm.nih.gov/29318893/#:~:text=Cross%2Dpolarisation%2C%20with%20regard%20to,are%20otherwise%20invisible%20become%20apparent.|
-|Natural|Natural|Natural|-|Image collected in natural light.|OSDU|Workbook ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx; commit SHA 5934185f.|2023-03-09T09:47:25+00:00|-|
-|UltraViolet|UltraViolet|Ultraviolet|-|Image collected in ultraviolet light, of wavelengths from 10 to 400 nm.|OSDU|Workbook ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx; commit SHA 5934185f.|2023-03-09T09:47:25+00:00|-|
-|White|White|White|-|Image collected in artificial white light.|OSDU|Workbook ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx; commit SHA 5934185f.|2023-03-09T09:47:25+00:00|-|
+|CrossPolar|CrossPolar|Cross-polar|-|A process wherein two polarisers with perpendicular orientation to one another are used on the incident and reflected lights.|PPDM Association|Workbook ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx; commit SHA 5934185f.|2023-03-09T09:47:25+00:00|https://pubmed.ncbi.nlm.nih.gov/29318893/#:~:text=Cross%2Dpolarisation%2C%20with%20regard%20to,are%20otherwise%20invisible%20become%20apparent.|
+|Natural|Natural|Natural|-|Image collected in natural light.|PPDM Association|Workbook ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx; commit SHA 5934185f.|2023-03-09T09:47:25+00:00|-|
+|UltraViolet|UltraViolet|Ultraviolet|-|Image collected in ultraviolet light, of wavelengths from 10 to 400 nm.|PPDM Association|Workbook ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx; commit SHA 5934185f.|2023-03-09T09:47:25+00:00|-|
+|White|White|White|-|Image collected in artificial white light.|PPDM Association|Workbook ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx; commit SHA 5934185f.|2023-03-09T09:47:25+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
