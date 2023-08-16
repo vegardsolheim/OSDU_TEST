@@ -4,6 +4,28 @@
 
 # Reservoir Management
 
+## Overview
+
+![OverviewER.png](Illustrations/OverviewER.png)
+
+* `master-data--Reservoir` and/or `master-data--ReservoirSegment` are referred to by the well domain
+  from `master-data--WellboreOpening`. The wellbore opening links to perforated interval or isolated intervals.
+* The `work-product-component--ReservoirEstimatedVolumes` link to the `master-data--Reservoir`
+  or `master-data--ReservoirSegment` and are comprised of original in-place volumes and technical recoverables.
+* The `work-product-component--ReservoirModelScenario` is a single instance of a `master-data--Reservoir` model with its
+  reservoir segments.
+* `reference-data--ReservoirType` was added to describe whether the reservoir is conventional, or administrative,
+  geological or oil sand deposit.
+* The `reference-data--ReservoirSegmentType` is an attribute to elaborate on the intent, purpose for which it is being
+  segmented or to be used.
+* Both `master-data--Reservoir` and `master-data--ReservoirSegment` include `AbstractGenericReservoirUnit` containing
+  the common properties of a reservoir/reservoir segment:
+  * The `reference-data--ReservoirStatusType` is a reference type: abandoned, active, discovery, first injection and
+    first production.
+  * `SectorID` Property – linked to persisted collection and created when a reservoir segment or reservoir is created,
+    and the equivalent is `ReservoirSegmentCollectionID` (listed in
+    the `work-product-component--ReservoirModelScenario`).
+
 ## ReservoirEstimatedVolumes
 
 This is an incomplete-worked example, just focussing on the column base table in the [ReservoirEstimatedVolumes](../../../E-R/work-product-component/ReservoirEstimatedVolumes.1.0.0.md).
