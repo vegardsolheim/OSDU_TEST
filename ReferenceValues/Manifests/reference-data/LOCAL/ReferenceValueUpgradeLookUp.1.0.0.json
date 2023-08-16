@@ -1636,6 +1636,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--CementJob:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--ColumnBasedTable:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -2891,8 +2897,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 0a5b86be.",
-        "CommitDate": "2023-08-10T09:22:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 63b78d89.",
+        "CommitDate": "2023-08-16T10:53:21+00:00"
       }
     },
     {
