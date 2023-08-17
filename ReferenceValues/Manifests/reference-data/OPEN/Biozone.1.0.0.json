@@ -23,9 +23,14 @@
       "data": {
         "Name": "NN21",
         "Description": "NN21 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 0.29,
+        "AgeEnd": 0.0,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NN21",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -50,9 +55,14 @@
       "data": {
         "Name": "NN10A",
         "Description": "NN10A subzone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 0.0,
+        "AgeEnd": 0.0,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:",
         "Code": "NN10A",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -77,9 +87,14 @@
       "data": {
         "Name": "NN10B",
         "Description": "NN10B subzone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 0.0,
+        "AgeEnd": 0.0,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:",
         "Code": "NN10B",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -104,9 +119,14 @@
       "data": {
         "Name": "NN20",
         "Description": "NN20 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 0.44,
+        "AgeEnd": 0.29,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NN20",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -131,9 +151,14 @@
       "data": {
         "Name": "NN19",
         "Description": "NN19 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 1.93,
+        "AgeEnd": 0.44,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NN19",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -158,9 +183,14 @@
       "data": {
         "Name": "NN18",
         "Description": "NN18 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 2.39,
+        "AgeEnd": 1.93,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NN18",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -185,9 +215,14 @@
       "data": {
         "Name": "NN17",
         "Description": "NN17 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 2.49,
+        "AgeEnd": 2.39,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NN17",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -212,9 +247,14 @@
       "data": {
         "Name": "NN16",
         "Description": "NN16 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 3.7,
+        "AgeEnd": 2.49,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NN16",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -239,9 +279,14 @@
       "data": {
         "Name": "NN15",
         "Description": "NN15 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 3.92,
+        "AgeEnd": 3.7,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NN15",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -266,9 +311,14 @@
       "data": {
         "Name": "NN14",
         "Description": "NN14 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 4.13,
+        "AgeEnd": 3.92,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NN14",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -293,9 +343,14 @@
       "data": {
         "Name": "NN13",
         "Description": "NN13 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 5.12,
+        "AgeEnd": 4.13,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NN13",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -320,9 +375,14 @@
       "data": {
         "Name": "NN12",
         "Description": "NN12 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 5.59,
+        "AgeEnd": 5.12,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NN12",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -347,9 +407,14 @@
       "data": {
         "Name": "NN11",
         "Description": "NN11 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 8.29,
+        "AgeEnd": 5.59,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NN11",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -374,13 +439,18 @@
       "data": {
         "Name": "NN11D",
         "Description": "NN11d subzone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 5.94,
+        "AgeEnd": 5.59,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:",
         "Code": "NN11D",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--Biozone:NN11D",
+      "id": "{{NAMESPACE}}:reference-data--Biozone:NN11C",
       "kind": "osdu:wks:reference-data--Biozone:1.0.0",
       "acl": {
         "owners": [
@@ -399,11 +469,16 @@
         ]
       },
       "data": {
-        "Name": "NN11D",
+        "Name": "NN11C",
         "Description": "NN11c subzone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
-        "Code": "NN11D",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 6.91,
+        "AgeEnd": 5.94,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:",
+        "Code": "NN11C",
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -428,9 +503,14 @@
       "data": {
         "Name": "NN11B",
         "Description": "NN11b subzone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 7.42,
+        "AgeEnd": 6.91,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:",
         "Code": "NN11B",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -455,9 +535,14 @@
       "data": {
         "Name": "NN11A",
         "Description": "NN11a subzone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 8.29,
+        "AgeEnd": 7.42,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:",
         "Code": "NN11A",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -482,9 +567,14 @@
       "data": {
         "Name": "NN10",
         "Description": "NN10 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 9.53,
+        "AgeEnd": 8.29,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NN10",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -509,9 +599,14 @@
       "data": {
         "Name": "NN9",
         "Description": "NN9 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 10.55,
+        "AgeEnd": 9.53,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NN9",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -536,9 +631,14 @@
       "data": {
         "Name": "NN8",
         "Description": "NN8 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 10.89,
+        "AgeEnd": 10.55,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NN8",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -563,9 +663,14 @@
       "data": {
         "Name": "NN7",
         "Description": "NN7 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 11.9,
+        "AgeEnd": 10.89,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NN7",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -590,9 +695,14 @@
       "data": {
         "Name": "NN6",
         "Description": "NN6 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 13.53,
+        "AgeEnd": 11.9,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NN6",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -617,9 +727,14 @@
       "data": {
         "Name": "NN5",
         "Description": "NN5 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 14.91,
+        "AgeEnd": 13.53,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NN5",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -644,9 +759,14 @@
       "data": {
         "Name": "NN4",
         "Description": "NN4 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 17.95,
+        "AgeEnd": 14.91,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NN4",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -671,9 +791,14 @@
       "data": {
         "Name": "NN3",
         "Description": "NN3 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 18.28,
+        "AgeEnd": 17.95,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NN3",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -698,9 +823,14 @@
       "data": {
         "Name": "NN2",
         "Description": "NN2 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 22.82,
+        "AgeEnd": 18.28,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NN2",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -725,9 +855,14 @@
       "data": {
         "Name": "NN1",
         "Description": "NN1 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 23.13,
+        "AgeEnd": 22.82,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NN1",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -752,9 +887,14 @@
       "data": {
         "Name": "NP25",
         "Description": "NP25 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 26.84,
+        "AgeEnd": 23.13,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP25",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -779,9 +919,14 @@
       "data": {
         "Name": "NP24",
         "Description": "NP24 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 29.62,
+        "AgeEnd": 26.84,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP24",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -806,9 +951,14 @@
       "data": {
         "Name": "NP23",
         "Description": "NP23 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 32.02,
+        "AgeEnd": 29.62,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP23",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -833,9 +983,14 @@
       "data": {
         "Name": "NP22",
         "Description": "NP22 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 32.92,
+        "AgeEnd": 32.02,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP22",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -860,9 +1015,14 @@
       "data": {
         "Name": "NP21",
         "Description": "NP21 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 34.44,
+        "AgeEnd": 32.92,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP21",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -887,9 +1047,14 @@
       "data": {
         "Name": "NP20",
         "Description": "NP20 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 35.7,
+        "AgeEnd": 34.44,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP20",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -914,9 +1079,14 @@
       "data": {
         "Name": "NP19",
         "Description": "NP19 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 36.97,
+        "AgeEnd": 35.7,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP19",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -941,9 +1111,14 @@
       "data": {
         "Name": "NP18",
         "Description": "NP18 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 37.32,
+        "AgeEnd": 36.97,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP18",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -968,9 +1143,14 @@
       "data": {
         "Name": "NP17",
         "Description": "NP17 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 40.4,
+        "AgeEnd": 37.32,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP17",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -995,9 +1175,14 @@
       "data": {
         "Name": "NP16",
         "Description": "NP16 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 42.87,
+        "AgeEnd": 40.4,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP16",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1022,9 +1207,14 @@
       "data": {
         "Name": "NP15",
         "Description": "NP15 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 46.29,
+        "AgeEnd": 42.87,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP15",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1049,9 +1239,14 @@
       "data": {
         "Name": "NP15C",
         "Description": "NP15c subzone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 44.12,
+        "AgeEnd": 42.87,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:",
         "Code": "NP15C",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1076,9 +1271,14 @@
       "data": {
         "Name": "NP15B",
         "Description": "NP15b subzone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 45.49,
+        "AgeEnd": 44.12,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:",
         "Code": "NP15B",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1103,9 +1303,14 @@
       "data": {
         "Name": "NP15A",
         "Description": "NP15a subzone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 46.29,
+        "AgeEnd": 45.49,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:",
         "Code": "NP15A",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1130,9 +1335,14 @@
       "data": {
         "Name": "NP14",
         "Description": "NP14 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 49.11,
+        "AgeEnd": 46.29,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP14",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1157,9 +1367,14 @@
       "data": {
         "Name": "NP14B",
         "Description": "NP14b subzone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 47.84,
+        "AgeEnd": 46.29,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:",
         "Code": "NP14B",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1184,9 +1399,14 @@
       "data": {
         "Name": "NP14A",
         "Description": "NP14a subzone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 49.11,
+        "AgeEnd": 47.84,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:",
         "Code": "NP14A",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1211,9 +1431,14 @@
       "data": {
         "Name": "NP13",
         "Description": "NP13 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 50.5,
+        "AgeEnd": 49.11,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP13",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1238,9 +1463,14 @@
       "data": {
         "Name": "NP13B",
         "Description": "NP13b sunzone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 49.8,
+        "AgeEnd": 49.11,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:",
         "Code": "NP13B",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1265,9 +1495,14 @@
       "data": {
         "Name": "NP13A",
         "Description": "NP13a subzone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 50.5,
+        "AgeEnd": 49.8,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:",
         "Code": "NP13A",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1292,9 +1527,14 @@
       "data": {
         "Name": "NP12",
         "Description": "NP12 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 53.7,
+        "AgeEnd": 50.5,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP12",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1319,9 +1559,14 @@
       "data": {
         "Name": "NP11",
         "Description": "NP11 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 54.17,
+        "AgeEnd": 53.7,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP11",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1346,9 +1591,14 @@
       "data": {
         "Name": "NP10",
         "Description": "NP10 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 55.86,
+        "AgeEnd": 54.17,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP10",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1373,9 +1623,14 @@
       "data": {
         "Name": "NP9",
         "Description": "NP9 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 57.21,
+        "AgeEnd": 55.86,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP9",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1400,9 +1655,14 @@
       "data": {
         "Name": "NP9B",
         "Description": "NP9b subzone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 56.66,
+        "AgeEnd": 55.86,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:",
         "Code": "NP9B",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1427,9 +1687,14 @@
       "data": {
         "Name": "NP9A",
         "Description": "NP9a subzone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 57.21,
+        "AgeEnd": 56.66,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:",
         "Code": "NP9A",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1454,9 +1719,14 @@
       "data": {
         "Name": "NP8",
         "Description": "NP8 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 58.7,
+        "AgeEnd": 57.21,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP8",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1481,9 +1751,14 @@
       "data": {
         "Name": "NP7",
         "Description": "NP7 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 58.97,
+        "AgeEnd": 58.7,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP7",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1508,9 +1783,14 @@
       "data": {
         "Name": "NP6",
         "Description": "NP6 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 59.54,
+        "AgeEnd": 58.97,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP6",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1535,9 +1815,14 @@
       "data": {
         "Name": "NP5",
         "Description": "NP5 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 61.51,
+        "AgeEnd": 59.54,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP5",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1562,9 +1847,14 @@
       "data": {
         "Name": "NP4",
         "Description": "NP4 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 63.25,
+        "AgeEnd": 61.51,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP4",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1589,9 +1879,14 @@
       "data": {
         "Name": "NP3",
         "Description": "NP3 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 64.81,
+        "AgeEnd": 63.25,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP3",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1616,9 +1911,14 @@
       "data": {
         "Name": "NP2",
         "Description": "NP2 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 65.47,
+        "AgeEnd": 64.87,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP2",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     },
     {
@@ -1643,9 +1943,14 @@
       "data": {
         "Name": "NP1",
         "Description": "NP1 zone",
-        "Source": "Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.",
+        "AttributionRevision": "2012",
+        "Source": "Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.",
+        "BiostratigraphicDisciplineID": "{{NAMESPACE}}:reference-data--BiostratigraphicDiscipline:Nannopalaeontology:",
+        "AgeBegin": 66.04,
+        "AgeEnd": 65.47,
+        "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:",
         "Code": "NP1",
-        "CommitDate": "2023-08-17T15:12:10+00:00"
+        "CommitDate": "2023-08-17T17:04:06+00:00"
       }
     }
   ]

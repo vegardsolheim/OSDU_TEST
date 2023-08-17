@@ -105,25 +105,43 @@
     "kind": "reference-data--BiostratigraphicCountMethods:1.0.0",
     "Key": "BiostratigraphicCountMethods.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BiostratigraphicCountMethods.1.0.0.json",
-    "LastCommitDate": "2023-08-17T14:45:12+00:00"
+    "LastCommitDate": "2023-08-17T16:32:20+00:00"
   },
   {
     "kind": "reference-data--BiostratigraphicDiscipline:1.0.0",
     "Key": "BiostratigraphicDiscipline.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BiostratigraphicDiscipline.1.0.0.json",
-    "LastCommitDate": "2023-08-17T15:33:36+00:00"
+    "LastCommitDate": "2023-08-17T16:32:20+00:00"
   },
   {
     "kind": "reference-data--BiostratigraphicEventType:1.0.0",
     "Key": "BiostratigraphicEventType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BiostratigraphicEventType.1.0.0.json",
-    "LastCommitDate": "2023-08-17T14:49:08+00:00"
+    "LastCommitDate": "2023-08-17T16:32:20+00:00"
+  },
+  {
+    "kind": "reference-data--ChronoStratigraphicScheme:1.0.0",
+    "Key": "ChronoStratigraphicScheme.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ChronoStratigraphicScheme.1.0.0.json",
+    "LastCommitDate": "2023-07-28T15:16:38+00:00"
+  },
+  {
+    "kind": "reference-data--StratigraphicRoleType:1.0.0",
+    "Key": "StratigraphicRoleType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/StratigraphicRoleType.1.0.0.json",
+    "LastCommitDate": "2022-12-16T09:16:43+01:00"
+  },
+  {
+    "kind": "reference-data--StratigraphicColumnRankUnitType:1.1.0",
+    "Key": "StratigraphicColumnRankUnitType.1.1.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StratigraphicColumnRankUnitType.1.1.0.json",
+    "LastCommitDate": "2023-07-31T09:39:58+00:00"
   },
   {
     "kind": "reference-data--Biozone:1.0.0",
     "Key": "Biozone.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/Biozone.1.0.0.json",
-    "LastCommitDate": "2023-08-17T15:12:10+00:00"
+    "LastCommitDate": "2023-08-17T17:04:06+00:00"
   },
   {
     "kind": "reference-data--BitDullCode:1.0.0",
@@ -334,24 +352,6 @@
     "Key": "CementToolType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CementToolType.1.0.0.json",
     "LastCommitDate": "2023-08-15T05:28:53+00:00"
-  },
-  {
-    "kind": "reference-data--ChronoStratigraphicScheme:1.0.0",
-    "Key": "ChronoStratigraphicScheme.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ChronoStratigraphicScheme.1.0.0.json",
-    "LastCommitDate": "2023-07-28T15:16:38+00:00"
-  },
-  {
-    "kind": "reference-data--StratigraphicRoleType:1.0.0",
-    "Key": "StratigraphicRoleType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/StratigraphicRoleType.1.0.0.json",
-    "LastCommitDate": "2022-12-16T09:16:43+01:00"
-  },
-  {
-    "kind": "reference-data--StratigraphicColumnRankUnitType:1.1.0",
-    "Key": "StratigraphicColumnRankUnitType.1.1.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StratigraphicColumnRankUnitType.1.1.0.json",
-    "LastCommitDate": "2023-07-31T09:39:58+00:00"
   },
   {
     "kind": "reference-data--ChronoStratigraphy:1.1.0",
@@ -735,13 +735,13 @@
     "kind": "reference-data--FossilPreservation:1.0.0",
     "Key": "FossilPreservation.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FossilPreservation.1.0.0.json",
-    "LastCommitDate": "2023-08-17T14:57:08+00:00"
+    "LastCommitDate": "2023-08-17T16:32:20+00:00"
   },
   {
     "kind": "reference-data--FossilRecovery:1.0.0",
     "Key": "FossilRecovery.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FossilRecovery.1.0.0.json",
-    "LastCommitDate": "2023-08-17T14:58:26+00:00"
+    "LastCommitDate": "2023-08-17T16:32:20+00:00"
   },
   {
     "kind": "reference-data--GasReadingType:1.0.0",
@@ -1017,7 +1017,7 @@
     "kind": "reference-data--OsduDomain:1.0.0",
     "Key": "OsduDomain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/OsduDomain.1.0.0.json",
-    "LastCommitDate": "2023-04-17T15:19:48+00:00"
+    "LastCommitDate": "2023-08-17T16:32:20+00:00"
   },
   {
     "kind": "reference-data--PPFGContextType:1.0.0",
