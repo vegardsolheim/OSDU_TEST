@@ -32,8 +32,12 @@ abstract "NameAlias[]" <<nested array>>
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
+"data.BiostratigraphicDisciplineID" → BiostratigraphicDiscipline
+==
 "data.NameAlias[].AliasNameTypeID" → AliasNameType
 "data.NameAlias[].DefinitionOrganisationID" → StandardsOrganisation
+==
+"data.StratigraphicColumnRankUnitTypeID" → StratigraphicColumnRankUnitType
 }
 "Biozone" .up.> "Reference Data Relationships"
 abstract "AbstractReferenceType" <<Abstraction>>

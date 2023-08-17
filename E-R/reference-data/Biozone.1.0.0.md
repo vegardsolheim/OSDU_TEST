@@ -10,7 +10,7 @@ Biostratigraphically defined type of WellboreIntervalSet defined by marker bio-e
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [Biozone.1.0.0.xlsx](../../ReferenceValues/Authoring/Biozone.1.0.0.xlsx)
+* Reference value workbook [Biozone.1.0.0.xlsx](../../ReferenceValues/Published/Biozone.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-Biozone.1.0.0.xlsx](../../Proposals/reference-data/schema-Biozone.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Biozone.1.0.0.json](../../Authoring/reference-data/Biozone.1.0.0.json)
 * Link to &rarr; [Generated Schema Biozone.1.0.0.json](../../Generated/reference-data/Biozone.1.0.0.json)
@@ -114,6 +114,11 @@ Biostratigraphically defined type of WellboreIntervalSet defined by marker bio-e
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.BiostratigraphicDisciplineID &rarr; [BiostratigraphicDiscipline](BiostratigraphicDiscipline.1.0.0.md)| |string|optional|Biostratigraphic Discipline ID|Reference to the biostratigraphic discipline of this biozone|<code>^[\w\-\.]+:reference-data\-\-BiostratigraphicDiscipline:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [BiostratigraphicDiscipline](BiostratigraphicDiscipline.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.RevisionDate| |string|optional|Revision Date|Date of the biozone revision|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.AgeBegin| |number|optional|Age Begin|the top age of the biozone|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.AgeEnd| |number|optional|Age End|the base age of the biozone|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.StratigraphicColumnRankUnitTypeID &rarr; [StratigraphicColumnRankUnitType](StratigraphicColumnRankUnitType.1.1.0.md)| |string|optional|Stratigraphic Column Rank Unit Type ID|Reference to the stratigraphic column rank uni interpretation of this biozone|<code>^[\w\-\.]+:reference-data\-\-StratigraphicColumnRankUnitType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [StratigraphicColumnRankUnitType](StratigraphicColumnRankUnitType.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -129,75 +134,75 @@ Biostratigraphically defined type of WellboreIntervalSet defined by marker bio-e
 
 # Reference Values for Biozone.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 61 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [Biozone](../../ReferenceValues/Manifests/reference-data/OPEN/Biozone.1.0.0.json).
-* Link to the reference value workbook for &rarr; [Biozone.1.0.0.xlsx](../../ReferenceValues/Authoring/Biozone.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [Biozone.1.0.0.xlsx](../../ReferenceValues/Published/Biozone.1.0.0.xlsx).
 
-|`id` with prefix `namespace:reference-data--Biozone:`|Code|Name|Alias|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|NN10A|NN10A|NN10A|-|NN10A subzone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN10B|NN10B|NN10B|-|NN10B subzone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN10|NN10|NN10|-|NN10 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN11A|NN11A|NN11A|-|NN11a subzone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN11B|NN11B|NN11B|-|NN11b subzone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN11D|NN11D|NN11D|-|NN11c subzone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN11D|NN11D|NN11D|-|NN11d subzone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN11|NN11|NN11|-|NN11 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN12|NN12|NN12|-|NN12 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN13|NN13|NN13|-|NN13 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN14|NN14|NN14|-|NN14 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN15|NN15|NN15|-|NN15 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN16|NN16|NN16|-|NN16 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN17|NN17|NN17|-|NN17 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN18|NN18|NN18|-|NN18 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN19|NN19|NN19|-|NN19 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN1|NN1|NN1|-|NN1 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN20|NN20|NN20|-|NN20 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN21|NN21|NN21|-|NN21 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN2|NN2|NN2|-|NN2 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN3|NN3|NN3|-|NN3 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN4|NN4|NN4|-|NN4 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN5|NN5|NN5|-|NN5 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN6|NN6|NN6|-|NN6 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN7|NN7|NN7|-|NN7 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN8|NN8|NN8|-|NN8 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NN9|NN9|NN9|-|NN9 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP10|NP10|NP10|-|NP10 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP11|NP11|NP11|-|NP11 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP12|NP12|NP12|-|NP12 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP13A|NP13A|NP13A|-|NP13a subzone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP13B|NP13B|NP13B|-|NP13b sunzone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP13|NP13|NP13|-|NP13 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP14A|NP14A|NP14A|-|NP14a subzone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP14B|NP14B|NP14B|-|NP14b subzone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP14|NP14|NP14|-|NP14 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP15A|NP15A|NP15A|-|NP15a subzone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP15B|NP15B|NP15B|-|NP15b subzone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP15C|NP15C|NP15C|-|NP15c subzone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP15|NP15|NP15|-|NP15 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP16|NP16|NP16|-|NP16 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP17|NP17|NP17|-|NP17 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP18|NP18|NP18|-|NP18 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP19|NP19|NP19|-|NP19 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP1|NP1|NP1|-|NP1 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP20|NP20|NP20|-|NP20 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP21|NP21|NP21|-|NP21 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP22|NP22|NP22|-|NP22 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP23|NP23|NP23|-|NP23 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP24|NP24|NP24|-|NP24 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP25|NP25|NP25|-|NP25 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP2|NP2|NP2|-|NP2 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP3|NP3|NP3|-|NP3 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP4|NP4|NP4|-|NP4 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP5|NP5|NP5|-|NP5 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP6|NP6|NP6|-|NP6 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP7|NP7|NP7|-|NP7 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP8|NP8|NP8|-|NP8 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP9A|NP9A|NP9A|-|NP9a subzone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP9B|NP9B|NP9B|-|NP9b subzone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
-|NP9|NP9|NP9|-|NP9 zone|Workbook ReferenceValues/Authoring/Biozone.1.0.0.xlsx; commit SHA c58212eb.|2023-08-17T15:12:10+00:00|
+|`id` with prefix `namespace:reference-data--Biozone:`|Code|Name|Alias|Description|AttributionRevision|Source|BiostratigraphicDisciplineID|AgeBegin|AgeEnd|StratigraphicColumnRankUnitTypeID|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|NN10A|NN10A|NN10A|-|NN10A subzone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|0.0|0.0|StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:|2023-08-17T17:04:06+00:00|
+|NN10B|NN10B|NN10B|-|NN10B subzone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|0.0|0.0|StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:|2023-08-17T17:04:06+00:00|
+|NN10|NN10|NN10|-|NN10 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|9.53|8.29|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NN11A|NN11A|NN11A|-|NN11a subzone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|8.29|7.42|StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:|2023-08-17T17:04:06+00:00|
+|NN11B|NN11B|NN11B|-|NN11b subzone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|7.42|6.91|StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:|2023-08-17T17:04:06+00:00|
+|NN11C|NN11C|NN11C|-|NN11c subzone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|6.91|5.94|StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:|2023-08-17T17:04:06+00:00|
+|NN11D|NN11D|NN11D|-|NN11d subzone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|5.94|5.59|StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:|2023-08-17T17:04:06+00:00|
+|NN11|NN11|NN11|-|NN11 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|8.29|5.59|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NN12|NN12|NN12|-|NN12 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|5.59|5.12|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NN13|NN13|NN13|-|NN13 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|5.12|4.13|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NN14|NN14|NN14|-|NN14 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|4.13|3.92|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NN15|NN15|NN15|-|NN15 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|3.92|3.7|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NN16|NN16|NN16|-|NN16 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|3.7|2.49|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NN17|NN17|NN17|-|NN17 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|2.49|2.39|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NN18|NN18|NN18|-|NN18 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|2.39|1.93|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NN19|NN19|NN19|-|NN19 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|1.93|0.44|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NN1|NN1|NN1|-|NN1 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|23.13|22.82|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NN20|NN20|NN20|-|NN20 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|0.44|0.29|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NN21|NN21|NN21|-|NN21 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|0.29|0.0|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NN2|NN2|NN2|-|NN2 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|22.82|18.28|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NN3|NN3|NN3|-|NN3 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|18.28|17.95|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NN4|NN4|NN4|-|NN4 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|17.95|14.91|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NN5|NN5|NN5|-|NN5 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|14.91|13.53|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NN6|NN6|NN6|-|NN6 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|13.53|11.9|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NN7|NN7|NN7|-|NN7 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|11.9|10.89|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NN8|NN8|NN8|-|NN8 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|10.89|10.55|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NN9|NN9|NN9|-|NN9 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|10.55|9.53|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP10|NP10|NP10|-|NP10 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|55.86|54.17|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP11|NP11|NP11|-|NP11 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|54.17|53.7|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP12|NP12|NP12|-|NP12 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|53.7|50.5|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP13A|NP13A|NP13A|-|NP13a subzone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|50.5|49.8|StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:|2023-08-17T17:04:06+00:00|
+|NP13B|NP13B|NP13B|-|NP13b sunzone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|49.8|49.11|StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:|2023-08-17T17:04:06+00:00|
+|NP13|NP13|NP13|-|NP13 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|50.5|49.11|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP14A|NP14A|NP14A|-|NP14a subzone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|49.11|47.84|StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:|2023-08-17T17:04:06+00:00|
+|NP14B|NP14B|NP14B|-|NP14b subzone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|47.84|46.29|StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:|2023-08-17T17:04:06+00:00|
+|NP14|NP14|NP14|-|NP14 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|49.11|46.29|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP15A|NP15A|NP15A|-|NP15a subzone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|46.29|45.49|StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:|2023-08-17T17:04:06+00:00|
+|NP15B|NP15B|NP15B|-|NP15b subzone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|45.49|44.12|StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:|2023-08-17T17:04:06+00:00|
+|NP15C|NP15C|NP15C|-|NP15c subzone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|44.12|42.87|StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:|2023-08-17T17:04:06+00:00|
+|NP15|NP15|NP15|-|NP15 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|46.29|42.87|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP16|NP16|NP16|-|NP16 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|42.87|40.4|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP17|NP17|NP17|-|NP17 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|40.4|37.32|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP18|NP18|NP18|-|NP18 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|37.32|36.97|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP19|NP19|NP19|-|NP19 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|36.97|35.7|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP1|NP1|NP1|-|NP1 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|66.04|65.47|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP20|NP20|NP20|-|NP20 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|35.7|34.44|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP21|NP21|NP21|-|NP21 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|34.44|32.92|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP22|NP22|NP22|-|NP22 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|32.92|32.02|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP23|NP23|NP23|-|NP23 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|32.02|29.62|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP24|NP24|NP24|-|NP24 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|29.62|26.84|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP25|NP25|NP25|-|NP25 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|26.84|23.13|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP2|NP2|NP2|-|NP2 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|65.47|64.87|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP3|NP3|NP3|-|NP3 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|64.81|63.25|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP4|NP4|NP4|-|NP4 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|63.25|61.51|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP5|NP5|NP5|-|NP5 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|61.51|59.54|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP6|NP6|NP6|-|NP6 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|59.54|58.97|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP7|NP7|NP7|-|NP7 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|58.97|58.7|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP8|NP8|NP8|-|NP8 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|58.7|57.21|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
+|NP9A|NP9A|NP9A|-|NP9a subzone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|57.21|56.66|StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:|2023-08-17T17:04:06+00:00|
+|NP9B|NP9B|NP9B|-|NP9b subzone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|56.66|55.86|StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:|2023-08-17T17:04:06+00:00|
+|NP9|NP9|NP9|-|NP9 zone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|57.21|55.86|StratigraphicColumnRankUnitType:Biostratigraphic.Biozone:|2023-08-17T17:04:06+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

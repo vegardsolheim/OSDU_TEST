@@ -25,7 +25,36 @@
     },
     {
       "type": "object",
-      "properties": {}
+      "properties": {
+        "BiostratigraphicDisciplineID": {
+          "type": "string",
+          "title": "Biostratigraphic Discipline ID",
+          "description": "Reference to the biostratigraphic discipline of this biozone",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BiostratigraphicDiscipline:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "RevisionDate": {
+          "type": "string",
+          "title": "Revision Date",
+          "description": "Date of the biozone revision",
+          "format": "date-time"
+        },
+        "AgeBegin": {
+          "type": "number",
+          "title": "Age Begin",
+          "description": "the top age of the biozone"
+        },
+        "AgeEnd": {
+          "type": "number",
+          "title": "Age End",
+          "description": "the base age of the biozone"
+        },
+        "StratigraphicColumnRankUnitTypeID": {
+          "type": "string",
+          "title": "Stratigraphic Column Rank Unit Type ID",
+          "description": "Reference to the stratigraphic column rank uni interpretation of this biozone",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-StratigraphicColumnRankUnitType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
+      }
     }
   ]
 }

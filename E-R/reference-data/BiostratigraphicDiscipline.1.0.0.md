@@ -10,7 +10,7 @@ List of biostratigraphic disciplines which are defined by the fossil group analy
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [BiostratigraphicDiscipline.1.0.0.xlsx](../../ReferenceValues/Authoring/BiostratigraphicDiscipline.1.0.0.xlsx)
+* Reference value workbook [BiostratigraphicDiscipline.1.0.0.xlsx](../../ReferenceValues/Published/BiostratigraphicDiscipline.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-BiostratigraphicDiscipline.1.0.0.xlsx](../../Proposals/reference-data/schema-BiostratigraphicDiscipline.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BiostratigraphicDiscipline.1.0.0.json](../../Authoring/reference-data/BiostratigraphicDiscipline.1.0.0.json)
 * Link to &rarr; [Generated Schema BiostratigraphicDiscipline.1.0.0.json](../../Generated/reference-data/BiostratigraphicDiscipline.1.0.0.json)
@@ -129,18 +129,18 @@ List of biostratigraphic disciplines which are defined by the fossil group analy
 
 # Reference Values for BiostratigraphicDiscipline.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [BiostratigraphicDiscipline](../../ReferenceValues/Manifests/reference-data/OPEN/BiostratigraphicDiscipline.1.0.0.json).
-* Link to the reference value workbook for &rarr; [BiostratigraphicDiscipline.1.0.0.xlsx](../../ReferenceValues/Authoring/BiostratigraphicDiscipline.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [BiostratigraphicDiscipline.1.0.0.xlsx](../../ReferenceValues/Published/BiostratigraphicDiscipline.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--BiostratigraphicDiscipline:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Macropalaeontology|Macropalaeontology|Macropalaeontology|-|Macropalaeontology, also known as macrofossil paleontology, is the branch of paleontology that deals with the study of fossils that are visible to the naked eye or with minimal magnification, such as bones, shells, teeth, and wood. These fossils are typically larger than those studied in micropalaeontology and nannopalaeontology, and they are often preserved in sedimentary rocks or other types of geological formations.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Macro"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Authoring/BiostratigraphicDiscipline.1.0.0.xlsx; commit SHA b417f5a0.|2023-08-17T14:47:23+00:00|
-|Micropalaeontology|Micropalaeontology|Micropalaeontology|-|Micropalaeontology is a branch of paleontology that deals with the study of microscopic fossils of various organisms, including but not limited to, foraminifera, radiolarians, diatoms and ostracods.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Micro"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Authoring/BiostratigraphicDiscipline.1.0.0.xlsx; commit SHA b417f5a0.|2023-08-17T14:47:23+00:00|
-|Nannopalaeontology|Nannopalaeontology|Nannopalaeontology|-|Nannopalaeontology is a branch of paleontology that focuses on the study of microscopic fossils of marine organisms called nannoplankton. Specifically, it involves the identification, classification, and interpretation of the remains of these tiny planktonic organisms, including coccolithophores, foraminifera, and dinoflagellates, that are preserved in sedimentary rocks.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Nanno"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Authoring/BiostratigraphicDiscipline.1.0.0.xlsx; commit SHA 8e03cd7c.|2023-08-17T15:33:36+00:00|
-|Palynology|Palynology|Palynology|-|Palynology is the study of organic-walled microfossils called palynomorphs, which are produced by plants, protists, and fungi. These microfossils include pollen grains, spores, dinoflagellate cysts, and other organic particles that are found in sedimentary rocks, soils, and archaeological materials.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Paly"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Authoring/BiostratigraphicDiscipline.1.0.0.xlsx; commit SHA b417f5a0.|2023-08-17T14:47:23+00:00|
+|Macropalaeontology|Macropalaeontology|Macropalaeontology|-|Macropalaeontology, also known as macrofossil paleontology, is the branch of paleontology that deals with the study of fossils that are visible to the naked eye or with minimal magnification, such as bones, shells, teeth, and wood. These fossils are typically larger than those studied in micropalaeontology and nannopalaeontology, and they are often preserved in sedimentary rocks or other types of geological formations.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Macro"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Published/BiostratigraphicDiscipline.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
+|Micropalaeontology|Micropalaeontology|Micropalaeontology|-|Micropalaeontology is a branch of paleontology that deals with the study of microscopic fossils of various organisms, including but not limited to, foraminifera, radiolarians, diatoms and ostracods.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Micro"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Published/BiostratigraphicDiscipline.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
+|Nannopalaeontology|Nannopalaeontology|Nannopalaeontology|-|Nannopalaeontology is a branch of paleontology that focuses on the study of microscopic fossils of marine organisms called nannoplankton. Specifically, it involves the identification, classification, and interpretation of the remains of these tiny planktonic organisms, including coccolithophores, foraminifera, and dinoflagellates, that are preserved in sedimentary rocks.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Nanno"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Published/BiostratigraphicDiscipline.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
+|Palynology|Palynology|Palynology|-|Palynology is the study of organic-walled microfossils called palynomorphs, which are produced by plants, protists, and fungi. These microfossils include pollen grains, spores, dinoflagellate cysts, and other organic particles that are found in sedimentary rocks, soils, and archaeological materials.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Paly"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Published/BiostratigraphicDiscipline.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -151,6 +151,7 @@ List of biostratigraphic disciplines which are defined by the fossil group analy
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [Biozone.1.0.0](Biozone.1.0.0.md) | BiostratigraphicDisciplineID | one |  |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |

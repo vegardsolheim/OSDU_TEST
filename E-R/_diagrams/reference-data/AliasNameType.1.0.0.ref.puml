@@ -136,11 +136,7 @@ BoundaryRelationType  →  NameAlias[].AliasNameTypeID
 CalculationMethodType  →  NameAlias[].AliasNameTypeID
 CatalogMapStateType  →  NameAlias[].AliasNameTypeID
 CellShapeType  →  NameAlias[].AliasNameTypeID
-CementAdditiveConcUnitOfMeasure  →  NameAlias[].AliasNameTypeID
-CementAdditiveConcentrationType  →  NameAlias[].AliasNameTypeID
-CementAdditiveFormulationType  →  NameAlias[].AliasNameTypeID
 CementConstantGasMethod  →  NameAlias[].AliasNameTypeID
-CementDryBlendName  →  NameAlias[].AliasNameTypeID
 CementEvalLogType  →  NameAlias[].AliasNameTypeID
 CementExcessVolCalcMethod  →  NameAlias[].AliasNameTypeID
 CementFluidProductName  →  NameAlias[].AliasNameTypeID

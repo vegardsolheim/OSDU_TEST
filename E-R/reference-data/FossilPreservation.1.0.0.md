@@ -10,7 +10,7 @@ Descriptive terms for the quality and condition of fossils within a sample.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [FossilPreservation.1.0.0.xlsx](../../ReferenceValues/Authoring/FossilPreservation.1.0.0.xlsx)
+* Reference value workbook [FossilPreservation.1.0.0.xlsx](../../ReferenceValues/Published/FossilPreservation.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-FossilPreservation.1.0.0.xlsx](../../Proposals/reference-data/schema-FossilPreservation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FossilPreservation.1.0.0.json](../../Authoring/reference-data/FossilPreservation.1.0.0.json)
 * Link to &rarr; [Generated Schema FossilPreservation.1.0.0.json](../../Generated/reference-data/FossilPreservation.1.0.0.json)
@@ -129,19 +129,19 @@ Descriptive terms for the quality and condition of fossils within a sample.
 
 # Reference Values for FossilPreservation.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FossilPreservation](../../ReferenceValues/Manifests/reference-data/OPEN/FossilPreservation.1.0.0.json).
-* Link to the reference value workbook for &rarr; [FossilPreservation.1.0.0.xlsx](../../ReferenceValues/Authoring/FossilPreservation.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [FossilPreservation.1.0.0.xlsx](../../ReferenceValues/Published/FossilPreservation.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--FossilPreservation:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Good|Good|Good|-|-|Workbook ReferenceValues/Authoring/FossilPreservation.1.0.0.xlsx; commit SHA e4cb811c.|2023-08-17T14:57:08+00:00|
-|Medium|Medium|Medium|-|-|Workbook ReferenceValues/Authoring/FossilPreservation.1.0.0.xlsx; commit SHA e4cb811c.|2023-08-17T14:57:08+00:00|
-|Poor|Poor|Poor|-|-|Workbook ReferenceValues/Authoring/FossilPreservation.1.0.0.xlsx; commit SHA e4cb811c.|2023-08-17T14:57:08+00:00|
-|Very%20Good|Very Good|Very Good|-|-|Workbook ReferenceValues/Authoring/FossilPreservation.1.0.0.xlsx; commit SHA e4cb811c.|2023-08-17T14:57:08+00:00|
-|Very%20poor|Very poor|Very poor|-|-|Workbook ReferenceValues/Authoring/FossilPreservation.1.0.0.xlsx; commit SHA e4cb811c.|2023-08-17T14:57:08+00:00|
+|Good|Good|Good|-|-|Workbook ReferenceValues/Published/FossilPreservation.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
+|Medium|Medium|Medium|-|-|Workbook ReferenceValues/Published/FossilPreservation.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
+|Poor|Poor|Poor|-|-|Workbook ReferenceValues/Published/FossilPreservation.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
+|Very%20Good|Very Good|Very Good|-|-|Workbook ReferenceValues/Published/FossilPreservation.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
+|Very%20poor|Very poor|Very poor|-|-|Workbook ReferenceValues/Published/FossilPreservation.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -241,11 +241,7 @@ BoundaryRelationType  →  NameAlias[].DefinitionOrganisationID
 CalculationMethodType  →  NameAlias[].DefinitionOrganisationID
 CatalogMapStateType  →  NameAlias[].DefinitionOrganisationID
 CellShapeType  →  NameAlias[].DefinitionOrganisationID
-CementAdditiveConcUnitOfMeasure  →  NameAlias[].DefinitionOrganisationID
-CementAdditiveConcentrationType  →  NameAlias[].DefinitionOrganisationID
-CementAdditiveFormulationType  →  NameAlias[].DefinitionOrganisationID
 CementConstantGasMethod  →  NameAlias[].DefinitionOrganisationID
-CementDryBlendName  →  NameAlias[].DefinitionOrganisationID
 CementEvalLogType  →  NameAlias[].DefinitionOrganisationID
 CementExcessVolCalcMethod  →  NameAlias[].DefinitionOrganisationID
 CementFluidProductName  →  NameAlias[].DefinitionOrganisationID
