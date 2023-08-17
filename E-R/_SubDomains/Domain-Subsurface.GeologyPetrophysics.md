@@ -8,6 +8,7 @@
 
 * This subdomain belongs to the parent [Subsurface](Domain-Subsurface.md).
 * Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 
 ## Types Governed by the "Geology / Petrophysics" Data Domain
 
@@ -30,7 +31,7 @@
 ## Types Consumed by the "Geology / Petrophysics" Data Domain
 
 * **master-data--Agreement** &mdash; [osdu:wks:master-data--Agreement:1.1.0](../master-data/Agreement.1.1.0.md)<br>_A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data._
-* **master-data--Basin** &mdash; [osdu:wks:master-data--Basin:1.1.0](../master-data/Basin.1.1.0.md)<br>_A natural geographic area covering a single depositional system._
+* **master-data--Basin** &mdash; [osdu:wks:master-data--Basin:1.2.0](../master-data/Basin.1.2.0.md)<br>_A natural geographic area covering a single depositional system._
 * **master-data--Coring** &mdash; [osdu:wks:master-data--Coring:1.1.0](../master-data/Coring.1.1.0.md)<br>_The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling._
 * **master-data--EvaluationPlan** &mdash; [osdu:wks:master-data--EvaluationPlan:1.1.0](../master-data/EvaluationPlan.1.1.0.md)<br>_A planned evaluation on a drilling operation_
 * **master-data--Field** &mdash; [osdu:wks:master-data--Field:1.1.0](../master-data/Field.1.1.0.md)<br>_A mineral deposit that has been exploited for commercial purposes._

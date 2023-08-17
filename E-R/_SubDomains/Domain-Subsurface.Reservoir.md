@@ -8,6 +8,7 @@
 
 * This subdomain belongs to the parent [Subsurface](Domain-Subsurface.md).
 * Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 
 ## Types Governed by the "Reservoir" Data Domain
 
@@ -61,7 +62,7 @@
 ## Types Consumed by the "Reservoir" Data Domain
 
 * **master-data--Agreement** &mdash; [osdu:wks:master-data--Agreement:1.1.0](../master-data/Agreement.1.1.0.md)<br>_A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data._
-* **master-data--Basin** &mdash; [osdu:wks:master-data--Basin:1.1.0](../master-data/Basin.1.1.0.md)<br>_A natural geographic area covering a single depositional system._
+* **master-data--Basin** &mdash; [osdu:wks:master-data--Basin:1.2.0](../master-data/Basin.1.2.0.md)<br>_A natural geographic area covering a single depositional system._
 * **master-data--Field** &mdash; [osdu:wks:master-data--Field:1.1.0](../master-data/Field.1.1.0.md)<br>_A mineral deposit that has been exploited for commercial purposes._
 * **master-data--GeometricTargetSet** &mdash; [osdu:wks:master-data--GeometricTargetSet:1.1.0](../master-data/GeometricTargetSet.1.1.0.md)<br>_Targets (in the geometrical point of view) for a drilling plan_
 * **master-data--HoleSection** &mdash; [osdu:wks:master-data--HoleSection:1.3.0](../master-data/HoleSection.1.3.0.md)<br>_A section of a wellbore drilled with a constant bit and/or under-reamer diameter_

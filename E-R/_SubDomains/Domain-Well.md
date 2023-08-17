@@ -11,3 +11,4 @@
 | [Well Equipment](Domain-Well.WellEquipment.md) | Manufactured, non consumable and uniquely identifiable objects permanently installed in a well. |
 
 * Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).

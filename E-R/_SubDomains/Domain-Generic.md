@@ -13,3 +13,4 @@
 | [Catalogs](Domain-Generic.Catalogs.md) | Universal reference data that is not specific to a particular domain. |
 
 * Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).

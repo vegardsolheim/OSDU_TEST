@@ -8,10 +8,11 @@
 
 * This subdomain belongs to the parent [Generic](Domain-Generic.md).
 * Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 
 ## Types Governed by the "Location" Data Domain
 
-* **master-data--Basin** &mdash; [osdu:wks:master-data--Basin:1.1.0](../master-data/Basin.1.1.0.md)<br>_A natural geographic area covering a single depositional system._
+* **master-data--Basin** &mdash; [osdu:wks:master-data--Basin:1.2.0](../master-data/Basin.1.2.0.md)<br>_A natural geographic area covering a single depositional system._
 * **master-data--BoundaryFeature** &mdash; [osdu:wks:master-data--BoundaryFeature:1.1.0](../master-data/BoundaryFeature.1.1.0.md)<br>_An interface between two geological objects, such as horizons and faults. It is a surface object._
 * **master-data--Field** &mdash; [osdu:wks:master-data--Field:1.1.0](../master-data/Field.1.1.0.md)<br>_A mineral deposit that has been exploited for commercial purposes._
 * **master-data--GeoPoliticalEntity** &mdash; [osdu:wks:master-data--GeoPoliticalEntity:1.1.0](../master-data/GeoPoliticalEntity.1.1.0.md)<br>_A named geographical area which is defined and administered by an official entity._

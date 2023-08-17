@@ -7,3 +7,4 @@
 | [Facility & Equipment Operations & Maintenance](Domain-SurfaceFacilities.FacilityEquipmentOperationsMaintenance.md) | Covers the equipment maintenance and inspection strategies based on risk, availability requirements, reliability information, degradation mechanisms and failure modes, resulting in planned/preventive maintenance and inspection details, programs and schedules. |
 
 * Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).

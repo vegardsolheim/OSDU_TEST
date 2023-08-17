@@ -322,6 +322,9 @@ class DomainDescriptions(object):
                    '|-------------|-------------|------------|']
     NO_SUB_DOMAINS = 'No subdomains.'
     TOC_PRELUDE = ['<a name="TOC"></a>**Table of Contents**', '', '[[_TOC_]]', '']
+    BACK_TO_DOMAIN_OVERVIEW = '* Back to [Domain overview](../Domains.md).'
+    BACK_TO_GETTING_STARTED = ('* Back to [OSDU Forum Getting Started]'
+                               '(https://osduforum.org/getting-started/osdu-data-definition-documentation).')
 
     def __init__(self):
         path = os.path.join(Constants.REFERENCE_VALUES_REPO, *Constants.MANIFESTS_FOLDER,
@@ -354,6 +357,7 @@ class DomainDescriptions(object):
         lines = []
         lines.extend(self.__TABLE_HDR)
         self.__loop_over_subdomains(self.root_domains, os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER), lines)
+        lines.extend(['', '---', '', DomainDescriptions.BACK_TO_GETTING_STARTED])
         path = os.path.join(self.ROOT_PATH)
         Utility.save_md(lines, path)
 
@@ -395,7 +399,8 @@ class DomainDescriptions(object):
                      f'# Subdomain "{domain.name}"', '', f'**Description:** {domain.description}']
         if parent_domain := domain.parent_domain:
             lines.extend(['', f'* This subdomain belongs to the parent [{parent_domain}](Domain-{parent_domain}.md).'])
-        lines.append('* Back to [Domain overview](../Domains.md).')
+        lines.append(DomainDescriptions.BACK_TO_DOMAIN_OVERVIEW)
+        lines.append(DomainDescriptions.BACK_TO_GETTING_STARTED)
         path = DomainDescriptions.__sub_domain_path(domain.code)
         if details:
             if er_lines := DomainDescriptions.__E_D_ASSIGNMENTS.report_entity(domain, path):
@@ -425,4 +430,5 @@ class DomainDescriptions(object):
 
 if __name__ == '__main__':
     eda = EntityDomainAssignments()
+    eda.augment_domain_assignment()
     DomainDescriptions().report()

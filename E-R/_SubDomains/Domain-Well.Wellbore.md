@@ -8,6 +8,7 @@
 
 * This subdomain belongs to the parent [Well](Domain-Well.md).
 * Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 
 ## Types Governed by the "Wellbore" Data Domain
 
