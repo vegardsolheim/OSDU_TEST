@@ -134,113 +134,113 @@ Any additive added to any fluid defined as part of the cement job.
 
 * Status: Published
 * Governance: LOCAL
-* The table below **is truncated** and shows only 100 of total 591 values in the reference-values repository's manifest.
+* The table below **is truncated** and shows only 100 of total 589 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FluidAdditiveName](../../ReferenceValues/Manifests/reference-data/LOCAL/FluidAdditiveName.1.0.0.json).
 * Link to the reference value workbook for &rarr; [FluidAdditiveName.1.0.0.xlsx](../../ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--FluidAdditiveName:`|Code|Name|Alias|Description|AdditiveRoleID|AdditiveTypeID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|A-3L|A-3L|A-3L|-|A-3L|AdditiveRole:Energizer:|AdditiveType:Alcohol:|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 5c223cf3.|2023-08-15T08:14:39+00:00|
-|A-5|A-5|A-5|-|A-5|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|A-7F|A-7F|A-7F|-|A-7F|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|A-7L|A-7L|A-7L|-|A-7L|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|A-7P|A-7P|A-7P|-|A-7P|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|A-7|A-7|A-7|-|A-7|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|A-9|A-9|A-9|-|A-9|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|AEF-100|AEF-100|AEF-100|-|AEF-100|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|AFA-2|AFA-2|AFA-2|-|AFA-2|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|AFA-4s|AFA-4s|AFA-4s|-|AFA-4s|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|AFA-6|AFA-6|AFA-6|-|AFA-6|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|Air-out|Air-out|Air-out|-|Air-out|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|Anhib%20II|Anhib II|Anhib II|-|Anhib II|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|ASA-301L|ASA-301L|ASA-301L|-|ASA-301L|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|ASA-301|ASA-301|ASA-301|-|ASA-301|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|ASA-500|ASA-500|ASA-500|-|ASA-500|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|ASM|ASM|ASM|-|ASM|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|Attapulgite|Attapulgite|Attapulgite|-|Attapulgite|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|B018|B018|B018|-|B018|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|B038|B038|B038|-|B038|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|B064|B064|B064|-|B064|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|B078|B078|B078|-|B078|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|B115|B115|B115|-|B115|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|B119|B119|B119|-|B119|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|B138|B138|B138|-|B138|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|B165|B165|B165|-|B165|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|B167|B167|B167|-|B167|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|B174|B174|B174|-|B174|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|B316|B316|B316|-|B316|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|B323|B323|B323|-|B323|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|B411|B411|B411|-|B411|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-100S|BA-100S|BA-100S|-|BA-100S|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-10A|BA-10A|BA-10A|-|BA-10A|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-10L|BA-10L|BA-10L|-|BA-10L|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-10|BA-10|BA-10|-|BA-10|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-11|BA-11|BA-11|-|BA-11|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-29|BA-29|BA-29|-|BA-29|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-45LN|BA-45LN|BA-45LN|-|BA-45LN|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-45LS|BA-45LS|BA-45LS|-|BA-45LS|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-46L|BA-46L|BA-46L|-|BA-46L|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-46|BA-46|BA-46|-|BA-46|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-56HT|BA-56HT|BA-56HT|-|BA-56HT|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-56|BA-56|BA-56|-|BA-56|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-58LS|BA-58LS|BA-58LS|-|BA-58LS|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-58L|BA-58L|BA-58L|-|BA-58L|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-58|BA-58|BA-58|-|BA-58|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-59L|BA-59L|BA-59L|-|BA-59L|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-59|BA-59|BA-59|-|BA-59|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-61|BA-61|BA-61|-|BA-61|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-86L|BA-86L|BA-86L|-|BA-86L|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-90|BA-90|BA-90|-|BA-90|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-91|BA-91|BA-91|-|BA-91|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-92|BA-92|BA-92|-|BA-92|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BA-9L|BA-9L|BA-9L|-|BA-9L|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|Baracarb%20150|Baracarb 150|Baracarb 150|-|Baracarb 150|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|Baracarb%20600|Baracarb 600|Baracarb 600|-|Baracarb 600|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BARITE%2041|BARITE 41|BARITE 41|-|BARITE 41|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|Barite|Barite|Barite|-|Barite|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BDF-391|BDF-391|BDF-391|-|BDF-391|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BE-9|BE-9|BE-9|-|BE-9|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|Bentonite|Bentonite|Bentonite|-|Bentonite|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BJ%202000|BJ 2000|BJ 2000|-|BJ 2000|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BJ%20Blue|BJ Blue|BJ Blue|-|BJ Blue|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BJ%20Check%20Flo-SS|BJ Check Flo-SS|BJ Check Flo-SS|-|BJ Check Flo-SS|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BJ%20Fiber|BJ Fiber|BJ Fiber|-|BJ Fiber|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BJ%20Thixo|BJ Thixo|BJ Thixo|-|BJ Thixo|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|BJ%20Ultra|BJ Ultra|BJ Ultra|-|BJ Ultra|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|Borax|Borax|Borax|-|Borax|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CAHT-1|CAHT-1|CAHT-1|-|CAHT-1|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|Cal%20Chloride-Dry|Cal Chloride-Dry|Cal Chloride-Dry|-|Cal Chloride-Dry|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|Cal%20Chloride-Liquid|Cal Chloride-Liquid|Cal Chloride-Liquid|-|Cal Chloride-Liquid|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|Cal-Seal%2060|Cal-Seal 60|Cal-Seal 60|-|Cal-Seal 60|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CD-18|CD-18|CD-18|-|CD-18|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CD-31GL|CD-31GL|CD-31GL|-|CD-31GL|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CD-31LS|CD-31LS|CD-31LS|-|CD-31LS|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CD-31L|CD-31L|CD-31L|-|CD-31L|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CD-31|CD-31|CD-31|-|CD-31|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CD-32L|CD-32L|CD-32L|-|CD-32L|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CD-32|CD-32|CD-32|-|CD-32|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CD-33L|CD-33L|CD-33L|-|CD-33L|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CD-33|CD-33|CD-33|-|CD-33|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CD-34L|CD-34L|CD-34L|-|CD-34L|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CD-35L|CD-35L|CD-35L|-|CD-35L|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CD-Ultra|CD-Ultra|CD-Ultra|-|CD-Ultra|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CDF-4P|CDF-4P|CDF-4P|-|CDF-4P|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CF-22|CF-22|CF-22|-|CF-22|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CFA-S|CFA-S|CFA-S|-|CFA-S|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CFL-20|CFL-20|CFL-20|-|CFL-20|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CFL-395|CFL-395|CFL-395|-|CFL-395|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CFL-9|CFL-9|CFL-9|-|CFL-9|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CFR-12|CFR-12|CFR-12|-|CFR-12|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CFR-2L|CFR-2L|CFR-2L|-|CFR-2L|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CFR-2|CFR-2|CFR-2|-|CFR-2|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CFR-3L|CFR-3L|CFR-3L|-|CFR-3L|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CFR-3|CFR-3|CFR-3|-|CFR-3|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CFR-4|CFR-4|CFR-4|-|CFR-4|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CFR-6|CFR-6|CFR-6|-|CFR-6|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CFR-8L|CFR-8L|CFR-8L|-|CFR-8L|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CFR-8|CFR-8|CFR-8|-|CFR-8|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CR-500L|CR-500L|CR-500L|-|CR-500L|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CSE|CSE|CSE|-|CSE|-|-|Workbook Published/FluidAdditiveName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|A-3L|A-3L|A-3L|-|A-3L|AdditiveRole:Energizer:|AdditiveType:Alcohol:|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|A-5|A-5|A-5|-|A-5|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|A-7F|A-7F|A-7F|-|A-7F|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|A-7L|A-7L|A-7L|-|A-7L|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|A-7P|A-7P|A-7P|-|A-7P|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|A-7|A-7|A-7|-|A-7|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|A-9|A-9|A-9|-|A-9|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|AEF-100|AEF-100|AEF-100|-|AEF-100|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|AFA-2|AFA-2|AFA-2|-|AFA-2|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|AFA-4s|AFA-4s|AFA-4s|-|AFA-4s|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|AFA-6|AFA-6|AFA-6|-|AFA-6|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|Air-out|Air-out|Air-out|-|Air-out|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|Anhib%20II|Anhib II|Anhib II|-|Halliburton Anhib II|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|ASA-301L|ASA-301L|ASA-301L|-|BJ ASA-301L|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|ASA-301|ASA-301|ASA-301|-|BJ ASA-301|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|ASA-500|ASA-500|ASA-500|-|BJ ASA-500|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|ASM|ASM|ASM|-|ASM|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|Attapulgite|Attapulgite|Attapulgite|-|Attapulgite|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|B018|B018|B018|-|B018|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|B038|B038|B038|-|B038|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|B064|B064|B064|-|B064|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|B078|B078|B078|-|B078|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|B115|B115|B115|-|B115|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|B119|B119|B119|-|B119|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|B138|B138|B138|-|B138|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|B165|B165|B165|-|B165|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|B167|B167|B167|-|B167|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|B174|B174|B174|-|B174|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|B316|B316|B316|-|B316|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|B323|B323|B323|-|B323|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|B411|B411|B411|-|B411|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-100S|BA-100S|BA-100S|-|BA-100S|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-10A|BA-10A|BA-10A|-|BA-10A|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-10L|BA-10L|BA-10L|-|BA-10L|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-10|BA-10|BA-10|-|BA-10|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-11|BA-11|BA-11|-|BA-11|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-29|BA-29|BA-29|-|BA-29|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-45LN|BA-45LN|BA-45LN|-|BA-45LN|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-45LS|BA-45LS|BA-45LS|-|BA-45LS|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-46L|BA-46L|BA-46L|-|BA-46L|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-46|BA-46|BA-46|-|BA-46|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-56HT|BA-56HT|BA-56HT|-|BA-56HT|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-56|BA-56|BA-56|-|BA-56|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-58LS|BA-58LS|BA-58LS|-|BA-58LS|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-58L|BA-58L|BA-58L|-|BA-58L|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-58|BA-58|BA-58|-|BA-58|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-59L|BA-59L|BA-59L|-|BA-59L|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-59|BA-59|BA-59|-|BA-59|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-61|BA-61|BA-61|-|BA-61|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-86L|BA-86L|BA-86L|-|BA-86L|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-90|BA-90|BA-90|-|BA-90|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-91|BA-91|BA-91|-|BA-91|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-92|BA-92|BA-92|-|BA-92|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BA-9L|BA-9L|BA-9L|-|BA-9L|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|Baracarb%20150|Baracarb 150|Baracarb 150|-|Baracarb 150|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|Baracarb%20600|Baracarb 600|Baracarb 600|-|Baracarb 600|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BARITE%2041|BARITE 41|BARITE 41|-|BARITE 41|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|Barite|Barite|Barite|-|Barite|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BDF-391|BDF-391|BDF-391|-|BDF-391|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BE-9|BE-9|BE-9|-|Halliburton BE-9|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|Bentonite|Bentonite|Bentonite|-|Bentonite|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BJ%202000|BJ 2000|BJ 2000|-|BJ 2000|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BJ%20Blue|BJ Blue|BJ Blue|-|BJ Blue|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BJ%20Check%20Flo-SS|BJ Check Flo-SS|BJ Check Flo-SS|-|BJ Check Flo-SS|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BJ%20Fiber|BJ Fiber|BJ Fiber|-|BJ Fiber|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BJ%20Thixo|BJ Thixo|BJ Thixo|-|BJ Thixo|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|BJ%20Ultra|BJ Ultra|BJ Ultra|-|BJ Ultra|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|Borax|Borax|Borax|-|Borax|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CAHT-1|CAHT-1|CAHT-1|-|CAHT-1|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|Cal%20Chloride-Dry|Cal Chloride-Dry|Cal Chloride-Dry|-|Cal Chloride-Dry|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|Cal%20Chloride-Liquid|Cal Chloride-Liquid|Cal Chloride-Liquid|-|Cal Chloride-Liquid|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|Cal-Seal%2060|Cal-Seal 60|Cal-Seal 60|-|Halliburton Cal-Seal 60|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|Calcium%20Carbonate|Calcium Carbonate|Calcium Carbonate|-|Calcium Carbonate|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CD-18|CD-18|CD-18|-|CD-18|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CD-31GL|CD-31GL|CD-31GL|-|CD-31GL|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CD-31LS|CD-31LS|CD-31LS|-|CD-31LS|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CD-31L|CD-31L|CD-31L|-|CD-31L|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CD-31|CD-31|CD-31|-|CD-31|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CD-32L|CD-32L|CD-32L|-|CD-32L|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CD-32|CD-32|CD-32|-|CD-32|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CD-33L|CD-33L|CD-33L|-|CD-33L|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CD-33|CD-33|CD-33|-|CD-33|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CD-34L|CD-34L|CD-34L|-|CD-34L|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CD-35L|CD-35L|CD-35L|-|CD-35L|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CD-Ultra|CD-Ultra|CD-Ultra|-|CD-Ultra|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CDF-4P|CDF-4P|CDF-4P|-|CDF-4P|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|Cello-Flake|Cello-Flake|Cello-Flake|-|Cello-Flake|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CF-22|CF-22|CF-22|-|CF-22|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CFA-S|CFA-S|CFA-S|-|CFA-S|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CFL-20|CFL-20|CFL-20|-|CFL-20|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CFL-395|CFL-395|CFL-395|-|CFL-395|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CFL-9|CFL-9|CFL-9|-|CFL-9|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CFR-12|CFR-12|CFR-12|-|CFR-12|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CFR-2L|CFR-2L|CFR-2L|-|Halliburton CFR-2L|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CFR-2|CFR-2|CFR-2|-|Halliburton CFR-2|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CFR-3L|CFR-3L|CFR-3L|-|Halliburton CFR-3L|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CFR-3|CFR-3|CFR-3|-|Halliburton CFR-3|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CFR-4|CFR-4|CFR-4|-|Halliburton CFR-4|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CFR-6|CFR-6|CFR-6|-|Halliburton CFR-6|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CFR-8L|CFR-8L|CFR-8L|-|Halliburton CFR-8L|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
+|CFR-8|CFR-8|CFR-8|-|Halliburton CFR-8|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
 
 **_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
 

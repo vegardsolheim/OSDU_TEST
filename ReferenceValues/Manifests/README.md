@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2023-08-16T10:53:21+00:00 UTC**
+**Youngest commit date for all manifests: 2023-08-16T23:07:39+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -110,7 +110,7 @@ There are some interdependencies between different reference value types, which 
 |FluidAdditiveConcUnitOfMeasure:1.0.0|OPEN|Published|15|`b0b307dd`|Committed|&rarr; [FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx](../Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx)|&rarr; [FluidAdditiveConcUnitOfMeasure.1.0.0.json](reference-data/OPEN/FluidAdditiveConcUnitOfMeasure.1.0.0.json) [98]|<tt>2023&#8209;08&#8209;15T05:28:53</tt>|
 |FluidAdditiveConcentrationType:1.0.0|OPEN|Published|4|`b0b307dd`|Committed|&rarr; [FluidAdditiveConcentrationType.1.0.0.xlsx](../Published/FluidAdditiveConcentrationType.1.0.0.xlsx)|&rarr; [FluidAdditiveConcentrationType.1.0.0.json](reference-data/OPEN/FluidAdditiveConcentrationType.1.0.0.json) [99]|<tt>2023&#8209;08&#8209;15T05:28:53</tt>|
 |FluidAdditiveFormulationType:1.0.0|OPEN|Published|2|`b0b307dd`|Committed|&rarr; [FluidAdditiveFormulationType.1.0.0.xlsx](../Published/FluidAdditiveFormulationType.1.0.0.xlsx)|&rarr; [FluidAdditiveFormulationType.1.0.0.json](reference-data/OPEN/FluidAdditiveFormulationType.1.0.0.json) [100]|<tt>2023&#8209;08&#8209;15T05:28:53</tt>|
-|FluidAdditiveName:1.0.0|LOCAL|Published|591|`5c223cf3`|Committed|&rarr; [FluidAdditiveName.1.0.0.xlsx](../Published/FluidAdditiveName.1.0.0.xlsx)|&rarr; [FluidAdditiveName.1.0.0.json](reference-data/LOCAL/FluidAdditiveName.1.0.0.json) [101]|<tt>2023&#8209;08&#8209;15T08:14:39</tt>|
+|FluidAdditiveName:1.0.0|LOCAL|Published|589|`25233390`|Committed|&rarr; [FluidAdditiveName.1.0.0.xlsx](../Published/FluidAdditiveName.1.0.0.xlsx)|&rarr; [FluidAdditiveName.1.0.0.json](reference-data/LOCAL/FluidAdditiveName.1.0.0.json) [101]|<tt>2023&#8209;08&#8209;16T23:07:39</tt>|
 |FluidAdditiveUnitOfMeasure:1.0.0|OPEN|Published|7|`b0b307dd`|Committed|&rarr; [FluidAdditiveUnitOfMeasure.1.0.0.xlsx](../Published/FluidAdditiveUnitOfMeasure.1.0.0.xlsx)|&rarr; [FluidAdditiveUnitOfMeasure.1.0.0.json](reference-data/OPEN/FluidAdditiveUnitOfMeasure.1.0.0.json) [102]|<tt>2023&#8209;08&#8209;15T05:28:53</tt>|
 |FluidContactType:1.0.0|FIXED|Published|5|`192570de`|Committed|&rarr; [FluidContactType.1.0.0.xlsx](../Published/FluidContactType.1.0.0.xlsx)|&rarr; [FluidContactType.1.0.0.json](reference-data/FIXED/FluidContactType.1.0.0.json) [103]|<tt>2023&#8209;01&#8209;27T11:34:12</tt>|
 |FluidDensityMeasurementMethod:1.0.0|LOCAL|Published|4|`b0b307dd`|Committed|&rarr; [FluidDensityMeasurementMethod.1.0.0.xlsx](../Published/FluidDensityMeasurementMethod.1.0.0.xlsx)|&rarr; [FluidDensityMeasurementMethod.1.0.0.json](reference-data/LOCAL/FluidDensityMeasurementMethod.1.0.0.json) [104]|<tt>2023&#8209;08&#8209;15T05:28:53</tt>|
