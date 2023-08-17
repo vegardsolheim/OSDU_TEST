@@ -44,30 +44,25 @@ Here is the simple use case:
 
 ![VolumeTableExample.png](Illustrations/VolumeTableExample.png)
 
-ReservoirEstimatedVolumes does not mix In-Place volumes and Estimated Ultimate Recoverable volumes - they are split into different records.
+ReservoirEstimatedVolumes does not mix In-Place volumes and Estimated Ultimate Recoverable volumes - they are split into
+different records.
 
-<details>
-<summary markdown="span"><code>EstimatedVolumeTypeID</code> Definition in ReservoirEstimatedVolumes</summary>
+### Columns with Homogeneous UnitOfMeasure Context
 
-<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.EstimatedVolumeTypeID)</OsduImportJSON>
+The spreadsheet is altered such that the columns have a well-defined unit context. The probability columns are
+replicated until all have homogenous unit contexts:
 
-```json
-{
-  "data": {
-    "EstimatedVolumeTypeID": "namespace:reference-data--ReservoirEstimatedVolumeType:EstimatedInPlaceVolumes:"
-  }
-}
-```
-</details>
+| In-Place Volumes                                                         | P10 bscf | P10 mmsbbl | P50 bscf | P50 mmsbbl | P90 bscf | P90 mmsbbl |
+|--------------------------------------------------------------------------|----------|------------|----------|------------|----------|------------|
+| namespace:reference-data--ReservoirEstimatedVolumePropertyType:TotalGas: | 1064.1   | absent     | 699.0    | absent     | 424.1    | absent     |
+| namespace:reference-data--ReservoirEstimatedVolumePropertyType:Oil:      | absent   | 1753.0     | absent   | 1271.0     | absent   | 773.2      |
 
-### Column Definition
+#### Column Definition 
 
-In the example we declare a string column as first column
- 
 <details>
 <summary markdown="span">First Column Definition embedded in <code>ReservoirEstimatedVolumes</code></summary>
 
-<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.Volumes.Columns[0])</OsduImportJSON>
+<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes-homogeneous.json#only.data.Volumes.Columns[0])</OsduImportJSON>
 
 ```json
 {
@@ -88,13 +83,13 @@ In the example we declare a string column as first column
 ```
 </details>
 
-It is referring to reference values declared in [reference-data--ReservoirEstimatedVolumePropertyType](../../../E-R/reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md)
-The 4 value columns are declared
+Compared to the original table, the unit of measure is now included in the column definition:
+
 
 <details>
-<summary markdown="span">2. Unit of Measure Column Definition</summary>
+<summary markdown="span">Value Column P10 with mscf unit embedded in <code>ReservoirEstimatedVolumes</code></summary>
 
-<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.Volumes.Columns[1])</OsduImportJSON>
+<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes-homogeneous.json#only.data.Volumes.Columns[1])</OsduImportJSON>
 
 ```json
 {
@@ -102,35 +97,10 @@ The 4 value columns are declared
     "Volumes": {
       "Columns": [
         {
-          "ValueType": "string",
-          "ValueCount": 1,
-          "ColumnName": "UoM",
-          "PropertyType": {},
-          "RelationshipTargetKind": "osdu:wks:reference-data--UnitOfMeasure:"
-        }
-      ]
-    }
-  }
-}
-```
-</details>
-
-Note that the example units do not exist as Energistics does not publish standard or reservoir condition volumes
-
-<details>
-<summary markdown="span">3. P10 Column Definition</summary>
-
-<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.Volumes.Columns[2])</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "Volumes": {
-      "Columns": [
-        {
+          "ColumnName": "P10 bscf",
           "ValueType": "number",
           "ValueCount": 1,
-          "ColumnName": "P10",
+          "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:bscf:",
           "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:",
           "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:",
@@ -155,9 +125,9 @@ Note that the example units do not exist as Energistics does not publish standar
 </details>
 
 <details>
-<summary markdown="span">4. P50 Column Definition</summary>
+<summary markdown="span">Value Column P10 with mmsbbl unit embedded in <code>ReservoirEstimatedVolumes</code></summary>
 
-<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.Volumes.Columns[3])</OsduImportJSON>
+<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes-homogeneous.json#only.data.Volumes.Columns[2])</OsduImportJSON>
 
 ```json
 {
@@ -165,9 +135,10 @@ Note that the example units do not exist as Energistics does not publish standar
     "Volumes": {
       "Columns": [
         {
+          "ColumnName": "P10 mmsbbl",
           "ValueType": "number",
           "ValueCount": 1,
-          "ColumnName": "P50",
+          "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:mmsbbl:",
           "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:",
           "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:",
@@ -176,7 +147,7 @@ Note that the example units do not exist as Energistics does not publish standar
           "FacetIDs": [
             {
               "FacetTypeID": "namespace:reference-data--FacetType:statistics:",
-              "FacetRoleID": "namespace:reference-data--FacetRole:P50:"
+              "FacetRoleID": "namespace:reference-data--FacetRole:P10:"
             },
             {
               "FacetTypeID": "namespace:reference-data--FacetType:condition:",
@@ -191,51 +162,16 @@ Note that the example units do not exist as Energistics does not publish standar
 ```
 </details>
 
-<details>
-<summary markdown="span">5. P90 Column Definition</summary>
+Similar pairs of columns are created for P50 and P90.
 
-<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.Volumes.Columns[4])</OsduImportJSON>
+#### Value Table
 
-```json
-{
-  "data": {
-    "Volumes": {
-      "Columns": [
-        {
-          "ValueType": "number",
-          "ValueCount": 1,
-          "ColumnName": "P50",
-          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:",
-          "PropertyType": {
-            "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:",
-            "Name": "volume"
-          },
-          "FacetIDs": [
-            {
-              "FacetTypeID": "namespace:reference-data--FacetType:statistics:",
-              "FacetRoleID": "namespace:reference-data--FacetRole:P90:"
-            },
-            {
-              "FacetTypeID": "namespace:reference-data--FacetType:condition:",
-              "FacetRoleID": "namespace:reference-data--FacetRole:surface:"
-            }
-          ]
-        }
-      ]
-    }
-  }
-}
-```
-</details>
-
-### Value Table
-
-The value table below, referring to the `Columns` declarations:
+The first value column is identical to the source table:
 
 <details>
 <summary markdown="span">Value table embedded in <code>ReservoirEstimatedVolumes</code></summary>
 
-<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.Volumes.ColumnSize|ColumnValues)</OsduImportJSON>
+<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes-homogeneous.json#only.data.Volumes.ColumnSize|ColumnValues[0])</OsduImportJSON>
 
 ```json
 {
@@ -249,34 +185,6 @@ The value table below, referring to the `Columns` declarations:
             "namespace:reference-data--ReservoirEstimatedVolumePropertyType:Oil:"
           ],
           "UndefinedValueRows": []
-        },
-        {
-          "StringColumn": [
-            "namespace:reference-data--UnitOfMeasure:bscf:",
-            "namespace:reference-data--UnitOfMeasure:mmsbbl:"
-          ],
-          "UndefinedValueRows": []
-        },
-        {
-          "NumberColumn": [
-            1064.1,
-            1753.0
-          ],
-          "UndefinedValueRows": []
-        },
-        {
-          "NumberColumn": [
-            699.0,
-            1271.0
-          ],
-          "UndefinedValueRows": []
-        },
-        {
-          "NumberColumn": [
-            424.1,
-            773.2
-          ],
-          "UndefinedValueRows": []
         }
       ]
     }
@@ -285,10 +193,62 @@ The value table below, referring to the `Columns` declarations:
 ```
 </details>
 
-The table of values may **_not_** be embedded the ReservoirEstimatedVolumes record but only stored in content, e.g. in a 
-CSV file or spreadsheet associated via `data.Datasets[]`. Then the `data.Volumes[].Columns[].ColumnName` allow the
-association between `data.Volumes[].Columns[]` definitions and dataset columns.
+The number columns, however, appear as replicated with homogeneous unit context and some absent values - here with the example of P10 bscf and P10 mmsbbl:
+
+<details>
+<summary markdown="span">Value table column P10 bscf embedded in <code>ReservoirEstimatedVolumes</code></summary>
+
+<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes-homogeneous.json#only.data.Volumes.ColumnSize|ColumnValues[1])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Volumes": {
+      "ColumnSize": 2,
+      "ColumnValues": [
+        {
+          "NumberColumn": [
+            1064.1,
+            0
+          ],
+          "UndefinedValueRows": [
+            1
+          ]
+        }
+      ]
+    }
+  }
+}
+```
+</details>
+
+<details>
+<summary markdown="span">Value table column P10 mmsbbl embedded in <code>ReservoirEstimatedVolumes</code></summary>
+
+<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes-homogeneous.json#only.data.Volumes.ColumnSize|ColumnValues[2])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Volumes": {
+      "ColumnSize": 2,
+      "ColumnValues": [
+        {
+          "NumberColumn": [
+            0,
+            1753.0
+          ],
+          "UndefinedValueRows": [
+            0
+          ]
+        }
+      ]
+    }
+  }
+}
+```
+</details>
+
+P50 and P90 are very similar.
 
 ---
-
-[Back to TOC](#TOC)
