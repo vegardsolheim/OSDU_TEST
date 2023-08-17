@@ -101,11 +101,11 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Arc-Wrench-Ocean-Continent"></a>
 * **Arc Wrench Ocean-Continent**<br>
   (BasinType) Pullapart (strike slip) basin developed on margin of continental crust that is obliquely overriding subducting oceanic plate. Arc Wrench Ocean-Continent is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Arc-Wrench-Ocean-Ocean"></a>
 * **Arc Wrench Ocean-Ocean**<br>
   (BasinType) Pullapart (strike slip) basin developed on oceanic arc that is obliquely overriding another subducting oceanic plate. Arc Wrench Ocean-Ocean is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Area"></a>
 * **Area**<br>
   (GeoPoliticalEntityType) Area is the quantity that expresses the extent of a two-dimensional region. Associated State is represented as generic GeoPoliticalEntityType in OSDU.<br>
@@ -146,7 +146,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Basin"></a>
 * **Basin**<br>
   (OSDU entity type **Basin** in group-type master-data) Description: _A natural geographic area covering a single depositional system._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Basin-Type"></a>
 * **Basin Type**<br>
   (OSDU entity type **BasinType** in group-type reference-data) Description: _A geologic region where an accumulation of deposited sediments has depressed or is preserved within the crust._<br>
@@ -248,10 +248,118 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Cell Shape Type**<br>
   (OSDU entity type **CellShapeType** in group-type reference-data) Description: _An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, pyramidal, prism, hexahedral, polyhedral._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--CellShapeType](../../E-R/reference-data/CellShapeType.1.0.0.md)
+<a name="Cement-Constant-Gas-Method"></a>
+* **Cement Constant Gas Method**<br>
+  (OSDU entity type **CementConstantGasMethod** in group-type reference-data) Description: _Constant gas ratio method for measuring average density._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementConstantGasMethod](../../E-R/reference-data/CementConstantGasMethod.1.0.0.md)
+<a name="Cement-Eval-Log-Type"></a>
+* **Cement Eval Log Type**<br>
+  (OSDU entity type **CementEvalLogType** in group-type reference-data) Description: _The type of Cement evaluation logging tool._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementEvalLogType](../../E-R/reference-data/CementEvalLogType.1.0.0.md)
+<a name="Cement-Excess-Vol-Calc-Method"></a>
+* **Cement Excess Vol Calc Method**<br>
+  (OSDU entity type **CementExcessVolCalcMethod** in group-type reference-data) Description: _The method used to derive the planned excess volume of Cement slurry pumped. The method is not limited to measurements or software simulations._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementExcessVolCalcMethod](../../E-R/reference-data/CementExcessVolCalcMethod.1.0.0.md)
+<a name="Cement-Fluid-Product-Name"></a>
+* **Cement Fluid Product Name**<br>
+  (OSDU entity type **CementFluidProductName** in group-type reference-data) Description: _The vendor product name of the Cementing Fluid._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementFluidProductName](../../E-R/reference-data/CementFluidProductName.1.0.0.md)
+<a name="Cement-Fluid-Type"></a>
+* **Cement Fluid Type**<br>
+  (OSDU entity type **CementFluidType** in group-type reference-data) Description: _High-level type definition of the main fluid types used during a Cement job (includes circulation pre- and post-pumping of Cement slurry)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementFluidType](../../E-R/reference-data/CementFluidType.1.0.0.md)
+<a name="Cement-Gas-Foam-Type"></a>
+* **Cement Gas Foam Type**<br>
+  (OSDU entity type **CementGasFoamType** in group-type reference-data) Description: _Type of Gas foam Cement (for foam Cementing jobs)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementGasFoamType](../../E-R/reference-data/CementGasFoamType.1.0.0.md)
+<a name="Cement-Job"></a>
+* **Cement Job**<br>
+  (OSDU entity type **CementJob** in group-type work-product-component) Description: _An actual single cement job post-job report/description/summary._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--CementJob](../../E-R/work-product-component/CementJob.1.0.0.md)
+<a name="Cement-Job-Quality"></a>
+* **Cement Job Quality**<br>
+  (OSDU entity type **CementJobQuality** in group-type reference-data) Description: _Cement Job Quality Assessment - A post-job assessment of the quality of the cement job (open assessment method)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementJobQuality](../../E-R/reference-data/CementJobQuality.1.0.0.md)
 <a name="Cement-Job-Type"></a>
 * **Cement Job Type**<br>
   (OSDU entity type **CementJobType** in group-type reference-data) Description: _A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--CementJobType](../../E-R/reference-data/CementJobType.1.0.0.md)
+<a name="Cement-Mass-Unit-Type"></a>
+* **Cement Mass Unit Type**<br>
+  (OSDU entity type **CementMassUnitType** in group-type reference-data) Description: _Cement Mass unit type to be defined to give necessary context to other volume and mass calculations._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementMassUnitType](../../E-R/reference-data/CementMassUnitType.1.0.0.md)
+<a name="Cement-Mix-Fluid-Type"></a>
+* **Cement Mix Fluid Type**<br>
+  (OSDU entity type **CementMixFluidType** in group-type reference-data) Description: _High-level definition of the Cement slurry mixing fluid type._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementMixFluidType](../../E-R/reference-data/CementMixFluidType.1.0.0.md)
+<a name="Cement-Mud-Type"></a>
+* **Cement Mud Type**<br>
+  (OSDU entity type **CementMudType** in group-type reference-data) Description: _Sub-level type definition of one (of potentially several) mud systems used during the cement job._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementMudType](../../E-R/reference-data/CementMudType.1.0.0.md)
+<a name="Cement-Placement-Method"></a>
+* **Cement Placement Method**<br>
+  (OSDU entity type **CementPlacementMethod** in group-type reference-data) Description: _Further details on the Cement plug placement methods (pump and pull, or balanced)  or chosen circulation path (reverse or forward)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementPlacementMethod](../../E-R/reference-data/CementPlacementMethod.1.0.0.md)
+<a name="Cement-Plug-Base-Support-Type"></a>
+* **Cement Plug Base Support Type**<br>
+  (OSDU entity type **CementPlugBaseSupportType** in group-type reference-data) Description: _The technology used to support the base of the Plug slurry._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementPlugBaseSupportType](../../E-R/reference-data/CementPlugBaseSupportType.1.0.0.md)
+<a name="Cement-Plug-Status-Type"></a>
+* **Cement Plug Status Type**<br>
+  (OSDU entity type **CementPlugStatusType** in group-type reference-data) Description: _A status attribute of the Cement plug (whether it is installed in place or has since changed status, including drill out, dressed, etc.)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementPlugStatusType](../../E-R/reference-data/CementPlugStatusType.1.0.0.md)
+<a name="Cement-Plug-Type"></a>
+* **Cement Plug Type**<br>
+  (OSDU entity type **CementPlugType** in group-type reference-data) Description: _The type of stage Cement if of type 'plug'. Closely tied with the Cement plug objective._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementPlugType](../../E-R/reference-data/CementPlugType.1.0.0.md)
+<a name="Cement-Pump-Equipment-Type"></a>
+* **Cement Pump Equipment Type**<br>
+  (OSDU entity type **CementPumpEquipmentType** in group-type reference-data) Description: _Equipment pumping the fluid (whether stationary or mobile)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementPumpEquipmentType](../../E-R/reference-data/CementPumpEquipmentType.1.0.0.md)
+<a name="Cement-Pump-Through-Equipment-Type"></a>
+* **Cement Pump Through Equipment Type**<br>
+  (OSDU entity type **CementPumpThroughEquipmentType** in group-type reference-data) Description: _Main surface pump-through equipment (also referred to as 'line-up')._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementPumpThroughEquipmentType](../../E-R/reference-data/CementPumpThroughEquipmentType.1.0.0.md)
+<a name="Cement-Shoe-Test-Type"></a>
+* **Cement Shoe Test Type**<br>
+  (OSDU entity type **CementShoeTestType** in group-type reference-data) Description: _Type of (pressure) test to determine the strength of the Cement surrounding the shoe (after drill-out)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementShoeTestType](../../E-R/reference-data/CementShoeTestType.1.0.0.md)
+<a name="Cement-Slurry-Class"></a>
+* **Cement Slurry Class**<br>
+  (OSDU entity type **CementSlurryClass** in group-type reference-data) Description: _Cement slurry classes from Class A-H and unique blends like Diacell, Microsphere Blend._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementSlurryClass](../../E-R/reference-data/CementSlurryClass.1.0.0.md)
+<a name="Cement-Slurry-Mix-Method"></a>
+* **Cement Slurry Mix Method**<br>
+  (OSDU entity type **CementSlurryMixMethod** in group-type reference-data) Description: _The method used to mix the Cement Slurry._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementSlurryMixMethod](../../E-R/reference-data/CementSlurryMixMethod.1.0.0.md)
+<a name="Cement-Slurry-Type"></a>
+* **Cement Slurry Type**<br>
+  (OSDU entity type **CementSlurryType** in group-type reference-data) Description: _High-level definition of the slurry type, which often relates to the objective of the Cement slurry._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementSlurryType](../../E-R/reference-data/CementSlurryType.1.0.0.md)
+<a name="Cement-Squeeze-Method"></a>
+* **Cement Squeeze Method**<br>
+  (OSDU entity type **CementSqueezeMethod** in group-type reference-data) Description: _Method used to achieve squeeze._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementSqueezeMethod](../../E-R/reference-data/CementSqueezeMethod.1.0.0.md)
+<a name="Cement-Squeeze-Objective"></a>
+* **Cement Squeeze Objective**<br>
+  (OSDU entity type **CementSqueezeObjective** in group-type reference-data) Description: _Cement Squeeze Objective - Defines the objective of the Cement Squeeze job._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementSqueezeObjective](../../E-R/reference-data/CementSqueezeObjective.1.0.0.md)
+<a name="Cement-Squeeze-Type"></a>
+* **Cement Squeeze Type**<br>
+  (OSDU entity type **CementSqueezeType** in group-type reference-data) Description: _The method used to perform the Cement squeeze._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementSqueezeType](../../E-R/reference-data/CementSqueezeType.1.0.0.md)
+<a name="Cement-Stage-Type"></a>
+* **Cement Stage Type**<br>
+  (OSDU entity type **CementStageType** in group-type reference-data) Description: _Defines the Cement job stage(s). Allows combination of several stages for one Cement Job. Most conventional jobs constitute one stage._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementStageType](../../E-R/reference-data/CementStageType.1.0.0.md)
+<a name="Cement-TOC-Locate-Method"></a>
+* **Cement TOC Locate Method**<br>
+  (OSDU entity type **CementTOCLocateMethod** in group-type reference-data) Description: _Method of determining/measuring or estimating/calculating the Top Of Cement (TOC). TOC is the top of the Cement column._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementTOCLocateMethod](../../E-R/reference-data/CementTOCLocateMethod.1.0.0.md)
+<a name="Cement-Tool-Type"></a>
+* **Cement Tool Type**<br>
+  (OSDU entity type **CementToolType** in group-type reference-data) Description: _Tool type used during Cementing._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementToolType](../../E-R/reference-data/CementToolType.1.0.0.md)
 <a name="Channel"></a>
 * **Channel**<br>
   (ProspectType) Reservoir is sand fill in a river channel. Channel is represented as ProspectType in OSDU.<br>
@@ -785,6 +893,26 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **FIXED**<br>
   (OSDU Reference Value Governance) A reference value governance mode for enumeration-like reference value lists, which are not intended to be extended.<br>
     &rarr; _Schema Usage Guide:_ [2.2 Reference Data](02-GroupType.md#22-reference-data), [Appendix D.3.6 Reference Value Governance Definition](93-OSDU-Schemas.md#appendix-d36-reference-value-governance-definition)
+<a name="Fluid-Additive-Conc-Unit-Of-Measure"></a>
+* **Fluid Additive Conc Unit Of Measure**<br>
+  (OSDU entity type **FluidAdditiveConcUnitOfMeasure** in group-type reference-data) Description: _Fluid Additive Concentration Unit of Measure - Unit of measurement for the selected Additive concentration._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidAdditiveConcUnitOfMeasure](../../E-R/reference-data/FluidAdditiveConcUnitOfMeasure.1.0.0.md)
+<a name="Fluid-Additive-Concentration-Type"></a>
+* **Fluid Additive Concentration Type**<br>
+  (OSDU entity type **FluidAdditiveConcentrationType** in group-type reference-data) Description: _Fluid Additive Concentration Type - Percentage concentration of additive in fluid and basis for that percentage representation._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidAdditiveConcentrationType](../../E-R/reference-data/FluidAdditiveConcentrationType.1.0.0.md)
+<a name="Fluid-Additive-Formulation-Type"></a>
+* **Fluid Additive Formulation Type**<br>
+  (OSDU entity type **FluidAdditiveFormulationType** in group-type reference-data) Description: _Fluid Additive Formulation Type - Whether wet or dry._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidAdditiveFormulationType](../../E-R/reference-data/FluidAdditiveFormulationType.1.0.0.md)
+<a name="Fluid-Additive-Name"></a>
+* **Fluid Additive Name**<br>
+  (OSDU entity type **FluidAdditiveName** in group-type reference-data) Description: _Any additive added to any fluid defined as part of the cement job._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidAdditiveName](../../E-R/reference-data/FluidAdditiveName.1.0.0.md)
+<a name="Fluid-Additive-Unit-Of-Measure"></a>
+* **Fluid Additive Unit Of Measure**<br>
+  (OSDU entity type **FluidAdditiveUnitOfMeasure** in group-type reference-data) Description: _Fluid Additive Unit Of Measure - Definition of the additive unit of measure._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidAdditiveUnitOfMeasure](../../E-R/reference-data/FluidAdditiveUnitOfMeasure.1.0.0.md)
 <a name="Fluid-Boundary-Interpretation"></a>
 * **Fluid Boundary Interpretation**<br>
   (OSDU entity type **FluidBoundaryInterpretation** in group-type work-product-component) Description: _FluidBoundary information  associated to Fluid boundary-related objects  (planes, triangulated surfaces)_<br>
@@ -793,6 +921,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Fluid Contact Type**<br>
   (OSDU entity type **FluidContactType** in group-type reference-data) Description: _Describes the kind of contact of this boundary._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--FluidContactType](../../E-R/reference-data/FluidContactType.1.0.0.md)
+<a name="Fluid-Density-Measurement-Method"></a>
+* **Fluid Density Measurement Method**<br>
+  (OSDU entity type **FluidDensityMeasurementMethod** in group-type reference-data) Description: _Fluid density measurement methods whether downhole or surface, automatic or manual._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidDensityMeasurementMethod](../../E-R/reference-data/FluidDensityMeasurementMethod.1.0.0.md)
 <a name="Fluid-Phase-Type"></a>
 * **Fluid Phase Type**<br>
   (OSDU entity type **FluidPhaseType** in group-type reference-data) Description: _The fluid phase present in a geological unit's pore space. Examples: aquifer, gas cap, oil column, etc._<br>
@@ -809,6 +941,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Fluid Rheological Model Type**<br>
   (OSDU entity type **FluidRheologicalModelType** in group-type reference-data) Description: _Mathematical model used in cement calculations_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--FluidRheologicalModelType](../../E-R/reference-data/FluidRheologicalModelType.1.0.1.md)
+<a name="Fluid-Rheometer-Temp-Direction"></a>
+* **Fluid Rheometer Temp Direction**<br>
+  (OSDU entity type **FluidRheometerTempDirection** in group-type reference-data) Description: _The temperature trend when rheometer readings are taken._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidRheometerTempDirection](../../E-R/reference-data/FluidRheometerTempDirection.1.0.0.md)
 <a name="Fluid-Role"></a>
 * **Fluid Role**<br>
   (OSDU entity type **FluidRole** in group-type reference-data) Description: _Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid_<br>
@@ -828,23 +964,23 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Forearc-Ocean-Continent"></a>
 * **Forearc Ocean-Continent**<br>
   (BasinType) Structural basin developed on top of accretionary prism in front of oceanic arc developed on leading edge of continental plate that is overriding subducting oceanic plate. Forearc Ocean-Continent is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Forearc-Ocean-Ocean"></a>
 * **Forearc Ocean-Ocean**<br>
   (BasinType) Structural basin developed on top of accretionary prism in front of oceanic arc developed on leading edge of oceanic plate that is overriding subducting oceanic plate. Forearc Ocean-Ocean is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Forearc-Piggyback-Ocean-Continent"></a>
 * **Forearc Piggyback Ocean-Continent**<br>
   (BasinType) Fore-arc with basin carried on thrust sheet at continental margin. Forearc Piggyback Ocean-Continent is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Forearc-Piggyback-Ocean-Ocean"></a>
 * **Forearc Piggyback Ocean-Ocean**<br>
   (BasinType) Fore-arc with basin carried on thrust sheet in front of oceanic arc. Forearc Piggyback Ocean-Ocean is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Foreland-Basin"></a>
 * **Foreland Basin**<br>
   (BasinType) Basin developed immediately in front of advancing thrust or transpressional strike slip belt by loading/depression of (continental) crust by overriding crustal material (e.g. thrust sheets). Foreland Basin is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Format"></a>
 * **Format**<br>
   (PPDM) Format is used to describe how data is organized in digital form. Many formats are defined by standards organizations. Understanding the format helps the user manage and deploy data appropriately.
@@ -1087,19 +1223,19 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Intracratonic-Postwrench-Sag"></a>
 * **Intracratonic Postwrench Sag**<br>
   (BasinType) A depression entirely within continental crust caused by thermal subsidence following strike-slip pullapart within the continental crust. Intracratonic Postwrench Sag is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Intracratonic-Sag"></a>
 * **Intracratonic Sag**<br>
   (BasinType) A depression entirely within continental crust caused by thermal subsidence and/or sediment loading in a region of crustal weakness. Intracratonic Sag is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Intracratonic-Wrench"></a>
 * **Intracratonic Wrench**<br>
   (BasinType) Pullapart (strike-slip) basin formed at extensional (non-restraining) offset in strike slip fault entirely within continental crust. Intracratonic Wrench is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Intramontane-Wrench-Continent-Continent"></a>
 * **Intramontane Wrench Continent-Continent**<br>
   (BasinType) Pullapart (strike slip) basin developed within mountainous collision zone where continental crust is obliquely colliding with another continental plate. Intramontane Wrench Continent-Continent is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Isolated-Interval"></a>
 * **Isolated Interval**<br>
   (OSDU entity type **IsolatedInterval** in group-type master-data) Description: _A hydraulic/pressure isolated interval in one or more Wellbores that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement._<br>
@@ -1142,7 +1278,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Late-Postorogenic-Extension-Continent-Continent"></a>
 * **Late Postorogenic Extension Continent-Continent**<br>
   (BasinType) Extensional basin formed by crustal delamination and/or crustal relaxation and thermal subsidence following collision between two continental plates. Late Postorogenic Extension Continent-Continent is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Legal-Status"></a>
 * **Legal Status**<br>
   (OSDU entity type **LegalStatus** in group-type reference-data) Description: _The status of a legal status evaluation. Typical values are "compliant" and "incompliant"._<br>
@@ -1249,7 +1385,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Massive-Margin-Inversion"></a>
 * **Massive Margin Inversion**<br>
   (BasinType) Redeposition of passive margin basin sediments on margins of uplift caused by later reverse movement on one or more continental margin extension faults. Massive Margin Inversion is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Master-Data"></a>
 * **Master Data**<br>
   Master Data is a single source of basic business data used across multiple systems, applications, and/or processes. Data mastering is the process by which an unmastered data source record is linked or merged with another master data record.<br>
@@ -1387,6 +1523,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Organisation Type**<br>
   (OSDU entity type **OrganisationType** in group-type reference-data) Description: _A general category of an enterprise,  government or other industrial group._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--OrganisationType](../../E-R/reference-data/OrganisationType.1.0.0.md)
+<a name="Osdu-Domain"></a>
+* **Osdu Domain**<br>
+  (OSDU entity type **OsduDomain** in group-type reference-data) Description: _A multi-level domain hierarchy with a domain definition in description._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--OsduDomain](../../E-R/reference-data/OsduDomain.1.0.0.md)
 <a name="OSDU-Json-Extensions"></a>
 * **OSDU Json Extensions**<br>
   (OSDU entity type **OSDUJsonExtensions** in group-type reference-data) Description: _These records build the catalog of OSDU JSON extensions tags, which are known to the system._<br>
@@ -1431,7 +1571,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Passive-Margin"></a>
 * **Passive Margin**<br>
   (BasinType) Shallow to deep marine sediments deposited on trailing continental margin, across transition from extended continental to newer oceanic crust. Passive Margin is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Perforation-Centralization-Method-Type"></a>
 * **Perforation Centralization Method Type**<br>
   (OSDU entity type **PerforationCentralizationMethodType** in group-type reference-data) Description: _The Perforating Gun Centralization Method Type used in a perforation interval._<br>
@@ -1503,7 +1643,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Peripheral-Foreland-Continent-Continent"></a>
 * **Peripheral Foreland Continent-Continent**<br>
   (BasinType) Basin developed on one or both sides of mountainous collision massif developed in continent-continent collision zone. Peripheral Foreland Continent-Continent is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Permeability-Measurement-Type"></a>
 * **Permeability Measurement Type**<br>
   (OSDU entity type **PermeabilityMeasurementType** in group-type reference-data) Description: _The kind of permeability measurement applied in, e.g., routine core analysis._<br>
@@ -1528,10 +1668,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Petroleum System Element Type**<br>
   (OSDU entity type **PetroleumSystemElementType** in group-type reference-data) Description: _Petroleum system risk element such as Reservoir, Source, Seal, Structure (geometry)._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--PetroleumSystemElementType](../../E-R/reference-data/PetroleumSystemElementType.1.0.0.md)
+<a name="Physical-Media"></a>
+* **Physical Media**<br>
+  (OSDU entity type **PhysicalMedia** in group-type dataset) Description: _A dataset record representing physical (non-digital) media, for example tape reels, tape cassettes, paper hard copies, prints, which are located in some warehouse represented by a StorageFacility._<br>
+    &rarr; _OSDU types/schemas:_ [dataset--PhysicalMedia](../../E-R/dataset/PhysicalMedia.1.0.0.md)
 <a name="Piggyback"></a>
 * **Piggyback**<br>
   (BasinType) Local topographic basin typically developed on top of active thrust and fold belt. Piggyback is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Pillar-Shape-Type"></a>
 * **Pillar Shape Type**<br>
   (OSDU entity type **PillarShapeType** in group-type reference-data) Description: _An enumeration of the pillar shape type based on the RESQML model, i.e., vertical, straight, curved._<br>
@@ -1579,11 +1723,11 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Postrift-Sag"></a>
 * **Postrift Sag**<br>
   (BasinType) Basin localized by thermal subsidence of failed or inactive continental rift. Postrift Sag is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Postrift-Sag-Inversion"></a>
 * **Postrift Sag Inversion**<br>
   (BasinType) Redeposition of post-rift sag deposits on margins of uplift caused by later reverse motion on one or more rift-bounding extension faults. Postrift Sag Inversion is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="PPFG-Context-Type"></a>
 * **PPFG Context Type**<br>
   (OSDU entity type **PPFGContextType** in group-type reference-data) Description: _Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)_<br>
@@ -1823,10 +1967,6 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Resource Lifecycle Status**<br>
   (OSDU entity type **ResourceLifecycleStatus** in group-type reference-data) Description: _Used to describe the resource lifecycle statuses, where the resource is in the process to ingest and release it._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ResourceLifecycleStatus](../../E-R/reference-data/ResourceLifecycleStatus.1.0.0.md)
-<a name="Resource-Security-Classification"></a>
-* **Resource Security Classification**<br>
-  (OSDU entity type **ResourceSecurityClassification** in group-type reference-data) Description: _Used to describe the resource security classifications._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ResourceSecurityClassification](../../E-R/reference-data/ResourceSecurityClassification.1.0.0.md)
 <a name="Resource-Type"></a>
 * **Resource Type**<br>
   (OSDU) Also called `ResourceTypeID`, a term referring to a schema kind or schema definition. The record's system property `kind` carries the resource type, see `AbstractSystemProperties`, included by every storable record.<br>
@@ -1841,39 +1981,39 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Retroarc-Extensional-Ocean-Continent"></a>
 * **Retroarc Extensional Ocean-Continent**<br>
   (BasinType) Extensional basin occurring behind arc developed on continental margin above subducting oceanic slab. Retroarc Extensional Ocean-Continent is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Retroarc-Extensional-Ocean-Continent-Inversion"></a>
 * **Retroarc Extensional Ocean-Continent Inversion**<br>
   (BasinType) Redeposition of retro-arc sediments adjacent to uplift caused by reverse motion on extensional basin occurring behind arc developed on continental margin above subducting oceanic slab. Retroarc Extensional Ocean-Continent Inversion is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Retroarc-Extensional-Ocean-Ocean"></a>
 * **Retroarc Extensional Ocean-Ocean**<br>
   (BasinType) Extensional basin occurring behind volcanic arc developed on overriding oceanic crust above subducting oceanic slab. Retroarc Extensional Ocean-Ocean is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Retroarc-Foreland-Ocean-Continent"></a>
 * **Retroarc Foreland Ocean-Continent**<br>
   (BasinType) Basin developed behind volcanic arc superimposed on continental crust that is being thrust over itself, loading and depressing the adjacent continental crust. Retroarc Foreland Ocean-Continent is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Retroarc-Foreland-Ocean-Ocean"></a>
 * **Retroarc Foreland Ocean-Ocean**<br>
   (BasinType) Basin developed behind volcanic arc superimposed on oceanic crust that is being thrust over itself, loading and depressing the adjacent oceanic crust. Retroarc Foreland Ocean-Ocean is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Retroarc-Postextensional-Sag-Ocean-Continent"></a>
 * **Retroarc Postextensional Sag Ocean-Continent**<br>
   (BasinType) Later thermal subsidence of extensional basin occurring behind arc developed on continental margin above subducting oceanic slab. Retroarc Postextensional Sag Ocean-Continent is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Retroarc-Postextensional-Sag-Ocean-Continent-Inversion"></a>
 * **Retroarc Postextensional Sag Ocean-Continent Inversion**<br>
   (BasinType) Redeposition of retro-arc post-extensional sediments adjacent to uplift caused by reverse motion on earlier extension faults near ocean-continent margin. Retroarc Postextensional Sag Ocean-Continent Inversion is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Retroarc-Postextensional-Sag-Ocean-Ocean"></a>
 * **Retroarc Postextensional Sag Ocean-Ocean**<br>
   (BasinType) Later thermal subsidence of extensional basin occurring behind volcanic arc developed on overriding oceanic crust above subducting oceanic slab. Retroarc Postextensional Sag Ocean-Ocean is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Rift"></a>
 * **Rift**<br>
   (BasinType) Typically a somewhat linear feature where continental crust has been pulled apart (extended). Rift is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Rig"></a>
 * **Rig**<br>
   (OSDU entity type **Rig** in group-type master-data) Description: _Definition of a drilling rig._<br>
@@ -2325,7 +2465,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Synorogenic-Extensional-Continent-Continent"></a>
 * **Synorogenic Extensional Continent-Continent**<br>
   (BasinType) Basin developed on extended top of mountainous collision massif developed in continent-continent collision zone. Synorogenic Extensional Continent-Continent is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="System-of-record"></a>
 * **System of record**<br>
   A system of record is an information storage system that is the authoritative data source for a given data element or piece of information.
@@ -2399,7 +2539,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Trapped-Oceanic-Crustal-Sag-Continent-Continent"></a>
 * **Trapped Oceanic Crustal Sag Continent-Continent**<br>
   (BasinType) Mechanical and thermal subsidence of (narrow) ocean basin trapped between two convergent continental masses. Trapped Oceanic Crustal Sag Continent-Continent is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Tubular-Assembly"></a>
 * **Tubular Assembly**<br>
   (OSDU entity type **TubularAssembly** in group-type work-product-component) Description: _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._<br>
@@ -2595,6 +2735,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 
 ## W
 
+<a name="Warehouse"></a>
+* **Warehouse**<br>
+  (OSDU) A generic storage facility for artefacts like samples, documents, tapes, etc. In OSDU represented by master-data--StorageFacility.<br>
+    &rarr; _OSDU types/schemas:_ [master-data--StorageFacility](../../E-R/master-data/StorageFacility.1.2.0.md)
 <a name="Weather-Type"></a>
 * **Weather Type**<br>
   (OSDU entity type **WeatherType** in group-type reference-data) Description: _Type of weather observed during the operations reporting period_<br>
@@ -2780,7 +2924,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Wrench-Ocean-Continent"></a>
 * **Wrench Ocean-Continent**<br>
   (BasinType) Pullapart (strike-slip) basin formed at extensional (non-restraining) offset in strike slip fault system at margin between continental and oceanic crustal blocks. Wrench Ocean-Continent is represented as BasinType in OSDU.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 
 Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 

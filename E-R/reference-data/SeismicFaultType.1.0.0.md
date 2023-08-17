@@ -131,12 +131,12 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
 
 |`id` with prefix `namespace:reference-data--SeismicFaultType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Normal|Normal|Normal|-|Dip-slip fault with hanging wall moving down relative to foot wall.|OSDU|Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|Oblique|Oblique|Oblique|-|A fault with significant motion in strike and dip directions.|PPDM members|Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|Reverse|Reverse|Reverse|-|High angle dip-slip fault with hanging wall moving up relative to footwall.|OSDU|Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|StrikeSlip|StrikeSlip|Strike-slip|-|Fault with lateral slip.|OSDU|Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|Strikeslip|~~Strikeslip~~|~~Strike-slip~~|~~-~~|~~DEPRECATED: Please use Code=&quot;StrikeSlip&quot; with Name=&quot;StrikeSlip&quot; instead. Fault with lateral slip.~~|~~OSDU~~|~~Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
-|Thrust|Thrust|Thrust|-|Low angle dip-slip fault with hanging wall moving up relative to footwall.|OSDU|Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|Normal|Normal|Normal|-|Dip-slip fault with hanging wall moving down relative to foot wall.|PPDM Association|Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|Oblique|Oblique|Oblique|-|A fault with significant motion in strike and dip directions.|PPDM Association|Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|Reverse|Reverse|Reverse|-|High angle dip-slip fault with hanging wall moving up relative to footwall.|PPDM Association|Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|StrikeSlip|StrikeSlip|Strike-slip|-|Fault with lateral slip.|PPDM Association|Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|Strikeslip|~~Strikeslip~~|~~Strike-slip~~|~~-~~|~~DEPRECATED: Please use Code=&quot;StrikeSlip&quot; with Name=&quot;StrikeSlip&quot; instead. Fault with lateral slip.~~|~~PPDM Association~~|~~Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
+|Thrust|Thrust|Thrust|-|Low angle dip-slip fault with hanging wall moving up relative to footwall.|PPDM Association|Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

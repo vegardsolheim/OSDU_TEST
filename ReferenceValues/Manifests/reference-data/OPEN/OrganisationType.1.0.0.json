@@ -31,9 +31,9 @@
         ],
         "Code": "Academy",
         "Description": "An educational institution",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/OrganisationType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -71,9 +71,9 @@
         ],
         "Code": "Association",
         "Description": "A group of persons or entities having a common purpose with a focus on collaboration among industry players.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/OrganisationType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -99,9 +99,9 @@
         "Name": "Consortium",
         "Code": "Consortium",
         "Description": "Group of companies with common for-profit interest such as a Joint Venture for Oil Exploration and Development.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/OrganisationType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -139,9 +139,9 @@
         ],
         "Code": "Corporation",
         "Description": "A legal entity in the energy industry that exists for a profit and is owned by investors.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/OrganisationType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -174,9 +174,9 @@
         ],
         "Code": "Government",
         "Description": "The governing authority of a political unit or an  agent of the government",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/OrganisationType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -202,9 +202,9 @@
         "Name": "National Enterprise",
         "Code": "NationalEnterprise",
         "Description": "An entity that operates in the business sphere and is owned by a government.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/OrganisationType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -242,9 +242,9 @@
         ],
         "Code": "NonGovernmentalOrganization",
         "Description": "A not-for-profit entity generally independent of government.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA b5c9022c.",
-        "CommitDate": "2022-05-05T15:59:10+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/OrganisationType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -277,9 +277,9 @@
         ],
         "Code": "OrganizationUnit",
         "Description": "Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit).",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/OrganisationType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -312,9 +312,9 @@
         ],
         "Code": "Proprietorship",
         "Description": "A business enterprise with no legal distinction between the owner and the enterprise.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/OrganisationType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -341,9 +341,9 @@
         "Code": "AcademicInstitution",
         "InactiveIndicator": true,
         "Description": "Institution of higher learning.",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/OrganisationType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -370,9 +370,9 @@
         "Code": "GovernmentAgency",
         "InactiveIndicator": true,
         "Description": "An organization performing an official governmental function.",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/OrganisationType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -399,9 +399,9 @@
         "Code": "IndustryOrganization",
         "InactiveIndicator": true,
         "Description": "Association or industry companies",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/OrganisationType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -435,9 +435,9 @@
         "Code": "OrganisationUnit",
         "InactiveIndicator": true,
         "Description": "Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit).",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.",
-        "CommitDate": "2022-05-04T16:39:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/OrganisationType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     }
   ]

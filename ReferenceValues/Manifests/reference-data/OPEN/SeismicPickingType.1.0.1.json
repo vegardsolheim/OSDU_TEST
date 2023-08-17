@@ -24,10 +24,10 @@
         "Name": "Automatic",
         "Code": "Automatic",
         "Description": "Automatic timing of a seismic event along a section or throughout a volume based on specifying a seed point to indicate the event to be picked",
-        "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://wiki.seg.org",
-        "Source": "Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.",
-        "CommitDate": "2022-06-25T15:58:03+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicPickingType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -53,10 +53,10 @@
         "Name": "Manual",
         "Code": "Manual",
         "Description": "An event selected on a seismic record by a user",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://wiki.seg.org",
-        "Source": "Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.",
-        "CommitDate": "2022-06-25T15:58:03+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicPickingType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -82,10 +82,10 @@
         "Name": "Mixed",
         "Code": "Mixed",
         "Description": "Seismic picking method used mixed methods",
-        "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://wiki.seg.org",
-        "Source": "Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.",
-        "CommitDate": "2022-06-25T15:58:03+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicPickingType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -112,9 +112,9 @@
         "Code": "Autotracked",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"Automatic\" with Name=\"Automatic\" instead. Seismic picking performed using autotracking method",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.",
-        "CommitDate": "2022-06-25T15:58:03+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicPickingType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -141,8 +141,9 @@
         "Code": "InterpolatedSeed",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"Mixed\" with Name=\"Mixed\" instead. Interpolated Seed used as Seismic picking method",
-        "Source": "Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.",
-        "CommitDate": "2022-06-25T15:58:03+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicPickingType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -169,9 +170,9 @@
         "Code": "PrimarySeed",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"Automatic\" with Name=\"Automatic\" instead. Primary Seed used as Seismic picking method",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.",
-        "CommitDate": "2022-06-25T15:58:03+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicPickingType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     }
   ]

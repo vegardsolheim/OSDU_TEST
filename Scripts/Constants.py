@@ -220,6 +220,7 @@ class Constants(object):
     VIRTUAL_DEFAULT_LOCATION = 'data.VirtualProperties.DefaultLocation'
     VIRTUAL_PRIORITY = 'priority'
     PATH = 'path'
+    RELATIVE_PATH = 'relative_path'
     # exceptional reference-value workbook
     OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     # Exception property names

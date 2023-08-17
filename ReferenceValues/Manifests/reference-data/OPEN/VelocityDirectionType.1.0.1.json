@@ -24,9 +24,9 @@
         "Name": "Dip-Azimuth",
         "Code": "DipAzimuth",
         "Description": "The velocity follows the Dip-Azimuth direction",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 870a2795.",
-        "CommitDate": "2023-01-28T09:42:58+00:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 5d3daef7.",
+        "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
     {
@@ -52,9 +52,9 @@
         "Name": "Vertical",
         "Code": "Vertical",
         "Description": "The velocity follows the vertical direction",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 870a2795.",
-        "CommitDate": "2023-01-28T09:42:58+00:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 5d3daef7.",
+        "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
     {
@@ -80,9 +80,9 @@
         "Name": "Horizontal",
         "Code": "Horizontal",
         "Description": "The velocity follows the horizontal direction",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 870a2795.",
-        "CommitDate": "2023-01-28T09:42:58+00:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 5d3daef7.",
+        "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     }
   ]
