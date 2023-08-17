@@ -127,6 +127,23 @@ Methodology used  for counting fossil occurrences.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for BiostratigraphicCountMethods.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [BiostratigraphicCountMethods](../../ReferenceValues/Manifests/reference-data/OPEN/BiostratigraphicCountMethods.1.0.0.json).
+* Link to the reference value workbook for &rarr; [BiostratigraphicCountMethods.1.0.0.xlsx](../../ReferenceValues/Authoring/BiostratigraphicCountMethods.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--BiostratigraphicCountMethods:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|StandardPaly200|StandardPaly200|Standard (paly - 200)|-|This method requires a 200 count of all palynomorphs (Dinocysts, Miospores, Algae, Acritarchs, other) and any further species counted post the 200 count are entered as outside of the count|Workbook ReferenceValues/Authoring/BiostratigraphicCountMethods.1.0.0.xlsx; commit SHA f9540ced.|2023-08-17T14:45:12+00:00|
+|StandardPaly300|StandardPaly300|Standard (paly - 300)|-|This method requires a 300 count of all palynomorphs (Dinocysts, Miospores, Algae, Acritarchs, other) and any further species counted post the 300 count are entered as outside of the count|Workbook ReferenceValues/Authoring/BiostratigraphicCountMethods.1.0.0.xlsx; commit SHA f9540ced.|2023-08-17T14:45:12+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # BiostratigraphicCountMethods.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

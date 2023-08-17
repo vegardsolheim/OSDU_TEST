@@ -127,6 +127,26 @@ Descriptive terms for the quality and condition of fossils within a sample.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for FossilPreservation.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FossilPreservation](../../ReferenceValues/Manifests/reference-data/OPEN/FossilPreservation.1.0.0.json).
+* Link to the reference value workbook for &rarr; [FossilPreservation.1.0.0.xlsx](../../ReferenceValues/Authoring/FossilPreservation.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--FossilPreservation:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Good|Good|Good|-|-|Workbook ReferenceValues/Authoring/FossilPreservation.1.0.0.xlsx; commit SHA e4cb811c.|2023-08-17T14:57:08+00:00|
+|Medium|Medium|Medium|-|-|Workbook ReferenceValues/Authoring/FossilPreservation.1.0.0.xlsx; commit SHA e4cb811c.|2023-08-17T14:57:08+00:00|
+|Poor|Poor|Poor|-|-|Workbook ReferenceValues/Authoring/FossilPreservation.1.0.0.xlsx; commit SHA e4cb811c.|2023-08-17T14:57:08+00:00|
+|Very%20Good|Very Good|Very Good|-|-|Workbook ReferenceValues/Authoring/FossilPreservation.1.0.0.xlsx; commit SHA e4cb811c.|2023-08-17T14:57:08+00:00|
+|Very%20poor|Very poor|Very poor|-|-|Workbook ReferenceValues/Authoring/FossilPreservation.1.0.0.xlsx; commit SHA e4cb811c.|2023-08-17T14:57:08+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # FossilPreservation.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

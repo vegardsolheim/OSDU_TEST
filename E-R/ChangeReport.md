@@ -1553,12 +1553,25 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
         31. [`osdu:wks:reference-data--FluidAdditiveUnitOfMeasure:1.0.0`](./reference-data/FluidAdditiveUnitOfMeasure.1.0.0.md)
         32. [`osdu:wks:reference-data--FluidDensityMeasurementMethod:1.0.0`](./reference-data/FluidDensityMeasurementMethod.1.0.0.md)
         33. [`osdu:wks:reference-data--FluidRheometerTempDirection:1.0.0`](./reference-data/FluidRheometerTempDirection.1.0.0.md)
-4. **Schema Fragment** (abstract)
+4. **Stratigraphy**
+    1. ChronoStratigraphy - to be able to keep multiple schemes in parallel, a new
+        1. [`osdu:wks:reference-data--ChronoStratigraphicScheme:1.0.0`](./reference-data/ChronoStratigraphicScheme.1.0.0.md) 
+           has been added with populated reference values for well-known schemes. New schema versions now refer to ChronoStratigraphicScheme for
+        2. [`osdu:wks:reference-data--ChronoStratigraphy:1.1.0`](./reference-data/ChronoStratigraphy.1.1.0.md), and
+        3. [`osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0`](./reference-data/StratigraphicColumnRankUnitType.1.1.0.md).
+    2. New reference value lists in support of Biostratigraphy:
+        1. [`osdu:wks:reference-data--BiostratigraphicCountMethods:1.0.0`](./reference-data/BiostratigraphicCountMethods.1.0.0.md)
+        2. [`osdu:wks:reference-data--BiostratigraphicDiscipline:1.0.0`](./reference-data/BiostratigraphicDiscipline.1.0.0.md) 
+        3. [`osdu:wks:reference-data--BiostratigraphicEventType:1.0.0`](./reference-data/BiostratigraphicEventType.1.0.0.md)
+        4. [`osdu:wks:reference-data--Biozone:1.0.0`](./reference-data/Biozone.1.0.0.md)
+        5. [`osdu:wks:reference-data--FossilPreservation:1.0.0`](./reference-data/FossilPreservation.1.0.0.md)
+        6. [`osdu:wks:reference-data--FossilRecovery:1.0.0`](./reference-data/FossilRecovery.1.0.0.md)
+5. **Schema Fragment** (abstract)
     1. [`osdu:wks:AbstractRemark:1.0.0`](./abstract/AbstractRemark.1.0.0.md) is a re-usable fragment, which can be
        included as single object or as part of an array of remarks.
     2. Corrected descriptions
        in [AbstractWPCActivity:1.2.1](../Guides/MigrationGuides/M20/abstract--AbstractWPCActivity.1.2.0.md).
-5. **Reference Data**
+6. **Reference Data**
     1. [`osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0`](../Guides/MigrationGuides/M20/reference-data--ParentMatchingRuleSets.1.0.0.md)
        is extended with definitions how attribute values are to be replaced during successful matches.
        The [example reference values](../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.1.0.json)
@@ -1570,3 +1583,5 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
     4. A new value set for [`ResourceLifecycleStatus`](./reference-data/ResourceLifecycleStatus.1.0.0.md) with
        recommended usage described in
        the [Schema Usage Guide](../Guides/Chapters/06-LifecycleProperties.md#62-abstract-common-resources).
+    5. All PPDM curated reference value lists have been updated to carry the AttributionAuthority "PPDM Association" (52 lists in total). 
+       [Details here](../Guides/MigrationGuides/M20/README.md#changes-in-attributionauthority-only). 

@@ -127,6 +127,26 @@ Descriptive terms for the quantity of fossils within a sample.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for FossilRecovery.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FossilRecovery](../../ReferenceValues/Manifests/reference-data/OPEN/FossilRecovery.1.0.0.json).
+* Link to the reference value workbook for &rarr; [FossilRecovery.1.0.0.xlsx](../../ReferenceValues/Authoring/FossilRecovery.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--FossilRecovery:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Good|Good|Good|-|fossils are abundant in the sample, and recovery is relatively easy. Fossils may be well-preserved, and most types are present in sufficient numbers for analysis.|Workbook ReferenceValues/Authoring/FossilRecovery.1.0.0.xlsx; commit SHA ce7e4ece.|2023-08-17T14:58:26+00:00|
+|Medium|Medium|Medium|-|fossils are present in moderate numbers, and recovery is relatively easy but still requires some effort. Fossils may be moderately-preserved, and some types may be more abundant than others.|Workbook ReferenceValues/Authoring/FossilRecovery.1.0.0.xlsx; commit SHA ce7e4ece.|2023-08-17T14:58:26+00:00|
+|Poor|Poor|Poor|-|fossils are present in low numbers and may be poorly-preserved or fragmented. Recovery can be challenging and time-consuming, and significant effort may be required to obtain enough fossils for analysis.|Workbook ReferenceValues/Authoring/FossilRecovery.1.0.0.xlsx; commit SHA ce7e4ece.|2023-08-17T14:58:26+00:00|
+|Very%20Good|Very Good|Very Good|-|fossils are extremely abundant in the sample, and recovery is very easy. Fossils are exceptionally well-preserved, and all types are present in high numbers for detailed analysis. This level of recovery is rare and highly valuable for biostratigraphic research.|Workbook ReferenceValues/Authoring/FossilRecovery.1.0.0.xlsx; commit SHA ce7e4ece.|2023-08-17T14:58:26+00:00|
+|Very%20poor|Very poor|Very poor|-|fossils are scarce or absent from the sample, and recovery is difficult or impossible. The sample may consist of mostly sediment or matrix, with only occasional and poorly-preserved fragments of fossils.|Workbook ReferenceValues/Authoring/FossilRecovery.1.0.0.xlsx; commit SHA ce7e4ece.|2023-08-17T14:58:26+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # FossilRecovery.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

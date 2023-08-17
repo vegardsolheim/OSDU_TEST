@@ -127,6 +127,29 @@ Definitions of various types of biostratigraphic events, such as the first downh
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for BiostratigraphicEventType.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 8 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [BiostratigraphicEventType](../../ReferenceValues/Manifests/reference-data/OPEN/BiostratigraphicEventType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [BiostratigraphicEventType.1.0.0.xlsx](../../ReferenceValues/Authoring/BiostratigraphicEventType.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--BiostratigraphicEventType:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|ACME|ACME|ACME|-|A term for a body of strata containing the maximum abundance of a particular taxon occurring within the stratigraphic range of that taxon|-|Workbook ReferenceValues/Authoring/BiostratigraphicEventType.1.0.0.xlsx; commit SHA 57119cc0.|2023-08-17T14:49:08+00:00|
+|FAO|FAO|FAO|-|First abundant occurrence of a species within a borehole|-|Workbook ReferenceValues/Authoring/BiostratigraphicEventType.1.0.0.xlsx; commit SHA 57119cc0.|2023-08-17T14:49:08+00:00|
+|FCO|FCO|FCO|-|First common occurrence of a species within a borehole|-|Workbook ReferenceValues/Authoring/BiostratigraphicEventType.1.0.0.xlsx; commit SHA 57119cc0.|2023-08-17T14:49:08+00:00|
+|FDO|FDO|FDO|-|First downhole occurrence of a species within a borehole|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TOP"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Authoring/BiostratigraphicEventType.1.0.0.xlsx; commit SHA 57119cc0.|2023-08-17T14:49:08+00:00|
+|LAO|LAO|LAO|-|Last abundant occurrence of a species within a borehole|-|Workbook ReferenceValues/Authoring/BiostratigraphicEventType.1.0.0.xlsx; commit SHA 57119cc0.|2023-08-17T14:49:08+00:00|
+|LCO|LCO|LCO|-|Last common occurrence of a species within a borehole|-|Workbook ReferenceValues/Authoring/BiostratigraphicEventType.1.0.0.xlsx; commit SHA 57119cc0.|2023-08-17T14:49:08+00:00|
+|LDO|LDO|LDO|-|Last downhole occurrence of a species within a borehole|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"BASE"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Authoring/BiostratigraphicEventType.1.0.0.xlsx; commit SHA 57119cc0.|2023-08-17T14:49:08+00:00|
+|LSAO|LSAO|LSAO|-|Last super-abundant occurrence of a species within a borehole|-|Workbook ReferenceValues/Authoring/BiostratigraphicEventType.1.0.0.xlsx; commit SHA 57119cc0.|2023-08-17T14:49:08+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # BiostratigraphicEventType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
