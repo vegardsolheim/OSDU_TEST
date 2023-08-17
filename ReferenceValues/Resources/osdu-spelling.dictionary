@@ -136,6 +136,7 @@ acquirecheckshot
 acr
 acrb
 acrf
+acritarchs
 acso
 actc
 acte
@@ -2317,6 +2318,7 @@ coars
 coarsening
 cobi
 cobtm
+coccolithophores
 cocf
 cocor
 codata
@@ -3336,6 +3338,8 @@ dihv
 diin
 dimater
 dimensionless
+dinocysts
+dinoflagellate
 dinotropyridine
 diof
 dioritoid
@@ -4607,6 +4611,7 @@ fampg
 fampn
 fani
 fann
+fao
 faod
 fap
 faq
@@ -4617,6 +4622,7 @@ faqiavgbsmp
 faqiid
 farad
 farb
+farinacci
 farl
 farmin
 farmout
@@ -4708,6 +4714,7 @@ fcnl
 fcnls
 fcns
 fcnss
+fco
 fcoc
 fcofst
 fcoi
@@ -4764,6 +4771,7 @@ fdlt
 fdmt
 fdn
 fdnt
+fdo
 fdp
 fdpd
 fdpi
@@ -7438,6 +7446,7 @@ lcix
 lciy
 lciz
 lcm
+lco
 lcol
 lcomp
 lcp
@@ -7737,6 +7746,7 @@ lrqi
 lrt
 ls
 lsam
+lsao
 lsarec
 lsatav
 lsatavr
@@ -7838,6 +7848,8 @@ lz
 m
 maarten
 maastrichtian
+macrofossil
+macropalaeontology
 madepth
 maentwrogian
 maer
@@ -8184,6 +8196,7 @@ micromho
 micronesia
 micronewton
 microohm
+micropalaeontology
 micropaleontologist
 micropascal
 microplug
@@ -8267,6 +8280,7 @@ minv
 minxe
 minxene
 miocene
+miospores
 miquelon
 mises
 misp
@@ -8765,6 +8779,8 @@ nakfa
 namespace
 namibia
 nammalian
+nannopalaeontology
+nannoplankton
 nanoampere
 nanocalorie
 nanocoulomb
@@ -9585,6 +9601,8 @@ paleoproterozoic
 paleozoic
 palynological
 palynologist
+palynology
+palynomorphs
 pamb
 pamc
 pamh
@@ -10494,6 +10512,7 @@ proppant
 proprietorship
 protectexistingwellsandflowlines
 proterozoic
+protists
 prototyped
 prou
 prpa
@@ -11283,6 +11302,7 @@ radcen
 radi
 radially
 radians
+radiolarians
 radiolarite
 radionuclide
 radiusofcurvature
@@ -13998,10 +14018,12 @@ substage
 substroke
 subtended
 subtends
+subzone
 sueb
 suiw
 sulfonic
 sumrecsrc
+sunzone
 supercompress
 supercompressibility
 supereon
@@ -14257,6 +14279,7 @@ tdtk
 tdtl
 tdtm
 tdtp
+tecnosci
 tedt
 telc
 teledrift
@@ -16362,6 +16385,7 @@ zncr
 znv
 znvo
 zoff
+zonation
 zp
 zpha
 zphp
