@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# StratigraphicColumnRankUnitType [Status: Pending]
+# StratigraphicColumnRankUnitType [Status: Accepted]
 The reference value type defining a column position in a stratigraphic chart, which is ordered by rank (increasing from left to right).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [StratigraphicColumnRankUnitType.1.1.0.xlsx](../../ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx)

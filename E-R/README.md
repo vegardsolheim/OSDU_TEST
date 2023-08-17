@@ -232,7 +232,7 @@ Total number of schemas in this group-type: 51
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 338
+Total number of schemas in this group-type: 345
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -256,6 +256,10 @@ Total number of schemas in this group-type: 338
 * [BasinType.1.0.0](reference-data/BasinType.1.0.0.md) &mdash; _A geologic region where an accumulation of deposited sediments has depressed or is preserved within the crust._
 * [BhaStatus.1.0.0](reference-data/BhaStatus.1.0.0.md) &mdash; _The status of the Bottom Hole Assembly. Proposed reference values: final, progress, plan, unknown_
 * [BinGridDefinitionMethodType.1.0.0](reference-data/BinGridDefinitionMethodType.1.0.0.md) &mdash; _Mathematical model describing generation of nodes for a regular grid.  Either 4 corner points using perspective transformation or P6 for origin and direction using affine operation._
+* [BiostratigraphicCountMethods.1.0.0](reference-data/BiostratigraphicCountMethods.1.0.0.md) &mdash; _Methodology used  for counting fossil occurrences._
+* [BiostratigraphicDiscipline.1.0.0](reference-data/BiostratigraphicDiscipline.1.0.0.md) &mdash; _List of biostratigraphic disciplines which are defined by the fossil group analysed, e.g., palynology._
+* [BiostratigraphicEventType.1.0.0](reference-data/BiostratigraphicEventType.1.0.0.md) &mdash; _Definitions of various types of biostratigraphic events, such as the first downhole occurrence of an event taxa._
+* [Biozone.1.0.0](reference-data/Biozone.1.0.0.md) &mdash; _Biostratigraphically defined type of WellboreIntervalSet defined by marker bio-events. Reference list of published biozones with defined age per zone. Various biozone schemas can be assigned per region._
 * [BitDullCode.1.0.0](reference-data/BitDullCode.1.0.0.md) &mdash; _The IADC bit dull codes_
 * [BitReasonPulled.1.0.0](reference-data/BitReasonPulled.1.0.0.md) &mdash; _The IADC list of reasons why a bit might have been pulled_
 * [BitType.1.0.1](reference-data/BitType.1.0.1.md) &mdash; _The general type of drilling bit used to create a wellbore interval._
@@ -291,7 +295,8 @@ Total number of schemas in this group-type: 338
 * [CementStageType.1.0.0](reference-data/CementStageType.1.0.0.md) &mdash; _Defines the Cement job stage(s). Allows combination of several stages for one Cement Job. Most conventional jobs constitute one stage._
 * [CementTOCLocateMethod.1.0.0](reference-data/CementTOCLocateMethod.1.0.0.md) &mdash; _Method of determining/measuring or estimating/calculating the Top Of Cement (TOC). TOC is the top of the Cement column._
 * [CementToolType.1.0.0](reference-data/CementToolType.1.0.0.md) &mdash; _Tool type used during Cementing._
-* [ChronoStratigraphy.1.0.0](reference-data/ChronoStratigraphy.1.0.0.md) &mdash; _The reference value type for Chronostratigraphic classification. The purpose of chronostratigraphic classification is to organize systematically the rocks forming the Earth's crust into named units (chronostratigraphic units) that represent intervals of geologic time (geochronologic units) to serve as references in narratives about Earth history including the evolution of life. Records of this kind represent chronostratigraphic units, i.e., bodies of rocks that include all rocks representative of a specific interval of geologic time, and only this time span. Chronostratigraphic units are bounded by isochronous horizons which mark specific moments of geological time. The rank (via data.ChronostratigraphicHierarchy) and relative magnitude of the units in the chronostratigraphic hierarchy are a function of the durations they represent._
+* [ChronoStratigraphicScheme.1.0.0](reference-data/ChronoStratigraphicScheme.1.0.0.md) &mdash; _ChronoStratigraphicScheme defines a scheme, which groups ChronoStratigraphy records into a consistent set. The schemes are associated to well-known publications._
+* [ChronoStratigraphy.1.1.0](reference-data/ChronoStratigraphy.1.1.0.md) &mdash; _The reference value type for Chronostratigraphic classification. The purpose of chronostratigraphic classification is to organize systematically the rocks forming the Earth's crust into named units (chronostratigraphic units) that represent intervals of geologic time (geochronologic units) to serve as references in narratives about Earth history including the evolution of life. Records of this kind represent chronostratigraphic units, i.e., bodies of rocks that include all rocks representative of a specific interval of geologic time, and only this time span. Chronostratigraphic units are bounded by isochronous horizons which mark specific moments of geological time. The rank (via data.ChronostratigraphicHierarchy) and relative magnitude of the units in the chronostratigraphic hierarchy are a function of the durations they represent._
 * [CollectionPurpose.1.0.0](reference-data/CollectionPurpose.1.0.0.md) &mdash; _A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar._
 * [ColumnBasedTableType.1.0.0](reference-data/ColumnBasedTableType.1.0.0.md) &mdash; _ColumnBasedTableType holds the values for the various possible and non exhaustive column based table types._
 * [ColumnShapeType.1.0.0](reference-data/ColumnShapeType.1.0.0.md) &mdash; _An enumeration for column shape types based on RESQML, i.e. triangular, quadrilateral, polygonal._
@@ -352,6 +357,8 @@ Total number of schemas in this group-type: 338
 * [FormationIntegrityTestResult.1.0.0](reference-data/FormationIntegrityTestResult.1.0.0.md) &mdash; _The set of outcome types from a completed Formation Integrity Test._
 * [FormationIntegrityTestType.1.0.0](reference-data/FormationIntegrityTestType.1.0.0.md) &mdash; _The list of different types of Formation Integrity Tests that can be performed._
 * [FormationPressureTestType.1.0.0](reference-data/FormationPressureTestType.1.0.0.md) &mdash; _FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Off Test, Extended Leak Off Test_
+* [FossilPreservation.1.0.0](reference-data/FossilPreservation.1.0.0.md) &mdash; _Descriptive terms for the quality and condition of fossils within a sample._
+* [FossilRecovery.1.0.0](reference-data/FossilRecovery.1.0.0.md) &mdash; _Descriptive terms for the quantity of fossils within a sample._
 * [GasReadingType.1.0.0](reference-data/GasReadingType.1.0.0.md) &mdash; _Type of gas readings associated with an operations report_
 * [GeologicalFormation.1.0.0](reference-data/GeologicalFormation.1.0.0.md) &mdash; _The name given to a body of rock having a consistent set of physical (litho-stratigraphic), temporal (chrono-stratigraphic) or fossil (bio-stratigraphic) characteristics that distinguishes it from adjacent bodies of rock, and which occupies a particular position in the layers of rock in a geographical region._
 * [GeologicUnitShapeType.1.0.0](reference-data/GeologicUnitShapeType.1.0.0.md) &mdash; _GeologicUnitShapeType holds the values for 3D shape classifications corresponding to the Energistics Shape3dExt._
@@ -514,7 +521,7 @@ Total number of schemas in this group-type: 338
 * [SpatialGeometryType.1.0.0](reference-data/SpatialGeometryType.1.0.0.md) &mdash; _Used to describe the type of spatial geometries._
 * [SpatialParameterType.1.0.0](reference-data/SpatialParameterType.1.0.0.md) &mdash; _Used to describe the type of spatial parameters._
 * [StandardsOrganisation.1.0.0](reference-data/StandardsOrganisation.1.0.0.md) &mdash; _The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energistics, etc. The main purpose is to define organisations, which provide alias names to reference-data._
-* [StratigraphicColumnRankUnitType.1.0.0](reference-data/StratigraphicColumnRankUnitType.1.0.0.md) &mdash; _The reference value type defining a column position in a stratigraphic chart, which is ordered by rank (increasing from left to right)._
+* [StratigraphicColumnRankUnitType.1.1.0](reference-data/StratigraphicColumnRankUnitType.1.1.0.md) &mdash; _The reference value type defining a column position in a stratigraphic chart, which is ordered by rank (increasing from left to right)._
 * [StratigraphicColumnValidityAreaType.1.0.0](reference-data/StratigraphicColumnValidityAreaType.1.0.0.md) &mdash; _Member where the custom stratigraphic column has been produced._
 * [StratigraphicRoleType.1.0.0](reference-data/StratigraphicRoleType.1.0.0.md) &mdash; _The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic, etc._
 * [StringClass.1.0.0](reference-data/StringClass.1.0.0.md) &mdash; _Used to describe the string classes._

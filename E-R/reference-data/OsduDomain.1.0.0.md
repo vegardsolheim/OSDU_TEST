@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# OsduDomain [Status: Pending]
+# OsduDomain [Status: Accepted]
 A multi-level domain hierarchy with a domain definition in description.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--OsduDomain:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [OsduDomain.1.0.0.xlsx](../../ReferenceValues/Authoring/OsduDomain.1.0.0.xlsx)

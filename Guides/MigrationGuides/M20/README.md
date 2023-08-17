@@ -32,6 +32,8 @@
 
 ## reference-data
 
+* [reference-data--ChronoStratigraphy:1.0.0 &rarr; reference-data--ChronoStratigraphy:1.1.0](reference-data--ChronoStratigraphy.1.0.0.md) augmented schema and re-populated list
+* [reference-data--StratigraphicColumnRankUnitType:1.0.0 &rarr; reference-data--StratigraphicColumnRankUnitType:1.1.0](reference-data--StratigraphicColumnRankUnitType.1.0.0.md) augmented schema and augmented/re-populated list
 * [reference-data--GeoPoliticalEntityType:1.0.0](reference-data--GeoPoliticalEntityType.1.0.0.md) new Block, ConcessionLease
 * [reference-data--PreferredSchemaVersion:1.0.0](reference-data--PreferredSchemaVersion.1.0.0.md) support for new types
 * [reference-data--ParentMatchingRuleSets:1.0.0](reference-data--ParentMatchingRuleSets.1.0.0.md) updated examples

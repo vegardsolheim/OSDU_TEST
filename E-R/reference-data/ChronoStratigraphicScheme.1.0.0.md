@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# ChronoStratigraphicScheme [Status: Pending]
+# ChronoStratigraphicScheme [Status: Accepted]
 ChronoStratigraphicScheme defines a scheme, which groups ChronoStratigraphy records into a consistent set. The schemes are associated to well-known publications.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ChronoStratigraphicScheme:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [ChronoStratigraphicScheme.1.0.0.xlsx](../../ReferenceValues/Published/ChronoStratigraphicScheme.1.0.0.xlsx)
