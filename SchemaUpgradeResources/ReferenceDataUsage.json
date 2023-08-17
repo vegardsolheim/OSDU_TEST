@@ -2637,6 +2637,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--OsduDomain:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--PPFGContextType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -26654,6 +26660,14 @@
     "osdu:wks:master-data--Organisation:1.2.0": [
       {
         "Path": "data.OrganisationTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ]
+  },
+  "OsduDomain": {
+    "osdu:wks:reference-data--OsduDomain:1.0.0": [
+      {
+        "Path": "data.ParentID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ]
@@ -51722,6 +51736,12 @@
       }
     ],
     "osdu:wks:reference-data--OrganisationType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--OsduDomain:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"

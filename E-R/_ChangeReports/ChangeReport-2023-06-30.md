@@ -492,6 +492,7 @@
 |&rarr; [`osdu:wks:reference-data--OperatingEnvironment:1.0.0`](../reference-data/OperatingEnvironment.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--OrderingCriteriaType:1.0.0`](../reference-data/OrderingCriteriaType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--OrganisationType:1.0.0`](../reference-data/OrganisationType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--OsduDomain:1.0.0`](../reference-data/OsduDomain.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--PPFGContextType:1.0.0`](../reference-data/PPFGContextType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--PPFGCurveFamily:1.0.0`](../reference-data/PPFGCurveFamily.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--PPFGCurveLithoType:1.0.0`](../reference-data/PPFGCurveLithoType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -945,7 +946,7 @@
 |&rarr; [`osdu:wks:reference-data--ReservoirEstimatedVolumeType:1.0.0`](../reference-data/ReservoirEstimatedVolumeType.1.0.0.md)|Changes: Differences: Different values for x-osdu-review-status|PUBLISHED|DEVELOPMENT|
  
 # Summary of New Schemas
-**Number of new Schemas: 44**
+**Number of new Schemas: 45**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -990,6 +991,7 @@
 |&rarr; [`osdu:wks:reference-data--FluidAdditiveUnitOfMeasure:1.0.0`](../reference-data/FluidAdditiveUnitOfMeasure.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--FluidDensityMeasurementMethod:1.0.0`](../reference-data/FluidDensityMeasurementMethod.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--FluidRheometerTempDirection:1.0.0`](../reference-data/FluidRheometerTempDirection.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--OsduDomain:1.0.0`](../reference-data/OsduDomain.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0`](../reference-data/ParentMatchingRuleSets.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ResourceSecurityClassification:1.0.1`](../reference-data/ResourceSecurityClassification.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--CementJob:1.0.0`](../work-product-component/CementJob.1.0.0.md)|**New schema**|PUBLISHED|-|

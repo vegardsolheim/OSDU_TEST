@@ -1523,6 +1523,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Organisation Type**<br>
   (OSDU entity type **OrganisationType** in group-type reference-data) Description: _A general category of an enterprise,  government or other industrial group._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--OrganisationType](../../E-R/reference-data/OrganisationType.1.0.0.md)
+<a name="Osdu-Domain"></a>
+* **Osdu Domain**<br>
+  (OSDU entity type **OsduDomain** in group-type reference-data) Description: _A multi-level domain hierarchy with a domain definition in description._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--OsduDomain](../../E-R/reference-data/OsduDomain.1.0.0.md)
 <a name="OSDU-Json-Extensions"></a>
 * **OSDU Json Extensions**<br>
   (OSDU entity type **OSDUJsonExtensions** in group-type reference-data) Description: _These records build the catalog of OSDU JSON extensions tags, which are known to the system._<br>
