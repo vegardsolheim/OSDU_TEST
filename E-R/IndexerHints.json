@@ -2277,6 +2277,9 @@
   "osdu:wks:reference-data--OrganisationType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--OsduDomain:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--PPFGContextType:1.0.0": {
     "data.NameAlias[]": "nested"
   },

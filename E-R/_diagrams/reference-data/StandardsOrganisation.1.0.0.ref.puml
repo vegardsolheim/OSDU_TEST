@@ -269,6 +269,7 @@ ObligationType  →  NameAlias[].DefinitionOrganisationID
 OperatingEnvironment  →  NameAlias[].DefinitionOrganisationID
 OrderingCriteriaType  →  NameAlias[].DefinitionOrganisationID
 OrganisationType  →  NameAlias[].DefinitionOrganisationID
+OsduDomain  →  NameAlias[].DefinitionOrganisationID
 PPFGContextType  →  NameAlias[].DefinitionOrganisationID
 PPFGCurveFamily  →  NameAlias[].DefinitionOrganisationID
 PPFGCurveLithoType  →  NameAlias[].DefinitionOrganisationID

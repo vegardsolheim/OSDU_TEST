@@ -15,6 +15,7 @@ A persisted collection of objects ingested in the data platform. The collection 
 * Link to &rarr; [Generated Schema PersistedCollection.1.2.0.json](../../Generated/work-product-component/PersistedCollection.1.2.0.json)
 * Link to &rarr; [Community Schema Registration Resource PersistedCollection.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/PersistedCollection.1.2.0.json)
 * Link to &rarr; [Example Record PersistedCollection.1.2.0.json](../../Examples/work-product-component/PersistedCollection.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Reservoir Management](../../Examples/WorkedExamples/ReservoirManagement/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
