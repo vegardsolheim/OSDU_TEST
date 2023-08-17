@@ -31,10 +31,10 @@
         ],
         "Code": "MeasuredDepth",
         "Description": "Measured depth is the measured distance along a wellbore path from the reference point. Unless the wellbore is perfectly aligned to the vertical plane, measured depth is not strictly a vertical measurement.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Depth_in_a_well",
-        "Source": "Workbook Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA 802adfca.",
-        "CommitDate": "2022-10-07T10:00:55+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -67,10 +67,10 @@
         ],
         "Code": "TrueVerticalDepth",
         "Description": "True vertical depth is the distance in the vertical plane from the horizontal plane of the reference datum to a point within a wellbore. TVD is not reported for wells that are deemed to be vertical and/or have no wellbore directional survey.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Depth_in_a_well",
-        "Source": "Workbook Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA 802adfca.",
-        "CommitDate": "2022-10-07T10:00:55+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -108,9 +108,9 @@
         ],
         "Code": "TrueVerticalHeight",
         "Description": "True vertical height is the distance (upwards positive) in the vertical plane above the horizontal plane of the reference datum.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA 85298ec8.",
-        "CommitDate": "2022-10-29T11:09:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -144,9 +144,9 @@
         "Code": "ELEV",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"TrueVerticalHeight\" with Name=\"TrueVerticalHeight\" instead. Measurement is in the positive vertical direction and therefore represents an elevation",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA 85298ec8.",
-        "CommitDate": "2022-10-29T11:09:22+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -180,10 +180,10 @@
         "Code": "MD",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"MeasuredDepth\" with Name=\"MeasuredDepth\" instead. Measured depth is the measured distance along a wellbore path from the reference point. Unless the wellbore is perfectly aligned to the vertical plane, measured depth is not strictly a vertical measurement.",
-        "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Depth_in_a_well",
-        "Source": "Workbook Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA 802adfca.",
-        "CommitDate": "2022-10-07T10:00:55+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -217,10 +217,10 @@
         "Code": "TVD",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"TrueVerticalDepth\" with Name=\"TrueVerticalDepth\" instead. True vertical depth is the distance in the vertical plane from the horizontal plane of the reference datum to a point within a wellbore. TVD is not reported for wells that are deemed to be vertical and/or have no wellbore directional survey.",
-        "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Depth_in_a_well",
-        "Source": "Workbook Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA 802adfca.",
-        "CommitDate": "2022-10-07T10:00:55+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     }
   ]

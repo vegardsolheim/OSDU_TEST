@@ -36,6 +36,7 @@ ConnectedSourceDataJob  →  ProjectNames[].AliasNameTypeID
 ConnectedSourceRegistryEntry  →  ProjectNames[].AliasNameTypeID
 EvaluationPlan  →  ProjectNames[].AliasNameTypeID
 IsolatedInterval  →  FacilityNameAliases[].AliasNameTypeID
+PhysicalMedia  →  NameAliases[].AliasNameTypeID
 Rig  →  FacilityNameAliases[].AliasNameTypeID
 RigUtilization  →  ProjectNames[].AliasNameTypeID
 Seismic2DInterpretationSet  →  ProjectNames[].AliasNameTypeID

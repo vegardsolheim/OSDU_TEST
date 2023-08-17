@@ -1,6 +1,6 @@
 # Reference Value Migration Resources
 
-In total 22 reference-value lists provide migration configurations:
+In total 26 reference-value lists provide migration configurations:
 
 | `kind` with Migration Configurations | Number of Configurations |
 |---|---:|
@@ -11,11 +11,15 @@ In total 22 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--ConventionalCoreType](Configurations/ConventionalCoreType.json) | 2 |
 | [osdu:wks:reference-data--CorePreservationType](Configurations/CorePreservationType.json) | 7 |
 | [osdu:wks:reference-data--DrillingReasonType](Configurations/DrillingReasonType.json) | 8 |
+| [osdu:wks:reference-data--GeoPoliticalEntityType](Configurations/GeoPoliticalEntityType.json) | 1 |
 | [osdu:wks:reference-data--MarkerType](Configurations/MarkerType.json) | 5 |
 | [osdu:wks:reference-data--PerforationGunPhasingType](Configurations/PerforationGunPhasingType.json) | 6 |
 | [osdu:wks:reference-data--ProspectType](Configurations/ProspectType.json) | 2 |
 | [osdu:wks:reference-data--QualityDataRule](Configurations/QualityDataRule.json) | 23 |
 | [osdu:wks:reference-data--QuantitativeAccuracyBand](Configurations/QuantitativeAccuracyBand.json) | 12 |
+| [osdu:wks:reference-data--ResourceCurationStatus](Configurations/ResourceCurationStatus.json) | 3 |
+| [osdu:wks:reference-data--ResourceLifecycleStatus](Configurations/ResourceLifecycleStatus.json) | 5 |
+| [osdu:wks:reference-data--ResourceSecurityClassification](Configurations/ResourceSecurityClassification.json) | 2 |
 | [osdu:wks:reference-data--SeismicEnergySourceType](Configurations/SeismicEnergySourceType.json) | 4 |
 | [osdu:wks:reference-data--SeismicFaultType](Configurations/SeismicFaultType.json) | 1 |
 | [osdu:wks:reference-data--SeismicHorizonType](Configurations/SeismicHorizonType.json) | 1 |

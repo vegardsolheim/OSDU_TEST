@@ -11,6 +11,7 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [ResourceLifecycleStatus.1.0.0.xlsx](../../ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx)
+* **Migration Guide (M20)** [`osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--ResourceLifecycleStatus.1.0.0.md)
 * Link to &rarr; [Authoring Schema ResourceLifecycleStatus.1.0.0.json](../../Authoring/reference-data/ResourceLifecycleStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema ResourceLifecycleStatus.1.0.0.json](../../Generated/reference-data/ResourceLifecycleStatus.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ResourceLifecycleStatus.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ResourceLifecycleStatus.1.0.0.json)
@@ -121,16 +122,22 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
 
 * Status: Published
 * Governance: FIXED
-* The table below shows all 4 values in the reference-values repository's manifest.
+* The table below shows all 10 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ResourceLifecycleStatus](../../ReferenceValues/Manifests/reference-data/FIXED/ResourceLifecycleStatus.1.0.0.json).
 * Link to the reference value workbook for &rarr; [ResourceLifecycleStatus.1.0.0.xlsx](../../ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx).
 
-|`id` with prefix `namespace:reference-data--ResourceLifecycleStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|ACCEPTED|ACCEPTED|ACCEPTED|-|When the ingestion process has completed successfully.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|LOADING|LOADING|LOADING|-|When the ingestion process received a request to create a resource.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|RECIEVED|RECIEVED|RECIEVED|-|After RECEIVED, the resource records are created and the content file is placed into storage.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|RESCINDED|RESCINDED|RESCINDED|-|When a resource is logically deleted from the data platform.  This means that the data, metadata, and content file(s) should not be used.|OSDU|Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--ResourceLifecycleStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|ACCEPTED|~~ACCEPTED~~|~~ACCEPTED~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Completed&quot; with Name=&quot;Completed&quot; instead. When the ingestion process has completed successfully.~~|~~OSDU~~|~~Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.~~|~~2023-07-19T09:09:36+00:00~~|~~True~~|
+|Completed|Completed|Completed|-|When the ingestion process has completed successfully and any associated content is ready for consumption. This status is applicable to all group-type records.|OSDU|Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.|2023-07-19T09:09:36+00:00|-|
+|Loading|Loading|Loading|-|When the ingestion process received a request to create a resource and loading is in progress. This lifecycle stage is applicable to all group-types.|OSDU|Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.|2023-07-19T09:09:36+00:00|-|
+|LOADING|~~LOADING~~|~~LOADING~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Loading&quot; with Name=&quot;Loading&quot; instead. When the ingestion process received a request to create a resource.~~|~~OSDU~~|~~Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.~~|~~2023-06-19T05:55:34+00:00~~|~~True~~|
+|Optimized|Optimized|Optimized|-|The content has been placed in optimized storage, i.e., in Domain Data Management Services (DDMS). This status is applicable to work-product-component group-type records.|OSDU|Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.|2023-07-19T09:09:36+00:00|-|
+|Ordered|Ordered|Ordered|-|The content related to a work-product-component is unavailable for consumption but ordered. This status is applicable to a number scenarios like 1) content uploads for large datasets, 2) content replication via, e.g., from connected data sources, or 3) commercial transactions, where data delivery has not been completed.|OSDU|Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.|2023-07-19T09:09:36+00:00|-|
+|Received|~~Received~~|~~Received~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Completed&quot; with Name=&quot;Completed&quot; instead. After &#x27;Received&#x27;, the resource records are created and the content file is placed into storage. This lifecycle stage is applicable only to work-product-component group-type records.~~|~~OSDU~~|~~Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.~~|~~2023-07-19T09:09:36+00:00~~|~~True~~|
+|RECIEVED|~~RECIEVED~~|~~RECIEVED~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Received&quot; with Name=&quot;Received&quot; instead. After RECEIVED, the resource records are created and the content file is placed into storage.~~|~~OSDU~~|~~Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.~~|~~2023-06-19T05:55:34+00:00~~|~~True~~|
+|RESCINDED|~~RESCINDED~~|~~RESCINDED~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Rescinded&quot; with Name=&quot;Rescinded&quot; instead. When a resource is logically deleted from the data platform.  This means that the data, metadata, and content file(s) should not be used.~~|~~OSDU~~|~~Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.~~|~~2023-06-19T05:55:34+00:00~~|~~True~~|
+|Rescinded|~~Rescinded~~|~~Rescinded~~|~~-~~|~~DEPRECATED: This status is never documented because &#x27;soft&#x27; deletes remove the record from the index which means that the  deleted record is no longer discoverable. Records removed with the purge operation will be removed completely, i.e., not discoverable. Previous definition: When a resource is logically deleted from the data platform.  This means that the data, metadata, and content (e.g. file(s) and/or DDMS content) should not be used.~~|~~OSDU~~|~~Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.~~|~~2023-07-19T09:09:36+00:00~~|~~True~~|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -141,6 +148,7 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) | ResourceLifecycleStatus | one |  |
+| Referred to by | [AbstractCommonResources.1.0.1](../abstract/AbstractCommonResources.1.0.1.md) | ResourceLifecycleStatus | one |  |
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |

@@ -24,7 +24,7 @@
         "Name": "Accidental sidetrack",
         "Code": "AccidentalSidetrack",
         "Description": "Wellbore was accidentally drilled from parent wellbore - unintentional sidetrack",
-        "AttributionAuthority": "Shell",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
@@ -52,7 +52,7 @@
         "Name": "Bypass",
         "Code": "Bypass",
         "Description": "Recover the original trajectory",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
@@ -80,7 +80,7 @@
         "Name": "Collision risk",
         "Code": "CollisionRisk",
         "Description": "Wellbore drilled to address anti-collision risk of previous wellbore. Redirected to avoid collision with an existing wellbore.",
-        "AttributionAuthority": "Shell",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
@@ -108,7 +108,7 @@
         "Name": "Deviation control",
         "Code": "DeviationControl",
         "Description": "Wellbore constructed to resolve wellbore trajectory problem e.g. off plan",
-        "AttributionAuthority": "Shell",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
@@ -136,7 +136,7 @@
         "Name": "Hole condition",
         "Code": "HoleCondition",
         "Description": "Wellbore constructed due to hole condition issues in previous wellbore",
-        "AttributionAuthority": "Shell",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
@@ -164,7 +164,7 @@
         "Name": "Locator hole",
         "Code": "LocatorHole",
         "Description": "Wellbore drilled as subsurface locator",
-        "AttributionAuthority": "Shell",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
@@ -192,7 +192,7 @@
         "Name": "Main wellbore",
         "Code": "MainWellbore",
         "Description": "Initial Wellbore planned for the Well",
-        "AttributionAuthority": "Shell",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
@@ -220,7 +220,7 @@
         "Name": "New target",
         "Code": "NewTarget",
         "Description": "Wellbore constructed to drill to changed/new subsurface target location",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
@@ -248,7 +248,7 @@
         "Name": "Lateral Leg",
         "Code": "LateralLeg",
         "Description": "Wellbore constructed as a leg in a multi-lateral well",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
@@ -276,7 +276,7 @@
         "Name": "Pilot Hole",
         "Code": "PilotHole",
         "Description": "Wellbore drilled as a small diameter pilot hole",
-        "AttributionAuthority": "Shell",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
@@ -311,7 +311,7 @@
         ],
         "Code": "ProgramChange",
         "Description": "Wellbore constructed due to change in well programme",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
@@ -339,7 +339,7 @@
         "Name": "Respud",
         "Code": "Respud",
         "Description": "Initial wellbore for re-spudded well e.g. previous well lost due to surface hole problem",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
@@ -374,7 +374,7 @@
         ],
         "Code": "SidetrackDueToFish",
         "Description": "Wellbore drilled due to previous wellbore being lost due to equipment left in hole.",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
@@ -409,7 +409,7 @@
         ],
         "Code": "Unspecified",
         "Description": "Reason for Wellbore not known",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }

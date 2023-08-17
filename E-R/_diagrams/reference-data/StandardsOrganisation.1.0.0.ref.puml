@@ -36,6 +36,7 @@ ConnectedSourceDataJob  →  ProjectNames[].DefinitionOrganisationID
 ConnectedSourceRegistryEntry  →  ProjectNames[].DefinitionOrganisationID
 EvaluationPlan  →  ProjectNames[].DefinitionOrganisationID
 IsolatedInterval  →  FacilityNameAliases[].DefinitionOrganisationID
+PhysicalMedia  →  NameAliases[].DefinitionOrganisationID
 Rig  →  FacilityNameAliases[].DefinitionOrganisationID
 RigUtilization  →  ProjectNames[].DefinitionOrganisationID
 Seismic2DInterpretationSet  →  ProjectNames[].DefinitionOrganisationID

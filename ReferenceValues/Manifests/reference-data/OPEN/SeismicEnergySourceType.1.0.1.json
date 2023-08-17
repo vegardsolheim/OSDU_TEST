@@ -24,10 +24,10 @@
         "Name": "Air gun",
         "Code": "AirGun",
         "Description": "Compressed air is released from a chamber towed by a ship. Originally developed by Bolt Technology.",
-        "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://wiki.seg.org/wiki/Air_Gun",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -53,10 +53,10 @@
         "Name": "Air gun.Cage",
         "Code": "AirGun.Cage",
         "Description": "An air gun in a perforated steel cage to reduce the bubble effect.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Cage",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -89,10 +89,10 @@
         ],
         "Code": "Explosion.Cord",
         "Description": "An explosive rope. A detonation at one end starts an explosion wave traveling down the cord, detonating other explosives that may be attached to the cord.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Detonating_cord",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -118,9 +118,9 @@
         "Name": "Explosion.Dynamite",
         "Code": "Explosion.Dynamite",
         "Description": "A high energy chemical explosive.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -146,10 +146,9 @@
         "Name": "Vibrator.Electromagnetic",
         "Code": "Vibrator.Electromagnetic",
         "Description": "Vibrations are created by a electromagnetic linear motor.",
-        "AttributionAuthority": "PPDM Members",
-        "AttributionPublication": "https://seismic-mechatronics.com/seismic-sources/",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -175,10 +174,10 @@
         "Name": "Vibrator.Electromechanical",
         "Code": "Vibrator.Electromechanical",
         "Description": "Vibrations are created by a electromechanical device.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://seismic-mechatronics.com/seismic-sources/",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -203,8 +202,9 @@
       "data": {
         "Name": "Explosion",
         "Code": "Explosion",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -237,10 +237,10 @@
         ],
         "Code": "AirGun.GasGun",
         "Description": "A seismic energy source in which a mixture of propane or butane with oxygen or air is exploded under the water.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Gas_exploder",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -265,8 +265,9 @@
       "data": {
         "Name": "Implosion",
         "Code": "Implosion",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -292,10 +293,10 @@
         "Name": "Weight drop.Inclined impactor",
         "Code": "WeightDrop.InclinedImpactor",
         "Description": "A vehicle-transported surface seismic source wherein an impact mass is propelled along the shooting path to strike an earth-contacting base plate at a predetermined angle.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://www.osti.gov/biblio/6264161-control-system-inclined-impact-type-surface-seismic-source",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -321,9 +322,9 @@
         "Name": "Air gun.Mini-shallow air gun",
         "Code": "AirGun.MiniShallowAirGun",
         "Description": "An air gun designed for shallow exploration.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -356,9 +357,9 @@
         ],
         "Code": "WeightDrop.PShooter",
         "Description": "A weight-drop system with additional acceleration provided by a spring and designed to work at a very fast rate.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -383,8 +384,9 @@
       "data": {
         "Name": "Plasma Sound",
         "Code": "PlasmaSound",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -410,10 +412,10 @@
         "Name": "Plasma sound.Sparker",
         "Code": "PlasmaSound.Sparker",
         "Description": "The discharge between two electrodes in salt water generates heat to vaporize the water (to plasma) which then condenses to create an implosion.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Sparker",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -439,10 +441,10 @@
         "Name": "Vibrator",
         "Code": "Vibrator",
         "Description": "A seismic method in which a vibrator is used as an energy source to generate a controlled wave train",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Vibroseis_or_vibroseis",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -468,10 +470,10 @@
         "Name": "Vibrator.Vibroseis",
         "Code": "Vibrator.Vibroseis",
         "Description": "A seismic method in which a vibrator is used as an energy source to generate a controlled wave train. Developed by Conoco, but the term Vibroseis is no longer a trademark.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Vibroseis_or_vibroseis",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -497,10 +499,10 @@
         "Name": "Implosion.Water gun",
         "Code": "Implosion.WaterGun",
         "Description": "A seismic source that propels a slug of water into the water mass, producing an implosive effect.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Watergun",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -525,8 +527,9 @@
       "data": {
         "Name": "Weight drop",
         "Code": "WeightDrop",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -552,10 +555,10 @@
         "Name": "Weight drop.Whacker",
         "Code": "WeightDrop.Whacker",
         "Description": "An earth impactor used as a seismic source for shallow-penetration studies.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Whacker",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -582,9 +585,9 @@
         "Code": "Airgun",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AirGun\" with Name=\"AirGun\" instead. Compressed air is released from a chamber towed by a ship. Originally developed by Bolt Technology.",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -611,9 +614,9 @@
         "Code": "Dynamite",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"Explosion.Dynamite\" with Name=\"Explosion.Dynamite\" instead. A high energy chemical explosive.",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -640,9 +643,9 @@
         "Code": "Vibroseis",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"Vibrator.Vibroseis\" with Name=\"Vibrator.Vibroseis\" instead. Uses oscillating mass coupled to Earth's surface onshore.",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -669,9 +672,9 @@
         "Code": "Watergun",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"Implosion.WaterGun\" with Name=\"Implosion.WaterGun\" instead. A seismic source that propels a slug of water into the water mass, producing an implosive effect.",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 02e50c4f.",
-        "CommitDate": "2022-10-07T13:54:57+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     }
   ]

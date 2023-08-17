@@ -31,7 +31,7 @@
         ],
         "Code": "ClingWrap",
         "Description": "Core wrapped in plastic or cling wrap",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -59,7 +59,7 @@
         "Name": "Cling wrap and wax seal",
         "Code": "ClingWrapAndWaxSeal",
         "Description": "Combination of cling-wrap and wax-sealed. Will be cling-wrapped first such as plastic cling-wrap.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -87,7 +87,7 @@
         "Name": "Fiberglass sleeve",
         "Code": "FiberglassSleeve",
         "Description": "The core is wrapped in glass-reinforced plastic.",
-        "AttributionAuthority": "PPDM Members",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -115,7 +115,7 @@
         "Name": "Foam injection",
         "Code": "FoamInjection",
         "Description": "Core injected with foam",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -143,7 +143,7 @@
         "Name": "Foil wrap and wax seal",
         "Code": "FoilWrapAndWaxSeal",
         "Description": "Combination of foil-wrap and wax-sealed. Will be foil-wrapped first such as aluminum foil.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -171,7 +171,7 @@
         "Name": "Gypsum",
         "Code": "Gypsum",
         "Description": "Core injected with Gypsum.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -199,7 +199,7 @@
         "Name": "Mineral oil coat",
         "Code": "MineralOilCoat",
         "Description": "Preserved in mineral oil typically for shale samples reserved for rock mechanics",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -227,7 +227,7 @@
         "Name": "No preservation",
         "Code": "NoPreservation",
         "Description": "Non-preserved, standard core.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -255,7 +255,7 @@
         "Name": "Resin coat",
         "Code": "ResinCoat",
         "Description": "Core coated in resin",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -283,7 +283,7 @@
         "Name": "Teflon encapsulation",
         "Code": "TeflonEncapsulation",
         "Description": "Sample is wrapped in a teflon sleeve with a screen on one or both ends.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -311,7 +311,7 @@
         "Name": "Wax seal",
         "Code": "WaxSeal",
         "Description": "Core sealed in wax, either with or without inner barrel.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -340,7 +340,7 @@
         "Code": "ClingWrapWaxSealed",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"ClingWrapAndWaxSeal\" with Name=\"ClingWrapAndWaxSeal\" instead. Combination of cling-wrap and wax-sealed. Will be cling-wrapped first such as plastic cling-wrap.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -369,7 +369,7 @@
         "Code": "Cryogenic",
         "InactiveIndicator": true,
         "Description": "Core is maintained at a freezing condition typically for saturated fluids.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -398,7 +398,7 @@
         "Code": "FoamInjected",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"FoamInjection\" with Name=\"FoamInjection\" instead. Core injected with foam",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -427,7 +427,7 @@
         "Code": "FoilWrapWaxSealed",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"FoilWrapAndWaxSeal\" with Name=\"FoilWrapAndWaxSeal\" instead. Combination of foil-wrap and wax-sealed. Will be foil-wrapped first such as aluminum foil.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -456,7 +456,7 @@
         "Code": "MineralOil",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"MineralOilCoat\" with Name=\"MineralOilCoat\" instead. Preserved in mineral oil typically for shale samples reserved for rock mechanics",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -485,7 +485,7 @@
         "Code": "ResinCoated",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"ResinCoat\" with Name=\"ResinCoat\" instead. Core coated in resin",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -514,7 +514,7 @@
         "Code": "Standard",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"NoPreservation\" with Name=\"NoPreservation\" instead. Non-preserved, standard core.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
@@ -543,7 +543,7 @@
         "Code": "WaxSealed",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"WaxSeal\" with Name=\"WaxSeal\" instead. Core sealed in wax, either with or without inner barrel.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
