@@ -44,286 +44,23 @@ Here is the simple use case:
 
 ![VolumeTableExample.png](Illustrations/VolumeTableExample.png)
 
-ReservoirEstimatedVolumes does not mix In-Place volumes and Estimated Ultimate Recoverable volumes - they are split into different records.
+ReservoirEstimatedVolumes does not mix In-Place volumes and Estimated Ultimate Recoverable volumes - they are split into
+different records.
 
-### 1. Table "as is"
-
-<details>
-<summary markdown="span"><code>EstimatedVolumeTypeID</code> Definition in ReservoirEstimatedVolumes</summary>
-
-<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.EstimatedVolumeTypeID)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "EstimatedVolumeTypeID": "namespace:reference-data--ReservoirEstimatedVolumeType:EstimatedInPlaceVolumes:"
-  }
-}
-```
-</details>
-
-#### 1.1. Column Definition
-
-In the example we declare a string column as first column
- 
-<details>
-<summary markdown="span">First Column Definition embedded in <code>ReservoirEstimatedVolumes</code></summary>
-
-<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.Volumes.Columns[0])</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "Volumes": {
-      "Columns": [
-        {
-          "ValueType": "string",
-          "ValueCount": 1,
-          "ColumnName": "In-Place Volumes",
-          "PropertyType": {},
-          "RelationshipTargetKind": "osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:"
-        }
-      ]
-    }
-  }
-}
-```
-</details>
-
-It is referring to reference values declared in [reference-data--ReservoirEstimatedVolumePropertyType](../../../E-R/reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md)
-The 4 value columns are declared
-
-<details>
-<summary markdown="span">2. Unit of Measure Column Definition</summary>
-
-<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.Volumes.Columns[1])</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "Volumes": {
-      "Columns": [
-        {
-          "ValueType": "string",
-          "ValueCount": 1,
-          "ColumnName": "UoM",
-          "PropertyType": {},
-          "RelationshipTargetKind": "osdu:wks:reference-data--UnitOfMeasure:"
-        }
-      ]
-    }
-  }
-}
-```
-</details>
-
-Note that the example units do not exist as Energistics does not publish standard or reservoir condition volumes
-
-<details>
-<summary markdown="span">3. P10 Column Definition</summary>
-
-<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.Volumes.Columns[2])</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "Volumes": {
-      "Columns": [
-        {
-          "ValueType": "number",
-          "ValueCount": 1,
-          "ColumnName": "P10",
-          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:",
-          "PropertyType": {
-            "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:",
-            "Name": "volume"
-          },
-          "FacetIDs": [
-            {
-              "FacetTypeID": "namespace:reference-data--FacetType:statistics:",
-              "FacetRoleID": "namespace:reference-data--FacetRole:P10:"
-            },
-            {
-              "FacetTypeID": "namespace:reference-data--FacetType:condition:",
-              "FacetRoleID": "namespace:reference-data--FacetRole:surface:"
-            }
-          ]
-        }
-      ]
-    }
-  }
-}
-```
-</details>
-
-<details>
-<summary markdown="span">4. P50 Column Definition</summary>
-
-<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.Volumes.Columns[3])</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "Volumes": {
-      "Columns": [
-        {
-          "ValueType": "number",
-          "ValueCount": 1,
-          "ColumnName": "P50",
-          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:",
-          "PropertyType": {
-            "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:",
-            "Name": "volume"
-          },
-          "FacetIDs": [
-            {
-              "FacetTypeID": "namespace:reference-data--FacetType:statistics:",
-              "FacetRoleID": "namespace:reference-data--FacetRole:P50:"
-            },
-            {
-              "FacetTypeID": "namespace:reference-data--FacetType:condition:",
-              "FacetRoleID": "namespace:reference-data--FacetRole:surface:"
-            }
-          ]
-        }
-      ]
-    }
-  }
-}
-```
-</details>
-
-<details>
-<summary markdown="span">5. P90 Column Definition</summary>
-
-<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.Volumes.Columns[4])</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "Volumes": {
-      "Columns": [
-        {
-          "ValueType": "number",
-          "ValueCount": 1,
-          "ColumnName": "P50",
-          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:",
-          "PropertyType": {
-            "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:",
-            "Name": "volume"
-          },
-          "FacetIDs": [
-            {
-              "FacetTypeID": "namespace:reference-data--FacetType:statistics:",
-              "FacetRoleID": "namespace:reference-data--FacetRole:P90:"
-            },
-            {
-              "FacetTypeID": "namespace:reference-data--FacetType:condition:",
-              "FacetRoleID": "namespace:reference-data--FacetRole:surface:"
-            }
-          ]
-        }
-      ]
-    }
-  }
-}
-```
-</details>
-
-#### 1.2. Value Table
-
-The value table below, referring to the `Columns` declarations:
-
-<details>
-<summary markdown="span">Value table embedded in <code>ReservoirEstimatedVolumes</code></summary>
-
-<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes.json#only.data.Volumes.ColumnSize|ColumnValues)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "Volumes": {
-      "ColumnSize": 2,
-      "ColumnValues": [
-        {
-          "StringColumn": [
-            "namespace:reference-data--ReservoirEstimatedVolumePropertyType:TotalGas:",
-            "namespace:reference-data--ReservoirEstimatedVolumePropertyType:Oil:"
-          ],
-          "UndefinedValueRows": []
-        },
-        {
-          "StringColumn": [
-            "namespace:reference-data--UnitOfMeasure:bscf:",
-            "namespace:reference-data--UnitOfMeasure:mmsbbl:"
-          ],
-          "UndefinedValueRows": []
-        },
-        {
-          "NumberColumn": [
-            1064.1,
-            1753.0
-          ],
-          "UndefinedValueRows": []
-        },
-        {
-          "NumberColumn": [
-            699.0,
-            1271.0
-          ],
-          "UndefinedValueRows": []
-        },
-        {
-          "NumberColumn": [
-            424.1,
-            773.2
-          ],
-          "UndefinedValueRows": []
-        }
-      ]
-    }
-  }
-}
-```
-</details>
-
-The table of values may **_not_** be embedded the ReservoirEstimatedVolumes record but only stored in content, e.g. in a 
-CSV file or spreadsheet associated via `data.Datasets[]`. Then the `data.Volumes[].Columns[].ColumnName` allow the
-association between `data.Volumes[].Columns[]` definitions and dataset columns.
-
----
-
-[Back to TOC](#TOC)
-
-
-#### 1.3 Pro and Con
-
-1. Pro
-   1. The table is reflecting the original state of the content spreadsheet.
-   2. No additional columns are added.
-2. Con
-   1. The unit context for the columns is inhomogeneous, thus hard to consume safely
-      1. By convention here, the unit context is given by column index 2 and applies to the entire row, contrary to the ColumnBasedTable expectation.
-      2. The absent UnitOfMeasureID in Columns[1] may be misunderstood to mean the numbers are unitless.
-
----
-
-[Back to TOC](#TOC)
-
-### 2. Table UoM Homogenized
+### Columns with Homogeneous UnitOfMeasure Context
 
 The spreadsheet is altered such that the columns have a well-defined unit context. The probability columns are
-replicated until all have homogenous unit contexts, in out example 2:
+replicated until all have homogenous unit contexts:
 
 | In-Place Volumes                                                         | P10 bscf | P10 mmsbbl | P50 bscf | P50 mmsbbl | P90 bscf | P90 mmsbbl |
 |--------------------------------------------------------------------------|----------|------------|----------|------------|----------|------------|
 | namespace:reference-data--ReservoirEstimatedVolumePropertyType:TotalGas: | 1064.1   | absent     | 699.0    | absent     | 424.1    | absent     |
 | namespace:reference-data--ReservoirEstimatedVolumePropertyType:Oil:      | absent   | 1753.0     | absent   | 1271.0     | absent   | 773.2      |
 
-#### 2.1. Column Definition 
+#### Column Definition 
 
 <details>
-<summary markdown="span">2.1 First Column Definition embedded in <code>ReservoirEstimatedVolumes</code></summary>
+<summary markdown="span">First Column Definition embedded in <code>ReservoirEstimatedVolumes</code></summary>
 
 <OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes-homogeneous.json#only.data.Volumes.Columns[0])</OsduImportJSON>
 
@@ -350,7 +87,7 @@ Compared to the original table, the unit of measure is now included in the colum
 
 
 <details>
-<summary markdown="span">2.1 Value Column P10 with mscf unit embedded in <code>ReservoirEstimatedVolumes</code></summary>
+<summary markdown="span">Value Column P10 with mscf unit embedded in <code>ReservoirEstimatedVolumes</code></summary>
 
 <OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes-homogeneous.json#only.data.Volumes.Columns[1])</OsduImportJSON>
 
@@ -388,7 +125,7 @@ Compared to the original table, the unit of measure is now included in the colum
 </details>
 
 <details>
-<summary markdown="span">2.1 Value Column P10 with mmsbbl unit embedded in <code>ReservoirEstimatedVolumes</code></summary>
+<summary markdown="span">Value Column P10 with mmsbbl unit embedded in <code>ReservoirEstimatedVolumes</code></summary>
 
 <OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes-homogeneous.json#only.data.Volumes.Columns[2])</OsduImportJSON>
 
@@ -427,9 +164,9 @@ Compared to the original table, the unit of measure is now included in the colum
 
 Similar pairs of columns are created for P50 and P90.
 
-#### 2.2. Value Table
+#### Value Table
 
-Compared to 1. the first value column is identical:
+The first value column is identical to the source table:
 
 <details>
 <summary markdown="span">Value table embedded in <code>ReservoirEstimatedVolumes</code></summary>
@@ -514,187 +251,4 @@ The number columns, however, appear as replicated with homogeneous unit context 
 
 P50 and P90 are very similar.
 
-#### 2.3. Pro and Con
-
-1. Pro
-   1. The columns have now declared a unit context satisfying the ColumnBasedTable design expectations.
-   2. The row structure is kept.
-2. Con
-   1. The table is no longer original, additional columns have been added.
-   2. The table contains undefined values - supported by the design though.
-
 ---
-
-[Back to TOC](#TOC)
-
-### 3. Table Transposed
-
-When transposing the original table, homogeneous unit contexts for columns are achieved:
-
-| In-Place Volume Probabilities            | TotalGas | Oil    |
-|------------------------------------------|----------|--------|
-| namespace:reference-data--FacetRole:P10: | 1064.1   | 1753.0 |
-| namespace:reference-data--FacetRole:P50: | 699.0    | 1271.0 |
-| namespace:reference-data--FacetRole:P90: | 424.1    | 773.2  |
-
-#### 3.1. Column Definition
-
-We end up with a relatively compact column definition:
-
-<details>
-<summary markdown="span">3.1 Probability Column Definition embedded in <code>ReservoirEstimatedVolumes</code></summary>
-
-<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes-transposed.json#only.data.Volumes.Columns[0])</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "Volumes": {
-      "Columns": [
-        {
-          "ValueType": "string",
-          "ValueCount": 1,
-          "ColumnName": "In-Place Volume Probabilities",
-          "PropertyType": {},
-          "RelationshipTargetKind": "osdu:wks:reference-data--FacetRole:"
-        }
-      ]
-    }
-  }
-}
-```
-</details>
-
-We need a hack for the relationship to ReservoirEstimatedVolumePropertyType values. We use the Code as ColumnName and declare RelationshipTargetKind to combine then as the relationship target:
-
-<details>
-<summary markdown="span">3.1 TotalGas Column Definition embedded in <code>ReservoirEstimatedVolumes</code></summary>
-
-<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes-transposed.json#only.data.Volumes.Columns[1])</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "Volumes": {
-      "Columns": [
-        {
-          "ValueType": "number",
-          "ValueCount": 1,
-          "ColumnName": "TotalGas",
-          "RelationshipTargetKind": "osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:",
-          "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:bscf:",
-          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:",
-          "PropertyType": {
-            "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:",
-            "Name": "volume"
-          },
-          "FacetIDs": [
-            {
-              "FacetTypeID": "namespace:reference-data--FacetType:condition:",
-              "FacetRoleID": "namespace:reference-data--FacetRole:surface:"
-            }
-          ]
-        }
-      ]
-    }
-  }
-}
-```
-</details>
-
-<details>
-<summary markdown="span">3.1 Oil Column Definition embedded in <code>ReservoirEstimatedVolumes</code></summary>
-
-<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes-transposed.json#only.data.Volumes.Columns[2])</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "Volumes": {
-      "Columns": [
-        {
-          "ValueType": "number",
-          "ValueCount": 1,
-          "ColumnName": "Oil",
-          "RelationshipTargetKind": "osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:",
-          "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:mmsbbl:",
-          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:",
-          "PropertyType": {
-            "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:",
-            "Name": "volume"
-          },
-          "FacetIDs": [
-            {
-              "FacetTypeID": "namespace:reference-data--FacetType:condition:",
-              "FacetRoleID": "namespace:reference-data--FacetRole:surface:"
-            }
-          ]
-        }
-      ]
-    }
-  }
-}
-```
-</details>
-
-
-#### 3.2. Value Table
-
-The Value table is straight forward
-
-<details>
-<summary markdown="span">Value table (transposed) embedded in <code>ReservoirEstimatedVolumes</code></summary>
-
-<OsduImportJSON>[Open the full example record.](work-product-component/ReservoirEstimatedVolumes-transposed.json#only.data.Volumes.ColumnSize|ColumnValues)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "Volumes": {
-      "ColumnSize": 3,
-      "ColumnValues": [
-        {
-          "StringColumn": [
-            "namespace:reference-data--FacetRole:P10:",
-            "namespace:reference-data--FacetRole:P50:",
-            "namespace:reference-data--FacetRole:P90:"
-          ],
-          "UndefinedValueRows": []
-        },
-        {
-          "NumberColumn": [
-            1064.1,
-            699,
-            424.1
-          ],
-          "UndefinedValueRows": []
-        },
-        {
-          "NumberColumn": [
-            1753,
-            1271,
-            773.2
-          ],
-          "UndefinedValueRows": []
-        }
-      ]
-    }
-  }
-}
-```
-</details>
-
-
-
-#### 3.3. Pro and Con
-
-1. Pro
-   1. Homogeneous unit context for the columns is achieved.
-2. Con
-   1. The table is transposed and has little in common with the original content.
-   2. The relationship to the ReservoirEstimatedVolumePropertyType is broken. The column value type is number, thus the
-      use of RelationshipTargetKind is surprisingly creative and may not be understood by the consumers.
-
----
-
-[Back to TOC](#TOC)
