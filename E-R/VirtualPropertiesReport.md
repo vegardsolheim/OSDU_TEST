@@ -221,7 +221,33 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--CalculationMethodType:1.0.0](reference-data/CalculationMethodType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--CatalogMapStateType:1.0.0](reference-data/CatalogMapStateType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--CellShapeType:1.0.0](reference-data/CellShapeType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementConstantGasMethod:1.0.0](reference-data/CementConstantGasMethod.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementEvalLogType:1.0.0](reference-data/CementEvalLogType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementExcessVolCalcMethod:1.0.0](reference-data/CementExcessVolCalcMethod.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementFluidProductName:1.0.0](reference-data/CementFluidProductName.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementFluidType:1.0.0](reference-data/CementFluidType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementGasFoamType:1.0.0](reference-data/CementGasFoamType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementJobQuality:1.0.0](reference-data/CementJobQuality.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--CementJobType:1.0.0](reference-data/CementJobType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementMassUnitType:1.0.0](reference-data/CementMassUnitType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementMixFluidType:1.0.0](reference-data/CementMixFluidType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementMudType:1.0.0](reference-data/CementMudType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementPlacementMethod:1.0.0](reference-data/CementPlacementMethod.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementPlugBaseSupportType:1.0.0](reference-data/CementPlugBaseSupportType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementPlugStatusType:1.0.0](reference-data/CementPlugStatusType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementPlugType:1.0.0](reference-data/CementPlugType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementPumpEquipmentType:1.0.0](reference-data/CementPumpEquipmentType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementPumpThroughEquipmentType:1.0.0](reference-data/CementPumpThroughEquipmentType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementShoeTestType:1.0.0](reference-data/CementShoeTestType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementSlurryClass:1.0.0](reference-data/CementSlurryClass.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementSlurryMixMethod:1.0.0](reference-data/CementSlurryMixMethod.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementSlurryType:1.0.0](reference-data/CementSlurryType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementSqueezeMethod:1.0.0](reference-data/CementSqueezeMethod.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementSqueezeObjective:1.0.0](reference-data/CementSqueezeObjective.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementSqueezeType:1.0.0](reference-data/CementSqueezeType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementStageType:1.0.0](reference-data/CementStageType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementTOCLocateMethod:1.0.0](reference-data/CementTOCLocateMethod.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--CementToolType:1.0.0](reference-data/CementToolType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ChronoStratigraphy:1.0.0](reference-data/ChronoStratigraphy.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--CollectionPurpose:1.0.0](reference-data/CollectionPurpose.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ColumnBasedTableType:1.0.0](reference-data/ColumnBasedTableType.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -268,12 +294,19 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--FacilityType:1.0.0](reference-data/FacilityType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--FaultThrowType:1.0.0](reference-data/FaultThrowType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--FeatureType:1.0.0](reference-data/FeatureType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--FluidAdditiveConcUnitOfMeasure:1.0.0](reference-data/FluidAdditiveConcUnitOfMeasure.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--FluidAdditiveConcentrationType:1.0.0](reference-data/FluidAdditiveConcentrationType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--FluidAdditiveFormulationType:1.0.0](reference-data/FluidAdditiveFormulationType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--FluidAdditiveName:1.0.0](reference-data/FluidAdditiveName.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--FluidAdditiveUnitOfMeasure:1.0.0](reference-data/FluidAdditiveUnitOfMeasure.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--FluidContactType:1.0.0](reference-data/FluidContactType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--FluidDensityMeasurementMethod:1.0.0](reference-data/FluidDensityMeasurementMethod.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--FluidPhaseType:1.0.0](reference-data/FluidPhaseType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--FluidPropertyFacetName:1.0.0](reference-data/FluidPropertyFacetName.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--FluidPropertyName:1.0.0](reference-data/FluidPropertyName.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--FluidRheologicalModelType:1.0.0](reference-data/FluidRheologicalModelType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--FluidRheologicalModelType:1.0.1](reference-data/FluidRheologicalModelType.1.0.1.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--FluidRheometerTempDirection:1.0.0](reference-data/FluidRheometerTempDirection.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--FluidRole:1.0.0](reference-data/FluidRole.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--FluidType:1.0.0](reference-data/FluidType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--FluidType:1.0.1](reference-data/FluidType.1.0.1.md) |  - | data.Name | No location defined in schema|
@@ -564,6 +597,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.0.0](work-product-component/AquiferInterpretation.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.1.0](work-product-component/AquiferInterpretation.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.2.0](work-product-component/AquiferInterpretation.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.0.0](work-product-component/CementJob.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.0.0](work-product-component/ColumnBasedTable.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.1.0](work-product-component/ColumnBasedTable.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.2.0](work-product-component/ColumnBasedTable.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|

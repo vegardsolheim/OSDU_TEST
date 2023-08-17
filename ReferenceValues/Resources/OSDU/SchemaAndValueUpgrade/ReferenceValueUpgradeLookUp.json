@@ -16,6 +16,18 @@
           "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         }
+      ],
+      "osdu:wks:reference-data--FluidAdditiveName:1.0.0": [
+        {
+          "Path": "data.AdditiveRoleID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product-component--CementJob:1.0.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveRoleID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
       ]
     }
   },
@@ -210,6 +222,18 @@
       "osdu:wks:master-data--PlannedCementJob:1.2.0": [
         {
           "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ],
+      "osdu:wks:reference-data--FluidAdditiveName:1.0.0": [
+        {
+          "Path": "data.AdditiveTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product-component--CementJob:1.0.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         }
       ]
@@ -1388,6 +1412,12 @@
         }
       ],
       "osdu:wks:work-product-component--AquiferInterpretation:1.2.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
+      "osdu:wks:work-product-component--CementJob:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -3633,6 +3663,12 @@
         }
       ],
       "osdu:wks:work-product-component--AquiferInterpretation:1.2.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
+      "osdu:wks:work-product-component--CementJob:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -6029,6 +6065,16 @@
         }
       ],
       "osdu:wks:work-product-component--AquiferInterpretation:1.2.0": [
+        {
+          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        },
+        {
+          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product-component--CementJob:1.0.0": [
         {
           "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -9074,6 +9120,12 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         }
       ],
+      "osdu:wks:work-product-component--CementJob:1.0.0": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
       "osdu:wks:work-product-component--FormationIntegrityTest:1.0.0": [
         {
           "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
@@ -9584,6 +9636,12 @@
         }
       ],
       "osdu:wks:master-data--WellboreOpening:1.2.0": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product-component--CementJob:1.0.0": [
         {
           "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"

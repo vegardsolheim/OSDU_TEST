@@ -29,6 +29,9 @@ left to right direction
 class "MudBaseType" <<reference-data>>
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "CementJob" <<work-product-component>> {
+CementStages[].OriginalMudTypeID
+}
 class "FormationIntegrityTest" <<work-product-component>> {
 MudBaseType
 }

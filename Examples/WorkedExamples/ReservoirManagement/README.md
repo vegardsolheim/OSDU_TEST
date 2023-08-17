@@ -83,7 +83,9 @@ replicated until all have homogenous unit contexts:
 ```
 </details>
 
-Compared to the original table, the unit of measure is now included in the column definition:
+It is referring to reference values declared in 
+[reference-data--ReservoirEstimatedVolumePropertyType](../../../E-R/reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md).
+Compared to the original table, the unit of measure is included in the column definition and homogenous for each column:
 
 
 <details>
@@ -249,6 +251,12 @@ The number columns, however, appear as replicated with homogeneous unit context 
 ```
 </details>
 
-P50 and P90 are very similar.
+P50 and P90 are very similar, see [entire example record](./work-product-component/ReservoirEstimatedVolumes-homogeneous.json).
+
+---
+
+The table of values may not be embedded the ReservoirEstimatedVolumes record but only stored in content, e.g. in a
+CSV file or spreadsheet associated via `data.Datasets[]`. Then the `data.Volumes[].Columns[].ColumnName` allow the
+association between `data.Volumes[].Columns[]` definitions and dataset columns.
 
 ---
