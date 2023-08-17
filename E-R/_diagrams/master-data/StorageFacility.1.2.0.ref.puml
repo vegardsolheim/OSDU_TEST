@@ -24,12 +24,14 @@ skinparam class {
 }
 package "StorageFacility Referenced-by View" <<rectangle>>
 {
-class "<size:16>StorageFacility</size>" as StorageFacility <<master-data>>
+class "<size:24>StorageFacility</size>" as StorageFacility <<master-data>>
 left to right direction
 class "StorageFacility" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractStorageLocation" <<abstract>> {
+PhysicalMedia  →  CurrentStorageLocation.StorageFacilityID
+PhysicalMedia  →  PreviousStorageLocations[].StorageFacilityID
 RockSample  →  SampleStorageLocations[].StorageFacilityID
 }
 }
@@ -42,6 +44,9 @@ class "FileCollection·SEGB" <<dataset>> {
 StorageFacilityID
 }
 class "FileCollection·SEGD" <<dataset>> {
+StorageFacilityID
+}
+class "FileCollection·SEGY" <<dataset>> {
 StorageFacilityID
 }
 }

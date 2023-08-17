@@ -105,9 +105,9 @@
     "ResourceHostRegionIDs": [
       "namespace:reference-data--OSDURegion:AWSEastUSA:"
     ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "NameAliases": [
@@ -292,7 +292,7 @@
         "Keys": [
           {
             "ObjectParameterKey": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
-            "TimeIndexParameterKey": "2020-02-13",
+            "TimeIndexParameterKey": "11:13:15.55+02:00",
             "ParameterKey": "Example Internal Parameter Key",
             "IntegerParameterKey": 2,
             "StringParameterKey": "Example String Parameter Key"

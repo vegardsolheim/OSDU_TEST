@@ -169,6 +169,7 @@
     "OperatingEnvironment.1.0.0",
     "OrderingCriteriaType.1.0.0",
     "OrganisationType.1.0.0",
+    "OsduDomain.1.0.0",
     "PPFGContextType.1.0.0",
     "PPFGCurveFamily.1.0.0",
     "PPFGCurveLithoType.1.0.0",
@@ -180,7 +181,7 @@
     "ParameterKind.1.0.0",
     "ParameterRole.1.0.0",
     "ParameterType.1.0.0",
-    "ParentMatchingRuleSets.1.0.0",
+    "ParentMatchingRuleSets.1.1.0",
     "PerforationCentralizationMethodType.1.0.0",
     "PerforationConveyedMethod.1.0.0",
     "PerforationGunCarrierCategory.1.0.0",
@@ -227,7 +228,6 @@
     "ReservoirType.1.0.0",
     "ResourceCurationStatus.1.0.0",
     "ResourceLifecycleStatus.1.0.0",
-    "ResourceSecurityClassification.1.0.0",
     "RigType.1.0.0",
     "RiskCategory.1.0.1",
     "RiskConsequenceCategory.1.0.0",
@@ -343,6 +343,7 @@
     "CRS_CT",
     "DataQualityRuleSet.1.0.0",
     "ExternalUnitOfMeasure.1.0.0",
+    "OsduDomain.1.0.0",
     "SeismicGeometryType.1.0.2",
     "UnitOfMeasureConfiguration.1.0.0"
   ]

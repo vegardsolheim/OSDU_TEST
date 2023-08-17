@@ -34,7 +34,7 @@ Total number of schemas in this group-type: 67
 * [AbstractBusinessRule.1.0.0](abstract/AbstractBusinessRule.1.0.0.md) &mdash; _The business rule is a collection of one or more data rule sets with their run status as well as a collection of individual rules with their run status._
 * [AbstractColumnBasedTable.1.1.0](abstract/AbstractColumnBasedTable.1.1.0.md) &mdash; _The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize) included by types carrying embedded table properties. Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [AbstractColumnLayerGridPatch.1.0.0](abstract/AbstractColumnLayerGridPatch.1.0.0.md) &mdash; _The group of elements which all column grid layers (ijk or unstructured) contain_
-* [AbstractCommonResources.1.0.0](abstract/AbstractCommonResources.1.0.0.md) &mdash; _Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._
+* [AbstractCommonResources.1.0.1](abstract/AbstractCommonResources.1.0.1.md) &mdash; _Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._
 * [AbstractCompressionInfo.1.1.0](abstract/AbstractCompressionInfo.1.1.0.md) &mdash; _A schema fragment containing information about the compression applied. This is typically included for types supporting compression in the dataset group-type._
 * [AbstractContact.1.1.0](abstract/AbstractContact.1.1.0.md) &mdash; _An object with properties that describe a specific person or other point-of-contact (like an email distribution list) that is relevant in this context (like a given data set or business project). The contact specified may be either internal or external to the organisation (something denoted via the Organisation object that is referenced). Note that some properties contain personally identifiable information, so it might not be appropriate to populate all properties in all scenarios._
 * [AbstractContent.1.0.0](abstract/AbstractContent.1.0.0.md) &mdash; _The common properties used in content schemas._
@@ -87,10 +87,10 @@ Total number of schemas in this group-type: 67
 * [AbstractTechnicalAssurance.1.2.0](abstract/AbstractTechnicalAssurance.1.2.0.md) &mdash; _Describes a record's overall suitability for general business consumption based on level of trust._
 * [AbstractUnstructuredColumnLayerGridPatch.1.0.0](abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md) &mdash; _Definition of a collection of polyhedra which are only organized by column. Only an abstract group type in order to be reused in GPGrid._
 * [AbstractUnstructuredGridPatch.1.0.0](abstract/AbstractUnstructuredGridPatch.1.0.0.md) &mdash; _Definition of a collection of polyhedra which are not organized in any dimension. Only an abstract group type in order to be reused in GPGrid._
-* [AbstractVectorHeaderMapping.1.0.0](abstract/AbstractVectorHeaderMapping.1.0.0.md) &mdash; _Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header._
+* [AbstractVectorHeaderMapping.1.1.0](abstract/AbstractVectorHeaderMapping.1.1.0.md) &mdash; _Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header._
 * [AbstractWellboreDrillingReason.1.1.0](abstract/AbstractWellboreDrillingReason.1.1.0.md) &mdash; _Purpose for drilling a wellbore, which often is an indication of the level of risk._
 * [AbstractWorkProductComponent.1.1.0](abstract/AbstractWorkProductComponent.1.1.0.md) &mdash; _Generic reference object containing the universal properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
-* [AbstractWPCActivity.1.2.0](abstract/AbstractWPCActivity.1.2.0.md) &mdash; _The activity abstraction included by projects (master-data) and work-product-component group-type specialisations._
+* [AbstractWPCActivity.1.2.1](abstract/AbstractWPCActivity.1.2.1.md) &mdash; _The activity abstraction included by work-product-component group-type entities, which want to expose generic 'Activity' behaviour._
 * [AbstractWPCGroupType.1.2.0](abstract/AbstractWPCGroupType.1.2.0.md) &mdash; _Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
 
 ---
@@ -120,7 +120,7 @@ Total number of schemas in this group-type: 1
 
 ## "dataset" Group-Type Schemas
 
-Total number of schemas in this group-type: 24
+Total number of schemas in this group-type: 25
 
 &rarr; [Usage Guide documentation for group type `dataset`, Chapter 2.3 Dataset](../Guides/Chapters/02-GroupType.md#23-dataset)
 
@@ -146,8 +146,9 @@ Total number of schemas in this group-type: 24
 * [FileCollection.SEGA.1.0.0](dataset/FileCollection.SEGA.1.0.0.md) &mdash; _A representation for a SEG Format A dataset represented as a set of files or tape reels containing seismic field trace recordings or processed traces. The format description is provided by the 1967 paper  https://seg.org/Portals/0/SEG/News%20and%20Resources/Technical%20Standards/seg_a_b_ex.pdf._
 * [FileCollection.SEGB.1.0.0](dataset/FileCollection.SEGB.1.0.0.md) &mdash; _A representation for a SEG Format B dataset represented as a set of files or tape reels containing seismic field trace recordings or processed traces. The format description is provided by the 1967 paper  https://seg.org/Portals/0/SEG/News%20and%20Resources/Technical%20Standards/seg_a_b_ex.pdf._
 * [FileCollection.SEGD.1.1.0](dataset/FileCollection.SEGD.1.1.0.md) &mdash; _A generic representation for  SEGD dataset represented as set of files, e.g. representing original tape reels._
-* [FileCollection.SEGY.1.1.0](dataset/FileCollection.SEGY.1.1.0.md) &mdash; _A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels._
+* [FileCollection.SEGY.1.2.0](dataset/FileCollection.SEGY.1.2.0.md) &mdash; _A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels._
 * [FileCollection.Slb.OpenZGY.1.1.0](dataset/FileCollection.Slb.OpenZGY.1.1.0.md) &mdash; _The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation._
+* [PhysicalMedia.1.0.0](dataset/PhysicalMedia.1.0.0.md) &mdash; _A dataset record representing physical (non-digital) media, for example tape reels, tape cassettes, paper hard copies, prints, which are located in some warehouse represented by a StorageFacility._
 
 ---
 
@@ -169,7 +170,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 50
+Total number of schemas in this group-type: 51
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -177,7 +178,7 @@ Total number of schemas in this group-type: 50
 * [ActivityTemplate.1.1.0](master-data/ActivityTemplate.1.1.0.md) &mdash; _Description of one type of activity, e.g., a work-step in a workflow._
 * [ActivityTemplateArc.1.1.0](master-data/ActivityTemplateArc.1.1.0.md) &mdash; _An 'arc' establishing a link between ActivityTemplate output and input parameters._
 * [Agreement.1.1.0](master-data/Agreement.1.1.0.md) &mdash; _A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data._
-* [Basin.1.1.0](master-data/Basin.1.1.0.md) &mdash; _A natural geographic area covering a single depositional system._
+* [Basin.1.2.0](master-data/Basin.1.2.0.md) &mdash; _A natural geographic area covering a single depositional system._
 * [BHARun.1.1.0](master-data/BHARun.1.1.0.md) &mdash; _A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole._
 * [BoundaryFeature.1.1.0](master-data/BoundaryFeature.1.1.0.md) &mdash; _An interface between two geological objects, such as horizons and faults. It is a surface object._
 * [CasingDesign.1.1.0](master-data/CasingDesign.1.1.0.md) &mdash; _The design of the Casing in a wellbore_
@@ -214,6 +215,7 @@ Total number of schemas in this group-type: 50
 * [SeismicProcessingProject.1.3.0](master-data/SeismicProcessingProject.1.3.0.md) &mdash; _A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (binning or bin grid), which is a work product component, although it typically defines a single binning.  A processing project may merge data from multiple field surveys, so it is not required to be equated to a single field survey.  Original processing and re-processing activities generate separate and independent processing projects._
 * [StorageFacility.1.2.0](master-data/StorageFacility.1.2.0.md) &mdash; _A generic storage facility for e.g., core and rock or fluid samples, seismic tapes, etc._
 * [SurveyProgram.1.2.0](master-data/SurveyProgram.1.2.0.md) &mdash; _The plan for obtaining directional survey data by survey sections, acquired during a drilling campaign or later post-drilling work._
+* [UserProfile.1.0.0](master-data/UserProfile.1.0.0.md) &mdash; _A user profile for an individual using the OSDU data platform. This profile represents one given instance of the user activation._
 * [Well.1.3.0](master-data/Well.1.3.0.md) &mdash; _The origin of a set of wellbores._
 * [WellActivity.1.2.0](master-data/WellActivity.1.2.0.md) &mdash; _A Well Activity is a operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well._
 * [WellActivityProgram.1.1.0](master-data/WellActivityProgram.1.1.0.md) &mdash; _A complete description of an Activity Program for a unique or a set of Well(s) and/or Wellbore(s)_
@@ -230,7 +232,7 @@ Total number of schemas in this group-type: 50
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 304
+Total number of schemas in this group-type: 305
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -362,12 +364,13 @@ Total number of schemas in this group-type: 304
 * [OperatingEnvironment.1.0.0](reference-data/OperatingEnvironment.1.0.0.md) &mdash; _The geographic environment in which operations occur or data is collected._
 * [OrderingCriteriaType.1.0.0](reference-data/OrderingCriteriaType.1.0.0.md) &mdash; _Enumeration used to specify the order of  GeologicalUnitOccurrenceInterpretation_
 * [OrganisationType.1.0.0](reference-data/OrganisationType.1.0.0.md) &mdash; _A general category of an enterprise,  government or other industrial group._
+* [OsduDomain.1.0.0](reference-data/OsduDomain.1.0.0.md) &mdash; _A multi-level domain hierarchy with a domain definition in description._
 * [OSDUJsonExtensions.1.0.0](reference-data/OSDUJsonExtensions.1.0.0.md) &mdash; _These records build the catalog of OSDU JSON extensions tags, which are known to the system._
 * [OSDURegion.1.0.0](reference-data/OSDURegion.1.0.0.md) &mdash; _Used to describe the OSDU regions._
 * [ParameterKind.1.0.0](reference-data/ParameterKind.1.0.0.md) &mdash; _ParameterKind describes the value type of the parameter. Known values are integer, double, string, timestamp, subActivity, dataObject._
 * [ParameterRole.1.0.0](reference-data/ParameterRole.1.0.0.md) &mdash; _Reference value type describing how an activity  parameter was used by an activity, such as input, output, control, constraint, agent, predecessor activity, successor activity._
 * [ParameterType.1.0.0](reference-data/ParameterType.1.0.0.md) &mdash; _Used to describe the type of parameters._
-* [ParentMatchingRuleSets.1.0.0](reference-data/ParentMatchingRuleSets.1.0.0.md) &mdash; _Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching._
+* [ParentMatchingRuleSets.1.1.0](reference-data/ParentMatchingRuleSets.1.1.0.md) &mdash; _Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching._
 * [PerforationCentralizationMethodType.1.0.0](reference-data/PerforationCentralizationMethodType.1.0.0.md) &mdash; _The Perforating Gun Centralization Method Type used in a perforation interval._
 * [PerforationConveyedMethod.1.0.0](reference-data/PerforationConveyedMethod.1.0.0.md) &mdash; _Equipment type used to run perforation equipment downhole._
 * [PerforationGunCarrierCategory.1.0.0](reference-data/PerforationGunCarrierCategory.1.0.0.md) &mdash; _The Perforating Gun Category used in a perforation interval._
@@ -426,7 +429,7 @@ Total number of schemas in this group-type: 304
 * [ReservoirType.1.0.0](reference-data/ReservoirType.1.0.0.md) &mdash; _The type of hydrocarbon reservoir described (Could be conventional or oil sands deposit - Could also refers to the reason: administrative reasons or for geologic definitions._
 * [ResourceCurationStatus.1.0.0](reference-data/ResourceCurationStatus.1.0.0.md) &mdash; _Used to describe the resource curation statuses._
 * [ResourceLifecycleStatus.1.0.0](reference-data/ResourceLifecycleStatus.1.0.0.md) &mdash; _Used to describe the resource lifecycle statuses, where the resource is in the process to ingest and release it._
-* [ResourceSecurityClassification.1.0.0](reference-data/ResourceSecurityClassification.1.0.0.md) &mdash; _Used to describe the resource security classifications._
+* [ResourceSecurityClassification.1.0.1](reference-data/ResourceSecurityClassification.1.0.1.md) &mdash; _~~DEPRECATED: This security classification is merely decorative; the security classification associated to the legal.legaltags[] is evaluated by platform services instead. Please refer to the platform Security and Compliance Legal service which maintains the securityClassification property on legal tags. Previously:  Used to describe the resource security classifications.~~_
 * [RigType.1.0.0](reference-data/RigType.1.0.0.md) &mdash; _Types of Drilling Rigs. Possible reference values: Barge, Coiled Tubing, Floater, Jackup, Land, Platform, Semi_Submersible, Unknown_
 * [RiskCategory.1.0.1](reference-data/RiskCategory.1.0.1.md) &mdash; _Proposed reference values: hydraulics, mechanical, time related, wellbore stability, directional drilling, bit, equipment failure, completion, casing, other, HSE, unknown_
 * [RiskConsequenceCategory.1.0.0](reference-data/RiskConsequenceCategory.1.0.0.md) &mdash; _Consequence category of the risk for possible effects on Asset, Business & Reputation, Environment, Health & Safety…_

@@ -8,6 +8,10 @@
   "osdu:wks:dataset--FileCollection.SEGY:1.1.0": [
     "osdu:wks:dataset--FileCollection.SEGY:1.0.0"
   ],
+  "osdu:wks:dataset--FileCollection.SEGY:1.2.0": [
+    "osdu:wks:dataset--FileCollection.SEGY:1.0.0",
+    "osdu:wks:dataset--FileCollection.SEGY:1.1.0"
+  ],
   "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0": [
     "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0"
   ],
@@ -32,6 +36,10 @@
   ],
   "osdu:wks:master-data--Basin:1.1.0": [
     "osdu:wks:master-data--Basin:1.0.0"
+  ],
+  "osdu:wks:master-data--Basin:1.2.0": [
+    "osdu:wks:master-data--Basin:1.0.0",
+    "osdu:wks:master-data--Basin:1.1.0"
   ],
   "osdu:wks:master-data--BoundaryFeature:1.1.0": [
     "osdu:wks:master-data--BoundaryFeature:1.0.0"
@@ -353,6 +361,9 @@
   "osdu:wks:reference-data--MarkerType:1.0.1": [
     "osdu:wks:reference-data--MarkerType:1.0.0"
   ],
+  "osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0": [
+    "osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0"
+  ],
   "osdu:wks:reference-data--PerforationGunPhasingType:1.0.1": [
     "osdu:wks:reference-data--PerforationGunPhasingType:1.0.0"
   ],
@@ -372,6 +383,9 @@
   "osdu:wks:reference-data--QualityDataRuleSet:2.0.1": [
     "osdu:wks:reference-data--QualityDataRuleSet:1.0.0",
     "osdu:wks:reference-data--QualityDataRuleSet:2.0.0"
+  ],
+  "osdu:wks:reference-data--ResourceSecurityClassification:1.0.1": [
+    "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0"
   ],
   "osdu:wks:reference-data--RiskCategory:1.0.1": [
     "osdu:wks:reference-data--RiskCategory:1.0.0"

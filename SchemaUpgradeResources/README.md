@@ -3,13 +3,14 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 283 configurations defined.
+There are 287 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
 |[osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0](dataset/FileCollection.Bluware.OpenVDS.1.1.0.json)|_Default_|
 |[osdu:wks:dataset--FileCollection.SEGD:1.1.0](dataset/FileCollection.SEGD.1.1.0.json)|_Default_|
 |[osdu:wks:dataset--FileCollection.SEGY:1.1.0](dataset/FileCollection.SEGY.1.1.0.json)|_Default_|
+|[osdu:wks:dataset--FileCollection.SEGY:1.2.0](dataset/FileCollection.SEGY.1.2.0.json)|_Default_|
 |[osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0](dataset/FileCollection.Slb.OpenZGY.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--ActivityPlan:1.1.0](master-data/ActivityPlan.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--ActivityPlan:1.2.0](master-data/ActivityPlan.1.2.0.json)|_Default_|
@@ -18,6 +19,7 @@ There are 283 configurations defined.
 |[osdu:wks:master-data--Agreement:1.1.0](master-data/Agreement.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--BHARun:1.1.0](master-data/BHARun.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Basin:1.1.0](master-data/Basin.1.1.0.json)|_Default_|
+|[osdu:wks:master-data--Basin:1.2.0](master-data/Basin.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--BoundaryFeature:1.1.0](master-data/BoundaryFeature.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--CasingDesign:1.1.0](master-data/CasingDesign.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--ConnectedSourceDataJob:1.1.0](master-data/ConnectedSourceDataJob.1.1.0.json)|_Default_|
@@ -108,12 +110,14 @@ There are 283 configurations defined.
 |[osdu:wks:reference-data--LogCurveFamily:1.1.0](reference-data/LogCurveFamily.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--LogCurveType:1.1.0](reference-data/LogCurveType.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--MarkerType:1.0.1](reference-data/MarkerType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0](reference-data/ParentMatchingRuleSets.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--PerforationGunPhasingType:1.0.1](reference-data/PerforationGunPhasingType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--PlugType:1.0.1](reference-data/PlugType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--QualityDataRule:1.1.0](reference-data/QualityDataRule.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--QualityDataRule:1.1.1](reference-data/QualityDataRule.1.1.1.json)|_Default_|
 |[osdu:wks:reference-data--QualityDataRuleSet:2.0.0](reference-data/QualityDataRuleSet.2.0.0.json)|**Customized**|
 |[osdu:wks:reference-data--QualityDataRuleSet:2.0.1](reference-data/QualityDataRuleSet.2.0.1.json)|_Default_|
+|[osdu:wks:reference-data--ResourceSecurityClassification:1.0.1](reference-data/ResourceSecurityClassification.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--RiskCategory:1.0.1](reference-data/RiskCategory.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--RiskDiscipline:1.0.1](reference-data/RiskDiscipline.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--RiskHierarchyLevel:1.0.1](reference-data/RiskHierarchyLevel.1.0.1.json)|_Default_|

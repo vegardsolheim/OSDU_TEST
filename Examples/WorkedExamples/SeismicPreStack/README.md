@@ -574,7 +574,7 @@ additional steps which include Tau-P filtering, pre-stack depth migration, and t
     "Datasets": [
       {
         "id": "surrogate-key:file-1",
-        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.1.0",
+        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.2.0",
         "acl": {
           "owners": [
             "data.volve.owners@volve.volve-company.com"
@@ -985,7 +985,7 @@ Offset. The gathers are available for testing.
     "Datasets": [
       {
         "id": "surrogate-key:file-1",
-        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.1.0",
+        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.2.0",
         "acl": {
           "owners": [
             "data.volve.owners@volve.volve-company.com"

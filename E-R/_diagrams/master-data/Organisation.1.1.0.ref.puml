@@ -29,6 +29,9 @@ left to right direction
 class "Organisation" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
+abstract "AbstractAliasNames" <<abstract>> {
+PhysicalMedia  →  NameAliases[].DefinitionOrganisationID
+}
 abstract "AbstractContact" <<abstract>> {
 OperationsReport  →  JobContact[].OrganisationID
 Reservoir  →  BusinessAssociate.OrganisationID
@@ -141,6 +144,8 @@ StorageFacility  →  NameAliases[].DefinitionOrganisationID
 StorageFacility  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SurveyProgram  →  NameAliases[].DefinitionOrganisationID
 SurveyProgram  →  TechnicalAssurances[].Reviewers[].OrganisationID
+UserProfile  →  NameAliases[].DefinitionOrganisationID
+UserProfile  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Well  →  NameAliases[].DefinitionOrganisationID
 Well  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellActivity  →  NameAliases[].DefinitionOrganisationID
@@ -332,6 +337,7 @@ ObligationType  →  NameAlias[].DefinitionOrganisationID
 OperatingEnvironment  →  NameAlias[].DefinitionOrganisationID
 OrderingCriteriaType  →  NameAlias[].DefinitionOrganisationID
 OrganisationType  →  NameAlias[].DefinitionOrganisationID
+OsduDomain  →  NameAlias[].DefinitionOrganisationID
 PPFGContextType  →  NameAlias[].DefinitionOrganisationID
 PPFGCurveFamily  →  NameAlias[].DefinitionOrganisationID
 PPFGCurveLithoType  →  NameAlias[].DefinitionOrganisationID
@@ -508,6 +514,8 @@ WorkflowPersonaType  →  NameAlias[].DefinitionOrganisationID
 WorkflowUsageType  →  NameAlias[].DefinitionOrganisationID
 }
 abstract "AbstractStorageLocation" <<abstract>> {
+PhysicalMedia  →  CurrentStorageLocation.StorageOrganisationID
+PhysicalMedia  →  PreviousStorageLocations[].StorageOrganisationID
 RockSample  →  SampleStorageLocations[].StorageOrganisationID
 }
 abstract "AbstractTechnicalAssurance" <<abstract>> {
@@ -703,6 +711,10 @@ SampleOwnerID
 }
 class "SurveyProgram" <<master-data>> {
 SurveySections[].SurveyCompanyID
+}
+class "UserProfile" <<master-data>> {
+UserCompanyID
+UserDataGovernanceRoles[].OrganisationID
 }
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>

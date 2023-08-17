@@ -36,10 +36,10 @@
         ],
         "Code": "Conventional",
         "Description": "Standard or routine cylindrical continuous core.",
-        "AttributionAuthority": "OSDU",
         "AttributionPublication": "wiki.aapg.org/Conventional_coring",
-        "Source": "Workbook ReferenceValues/Published/ConventionalCoreType.1.0.1.xlsx; commit SHA e3194af4.",
-        "CommitDate": "2023-01-07T16:11:21+00:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ConventionalCoreType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -72,9 +72,9 @@
         ],
         "Code": "FullClosure",
         "Description": "This coring system for unconsolidated sediments has a special device to close the barrel before the assembly is lifted off the bottom of the hole.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook ReferenceValues/Published/ConventionalCoreType.1.0.1.xlsx; commit SHA e3194af4.",
-        "CommitDate": "2023-01-07T16:11:21+00:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ConventionalCoreType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -112,9 +112,9 @@
         ],
         "Code": "Piston",
         "Description": "A heavily weighted core tube is dropped into the seabed; a piston inside the tube creates a vacuum that draws the unconsolidated sediment upward into the tube.",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ConventionalCoreType.1.0.1.xlsx; commit SHA e3194af4.",
-        "CommitDate": "2023-01-07T16:11:21+00:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ConventionalCoreType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -147,9 +147,9 @@
         ],
         "Code": "Pressure",
         "Description": "The coring system holds the core at the reservoir pressure, thus retaining all fluids in the core.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook ReferenceValues/Published/ConventionalCoreType.1.0.1.xlsx; commit SHA e3194af4.",
-        "CommitDate": "2023-01-07T16:11:21+00:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ConventionalCoreType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -182,9 +182,9 @@
         ],
         "Code": "RubberSleeve",
         "Description": "The core barrel has an inner rubber sleeve to aid in recovering unconsolidated or highly fractured rock.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook ReferenceValues/Published/ConventionalCoreType.1.0.1.xlsx; commit SHA e3194af4.",
-        "CommitDate": "2023-01-07T16:11:21+00:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ConventionalCoreType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -217,9 +217,9 @@
         ],
         "Code": "Sponge",
         "Description": "The core barrel has a sponge liner that traps the reservoir oil while allowing gas and water to escape.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook ReferenceValues/Published/ConventionalCoreType.1.0.1.xlsx; commit SHA e3194af4.",
-        "CommitDate": "2023-01-07T16:11:21+00:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ConventionalCoreType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -244,9 +244,9 @@
       "data": {
         "Name": "Unspecified",
         "Code": "Unspecified",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook ReferenceValues/Published/ConventionalCoreType.1.0.1.xlsx; commit SHA e3194af4.",
-        "CommitDate": "2023-01-07T16:11:21+00:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ConventionalCoreType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -273,9 +273,9 @@
         "Code": "ConventionalCore",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"Conventional\" with Name=\"Conventional\" instead. Standard or routine cylindrical continuous core, typically cut in 2.375-5.5 inch diameters, and in 6 or 9 metre core barrel lengths.",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ConventionalCoreType.1.0.1.xlsx; commit SHA e3194af4.",
-        "CommitDate": "2023-01-07T16:11:21+00:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ConventionalCoreType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -314,9 +314,9 @@
         "Code": "DropCore",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"Piston\" with Name=\"Piston\" instead. Shallow sediment cores typically collected for geo-technical reasons, for example, rig stability or rig leg penetration.",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ConventionalCoreType.1.0.1.xlsx; commit SHA e3194af4.",
-        "CommitDate": "2023-01-07T16:11:21+00:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ConventionalCoreType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     }
   ]

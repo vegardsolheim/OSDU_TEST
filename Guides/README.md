@@ -26,6 +26,9 @@
   * [2.1 Master Data](Chapters/02-GroupType.md#21-master-data)
   * [2.2 Reference Data](Chapters/02-GroupType.md#22-reference-data)
   * [2.3 Dataset](Chapters/02-GroupType.md#23-dataset)
+    * [2.3.1 File, FileCollection on the Platform](Chapters/02-GroupType.md#231-file-filecollection-on-the-platform)
+    * [2.3.2 Connected External Data Sources](Chapters/02-GroupType.md#232-connected-external-data-sources)
+    * [2.3.3 Physical Media](Chapters/02-GroupType.md#233-physical-media)
   * [2.4 Work Product Component](Chapters/02-GroupType.md#24-work-product-component)
     * [2.4.1 Content References](Chapters/02-GroupType.md#241-content-references)
     * [2.4.2 Content and Content Transformations](Chapters/02-GroupType.md#242-content-and-content-transformations)
@@ -100,8 +103,8 @@
     * [6.1.9 Record `tags`](Chapters/06-LifecycleProperties.md#619-record-tags)
     * [6.1.10 Frame of Reference `meta[]`](Chapters/06-LifecycleProperties.md#6110-frame-of-reference-meta)
   * [6.2 Abstract Common Resources](Chapters/06-LifecycleProperties.md#62-abstract-common-resources)
-    * [6.2.1 ResourceCurationStatus](Chapters/06-LifecycleProperties.md#621-resourcecurationstatus)
-    * [6.2.2 ResourceLifecycleStatus](Chapters/06-LifecycleProperties.md#622-resourcelifecyclestatus)
+    * [6.2.1 ResourceLifecycleStatus](Chapters/06-LifecycleProperties.md#621-resourcelifecyclestatus)
+    * [6.2.2 ResourceCurationStatus](Chapters/06-LifecycleProperties.md#622-resourcecurationstatus)
     * [6.2.3 ExistenceKind](Chapters/06-LifecycleProperties.md#623-existencekind)
     * [6.2.4 Domain Object Lifecycle Status](Chapters/06-LifecycleProperties.md#624-domain-object-lifecycle-status)
     * [6.2.5 Source](Chapters/06-LifecycleProperties.md#625-source)
@@ -135,6 +138,7 @@
   * [9.7 SeismicTraceData Content](Chapters/09-SeismicProjectsAndRelatedData.md#97-seismictracedata-content)
     * [9.7.1 Original Content](Chapters/09-SeismicProjectsAndRelatedData.md#971-original-content)
       * [9.7.1.1 Textual Header Recommendation](Chapters/09-SeismicProjectsAndRelatedData.md#9711-textual-header-recommendation)
+      * [9.7.1.2 SEG-Y Parsing Challenges](Chapters/09-SeismicProjectsAndRelatedData.md#9712-seg-y-parsing-challenges)
     * [9.7.2 Optimized Content](Chapters/09-SeismicProjectsAndRelatedData.md#972-optimized-content)
   * [9.8 Seismic Interpretation Representations](Chapters/09-SeismicProjectsAndRelatedData.md#98-seismic-interpretation-representations)
   * [9.9 4D/Timelapse](Chapters/09-SeismicProjectsAndRelatedData.md#99-4dtimelapse)
@@ -227,6 +231,9 @@
     * [Appendix D.4.1 Schema Upgrade](Chapters/93-OSDU-Schemas.md#appendix-d41-schema-upgrade)
     * [Appendix D.4.2 Reference Value Upgrade](Chapters/93-OSDU-Schemas.md#appendix-d42-reference-value-upgrade)
   * [Appendix D.5 Schema Version Management/Configuration](Chapters/93-OSDU-Schemas.md#appendix-d5-schema-version-managementconfiguration)
+  * [Appendix D.6 Index Extensions](Chapters/93-OSDU-Schemas.md#appendix-d6-index-extensions)
+    * [Appendix D.6.1 Entity Schema versus Index Schema](Chapters/93-OSDU-Schemas.md#appendix-d61-entity-schema-versus-index-schema)
+    * [Appendix D.6.2 Index Extensibility](Chapters/93-OSDU-Schemas.md#appendix-d62-index-extensibility)
 
 # Appendix
 

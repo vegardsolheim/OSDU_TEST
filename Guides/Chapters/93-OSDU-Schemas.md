@@ -580,6 +580,35 @@ under LOCAL governance and therefore only considered as example for local modifi
 schema version (kind) or pay attention to the minimum and maximum schema version restrictions set up by the platform
 owner/operator.
 
+## Appendix D.6 Index Extensions
+
+### Appendix D.6.1 Entity Schema versus Index Schema
+
+The [Indexer system service](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexerService.md)
+uses the schema definitions registered with the 
+[Schema service](https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/docs/SchemaService-OSDU.md)
+as the basis for the indexing schema. The index schema is not identical to the Storage record schema but a transformed
+version of the original schema. Notable differences are:
+
+* GeoJSON Wgs84Coordinates are transformed and simplified into Elastic's spatial query structures. These are similar to
+  GeoJSON's geometry collection but not identical.
+* Nested objects transformed into flattened properties; property names are altered and concatenated using a dot (`.`) as
+  separator.
+* Arrays of objects are - by default - not indexed for search, except when decorated by `x-osdu-indexing` instructions.
+  For details, see [Appendix D.3.3 `x-osdu-indexing` - Indexing Hints](./93-OSDU-Schemas.md#appendix-d33-x-osdu-indexing-indexing-hints).
+
+### Appendix D.6.2 Index Extensibility
+
+From milestone M18 (v0.19.0) on, an index schema extension mechanism is introduced, initially as experimental feature, which has to be 
+[enabled explicitly](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/PreviewFeatures.md).
+
+Index extensibility is configurable by platform owners/operators via reference values, 
+[reference-data--IndexPropertyPathConfiguration](../../E-R/reference-data/IndexPropertyPathConfiguration.1.0.0.md). 
+The mechanism is explained with worked examples in the 
+[IndexExtensions section](../../Examples/WorkedExamples/IndexExtensions/README.md). For troubleshooting hints, please 
+refer to the 
+[Indexer Service Tutorial](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexerService.md).
+
 ---
 
 ## Links

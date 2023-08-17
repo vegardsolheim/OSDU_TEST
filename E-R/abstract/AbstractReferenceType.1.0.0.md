@@ -217,12 +217,14 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [OperatingEnvironment.1.0.0](../reference-data/OperatingEnvironment.1.0.0.md) | allOf | one |  |
 | Included by | [OrderingCriteriaType.1.0.0](../reference-data/OrderingCriteriaType.1.0.0.md) | allOf | one |  |
 | Included by | [OrganisationType.1.0.0](../reference-data/OrganisationType.1.0.0.md) | allOf | one |  |
+| Included by | [OsduDomain.1.0.0](../reference-data/OsduDomain.1.0.0.md) | allOf | one |  |
 | Included by | [OSDUJsonExtensions.1.0.0](../reference-data/OSDUJsonExtensions.1.0.0.md) | allOf | one |  |
 | Included by | [OSDURegion.1.0.0](../reference-data/OSDURegion.1.0.0.md) | allOf | one |  |
 | Included by | [ParameterKind.1.0.0](../reference-data/ParameterKind.1.0.0.md) | allOf | one |  |
 | Included by | [ParameterRole.1.0.0](../reference-data/ParameterRole.1.0.0.md) | allOf | one |  |
 | Included by | [ParameterType.1.0.0](../reference-data/ParameterType.1.0.0.md) | allOf | one |  |
 | Included by | [ParentMatchingRuleSets.1.0.0](../reference-data/ParentMatchingRuleSets.1.0.0.md) | allOf | one |  |
+| Included by | [ParentMatchingRuleSets.1.1.0](../reference-data/ParentMatchingRuleSets.1.1.0.md) | allOf | one |  |
 | Included by | [PerforationCentralizationMethodType.1.0.0](../reference-data/PerforationCentralizationMethodType.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationConveyedMethod.1.0.0](../reference-data/PerforationConveyedMethod.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationGunCarrierCategory.1.0.0](../reference-data/PerforationGunCarrierCategory.1.0.0.md) | allOf | one |  |
@@ -287,6 +289,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ResourceCurationStatus.1.0.0](../reference-data/ResourceCurationStatus.1.0.0.md) | allOf | one |  |
 | Included by | [ResourceLifecycleStatus.1.0.0](../reference-data/ResourceLifecycleStatus.1.0.0.md) | allOf | one |  |
 | Included by | [ResourceSecurityClassification.1.0.0](../reference-data/ResourceSecurityClassification.1.0.0.md) | allOf | one |  |
+| Included by | [ResourceSecurityClassification.1.0.1](../reference-data/ResourceSecurityClassification.1.0.1.md) | allOf | one | Deprecated |
 | Included by | [RigType.1.0.0](../reference-data/RigType.1.0.0.md) | allOf | one |  |
 | Included by | [RiskCategory.1.0.0](../reference-data/RiskCategory.1.0.0.md) | allOf | one |  |
 | Included by | [RiskCategory.1.0.1](../reference-data/RiskCategory.1.0.1.md) | allOf | one |  |

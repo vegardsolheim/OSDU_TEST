@@ -36,6 +36,7 @@ ConnectedSourceDataJob  →  ProjectNames[].DefinitionOrganisationID
 ConnectedSourceRegistryEntry  →  ProjectNames[].DefinitionOrganisationID
 EvaluationPlan  →  ProjectNames[].DefinitionOrganisationID
 IsolatedInterval  →  FacilityNameAliases[].DefinitionOrganisationID
+PhysicalMedia  →  NameAliases[].DefinitionOrganisationID
 Rig  →  FacilityNameAliases[].DefinitionOrganisationID
 RigUtilization  →  ProjectNames[].DefinitionOrganisationID
 Seismic2DInterpretationSet  →  ProjectNames[].DefinitionOrganisationID
@@ -92,6 +93,7 @@ SeismicAcquisitionSurvey  →  NameAliases[].DefinitionOrganisationID
 SeismicProcessingProject  →  NameAliases[].DefinitionOrganisationID
 StorageFacility  →  NameAliases[].DefinitionOrganisationID
 SurveyProgram  →  NameAliases[].DefinitionOrganisationID
+UserProfile  →  NameAliases[].DefinitionOrganisationID
 Well  →  NameAliases[].DefinitionOrganisationID
 WellActivity  →  NameAliases[].DefinitionOrganisationID
 WellActivityProgram  →  NameAliases[].DefinitionOrganisationID
@@ -230,6 +232,7 @@ ObligationType  →  NameAlias[].DefinitionOrganisationID
 OperatingEnvironment  →  NameAlias[].DefinitionOrganisationID
 OrderingCriteriaType  →  NameAlias[].DefinitionOrganisationID
 OrganisationType  →  NameAlias[].DefinitionOrganisationID
+OsduDomain  →  NameAlias[].DefinitionOrganisationID
 PPFGContextType  →  NameAlias[].DefinitionOrganisationID
 PPFGCurveFamily  →  NameAlias[].DefinitionOrganisationID
 PPFGCurveLithoType  →  NameAlias[].DefinitionOrganisationID

@@ -140,6 +140,12 @@
   "osdu:wks:AbstractVectorHeaderMapping:1.0.0": {
     "VectorHeaderMapping[]": "object"
   },
+  "osdu:wks:AbstractVectorHeaderMapping:1.1.0": {
+    "VectorHeaderMapping[]": "object",
+    "TraceHeaderOverrides[]": "object",
+    "TraceHeaderOverrides[].OverrideByExpressions[]": "object",
+    "BinaryHeaderOverrides[]": "object"
+  },
   "osdu:wks:AbstractWPCActivity:1.0.0": {
     "Parameters[]": "nested",
     "Parameters[].Keys[]": "object",
@@ -152,6 +158,12 @@
     "ActivityStates[]": "flattened"
   },
   "osdu:wks:AbstractWPCActivity:1.2.0": {
+    "Parameters[]": "nested",
+    "Parameters[].Keys[]": "object",
+    "SoftwareSpecifications[]": "flattened",
+    "ActivityStates[]": "flattened"
+  },
+  "osdu:wks:AbstractWPCActivity:1.2.1": {
     "Parameters[]": "nested",
     "Parameters[].Keys[]": "object",
     "SoftwareSpecifications[]": "flattened",
@@ -233,11 +245,22 @@
     "data.DatasetProperties.FileSourceInfos[]": "object",
     "data.VectorHeaderMapping[]": "object"
   },
+  "osdu:wks:dataset--FileCollection.SEGY:1.2.0": {
+    "data.DatasetProperties.FileSourceInfos[]": "object",
+    "data.VectorHeaderMapping[]": "object",
+    "data.TraceHeaderOverrides[]": "object",
+    "data.TraceHeaderOverrides[].OverrideByExpressions[]": "object",
+    "data.BinaryHeaderOverrides[]": "object"
+  },
   "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0": {
     "data.DatasetProperties.FileSourceInfos[]": "object"
   },
   "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0": {
     "data.DatasetProperties.FileSourceInfos[]": "object"
+  },
+  "osdu:wks:dataset--PhysicalMedia:1.0.0": {
+    "data.DatasetProperties.PreviousStorageLocations[]": "object",
+    "data.DatasetProperties.NameAliases[]": "nested"
   },
   "osdu:wks:work-product--GenericWorkProduct:1.0.0": {
     "data.LineageAssertions[]": "object"
@@ -457,6 +480,15 @@
     "data.BasinNameAliases[]": "object"
   },
   "osdu:wks:master-data--Basin:1.1.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.BasinNameAliases[]": "object"
+  },
+  "osdu:wks:master-data--Basin:1.2.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.TechnicalAssurances[]": "nested",
@@ -1406,6 +1438,15 @@
     "data.ProjectStates[]": "flattened",
     "data.SurveySections[]": "object"
   },
+  "osdu:wks:master-data--UserProfile:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.UserDataGovernanceRoles[]": "nested"
+  },
   "osdu:wks:master-data--Well:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -2137,6 +2178,9 @@
   "osdu:wks:reference-data--OrganisationType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--OsduDomain:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--PPFGContextType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -2174,6 +2218,12 @@
     "data.NameAlias[]": "nested",
     "data.MatchingRuleSets[]": "object",
     "data.MatchingRuleSets[].Conditions[]": "object"
+  },
+  "osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0": {
+    "data.NameAlias[]": "nested",
+    "data.MatchingRuleSets[]": "object",
+    "data.MatchingRuleSets[].Conditions[]": "object",
+    "data.MatchingRuleSets[].ReplaceAttributes[]": "object"
   },
   "osdu:wks:reference-data--PerforationCentralizationMethodType:1.0.0": {
     "data.NameAlias[]": "nested"
@@ -2346,6 +2396,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ResourceSecurityClassification:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--RigType:1.0.0": {

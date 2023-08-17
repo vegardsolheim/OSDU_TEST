@@ -502,7 +502,68 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "abstract--AbstractCommonResources.1.0.1",
+    "superseded_by_latest": "abstract--AbstractCommonResources.1.0.1"
+  },
+  "abstract--AbstractCommonResources.1.0.1": {
+    "dependencies": [],
+    "entity_name": "AbstractCommonResources",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractCommonResources:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "ResourceHomeRegionID",
+        "targetEntity": "OSDURegion",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ResourceHostRegionIDs[]",
+        "targetEntity": "OSDURegion",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ResourceCurationStatus",
+        "targetEntity": "ResourceCurationStatus",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ResourceLifecycleStatus",
+        "targetEntity": "ResourceLifecycleStatus",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ResourceSecurityClassification",
+        "targetEntity": "ResourceSecurityClassification",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ExistenceKind",
+        "targetEntity": "ExistenceKind",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TechnicalAssuranceID",
+        "targetEntity": "TechnicalAssuranceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "abstract--AbstractCommonResources.1.0.1"
   },
   "abstract--AbstractCompressionInfo.1.0.0": {
     "dependencies": [],
@@ -2868,7 +2929,75 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "abstract--AbstractVectorHeaderMapping.1.1.0",
+    "superseded_by_latest": "abstract--AbstractVectorHeaderMapping.1.1.0"
+  },
+  "abstract--AbstractVectorHeaderMapping.1.1.0": {
+    "dependencies": [],
+    "entity_name": "AbstractVectorHeaderMapping",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractVectorHeaderMapping:1.1.0",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "VectorHeaderMapping[].KeyName",
+        "targetEntity": "HeaderKeyName",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "VectorHeaderMapping[].WordFormat",
+        "targetEntity": "WordFormatType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "VectorHeaderMapping[].UoM",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "TraceHeaderOverrides[].KeyName",
+        "targetEntity": "HeaderKeyName",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "TraceHeaderOverrides[].OverrideByExpressions[].Input",
+        "targetEntity": "HeaderKeyName",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "TraceHeaderOverrides[].OverrideByExpressions[].Operand1Variable",
+        "targetEntity": "HeaderKeyName",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "TraceHeaderOverrides[].OverrideByExpressions[].Operand2Variable",
+        "targetEntity": "HeaderKeyName",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "BinaryHeaderOverrides[].KeyName",
+        "targetEntity": "HeaderKeyName",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "abstract--AbstractVectorHeaderMapping.1.1.0"
   },
   "abstract--AbstractWPCActivity.1.0.0": {
     "dependencies": [
@@ -2923,7 +3052,7 @@
       }
     ],
     "superseded_by": "abstract--AbstractWPCActivity.1.1.0",
-    "superseded_by_latest": "abstract--AbstractWPCActivity.1.2.0"
+    "superseded_by_latest": "abstract--AbstractWPCActivity.1.2.1"
   },
   "abstract--AbstractWPCActivity.1.1.0": {
     "dependencies": [
@@ -2986,7 +3115,7 @@
       }
     ],
     "superseded_by": "abstract--AbstractWPCActivity.1.2.0",
-    "superseded_by_latest": "abstract--AbstractWPCActivity.1.2.0"
+    "superseded_by_latest": "abstract--AbstractWPCActivity.1.2.1"
   },
   "abstract--AbstractWPCActivity.1.2.0": {
     "dependencies": [
@@ -3048,7 +3177,70 @@
         "type": "composition"
       }
     ],
-    "superseded_by_latest": "abstract--AbstractWPCActivity.1.2.0"
+    "superseded_by": "abstract--AbstractWPCActivity.1.2.1",
+    "superseded_by_latest": "abstract--AbstractWPCActivity.1.2.1"
+  },
+  "abstract--AbstractWPCActivity.1.2.1": {
+    "dependencies": [
+      "AbstractActivityParameter.1.1.0",
+      "AbstractActivityState.1.0.0"
+    ],
+    "entity_name": "AbstractWPCActivity",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractWPCActivity:1.2.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "ActivityTemplateID",
+        "targetEntity": "ActivityTemplate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentProjectID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentActivityID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Parameters[]",
+        "targetEntity": "AbstractActivityParameter.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "PriorActivityIDs[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ActivityStates[]",
+        "targetEntity": "AbstractActivityState.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "LastActivityState",
+        "targetEntity": "AbstractActivityState.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "abstract--AbstractWPCActivity.1.2.1"
   },
   "abstract--AbstractWPCGroupType.1.0.0": {
     "dependencies": [
@@ -4394,7 +4586,7 @@
       }
     ],
     "superseded_by": "dataset--FileCollection.SEGY.1.1.0",
-    "superseded_by_latest": "dataset--FileCollection.SEGY.1.1.0"
+    "superseded_by_latest": "dataset--FileCollection.SEGY.1.2.0"
   },
   "dataset--FileCollection.SEGY.1.1.0": {
     "dependencies": [
@@ -4446,7 +4638,67 @@
         "type": "composition"
       }
     ],
-    "superseded_by_latest": "dataset--FileCollection.SEGY.1.1.0"
+    "superseded_by": "dataset--FileCollection.SEGY.1.2.0",
+    "superseded_by_latest": "dataset--FileCollection.SEGY.1.2.0"
+  },
+  "dataset--FileCollection.SEGY.1.2.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0",
+      "AbstractFileCollection.1.0.0",
+      "AbstractVectorHeaderMapping.1.1.0",
+      "AbstractSeismicPrecision.1.0.0"
+    ],
+    "entity_name": "FileCollection.SEGY",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.0",
+        "name": "FileCollection"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.SEGY:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractVectorHeaderMapping.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "Precision",
+        "targetEntity": "AbstractSeismicPrecision.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "StorageFacilityID",
+        "targetEntity": "StorageFacility",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "dataset--FileCollection.SEGY.1.2.0"
   },
   "dataset--FileCollection.Slb.OpenZGY.1.0.0": {
     "dependencies": [
@@ -4536,6 +4788,80 @@
       }
     ],
     "superseded_by_latest": "dataset--FileCollection.Slb.OpenZGY.1.1.0"
+  },
+  "dataset--PhysicalMedia.1.0.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0",
+      "AbstractStorageLocation.1.0.0",
+      "AbstractAliasNames.1.0.0"
+    ],
+    "entity_name": "PhysicalMedia",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      }
+    ],
+    "kind": "osdu:wks:dataset--PhysicalMedia:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "CurrentStorageLocation",
+        "targetEntity": "AbstractStorageLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "PreviousStorageLocations[]",
+        "targetEntity": "AbstractStorageLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "NextPhysicalMediaID",
+        "targetEntity": "PhysicalMedia",
+        "targetGroup": "dataset",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Previews[]",
+        "targetEntity": "File.Image.JPEG",
+        "targetGroup": "dataset",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Previews[]",
+        "targetEntity": "File.Image.PNG",
+        "targetGroup": "dataset",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Previews[]",
+        "targetEntity": "File.Image.TIFF",
+        "targetGroup": "dataset",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "NameAliases[]",
+        "targetEntity": "AbstractAliasNames.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
   },
   "manifest--GenericDataset.1.0.0": {
     "dependencies": [
@@ -6109,7 +6435,7 @@
       }
     ],
     "superseded_by": "master-data--Basin.1.1.0",
-    "superseded_by_latest": "master-data--Basin.1.1.0"
+    "superseded_by_latest": "master-data--Basin.1.2.0"
   },
   "master-data--Basin.1.1.0": {
     "dependencies": [
@@ -6151,7 +6477,50 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "master-data--Basin.1.1.0"
+    "superseded_by": "master-data--Basin.1.2.0",
+    "superseded_by_latest": "master-data--Basin.1.2.0"
+  },
+  "master-data--Basin.1.2.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0",
+      "AbstractAliasNames.1.0.0"
+    ],
+    "entity_name": "Basin",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--Basin:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "isDeprecated": true,
+        "name": "BasinNameAliases[]",
+        "targetEntity": "AbstractAliasNames.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "BasinTypeID",
+        "targetEntity": "BasinType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentBasinID",
+        "targetEntity": "Basin",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "master-data--Basin.1.2.0"
   },
   "master-data--BoundaryFeature.1.0.0": {
     "dependencies": [
@@ -12525,6 +12894,66 @@
       }
     ],
     "superseded_by_latest": "master-data--SurveyProgram.1.2.0"
+  },
+  "master-data--UserProfile.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0"
+    ],
+    "entity_name": "UserProfile",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--UserProfile:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "UserProfilePredecessorID",
+        "targetEntity": "UserProfile",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "UserContactRoleTypeID",
+        "targetEntity": "ContactRoleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "UserCompanyID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UserWorkflowPersonaTypeIDs[]",
+        "targetEntity": "WorkflowPersonaType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UserDataGovernanceRoles[].OrganisationID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UserDataGovernanceRoles[].DataGovernanceRoleTypeID",
+        "targetEntity": "DataGovernanceRoleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
   },
   "master-data--Well.1.0.0": {
     "dependencies": [
@@ -18983,6 +19412,36 @@
       }
     ]
   },
+  "reference-data--OsduDomain.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "OsduDomain",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--OsduDomain:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentID",
+        "targetEntity": "OsduDomain",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "reference-data--PPFGContextType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -19278,7 +19737,40 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--ParentMatchingRuleSets.1.1.0",
+    "superseded_by_latest": "reference-data--ParentMatchingRuleSets.1.1.0"
+  },
+  "reference-data--ParentMatchingRuleSets.1.1.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ParentMatchingRuleSets",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "NamespaceID",
+        "targetEntity": "ExternalCatalogNamespace",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "reference-data--ParentMatchingRuleSets.1.1.0"
   },
   "reference-data--PerforationCentralizationMethodType.1.0.0": {
     "dependencies": [
@@ -20673,7 +21165,35 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--ResourceSecurityClassification.1.0.1",
+    "superseded_by_latest": "reference-data--ResourceSecurityClassification.1.0.1"
+  },
+  "reference-data--ResourceSecurityClassification.1.0.1": {
+    "DEPRECATED": true,
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ResourceSecurityClassification",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--ResourceSecurityClassification.1.0.1"
   },
   "reference-data--RigType.1.0.0": {
     "dependencies": [

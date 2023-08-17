@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# ReservoirEstimatedVolumePropertyType [Status: Pending]
+# ReservoirEstimatedVolumePropertyType [Status: Accepted]
 The list of estimated in-place or technical recoverable volume property types. Used by ReservoirEstimatedVolume.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [ReservoirEstimatedVolumePropertyType.1.0.0.xlsx](../../ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx)

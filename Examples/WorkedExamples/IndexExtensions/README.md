@@ -6,12 +6,48 @@
 
 ![](Illustrations/IndexPropertypathConfiguration.png)
 
+## Conventions
+
+### Code
+
+`Code` value is populated with the major `kind` (=schema id) version with a trailing `.` to declare an index extension
+as valid for the entire series of minor and patch versions for a given major version. An example
+is `"Code": "wks:master-data--Well:1."`.
+
+### Policy
+
+Contrary to other OSDU schemas, `Policy` values do not refer to a reference-data reference value list but two fixed values:
+
+1. `ExtractFirstMatch` - creating a **single** index object of the same type as the source property identified
+   by `ValuePath`
+2. `ExtractAllMatches` - creating an **array** of the type specified by the source property
+
+The `Policy` value list is not extensible unless the implementation in the indexer is adjusted. This justifies the
+encoding of the `Policy` via the validation `"pattern": "^(ExtractFirstMatch|ExtractAllMatches)$"`.
+
+### ValueExtraction
+
+The `ValueExtraction` object has one mandatory property, `ValuePath`. The other optional two properties hold value
+match conditions, i.e., the property containing the value to be matched and the value to match.
+
+* If no `RelatedObjectsSpec` is present, the value is derived from the object being indexed.
+* If `RelatedObjectsSpec` is provided, the value extraction is carried out in related objects - depending on
+  the `RelationshipDirection` indirection parent/related object or children. The property holding the record id to
+  follow is specified in `RelatedObjectID`, so is the expected target kind. As in ValueExtraction, the selection can
+  be filtered by a match condition (`RelatedConditionProperty` and `RelatedConditionMatches`).
+
+# Examples
+
+The following example configurations cover each of the index extension capabilities.
+
 ## Well Example
 
 The configuration adds three new queryable properties to the index for master-data--Well.1 (limited to major version 1):
-1. SpudDate - in-record `ValueExtraction` with condition 
-2. WellUWI - in-record `ValueExtraction` with condition
-3. CountryNames - `ExtractAllMatches` via `RelatedObjectsSpec`
+
+1. `SpudDate` - in-record `ValueExtraction` with condition, Policy `ExtractFirstMatch`
+2. `WellUWI` - in-record `ValueExtraction` with condition, Policy `ExtractFirstMatch`
+3. `CountryNames` - unconditional `ValueExtraction` from related objects via `RelatedObjectsSpec`,
+   Policy `ExtractAllMatches`
 
 <details>
 
@@ -34,7 +70,7 @@ The configuration adds three new queryable properties to the index for master-da
                 "partition-id:reference-data--FacilityEventType:Spud:"
               ],
               "RelatedConditionProperty": "FacilityEvents[].FacilityEventTypeID",
-              "ValuePath": "FacilityEvents[].FacilityEventTypeID"
+              "ValuePath": "FacilityEvents[].EffectiveDateTime"
             }
           }
         ],
@@ -131,45 +167,15 @@ The configuration adds three new queryable properties to the index for master-da
 
 ## Wellbore Example
 
-The configuration adds three new queryable properties to the index for master-data--Wellbore.1 (limited to major version 1):
-1. WellUWI - this time taken from the index extension of the parent Well
-2. SpudDate - this can independent of the parent Well
-3. WellLogCurveMnemonics - collect the curve mnemonics from **_all_** the children WellLogs 
+The configuration adds three new queryable properties to the index for master-data--Wellbore.1 (limited to major version
+1):
 
-
-<details>
-
-<summary markdown="span">Well Index Extension; add <code>SpudDate</code></summary>
-
-<OsduImportJSON>[Full Wellbore IndexPropertyPathConfiguration](./Configurations/Wellbore.IndexExtension.json#only.data.Name|Configurations[0])</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "Name": "Wellbore-IndexPropertyPathConfiguration",
-    "Configurations": [
-      {
-        "Name": "SpudDate",
-        "Policy": "ExtractFirstMatch",
-        "Paths": [
-          {
-            "ValueExtraction": {
-              "RelatedConditionMatches": [
-                "partition-id:reference-data--FacilityEventType:Spud:"
-              ],
-              "RelatedConditionProperty": "FacilityEvents[].FacilityEventTypeID",
-              "ValuePath": "FacilityEvents[].FacilityEventTypeID"
-            }
-          }
-        ],
-        "UseCase": "As a user I want to discover and match or sort Wellbores by their spud date. I am aware that there are nuances, however, I am able to satisfied to query on a single FacilityEventType to look up value in the FacilityEvents array."
-      }
-    ]
-  }
-}
-```
-
-</details>
+1. `WellUWI` - this time taken from the index extension of the parent Well; unconditional `ValueExtraction` from related
+   parent via `RelatedObjectsSpec`, Policy `ExtractFirstMatch`
+2. `SpudDate` - this can independent of the parent Well; unconditional `ValueExtraction` from related parent
+   via `RelatedObjectsSpec`, Policy `ExtractFirstMatch`
+3. `WellLogCurveMnemonics` - collect the curve mnemonics from **_all_** the children WellLogs;
+   unconditional `ValueExtraction` from related children via `RelatedObjectsSpec`, Policy `ExtractAllMatches`
 
 <details>
 
@@ -198,6 +204,40 @@ The configuration adds three new queryable properties to the index for master-da
           }
         ],
         "UseCase": "As a user I want to discover and match Wellbores by their parent's UWI. I am aware that this is not globally reliable, however, I have arrived at a reasonable UWI selection at the parent Well."
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">Well Index Extension; add <code>SpudDate</code></summary>
+
+<OsduImportJSON>[Full Wellbore IndexPropertyPathConfiguration](./Configurations/Wellbore.IndexExtension.json#only.data.Name|Configurations[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Name": "Wellbore-IndexPropertyPathConfiguration",
+    "Configurations": [
+      {
+        "Name": "SpudDate",
+        "Policy": "ExtractFirstMatch",
+        "Paths": [
+          {
+            "ValueExtraction": {
+              "RelatedConditionMatches": [
+                "partition-id:reference-data--FacilityEventType:Spud:"
+              ],
+              "RelatedConditionProperty": "FacilityEvents[].FacilityEventTypeID",
+              "ValuePath": "FacilityEvents[].EffectiveDateTime"
+            }
+          }
+        ],
+        "UseCase": "As a user I want to discover and match or sort Wellbores by their spud date. I am aware that there are nuances, however, I am able to satisfied to query on a single FacilityEventType to look up value in the FacilityEvents array."
       }
     ]
   }
@@ -246,6 +286,15 @@ The configuration adds three new queryable properties to the index for master-da
 [Back to TOC](#TOC)
 
 ## WellLog Example
+
+WellLog index extensions for three properties:
+
+1. `WellName`, taken from the index extension of the parent Wellbore; `ValueExtraction` with condition from related
+   parent via `RelatedObjectsSpec`, Policy `ExtractFirstMatch`
+2. `TechnicalAssuranceReviewerNames`, unconditional, in-record extraction of all technical reviewers,
+   Policy `ExtractAllMatches`
+3. Similarly, `TechnicalAssuranceReviewerOrganisationNames`, unconditional, in-record extraction of all technical
+   reviewer organisation names, Policy `ExtractAllMatches`
 
 <details>
 
