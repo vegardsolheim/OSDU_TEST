@@ -62,7 +62,8 @@ The `kind`, or schema id, consists of four parts separated by a colon `:`
 
 1. The schema authority or namespace for `SHARED` schemas, or, the partition-id for `INTERNAL` schemas, which are in
    partition scope only. OSDU canonical schemas use `osdu` as authority. These schemas are bootstrapped as `SHARED`
-   schemas and therefore expected to be present in all OSDU deployments.
+   schemas and therefore expected to be present in all OSDU deployments. **Exception:** the authority `system-meta-data`
+   is a reserved authority code for system metadata indexing and **_shall never be used_** by ordinary data schemas.
 2. A source or purpose identifier - for the OSDU canonical schemas the code `wks` for well-known-schema is used.
 3. The entity type identifier, for example `master-data--GeoPoliticalEntity`. OSDU schemas combine the group-type and
    entity type names, separated by a double-dash `--` separator. This part of the kind appears in the `id` as second
