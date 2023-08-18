@@ -124,6 +124,10 @@ AzimuthReferenceType  →  NameAlias[].AliasNameTypeID
 BasinType  →  NameAlias[].AliasNameTypeID
 BhaStatus  →  NameAlias[].AliasNameTypeID
 BinGridDefinitionMethodType  →  NameAlias[].AliasNameTypeID
+BiostratigraphicCountMethods  →  NameAlias[].AliasNameTypeID
+BiostratigraphicDiscipline  →  NameAlias[].AliasNameTypeID
+BiostratigraphicEventType  →  NameAlias[].AliasNameTypeID
+Biozone  →  NameAlias[].AliasNameTypeID
 BitDullCode  →  NameAlias[].AliasNameTypeID
 BitReasonPulled  →  NameAlias[].AliasNameTypeID
 BitType  →  NameAlias[].AliasNameTypeID
@@ -132,11 +136,7 @@ BoundaryRelationType  →  NameAlias[].AliasNameTypeID
 CalculationMethodType  →  NameAlias[].AliasNameTypeID
 CatalogMapStateType  →  NameAlias[].AliasNameTypeID
 CellShapeType  →  NameAlias[].AliasNameTypeID
-CementAdditiveConcUnitOfMeasure  →  NameAlias[].AliasNameTypeID
-CementAdditiveConcentrationType  →  NameAlias[].AliasNameTypeID
-CementAdditiveFormulationType  →  NameAlias[].AliasNameTypeID
 CementConstantGasMethod  →  NameAlias[].AliasNameTypeID
-CementDryBlendName  →  NameAlias[].AliasNameTypeID
 CementEvalLogType  →  NameAlias[].AliasNameTypeID
 CementExcessVolCalcMethod  →  NameAlias[].AliasNameTypeID
 CementFluidProductName  →  NameAlias[].AliasNameTypeID
@@ -163,6 +163,7 @@ CementSqueezeType  →  NameAlias[].AliasNameTypeID
 CementStageType  →  NameAlias[].AliasNameTypeID
 CementTOCLocateMethod  →  NameAlias[].AliasNameTypeID
 CementToolType  →  NameAlias[].AliasNameTypeID
+ChronoStratigraphicScheme  →  NameAlias[].AliasNameTypeID
 ChronoStratigraphy  →  NameAlias[].AliasNameTypeID
 CollectionPurpose  →  NameAlias[].AliasNameTypeID
 ColumnBasedTableType  →  NameAlias[].AliasNameTypeID
@@ -223,6 +224,8 @@ FormationIntegritySurfacePressureDataSource  →  NameAlias[].AliasNameTypeID
 FormationIntegrityTestResult  →  NameAlias[].AliasNameTypeID
 FormationIntegrityTestType  →  NameAlias[].AliasNameTypeID
 FormationPressureTestType  →  NameAlias[].AliasNameTypeID
+FossilPreservation  →  NameAlias[].AliasNameTypeID
+FossilRecovery  →  NameAlias[].AliasNameTypeID
 GasReadingType  →  NameAlias[].AliasNameTypeID
 GeoPoliticalEntityType  →  NameAlias[].AliasNameTypeID
 GeoReferencedImageType  →  NameAlias[].AliasNameTypeID

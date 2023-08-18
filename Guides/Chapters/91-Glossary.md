@@ -167,6 +167,22 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Bin Grid Definition Method Type**<br>
   (OSDU entity type **BinGridDefinitionMethodType** in group-type reference-data) Description: _Mathematical model describing generation of nodes for a regular grid.  Either 4 corner points using perspective transformation or P6 for origin and direction using affine operation._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--BinGridDefinitionMethodType](../../E-R/reference-data/BinGridDefinitionMethodType.1.0.0.md)
+<a name="Biostratigraphic-Count-Methods"></a>
+* **Biostratigraphic Count Methods**<br>
+  (OSDU entity type **BiostratigraphicCountMethods** in group-type reference-data) Description: _Methodology used  for counting fossil occurrences._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BiostratigraphicCountMethods](../../E-R/reference-data/BiostratigraphicCountMethods.1.0.0.md)
+<a name="Biostratigraphic-Discipline"></a>
+* **Biostratigraphic Discipline**<br>
+  (OSDU entity type **BiostratigraphicDiscipline** in group-type reference-data) Description: _List of biostratigraphic disciplines which are defined by the fossil group analysed, e.g., palynology._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BiostratigraphicDiscipline](../../E-R/reference-data/BiostratigraphicDiscipline.1.0.0.md)
+<a name="Biostratigraphic-Event-Type"></a>
+* **Biostratigraphic Event Type**<br>
+  (OSDU entity type **BiostratigraphicEventType** in group-type reference-data) Description: _Definitions of various types of biostratigraphic events, such as the first downhole occurrence of an event taxa._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BiostratigraphicEventType](../../E-R/reference-data/BiostratigraphicEventType.1.0.0.md)
+<a name="Biozone"></a>
+* **Biozone**<br>
+  (OSDU entity type **Biozone** in group-type reference-data) Description: _Biostratigraphically defined type of WellboreIntervalSet defined by marker bio-events. Reference list of published biozones with defined age per zone. Various biozone schemas can be assigned per region._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--Biozone](../../E-R/reference-data/Biozone.1.0.0.md)
 <a name="Bit-Dull-Code"></a>
 * **Bit Dull Code**<br>
   (OSDU entity type **BitDullCode** in group-type reference-data) Description: _The IADC bit dull codes_<br>
@@ -364,10 +380,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Channel**<br>
   (ProspectType) Reservoir is sand fill in a river channel. Channel is represented as ProspectType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoProspectContext](../../E-R/abstract/AbstractGeoProspectContext.1.0.0.md), [master-data--Prospect](../../E-R/master-data/Prospect.1.1.0.md)
+<a name="Chrono-Stratigraphic-Scheme"></a>
+* **Chrono Stratigraphic Scheme**<br>
+  (OSDU entity type **ChronoStratigraphicScheme** in group-type reference-data) Description: _ChronoStratigraphicScheme defines a scheme, which groups ChronoStratigraphy records into a consistent set. The schemes are associated to well-known publications._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ChronoStratigraphicScheme](../../E-R/reference-data/ChronoStratigraphicScheme.1.0.0.md)
 <a name="Chrono-Stratigraphy"></a>
 * **Chrono Stratigraphy**<br>
   (OSDU entity type **ChronoStratigraphy** in group-type reference-data) Description: _The reference value type for Chronostratigraphic classification. The purpose of chronostratigraphic classification is to organize systematically the rocks forming the Earth's crust into named units (chronostratigraphic units) that represent intervals of geologic time (geochronologic units) to serve as references in narratives about Earth history including the evolution of life. Records of this kind represent chronostratigraphic units, i.e., bodies of rocks that include all rocks representative of a specific interval of geologic time, and only this time span. Chronostratigraphic units are bounded by isochronous horizons which mark specific moments of geological time. The rank (via data.ChronostratigraphicHierarchy) and relative magnitude of the units in the chronostratigraphic hierarchy are a function of the durations they represent._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ChronoStratigraphy](../../E-R/reference-data/ChronoStratigraphy.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--ChronoStratigraphy](../../E-R/reference-data/ChronoStratigraphy.1.1.0.md)
 <a name="City"></a>
 * **City**<br>
   (GeoPoliticalEntityType) Area governed by a City-like related system.City is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -1008,6 +1028,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Formation Pressure Test Type**<br>
   (OSDU entity type **FormationPressureTestType** in group-type reference-data) Description: _FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Off Test, Extended Leak Off Test_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--FormationPressureTestType](../../E-R/reference-data/FormationPressureTestType.1.0.0.md)
+<a name="Fossil-Preservation"></a>
+* **Fossil Preservation**<br>
+  (OSDU entity type **FossilPreservation** in group-type reference-data) Description: _Descriptive terms for the quality and condition of fossils within a sample._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FossilPreservation](../../E-R/reference-data/FossilPreservation.1.0.0.md)
+<a name="Fossil-Recovery"></a>
+* **Fossil Recovery**<br>
+  (OSDU entity type **FossilRecovery** in group-type reference-data) Description: _Descriptive terms for the quantity of fossils within a sample._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FossilRecovery](../../E-R/reference-data/FossilRecovery.1.0.0.md)
 <a name="Framework"></a>
 * **Framework**<br>
   A framework is a structure of assumptions, values, principles, and rules that holds together the ideas comprising a broad concept.  In some cases, a framework may be supported by implementation to facilitate adherence to these values, principles and rules; however, the enduring element of the framework are the ideas.
@@ -2418,7 +2446,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Stratigraphic-Column-Rank-Unit-Type"></a>
 * **Stratigraphic Column Rank Unit Type**<br>
   (OSDU entity type **StratigraphicColumnRankUnitType** in group-type reference-data) Description: _The reference value type defining a column position in a stratigraphic chart, which is ordered by rank (increasing from left to right)._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--StratigraphicColumnRankUnitType](../../E-R/reference-data/StratigraphicColumnRankUnitType.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--StratigraphicColumnRankUnitType](../../E-R/reference-data/StratigraphicColumnRankUnitType.1.1.0.md)
 <a name="Stratigraphic-Column-Validity-Area-Type"></a>
 * **Stratigraphic Column Validity Area Type**<br>
   (OSDU entity type **StratigraphicColumnValidityAreaType** in group-type reference-data) Description: _Member where the custom stratigraphic column has been produced._<br>

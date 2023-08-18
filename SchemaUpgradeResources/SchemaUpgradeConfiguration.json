@@ -328,6 +328,9 @@
   "osdu:wks:reference-data--BitType:1.0.1": [
     "osdu:wks:reference-data--BitType:1.0.0"
   ],
+  "osdu:wks:reference-data--ChronoStratigraphy:1.1.0": [
+    "osdu:wks:reference-data--ChronoStratigraphy:1.0.0"
+  ],
   "osdu:wks:reference-data--ConventionalCoreType:1.0.1": [
     "osdu:wks:reference-data--ConventionalCoreType:1.0.0"
   ],
@@ -435,6 +438,9 @@
   ],
   "osdu:wks:reference-data--SidewallCoreType:1.0.1": [
     "osdu:wks:reference-data--SidewallCoreType:1.0.0"
+  ],
+  "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0": [
+    "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0"
   ],
   "osdu:wks:reference-data--TubularComponentType:1.1.0": [
     "osdu:wks:reference-data--TubularComponentType:1.0.0"

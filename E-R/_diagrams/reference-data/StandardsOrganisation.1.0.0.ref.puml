@@ -124,6 +124,10 @@ AzimuthReferenceType  →  NameAlias[].DefinitionOrganisationID
 BasinType  →  NameAlias[].DefinitionOrganisationID
 BhaStatus  →  NameAlias[].DefinitionOrganisationID
 BinGridDefinitionMethodType  →  NameAlias[].DefinitionOrganisationID
+BiostratigraphicCountMethods  →  NameAlias[].DefinitionOrganisationID
+BiostratigraphicDiscipline  →  NameAlias[].DefinitionOrganisationID
+BiostratigraphicEventType  →  NameAlias[].DefinitionOrganisationID
+Biozone  →  NameAlias[].DefinitionOrganisationID
 BitDullCode  →  NameAlias[].DefinitionOrganisationID
 BitReasonPulled  →  NameAlias[].DefinitionOrganisationID
 BitType  →  NameAlias[].DefinitionOrganisationID
@@ -132,11 +136,7 @@ BoundaryRelationType  →  NameAlias[].DefinitionOrganisationID
 CalculationMethodType  →  NameAlias[].DefinitionOrganisationID
 CatalogMapStateType  →  NameAlias[].DefinitionOrganisationID
 CellShapeType  →  NameAlias[].DefinitionOrganisationID
-CementAdditiveConcUnitOfMeasure  →  NameAlias[].DefinitionOrganisationID
-CementAdditiveConcentrationType  →  NameAlias[].DefinitionOrganisationID
-CementAdditiveFormulationType  →  NameAlias[].DefinitionOrganisationID
 CementConstantGasMethod  →  NameAlias[].DefinitionOrganisationID
-CementDryBlendName  →  NameAlias[].DefinitionOrganisationID
 CementEvalLogType  →  NameAlias[].DefinitionOrganisationID
 CementExcessVolCalcMethod  →  NameAlias[].DefinitionOrganisationID
 CementFluidProductName  →  NameAlias[].DefinitionOrganisationID
@@ -163,6 +163,7 @@ CementSqueezeType  →  NameAlias[].DefinitionOrganisationID
 CementStageType  →  NameAlias[].DefinitionOrganisationID
 CementTOCLocateMethod  →  NameAlias[].DefinitionOrganisationID
 CementToolType  →  NameAlias[].DefinitionOrganisationID
+ChronoStratigraphicScheme  →  NameAlias[].DefinitionOrganisationID
 ChronoStratigraphy  →  NameAlias[].DefinitionOrganisationID
 CollectionPurpose  →  NameAlias[].DefinitionOrganisationID
 ColumnBasedTableType  →  NameAlias[].DefinitionOrganisationID
@@ -223,6 +224,8 @@ FormationIntegritySurfacePressureDataSource  →  NameAlias[].DefinitionOrganisa
 FormationIntegrityTestResult  →  NameAlias[].DefinitionOrganisationID
 FormationIntegrityTestType  →  NameAlias[].DefinitionOrganisationID
 FormationPressureTestType  →  NameAlias[].DefinitionOrganisationID
+FossilPreservation  →  NameAlias[].DefinitionOrganisationID
+FossilRecovery  →  NameAlias[].DefinitionOrganisationID
 GasReadingType  →  NameAlias[].DefinitionOrganisationID
 GeoPoliticalEntityType  →  NameAlias[].DefinitionOrganisationID
 GeoReferencedImageType  →  NameAlias[].DefinitionOrganisationID
