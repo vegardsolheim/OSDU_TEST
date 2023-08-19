@@ -5,10 +5,10 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 539-bio-stratigraphy</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
-|Last updated|2023-06-30 15:32:35+00:00|_To be updated manually when publishing to the community repository._|
-|Last changed by|Thomas Gehrmann [slb]|_To be updated manually when publishing to the community repository._|
-|Commit SHA|49d2bee277bc81ee921fef6cf2b0c7779c4e5d1c|_To be updated manually when publishing to the community repository._|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : master</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Last updated|2023-06-30 15:32:35+00:00|2023-08-18 05:13:23+00:00|
+|Last changed by|Thomas Gehrmann [slb]|Thomas Gehrmann [slb]|
+|Commit SHA|49d2bee277bc81ee921fef6cf2b0c7779c4e5d1c|9dbd128af59d446ff6624a9a084a2dc5db910a3f|
 
 
 

@@ -1585,3 +1585,8 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
        the [Schema Usage Guide](../Guides/Chapters/06-LifecycleProperties.md#62-abstract-common-resources).
     5. All PPDM curated reference value lists have been updated to carry the AttributionAuthority "PPDM Association" (52 lists in total). 
        [Details here](../Guides/MigrationGuides/M20/README.md#changes-in-attributionauthority-only). 
+
+
+# Snapshot 2023-08-18 (towards M21)
+
+Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-2023-08-18.md).
