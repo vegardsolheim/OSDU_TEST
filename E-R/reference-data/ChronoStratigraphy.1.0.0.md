@@ -17,8 +17,6 @@ The reference value type for Chronostratigraphic classification. The purpose of 
 * Link to &rarr; [Generated Schema ChronoStratigraphy.1.0.0.json](../../Generated/reference-data/ChronoStratigraphy.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ChronoStratigraphy.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ChronoStratigraphy.1.0.0.json)
 * Link to &rarr; [Example Record ChronoStratigraphy.1.0.0.json](../../Examples/reference-data/ChronoStratigraphy.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: ChronoStratigraphy](../../Examples/WorkedExamples/ChronoStratigraphy/README.md)
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--StratigraphicColumn:1.0.0`](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

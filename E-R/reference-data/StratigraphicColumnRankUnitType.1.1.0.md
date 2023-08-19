@@ -17,6 +17,7 @@ The reference value type defining a column position in a stratigraphic chart, wh
 * Link to &rarr; [Generated Schema StratigraphicColumnRankUnitType.1.1.0.json](../../Generated/reference-data/StratigraphicColumnRankUnitType.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource StratigraphicColumnRankUnitType.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/StratigraphicColumnRankUnitType.1.1.0.json)
 * Link to &rarr; [Example Record StratigraphicColumnRankUnitType.1.1.0.json](../../Examples/reference-data/StratigraphicColumnRankUnitType.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: ChronoStratigraphy](../../Examples/WorkedExamples/ChronoStratigraphy/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
