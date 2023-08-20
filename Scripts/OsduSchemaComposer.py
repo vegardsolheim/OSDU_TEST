@@ -1113,7 +1113,8 @@ class OsduSchemaComposer(object):
             if dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE
                and self.__is_reference_data_type(dep)
                and dep.get('superseded_by', fn) == fn  # only use the latest semantic version
-               and not dep.get(Constants.DEPRECATED, False)
+               # and not dep.get(Constants.DEPRECATED, False)  # disabled because we need to be able to look up old
+               # values
         ]
         increment = self.__nof_schemas / (5 * len(ref_value_types))
         ref_value_types = sorted(ref_value_types)  # deterministic start sequence
