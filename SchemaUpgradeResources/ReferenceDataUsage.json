@@ -1761,34 +1761,10 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:reference-data--CementAdditiveConcUnitOfMeasure:1.0.0": [
-      {
-        "Path": "data.NameAlias[].AliasNameTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
-    "osdu:wks:reference-data--CementAdditiveConcentrationType:1.0.0": [
-      {
-        "Path": "data.NameAlias[].AliasNameTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
-    "osdu:wks:reference-data--CementAdditiveFormulationType:1.0.0": [
-      {
-        "Path": "data.NameAlias[].AliasNameTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
     "osdu:wks:reference-data--CementConstantGasMethod:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-      }
-    ],
-    "osdu:wks:reference-data--CementDryBlendName:1.0.0": [
-      {
-        "Path": "data.NameAlias[].AliasNameTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
     "osdu:wks:reference-data--CementEvalLogType:1.0.0": [
@@ -8357,7 +8333,14 @@
     ]
   },
   "BiostratigraphicCountMethods": {},
-  "BiostratigraphicDiscipline": {},
+  "BiostratigraphicDiscipline": {
+    "osdu:wks:reference-data--Biozone:1.0.0": [
+      {
+        "Path": "data.BiostratigraphicDisciplineID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ]
+  },
   "BiostratigraphicEventType": {},
   "Biozone": {},
   "BitDullCode": {
@@ -8614,9 +8597,6 @@
       }
     ]
   },
-  "CementAdditiveConcUnitOfMeasure": {},
-  "CementAdditiveConcentrationType": {},
-  "CementAdditiveFormulationType": {},
   "CementConstantGasMethod": {
     "osdu:wks:work-product-component--CementJob:1.0.0": [
       {
@@ -8625,7 +8605,6 @@
       }
     ]
   },
-  "CementDryBlendName": {},
   "CementEvalLogType": {
     "osdu:wks:work-product-component--CementJob:1.0.0": [
       {
@@ -50937,34 +50916,10 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:reference-data--CementAdditiveConcUnitOfMeasure:1.0.0": [
-      {
-        "Path": "data.NameAlias[].DefinitionOrganisationID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
-    "osdu:wks:reference-data--CementAdditiveConcentrationType:1.0.0": [
-      {
-        "Path": "data.NameAlias[].DefinitionOrganisationID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
-    "osdu:wks:reference-data--CementAdditiveFormulationType:1.0.0": [
-      {
-        "Path": "data.NameAlias[].DefinitionOrganisationID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-      }
-    ],
     "osdu:wks:reference-data--CementConstantGasMethod:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-      }
-    ],
-    "osdu:wks:reference-data--CementDryBlendName:1.0.0": [
-      {
-        "Path": "data.NameAlias[].DefinitionOrganisationID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
     "osdu:wks:reference-data--CementEvalLogType:1.0.0": [
@@ -53929,6 +53884,12 @@
     ]
   },
   "StratigraphicColumnRankUnitType": {
+    "osdu:wks:reference-data--Biozone:1.0.0": [
+      {
+        "Path": "data.StratigraphicColumnRankUnitTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:reference-data--ChronoStratigraphy:1.0.0": [
       {
         "Path": "data.StratigraphicColumnRankUnitTypeID",

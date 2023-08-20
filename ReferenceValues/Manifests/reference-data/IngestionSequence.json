@@ -36,6 +36,18 @@
     "LastCommitDate": "2022-09-23T08:52:02+02:00"
   },
   {
+    "kind": "reference-data--ActivityType:1.0.1",
+    "Key": "ActivityType.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ActivityType.1.0.1.json",
+    "LastCommitDate": "2023-06-13T10:55:49+00:00"
+  },
+  {
+    "kind": "reference-data--ActualIndicatorType:1.0.0",
+    "Key": "ActualIndicatorType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ActualIndicatorType.1.0.0.json",
+    "LastCommitDate": "2021-03-16T11:23:02+01:00"
+  },
+  {
     "kind": "reference-data--AdditiveRole:1.0.0",
     "Key": "AdditiveRole.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AdditiveRole.1.0.0.json",
@@ -465,6 +477,12 @@
     "kind": "reference-data--Currency:1.0.0",
     "Key": "Currency.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/Currency.1.0.0.json",
+    "LastCommitDate": "2021-03-16T11:23:02+01:00"
+  },
+  {
+    "kind": "reference-data--CurveIndexDimensionType:1.0.0",
+    "Key": "CurveIndexDimensionType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/CurveIndexDimensionType.1.0.0.json",
     "LastCommitDate": "2021-03-16T11:23:02+01:00"
   },
   {
@@ -954,6 +972,12 @@
     "LastCommitDate": "2023-02-09T15:51:32+00:00"
   },
   {
+    "kind": "reference-data--MaterialType:1.0.0",
+    "Key": "MaterialType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/MaterialType.1.0.0.json",
+    "LastCommitDate": "2021-06-22T16:46:22+00:00"
+  },
+  {
     "kind": "reference-data--MudBaseType:1.0.0",
     "Key": "MudBaseType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/MudBaseType.1.0.0.json",
@@ -1302,6 +1326,12 @@
     "LastCommitDate": "2023-06-20T16:41:18+00:00"
   },
   {
+    "kind": "reference-data--QualityDataRule:1.1.1",
+    "Key": "QualityDataRule.1.1.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/QualityDataRule.1.1.1.json",
+    "LastCommitDate": "2023-06-20T07:45:40+00:00"
+  },
+  {
     "kind": "reference-data--QuantitativeAccuracyBand:1.0.0",
     "Key": "QuantitativeAccuracyBand.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/QuantitativeAccuracyBand.1.0.0.json",
@@ -1366,6 +1396,12 @@
     "Key": "ResourceLifecycleStatus.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/ResourceLifecycleStatus.1.0.0.json",
     "LastCommitDate": "2023-07-19T09:09:36+00:00"
+  },
+  {
+    "kind": "reference-data--ResourceSecurityClassification:1.0.1",
+    "Key": "ResourceSecurityClassification.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ResourceSecurityClassification.1.0.1.json",
+    "LastCommitDate": "2023-07-26T05:38:14+00:00"
   },
   {
     "kind": "reference-data--RigType:1.0.0",
@@ -1492,6 +1528,12 @@
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
     "LastCommitDate": "2023-08-17T13:47:34+00:00"
+  },
+  {
+    "kind": "reference-data--SectionType:1.0.1",
+    "Key": "SectionType.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SectionType.1.0.1.json",
+    "LastCommitDate": "2023-06-13T10:55:49+00:00"
   },
   {
     "kind": "reference-data--SecuritySchemeType:1.0.0",
