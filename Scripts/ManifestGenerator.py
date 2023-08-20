@@ -595,8 +595,9 @@ class TypeCatalog(object):
         return self.__extract_type_property(kind, 'EntityDescription', '')
 
     def __extract_type_property(self, kind: str, what: str, missing='Missing') -> str:
-        t = self.__types.get(kind)
-        if t:
+        authority = f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:'
+        kind = kind[len(authority):] if kind.startswith(authority) else kind
+        if t := self.__types.get(kind):
             return t.get(what, missing)
         un_versioned_kind = ':'.join(kind.split(':')[:-1])
         t = self.__types.get(un_versioned_kind)
