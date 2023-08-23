@@ -163,7 +163,7 @@ arrays:
 
 ### Schema
 
-The [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.5.0.md)
+The [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.5.1.md)
 has added attributes for use with pre-stack. The `GatherTypeID` and `SortOrderID` are specific to pre-stack.
 
 Three arrays have been added to accommodate pre-stack interpretation. These are StackingAngleRanges,
@@ -260,7 +260,7 @@ additional steps which include Tau-P filtering, pre-stack depth migration, and t
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-1",
-        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.0",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.1",
         "acl": {
           "owners": [
             "data.volve.owners@volve.volve-company.com"
@@ -704,7 +704,7 @@ Offset. The gathers are available for testing.
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-1",
-        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.0",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.1",
         "acl": {
           "owners": [
             "data.volve.owners@volve.volve-company.com"
