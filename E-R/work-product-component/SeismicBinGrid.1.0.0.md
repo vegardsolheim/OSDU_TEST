@@ -278,6 +278,7 @@ A representation of the surface positions for each subsurface node in a set of p
 | Referred to by | [SeismicTraceData.1.3.0](SeismicTraceData.1.3.0.md) | BinGridID | one |  |
 | Referred to by | [SeismicTraceData.1.4.0](SeismicTraceData.1.4.0.md) | BinGridID | one |  |
 | Referred to by | [SeismicTraceData.1.5.0](SeismicTraceData.1.5.0.md) | BinGridID | one |  |
+| Referred to by | [SeismicTraceData.1.5.1](SeismicTraceData.1.5.1.md) | BinGridID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
