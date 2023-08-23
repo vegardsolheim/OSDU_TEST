@@ -11369,6 +11369,53 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.5.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--SeismicTraceData:1.5.1",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:work-product-component--SeismicTraceData:1.5.0 to osdu:wks:work-product-component--SeismicTraceData:1.5.1",
+        "Code": "osdu:wks:work-product-component--SeismicTraceData:1.5.1",
+        "ExpectedResults": {
+          "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.1"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:work-product-component--SeismicTraceData:1\\.5\\.1": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:work-product-component--SeismicTraceData:1.5.0",
+        "TargetKind": "osdu:wks:work-product-component--SeismicTraceData:1.5.1",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 229a13ed.",
+        "CommitDate": "2023-08-21T11:31:56+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SoilGasMonitoring:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {

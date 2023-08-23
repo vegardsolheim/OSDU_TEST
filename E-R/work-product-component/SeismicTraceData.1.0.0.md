@@ -10,7 +10,7 @@ A single logical dataset containing seismic samples.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `SEGY`, `OpenVDS`, `OpenZGY`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.1.0`](SeismicTraceData.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.5.0`](SeismicTraceData.1.5.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.1.0`](SeismicTraceData.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.5.1`](SeismicTraceData.1.5.1.md)
 * **Migration Guide (M10)** [`osdu:wks:work-product-component--SeismicTraceData:1.0.0` &rarr; `osdu:wks:work-product-component--SeismicTraceData:1.1.0`](../../Guides/MigrationGuides/M10/SeismicTraceData.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicTraceData.1.0.0.json](../../Authoring/work-product-component/SeismicTraceData.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicTraceData.1.0.0.json](../../Generated/work-product-component/SeismicTraceData.1.0.0.json)

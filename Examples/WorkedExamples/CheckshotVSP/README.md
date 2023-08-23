@@ -130,7 +130,7 @@ Adding support for VSPs to the current seismic data model required these additio
   - WellboreReceiverMinDepth
   - WellboreReceiverMaxDepth
 
-There are no changes to [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.5.0.md).
+There are no changes to [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.5.1.md).
 
 SeismicFieldNavigation can accommodate the navigation files containing source and receiver locations in formats
 including P1/90, and P1/11.
