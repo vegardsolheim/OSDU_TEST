@@ -336,7 +336,7 @@ class EsriWktDynamicGenerator(object):
         that contains custom definitions to preserve the original naming.
 
         Ex:
-        Orgiinal name: 'ST_ITRF2008(2013.8)_D1300002'
+        Original name: 'ST_ITRF2008(2013.8)_D1300002'
         pyproj name: D_ST_ITRF2008_2013_8_D1300002 (adding "D_" and removes parentheses)
         """
         pyproj_naming = EsriWktDynamicGenerator.extract_names_from_ogc_wkt(esri_wkt_output, ogc_wkt_from_repo= ogc_wkt_output)
