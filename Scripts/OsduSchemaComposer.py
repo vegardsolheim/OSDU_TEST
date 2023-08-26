@@ -37,6 +37,9 @@ class OsduSchemaComposer(object):
         parser.add_argument('-app', action='store_true',
                             help='Run the OsduComposer via a User Interface.',
                             default=False)
+        parser.add_argument('-crs_manifest', action='store_true',
+                            help='Merge and order the EpsgManifestGenerator output into the CRS_CT.json manifest.',
+                            default=False)
         parser.add_argument('-e', type=str,
                             help='The entity name to compose (must match a file name with the same name); '
                                  'no argument: generate all schemas',
