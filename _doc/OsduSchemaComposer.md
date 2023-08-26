@@ -259,23 +259,36 @@ Back to the [TOC](#TOC)
 
 ```shell script
 python OsduSchemaComposer.py -h
-usage: OsduSchemaComposer.py [-h] [-app] [-e E] [-speculative] [-force]
-                             [-orphans]
+usage: OsduSchemaComposer.py [-h] [-app] [-crs_manifest] [-e E] [-speculative] [-force] [-orphans]
 
 Compose complete OSDU compliant production schema(s).
 
 optional arguments:
-  -h, --help    show this help message and exit
-  -app          Run the OsduComposer via a User Interface.
-  -e E          The entity name to compose (must match a file name with the
-                same name); no argument: generate all schemas
-  -speculative  Create speculative schema definitions from proposals,
-                independent of review status.
-  -force        Force the re-parsing of all proposal workbooks, independent of
-                timestamps.
-  -orphans      Report types, which are not referenced by others (potential
-                orphans).
+  -h, --help     show this help message and exit
+  -app           Run the OsduComposer via a User Interface.
+  -crs_manifest  Merge and order the EpsgManifestGenerator output into the CRS_CT.json manifest.
+  -e E           The entity name to compose (must match a file name with the same name); no argument: generate all schemas
+  -speculative   Create speculative schema definitions from proposals, independent of review status.
+  -force         Force the re-parsing of all proposal workbooks, independent of timestamps.
+  -orphans       Report types, which are not referenced by others (potential orphans).
 ```
+
+## Usage in Context of CRS Catalog Generation
+
+The command line option `-crs_manifest` allows running the OsduSchemaComposer on a clone without connection to a remote
+GitLab repository. Generally OsduSchemaComposer requires the connection to a remote git server.
+
+The CRS Catalog manifest generation consists of
+
+1. run `python EpsgManifestGenerator.py` (on path ./ReferenceValues/Resources/IOGP), which augments
+    1. ./ReferenceValues/Resources/IOGP/Manifests/reference-data/CoordinateReferenceSystem.1.1.0.json
+    2. ./ReferenceValues/Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.1.0.json
+2. run `python OsduSchemaComposer.py -crs_manifest`
+    1. copying and merging the results from 1.1 and 1.2 (unchanged records are kept)
+    2. merging CRSs and CTs into one file ./ReferenceValues/Manifests/reference-data/LOCAL/CRS_CT.json
+    3. ordering such that items referenced by others are first in the array sequence
+3. the content in ./ReferenceValues/Manifests/reference-data/LOCAL/CRS_CT.json is ready to be deployed sequentially to
+   avoid rejections due to referential integrity errors.
 
 Back to the [TOC](#TOC)
 
