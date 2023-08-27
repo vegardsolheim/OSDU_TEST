@@ -22,10 +22,10 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "TraceNavigation Referenced-by View" <<rectangle>>
+package "SeismicTraceNavigation Referenced-by View" <<rectangle>>
 {
-class "<size:16>TraceNavigation</size>" as TraceNavigation <<content>>
+class "<size:16>SeismicTraceNavigation</size>" as SeismicTraceNavigation <<content>>
 left to right direction
-class "TraceNavigation" <<content>>
+class "SeismicTraceNavigation" <<content>>
 }
 @enduml

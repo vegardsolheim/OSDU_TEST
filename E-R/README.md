@@ -105,7 +105,7 @@ Total number of schemas in this group-type: 2
 &rarr; [Usage Guide documentation for group type `content`, Chapter 2.6.4 Content](../Guides/Chapters/02-GroupType.md#264-content)
 
 * [SeismicHistogram.1.0.0](content/SeismicHistogram.1.0.0.md) &mdash; _A content record related to a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms._
-* [TraceNavigation.1.0.0](content/TraceNavigation.1.0.0.md) &mdash; _The OSDU standard content schema for trace navigation, typically for seismic 2D lines._
+* [SeismicTraceNavigation.1.0.0](content/SeismicTraceNavigation.1.0.0.md) &mdash; _The OSDU standard content schema for seismic trace navigation, typically for post-stack seismic 2D lines._
 
 ---
 

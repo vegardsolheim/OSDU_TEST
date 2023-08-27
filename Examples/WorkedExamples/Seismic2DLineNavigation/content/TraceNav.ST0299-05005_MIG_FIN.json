@@ -1,6 +1,6 @@
 {
-  "SchemaKind": "osdu:wks:content--TraceNavigation:1.0.0",
-  "OriginalSeismicLineNavigationID": "partition-id:work-product-component--SeismicLineGeometry:ST00299-CMP-05005:",
+  "SchemaKind": "osdu:wks:content--SeismicTraceNavigation:1.0.0",
+  "OriginalSeismicLineGeometryID": "partition-id:work-product-component--SeismicLineGeometry:ST00299-CMP-05005:",
   "LineSegments": [
     {
       "NavigationLineName": "ST00299-CMP-05005",

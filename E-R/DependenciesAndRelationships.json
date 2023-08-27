@@ -3566,6 +3566,39 @@
       }
     ]
   },
+  "content--SeismicTraceNavigation.1.0.0": {
+    "dependencies": [
+      "AbstractContent.1.0.0",
+      "AbstractSpatialLocation.1.1.0"
+    ],
+    "entity_name": "SeismicTraceNavigation",
+    "group": "content",
+    "inherited_from": [],
+    "kind": "osdu:wks:content--SeismicTraceNavigation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractContent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "OriginalSeismicLineGeometryID",
+        "targetEntity": "SeismicLineGeometry",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SpatialLocation",
+        "targetEntity": "AbstractSpatialLocation.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "content--TraceNavigation.1.0.0": {
     "dependencies": [
       "AbstractContent.1.0.0",

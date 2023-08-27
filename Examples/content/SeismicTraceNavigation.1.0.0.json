@@ -1,12 +1,12 @@
 {
-  "SchemaKind": "osdu:wks:content--TraceNavigation:1.0.0",
+  "SchemaKind": "osdu:wks:content--SeismicTraceNavigation:1.0.0",
   "Name": "ST0299-05005+MIG_FIN",
   "Description": "Example TraceNavigation for the seismic 2D line ST0299-05005+MIG_FIN",
   "ExtensionProperties": {
     "Kind": "abc:xyz:CustomKind:0.0.0",
     "Custom": "Value"
   },
-  "OriginalSeismicLineNavigationID": "namespace:work-product-component--SeismicLineGeometry:SeismicLineGeometry-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+  "OriginalSeismicLineGeometryID": "namespace:work-product-component--SeismicLineGeometry:SeismicLineGeometry-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
   "LineSegments": [
     {
       "NavigationLineName": "ST0299-05005",

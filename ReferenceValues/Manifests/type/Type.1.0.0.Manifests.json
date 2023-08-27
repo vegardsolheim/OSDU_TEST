@@ -246,7 +246,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:TraceNavigation",
+      "id": "{{NAMESPACE}}:type--Type:SeismicTraceNavigation",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -265,11 +265,11 @@
         ]
       },
       "data": {
-        "Name": "TraceNavigation",
-        "Description": "The OSDU standard content schema for trace navigation, typically for seismic 2D lines.",
+        "Name": "SeismicTraceNavigation",
+        "Description": "The OSDU standard content schema for seismic trace navigation, typically for post-stack seismic 2D lines.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/content/TraceNavigation.1.0.0.json",
-        "SchemaKind": "osdu:wks:TraceNavigation:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/content/SeismicTraceNavigation.1.0.0.json",
+        "SchemaKind": "osdu:wks:SeismicTraceNavigation:1.0.0",
         "GroupType": "None",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": []

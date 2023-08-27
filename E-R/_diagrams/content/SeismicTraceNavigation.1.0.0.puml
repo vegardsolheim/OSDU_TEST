@@ -22,11 +22,11 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "TraceNavigation Outgoing Relationships View" <<rectangle>>
+package "SeismicTraceNavigation Outgoing Relationships View" <<rectangle>>
 {
-class "<size:16>TraceNavigation</size>" as TraceNavigation <<content>>
+class "<size:16>SeismicTraceNavigation</size>" as SeismicTraceNavigation <<content>>
 class "SeismicLineGeometry" <<work-product-component>>
-"TraceNavigation" --> "1" "SeismicLineGeometry" : "OriginalSeismicLineNavigationID"
+"SeismicTraceNavigation" --> "1" "SeismicLineGeometry" : "OriginalSeismicLineNavigationID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
@@ -39,6 +39,6 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.SpatialLocation.SpatialGeometryTypeID" → SpatialGeometryType
 "data.SpatialLocation.SpatialParameterTypeID" → SpatialParameterType
 }
-"TraceNavigation" .up.> "Reference Data Relationships"
+"SeismicTraceNavigation" .up.> "Reference Data Relationships"
 }
 @enduml

@@ -99,7 +99,7 @@
   "osdu:wks:DataCollection:1.0.0": "PUBLISHED",
   "osdu:wks:Manifest:1.0.0": "PUBLISHED",
   "osdu:wks:content--SeismicHistogram:1.0.0": "PUBLISHED",
-  "osdu:wks:content--TraceNavigation:1.0.0": "DEVELOPMENT",
+  "osdu:wks:content--SeismicTraceNavigation:1.0.0": "DEVELOPMENT",
   "osdu:wks:dataset--ConnectedSource.Generic:1.0.0": "PUBLISHED",
   "osdu:wks:dataset--ETPDataspace:1.0.0": "PUBLISHED",
   "osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0": "PUBLISHED",

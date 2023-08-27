@@ -206,7 +206,7 @@
   "osdu:wks:content--SeismicHistogram:1.0.0": {
     "Histograms[]": "object"
   },
-  "osdu:wks:content--TraceNavigation:1.0.0": {
+  "osdu:wks:content--SeismicTraceNavigation:1.0.0": {
     "LineSegments[]": "object"
   },
   "osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0": {

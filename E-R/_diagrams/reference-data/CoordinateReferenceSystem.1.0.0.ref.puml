@@ -200,6 +200,8 @@ SeismicLineGeometry  →  LastLocation.AsIngestedCoordinates.CoordinateReference
 SeismicLineGeometry  →  LastLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.CoordinateReferenceSystemID
 SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicTraceNavigation  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicTraceNavigation  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 TraceNavigation  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 TraceNavigation  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Wellbore  →  GeographicBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID

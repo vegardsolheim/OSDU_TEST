@@ -213,7 +213,7 @@ SST0299-05005        1001582613.93N  15046.97E 432642.36478112.9   0.0
 
 7. Complete the metadata for the line:
    1. Content `SchemaKind`
-   2. Relationship to the `OriginalSeismicLineNavigationID` 
+   2. Relationship to the `OriginalSeismicLineGeometryID` 
    3. `LineSegment` metadata - commonly only one element; note the captured state of extrapolation/interpolation and the
       shotpoint range summary.
 
@@ -221,12 +221,12 @@ SST0299-05005        1001582613.93N  15046.97E 432642.36478112.9   0.0
 
 <summary markdown="span">Parsed TraceNavigation, Metadata</summary>
 
-<OsduImportJSON>[TraceNavigation P1/90, Full record](content/ST0299-CMP-05005.p190.json#only.SchemaKind|OriginalSeismicLineNavigationID|LineSegments)</OsduImportJSON>
+<OsduImportJSON>[TraceNavigation P1/90, Full record](content/ST0299-CMP-05005.p190.json#only.SchemaKind|OriginalSeismicLineGeometryID|LineSegments)</OsduImportJSON>
 
 ```json
 {
-  "SchemaKind": "osdu:wks:content--TraceNavigation:1.0.0",
-  "OriginalSeismicLineNavigationID": "partition-id:work-product-component--SeismicLineGeometry:ST00299-CMP-05005:",
+  "SchemaKind": "osdu:wks:content--SeismicTraceNavigation:1.0.0",
+  "OriginalSeismicLineGeometryID": "partition-id:work-product-component--SeismicLineGeometry:ST00299-CMP-05005:",
   "LineSegments": [
     {
       "NavigationLineName": "ST00299-CMP-05005",
@@ -346,7 +346,7 @@ Consumers wish to deal with an easy to consume navigation matching the seismic t
 
 <details>
 
-<summary markdown="span">content--LineNavigation, with extrapolated first AsIngestedCoordinates location</summary>
+<summary markdown="span">content--SeismicLineNavigation, with extrapolated first AsIngestedCoordinates location</summary>
 
 <OsduImportJSON>[SeismicLineGeometry, Full record](content/TraceNav.ST0299-05005_MIG_FIN.json#only.SpatialLocation.AsIngestedCoordinates.features[0].geometry.coordinates[0])</OsduImportJSON>
 
@@ -374,7 +374,7 @@ Consumers wish to deal with an easy to consume navigation matching the seismic t
 
 <details>
 
-<summary markdown="span">content--LineNavigation, with extrapolated first SP Number.</summary>
+<summary markdown="span">content--SeismicLineNavigation, with extrapolated first SP Number.</summary>
 
 <OsduImportJSON>[SeismicLineGeometry, Full record](content/TraceNav.ST0299-05005_MIG_FIN.json#only.SpatialLocation.AsIngestedCoordinates.features[0].properties.PointsProperties.ShotPointNumbers[0])</OsduImportJSON>
 
@@ -405,7 +405,7 @@ Consumers wish to deal with an easy to consume navigation matching the seismic t
 
 <details>
 
-<summary markdown="span">content--LineNavigation, with extrapolated first Wgs84Coordinates location</summary>
+<summary markdown="span">content--SeismicLineNavigation, with extrapolated first Wgs84Coordinates location</summary>
 
 <OsduImportJSON>[SeismicLineGeometry, Full record](content/TraceNav.ST0299-05005_MIG_FIN.json#only.SpatialLocation.Wgs84Coordinates.features[0].geometry.coordinates[0])</OsduImportJSON>
 
@@ -433,14 +433,14 @@ Consumers wish to deal with an easy to consume navigation matching the seismic t
 
 <details>
 
-<summary markdown="span">content--LineNavigation meta data and back reference to source work-product-component--SeismicLineGeometry.</summary>
+<summary markdown="span">content--SeismicLineNavigation metadata and back reference to source work-product-component--SeismicLineGeometry.</summary>
 
-<OsduImportJSON>[SeismicLineGeometry, Full record](content/TraceNav.ST0299-05005_MIG_FIN.json#only.SchemaKind|OriginalSeismicLineNavigationID|LineSegments)</OsduImportJSON>
+<OsduImportJSON>[SeismicLineGeometry, Full record](content/TraceNav.ST0299-05005_MIG_FIN.json#only.SchemaKind|OriginalSeismicLineGeometryID|LineSegments)</OsduImportJSON>
 
 ```json
 {
-  "SchemaKind": "osdu:wks:content--TraceNavigation:1.0.0",
-  "OriginalSeismicLineNavigationID": "partition-id:work-product-component--SeismicLineGeometry:ST00299-CMP-05005:",
+  "SchemaKind": "osdu:wks:content--SeismicTraceNavigation:1.0.0",
+  "OriginalSeismicLineGeometryID": "partition-id:work-product-component--SeismicLineGeometry:ST00299-CMP-05005:",
   "LineSegments": [
     {
       "NavigationLineName": "ST00299-CMP-05005",

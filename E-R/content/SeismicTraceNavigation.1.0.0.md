@@ -4,34 +4,34 @@
 
 [[_TOC_]]
 
-# TraceNavigation [Status: Pending]
-The OSDU standard content schema for trace navigation, typically for seismic 2D lines.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:content--TraceNavigation:1.0.0`
+# SeismicTraceNavigation [Status: Pending]
+The OSDU standard content schema for seismic trace navigation, typically for post-stack seismic 2D lines.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:content--SeismicTraceNavigation:1.0.0`
 * Schema status: DEVELOPMENT
-* Link to &rarr; Proposal workbook [TraceNavigation.1.0.0.xlsx](../../Proposals/content/TraceNavigation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema TraceNavigation.1.0.0.json](../../Authoring/content/TraceNavigation.1.0.0.json)
-* Link to &rarr; [Generated Schema TraceNavigation.1.0.0.json](../../Generated/content/TraceNavigation.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource TraceNavigation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/content/TraceNavigation.1.0.0.json)
-* Link to &rarr; [Example Record TraceNavigation.1.0.0.json](../../Examples/content/TraceNavigation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; Proposal workbook [SeismicTraceNavigation.1.0.0.xlsx](../../Proposals/content/SeismicTraceNavigation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema SeismicTraceNavigation.1.0.0.json](../../Authoring/content/SeismicTraceNavigation.1.0.0.json)
+* Link to &rarr; [Generated Schema SeismicTraceNavigation.1.0.0.json](../../Generated/content/SeismicTraceNavigation.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicTraceNavigation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/content/SeismicTraceNavigation.1.0.0.json)
+* Link to &rarr; [Example Record SeismicTraceNavigation.1.0.0.json](../../Examples/content/SeismicTraceNavigation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Seismic Line Geometry 'Content'](../../Examples/WorkedExamples/Seismic2DLineNavigation/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# E-R Diagrams TraceNavigation
+# E-R Diagrams SeismicTraceNavigation
 
 
-## Outgoing Relationships for TraceNavigation
+## Outgoing Relationships for SeismicTraceNavigation
 
-![TraceNavigation](../_diagrams/content/TraceNavigation.1.0.0.png)
+![SeismicTraceNavigation](../_diagrams/content/SeismicTraceNavigation.1.0.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## TraceNavigation Referenced by other Entities
+## SeismicTraceNavigation Referenced by other Entities
 
-![TraceNavigation](../_diagrams/content/TraceNavigation.1.0.0.ref.png)
+![SeismicTraceNavigation](../_diagrams/content/SeismicTraceNavigation.1.0.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -45,9 +45,9 @@ The OSDU standard content schema for trace navigation, typically for seismic 2D 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# TraceNavigation Properties
+# SeismicTraceNavigation Properties
 
-## 1. Table of TraceNavigation Properties (Version 1.0.0)
+## 1. Table of SeismicTraceNavigation Properties (Version 1.0.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -60,11 +60,11 @@ The OSDU standard content schema for trace navigation, typically for seismic 2D 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of TraceNavigation Data Properties, Section TraceNavigation
+## 2. Table of SeismicTraceNavigation Data Properties, Section SeismicTraceNavigation
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|OriginalSeismicLineNavigationID &rarr; [SeismicLineGeometry](../work-product-component/SeismicLineGeometry.1.2.0.md)| |string|optional|Original Seismic Line Navigation ID|The relationship to the original work-product-component--SeismicLineGeometry.|<code>^[\w\-\.]+:work-product-component\-\-SeismicLineGeometry:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicLineGeometry](../work-product-component/SeismicLineGeometry.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|OriginalSeismicLineGeometryID &rarr; [SeismicLineGeometry](../work-product-component/SeismicLineGeometry.1.2.0.md)| |string|optional|Original Seismic Line Geometry ID|The relationship to the original work-product-component--SeismicLineGeometry.|<code>^[\w\-\.]+:work-product-component\-\-SeismicLineGeometry:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SeismicLineGeometry](../work-product-component/SeismicLineGeometry.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_LineSegments[]_| |_object_|_optional_|_LineSegment_|_The summary data for each line segment. At least one segment is expected. If only one segment is defined, the feature type is AnyCrsLineString/LineString, otherwise AnyCrsMultiLineString/MultiLineString. Fragment Description: Context summary data for each line segment as well as name references to link back to source navigation and seismic._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |LineSegments[].NavigationLineName| |string|optional|Navigation Line Name|The original name of the line defined by the navigation.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|ST0299-05005|
 |LineSegments[].SeismicLineName| |string|optional|Seismic Line Name|The original name of the line defined by the seismic trace data.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|ST0299-05005+MIG_FIN|

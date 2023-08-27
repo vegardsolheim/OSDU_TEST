@@ -29,6 +29,9 @@ left to right direction
 class "SeismicLineGeometry" <<work-product-component>>
 package "content Entities" as Content <<frame>>
 {
+class "SeismicTraceNavigation" <<content>> {
+OriginalSeismicLineNavigationID
+}
 class "TraceNavigation" <<content>> {
 OriginalSeismicLineNavigationID
 }
