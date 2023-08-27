@@ -250,6 +250,7 @@ Stores an ordered list of times, for example used for time-dependent properties 
 | Referred to by | [SeismicTraceData.1.3.0](SeismicTraceData.1.3.0.md) | TimeSeriesID | one |  |
 | Referred to by | [SeismicTraceData.1.4.0](SeismicTraceData.1.4.0.md) | TimeSeriesID | one |  |
 | Referred to by | [SeismicTraceData.1.5.0](SeismicTraceData.1.5.0.md) | TimeSeriesID | one |  |
+| Referred to by | [SeismicTraceData.1.5.1](SeismicTraceData.1.5.1.md) | TimeSeriesID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |

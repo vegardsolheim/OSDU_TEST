@@ -53,7 +53,8 @@ types[^2].
 
 It is safe to follow the OSDU naming convention which uses for
 
-1. schema authority lower case, e.g., osdu;
+1. schema authority lower case, e.g., osdu - **Exception:** the schema authority `system-meta-data`
+   is a reserved authority code for system metadata indexing and **_shall never be used_** by ordinary data schemas.
 2. schema source lower case, e.g., wks;
 3. group-type in lower case words, separated by dash (aka. kebab-case)
 4. entity-type name in PascalCase, i.e., each word capitalized. When the entity-type name contains abbreviations, this

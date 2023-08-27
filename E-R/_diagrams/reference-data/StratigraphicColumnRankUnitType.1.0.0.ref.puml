@@ -29,6 +29,9 @@ left to right direction
 class "StratigraphicColumnRankUnitType" <<reference-data>>
 package "reference-data Entities" as ReferenceData <<frame>>
 {
+class "Biozone" <<reference-data>> {
+StratigraphicColumnRankUnitTypeID
+}
 class "ChronoStratigraphy" <<reference-data>> {
 StratigraphicColumnRankUnitTypeID
 }
@@ -39,8 +42,8 @@ class "StratigraphicColumnRankInterpretation" <<work-product-component>> {
 StratigraphicColumnRankUnitType
 }
 }
-"ReferenceData" -->  "StratigraphicColumnRankUnitType" 
-"WorkProductComponent" -->  "StratigraphicColumnRankUnitType" 
+"ReferenceData" -->  "StratigraphicColumnRankUnitType"
+"WorkProductComponent" -->  "StratigraphicColumnRankUnitType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "StratigraphicColumnRankUnitType" -right-|>  "AbstractReferenceType"
 }

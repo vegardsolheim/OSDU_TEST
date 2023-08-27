@@ -85,6 +85,7 @@ WellboreOpening  →  GeoContexts[].FieldID
 abstract "AbstractWorkProductComponent" <<abstract>> {
 Activity  →  GeoContexts[].FieldID
 AquiferInterpretation  →  GeoContexts[].FieldID
+CementJob  →  GeoContexts[].FieldID
 ColumnBasedTable  →  GeoContexts[].FieldID
 DataQuality  →  GeoContexts[].FieldID
 Document  →  GeoContexts[].FieldID

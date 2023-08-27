@@ -24,7 +24,7 @@
         "Name": "Boyles law",
         "Code": "BoylesLaw",
         "Description": "Grain density is calculated by using the expansion of gas and Boyle's law to determine the grain volume and a scale for mass.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/GrainDensityMeasurementType.1.0.1.xlsx; commit SHA a9dc71fb.",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
@@ -52,7 +52,7 @@
         "Name": "Buoyancy",
         "Code": "Buoyancy",
         "Description": "A technique for measuring the\u00a0bulk volume\u00a0of a\u00a0core\u00a0sample by submerging it in a bath of mercury or other liquid and observing the increase in weight of the bath, following Archimedes principle.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/GrainDensityMeasurementType.1.0.1.xlsx; commit SHA a9dc71fb.",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }

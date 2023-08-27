@@ -50,6 +50,7 @@ Well  →  FacilitySpecifications[].UnitOfMeasureID
 Wellbore  →  FacilitySpecifications[].UnitOfMeasureID
 }
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+CementJob  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 Coring  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 HoleSection  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
@@ -195,6 +196,8 @@ Activity  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 Activity  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 AquiferInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 AquiferInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+CementJob  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+CementJob  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 ColumnBasedTable  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 ColumnBasedTable  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 DataQuality  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID

@@ -37,6 +37,9 @@ class OsduSchemaComposer(object):
         parser.add_argument('-app', action='store_true',
                             help='Run the OsduComposer via a User Interface.',
                             default=False)
+        parser.add_argument('-crs_manifest', action='store_true',
+                            help='Merge and order the EpsgManifestGenerator output into the CRS_CT.json manifest.',
+                            default=False)
         parser.add_argument('-e', type=str,
                             help='The entity name to compose (must match a file name with the same name); '
                                  'no argument: generate all schemas',
@@ -1113,7 +1116,8 @@ class OsduSchemaComposer(object):
             if dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE
                and self.__is_reference_data_type(dep)
                and dep.get('superseded_by', fn) == fn  # only use the latest semantic version
-               and not dep.get(Constants.DEPRECATED, False)
+               # and not dep.get(Constants.DEPRECATED, False)  # disabled because we need to be able to look up old
+               # values
         ]
         increment = self.__nof_schemas / (5 * len(ref_value_types))
         ref_value_types = sorted(ref_value_types)  # deterministic start sequence

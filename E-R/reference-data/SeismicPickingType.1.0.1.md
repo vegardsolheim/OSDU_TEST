@@ -11,6 +11,7 @@ The method that is used to make the seismic picks.
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [SeismicPickingType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicPickingType.1.0.1.xlsx)
+* **Migration Guide (M20)** [`osdu:wks:reference-data--SeismicPickingType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--SeismicPickingType.1.0.1.md)
 * **Migration Guide (M13)** [`osdu:wks:reference-data--SeismicPickingType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicPickingType:1.0.1`](../../Guides/MigrationGuides/M13/SeismicPickingType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicPickingType.1.0.1.json](../../Authoring/reference-data/SeismicPickingType.1.0.1.json)
 * Link to &rarr; [Generated Schema SeismicPickingType.1.0.1.json](../../Generated/reference-data/SeismicPickingType.1.0.1.json)
@@ -128,14 +129,14 @@ The method that is used to make the seismic picks.
 * Link to the full reference value manifest for &rarr; [SeismicPickingType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicPickingType.1.0.1.json).
 * Link to the reference value workbook for &rarr; [SeismicPickingType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicPickingType.1.0.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SeismicPickingType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|InactiveIndicator|
+|`id` with prefix `namespace:reference-data--SeismicPickingType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Automatic|Automatic|Automatic|-|Automatic timing of a seismic event along a section or throughout a volume based on specifying a seed point to indicate the event to be picked|OSDU|https://wiki.seg.org|Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|-|
-|Autotracked|~~Autotracked~~|~~Autotracked~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Automatic&quot; with Name=&quot;Automatic&quot; instead. Seismic picking performed using autotracking method~~|~~OSDU~~|~~-~~|~~Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.~~|~~2022-06-25T15:58:03+02:00~~|~~True~~|
-|InterpolatedSeed|~~InterpolatedSeed~~|~~Interpolated Seed~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Mixed&quot; with Name=&quot;Mixed&quot; instead. Interpolated Seed used as Seismic picking method~~|~~-~~|~~-~~|~~Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.~~|~~2022-06-25T15:58:03+02:00~~|~~True~~|
-|Manual|Manual|Manual|-|An event selected on a seismic record by a user|PPDM Members|https://wiki.seg.org|Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|-|
-|Mixed|Mixed|Mixed|-|Seismic picking method used mixed methods|OSDU|https://wiki.seg.org|Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|-|
-|PrimarySeed|~~PrimarySeed~~|~~Primary Seed~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Automatic&quot; with Name=&quot;Automatic&quot; instead. Primary Seed used as Seismic picking method~~|~~OSDU~~|~~-~~|~~Workbook Published/SeismicPickingType.1.0.1.xlsx; commit SHA 4bab5ae7.~~|~~2022-06-25T15:58:03+02:00~~|~~True~~|
+|Automatic|Automatic|Automatic|-|Automatic timing of a seismic event along a section or throughout a volume based on specifying a seed point to indicate the event to be picked|https://wiki.seg.org|PPDM Association|Workbook ReferenceValues/Published/SeismicPickingType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|Autotracked|~~Autotracked~~|~~Autotracked~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Automatic&quot; with Name=&quot;Automatic&quot; instead. Seismic picking performed using autotracking method~~|~~-~~|~~PPDM Association~~|~~Workbook ReferenceValues/Published/SeismicPickingType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
+|InterpolatedSeed|~~InterpolatedSeed~~|~~Interpolated Seed~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Mixed&quot; with Name=&quot;Mixed&quot; instead. Interpolated Seed used as Seismic picking method~~|~~-~~|~~PPDM Association~~|~~Workbook ReferenceValues/Published/SeismicPickingType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
+|Manual|Manual|Manual|-|An event selected on a seismic record by a user|https://wiki.seg.org|PPDM Association|Workbook ReferenceValues/Published/SeismicPickingType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|Mixed|Mixed|Mixed|-|Seismic picking method used mixed methods|https://wiki.seg.org|PPDM Association|Workbook ReferenceValues/Published/SeismicPickingType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|PrimarySeed|~~PrimarySeed~~|~~Primary Seed~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Automatic&quot; with Name=&quot;Automatic&quot; instead. Primary Seed used as Seismic picking method~~|~~-~~|~~PPDM Association~~|~~Workbook ReferenceValues/Published/SeismicPickingType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

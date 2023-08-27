@@ -436,7 +436,7 @@ class GeoRepository(object):
     QUERY_FMT = '?{}includeDeprecated=true&includeWorld=true&page=0&pageSize=20000'
     GEO_REPOSITORY_URL = GEO_REPOSITORY_URL_ROOT + '{}/{}'
     TOKEN = None
-    LOCAL_CACHE = os.path.join(os.path.dirname(__file__), '.http_cache')
+    LOCAL_CACHE = os.path.join(os.path.dirname(__file__), '.http_cache-orig')
     CRS = 'CoordRefSystem'
     CRS_WGS84 = 'CoordRefSystem.WGS84'
     EPSG4326 = 4326
@@ -1855,7 +1855,6 @@ class EpsgManifestGenerator(object):
             usages.append(usage)
         if usages:
             if len(usages) > 1:
-                print(f'Multi-Usage {family} {len(usages)}')
                 preferred = self.__merge_multi_usage(family, usages)
             target_object.usages = usages
             target_object.preferred_usage = family.PreferredUsage.from_dict(preferred.to_dict())
@@ -1902,8 +1901,15 @@ class EpsgManifestGenerator(object):
         preferred = family.PreferredUsage()
         preferred.name = fmt.format(joiner.join(extent_names))
         preferred.extent = family.PreferredExtent()
-        preferred.extent.name = fmt.format(joiner.join(extent_names))
-        preferred.extent.description = fmt.format(joiner.join(descriptions))
+        extent_names_no_dupes = list(set(extent_names))
+        if len(extent_names_no_dupes) == 1:
+            # Remove duplicated extents from preferred if multiple usages have the same
+            # (no need to do this check for scopes, only for extent)
+            preferred.extent.name = extent_names_no_dupes[0]
+            preferred.extent.description = descriptions[0]
+        else:
+            preferred.extent.name = fmt.format(joiner.join(extent_names))
+            preferred.extent.description = fmt.format(joiner.join(descriptions))
         if sb:
             preferred.extent.bounding_box_east_bound_longitude = sb.top_right.X
             preferred.extent.bounding_box_west_bound_longitude = sb.bottom_left.X

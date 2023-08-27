@@ -13,7 +13,7 @@ import urllib
 import fnmatch
 import argparse
 import warnings
-from typing import Union, Tuple
+from typing import Union, Tuple, Any
 import git.exc
 import gitdb.exc
 from git import Repo
@@ -337,15 +337,18 @@ class JsonManifests(object):
         look_up = [self.fixed, self.open, self.local]
         self.preferred = {}
         gov_dicts = [self.fixed, self.open, self.local]
-        ref_values_manifests = f'{Constants.REFERENCE_VALUES}/{RvConstants.MANIFESTS}'
-        for (_path, _stage) in repo.index.entries.keys():
-            if _path.startswith(ref_values_manifests):
-                for i, gov in enumerate(RvConstants.GOV_CODES):
-                    if gov in _path:
-                        fn = os.path.basename(os.path.splitext(_path)[0])
-                        d = gov_dicts[i]
-                        d[fn] = _path
-                        self.all[fn] = _path
+        if repo:
+            ref_values_manifests = f'{Constants.REFERENCE_VALUES}/{RvConstants.MANIFESTS}'
+            for (_path, _stage) in repo.index.entries.keys():
+                if _path.startswith(ref_values_manifests):
+                    for i, gov in enumerate(RvConstants.GOV_CODES):
+                        if gov in _path:
+                            fn = os.path.basename(os.path.splitext(_path)[0])
+                            d = gov_dicts[i]
+                            d[fn] = _path
+                            self.all[fn] = _path
+        else:
+            self.__local_manifests()
         for i in range(len(RvConstants.GOV_CODES)):
             for vt, fn in look_up[i].items():
                 if vt not in self.preferred:
@@ -358,6 +361,20 @@ class JsonManifests(object):
 
     def manifest_for_value_type(self, value_type: str) -> Union[str, None]:
         return self.preferred.get(value_type)
+
+    def __local_manifests(self):
+        lut = {RvConstants.GOV_CODES[0]: self.fixed, RvConstants.GOV_CODES[1]: self.open,
+               RvConstants.GOV_CODES[2]: self.local}
+        for gov in RvConstants.GOV_CODES:
+            target = lut[gov]
+            paths = Utility.find_files([Constants.REFERENCE_VALUES, RvConstants.MANIFESTS,
+                                        RvConstants.REF_DATA, gov],
+                                       Constants.SCHEMA_ROOT)
+            for path in paths:
+                rel_path = RvConstants.get_relative_path(path, Constants.SCHEMA_ROOT)
+                fn = os.path.basename(os.path.splitext(path)[0])
+                target[fn] = rel_path
+                self.all[fn] = path
 
     @staticmethod
     def file_name_to_kind(file_name: str) -> str:
@@ -595,8 +612,9 @@ class TypeCatalog(object):
         return self.__extract_type_property(kind, 'EntityDescription', '')
 
     def __extract_type_property(self, kind: str, what: str, missing='Missing') -> str:
-        t = self.__types.get(kind)
-        if t:
+        authority = f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:'
+        kind = kind[len(authority):] if kind.startswith(authority) else kind
+        if t := self.__types.get(kind):
             return t.get(what, missing)
         un_versioned_kind = ':'.join(kind.split(':')[:-1])
         t = self.__types.get(un_versioned_kind)
@@ -708,7 +726,7 @@ class WorkbookReader(object):
         for i, v in enumerate(vals):
             rid = urllib.parse.quote(v.strip(), safe=':')
             vals[i] = f'{RvConstants.SRN_NAMESPACE_PREFIX}:' \
-                          f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{t_type}:{rid}:'
+                      f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{t_type}:{rid}:'
         return vals
 
     def is_ok(self) -> bool:
@@ -871,7 +889,8 @@ class PPDMWorkbook(object):
                             self.parent_property = value
                             self.parent_property_set = True
                         elif key in [self.PPDM_NAME, self.PPDM_TBL_NAME, self.ALTERNATE_NAME]:
-                            mapping[value] = {RvConstants.ALIAS_NAME: self.PPDM_CONTEXT[key], 'OSDU': self.osdu_entity_type_name}
+                            mapping[value] = {RvConstants.ALIAS_NAME: self.PPDM_CONTEXT[key],
+                                              'OSDU': self.osdu_entity_type_name}
                         break
         self.parent_property = (
             f'{self.entity_type_name}ID'
@@ -893,7 +912,8 @@ class PPDMWorkbook(object):
         self.__post_process_table(table)
         return table
 
-    def __post_process_table(self, table: list):
+    @staticmethod
+    def __post_process_table(table: list):
         for record in table:
             dsc = record.get(RvConstants.DESCRIPTION, '')
             if superseded := record.get(RvConstants.CHANGE_LOG, {}).get(RvConstants.SYS_SUPERSEDED_BY):
@@ -942,8 +962,6 @@ class PPDMWorkbook(object):
                 elif value == self.VST_DEPRECATED:
                     record[WorkbookReader.INACTIVE_INDICATOR] = True
                 # else leave it - default is INACTIVE_INDICATOR = False
-            elif self.look_up[cell.column] == self.SOURCE:
-                record[WorkbookReader.DEFAULT_PRP[WorkbookReader.ATTRIBUTION_AUTHORITY]] = value
             elif self.look_up[cell.column] == self.RESOURCE:
                 record[WorkbookReader.DEFAULT_PRP[WorkbookReader.ATTRIBUTION_PUBLICATION]] = value
             elif self.look_up[cell.column] == self.LAST_UPDATED:
@@ -953,6 +971,8 @@ class PPDMWorkbook(object):
             elif self.look_up[cell.column] == self.SUPERSEDED_BY:
                 self.__add_change_log(value, RvConstants.SYS_SUPERSEDED_BY, record)
         if record:
+            # ATTRIBUTION_AUTHORITY is constant for PPDM, derived from self.list_authority
+            record[WorkbookReader.DEFAULT_PRP[WorkbookReader.ATTRIBUTION_AUTHORITY]] = self.list_authority
             if hierarchy_parent is not None:
                 record[
                     WorkbookReader.DEFAULT_PRP[WorkbookReader.NAME]
@@ -1158,7 +1178,7 @@ class MigrationResources(object):
         description = record.get(RvConstants.SYS_DATA, {}).get(RvConstants.DESCRIPTION)
         if rid and description:
             if result := self.DEPRECATED_RE.findall(description):
-                code, name = result[0]
+                code, _ = result[0]
                 target_type, code = self.__fish_target_type_from_superseded_code(code)
                 with contextlib.suppress(IndexError):
                     self.__scan_for_superseded(rid, code, target_type)
@@ -1276,8 +1296,8 @@ class IntegrityTest(object):
             self.__check_referential_integrity_dict(value)
         elif isinstance(value, list):
             self.__check_referential_integrity_list(value)
-        elif isinstance(value, str) and RvConstants.REF_DATA in value and RvConstants.GROUP_TYPE_SEPARATOR in value and \
-                not value.startswith(RvConstants.SCHEMA_AUTHORITY_SOURCE) and value.endswith(':'):
+        elif (isinstance(value, str) and RvConstants.REF_DATA in value and RvConstants.GROUP_TYPE_SEPARATOR in value
+              and not value.startswith(RvConstants.SCHEMA_AUTHORITY_SOURCE) and value.endswith(':')):
             sid = value[:-1]  # strip the colon
             if sid not in self.known_ids:
                 Logger.log_error_or_warning(
@@ -1494,7 +1514,7 @@ class ManifestGenerator(object):
         Progress.REF_VALUES_RANGE = rng + self.__compute_amount_of_work(arguments)
         self.entity = None
         self.scanner = GitScanner()
-        self.data = self.scanner.data
+        self.data = self.__scanner_or_non_git_data(self.scanner)
         self.type_catalog = TypeCatalog()
         self.change_report_dict = ChangesSince()
         if not arguments.no_manifests or arguments.r is not None:
@@ -1516,6 +1536,21 @@ class ManifestGenerator(object):
         Logger.report()
         RvConstants.SPELL.export()
         RvConstants.prn('Reference Value Manifest Generation Completed')
+
+    @staticmethod
+    def __scanner_or_non_git_data(scanner) -> Union[dict[str, Union[dict[str, dict[str, str]]]], Any]:
+        if scanner.data:
+            return scanner.data
+        data = {
+            'CoordinateReferenceSystem.1.1.0.xlsx': {
+                'Published': {'commit': 'Committed', 'date': '2023-06-15T06:14:30+00:00',
+                              'path': 'ReferenceValues/Published/CoordinateReferenceSystem.1.1.0.xlsx',
+                              'sha': '13de5568'}},
+            'CoordinateTransformation.1.1.0.xlsx': {
+                'Published': {'commit': 'Committed', 'date': '2023-06-15T06:14:30+00:00',
+                              'path': 'ReferenceValues/Published/CoordinateTransformation.1.1.0.xlsx',
+                              'sha': '13de5568'}}}
+        return data
 
     @staticmethod
     def __cli_arguments() -> argparse.Namespace:
@@ -1601,6 +1636,7 @@ class ManifestGenerator(object):
                 elif Constants.OSDU_CRS_CT_CATALOG_XLS.replace(Constants.EXCEL_EXTENSION, '') in path or \
                         'Coordinate' in path:
                     Logger.stage_info_push('Copying CRS Catalog')
+                    print('Copying CRS Catalog')
                     self.entity = key.replace(Constants.EXCEL_EXTENSION, '')
                     m_file = self.__set_up_manifest_file_path(data)
                     self.__copy_from_iogp_resources(m_file)
@@ -1621,7 +1657,6 @@ class ManifestGenerator(object):
         stale = source_date > manifest_date
         issue = path in ItemsRequiringUpdates.get_required_updates(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS)
         return self.force or stale or issue
-
 
     @staticmethod
     def __source_file_date(source_info: dict) -> datetime.datetime:
@@ -1688,7 +1723,7 @@ class ManifestGenerator(object):
 
     def __copy_and_update_crs_manifests(self, src: str, trg: str):
         all_records = []
-        src_sha, src_ctd = GitScanner.last_commit(src)
+        src_sha, _ = GitScanner.last_commit(src)
         look_up, previous_records = self.__read_previous_manifest_records(trg)
         src_m = Utility.load_json(src)
         for item in src_m.get(RvConstants.REFERENCE_DATA):
@@ -1857,13 +1892,12 @@ class ManifestGenerator(object):
                 aliases.append({})
             alias = aliases[i]
             if key == 'AliasNameTypeID':
-                alias[
-                    key] = f'{RvConstants.SRN_NAMESPACE_PREFIX}:reference-data{RvConstants.GROUP_TYPE_SEPARATOR}AliasNameType:{val}:'
+                alias[key] = (f'{RvConstants.SRN_NAMESPACE_PREFIX}:reference-data'
+                              f'{RvConstants.GROUP_TYPE_SEPARATOR}AliasNameType:{val}:')
 
             elif key == 'DefinitionOrganisationID':
-                alias[
-                    key] = f'{RvConstants.SRN_NAMESPACE_PREFIX}:reference-data{RvConstants.GROUP_TYPE_SEPARATOR}StandardsOrganisation:{val}:'
-
+                alias[key] = (f'{RvConstants.SRN_NAMESPACE_PREFIX}:reference-data'
+                              f'{RvConstants.GROUP_TYPE_SEPARATOR}StandardsOrganisation:{val}:')
             else:
                 alias[key] = v
         return aliases
@@ -1958,8 +1992,8 @@ class ManifestGenerator(object):
                     f'Error: Entity: {reader.entity} invalid id; code: "{proposed}"  generated id: "{id_candidate}"')
                 exit(-1)
         en = ManifestGenerator.__strip_version_from_entity_version(reader.entity)
-        return \
-            f'{RvConstants.SRN_NAMESPACE_PREFIX}:{RvConstants.REF_DATA}{RvConstants.GROUP_TYPE_SEPARATOR}{en}:{id_candidate}'
+        return (f'{RvConstants.SRN_NAMESPACE_PREFIX}:{RvConstants.REF_DATA}'
+                f'{RvConstants.GROUP_TYPE_SEPARATOR}{en}:{id_candidate}')
 
     @staticmethod
     def __strip_version_from_entity_version(entity_version: str) -> str:
@@ -2061,8 +2095,10 @@ class ManifestGenerator(object):
                 else:
                     lup = d.get(RvConstants.DATE, '-')
                 last_committed = lup.replace('+00:00', '').replace('-', '&#8209;')
-                versioned_type = f'{Constants.STRIKE}{versioned_type}{Constants.STRIKE}' if deprecated else versioned_type
-                gov_model = f'{Constants.STRIKE}{gov_model} (DEPRECATED){Constants.STRIKE}' if deprecated else gov_model
+                versioned_type = f'{Constants.STRIKE}{versioned_type}{Constants.STRIKE}' if deprecated \
+                    else versioned_type
+                gov_model = f'{Constants.STRIKE}{gov_model} (DEPRECATED){Constants.STRIKE}' if deprecated \
+                    else gov_model
                 folder = f'{Constants.STRIKE}{folder}{Constants.STRIKE}' if deprecated else folder
                 parts = [versioned_type, gov_model, folder, n_records, f"`{d.get(RvConstants.SHA, 'SHA not found')}`",
                          d.get(RvConstants.COMMIT, 'commit status not found'),
@@ -2244,7 +2280,7 @@ class ManifestGenerator(object):
             else:
                 sha = src[:-1].split(' ')[-1]
             cdt = self.scanner.commit_lut.get(sha)
-            if not cdt:
+            if not cdt and self.scanner.ok:
                 with contextlib.suppress(gitdb.exc.BadName):
                     if commit := self.scanner.repo.commit(sha):
                         cdt = commit.committed_datetime.astimezone(pytz.UTC)
@@ -2403,7 +2439,7 @@ class ManifestGenerator(object):
     @staticmethod
     def __get_workbook_folder(repo_path: str) -> Union[str, None]:
         path = os.path.split(repo_path)[0]
-        while (path):
+        while path:
             parts = os.path.split(path)
             if parts[-1] in [RvConstants.AUTHORING, RvConstants.PUBLISHED, RvConstants.IOGP]:
                 return parts[-1]
@@ -2416,13 +2452,21 @@ class GitScanner(object):
     NO_SHA = 'No SHA yet'
 
     def __init__(self):
+        self.untracked_or_uncommitted = False
+        self.commit_lut = {}
         self.to_be_committed = []
         self.data = {}
-        self.repo = Repo(Constants.SCHEMA_ROOT)
+        self.repo = None
+        self.ok = False
+        with contextlib.suppress(git.exc.InvalidGitRepositoryError):
+            self.repo = Repo(Constants.SCHEMA_ROOT)
+            self.ok = self.repo is not None
+        if not self.ok:
+            self.json_manifests = JsonManifests(self.repo)
+            return
         self.commit_lut, self.last_modified = self.make_sha_look_up()
         Logger.stage_info_push('Scanning commit state')
         self.last_commit_sha = self.repo.git.rev_parse(self.repo.head.object.hexsha, short=8)
-        self.untracked_or_uncommitted = False
         self.active_branch = self.repo.active_branch
         self.uncommitted = [item.a_path for item in self.repo.index.diff(None)]
         for (_path, _stage), entry in self.repo.index.entries.items():
@@ -2434,7 +2478,6 @@ class GitScanner(object):
                     data[folder] = {}
                     status = self.UNCOMMITTED_CHANGES if _path in self.uncommitted else 'Committed'
                     data[folder][RvConstants.COMMIT] = status
-                    log = []
                     with contextlib.suppress(git.exc.GitCommandError):
                         log = self.repo.git.log(_path)
                     if len(log) > 0:
@@ -2500,7 +2543,7 @@ class GitScanner(object):
                     lud = record.get(Constants.SYS_DATA, {}).get(RvConstants.COMMIT_DATE)
                     if src and lud:
                         match = ReferenceCatalogs.SOURCE_RE.findall(src)
-                        wb, sha = match[0]
+                        _, sha = match[0]
                         sha = sha.strip()
                         dt = datetime.datetime.fromisoformat(lud)
                         if sha not in commit_dict:
@@ -2514,11 +2557,6 @@ class GitScanner(object):
         return commit_dict, last_modified
 
     @staticmethod
-    def __convert_dates(in_dict: dict, to_file=True) -> dict:
-        return {key: str(value) if to_file else datetime.datetime.fromisoformat(value) for key, value in
-                in_dict.items()}
-
-    @staticmethod
     def __get_folder_and_workbook(rel_path):
         folder = None
         workbook = None
@@ -2529,11 +2567,13 @@ class GitScanner(object):
 
     @staticmethod
     def last_commit(path: str) -> Tuple[Union[str, None], Union[datetime.datetime, None]]:
-        with contextlib.suppress(ValueError):
+        with contextlib.suppress(ValueError, git.exc.InvalidGitRepositoryError):
             repo = Repo(Constants.SCHEMA_ROOT)
             commits = repo.iter_commits(paths=path)
             for commit in commits:
                 return repo.git.rev_parse(commit, short=8), commit.committed_datetime
+        if 'Coordinates' in path and os.path.isfile(path):
+            return 'No GitLab remote', datetime.datetime.fromtimestamp(os.path.getmtime(path), timezone.utc)
         return None, None
 
 

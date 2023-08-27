@@ -31,10 +31,10 @@
         ],
         "Code": "CMPInterval",
         "Description": "The distance between common midpoints.",
-        "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 3526a220.",
-        "CommitDate": "2022-05-09T11:56:52+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -67,10 +67,10 @@
         ],
         "Code": "Fold",
         "Description": "The multiplicity of common-midpoint data or the number of midpoints per bin.",
-        "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/",
-        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -96,10 +96,10 @@
         "Name": "Sampling interval",
         "Code": "SamplingInterval",
         "Description": "In digital recording, the continuous (analog) seismic signal is sampled at a fixed rate in time, called the sampling interval (or sampling rate).",
-        "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/",
-        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -132,10 +132,10 @@
         ],
         "Code": "NMOVelocity",
         "Description": "Velocity calculated from normal-moveout measurements and a constant-velocity model. Also called stacking velocity.",
-        "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/",
-        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -168,9 +168,9 @@
         ],
         "Code": "MinOffset",
         "Description": "The minimum source-receiver offset distance.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -203,9 +203,9 @@
         ],
         "Code": "MaxOffset",
         "Description": "The maximum source-receiver offset distance.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -238,10 +238,10 @@
         ],
         "Code": "NumCMP",
         "Description": "The number of traces having the same distance between source and detector or gathered into one processing bin",
-        "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 3526a220.",
-        "CommitDate": "2022-05-09T11:56:52+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -274,9 +274,9 @@
         ],
         "Code": "MaxTime",
         "Description": "The maximum recording time (milliseconds)",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -302,9 +302,9 @@
         "Name": "Bin size",
         "Code": "BinSize",
         "Description": "The dimensions (length x width) of a subdivision of a 3-D seismic dataset.",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -330,10 +330,10 @@
         "Name": "Group interval",
         "Code": "GroupInterval",
         "Description": "The horizontal distance between the centers of adjacent geophone groups.",
-        "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/",
-        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -357,11 +357,11 @@
       },
       "data": {
         "Name": "Gain correction",
-        "Description": "The method or value applied to the gain.",
         "Code": "GainCorrection",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Description": "The method or value applied to the gain.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -385,11 +385,11 @@
       },
       "data": {
         "Name": "Gain derivation gate length",
-        "Description": "The length of the gate to which gain is applied",
         "Code": "GainDerivationGateLength",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Description": "The length of the gate to which gain is applied",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -413,11 +413,11 @@
       },
       "data": {
         "Name": "Gain applied point",
-        "Description": "The point in the gain window to which the gain is applied (mid point, one third from start etc.)",
         "Code": "GainAppliedPoint",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Description": "The point in the gain window to which the gain is applied (mid point, one third from start etc.)",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -443,9 +443,9 @@
         "Name": "Static method",
         "Code": "StaticMethod",
         "Description": "The method used to determine static corrections (residual, subsurface)",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -469,11 +469,11 @@
       },
       "data": {
         "Name": "Static bulk trace correction",
-        "Description": "The correction value applied to each specified trace",
         "Code": "StaticBulkTraceCorrection",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Description": "The correction value applied to each specified trace",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -499,9 +499,9 @@
         "Name": "Static time variant trace correction",
         "Code": "StaticTimeVariantTraceCorrection",
         "Description": "The correction value applied to each time interval on each trace",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -527,9 +527,9 @@
         "Name": "Datum time",
         "Code": "DatumTime",
         "Description": "A calculation of the time required for a seismic pulse to travel from the source to the datum plane and from the datum plane to the geophone. This value is subtracted from observed reflection times to give the arrival time as if sources and geophones had been located on the datum surface without any low or irregular velocities below the datum. (derived from SEG.org)",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -555,9 +555,9 @@
         "Name": "Weathering velocity",
         "Code": "WeatheringVelocity",
         "Description": "The velocity in the surface of the earth, usually where air rather than water filles the pore spaces of rocks or unconsolidated earth. Weathering velocities are typically 500 to 800 m/s (although weathering velocity may be 150 m/s for the first few cm).  Derived from SEG.org",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 3526a220.",
-        "CommitDate": "2022-05-09T11:56:52+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
     {
@@ -590,9 +590,9 @@
         ],
         "Code": "SubWeatheringVelocity",
         "Description": "The velocity in the deeper surface of the earth, typically 1500 m/s or more.  Derived from SEG.org",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ProcessingParameterType.1.0.0.xlsx; commit SHA 3526a220.",
-        "CommitDate": "2022-05-09T11:56:52+02:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ProcessingParameterType.1.0.0.xlsx; commit SHA f79b8194.",
+        "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     }
   ]

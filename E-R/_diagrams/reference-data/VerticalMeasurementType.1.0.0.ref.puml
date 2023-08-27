@@ -30,6 +30,7 @@ class "VerticalMeasurementType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+CementJob  →  VerticalMeasurement.VerticalMeasurementTypeID
 Coring  →  VerticalMeasurement.VerticalMeasurementTypeID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalMeasurementTypeID
 HoleSection  →  VerticalMeasurement.VerticalMeasurementTypeID
