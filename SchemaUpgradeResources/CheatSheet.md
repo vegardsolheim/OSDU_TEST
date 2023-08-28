@@ -9,6 +9,12 @@
 
 ## Introduction, Basic Concepts
 
+This document aims to offer insights into crafting JOLT configurations for managing JSON schema transformations within the context of the OSDU environment.
+
+Frequently encountered transformation patterns within OSDU, along with their corresponding JOLT configurations, are documented herein.
+
+For in depth view of Jolt process refer to - https://docs.google.com/presentation/d/1sAiuiFC4Lzz4-064sg1p8EQt2ev0o442MfEbvrpD1ls/edit#slide=id.g99aac474_40 
+
 ## Patterns
 
 ### Replacing the kind value
@@ -137,6 +143,10 @@ Refer to migration guide for detailed changes - https://gitlab.opengroup.org/osd
 * Operation 'transform.ReferenceValueUpdate' is a custom transformation to handle data manuipulation. The lookup attribute specifies the reference to be substituted, along with its corresponding value. 
 
 ### Object to Array of Object
+
+### Remove deprecated attributes
+
+###
 
 ...
 
