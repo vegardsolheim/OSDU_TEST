@@ -12,7 +12,6 @@ DEPRECATED: Superseded by reference-data--WellFluidRole: Purpose the fluid will 
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [FluidRole.1.0.1.xlsx](../../ReferenceValues/Published/FluidRole.1.0.1.xlsx)
-* **Migration Guide (M20)** [`osdu:wks:reference-data--FluidRole:1.0.0` &rarr; `osdu:wks:reference-data--FluidRole:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--FluidRole.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-FluidRole.1.0.1.xlsx](../../Proposals/reference-data/schema-FluidRole.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidRole.1.0.1.json](../../Authoring/reference-data/FluidRole.1.0.1.json)
 * Link to &rarr; [Generated Schema FluidRole.1.0.1.json](../../Generated/reference-data/FluidRole.1.0.1.json)

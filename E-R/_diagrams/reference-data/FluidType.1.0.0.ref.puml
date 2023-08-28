@@ -24,7 +24,7 @@ skinparam class {
 }
 package "FluidType Referenced-by View" <<rectangle>>
 {
-class "<size:16>FluidType</size>" as FluidType <<reference-data>>
+class "<size:24>FluidType</size>" as FluidType <<reference-data>>
 left to right direction
 class "FluidType" <<reference-data>>
 package "master-data Entities" as MasterData <<frame>>
@@ -41,6 +41,9 @@ TestSteps[].TestFluids[].TestFluidTypeID
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "CementJob" <<work-product-component>> {
+CementStages[].CementingFluid[].BaseFluidTypeID
+}
 class "WellFluidsReport" <<work-product-component>> {
 Fluid[].Type
 }

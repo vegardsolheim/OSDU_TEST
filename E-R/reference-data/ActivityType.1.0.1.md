@@ -12,7 +12,7 @@ DEPRECATED: please use TubularAssemblyActivityType instead. Used to describe the
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [ActivityType.1.0.1.xlsx](../../ReferenceValues/Published/ActivityType.1.0.1.xlsx)
-* **Migration Guide (M20)** [`osdu:wks:reference-data--ActivityType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--ActivityType.1.0.1.md)
+* **Migration Guide (M21)** [`osdu:wks:reference-data--ActivityType:1.0.1`](../../Guides/MigrationGuides/M21/reference-data--ActivityType.1.0.1.md)
 * **Migration Guide (M19)** [`osdu:wks:reference-data--ActivityType:1.0.0` &rarr; `osdu:wks:reference-data--ActivityType:1.0.1`](../../Guides/MigrationGuides/M19/reference-data--ActivityType.1.0.0.md)
 * Link to &rarr; [Authoring Schema ActivityType.1.0.1.json](../../Authoring/reference-data/ActivityType.1.0.1.json)
 * Link to &rarr; [Generated Schema ActivityType.1.0.1.json](../../Generated/reference-data/ActivityType.1.0.1.json)

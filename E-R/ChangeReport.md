@@ -1604,11 +1604,11 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
       &rarr; [reference-data--TubularAssemblyActivityType](reference-data/TubularAssemblyActivityType.1.0.0.md)
     * New [reference-data--TubularDirection](reference-data/TubularDirection.1.0.0.md)
     * Deprecated and
-      renamed [reference-data--FluidType](../Guides/MigrationGuides/M20/reference-data--FluidType.1.0.1.md)
+      renamed [reference-data--FluidType](../Guides/MigrationGuides/M21/reference-data--FluidType.1.0.1.md)
       &rarr; [reference-data--WellFluidType](./reference-data/WellFluidType.1.0.0.md). Types previously referring to
       FluidType are updated to also permit relationships to the new WellFluidType.
     * Deprecated and
-      renamed [reference-data--FluidRole](../Guides/MigrationGuides/M20/reference-data--FluidRole.1.0.0.md)
+      renamed [reference-data--FluidRole](../Guides/MigrationGuides/M21/reference-data--FluidRole.1.0.0.md)
       &rarr; [reference-data--WellFluidRole](./reference-data/WellFluidRole.1.0.0.md). Types previously referring to
       FluidRole are updated to also permit relationships to the new WellFluidRole.
   

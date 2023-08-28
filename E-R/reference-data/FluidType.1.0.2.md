@@ -12,7 +12,6 @@ DEPRECATED: Superseded by reference-data--WellFluidType. Type of drilling or com
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [FluidType.1.0.2.xlsx](../../ReferenceValues/Published/FluidType.1.0.2.xlsx)
-* **Migration Guide (M20)** [`osdu:wks:reference-data--FluidType:1.0.1` &rarr; `osdu:wks:reference-data--FluidType:1.0.2`](../../Guides/MigrationGuides/M20/reference-data--FluidType.1.0.1.md)
 * Link to &rarr; Proposal workbook [schema-FluidType.1.0.2.xlsx](../../Proposals/reference-data/schema-FluidType.1.0.2.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidType.1.0.2.json](../../Authoring/reference-data/FluidType.1.0.2.json)
 * Link to &rarr; [Generated Schema FluidType.1.0.2.json](../../Generated/reference-data/FluidType.1.0.2.json)
@@ -176,6 +175,7 @@ DEPRECATED: Superseded by reference-data--WellFluidType. Type of drilling or com
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | CementStages[].CementingFluid[].BaseFluidTypeID | many (as array) |  |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |

@@ -236,7 +236,7 @@ Total number of schemas in this group-type: 55
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 345
+Total number of schemas in this group-type: 348
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -354,8 +354,6 @@ Total number of schemas in this group-type: 345
 * [FluidPropertyName.1.0.0](reference-data/FluidPropertyName.1.0.0.md) &mdash; _Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio_
 * [FluidRheologicalModelType.1.0.1](reference-data/FluidRheologicalModelType.1.0.1.md) &mdash; _Mathematical model used in cement calculations_
 * [FluidRheometerTempDirection.1.0.0](reference-data/FluidRheometerTempDirection.1.0.0.md) &mdash; _The temperature trend when rheometer readings are taken._
-* [FluidRole.1.0.0](reference-data/FluidRole.1.0.0.md) &mdash; _Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid_
-* [FluidType.1.0.1](reference-data/FluidType.1.0.1.md) &mdash; _Type of drilling or completions fluid_
 * [FluidRole.1.0.1](reference-data/FluidRole.1.0.1.md) &mdash; _~~DEPRECATED: Superseded by reference-data--WellFluidRole: Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid~~_
 * [FluidType.1.0.2](reference-data/FluidType.1.0.2.md) &mdash; _~~DEPRECATED: Superseded by reference-data--WellFluidType. Type of drilling or completions fluid.~~_
 * [FormationIntegrityPressureDataSource.1.0.0](reference-data/FormationIntegrityPressureDataSource.1.0.0.md) &mdash; _The data source location of the measured values acquired during a Formation Integrity Test._
@@ -606,7 +604,7 @@ Total number of schemas in this group-type: 1
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 68
+Total number of schemas in this group-type: 70
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 

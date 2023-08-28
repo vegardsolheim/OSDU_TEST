@@ -606,6 +606,262 @@
       ]
     }
   },
+  "FluidRole": {
+    "Code": "FluidRole",
+    "Description": "Reference value upgrade look-up table and usage references for FluidRole.",
+    "IsComplexUpgrade": true,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--FluidRole:Cement%20Displacement:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:CementDisplacement:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidRole:Chemical%20Wash:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:ChemicalWash:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidRole:Completion%20Fluid:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:CompletionFluid:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidRole:Drilling%20Fluid:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:DrillingFluid:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidRole:Flush:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:Flush:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidRole:Hole%20Cleaning%20Sweep:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:HoleCleaningSweep:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidRole:Packer%20Fluid:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:PackerFluid:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidRole:Pipe%20Release%20Pill:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:PipeReleasePill:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidRole:Plug:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:Plug:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidRole:Spacer:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:Spacer:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidRole:Suspension%20Fluid:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:SuspensionFluid:"
+      }
+    },
+    "Name": "FluidRole",
+    "UsingKinds": {
+      "osdu:wks:master-data--FluidsProgram:1.0.0": [
+        {
+          "Path": "data.FluidIntervals[].FluidsSystem.FluidPurposeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ],
+      "osdu:wks:master-data--FluidsProgram:1.1.0": [
+        {
+          "Path": "data.FluidIntervals[].FluidsSystem.FluidPurposeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ],
+      "osdu:wks:master-data--FluidsProgram:1.2.0": [
+        {
+          "Path": "data.FluidIntervals[].FluidsSystem.FluidPurposeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ]
+    }
+  },
+  "FluidType": {
+    "Code": "FluidType",
+    "Description": "Reference value upgrade look-up table and usage references for FluidType.",
+    "IsComplexUpgrade": true,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--FluidType:BopFluid:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:BopFluid:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20CaBr2:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineCaBr2:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20CaCl2:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineCaCl2:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20Cs%20Formate:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineCsFormate:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20K%20Formate:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineKFormate:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20Na%20Formate:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineNaFormate:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20NaBr:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineNaBr:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20NaCl%2C%20KCl:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineNaCl_KCl:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20ZnBr2:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineZnBr2:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:Direct%20Emulsion%20Fluid:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:DirectEmulsionFluid:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:Foam:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:Foam:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:Fresh%20Water:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:FreshWater:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:HydraulicFluid:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:HydraulicFluid:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:Invert%20Emulsion%20-%20Diesel:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:InvertEmulsion-Diesel:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:Invert%20Emulsion%20-%20Mineral%20Oil:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:InvertEmulsion-MineralOil:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:Invert%20Emulsion%20-%20RDF:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:InvertEmulsion-RDF:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:Invert%20Emulsion%20-%20Synthetic:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:InvertEmulsion-Synthetic:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:MonoethyleneGlycol:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:MonoethyleneGlycol:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:Seawater:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:Seawater:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20Flocculated:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-Flocculated:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20Gel:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-Gel:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20High%20Performance:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-HighPerformance:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20KCl%2FPolymer:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-KCl_Polymer:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20PAD%20Mud:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-PADMud:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20RDF:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-RDF:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20Salt%20Saturated:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-SaltSaturated:"
+      },
+      "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20Silicate:": {
+        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-Silicate:"
+      }
+    },
+    "Name": "FluidType",
+    "UsingKinds": {
+      "osdu:wks:master-data--FluidsProgram:1.0.0": [
+        {
+          "Path": "data.FluidIntervals[].FluidTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ],
+      "osdu:wks:master-data--FluidsProgram:1.1.0": [
+        {
+          "Path": "data.FluidIntervals[].FluidTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ],
+      "osdu:wks:master-data--FluidsProgram:1.2.0": [
+        {
+          "Path": "data.FluidIntervals[].FluidTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ],
+      "osdu:wks:master-data--FluidsReport:1.0.0": [
+        {
+          "Path": "data.Fluid[].Type",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ],
+      "osdu:wks:master-data--FluidsReport:1.1.0": [
+        {
+          "Path": "data.Fluid[].Type",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ],
+      "osdu:wks:master-data--FluidsReport:1.2.0": [
+        {
+          "Path": "data.Fluid[].Type",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ],
+      "osdu:wks:master-data--WellBarrierElementTest:1.0.0": [
+        {
+          "Path": "data.TestSteps[].TestFluids[].TestFluidTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ],
+      "osdu:wks:master-data--WellBarrierElementTest:1.1.0": [
+        {
+          "Path": "data.TestSteps[].TestFluids[].TestFluidTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ],
+      "osdu:wks:master-data--WellBarrierElementTest:1.2.0": [
+        {
+          "Path": "data.TestSteps[].TestFluids[].TestFluidTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ],
+      "osdu:wks:work-product-component--CementJob:1.0.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid[].BaseFluidTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ],
+      "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+        {
+          "Path": "data.Fluid[].Type",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ]
+    }
+  },
   "GeoPoliticalEntityType": {
     "Code": "GeoPoliticalEntityType",
     "Description": "Reference value upgrade look-up table and usage references for GeoPoliticalEntityType.",
@@ -822,6 +1078,12 @@
         }
       ],
       "osdu:wks:master-data--FluidsProgram:1.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
+      "osdu:wks:master-data--FluidsProgram:1.2.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -1267,6 +1529,30 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
         }
       ],
+      "osdu:wks:master-data--TubularAssembly:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
+      "osdu:wks:master-data--TubularComponent:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
+      "osdu:wks:master-data--TubularExternalComponent:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
+      "osdu:wks:master-data--TubularUmbilical:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
       "osdu:wks:master-data--UserProfile:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -1334,6 +1620,12 @@
         }
       ],
       "osdu:wks:master-data--WellBarrierElementTest:1.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
+      "osdu:wks:master-data--WellBarrierElementTest:1.2.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -2623,6 +2915,12 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
         }
       ],
+      "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
       "osdu:wks:work-product-component--WellLog:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -2648,6 +2946,12 @@
         }
       ],
       "osdu:wks:work-product-component--WellLog:1.4.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
+      "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -2729,256 +3033,6 @@
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-        }
-      ]
-    }
-  },
-  "FluidRole": {
-    "Code": "FluidRole",
-    "Description": "Reference value upgrade look-up table and usage references for FluidRole.",
-    "IsComplexUpgrade": true,
-    "LookUp": {
-      "{{NAMESPACE}}:reference-data--FluidRole:Cement%20Displacement:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:CementDisplacement:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidRole:Chemical%20Wash:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:ChemicalWash:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidRole:Completion%20Fluid:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:CompletionFluid:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidRole:Drilling%20Fluid:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:DrillingFluid:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidRole:Flush:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:Flush:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidRole:Hole%20Cleaning%20Sweep:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:HoleCleaningSweep:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidRole:Packer%20Fluid:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:PackerFluid:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidRole:Pipe%20Release%20Pill:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:PipeReleasePill:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidRole:Plug:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:Plug:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidRole:Spacer:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:Spacer:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidRole:Suspension%20Fluid:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:SuspensionFluid:"
-      }
-    },
-    "Name": "FluidRole",
-    "UsingKinds": {
-      "osdu:wks:master-data--FluidsProgram:1.0.0": [
-        {
-          "Path": "data.FluidIntervals[].FluidsSystem.FluidPurposeID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-        }
-      ],
-      "osdu:wks:master-data--FluidsProgram:1.1.0": [
-        {
-          "Path": "data.FluidIntervals[].FluidsSystem.FluidPurposeID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-        }
-      ],
-      "osdu:wks:master-data--FluidsProgram:1.2.0": [
-        {
-          "Path": "data.FluidIntervals[].FluidsSystem.FluidPurposeID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-        }
-      ]
-    }
-  },
-  "FluidType": {
-    "Code": "FluidType",
-    "Description": "Reference value upgrade look-up table and usage references for FluidType.",
-    "IsComplexUpgrade": true,
-    "LookUp": {
-      "{{NAMESPACE}}:reference-data--FluidType:BopFluid:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:BopFluid:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20CaBr2:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineCaBr2:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20CaCl2:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineCaCl2:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20Cs%20Formate:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineCsFormate:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20K%20Formate:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineKFormate:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20Na%20Formate:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineNaFormate:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20NaBr:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineNaBr:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20NaCl%2C%20KCl:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineNaCl_KCl:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20ZnBr2:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineZnBr2:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:Direct%20Emulsion%20Fluid:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:DirectEmulsionFluid:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:Foam:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:Foam:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:Fresh%20Water:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:FreshWater:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:HydraulicFluid:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:HydraulicFluid:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:Invert%20Emulsion%20-%20Diesel:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:InvertEmulsion-Diesel:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:Invert%20Emulsion%20-%20Mineral%20Oil:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:InvertEmulsion-MineralOil:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:Invert%20Emulsion%20-%20RDF:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:InvertEmulsion-RDF:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:Invert%20Emulsion%20-%20Synthetic:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:InvertEmulsion-Synthetic:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:MonoethyleneGlycol:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:MonoethyleneGlycol:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:Seawater:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:Seawater:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20Flocculated:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-Flocculated:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20Gel:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-Gel:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20High%20Performance:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-HighPerformance:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20KCl%2FPolymer:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-KCl_Polymer:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20PAD%20Mud:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-PADMud:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20RDF:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-RDF:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20Salt%20Saturated:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-SaltSaturated:"
-      },
-      "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20Silicate:": {
-        "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-        "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-Silicate:"
-      }
-    },
-    "Name": "FluidType",
-    "UsingKinds": {
-      "osdu:wks:master-data--FluidsProgram:1.0.0": [
-        {
-          "Path": "data.FluidIntervals[].FluidTypeID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-        }
-      ],
-      "osdu:wks:master-data--FluidsProgram:1.1.0": [
-        {
-          "Path": "data.FluidIntervals[].FluidTypeID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-        }
-      ],
-      "osdu:wks:master-data--FluidsProgram:1.2.0": [
-        {
-          "Path": "data.FluidIntervals[].FluidTypeID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-        }
-      ],
-      "osdu:wks:master-data--FluidsReport:1.0.0": [
-        {
-          "Path": "data.Fluid[].Type",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-        }
-      ],
-      "osdu:wks:master-data--FluidsReport:1.1.0": [
-        {
-          "Path": "data.Fluid[].Type",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-        }
-      ],
-      "osdu:wks:master-data--FluidsReport:1.2.0": [
-        {
-          "Path": "data.Fluid[].Type",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-        }
-      ],
-      "osdu:wks:master-data--WellBarrierElementTest:1.0.0": [
-        {
-          "Path": "data.TestSteps[].TestFluids[].TestFluidTypeID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-        }
-      ],
-      "osdu:wks:master-data--WellBarrierElementTest:1.1.0": [
-        {
-          "Path": "data.TestSteps[].TestFluids[].TestFluidTypeID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-        }
-      ],
-      "osdu:wks:master-data--WellBarrierElementTest:1.2.0": [
-        {
-          "Path": "data.TestSteps[].TestFluids[].TestFluidTypeID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-        }
-      ],
-      "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
-        {
-          "Path": "data.Fluid[].Type",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         }
       ]
     }

@@ -71,6 +71,10 @@ SeismicAcquisitionSurvey  →  GeoContexts[].BasinID
 SeismicProcessingProject  →  GeoContexts[].BasinID
 StorageFacility  →  GeoContexts[].BasinID
 SurveyProgram  →  GeoContexts[].BasinID
+TubularAssembly  →  GeoContexts[].BasinID
+TubularComponent  →  GeoContexts[].BasinID
+TubularExternalComponent  →  GeoContexts[].BasinID
+TubularUmbilical  →  GeoContexts[].BasinID
 UserProfile  →  GeoContexts[].BasinID
 Well  →  GeoContexts[].BasinID
 WellActivity  →  GeoContexts[].BasinID
@@ -147,7 +151,9 @@ UnstructuredColumnLayerGridRepresentation  →  GeoContexts[].BasinID
 UnstructuredGridRepresentation  →  GeoContexts[].BasinID
 VelocityModeling  →  GeoContexts[].BasinID
 VoidageGroupInterpretation  →  GeoContexts[].BasinID
+WellFluidsReport  →  GeoContexts[].BasinID
 WellLog  →  GeoContexts[].BasinID
+WellOperationsReport  →  GeoContexts[].BasinID
 WellboreIntervalSet  →  GeoContexts[].BasinID
 WellboreMarkerSet  →  GeoContexts[].BasinID
 WellboreTrajectory  →  GeoContexts[].BasinID
