@@ -2409,11 +2409,20 @@ class ManifestGenerator(object):
         Logger.stage_info_push('Ordering Manifests')
         order = OrderManifestForReferentialIntegrity(self.dependencies, self.scanner.json_manifests)
         for manifest in self.dependencies.manifests_to_be_ordered():
-            file_name = self.scanner.json_manifests.preferred.get(manifest)
+            file_name = self.__find_merged_manifest_path(manifest)
             if file_name is not None:
                 order.order_manifest(manifest)
                 print(f'ordering {file_name}')
         Logger.stage_info_pop()
+
+    def __find_merged_manifest_path(self, manifest: str) -> str:
+        file_name = self.scanner.json_manifests.preferred.get(manifest)
+        if not file_name:  # the merged manifest file did not exist when we scanned the repository first
+            contributor = self.scanner.json_manifests.preferred.get(self.dependencies.merged_manifests.get(manifest)[0])
+            file_name = os.path.join(os.path.dirname(contributor), f'{manifest}{Constants.JSON_EXTENSION}')
+            file_name = pathlib.Path(file_name).as_posix()  # stay git style
+            self.scanner.json_manifests.preferred[manifest] = file_name  # add the manifest to the preferred list
+        return file_name
 
     def __report_changes(self, record: dict, data: dict):
         change = data.get(RvConstants.CHANGE_LOG)
