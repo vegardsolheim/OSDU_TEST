@@ -54,6 +54,7 @@ FileCollection.SEGB  →  SchemaFormatTypeID
 FileCollection.SEGD  →  SchemaFormatTypeID
 FileCollection.SEGY  →  SchemaFormatTypeID
 FileCollection.Slb.OpenZGY  →  SchemaFormatTypeID
+PhysicalMedia  →  SchemaFormatTypeID
 }
 }
 package "Manifest Entities" as Manifest <<frame>>

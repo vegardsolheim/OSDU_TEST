@@ -62,7 +62,8 @@ The `kind`, or schema id, consists of four parts separated by a colon `:`
 
 1. The schema authority or namespace for `SHARED` schemas, or, the partition-id for `INTERNAL` schemas, which are in
    partition scope only. OSDU canonical schemas use `osdu` as authority. These schemas are bootstrapped as `SHARED`
-   schemas and therefore expected to be present in all OSDU deployments.
+   schemas and therefore expected to be present in all OSDU deployments. **Exception:** the authority `system-meta-data`
+   is a reserved authority code for system metadata indexing and **_shall never be used_** by ordinary data schemas.
 2. A source or purpose identifier - for the OSDU canonical schemas the code `wks` for well-known-schema is used.
 3. The entity type identifier, for example `master-data--GeoPoliticalEntity`. OSDU schemas combine the group-type and
    entity type names, separated by a double-dash `--` separator. This part of the kind appears in the `id` as second
@@ -154,7 +155,7 @@ Values are not constrained by OSDU.
 
 This block defines the unit context of numeric property fields, date and date-time formats for date or time strings. The
 meta[] member structure is defined by the [AbstractMetaItem](../../E-R/abstract/AbstractMetaItem.1.0.0.md). Details
-about how this works is described in chapter [4 Frame of Reference](04-FrameOfReference.md)
+about how this works is described in chapter [4 Frame of Reference](04-FrameOfReference.md).
 
 ## 6.2 Abstract Common Resources
 
@@ -165,29 +166,51 @@ of them. The properties are located in the `data` block and thus any change will
 All properties in this section are optional and OSDU does not mandate usage. Operators may however define their own
 rules.
 
-### 6.2.1 ResourceCurationStatus
-
-The `data.ResourceCurationStatus` property allows a resource to pass through a curation process during ingestion so that
-it can be “worked on”. It currently has states of Created, Curating, and Curated. When in the Curating state, it is on
-hold while adequate information is gathered to describe the resource. Property values may be altered during this phase
-without causing new versions to be created. When it is sufficiently well-defined, it is passed to the Curated state, at
-which time the resource is available for consumption.
-
-Resources with a group type of work-product or work product component have an additional flag called `isExtendedLoad`,
-which is in conflict with the use of `resourceCurationStatus`, as stated above. It signifies that the resource is in a
-state where it may be updated before completing the ingestion process. These properties need to be reconciled and
-checked against the behavior of the platform to see if either or both are actually used and what to settle on.
-
-### 6.2.2 ResourceLifecycleStatus
+### 6.2.1 ResourceLifecycleStatus
 
 The `data.ResourceLifecycleStatus` property describes where in the ingestion process a resource lies. It currently has
-states of Loading, Received, Accepted, and Rescinded. When it is Accepted, it is available for consumption. Resources
-that are passing through the curation process must be at the Curated stage before being Accepted.
+states of `Loading`, `Ordered`, `Completed`, and `Optimized`. When it is `Completed`, it is available for consumption.
+There are differences between group-types as shown in the following diagram:
 
-At this time, there is no active property covering all resources to indicate when a resource is available for search
-indexing. The `isDiscoverable` property has been modeled only for group types of work product and work product
-components. In the future, new properties can be added to better describe the full resource lifecycle status, cover all
-group types, and handle discoverability of metadata **versus** underlying files.
+![ResourceLifecycleStatus](./Illustrations/06/ResourceLifecycleStatus.png)
+
+Records in the [2.1 Master Data](02-GroupType.md#21-master-data) group-type record have the simplest lifecycle going
+from (M1) `Loading` to (M2) `Completed` after enrichment.
+
+The dependency on content adds more possible states to the lifecycle for
+[2.4 Work Product Component](02-GroupType.md#24-work-product-component) group-type records. `Loading` includes ingestion of the
+content. The [2.3 Dataset](02-GroupType.md#23-dataset) group-type records capture the content aspect. Large content may require
+significant time before the content becomes available to the consumers. `Loading` (W1) for work-product-component and (D1) for
+dataset indicates the initial phase. Longer content acquisition is indicated by `Ordered` (W2) for
+work-product-component records. The state `Ordered` includes a number of different flavors of content provisioning:
+
+* Initial uploads of large datasets.
+* Retrieve content from cold or offline storage.
+* Replication of content in the local instance with data served via external, connected sources.
+* Commercially delivered content made available after a commercial transaction.
+
+Once the content is available, work-product-component and dataset records change to status `Completed`, (W3), (D2).
+
+When work-product-component content is added as optimized content via Domain Data Management Services, the state can
+change to `Optimized`, (W4). This state implies `Completed`. It is not mandatory, though, that work-product-components 
+have relationships to content via dataset. There is also a transition path from `Loading` (optionally via `Ordered`)
+to `Optimized` if the content is loaded directly into a DDMS. Neither is the `Loading` state mandatory: there are known
+so called 'content first' use cases involving DDMSs, which publish their content simultaneously with creating the
+work-product-component records with ResourceLifecycleStatus `Optimized` from the very start. In this case the initial
+version of the record starts with (W4).
+
+### 6.2.2 ResourceCurationStatus
+
+The `data.ResourceCurationStatus` property allows a resource to pass through a curation process during ingestion so that
+it can be “worked on”. It currently has states of `Created`, `Curating`, and `Curated`. When in the Curating state, it
+is on hold while adequate information is gathered to describe the resource. When it is sufficiently well-defined, it is
+passed to the `Curated` state, at which time the resource is available for consumption.
+
+Resources with a group type of work-product or work product component have an additional flag called `IsExtendedLoad`,
+which is in conflict with the use of `ResourceCurationStatus`, as stated above. It signifies that the resource is in a
+state where it may be updated before completing the ingestion process, as with e.g., real time data feeds. These
+properties need to be reconciled and checked against the behavior of the platform to see if either or both are actually
+used and what to settle on.
 
 ### 6.2.3 ExistenceKind
 
@@ -248,7 +271,7 @@ records.
 
 Starting with M12, Technical Assurance was enhanced to provide greater context for the Technical Assurance values
 assigned to Work Product Components (interpreted data products), while maintaining simplicity for Master data objects,
-which are less volatile in their life cycle.  
+which are less volatile in their life cycle.
 The following changes were made in M12 to achieve this:
 
 1. Deprecated `TechnicalAssuranceID` in [`AbstractCommonResources`](../../E-R/abstract/AbstractCommonResources.1.0.0.md)
@@ -314,7 +337,7 @@ Let’s consider a simple example with two business units:
   quality.
 
 **Use Case 1**: The company is generating a list of all wells that the company operates. In this case, the data from
-both Business Units A and B would be acceptable.  
+both Business Units A and B would be acceptable.
 **Use Case 2**: The company is generating a map of all the wells it operates and the surface locations of each. In this
 case, Business Unit A’s data would be acceptable, but Business Unit B’s data would not.
 
@@ -329,8 +352,8 @@ The technical assurance would be associated with each set of data as shown below
 | Property                   | Example Value                                   |
 |----------------------------|-------------------------------------------------|
 | `TechnicalAssuranceTypeID` | Trusted                                         |
-| `AcceptableUsage`          | `WorkflowUsage`: Any <br>`WorkflowPersona`: Any |
-| `UnacceptableUsage`        | None                                            | 
+| `AcceptableUsage`          | `WorkflowUsage`: All <br>`WorkflowPersona`: All |
+| `UnacceptableUsage`        | None                                            |
 
 * **Business Unit B**: Well and Wellbore PersistedCollections
 
@@ -339,8 +362,8 @@ The technical assurance would be associated with each set of data as shown below
 | Property                   | Example Value                                                                                                    |
 |----------------------------|------------------------------------------------------------------------------------------------------------------|
 | `TechnicalAssuranceTypeID` | Suitable                                                                                                         |
-| `AcceptableUsage`          | `WorkflowUsage`: Global Well Count reporting <br>`WorkflowPersona`: Any                                          |
-| `UnacceptableUsage`        | `WorkflowUsage`: Well location mapping, Well trajectory planning, collision avoidance <br>`WorkflowPersona`: Any |
+| `AcceptableUsage`          | `WorkflowUsage`: Global Well Count reporting <br>`WorkflowPersona`: All                                          |
+| `UnacceptableUsage`        | `WorkflowUsage`: Well location mapping, Well trajectory planning, collision avoidance <br>`WorkflowPersona`: All |
 
 If a subsequent collection is created that includes data from both business units, the Technical Assurance for the
 entire dataset would be the same as the least trusted – in this case, Business Unit B.

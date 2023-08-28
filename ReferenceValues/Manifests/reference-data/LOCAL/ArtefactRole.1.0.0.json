@@ -22,11 +22,11 @@
       },
       "data": {
         "Name": "Adapted Content",
-        "Description": "Original content modified for a new purpose.",
         "Code": "AdaptedContent",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Description": "Original content modified for a new purpose.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -52,7 +52,7 @@
         "Name": "Alternate Format",
         "Code": "AlternateFormat",
         "Description": "A full representation of the original content",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
@@ -78,11 +78,11 @@
       },
       "data": {
         "Name": "Content Metadata",
-        "Description": "Information about the content, e.g. format, date, storage location.",
         "Code": "ContentMetadata",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Description": "Information about the content, e.g. format, date, storage location.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -115,7 +115,7 @@
         ],
         "Code": "ContentOverview",
         "Description": "Used for preview of a map, core photograph, satellite image, etc.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
@@ -141,11 +141,11 @@
       },
       "data": {
         "Name": "Content Summary",
-        "Description": "Original content reduced to its essentials.",
         "Code": "ContentSummary",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Description": "Original content reduced to its essentials.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -171,7 +171,7 @@
         "Name": "Converted Content",
         "Code": "ConvertedContent",
         "Description": "A different presentation of the original content, e.g. OVDS or OpenZGY for SEG Y data",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
@@ -199,7 +199,7 @@
         "Name": "Digitized Content",
         "Code": "DigitizedContent",
         "Description": "Original analog record converted to a digital record, e.g. well log",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
@@ -227,7 +227,7 @@
         "Name": "Embedded Caption",
         "Code": "EmbeddedCaption",
         "Description": "A description added to a document to explain some content, e.g. chart or photograph.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
@@ -255,7 +255,7 @@
         "Name": "Embedded Image",
         "Code": "EmbeddedImage",
         "Description": "Image from another source placed in a document",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
@@ -283,7 +283,7 @@
         "Name": "Embedded Text",
         "Code": "EmbeddedText",
         "Description": "Text content from another source placed in a document",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
@@ -309,11 +309,11 @@
       },
       "data": {
         "Name": "Extracted Content",
-        "Description": "A portion of the original content, e.g. trace header from a large SEG Y file",
         "Code": "ExtractedContent",
-        "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Description": "A portion of the original content, e.g. trace header from a large SEG Y file",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
     {
@@ -339,7 +339,7 @@
         "Name": "Full Index",
         "Code": "FullIndex",
         "Description": "Index created for or extracted from a document",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
@@ -367,7 +367,7 @@
         "Name": "Projected Image",
         "Code": "ProjectedImage",
         "Description": "Original image displayed in a different projection.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
@@ -395,7 +395,7 @@
         "Name": "Projected Map",
         "Code": "ProjectedMap",
         "Description": "Original map content displayed in a different projection.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
@@ -423,7 +423,7 @@
         "Name": "Scaled Image",
         "Code": "ScaledImage",
         "Description": "Original image displayed at a different scale.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
@@ -451,7 +451,7 @@
         "Name": "Scaled Map",
         "Code": "ScaledMap",
         "Description": "Original map content displayed at a different scale.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }

@@ -330,6 +330,11 @@ AquiferInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPers
 AquiferInterpretation  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 AquiferInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 AquiferInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+CementJob  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+CementJob  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+CementJob  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+CementJob  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+CementJob  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 ColumnBasedTable  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 ColumnBasedTable  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 ColumnBasedTable  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID

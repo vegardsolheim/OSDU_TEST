@@ -55,6 +55,10 @@ InstalledTubulars[].TubularAssemblyID
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "CementJob" <<work-product-component>> {
+WellboreTubularID
+WorkStringID
+}
 class "TubularAssembly" <<work-product-component>> {
 ParentAssemblyID
 }

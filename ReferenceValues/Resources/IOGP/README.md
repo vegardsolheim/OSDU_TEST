@@ -71,7 +71,7 @@ The following command provides the help:
 ```shell
 python EpsgManifestGenerator.py -h
 usage: EpsgManifestGenerator.py [-h] [-url URL] [-token TOKEN] [-doAnyCRSs DOANYCRSS] [-doWgs84CRSs DOWGS84CRSS] [-doCTs DOCTS]
-                                [-doBoundCRSs DOBOUNDCRSS] [-crs CRS] [-trf TRF] [-ebcrsname EBCRSNAME]
+                                [-doBoundCRSs DOBOUNDCRSS] [-doDynamicWKT] [-crs CRS] [-trf TRF] [-ebcrsname EBCRSNAME]
                                 [-code_space CODE_SPACE] [-source SOURCE] [-start_from START_FROM]
                                 [-save_after SAVE_AFTER] [-check] [-workbook]
 
@@ -103,6 +103,8 @@ optional arguments:
                         Create BoundCRSs as defined in the GeoRepository - requires a value "*" for "all" or a
                         keyword search query value. An absent -doBoundCRSs argument does not alter the catalog
                         result.
+  -doDynamicWKT         By default the EpsgManifestGenerator will use lookup tables to extract ESRI WKT for CRSs and CTs
+                        By adding the argument "-doDynamicWKT", Esri WKT gets generated dynamically for every CRS and CT with no use of lookup tables. No trailing argument is necessary.                        
   -crs CRS              Single CRS catalog augmentation; the EPSG code of the CRS
   -trf TRF              Single CT catalog augmentation; the EPSG Code of the Transformation
   -ebcrsname EBCRSNAME  Only meaningful with bot -crs and -trf defined. The name of the BoundCRS. Only
@@ -195,6 +197,12 @@ public GeoRepository does not have any `BoundCoordRefSystem` defined and will no
 
 > 1. Example: `-doBoundCRSs "[code]>400000000"` for a code range query - but any keyword queries are permitted.
 > 2. Example: `-doBoundCRSs "*"` for all `BoundCoordRefSystem`.
+
+### -doDynamicWKT
+
+By default, EpsgManifestGenerator will use lookup tables to extract Esri Well Known Text (WKT). With this keyword argument, the WKT is dynamically generated for all coordinate reference systems (CRS) and coordinate transformations (CT). This eliminates the need to use look-up tables, ensuring an agreement between the definitions in the Georepository and in OSDU.
+> 1. Example: `-doBoundCRSs "[code]>400000000" -doDynamicWKT`
+> 2. Example: `-doBoundCRSs "*" -doDynamicWKT`
 
 [Back to TOC](#TOC)
 

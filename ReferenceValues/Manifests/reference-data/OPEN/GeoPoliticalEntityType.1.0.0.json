@@ -1394,11 +1394,74 @@
       },
       "data": {
         "Name": "License Block",
-        "Description": "Area governed by the Licence/Block related terms definition",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Block\" with Name=\"Block\" instead. Area governed by the Licence/Block related terms definition.",
         "Code": "LicenseBlock",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA ac146bc8.",
+        "CommitDate": "2023-08-10T09:09:45+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GeoPoliticalEntityType:Block",
+      "kind": "osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Block",
+        "Description": "A geographical unit defined by governments, for hydrocarbon leasing and administration activities, including exploration and production.  Also see the related type 'ConcessionLease'.",
+        "Code": "Block",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 77192403.",
+        "CommitDate": "2023-08-15T16:34:59+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GeoPoliticalEntityType:ConcessionLease",
+      "kind": "osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Concession/Lease",
+        "NameAlias": [
+          {
+            "AliasName": "License",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:"
+          }
+        ],
+        "Description": "Also known as License.  The geographical area referenced in a permit or contract, within which a company can explore for and produce oil, gas or\u00a0mineral\u00a0resources. Also see related type 'Block'.",
+        "Code": "ConcessionLease",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA ac146bc8.",
+        "CommitDate": "2023-08-10T09:09:45+00:00"
       }
     }
   ]

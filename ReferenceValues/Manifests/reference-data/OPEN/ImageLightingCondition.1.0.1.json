@@ -24,7 +24,7 @@
         "Name": "Natural",
         "Code": "Natural",
         "Description": "Image collected in natural light.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx; commit SHA 5934185f.",
         "CommitDate": "2023-03-09T09:47:25+00:00"
       }
@@ -52,7 +52,7 @@
         "Name": "Ultraviolet",
         "Code": "UltraViolet",
         "Description": "Image collected in ultraviolet light, of wavelengths from 10 to 400 nm.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx; commit SHA 5934185f.",
         "CommitDate": "2023-03-09T09:47:25+00:00"
       }
@@ -80,7 +80,7 @@
         "Name": "White",
         "Code": "White",
         "Description": "Image collected in artificial white light.",
-        "AttributionAuthority": "OSDU",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx; commit SHA 5934185f.",
         "CommitDate": "2023-03-09T09:47:25+00:00"
       }
@@ -108,8 +108,8 @@
         "Name": "Cross-polar",
         "Code": "CrossPolar",
         "Description": "A process wherein two polarisers with perpendicular orientation to one another are used on the incident and reflected lights.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://pubmed.ncbi.nlm.nih.gov/29318893/#:~:text=Cross%2Dpolarisation%2C%20with%20regard%20to,are%20otherwise%20invisible%20become%20apparent.",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx; commit SHA 5934185f.",
         "CommitDate": "2023-03-09T09:47:25+00:00"
       }

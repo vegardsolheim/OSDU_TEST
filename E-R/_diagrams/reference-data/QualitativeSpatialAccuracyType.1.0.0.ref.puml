@@ -111,6 +111,8 @@ Activity  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 Activity  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 AquiferInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 AquiferInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+CementJob  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+CementJob  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 ColumnBasedTable  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 ColumnBasedTable  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 DataQuality  →  SpatialArea.QualitativeSpatialAccuracyTypeID

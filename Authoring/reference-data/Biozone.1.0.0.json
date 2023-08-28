@@ -1,0 +1,60 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-governance-model": "OPEN",
+  "x-osdu-governance-authorities": [
+    "OSDU"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/Biozone.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Biozone",
+  "description": "Biostratigraphically defined type of WellboreIntervalSet defined by marker bio-events. Reference list of published biozones with defined age per zone. Various biozone schemas can be assigned per region.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "BiostratigraphicDisciplineID": {
+          "type": "string",
+          "title": "Biostratigraphic Discipline ID",
+          "description": "Reference to the biostratigraphic discipline of this biozone",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BiostratigraphicDiscipline:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "RevisionDate": {
+          "type": "string",
+          "title": "Revision Date",
+          "description": "Date of the biozone revision",
+          "format": "date-time"
+        },
+        "AgeBegin": {
+          "type": "number",
+          "title": "Age Begin",
+          "description": "the top age of the biozone"
+        },
+        "AgeEnd": {
+          "type": "number",
+          "title": "Age End",
+          "description": "the base age of the biozone"
+        },
+        "StratigraphicColumnRankUnitTypeID": {
+          "type": "string",
+          "title": "Stratigraphic Column Rank Unit Type ID",
+          "description": "Reference to the stratigraphic column rank uni interpretation of this biozone",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-StratigraphicColumnRankUnitType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
+      }
+    }
+  ]
+}
