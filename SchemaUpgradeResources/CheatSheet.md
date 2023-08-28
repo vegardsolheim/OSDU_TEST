@@ -66,6 +66,76 @@ example : SeismicAcquisitionSurvey.1.0.0.json to SeismicAcquisitionSurvey.1.1.0.
 * "*": "data.&": This rule matches all keys at the root level of the "data" object and prepends "data." to the key in the output. For example, if the input had a key "foo" under "data," the output will have a key "data.foo."
 * next set of instructions within "data": { ... } is as per migration guide - https://community.opengroup.org/osdu/data/data-definitions/-/blob/master/Guides/MigrationGuides/M10/SeismicAcquisitionSurvey.1.0.0.md
 
+
+### Reference value update with structural update
+
+For situations where changes are required in both the structure of a schema and the update of reference values within it.
+
+example: DataQuality:1.3.0 to DataQuality:2.0.0
+
+```
+[
+	{
+		"operation": "remove",
+		"spec": {
+			"kind": "",
+			"data": {
+				"QualityMetric": ""
+			}
+		}
+	},
+	{
+		"operation": "shift",
+		"spec": {
+			"*": "&",
+			"data": {
+				"*": "data.&",
+				"#osdu:wks:work-product-component--DataQuality:2\\.0\\.0": "kind",
+				"BusinessRules": {
+					"DataRules": {
+						"*": {
+							"DataRuleID": "data.DataRules[0].DataQualityRuleID"
+						}
+					}
+				}
+			}
+		}
+	},
+	{
+		"operation": "default",
+		"spec": {
+			"data": {
+				"DimensionMetrics[]": [],
+				"MethodID": "",
+				"TotalScore": ""
+			}
+		}
+	},
+	{
+		"operation": "transform.ReferenceValueUpdate",
+		"spec": {
+			"lookup": [
+				{
+					"replace": "namespace:reference-data--QualityDataRule:If%20the%20well%20status%20indicates%20production%2C%20the%20on-production%20date%20must%20not%20be%20null:",
+					"value": "namespace:reference-data--DataQualityRule:PPDM.SeismicReferenceElevationDefined:"
+				},
+				{
+					"replace": "namespace:reference-data--QualityDataRule:Ground%20elevation%20should%20be%20less%20than%202000%20m.%20Remark:%20Make%20it%20a%20bigger%20number%2C%20to%20be%20on%20the%20safe%20side",
+					"value": "namespace:reference-data--DataQualityRule:PPDM.WellGroundLevelIsReasonable:"
+				}
+			]
+		}
+	}
+]
+```
+
+Refer to migration guide for detailed changes - https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Guides/MigrationGuides/M19/work-product-component--DataQuality.1.3.0.md
+
+* Remove operation is used for deprecated attributes eg.QualityMetric.
+* Shift operation moves data from BusinessRules to DataRules. This is a JSON structural change.
+* Defualt operation adds newly created attributes eg.DimensionMetrics
+* Operation 'transform.ReferenceValueUpdate' is a custom transformation to handle data manuipulation. The lookup attribute specifies the reference to be substituted, along with its corresponding value. 
+
 ### Object to Array of Object
 
 ...
