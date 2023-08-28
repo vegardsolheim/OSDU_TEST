@@ -1,0 +1,63 @@
+Code,ogc_name,esri_name
+9103,arc-minute,Arcminute
+9104,arc-second,Arcsecond
+9052,British chain (Benoit 1895 A),Chain_Benoit_1895_A
+9062,British chain (Benoit 1895 B),Chain_Benoit_1895_B
+9301,British chain (Sears 1922 truncated),Chain_Sears_1922_Truncated
+9042,British chain (Sears 1922),Chain_Sears
+9070,British foot (1865),Foot_1865
+9095,British foot (1936),Foot_British_1936
+9051,British foot (Benoit 1895 A),Foot_Benoit_1895_A
+9061,British foot (Benoit 1895 B),Foot_Benoit_1895_B
+9300,British foot (Sears 1922 truncated),Foot_Sears_1922_Truncated
+9041,British foot (Sears 1922),Foot_Sears
+9053,British link (Benoit 1895 A),Link_Benoit_1895_A
+9063,British link (Benoit 1895 B),Link_Benoit_1895_B
+9302,British link (Sears 1922 truncated),Link_Sears_1922_Truncated
+9043,British link (Sears 1922),Link_Sears
+9050,British yard (Benoit 1895 A),Yard_Benoit_1895_A
+9060,British yard (Benoit 1895 B),Yard_Benoit_1895_B
+9099,British yard (Sears 1922 truncated),Yard_Sears_1922_Truncated
+9040,British yard (Sears 1922),Yard_Sears
+9112,centesimal minute,Minute_Centesimal
+9113,centesimal second,Second_Centesimal
+1033,centimetre,Centimeter
+1033,centimetre,Centimeter
+9097,chain,Chain
+9097,chain,Chain
+9038,Clarke's chain,Chain_Clarke
+9005,Clarke's foot,Foot_Clarke
+9039,Clarke's link,Link_Clarke
+9037,Clarke's yard,Yard_Clarke
+9102,degree,Degree
+9014,fathom,Fathom
+9002,foot,Foot
+9031,German legal metre,Meter_German
+9094,Gold Coast foot,Foot_Gold_Coast
+9105,grad,Grad
+9080,Indian foot,Foot_Indian
+9081,Indian foot (1937),Foot_Indian_1937
+9082,Indian foot (1962),Foot_Indian_1962
+9083,Indian foot (1975),Foot_Indian_1975
+9084,Indian yard,Yard_Indian
+9085,Indian yard (1937),Yard_Indian_1937
+9086,Indian yard (1962),Yard_Indian_1962
+9087,Indian yard (1975),Yard_Indian_1975
+9036,kilometre,Kilometer
+9098,link,Link
+9098,link,Link
+9001,metre,Meter
+9109,microradian,Microradian
+9114,mil_6400,Mil_6400
+1031,milliarc-second,Milliarcsecond
+1025,millimetre,Millimeter
+1025,millimetre,Millimeter
+9030,nautical mile,Nautical_Mile
+9101,radian,Radian
+9093,Statute mile,Statute_Mile
+9033,US survey chain,Chain_US
+9003,US survey foot,Foot_US
+9034,US survey link,Link_US
+9035,US survey mile,Mile_US
+9096,yard,Yard
+9096,yard,Yard
