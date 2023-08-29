@@ -16,12 +16,12 @@
         "osdu:wks:AbstractGeoJson.PropertiesSeismic2DLineNavigation:1.0.0"
       ]
     },
-    "PointProperties": {
+    "PointsProperties": {
       "type": "object",
       "title": "Points Properties",
       "description": "Contains trace annotation value arrays for each point each point in the Feature/AnyCrsFeature.",
       "properties": {
-        "Kind": {
+        "ShotPointNumbers": {
           "type": "array",
           "title": "Shot Point Numbers",
           "description": "The array of shot point numbers, one number for each coordinate in the LineString or MultiLineString feature.",
@@ -42,7 +42,7 @@
             "type": "number"
           }
         },
-        "PointProperties": {
+        "CommonMidPointNumbers": {
           "type": "array",
           "title": "Common Mid-Point Numbers",
           "description": "The array of common mid-point numbers, one number for each coordinate in the LineString or MultiLineString feature.",
@@ -82,7 +82,7 @@
         "title": "LineStringProperties",
         "description": "The object containing the line segment label",
         "properties": {
-          "Kind": {
+          "LineSegmentName": {
             "type": "string",
             "title": "Line Segment Name",
             "description": "The line segment name used as LineString label. For lines consisting of a single LineString, this property group is redundant and can stay absent. The LineName of the FeatureProperties applies instead.",
@@ -96,13 +96,13 @@
       "title": "Feature Properties",
       "description": "The line annotation for the line in the Feature/AnyCrsFeature. If the feature is a MultiLineString, this applies to all parts.",
       "properties": {
-        "Kind": {
+        "LineName": {
           "type": "string",
           "title": "Line Name",
           "description": "The line name used as label for the entire feature.",
           "example": "ST0299-05005"
         },
-        "PointProperties": {
+        "PointTypes": {
           "type": "array",
           "title": "PointTypes",
           "description": "The names of the populated PointsProperties arrays.",

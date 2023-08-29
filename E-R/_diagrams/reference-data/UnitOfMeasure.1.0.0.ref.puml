@@ -176,7 +176,6 @@ SeismicLineGeometry  →  FirstLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicLineGeometry  →  LastLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalUnitID
 SeismicTraceNavigation  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-TraceNavigation  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Wellbore  →  GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
 Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
 }

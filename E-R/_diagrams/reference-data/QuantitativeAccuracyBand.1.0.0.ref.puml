@@ -98,7 +98,6 @@ SeismicLineGeometry  →  FirstLocation.QuantitativeAccuracyBandID
 SeismicLineGeometry  →  LastLocation.QuantitativeAccuracyBandID
 SeismicTraceData  →  LiveTraceOutline.QuantitativeAccuracyBandID
 SeismicTraceNavigation  →  SpatialLocation.QuantitativeAccuracyBandID
-TraceNavigation  →  SpatialLocation.QuantitativeAccuracyBandID
 Wellbore  →  GeographicBottomHoleLocation.QuantitativeAccuracyBandID
 Wellbore  →  ProjectedBottomHoleLocation.QuantitativeAccuracyBandID
 WorkProduct  →  SpatialArea.QuantitativeAccuracyBandID
