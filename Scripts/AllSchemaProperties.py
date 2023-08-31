@@ -1,3 +1,4 @@
+import re
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
@@ -11,10 +12,12 @@ class AllSchemaProperties(object):
         AllSchemaProperties.ALL_REPORTS = {}
 
     def __init__(self, schema: dict):
+        self.meta = []
         self.definitions = schema.get('definitions', {})
         self.all_properties = []
         self.all_dictionaries = []
         self.suspicious_properties = []
+        self.suspicious_meta_property_names = []
         self.__traverse_dict(schema, '')
 
     def __traverse_dict(self, schema: dict, prefix):
@@ -61,10 +64,15 @@ class AllSchemaProperties(object):
         return False
 
     def scan_record(self, record: dict, path: str):
+        self.meta = record.get(Constants.SYS_META, [])
+        self.suspicious_meta_property_names = []
         self.suspicious_properties = []
         self.__traverse_record(record, '')
-        if self.suspicious_properties:
-            AllSchemaProperties.ALL_REPORTS[path] = self.suspicious_properties
+        self.__check_meta()
+        if self.suspicious_properties or self.suspicious_meta_property_names:
+            issues = self.suspicious_properties
+            issues.extend(self.suspicious_meta_property_names)
+            AllSchemaProperties.ALL_REPORTS[path] = issues
 
     def __traverse_record(self, record, prefix: str):
         if isinstance(record, dict):
@@ -90,7 +98,17 @@ class AllSchemaProperties(object):
                 if prefix.startswith(dictionary):
                     return
             if prefix not in self.suspicious_properties:
-                self.suspicious_properties.append(prefix)
+                self.suspicious_properties.append(f'property not in schema:             {prefix[1:]}')
+
+    def __check_meta(self):
+        array_sub = '\[([\d]*?)\]'
+        for meta in self.meta:
+            for name in meta.get('propertyNames', []):
+                if name.startswith('ExtensionProperties.'):
+                    continue
+                look_for = f'.{Constants.SYS_DATA}.{re.sub(array_sub, "[]", name)}'
+                if look_for not in self.all_properties:
+                    self.suspicious_meta_property_names.append(f'meta propertyNames[] not in record: {name}')
 
     @staticmethod
     def report():
@@ -99,7 +117,7 @@ class AllSchemaProperties(object):
             for key in sorted(AllSchemaProperties.ALL_REPORTS.keys()):
                 path = key if key == '' else Utility.get_relative_path(key)
                 items = [
-                    f'Example file with gratuitous properties: {path}',
+                    f'Example file with gratuitous properties or incorrect meta[].propertyNames: {path}',
                     *AllSchemaProperties.ALL_REPORTS[key],
                 ]
                 Logger.log_error_or_warning('\n...'.join(items))
