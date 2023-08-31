@@ -221,11 +221,11 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg/m3\",\"baseMeasurement\":{\"ancestry\":\"M/L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fm3:",
       "propertyNames": [
-        "recommendation",
-        "min",
-        "max",
-        "minConcentration",
-        "maxConcentration"
+        "ExtensionProperties.drillingFluids[].fluidProperties[].density.recommendation",
+        "ExtensionProperties.drillingFluids[].fluidProperties[].density.min",
+        "ExtensionProperties.drillingFluids[].fluidProperties[].density.max",
+        "ExtensionProperties.drillingFluids[].recipe.productUsage[].minConcentration",
+        "ExtensionProperties.drillingFluids[].recipe.productUsage[].maxConcentration"
       ]
     },
     {
@@ -234,14 +234,40 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.01,\"c\":1.0,\"d\":0.0},\"symbol\":\"%\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:%25:",
       "propertyNames": [
-        "recommendation",
-        "min",
-        "max",
-        "solidsControlEfficiencyPc",
-        "washoutCoefficientPc",
-        "targetDrilledSolidsPc",
-        "drilledSolidsFromPlantPc",
-        "drilledSolidsFromPreviousSectionPc"
+        "ExtensionProperties.drillingFluids[].fluidProperties[].brineSalinity.recommendation",
+        "ExtensionProperties.drillingFluids[].fluidProperties[].oilRatio.recommendation",
+        "ExtensionProperties.drillingFluids[].fluidProperties[].excessLime.recommendation",
+        "ExtensionProperties.drillingFluids[].fluidProperties[].brineSalinity.min",
+        "ExtensionProperties.drillingFluids[].fluidProperties[].oilRatio.min",
+        "ExtensionProperties.drillingFluids[].fluidProperties[].excessLime.min",
+        "ExtensionProperties.drillingFluids[].fluidProperties[].brineSalinity.max",
+        "ExtensionProperties.drillingFluids[].fluidProperties[].oilRatio.max",
+        "ExtensionProperties.drillingFluids[].fluidProperties[].excessLime.max",
+        "ExtensionProperties.drillingFluids[].volumeInfo.solidsControlEfficiencyPc",
+        "ExtensionProperties.drillingFluids[].volumeInfo.washoutCoefficientPc",
+        "ExtensionProperties.drillingFluids[].volumeInfo.targetDrilledSolidsPc",
+        "ExtensionProperties.drillingFluids[].volumeInfo.drilledSolidsFromPlantPc",
+        "ExtensionProperties.drillingFluids[].volumeInfo.drilledSolidsFromPreviousSectionPc"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m3/m3",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3/m3\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fm3:",
+      "propertyNames": [
+        "ExtensionProperties.drillingFluids[].fluidProperties[].hthpFluidLoss.min",
+        "ExtensionProperties.drillingFluids[].fluidProperties[].hthpFluidLoss.max"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "V",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"V\",\"baseMeasurement\":{\"ancestry\":\"L2M/IT3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:V:",
+      "propertyNames": [
+        "ExtensionProperties.drillingFluids[].fluidProperties[].electricalStability.min",
+        "ExtensionProperties.drillingFluids[].fluidProperties[].electricalStability.max"
       ]
     },
     {
@@ -250,7 +276,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Euc:",
       "propertyNames": [
-        "cuttingsDensity"
+        "ExtensionProperties.drillingFluids[].fluidProperties[].cuttingsInfo.cuttingsDensity"
       ]
     },
     {
@@ -259,14 +285,14 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3\",\"baseMeasurement\":{\"ancestry\":\"L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3:",
       "propertyNames": [
-        "surfaceActiveVolume",
-        "fluidVolumeFromPlant",
-        "fluidVolumeFromPreviousSection",
-        "contingencyVolume",
-        "sandTraps",
-        "surfaceLinesVolume",
-        "dilutionVolume",
-        "fluidLosses"
+        "ExtensionProperties.drillingFluids[].volumeInfo.surfaceActiveVolume",
+        "ExtensionProperties.drillingFluids[].volumeInfo.fluidVolumeFromPlant",
+        "ExtensionProperties.drillingFluids[].volumeInfo.fluidVolumeFromPreviousSection",
+        "ExtensionProperties.drillingFluids[].volumeInfo.contingencyVolume",
+        "ExtensionProperties.drillingFluids[].volumeInfo.sandTraps",
+        "ExtensionProperties.drillingFluids[].volumeInfo.surfaceLinesVolume",
+        "ExtensionProperties.drillingFluids[].volumeInfo.dilutionVolume",
+        "ExtensionProperties.drillingFluids[].volumeInfo.fluidLosses"
       ]
     }
   ]
