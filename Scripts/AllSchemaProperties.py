@@ -113,7 +113,8 @@ class AllSchemaProperties(object):
     @staticmethod
     def report():
         if AllSchemaProperties.ALL_REPORTS:
-            Logger.log_error_or_warning('\nSummary of example records with gratuitous properties:')
+            Logger.log_error_or_warning('\nSummary of tested records with gratuitous properties '
+                                        'or invalid meta[].propertyNames references:')
             for key in sorted(AllSchemaProperties.ALL_REPORTS.keys()):
                 path = key if key == '' else Utility.get_relative_path(key)
                 items = [
