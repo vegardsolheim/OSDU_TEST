@@ -18,7 +18,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"mm\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:mm:",
       "propertyNames": [
-        "MedianGrainSize"
+        "GrainSizeAnalysis.MedianGrainSize"
       ]
     }
   ],

@@ -1297,7 +1297,7 @@ class OsduSchemaComposer(object):
         """Check for special types, which need on-demand, on-the-fly extensions like GeoJSON with OSDU properties"""
         if Constants.GEO_JSON_OSDU_PROPERTIES in path or Constants.ANY_CRS_GEO_JSON_OSDU_PROPERTIES in path:
             properties_block = self.raw_schema.get(Constants.PROPERTIES, {}). \
-                get('features', {}). \
+                get(Constants.GEO_JSON_FEATURES, {}). \
                 get(Constants.ITEMS, {}). \
                 get(Constants.PROPERTIES, {}). \
                 get(Constants.PROPERTIES, {}). \
@@ -1305,8 +1305,9 @@ class OsduSchemaComposer(object):
                 get(Constants.ITEMS, {}).get(Constants.ANY_OF)
             if properties_block is not None:
                 fragments = self.__find_geo_json_fragments(os.path.dirname(path))
-                self.raw_schema[Constants.PROPERTIES]['features'][Constants.ITEMS][Constants.PROPERTIES][
-                    Constants.PROPERTIES][Constants.ONE_OF][-1][Constants.ITEMS][Constants.ANY_OF] = fragments
+                self.raw_schema[Constants.PROPERTIES][Constants.GEO_JSON_FEATURES][Constants.ITEMS][
+                    Constants.PROPERTIES][Constants.PROPERTIES][Constants.ONE_OF][-1][Constants.ITEMS][
+                    Constants.ANY_OF] = fragments
 
     @staticmethod
     def __find_geo_json_fragments(target_path: str) -> list:
