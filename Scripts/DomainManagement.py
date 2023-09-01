@@ -181,9 +181,15 @@ class EntityDomainAssignments(object):
         self.save(p)
 
     def __set_header(self, row: list[str]):
+        n = 0
         for i, cell in enumerate(row):
             self.__header[i] = cell.strip()
             self.__columns[cell.strip()] = i
+            n = i
+        for key in [self.__X1, self.__X2, self.__X3]:
+            if key not in self.__columns:
+                self.__columns[key] = n + 1
+                n += 1
 
     def __set_entity_row(self, row: list[str]):
         extensions = {}
@@ -250,14 +256,18 @@ class EntityDomainAssignments(object):
                                 quotechar='"', quoting=csv.QUOTE_MINIMAL)
             writer.writerow(self.__columns.keys())
             keys = sorted(self.__assignments.keys())  # , key=str.casefold)
-            for key in keys:
+            for i, key in enumerate(keys):
                 record = self.__assignments[key]
-                row = self.__fill_a_row(key, record)
+                row = self.__fill_a_row(i, key, record)
                 writer.writerow(row)
 
-    def __fill_a_row(self, key: str, record: dict[str, str]) -> list[str]:
+    def __fill_a_row(self, n: int, key: str, record: dict[str, str]) -> list[str]:
         ok = False
         row = ['' for _ in range(len(self.__header))]
+        if n < len(self.__extensions):
+            extension = self.__extensions[n]
+            for k, v in extension.items():
+                row[self.__columns[k]] = v
         row[self.__columns[self.__GT]] = key.split(Constants.SEPARATOR_UNESCAPED)[0]
         row[self.__columns[self.__NM]] = key.split(Constants.SEPARATOR_UNESCAPED)[-1]
         for k, v in record.items():
@@ -275,6 +285,9 @@ class EntityDomainAssignments(object):
                     if d in self.__header.values():
                         i = self.__columns[d]
                         row[i] = self.__CU
+            elif k in self.__header.values():
+                i = self.__columns[k]
+                row[i] = v
         if self.__GC in record:
             self.__reset_duplicates(record, row)
         else:
