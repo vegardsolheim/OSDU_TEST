@@ -1043,7 +1043,7 @@
                 "AdditiveAmountUoM": "namespace:reference-data--FluidAdditiveUnitOfMeasure:scf:",
                 "AdditiveTypeConcentrationID": "namespace:reference-data--FluidAdditiveConcentrationType:%25BWOC:",
                 "AdditiveConcentrationAmount": 12345.6,
-                "AdditiveConcentrationUnitOfMeasureID": "namespace:reference-data--FluidAdditiveConcUnitOfMeasure:SomeUniqueFluidAdditiveConcUnitOfMeasureID:",
+                "AdditiveConcentrationUnitOfMeasureID": "namespace:reference-data--FluidAdditiveConcUnitOfMeasure:galpersk:",
                 "AdditiveSackMass": 94.0,
                 "AdditiveLiquidVolume": 12345.6,
                 "AdditiveMSDSID": "Example Additive MSDS ID",

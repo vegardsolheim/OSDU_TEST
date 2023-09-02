@@ -257,8 +257,8 @@
         "ParameterTypeID": "namespace:reference-data--ParameterType:SlotName:"
       }
     ],
-    "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-    "Description": "Example Description",
+    "WellboreID": "namespace:master-data--Wellbore:11000091175501:",
+    "Description": "Original Completion",
     "VerticalMeasurement": {
       "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
       "VerticalMeasurement": 12345.6,
@@ -273,27 +273,27 @@
       "VerticalReferenceEntityID": "namespace:master-data--Rig:SomeUniqueRigID:",
       "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
     },
-    "IsolatedIntervalID": "namespace:master-data--IsolatedInterval:SomeUniqueIsolatedIntervalID:",
+    "IsolatedIntervalID": "namespace:master-data--IsolatedInterval:11000091175501.1:",
     "SequenceNumber": 2,
     "IsolatedIntervalTypeID": "namespace:reference-data--IsolatedIntervalType:CasedHole.FullString:",
-    "MeasuredDepthTop": 12345.6,
+    "MeasuredDepthTop": 5515.0,
     "TrueVerticalDepthTop": 12345.6,
     "IsolatedIntervalBases": [
       {
-        "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-        "MeasuredDepthBase": 12345.6,
+        "WellboreID": "partition-id:master-data--Wellbore:11000091175501:",
+        "MeasuredDepthBase": 5545.0,
         "TrueVerticalDepthBase": 12345.6
       }
     ],
     "WellboreOpeningIDs": [
       "namespace:master-data--WellboreOpening:SomeUniqueWellboreOpeningID:"
     ],
-    "IsCommingled": true,
-    "ClassificationID": "namespace:reference-data--IsolatedIntervalClassification:MixedWaterInjection:",
-    "TubularAssemblyTypeID": "namespace:reference-data--TubularAssemblyType:CapillaryString:",
+    "IsCommingled": false,
+    "ClassificationID": "namespace:reference-data--IsolatedIntervalClassification:SweetOilProduction:",
+    "TubularAssemblyTypeID": "namespace:reference-data--TubularAssemblyType:CompletionStringLong:",
     "CementOptionID": "namespace:reference-data--IsolatedIntervalCementOption:Cemented:",
-    "ZoneAccessMechanismID": "namespace:reference-data--IsolatedIntervalZoneAccessMechanism:AbrasiveJet:",
-    "IsolationMechanismID": "namespace:reference-data--IsolatedIntervalIsolationMechanism:None:",
+    "ZoneAccessMechanismID": "namespace:reference-data--IsolatedIntervalZoneAccessMechanism:TubingConveyedPerforation:",
+    "IsolationMechanismID": "namespace:reference-data--IsolatedIntervalIsolationMechanism:InflatablePackers:",
     "ExtensionProperties": {}
   }
 }
