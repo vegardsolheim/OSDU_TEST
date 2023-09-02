@@ -60,7 +60,7 @@
     "CommitDate": "2021-02-08T21:36:40-05:00",
     "NamespaceID": "partition-id:reference-data--ExternalCatalogNamespace:LIS-LAS:",
     "MapStateID": "partition-id:reference-data--CatalogMapStateType:identical:",
-    "CorrectToExternalUnitOfMeasureID": "namespace:reference-data--ExternalUnitOfMeasure:SomeUniqueExternalUnitOfMeasureID:",
+    "CorrectToExternalUnitOfMeasureID": "namespace:reference-data--ExternalUnitOfMeasure:LIS-LAS::%27:",
     "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
     "ExternalUnitQuantityID": "partition-id:reference-data--ExternalUnitQuantity:Length:",
     "UnitQuantityID": "partition-id:reference-data--UnitQuantity:length:",
