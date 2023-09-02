@@ -11,9 +11,9 @@ the [International Chronostratigraphic Chart](https://stratigraphy.org/timescale
 As an example, we look at Moscovian in the chronostratigraphic chart in the context of the OSDU data model consisting
 of:
 
-* [`osdu:wks:reference-data--StratigraphicRoleType:1.0.0`](../../../E-R/reference-data/StratigraphicRoleType.1.0.0.md)
-* [`osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0`](../../../E-R/reference-data/StratigraphicColumnRankUnitType.1.0.0.md)
-* [`osdu:wks:reference-data--ChronoStratigraphy:1.0.0`](../../../E-R/reference-data/ChronoStratigraphy.1.0.0.md)
+* [`osdu:wks:reference-data--StratigraphicRoleType:1.*.*`](../../../E-R/reference-data/StratigraphicRoleType.1.0.0.md)
+* [`osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.*.*`](../../../E-R/reference-data/StratigraphicColumnRankUnitType.1.1.0.md)
+* [`osdu:wks:reference-data--ChronoStratigraphy:1.*.*0`](../../../E-R/reference-data/ChronoStratigraphy.1.1.0.md)
 
 For ChronoStratigraphy all records are in the context
 of [`StratigraphicRoleType`](../../../E-R/reference-data/StratigraphicRoleType.1.0.0.md)
@@ -263,4 +263,3 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 </details>
 
 [Back to TOC](#TOC)
-

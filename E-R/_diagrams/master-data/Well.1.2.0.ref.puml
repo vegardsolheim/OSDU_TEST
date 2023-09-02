@@ -30,6 +30,7 @@ class "Well" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+CementJob  →  VerticalMeasurement.VerticalReferenceEntityID
 Coring  →  VerticalMeasurement.VerticalReferenceEntityID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalReferenceEntityID
 HoleSection  →  VerticalMeasurement.VerticalReferenceEntityID

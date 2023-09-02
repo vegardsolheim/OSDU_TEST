@@ -59,6 +59,76 @@ Example usage for record validation:
 python Examples.py -v SomeRecord.json                     # validate SomeRecord against the schema defined in kind
 python Examples.py -v SomeRecord.json -e Well.1.0.0.json  # validate SomeRecord against a specific schema (Well.1.0.0.json) 
 ```
+## Validation Features
+
+The validation includes:
+
+* Testing for record properties, which are **_not_** declared in the schema, with the following exceptions:
+   * AbstractFeatureCollection (GeoJSON schema) and AbstractAnyCrsFeatureCollection contain feature `properties`, which
+     can contain any object. any content is considered valid unless, `properties` contains a `Kind` referring to
+     a `osdu:wks:AbstractGeoJson.Properties*:*.*.*` fragment - then the properties section validated as for ordinary
+     OSDU schemas.
+   * ExtensionProperties - the extension point for OSDU, no schema available.
+  * Dictionary structures as in [AbstractReferenceValueUpgrade](../E-R/abstract/AbstractReferenceValueUpgrade.1.0.0.md)
+    are not checked for gratuitous properties.
+* Testing for `meta[].propertyNames` paths, which do not exist in the record under validation. `propertyNames` referring
+  to `ExtensionProperties` ar excluded from the test.
+
+## Validation Examples
+
+The output of a single record validation run (using 
+[worked example SeismicImage-Example-embeddedSRD.json](../Examples/WorkedExamples/GeoReferencedImage/work-product-component/SeismicImage-Example-embeddedSRD.json)) will look like:
+
+### Schema Errors
+
+Changing the value type for `Height` in the record to a string:
+
+```commandline
+python .\Examples.py -v .\Examples\WorkedExamples\GeoReferencedImage\work-product-component\SeismicImage-Example-embeddedSRD.json
+.\Examples\WorkedExamples\GeoReferencedImage\work-product-component\SeismicImage-Example-embeddedSRD.json... problem: '2000' is not of type 'number' path:data.VerticalLevel
+Error in C:\Users\gehrmann\git_repos\PyCharm\osdu-schema\Generated\work-product-component\GeoReferencedImage.1.3.0.json; record id: partition-id:work-product-component--GeoReferencedImage:d1ab7738-7535-56ca-b726-2f95e0e2e522
+
+```
+
+### Extra Properties
+
+Worked examples should not use gratuitous property name, value pairs/structures. Formally, the open OSDU schemas allow
+this, however, in examples such additional properties are often mistakes.
+
+When adding to following property to the data block:
+
+`"APropertyNotDeclaredInTheSchema": "A Value"`
+
+running the validation returns the following output:
+
+```commandline
+python .\Examples.py -v .\Examples\WorkedExamples\GeoReferencedImage\work-product-component\SeismicImage-Example-embeddedSRD.json
+The record partition-id:work-product-component--GeoReferencedImage:d1ab7738-7535-56ca-b726-2f95e0e2e522 was successfully validated against schema GeoReferencedImage.1.3.0.json.
+
+Summary of tested records with gratuitous properties or invalid meta[].propertyNames references:
+Example file with gratuitous properties or incorrect meta[].propertyNames: Examples\WorkedExamples\GeoReferencedImage\work-product-component\SeismicImage-Example-embeddedSRD.json
+...property not in schema:             data.APropertyNotDeclaredInTheSchema
+
+```
+
+### Incorrect `meta[].PropertyNames` References
+
+If, for example, the propertyNames contain incomplete property paths (without the `data` prefix), like:
+
+`"propertyNames": ["Height"]`
+
+the validation report returns:
+
+```commandline
+python .\Examples.py -v .\Examples\WorkedExamples\GeoReferencedImage\work-product-component\SeismicImage-Example-embeddedSRD.json
+The record partition-id:work-product-component--GeoReferencedImage:d1ab7738-7535-56ca-b726-2f95e0e2e522 was successfully validated against schema GeoReferencedImage.1.3.0.json.
+
+Summary of tested records with gratuitous properties or invalid meta[].propertyNames references:
+Example file with gratuitous properties or incorrect meta[].propertyNames: Examples\WorkedExamples\GeoReferencedImage\work-product-component\SeismicImage-Example-embeddedSRD.json
+...meta propertyNames[] not in record: Height
+```
+
+Changing back to  `"propertyNames": ["EmbeddedReferenceLevel.Height"]` resolves the issue.
 
 # Features
 

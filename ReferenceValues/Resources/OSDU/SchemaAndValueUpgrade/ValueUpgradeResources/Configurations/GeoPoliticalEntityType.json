@@ -1,0 +1,5 @@
+{
+  "{{NAMESPACE}}:reference-data--GeoPoliticalEntityType:LicenseBlock:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--GeoPoliticalEntityType:Block:"
+  }
+}

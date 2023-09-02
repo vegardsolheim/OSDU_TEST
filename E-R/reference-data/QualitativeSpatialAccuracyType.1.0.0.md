@@ -11,6 +11,7 @@ The level of confidence that the spatial feature is correctly located.
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [QualitativeSpatialAccuracyType.1.0.0.xlsx](../../ReferenceValues/Published/QualitativeSpatialAccuracyType.1.0.0.xlsx)
+* **Migration Guide (M20)** [`osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--QualitativeSpatialAccuracyType.1.0.0.md)
 * Link to &rarr; [Authoring Schema QualitativeSpatialAccuracyType.1.0.0.json](../../Authoring/reference-data/QualitativeSpatialAccuracyType.1.0.0.json)
 * Link to &rarr; [Generated Schema QualitativeSpatialAccuracyType.1.0.0.json](../../Generated/reference-data/QualitativeSpatialAccuracyType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource QualitativeSpatialAccuracyType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/QualitativeSpatialAccuracyType.1.0.0.json)
@@ -129,11 +130,11 @@ The level of confidence that the spatial feature is correctly located.
 
 |`id` with prefix `namespace:reference-data--QualitativeSpatialAccuracyType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Assumed|Assumed|Assumed|-|The location is probably correct but has not been validated by independent data.|PPDM Members|Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Confirmed|Confirmed|Confirmed|-|The location is validated directly by a trusted survey.|PPDM Members|Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Doubtful|Doubtful|Doubtful|-|The location is probably incorrect but the evidence is incomplete.|PPDM Members|Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Questioned|Questioned|Questioned|-|The location is challenged by other information or interpretation.|PPDM Members|Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Wrong|Wrong|Wrong|-|The location is known to be incorrect but the record has not been updated.|PPDM Members|Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Assumed|Assumed|Assumed|-|The location is probably correct but has not been validated by independent data.|PPDM Association|Workbook ReferenceValues/Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
+|Confirmed|Confirmed|Confirmed|-|The location is validated directly by a trusted survey.|PPDM Association|Workbook ReferenceValues/Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
+|Doubtful|Doubtful|Doubtful|-|The location is probably incorrect but the evidence is incomplete.|PPDM Association|Workbook ReferenceValues/Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
+|Questioned|Questioned|Questioned|-|The location is challenged by other information or interpretation.|PPDM Association|Workbook ReferenceValues/Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
+|Wrong|Wrong|Wrong|-|The location is known to be incorrect but the record has not been updated.|PPDM Association|Workbook ReferenceValues/Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

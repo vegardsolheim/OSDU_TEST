@@ -59,6 +59,7 @@ class Constants(object):
     PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
     ER_FOLDER = ['E-R']
     DIAGRAMS_FOLDER = '_diagrams'
+    GEO_JSON_FEATURES = 'features'
     GEO_JSON_OSDU_PROPERTIES = 'GeoJsonWithOsduProperties'
     ANY_CRS_GEO_JSON_OSDU_PROPERTIES = 'AnyCrsGeoJsonWithOsduProperties'
     RESOURCES = 'AbstractSystemProperties.1.0.0.json'
@@ -220,6 +221,7 @@ class Constants(object):
     VIRTUAL_DEFAULT_LOCATION = 'data.VirtualProperties.DefaultLocation'
     VIRTUAL_PRIORITY = 'priority'
     PATH = 'path'
+    RELATIVE_PATH = 'relative_path'
     # exceptional reference-value workbook
     OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     # Exception property names

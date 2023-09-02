@@ -11,6 +11,7 @@ The assumed direction of the stacking geometry in a velocity model.
 * Governance Authorities: OSDU, PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [VelocityDirectionType.1.0.1.xlsx](../../ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx)
+* **Migration Guide (M20)** [`osdu:wks:reference-data--VelocityDirectionType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--VelocityDirectionType.1.0.1.md)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--VelocityDirectionType:1.0.0` &rarr; `osdu:wks:reference-data--VelocityDirectionType:1.0.1`](../../Guides/MigrationGuides/M17/VelocityDirectionType.1.0.0.md)
 * Link to &rarr; [Authoring Schema VelocityDirectionType.1.0.1.json](../../Authoring/reference-data/VelocityDirectionType.1.0.1.json)
 * Link to &rarr; [Generated Schema VelocityDirectionType.1.0.1.json](../../Generated/reference-data/VelocityDirectionType.1.0.1.json)
@@ -130,9 +131,9 @@ The assumed direction of the stacking geometry in a velocity model.
 
 |`id` with prefix `namespace:reference-data--VelocityDirectionType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|DipAzimuth|DipAzimuth|Dip-Azimuth|-|The velocity follows the Dip-Azimuth direction|OSDU|Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 870a2795.|2023-01-28T09:42:58+00:00|
-|Horizontal|Horizontal|Horizontal|-|The velocity follows the horizontal direction|PPDM Members|Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 870a2795.|2023-01-28T09:42:58+00:00|
-|Vertical|Vertical|Vertical|-|The velocity follows the vertical direction|OSDU|Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 870a2795.|2023-01-28T09:42:58+00:00|
+|DipAzimuth|DipAzimuth|Dip-Azimuth|-|The velocity follows the Dip-Azimuth direction|PPDM Association|Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 5d3daef7.|2023-02-10T07:08:45+00:00|
+|Horizontal|Horizontal|Horizontal|-|The velocity follows the horizontal direction|PPDM Association|Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 5d3daef7.|2023-02-10T07:08:45+00:00|
+|Vertical|Vertical|Vertical|-|The velocity follows the vertical direction|PPDM Association|Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 5d3daef7.|2023-02-10T07:08:45+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

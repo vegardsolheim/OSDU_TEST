@@ -24,8 +24,8 @@
         "Name": "Accuracy",
         "Code": "Accuracy",
         "Description": "is the data correctly representing the real world entity or event?",
-        "AttributionAuthority": "W3C",
         "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
@@ -53,8 +53,8 @@
         "Name": "Availability",
         "Code": "Availability",
         "Description": "Can the data be accessed now and over time?",
-        "AttributionAuthority": "W3C",
         "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
@@ -82,8 +82,8 @@
         "Name": "Completeness",
         "Code": "Completeness",
         "Description": "Does the date include all the data items representing an entity or event?",
-        "AttributionAuthority": "W3C",
         "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
@@ -111,8 +111,8 @@
         "Name": "Conformance",
         "Code": "Conformance",
         "Description": "Is the data following accepted standards?",
-        "AttributionAuthority": "W3C",
         "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
@@ -140,8 +140,8 @@
         "Name": "Consistency",
         "Code": "Consistency",
         "Description": "Is the data not containing contradictions?",
-        "AttributionAuthority": "W3C",
         "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
@@ -169,8 +169,8 @@
         "Name": "Processability",
         "Code": "Processability",
         "Description": "Is the data machine readable?",
-        "AttributionAuthority": "W3C",
         "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
@@ -198,8 +198,8 @@
         "Name": "Relevance",
         "Code": "Relevance",
         "Description": "Does the dataset include an appropriate amount of data?",
-        "AttributionAuthority": "W3C",
         "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
@@ -227,8 +227,8 @@
         "Name": "Statistics",
         "Code": "Statistics",
         "Description": "Data assessment is based on a statistical analysis (outliers are identified).",
-        "AttributionAuthority": "W3C",
         "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
@@ -256,8 +256,8 @@
         "Name": "Timeliness",
         "Code": "Timeliness",
         "Description": "is the data representing the actual situation and is it published soon enough?",
-        "AttributionAuthority": "W3C",
         "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }

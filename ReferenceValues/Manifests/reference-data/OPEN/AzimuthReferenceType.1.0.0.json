@@ -24,10 +24,10 @@
         "Name": "Assumed grid north",
         "Code": "AssumedGridNorth",
         "Description": "North reference is not explicitly stated but is assumed as Grid north based on dates, historical trends, or other criteria.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://www.tgs.com/products-services/well-data/products/directional-survey-ds",
-        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -53,10 +53,10 @@
         "Name": "Assumed magnetic north",
         "Code": "AssumedMagneticNorth",
         "Description": "North reference is not explicitly stated but is assumed as Magnetic north based on dates, historical trends, or other criteria.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://www.tgs.com/products-services/well-data/products/directional-survey-ds",
-        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -82,10 +82,10 @@
         "Name": "Assumed true north",
         "Code": "AssumedTrueNorth",
         "Description": "North reference is not explicitly stated but is assumed as True north based on dates, historical trends, or other criteria.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://www.tgs.com/products-services/well-data/products/directional-survey-ds",
-        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -111,9 +111,9 @@
         "Name": "Astronomic north",
         "Code": "AstronomicNorth",
         "Description": "The direction toward the north celestial pole, derived from astronomic observations.",
-        "AttributionAuthority": "OSDU/PPDM",
-        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -139,9 +139,9 @@
         "Name": "Compass north",
         "Code": "CompassNorth",
         "Description": "A raw reading of the north-seeking end of a needle or other magnetic component of a compass. This differs from magnetic north because of the influence of iron and other magnetic materials which disturb the Earth's magnetic field close to the compass instrument. There may be a correction applied to compass north to realize a magnetic north reading. This kind of north is encountered in older oil & gas data.",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -179,9 +179,9 @@
         ],
         "Code": "GridNorth",
         "Description": "The direction of the north lines on a map projection.",
-        "AttributionAuthority": "OSDU/PPDM",
-        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -207,10 +207,10 @@
         "Name": "Inferred grid north",
         "Code": "InferredGridNorth",
         "Description": "North reference is not explicitly stated but can be confidently determined as Grid north based on other information data on the survey.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://www.tgs.com/products-services/well-data/products/directional-survey-ds",
-        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -236,10 +236,10 @@
         "Name": "Inferred magnetic north",
         "Code": "InferredMagneticNorth",
         "Description": "North reference is not explicitly stated but can be confidently determined as Magnetic north based on other information data on the survey.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://www.tgs.com/products-services/well-data/products/directional-survey-ds",
-        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -265,10 +265,10 @@
         "Name": "Inferred true north",
         "Code": "InferredTrueNorth",
         "Description": "North reference is not explicitly stated but can be confidently determined as True north based on other information data on the survey.",
-        "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://www.tgs.com/products-services/well-data/products/directional-survey-ds",
-        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -306,9 +306,9 @@
         ],
         "Code": "MagneticNorth",
         "Description": "The direction to the Earth's magnetic north pole.",
-        "AttributionAuthority": "OSDU/PPDM",
-        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -334,9 +334,9 @@
         "Name": "Plant north",
         "Code": "PlantNorth",
         "Description": "A direction in a local engineering coordinate reference system which is normally oriented more or less north. This is used in industrial facilities (like gas plants or offshore platforms) and for smaller areas like drilling pads. Distances and directions in this local system are easier to handle without need for a professional land surveyor because the need for accuracy is less and the distances involved are limited. In this case a surveyor might determine the location of a corner of the facility and the angle between true north and the apparent north of the facility.",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
     {
@@ -379,9 +379,9 @@
         ],
         "Code": "TrueNorth",
         "Description": "The direction towards the true North Pole. Formally, it is the positive direction of that line parallel to the Earth's axis of rotation and perpendicularly to the left of an observer facing in the direction of the Earth's rotation.",
-        "AttributionAuthority": "OSDU/PPDM",
-        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA ad1bf0bf.",
-        "CommitDate": "2022-12-21T08:41:03+01:00"
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     }
   ]

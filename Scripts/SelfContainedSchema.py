@@ -16,7 +16,7 @@ class SelfContainedSchema(object):
         self.definitions = {}
 
     def create(self) -> dict:
-        schema = self.__clean(self.schema, is_main=True)
+        schema = self.clean(self.schema, is_main=True)
         schema = self.__create_self_contained_schema_dict(schema)
         definitions = schema.get(self.DEF, dict())
         for name, fragment in self.definitions.items():
@@ -66,7 +66,7 @@ class SelfContainedSchema(object):
             paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, d_ref.split('/')[-1])
             if len(paths) > 0:
                 fragment = Utility.load_json(paths[0])
-                fragment = self.__clean(fragment)
+                fragment = self.clean(fragment)
                 self.fragments[key] = fragment
                 self.__create_self_contained_schema_dict(fragment)
             else:
@@ -76,7 +76,7 @@ class SelfContainedSchema(object):
         self.definitions[key] = fragment
 
     @staticmethod
-    def __clean(schema: dict, is_main=False) -> dict:
+    def clean(schema: dict, is_main=False) -> dict:
         scratch = schema
         for key in SelfContainedSchema.TO_BE_CLEANED:
             if key in scratch:

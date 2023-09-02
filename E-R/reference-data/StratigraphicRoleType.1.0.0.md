@@ -175,6 +175,7 @@ The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic,
 | Referred to by | [StratigraphicColumnRankInterpretation.1.2.0](../work-product-component/StratigraphicColumnRankInterpretation.1.2.0.md) | StratigraphicRoleType | one |  |
 | Referred to by | [StratigraphicColumnRankInterpretation.1.3.0](../work-product-component/StratigraphicColumnRankInterpretation.1.3.0.md) | StratigraphicRoleType | one |  |
 | Referred to by | [StratigraphicColumnRankUnitType.1.0.0](StratigraphicColumnRankUnitType.1.0.0.md) | StratigraphicRoleTypeID | one |  |
+| Referred to by | [StratigraphicColumnRankUnitType.1.1.0](StratigraphicColumnRankUnitType.1.1.0.md) | StratigraphicRoleTypeID | one |  |
 | Referred to by | [StratigraphicUnitInterpretation.1.0.0](../work-product-component/StratigraphicUnitInterpretation.1.0.0.md) | StratigraphicRoleTypeID | one |  |
 | Referred to by | [StratigraphicUnitInterpretation.1.1.0](../work-product-component/StratigraphicUnitInterpretation.1.1.0.md) | StratigraphicRoleTypeID | one |  |
 | Referred to by | [StratigraphicUnitInterpretation.1.2.0](../work-product-component/StratigraphicUnitInterpretation.1.2.0.md) | StratigraphicRoleTypeID | one |  |
