@@ -27,9 +27,9 @@ Should it be required to augment or change the domain descriptions, apply the fo
 1. Open the [OsduDomain.1.0.0.xlsx](../../ReferenceValues/Published/OsduDomain.1.0.0.xlsx) workbook.
 2. Make the necessary/desired changes in the reference value definitions, save the workbook.
 3. Then
-    1. Optionally run a test generation of
+    1. Optionally: run a test generation of
        the [manifest](../../ReferenceValues/Manifests/reference-data/FIXED/OsduDomain.1.0.0.json) by
-       running `python OsduSchemaComposer.py -app`. Fix any spelling mistakes if necessary.<br><br>or
+       running `python OsduSchemaComposer.py -app`. Fix any spelling mistakes if necessary.
     2. Mandatory: Commit the changes in [OsduDomain.1.0.0.xlsx](../../ReferenceValues/Published/OsduDomain.1.0.0.xlsx)
        in git and run `python OsduSchemaComposer.py -app`.
     3. Commit the updated [manifest](../../ReferenceValues/Manifests/reference-data/FIXED/OsduDomain.1.0.0.json)
