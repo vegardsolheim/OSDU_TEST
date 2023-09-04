@@ -80,7 +80,7 @@ Open `_doc/_Domain/Domains-and-datatypes-Registry.csv` in Excel
 
 1. Select the **Entity-to-Domain** sheet.
 2. Move to cell A1 (top left corner of the spreadsheet)
-3. **Paste by Value (V)** - this is important as a 'paste all) will destroy the formatting.
+3. **Paste by Value (V)** - this is important as a "paste all") will destroy the formatting.
 4. Close the CSV file in Excel
 
 The Excel workbook should look like this:
@@ -108,11 +108,12 @@ Now update the Domains-and-datatypes-Registry.csv by
 7. Compare with the earlier scratch file Domains-and-datatypes-Registry.csv.csv
    1. If there are differences, **re-run Step 2-6 again**.
 
-### Step 7: 
+### Step 7: Update Documentation
 
 Assuming there were actual changes in the Domains-and-datatypes-Registry.csv:
 1. In the OsduSchemaComposer, unselect all checkboxes.
 2. Check the option in front of Documentation and, to speed up, Skip E-R diagram generation.
 3. Click "Run Schema Generation" - this will update the mark-down documentation with the hyperlinks.
+4. Commit the changes to git and push them to the remote git repo.
 
 [Back to TOC](#TOC)
