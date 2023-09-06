@@ -9,13 +9,14 @@ A reservoir is a subsurface rock formation which 1) is a volume of porous and pe
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Reservoir:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--Reservoir:1.1.0`](Reservoir.1.1.0.md)
+* **Migration Guide (M21)** [`osdu:wks:master-data--Reservoir:1.0.0` &rarr; `osdu:wks:master-data--Reservoir:1.1.0`](../../Guides/MigrationGuides/M21/master-data--Reservoir.1.0.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--Reservoir:0.0.0` &rarr; `osdu:wks:master-data--Reservoir:1.0.0`](../../Guides/MigrationGuides/M19/master-data--Reservoir.0.0.0.md)
 * Link to &rarr; Proposal workbook [Reservoir.1.0.0.xlsx](../../Proposals/master-data/Reservoir.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Reservoir.1.0.0.json](../../Authoring/master-data/Reservoir.1.0.0.json)
 * Link to &rarr; [Generated Schema Reservoir.1.0.0.json](../../Generated/master-data/Reservoir.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource Reservoir.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/Reservoir.1.0.0.json)
 * Link to &rarr; [Example Record Reservoir.1.0.0.json](../../Examples/master-data/Reservoir.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Reservoir Management](../../Examples/WorkedExamples/ReservoirManagement/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -195,7 +196,7 @@ A reservoir is a subsurface rock formation which 1) is a volume of porous and pe
 |data.CurrentStatus.EffectiveDateTime|[AbstractGenericReservoirUnit.1.0.0](../abstract/AbstractGenericReservoirUnit.1.0.0.md)|string|optional|Effective Date Time|The date and time at which the reservoir status type becomes effective.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CurrentStatus.TerminationDateTime|[AbstractGenericReservoirUnit.1.0.0](../abstract/AbstractGenericReservoirUnit.1.0.0.md)|string|optional|Termination Date Time|The date and time at which the reservoir status type is no longer in effect.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SectorID &rarr; [PersistedCollection](../work-product-component/PersistedCollection.1.2.0.md)|[AbstractGenericReservoirUnit.1.0.0](../abstract/AbstractGenericReservoirUnit.1.0.0.md)|string|optional|Sector Identifier|Identifier of the Persisted Collection in which are referred the whole set of child segments constituting a comprehensive sector.|<code>^[\w\-\.]+:work-product-component\-\-PersistedCollection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PersistedCollection](../work-product-component/PersistedCollection.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ParentReservoirEntityID &rarr; [Reservoir](Reservoir.1.0.0.md) &rarr; [ReservoirSegment](ReservoirSegment.1.0.0.md)|[AbstractGenericReservoirUnit.1.0.0](../abstract/AbstractGenericReservoirUnit.1.0.0.md)|string|optional|Parent Reservoir Entity Identifier|Identifier linking to the parent reservoir entity (It could be either a segment or a reservoir)|<code>^[\w\-\.]+:(master-data\-\-Reservoir&#124;master-data\-\-ReservoirSegment):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Reservoir](Reservoir.1.0.0.md) &rarr; [ReservoirSegment](ReservoirSegment.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ParentReservoirEntityID &rarr; [Reservoir](Reservoir.1.1.0.md) &rarr; [ReservoirSegment](ReservoirSegment.1.1.0.md)|[AbstractGenericReservoirUnit.1.0.0](../abstract/AbstractGenericReservoirUnit.1.0.0.md)|string|optional|Parent Reservoir Entity Identifier|Identifier linking to the parent reservoir entity (It could be either a segment or a reservoir)|<code>^[\w\-\.]+:(master-data\-\-Reservoir&#124;master-data\-\-ReservoirSegment):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Reservoir](Reservoir.1.1.0.md) &rarr; [ReservoirSegment](ReservoirSegment.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -231,6 +232,7 @@ A reservoir is a subsurface rock formation which 1) is a volume of porous and pe
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractGenericReservoirUnit.1.0.0](../abstract/AbstractGenericReservoirUnit.1.0.0.md) | ParentReservoirEntityID | one |  |
+| Referred to by | [AbstractGenericReservoirUnit.1.1.0](../abstract/AbstractGenericReservoirUnit.1.1.0.md) | ParentReservoirEntityID | one |  |
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |

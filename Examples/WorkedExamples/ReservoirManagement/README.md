@@ -8,12 +8,12 @@
 
 ![OverviewER.png](Illustrations/OverviewER.png)
 
-* [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.0.0.md)
-  and/or [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.0.0.md) are referred to by the
+* [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.1.0.md)
+  and/or [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.1.0.md) are referred to by the
   well domain from [`master-data--WellboreOpening`](../../../E-R/master-data/WellboreOpening.1.2.0.md). The wellbore opening links to perforated interval or isolated intervals.
-* The [`work-product-component--ReservoirEstimatedVolumes`](../../../E-R/work-product-component/ReservoirEstimatedVolumes.1.0.0.md) 
-  link to the [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.0.0.md)
-  or [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.0.0.md) and are comprised of original
+* The [`work-product-component--ReservoirEstimatedVolumes`](../../../E-R/work-product-component/ReservoirEstimatedVolumes.1.0.0.md)
+  link to the [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.1.0.md)
+  or [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.1.0.md) and are comprised of original
   in-place volumes and technical recoverables.
 * The [`work-product-component--ReservoirModelScenario`](../../../E-R/work-product-component/ReservoirModelScenario.1.0.0.md)
   represents a specific model hypothesis from a real studied reservoir context. Using multiple instances of reservoir
@@ -21,16 +21,16 @@
   static/dynamic models.
 * [`reference-data--ReservoirType`](../../../E-R/reference-data/ReservoirType.1.0.0.md) was added to describe whether
   the reservoir is conventional, or administrative, geological or oil sand deposit.
-* The [`reference-data--ReservoirSegmentType`](../../../E-R/reference-data/ReservoirSegmentType.1.0.0.md) is an 
+* The [`reference-data--ReservoirSegmentType`](../../../E-R/reference-data/ReservoirSegmentType.1.0.0.md) is an
   attribute to elaborate on the intent, purpose for which it is being segmented or to be used.
-* Both `master-data--Reservoir` and `master-data--ReservoirSegment` include 
+* Both `master-data--Reservoir` and `master-data--ReservoirSegment` include
   [`AbstractGenericReservoirUnit`](../../../E-R/abstract/AbstractGenericReservoirUnit.1.0.0.md) containing
   the common properties of a reservoir/reservoir segment:
-  * The [`reference-data--ReservoirStatusType`](../../../E-R/reference-data/ReservoirStatusType.1.0.0.md) is 
+  * The [`reference-data--ReservoirStatusType`](../../../E-R/reference-data/ReservoirStatusType.1.0.0.md) is
     a reference type: abandoned, active, discovery, first injection and first production.
-  * `SectorID` Property – linked to 
-    [work-product-component--PersistedCollection](../../../E-R/work-product-component/PersistedCollection.1.2.0.md) and 
-    created when a reservoir segment or reservoir is created, and the equivalent is `ReservoirSegmentCollectionID` 
+  * `SectorID` Property – linked to
+    [work-product-component--PersistedCollection](../../../E-R/work-product-component/PersistedCollection.1.2.0.md) and
+    created when a reservoir segment or reservoir is created, and the equivalent is `ReservoirSegmentCollectionID`
     (listed in the [`work-product-component--ReservoirModelScenario`](../../../E-R/work-product-component/ReservoirModelScenario.1.0.0.md)).
 
 At this time, the worked examples are in progress, and we have provided the diagram to illustrate the relationships
@@ -57,7 +57,7 @@ replicated until all have homogenous unit contexts:
 | namespace:reference-data--ReservoirEstimatedVolumePropertyType:TotalGas: | 1064.1   | absent     | 699.0    | absent     | 424.1    | absent     |
 | namespace:reference-data--ReservoirEstimatedVolumePropertyType:Oil:      | absent   | 1753.0     | absent   | 1271.0     | absent   | 773.2      |
 
-#### Column Definition 
+#### Column Definition
 
 <details>
 <summary markdown="span">First Column Definition embedded in <code>ReservoirEstimatedVolumes</code></summary>
@@ -83,7 +83,7 @@ replicated until all have homogenous unit contexts:
 ```
 </details>
 
-It is referring to reference values declared in 
+It is referring to reference values declared in
 [reference-data--ReservoirEstimatedVolumePropertyType](../../../E-R/reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md).
 Compared to the original table, the unit of measure is included in the column definition and homogenous for each column:
 

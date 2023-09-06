@@ -1202,7 +1202,61 @@
         "targetGroup": "master-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "abstract--AbstractGenericReservoirUnit.1.1.0",
+    "superseded_by_latest": "abstract--AbstractGenericReservoirUnit.1.1.0"
+  },
+  "abstract--AbstractGenericReservoirUnit.1.1.0": {
+    "dependencies": [],
+    "entity_name": "AbstractGenericReservoirUnit",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractGenericReservoirUnit:1.1.0",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "Status[].StatusTypeID",
+        "targetEntity": "ReservoirStatusType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StatusTypeID",
+        "targetEntity": "ReservoirStatusType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SectorID",
+        "targetEntity": "PersistedCollection",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReservoirCompartmentInterpretationID",
+        "targetEntity": "ReservoirCompartmentInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentReservoirEntityID",
+        "targetEntity": "Reservoir",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentReservoirEntityID",
+        "targetEntity": "ReservoirSegment",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "abstract--AbstractGenericReservoirUnit.1.1.0"
   },
   "abstract--AbstractGeoBasinContext.1.0.0": {
     "dependencies": [],
@@ -10850,7 +10904,7 @@
       }
     ],
     "superseded_by": "master-data--Reservoir.1.0.0",
-    "superseded_by_latest": "master-data--Reservoir.1.0.0"
+    "superseded_by_latest": "master-data--Reservoir.1.1.0"
   },
   "master-data--Reservoir.1.0.0": {
     "dependencies": [
@@ -10892,7 +10946,50 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "master-data--Reservoir.1.0.0"
+    "superseded_by": "master-data--Reservoir.1.1.0",
+    "superseded_by_latest": "master-data--Reservoir.1.1.0"
+  },
+  "master-data--Reservoir.1.1.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0",
+      "AbstractGenericReservoirUnit.1.1.0",
+      "AbstractContact.1.1.0"
+    ],
+    "entity_name": "Reservoir",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--Reservoir:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractGenericReservoirUnit.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "BusinessAssociate",
+        "targetEntity": "AbstractContact.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReservoirTypeID",
+        "targetEntity": "ReservoirType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "master-data--Reservoir.1.1.0"
   },
   "master-data--ReservoirSegment.0.0.0": {
     "dependencies": [
@@ -10919,7 +11016,7 @@
       }
     ],
     "superseded_by": "master-data--ReservoirSegment.1.0.0",
-    "superseded_by_latest": "master-data--ReservoirSegment.1.0.0"
+    "superseded_by_latest": "master-data--ReservoirSegment.1.1.0"
   },
   "master-data--ReservoirSegment.1.0.0": {
     "dependencies": [
@@ -10960,7 +11057,49 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "master-data--ReservoirSegment.1.0.0"
+    "superseded_by": "master-data--ReservoirSegment.1.1.0",
+    "superseded_by_latest": "master-data--ReservoirSegment.1.1.0"
+  },
+  "master-data--ReservoirSegment.1.1.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0",
+      "AbstractGenericReservoirUnit.1.1.0"
+    ],
+    "entity_name": "ReservoirSegment",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--ReservoirSegment:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractGenericReservoirUnit.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "StructuralOrganizationInterpretationID",
+        "targetEntity": "StructuralOrganizationInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReservoirSegmentTypeID",
+        "targetEntity": "ReservoirSegmentType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "master-data--ReservoirSegment.1.1.0"
   },
   "master-data--Rig.1.0.0": {
     "dependencies": [

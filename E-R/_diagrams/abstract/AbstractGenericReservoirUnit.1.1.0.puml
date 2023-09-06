@@ -1,0 +1,45 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "AbstractGenericReservoirUnit Outgoing Relationships View" <<rectangle>>
+{
+abstract "<size:24>AbstractGenericReservoirUnit</size>" as AbstractGenericReservoirUnit <<abstract>>
+class "Reservoir" <<master-data>>
+"AbstractGenericReservoirUnit" --> "1" "Reservoir" : "ParentReservoirEntityID"
+class "ReservoirSegment" <<master-data>>
+"AbstractGenericReservoirUnit" --> "1" "ReservoirSegment" : "ParentReservoirEntityID"
+class "PersistedCollection" <<work-product-component>>
+"AbstractGenericReservoirUnit" --> "1" "PersistedCollection" : "SectorID"
+class "ReservoirCompartmentInterpretation" <<work-product-component>>
+"AbstractGenericReservoirUnit" --> "1" "ReservoirCompartmentInterpretation" : "ReservoirCompartmentInterpretationID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.StatusTypeID" → ReservoirStatusType
+==
+"data.Status[].StatusTypeID" → ReservoirStatusType
+}
+"AbstractGenericReservoirUnit" .up.> "Reference Data Relationships"
+}
+@enduml
