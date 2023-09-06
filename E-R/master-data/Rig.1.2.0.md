@@ -21,6 +21,18 @@ Definition of a drilling rig.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for master-data--Rig
+
+* Governing Domain: &rarr; [SurfaceFacilities Facility](../_SubDomains/Domain-SurfaceFacilities.Facility.md)
+* Consuming Domains:
+  * &rarr; [Well](../_SubDomains/Domain-Well.md)
+  * &rarr; [Well WellActivity](../_SubDomains/Domain-Well.WellActivity.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams Rig
 
 

@@ -21,6 +21,15 @@ This WPC intends to be a placeholder for storing metadata about the CRS in a Res
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for work-product-component--LocalModelCompoundCrs
+
+* Governing Domain: &rarr; [Subsurface Reservoir](../_SubDomains/Domain-Subsurface.Reservoir.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams LocalModelCompoundCrs
 
 

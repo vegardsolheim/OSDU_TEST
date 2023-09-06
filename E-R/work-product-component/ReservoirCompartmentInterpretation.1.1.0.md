@@ -22,6 +22,18 @@ A portion of a reservoir rock which is differentiated laterally from other porti
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for work-product-component--ReservoirCompartmentInterpretation
+
+* Governing Domain: &rarr; [Subsurface Reservoir](../_SubDomains/Domain-Subsurface.Reservoir.md)
+* Consuming Domains:
+  * &rarr; [Production ProductionOptimization](../_SubDomains/Domain-Production.ProductionOptimization.md)
+  * &rarr; [Production ProductionForecast](../_SubDomains/Domain-Production.ProductionForecast.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams ReservoirCompartmentInterpretation
 
 
