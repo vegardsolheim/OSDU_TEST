@@ -60,7 +60,7 @@ abstract "UnacceptableUsage[]" <<nested array>>
 class "PersistedCollection" <<work-product-component>>
 "ReservoirSegment" --> "1" "PersistedCollection" : "SectorID"
 class "ReservoirCompartmentInterpretation" <<work-product-component>>
-"ReservoirSegment" --> "1" "ReservoirCompartmentInterpretation" : "ReservoirCompartmentInterpretationID"
+"ReservoirSegment" --> "1" "ReservoirCompartmentInterpretation" : "CompartmentInterpretationID"
 class "StructuralOrganizationInterpretation" <<work-product-component>>
 "ReservoirSegment" --> "1" "StructuralOrganizationInterpretation" : "StructuralOrganizationInterpretationID"
 

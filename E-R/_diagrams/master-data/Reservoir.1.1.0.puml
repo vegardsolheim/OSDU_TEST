@@ -63,7 +63,7 @@ abstract "UnacceptableUsage[]" <<nested array>>
 class "PersistedCollection" <<work-product-component>>
 "Reservoir" --> "1" "PersistedCollection" : "SectorID"
 class "ReservoirCompartmentInterpretation" <<work-product-component>>
-"Reservoir" --> "1" "ReservoirCompartmentInterpretation" : "ReservoirCompartmentInterpretationID"
+"Reservoir" --> "1" "ReservoirCompartmentInterpretation" : "CompartmentInterpretationID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==

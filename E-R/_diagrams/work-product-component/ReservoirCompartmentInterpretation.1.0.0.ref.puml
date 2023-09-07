@@ -30,8 +30,8 @@ class "ReservoirCompartmentInterpretation" <<work-product-component>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractGenericReservoirUnit" <<abstract>> {
-Reservoir  →  ReservoirCompartmentInterpretationID
-ReservoirSegment  →  ReservoirCompartmentInterpretationID
+Reservoir  →  CompartmentInterpretationID
+ReservoirSegment  →  CompartmentInterpretationID
 }
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>

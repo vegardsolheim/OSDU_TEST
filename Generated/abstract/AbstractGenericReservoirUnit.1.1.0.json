@@ -147,7 +147,7 @@
         }
       ]
     },
-    "ReservoirCompartmentInterpretationID": {
+    "CompartmentInterpretationID": {
       "type": "string",
       "title": "Reservoir Compartment Interpretation Identifier",
       "description": "If a full-fledged earth model is built, this property takes the role of SectorID to refer to a ReservoirCompartmentInterpretation.",
@@ -158,6 +158,11 @@
           "EntityType": "ReservoirCompartmentInterpretation"
         }
       ]
+    },
+    "CompartmentMemberIdentifier": {
+      "type": "string",
+      "title": "Compartment Member Identifier",
+      "description": "If CompartmentInterpretationID is populated, this identifier established the member of the data.ReservoirCompartmentUnits[]. Such a member refers to the intersecting RockFluidUnitInterpretation and StratigraphicUnitInterpretation instances."
     },
     "ParentReservoirEntityID": {
       "type": "string",

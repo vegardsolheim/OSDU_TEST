@@ -127,11 +127,16 @@
       "description": "Identifier of the Persisted Collection in which are referred the whole set of child segments constituting a comprehensive sector. A Persisted Collection is only used when no full-fledged earth model is available. See also ReservoirCompartmentInterpretationID.",
       "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PersistedCollection:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     },
-    "ReservoirCompartmentInterpretationID": {
+    "CompartmentInterpretationID": {
       "type": "string",
       "title": "Reservoir Compartment Interpretation Identifier",
       "description": "If a full-fledged earth model is built, this property takes the role of SectorID to refer to a ReservoirCompartmentInterpretation.",
       "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-ReservoirCompartmentInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    },
+    "CompartmentMemberIdentifier": {
+      "type": "string",
+      "title": "Compartment Member Identifier",
+      "description": "If CompartmentInterpretationID is populated, this identifier established the member of the data.ReservoirCompartmentUnits[]. Such a member refers to the intersecting RockFluidUnitInterpretation and StratigraphicUnitInterpretation instances."
     },
     "ParentReservoirEntityID": {
       "type": "string",

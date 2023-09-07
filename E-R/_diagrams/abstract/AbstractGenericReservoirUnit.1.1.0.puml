@@ -32,7 +32,7 @@ class "ReservoirSegment" <<master-data>>
 class "PersistedCollection" <<work-product-component>>
 "AbstractGenericReservoirUnit" --> "1" "PersistedCollection" : "SectorID"
 class "ReservoirCompartmentInterpretation" <<work-product-component>>
-"AbstractGenericReservoirUnit" --> "1" "ReservoirCompartmentInterpretation" : "ReservoirCompartmentInterpretationID"
+"AbstractGenericReservoirUnit" --> "1" "ReservoirCompartmentInterpretation" : "CompartmentInterpretationID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==

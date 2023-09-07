@@ -1236,7 +1236,7 @@
       },
       {
         "cardinality": "1",
-        "name": "ReservoirCompartmentInterpretationID",
+        "name": "CompartmentInterpretationID",
         "targetEntity": "ReservoirCompartmentInterpretation",
         "targetGroup": "work-product-component",
         "type": "relation"
