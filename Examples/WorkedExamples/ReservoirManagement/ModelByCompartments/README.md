@@ -11,8 +11,7 @@ earth model (RESQML).
 
 ![ReservoirUnits.png](../Illustrations/ReservoirUnits.png)
 
-This model is partially split by a sealing fault and a sealing interface between RockVolumeFeatures "Blue" and "Green"
-and a impermeable interface between RockVolumeFeature "Yellow" and "Green".
+This model is partially split by a sealing fault and an impermeable interface between RockVolumeFeature "Yellow" and "Green".
 
 ### Stratigraphic Column
 
@@ -53,27 +52,31 @@ Fluid view below:
 
 ![ReservoirFluids.png](../Illustrations/ReservoirFluids.png)
 
-Here we have three hydraulically connected fluid columns:
+Here we have three hydraulically independant fluid columns:
 
 ### Fluid Column A
 
 The volume left of the sealing "MyFault" above Horizon-3:
 
 * **Fluid-Column-A** &rarr; RockFluidOrganizationInterpretation, with members
-  * data.MemberIDs[0] &rarr; **Gas** RockFluidUnitInterpretation 
-  * data.MemberIDs[1] &rarr; **Oil** RockFluidUnitInterpretation 
-  * data.MemberIDs[2] &rarr; **Water** RockFluidUnitInterpretation 
+  * data.MemberIDs[0] &rarr; **Gas_A** RockFluidUnitInterpretation 
+  * data.MemberIDs[1] &rarr; **Oil_A** RockFluidUnitInterpretation 
+  * data.MemberIDs[2] &rarr; **Water_A** RockFluidUnitInterpretation 
 * **Compartment-A** &rarr; ReservoirCompartmentInterpretation, with 
   * data.ReservoirCompartmentUnits[0] **Compartment-A-Unit-1** 
     * data.ReservoirCompartmentUnits[0].Identifier **Compartment-A-Unit-1**
     * data.ReservoirCompartmentUnits[0].GeologicUnitID[0] &rarr; **StratigraphicUnit-1** StratigraphicUnitInterpretation
-    * data.ReservoirCompartmentUnits[0].RockFluidUnitIDs[0] &rarr; **Gas** RockFluidUnitInterpretation
-    * data.ReservoirCompartmentUnits[0].RockFluidUnitIDs[1] &rarr; **Oil** RockFluidUnitInterpretation
-  * data.ReservoirCompartmentUnits[0] **Compartment-A-Unit-2** 
+    * data.ReservoirCompartmentUnits[0].RockFluidUnitIDs[0] &rarr; **Gas_A** RockFluidUnitInterpretation
+    * data.ReservoirCompartmentUnits[0].RockFluidUnitIDs[1] &rarr; **Oil_A** RockFluidUnitInterpretation
+  * data.ReservoirCompartmentUnits[1] **Compartment-A-Unit-2** 
     * data.ReservoirCompartmentUnits[1].Identifier **Compartment-A-Unit-2**
     * data.ReservoirCompartmentUnits[1].GeologicUnitID[0] &rarr; **StratigraphicUnit-2** StratigraphicUnitInterpretation
-    * data.ReservoirCompartmentUnits[1].RockFluidUnitIDs[0] &rarr; **Oil** RockFluidUnitInterpretation
-    * data.ReservoirCompartmentUnits[1].RockFluidUnitIDs[1] &rarr; **Water** RockFluidUnitInterpretation
+    * data.ReservoirCompartmentUnits[1].RockFluidUnitIDs[0] &rarr; **Oil_A** RockFluidUnitInterpretation
+    * data.ReservoirCompartmentUnits[1].RockFluidUnitIDs[1] &rarr; **Water_A** RockFluidUnitInterpretation
+  * data.BoundaryIDs[0] **MyFault**
+  * data.BoundaryIDs[1] **Horizon-0**
+  * data.BoundaryIDs[2] **WestFrontier**
+  * data.BoundaryIDs[3] **Horizon-3**
 
 [Back to TOC](#TOC)
 
@@ -82,21 +85,26 @@ The volume left of the sealing "MyFault" above Horizon-3:
 The volume right of the sealing "MyFault" above Horizon-3:
 
 * **Fluid-Column-B** &rarr; RockFluidOrganizationInterpretation, with members
-  * data.MemberIDs[0] &rarr; **Gas** RockFluidUnitInterpretation 
-  * data.MemberIDs[1] &rarr; **Water** RockFluidUnitInterpretation 
+  * data.MemberIDs[0] &rarr; **Gas_B** RockFluidUnitInterpretation 
+  * data.MemberIDs[1] &rarr; **Water_B** RockFluidUnitInterpretation 
 * **Compartment-B** &rarr; ReservoirCompartmentInterpretation, with 
   * data.ReservoirCompartmentUnits[0] **Compartment-B-Unit-0** 
     * data.ReservoirCompartmentUnits[0].Identifier **Compartment-B-Unit-0**
     * data.ReservoirCompartmentUnits[0].GeologicUnitID[0] &rarr; **StratigraphicUnit-0** StratigraphicUnitInterpretation
-    * data.ReservoirCompartmentUnits[0].RockFluidUnitIDs[0] &rarr; **Gas** RockFluidUnitInterpretation
+    * data.ReservoirCompartmentUnits[0].RockFluidUnitIDs[0] &rarr; **Gas_B** RockFluidUnitInterpretation
+    * data.ReservoirCompartmentUnits[0].RockFluidUnitIDs[0] &rarr; **Water_B** RockFluidUnitInterpretation
   * data.ReservoirCompartmentUnits[1] **Compartment-B-Unit-1** 
     * data.ReservoirCompartmentUnits[1].Identifier **Compartment-B-Unit-1**
     * data.ReservoirCompartmentUnits[1].GeologicUnitID[0] &rarr; **StratigraphicUnit-1** StratigraphicUnitInterpretation
-    * data.ReservoirCompartmentUnits[1].RockFluidUnitIDs[0] &rarr; **Water** RockFluidUnitInterpretation
+    * data.ReservoirCompartmentUnits[1].RockFluidUnitIDs[0] &rarr; **Water_B** RockFluidUnitInterpretation
   * data.ReservoirCompartmentUnits[2] **Compartment-B-Unit-1** 
     * data.ReservoirCompartmentUnits[2].Identifier **Compartment-B-Unit-2**
     * data.ReservoirCompartmentUnits[2].GeologicUnitID[0] &rarr; **StratigraphicUnit-2** StratigraphicUnitInterpretation
-    * data.ReservoirCompartmentUnits[2].RockFluidUnitIDs[0] &rarr; **Water** RockFluidUnitInterpretation
+    * data.ReservoirCompartmentUnits[2].RockFluidUnitIDs[0] &rarr; **Water_B** RockFluidUnitInterpretation
+  * data.BoundaryIDs[0] **MyFault**
+  * data.BoundaryIDs[1] **Horizon-0**
+  * data.BoundaryIDs[2] **EastFrontier**
+  * data.BoundaryIDs[3] **Horizon-3**
 
 [Back to TOC](#TOC)
 
@@ -105,16 +113,21 @@ The volume right of the sealing "MyFault" above Horizon-3:
 The volume below Horizon-3:
 
 * **Fluid-Column-C** &rarr; RockFluidOrganizationInterpretation, with members
-  * data.MemberIDs[0] &rarr; **Gas** RockFluidUnitInterpretation 
-  * data.MemberIDs[1] &rarr; **Oil** RockFluidUnitInterpretation 
-  * data.MemberIDs[2] &rarr; **Water** RockFluidUnitInterpretation 
+  * data.MemberIDs[0] &rarr; **Gas_C** RockFluidUnitInterpretation 
+  * data.MemberIDs[1] &rarr; **Oil_C** RockFluidUnitInterpretation 
+  * data.MemberIDs[2] &rarr; **Water_C** RockFluidUnitInterpretation 
 * **Compartment-C** &rarr; ReservoirCompartmentInterpretation, with 
   * data.ReservoirCompartmentUnits[0] **Compartment-C-Unit-3** 
     * data.ReservoirCompartmentUnits[0].Identifier **Compartment-C-Unit-3**
     * data.ReservoirCompartmentUnits[0].GeologicUnitID[0] &rarr; **StratigraphicUnit-3** StratigraphicUnitInterpretation
-    * data.ReservoirCompartmentUnits[0].RockFluidUnitIDs[0] &rarr; **Gas** RockFluidUnitInterpretation
-    * data.ReservoirCompartmentUnits[0].RockFluidUnitIDs[1] &rarr; **Oil** RockFluidUnitInterpretation
-    * data.ReservoirCompartmentUnits[0].RockFluidUnitIDs[2] &rarr; **Water** RockFluidUnitInterpretation
+    * data.ReservoirCompartmentUnits[0].RockFluidUnitIDs[0] &rarr; **Gas_C** RockFluidUnitInterpretation
+    * data.ReservoirCompartmentUnits[0].RockFluidUnitIDs[1] &rarr; **Oil_C** RockFluidUnitInterpretation
+    * data.ReservoirCompartmentUnits[0].RockFluidUnitIDs[2] &rarr; **Water_C** RockFluidUnitInterpretation
+  * data.BoundaryIDs[0] **MyFault**
+  * data.BoundaryIDs[1] **Horizon-4**
+  * data.BoundaryIDs[2] **WestFrontier**
+  * data.BoundaryIDs[2] **EastFrontier**
+  * data.BoundaryIDs[3] **Horizon-4**
 
 [Back to TOC](#TOC)
 
