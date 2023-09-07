@@ -236,7 +236,8 @@
       "TerminationDateTime": "2020-02-13"
     },
     "SectorID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "ReservoirCompartmentInterpretationID": "namespace:work-product-component--ReservoirCompartmentInterpretation:ReservoirCompartmentInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "CompartmentInterpretationID": "namespace:work-product-component--ReservoirCompartmentInterpretation:ReservoirCompartmentInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "CompartmentMemberIdentifier": "Example Compartment Member Identifier",
     "ParentReservoirEntityID": "namespace:master-data--ReservoirSegment:SomeUniqueReservoirSegmentID:",
     "IsIsolated": true,
     "OriginalHydrocarbonPoreVolume": 12345.6,
