@@ -126,8 +126,8 @@ The volume below Horizon-3:
   * data.BoundaryIDs[0] **MyFault**
   * data.BoundaryIDs[1] **Horizon-3**
   * data.BoundaryIDs[2] **WestFrontier**
-  * data.BoundaryIDs[2] **EastFrontier**
-  * data.BoundaryIDs[3] **Horizon-4**
+  * data.BoundaryIDs[3] **EastFrontier**
+  * data.BoundaryIDs[4] **Horizon-4**
 
 [Back to TOC](#TOC)
 
