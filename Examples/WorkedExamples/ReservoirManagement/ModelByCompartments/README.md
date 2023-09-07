@@ -124,7 +124,7 @@ The volume below Horizon-3:
     * data.ReservoirCompartmentUnits[0].RockFluidUnitIDs[1] &rarr; **Oil_C** RockFluidUnitInterpretation
     * data.ReservoirCompartmentUnits[0].RockFluidUnitIDs[2] &rarr; **Water_C** RockFluidUnitInterpretation
   * data.BoundaryIDs[0] **MyFault**
-  * data.BoundaryIDs[1] **Horizon-4**
+  * data.BoundaryIDs[1] **Horizon-3**
   * data.BoundaryIDs[2] **WestFrontier**
   * data.BoundaryIDs[2] **EastFrontier**
   * data.BoundaryIDs[3] **Horizon-4**
