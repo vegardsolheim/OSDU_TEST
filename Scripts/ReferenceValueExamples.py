@@ -64,8 +64,10 @@ class ReferenceValueExamples(object):
                 else:
                     uqs.append(file)
             elif 'UnitOfMeasure' in base_name:
-                if base_name.count('.') == 4:  # e.g. UnitOfMeasure.3.4.12.json
-                    ums[0] = file
+                if base_name.count('.') == 4 and base_name.split('.')[0] == 'UnitOfMeasure':
+                    ums[0] = file  # e.g. UnitOfMeasure.3.4.12.json must be first in the list
+                elif base_name.count('.') == 4:
+                    others.append(file)
                 else:
                     ums.append(file)
             else:

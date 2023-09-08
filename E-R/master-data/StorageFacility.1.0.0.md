@@ -20,6 +20,18 @@ A generic storage facility for e.g., core and rock or fluid samples, seismic tap
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for master-data--StorageFacility
+
+* Governing Domain: &rarr; [Generic Location](../_SubDomains/Domain-Generic.Location.md)
+* Consuming Domains:
+  * &rarr; [SurfaceFacilities](../_SubDomains/Domain-SurfaceFacilities.md)
+  * &rarr; [SurfaceFacilities Facility](../_SubDomains/Domain-SurfaceFacilities.Facility.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams StorageFacility
 
 

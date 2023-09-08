@@ -31,6 +31,7 @@ from Scripts.SchemaUpgradeConfigurationTester import SchemaUpgradeTester
 from Scripts.ManifestGenerator import ManifestGenerator, WorkbookReader
 from Scripts.SchemaServiceBootstrapper import SchemaServiceBootstrapper
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
+from Scripts.DomainManagement import EntityDomainAssignments
 
 
 class PairedRepos(object):
@@ -456,6 +457,13 @@ class OsduApp(wx.Frame):
         c_hlp = 'Look for broken hyperlinks in the repository.'
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, ValidateInternalLinks().validate,
+                                               f'Function "{label}"\n{c_hlp}')
+        label = 'Augment Entity - Domain Association CSV'
+        c_hlp = ('Add new entities to the entity to domain association CSV '
+                 '(_doc/_Domain/Domains-and-datatypes-Registry.csv.csv). '
+                 'Please follow the instructions in _doc/_Domain/README.md')
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__update_entity_domain_associations,
                                                f'Function "{label}"\n{c_hlp}')
         functions_menu.AppendSeparator()
         label = 'Create Reference Value workbooks for new reference-data schemas'
@@ -937,6 +945,13 @@ class OsduApp(wx.Frame):
             Logger.log_error_or_warning('Some problems, see above')
         else:
             Logger.WIDGET.AppendText('No anomalies: perfect.')
+
+    @staticmethod
+    def __update_entity_domain_associations(mid):
+        EntityDomainAssignments().augment_domain_assignment()
+        Logger.WIDGET.AppendText('Please review and compare\n'
+                                 '_doc/_Domain/Domains-and-datatypes-Registry.csv.csv\n'
+                                 '_doc/_Domain/Domains-and-datatypes-Registry.csv')
 
     def __start_and_finish_logging(self, start: bool, message=''):
         if not isinstance(Logger.WIDGET, wx.TextCtrl):
