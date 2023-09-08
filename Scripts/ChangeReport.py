@@ -315,7 +315,7 @@ class MigrationGuide(object):
                         and parts[1].strip() != MigrationGuide.HEADER_NMS[0]
                 ):
                     line = MigrationGuide.__adjust_relative_path(line, er_path) if er_path else line
-                    key = ' '.join(parts[1].replace(Constants.STRIKE, '').split(' ')[:3])
+                    key = parts[1].replace(Constants.STRIKE, '').split(' ')[0]
                     result[key] = line
             elif line.startswith(f'# {MigrationGuide.CURRENT_ENTITY}') and not description_found:
                 info['Description'] = (
