@@ -114,7 +114,7 @@
   "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0": "PUBLISHED",
   "osdu:wks:dataset--File.PRODML:1.0.0": "PUBLISHED",
   "osdu:wks:dataset--File.SeismicHistogram:1.0.0": "PUBLISHED",
-  "osdu:wks:dataset--File.SeismicLineGeometry:1.0.0": "DEVELOPMENT",
+  "osdu:wks:dataset--File.SeismicLineGeometry:1.0.0": "PUBLISHED",
   "osdu:wks:dataset--File.WITSML:1.0.0": "PUBLISHED",
   "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0": "PUBLISHED",
   "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0": "PUBLISHED",
