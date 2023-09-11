@@ -11014,16 +11014,6 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
-    "osdu:wks:content--TraceNavigation:1.0.0": [
-      {
-        "Path": "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      },
-      {
-        "Path": "data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      }
-    ],
     "osdu:wks:dataset--File.Image.WorldFile:1.0.0": [
       {
         "Path": "data.SpatialReference.CoordinateReferenceSystemID",
@@ -33228,12 +33218,6 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
-    "osdu:wks:content--TraceNavigation:1.0.0": [
-      {
-        "Path": "data.SpatialLocation.QualitativeSpatialAccuracyTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      }
-    ],
     "osdu:wks:master-data--ActivityPlan:1.0.0": [
       {
         "Path": "data.SpatialLocation.QualitativeSpatialAccuracyTypeID",
@@ -38367,12 +38351,6 @@
   },
   "QuantitativeAccuracyBand": {
     "osdu:wks:content--SeismicTraceNavigation:1.0.0": [
-      {
-        "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      }
-    ],
-    "osdu:wks:content--TraceNavigation:1.0.0": [
       {
         "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -43614,12 +43592,6 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
-    "osdu:wks:content--TraceNavigation:1.0.0": [
-      {
-        "Path": "data.SpatialLocation.SpatialGeometryTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      }
-    ],
     "osdu:wks:master-data--ActivityPlan:1.0.0": [
       {
         "Path": "data.SpatialLocation.SpatialGeometryTypeID",
@@ -46781,12 +46753,6 @@
   },
   "SpatialParameterType": {
     "osdu:wks:content--SeismicTraceNavigation:1.0.0": [
-      {
-        "Path": "data.SpatialLocation.SpatialParameterTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      }
-    ],
-    "osdu:wks:content--TraceNavigation:1.0.0": [
       {
         "Path": "data.SpatialLocation.SpatialParameterTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -57197,12 +57163,6 @@
       }
     ],
     "osdu:wks:content--SeismicTraceNavigation:1.0.0": [
-      {
-        "Path": "data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-      }
-    ],
-    "osdu:wks:content--TraceNavigation:1.0.0": [
       {
         "Path": "data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
