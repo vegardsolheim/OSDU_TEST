@@ -20,6 +20,16 @@ System-level object containing business and technical metadata for an external O
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for master-data--ConnectedSourceRegistryEntry
+
+* Governing Domain: &rarr; [Generic ProjectActivityStudyLifecycle](../_SubDomains/Domain-Generic.ProjectActivityStudyLifecycle.md)
+* Consuming Domains: &rarr; [Generic Entitlements](../_SubDomains/Domain-Generic.Entitlements.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams ConnectedSourceRegistryEntry
 
 

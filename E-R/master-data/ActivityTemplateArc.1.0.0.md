@@ -20,6 +20,15 @@ An 'arc' establishing a link between ActivityTemplate output and input parameter
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for master-data--ActivityTemplateArc
+
+* Governing Domain: &rarr; [Generic ProjectActivityStudyLifecycle](../_SubDomains/Domain-Generic.ProjectActivityStudyLifecycle.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams ActivityTemplateArc
 
 

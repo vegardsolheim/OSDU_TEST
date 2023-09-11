@@ -25,10 +25,12 @@ from Scripts.VirtualProperties import VirtualProperties
 from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
 from Scripts.WorkedExamples import WorkedExamples
 from Scripts.UserGuide import UsageGuide
+from Scripts.DomainManagement import EntityDomainAssignments, DomainAssignment
 
 
 class Report(object):
     ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
+    __DOMAIN_ASSOC = EntityDomainAssignments()
     CUM_NAME = 0
     PARENT_TYPE = 1
     VALUE_TYPE = 2
@@ -113,6 +115,7 @@ class Report(object):
         lines.extend(self.__report_type_meta(schema, md_path))
         self.__links_to_json_schemas(kind, entity, path, md_path, lines)
         self.__back_to_overview(lines)
+        lines.extend(self.__domain_report(kind))
         self.__add_diagrams(title, path, md_path, lines)
         lines.extend(['', f'# {title} Properties', ''])
         cn, n = self.__count_number_of_headers(all_properties)
@@ -252,7 +255,6 @@ class Report(object):
             is_experimental = ' - Experimental schema, which will be updated in place and require re-indexing of data.' \
                 if major == "0" else ''
             lines.append(f'* Schema status: {status}{is_experimental}')
-
         governance_model = Constants.get_governance_model(schema)
         governance_authorities = Constants.get_governance_authorities(schema)
         ref_val = Constants.is_schema_a_reference_data_type(schema)
@@ -264,6 +266,26 @@ class Report(object):
             formats = Constants.formatted_comma_separated_list(schema)
             lines.append(f'* Supported formats: {formats}')
         return lines
+
+    def __domain_report(self, kind: str) -> list[str]:
+        if domain_association := Report.__DOMAIN_ASSOC.domain_assignment(kind):
+            link = DomainAssignment.domain_hyperlink(domain_association.data_domain(), self.md_path)
+            result = ['', f'## Data Domain for {domain_association.group_type__entity_type()}', '',
+                      f'* Governing Domain: {link}']
+            if consuming := domain_association.consuming_domains():
+                header = '* Consuming Domains: '
+                if len(consuming) > 1:
+                    indent = '  * '
+                    result.append(header)
+                else:
+                    indent = header
+                for one in consuming:
+                    result.append(f'{indent}{DomainAssignment.domain_hyperlink(one, self.md_path)}')
+            result.append(DomainDescriptions.BACK_TO_DOMAIN_OVERVIEW)
+            result.append(DomainDescriptions.BACK_TO_GETTING_STARTED)
+            self.__back_to_overview(result)
+            return result
+        return []
 
     @staticmethod
     def __reference_value_links(kind: str, model: str, md_path: str, lines: list[str]):
@@ -1017,6 +1039,11 @@ class Report(object):
                                                                    dir_path)).as_posix()
                                 Report.GROUP_TYPE_GUIDE[gt] = Constants.ARROW_LINK.format(lbl, ref)
                                 break
+
+    @staticmethod
+    def reset():
+        Report.ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
+        Report.__DOMAIN_ASSOC = EntityDomainAssignments()
 
 
 if __name__ == '__main__':
