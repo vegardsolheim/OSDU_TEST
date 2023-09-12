@@ -54,6 +54,18 @@
     "LastCommitDate": "2023-02-05T17:48:53+00:00"
   },
   {
+    "kind": "reference-data--AirborneClearanceMethod:1.0.0",
+    "Key": "AirborneClearanceMethod.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/AirborneClearanceMethod.1.0.0.json",
+    "LastCommitDate": "2020-09-01T12:00:00+00:00"
+  },
+  {
+    "kind": "reference-data--AirborneInstrumentation:1.0.0",
+    "Key": "AirborneInstrumentation.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AirborneInstrumentation.1.0.0.json",
+    "LastCommitDate": "2020-09-01T12:00:00+00:00"
+  },
+  {
     "kind": "reference-data--AnisotropyType:1.0.0",
     "Key": "AnisotropyType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AnisotropyType.1.0.0.json",
@@ -556,6 +568,18 @@
     "Key": "GrainSizeClassificationScheme.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/GrainSizeClassificationScheme.1.0.0.json",
     "LastCommitDate": "2022-08-18T10:39:13+02:00"
+  },
+  {
+    "kind": "reference-data--GravityMagneticAcquisitionPlatform:1.0.0",
+    "Key": "GravityMagneticAcquisitionPlatform.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/GravityMagneticAcquisitionPlatform.1.0.0.json",
+    "LastCommitDate": "2020-09-01T12:00:00+00:00"
+  },
+  {
+    "kind": "reference-data--GravityMagneticDataAcquisitionType:1.0.0",
+    "Key": "GravityMagneticDataAcquisitionType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/GravityMagneticDataAcquisitionType.1.0.0.json",
+    "LastCommitDate": "2020-09-01T12:00:00+00:00"
   },
   {
     "kind": "reference-data--HeaderKeyName:1.0.0",

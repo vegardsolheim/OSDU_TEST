@@ -181,7 +181,9 @@ geomorphology
 geosteering
 goc
 gp
+gps
 gr
+gradiometry
 grav
 greencyn
 grouptype
@@ -437,6 +439,7 @@ specializations
 spline
 srd
 srn
+srtm
 ss
 ssl
 st

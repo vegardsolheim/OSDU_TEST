@@ -1,0 +1,104 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--AirborneInstrumentation:Laser",
+      "kind": "osdu:wks:reference-data--AirborneInstrumentation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Laser Scanner",
+        "NameAlias": [
+          {
+            "AliasName": "Laser"
+          }
+        ],
+        "ID": "Laser",
+        "Description": "TBA",
+        "Code": "Laser",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AirborneInstrumentation:Radar",
+      "kind": "osdu:wks:reference-data--AirborneInstrumentation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Radar Altimeter",
+        "NameAlias": [
+          {
+            "AliasName": "Radar"
+          }
+        ],
+        "ID": "Radar",
+        "Description": "TBA",
+        "Code": "Radar",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AirborneInstrumentation:GPS",
+      "kind": "osdu:wks:reference-data--AirborneInstrumentation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GPS",
+        "NameAlias": [
+          {
+            "AliasName": "GNSS"
+          }
+        ],
+        "ID": "GPS",
+        "Description": "TBA",
+        "Code": "GPS",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    }
+  ]
+}

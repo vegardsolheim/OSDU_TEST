@@ -1,0 +1,94 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--GravityMagneticDataAcquisitionType:Gravity",
+      "kind": "osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gravity",
+        "ID": "Gravity",
+        "Description": "TBA",
+        "Code": "Gravity",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/GravityMagneticDataAcquisitionType.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GravityMagneticDataAcquisitionType:Magnetic",
+      "kind": "osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Magnetic",
+        "ID": "Magnetic",
+        "Description": "TBA",
+        "Code": "Magnetic",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/GravityMagneticDataAcquisitionType.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GravityMagneticDataAcquisitionType:FullTensorGradiometry",
+      "kind": "osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Full Tensor Gradiometry",
+        "NameAlias": [
+          {
+            "AliasName": "Airborne Gravity Gradiometry"
+          }
+        ],
+        "ID": "FullTensorGradiometry",
+        "Description": "TBA",
+        "Code": "FullTensorGradiometry",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/GravityMagneticDataAcquisitionType.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    }
+  ]
+}

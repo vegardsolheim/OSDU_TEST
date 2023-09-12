@@ -1533,3 +1533,8 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
     4. A new value set for [`ResourceLifecycleStatus`](./reference-data/ResourceLifecycleStatus.1.0.0.md) with
        recommended usage described in
        the [Schema Usage Guide](../Guides/Chapters/06-LifecycleProperties.md#62-abstract-common-resources).
+
+
+# Snapshot 2023-08-18
+
+Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-2023-08-18.md).

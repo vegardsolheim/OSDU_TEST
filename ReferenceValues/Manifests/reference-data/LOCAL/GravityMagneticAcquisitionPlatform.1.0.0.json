@@ -1,0 +1,193 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--GravityMagneticAcquisitionPlatform:Land",
+      "kind": "osdu:wks:reference-data--GravityMagneticAcquisitionPlatform:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Land",
+        "NameAlias": [
+          {
+            "AliasName": "Ground"
+          }
+        ],
+        "ID": "Land",
+        "Description": "TBA",
+        "Code": "Land",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GravityMagneticAcquisitionPlatform:Airborne",
+      "kind": "osdu:wks:reference-data--GravityMagneticAcquisitionPlatform:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Airborne",
+        "NameAlias": [
+          {
+            "AliasName": "Air"
+          }
+        ],
+        "ID": "Airborne",
+        "Description": "TBA",
+        "Code": "Airborne",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GravityMagneticAcquisitionPlatform:Marine",
+      "kind": "osdu:wks:reference-data--GravityMagneticAcquisitionPlatform:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Marine",
+        "NameAlias": [
+          {
+            "AliasName": "Sea"
+          }
+        ],
+        "ID": "Marine",
+        "Description": "TBA",
+        "Code": "Marine",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GravityMagneticAcquisitionPlatform:Satellite",
+      "kind": "osdu:wks:reference-data--GravityMagneticAcquisitionPlatform:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Satellite",
+        "ID": "Satellite",
+        "Description": "TBA",
+        "Code": "Satellite",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GravityMagneticAcquisitionPlatform:UAV",
+      "kind": "osdu:wks:reference-data--GravityMagneticAcquisitionPlatform:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "UAV",
+        "ID": "UAV",
+        "Description": "TBA",
+        "Code": "UAV",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GravityMagneticAcquisitionPlatform:Wellbore",
+      "kind": "osdu:wks:reference-data--GravityMagneticAcquisitionPlatform:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wellbore",
+        "NameAlias": [
+          {
+            "AliasName": "Borehole"
+          }
+        ],
+        "ID": "Wellbore",
+        "Description": "TBA",
+        "Code": "Wellbore",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    }
+  ]
+}
