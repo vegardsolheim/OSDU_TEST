@@ -322,6 +322,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [Rig.1.2.0](Rig.1.2.0.md) | OwnerID | one |  |
 | Referred to by | [Risk.1.0.0](Risk.1.0.0.md) | AffectedPersonnel | one |  |
 | Referred to by | [Risk.1.1.0](Risk.1.1.0.md) | AffectedPersonnel | one |  |
+| Referred to by | [Risk.1.2.0](Risk.1.2.0.md) | AffectedPersonnel | one |  |
 | Referred to by | [RockImage.1.0.0](../work-product-component/RockImage.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [RockImage.1.1.0](../work-product-component/RockImage.1.1.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [RockImage.1.2.0](../work-product-component/RockImage.1.2.0.md) | ServiceCompanyID | one |  |

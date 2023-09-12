@@ -78,7 +78,7 @@ Total number of schemas in this group-type: 5
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 83
+Total number of schemas in this group-type: 84
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -131,6 +131,7 @@ Total number of schemas in this group-type: 83
 * [Rig.1.1.0](master-data/Rig.1.1.0.md) &mdash; _Definition of a drilling rig._
 * [RigUtilization.1.0.0](master-data/RigUtilization.1.0.0.md) &mdash; _The utilization of a rig during the drilling phase of a section_
 * [Risk.1.0.0](master-data/Risk.1.0.0.md) &mdash; _Possible risk potentially encountered during the run of a drilling program or a single string run._
+* [Risk.1.1.0](master-data/Risk.1.1.0.md) &mdash; _Possible risk potentially encountered during the run of a drilling program or a single string run._
 * [RockSample.1.0.0](master-data/RockSample.1.0.0.md) &mdash; _A rock sample retrieved from an outcrop or Well.  It can be core, sample cut from core, cutting, outcrop, slide etc._
 * [RockVolumeFeature.1.0.0](master-data/RockVolumeFeature.1.0.0.md) &mdash; _A volume of rock that is identified based on some specific attribute, like its mineral content or other physical characteristic. It exists typically in the scope of a model._
 * [Seismic2DInterpretationSet.1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md) &mdash; _A seismic 2D interpretation set is a collection of logical processed lines and associated trace datasets that represent an important and uniform set for interpretation.  It does not comprise all of the datasets with a common processing geometry, nor all of the lines/datasets from a processing project, nor all of the lines/datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include 2D lines and datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity.  Interpretation objects (horizons) are hung from an interpretation project to give context and to derive spatial location based on the processing geometry of the associated 2D lines. Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property._

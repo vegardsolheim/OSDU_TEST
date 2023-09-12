@@ -11304,7 +11304,7 @@
       }
     ],
     "superseded_by": "master-data--Risk.1.1.0",
-    "superseded_by_latest": "master-data--Risk.1.1.0"
+    "superseded_by_latest": "master-data--Risk.1.2.0"
   },
   "master-data--Risk.1.1.0": {
     "dependencies": [
@@ -11429,7 +11429,154 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "master-data--Risk.1.1.0"
+    "superseded_by": "master-data--Risk.1.2.0",
+    "superseded_by_latest": "master-data--Risk.1.2.0"
+  },
+  "master-data--Risk.1.2.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0",
+      "AbstractContact.1.1.0"
+    ],
+    "entity_name": "Risk",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--Risk:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Preventions[].Status",
+        "targetEntity": "RiskResponseStatus",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Preventions[].Responsibles[]",
+        "targetEntity": "AbstractContact.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Preventions[].ResponsiblesByReferenceIDs[]",
+        "targetEntity": "UserProfile",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ConsequenceCategoryID",
+        "targetEntity": "RiskConsequenceCategory",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ConsequenceSubCategoryID",
+        "targetEntity": "RiskConsequenceSubCategory",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RiskHierarchyLevelID",
+        "targetEntity": "RiskHierarchyLevel",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RiskCategoryID",
+        "targetEntity": "RiskCategory",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RiskSubCategoryID",
+        "targetEntity": "RiskSubCategory",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RiskDisciplineID",
+        "targetEntity": "RiskDiscipline",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Mitigations[].Status",
+        "targetEntity": "RiskResponseStatus",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Mitigations[].Responsibles[]",
+        "targetEntity": "AbstractContact.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Mitigations[].ResponsiblesByReferenceIDs[]",
+        "targetEntity": "UserProfile",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TypeID",
+        "targetEntity": "RiskType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AffectedPersonnel",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "RiskResponsibles[]",
+        "targetEntity": "AbstractContact.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "RiskResponsiblesByReferenceIDs[]",
+        "targetEntity": "UserProfile",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RelatedRiskSetID",
+        "targetEntity": "PersistedCollection",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "master-data--Risk.1.2.0"
   },
   "master-data--RockSample.1.0.0": {
     "dependencies": [

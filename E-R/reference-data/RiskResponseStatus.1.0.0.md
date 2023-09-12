@@ -169,6 +169,8 @@ Describes the status of the action such as In progress, done, cancelled…
 | Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | Mitigations[].Status | many (as array) |  |
 | Referred to by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | Preventions[].Status | many (as array) |  |
 | Referred to by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | Mitigations[].Status | many (as array) |  |
+| Referred to by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | Preventions[].Status | many (as array) |  |
+| Referred to by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | Mitigations[].Status | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

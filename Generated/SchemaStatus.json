@@ -212,6 +212,7 @@
   "osdu:wks:master-data--RigUtilization:1.1.0": "PUBLISHED",
   "osdu:wks:master-data--Risk:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--Risk:1.1.0": "PUBLISHED",
+  "osdu:wks:master-data--Risk:1.2.0": "DEVELOPMENT",
   "osdu:wks:master-data--RockSample:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--RockSample:1.1.0": "PUBLISHED",
   "osdu:wks:master-data--RockVolumeFeature:1.0.0": "PUBLISHED",

@@ -73,6 +73,9 @@ An object with properties that describe a specific person or other point-of-cont
 | Included by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | Preventions[].Responsibles[] | many (as array) |  |
 | Included by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | Mitigations[].Responsibles[] | many (as array) |  |
 | Included by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | RiskResponsibles[] | many (as array) |  |
+| Included by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | Preventions[].Responsibles[] | many (as array) |  |
+| Included by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | Mitigations[].Responsibles[] | many (as array) |  |
+| Included by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | RiskResponsibles[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

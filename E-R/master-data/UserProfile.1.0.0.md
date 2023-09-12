@@ -224,6 +224,9 @@ A user profile for an individual using the OSDU data platform. This profile repr
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [Risk.1.2.0](Risk.1.2.0.md) | Preventions[].ResponsiblesByReferenceIDs[] | many (as array) |  |
+| Referred to by | [Risk.1.2.0](Risk.1.2.0.md) | Mitigations[].ResponsiblesByReferenceIDs[] | many (as array) |  |
+| Referred to by | [Risk.1.2.0](Risk.1.2.0.md) | RiskResponsiblesByReferenceIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

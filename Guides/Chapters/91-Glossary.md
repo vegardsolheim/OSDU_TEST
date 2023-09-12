@@ -2057,7 +2057,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Risk"></a>
 * **Risk**<br>
   (OSDU entity type **Risk** in group-type master-data) Description: _Possible risk potentially encountered during the run of a drilling program or a single string run._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--Risk](../../E-R/master-data/Risk.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--Risk](../../E-R/master-data/Risk.1.2.0.md)
 <a name="Risk-Category"></a>
 * **Risk Category**<br>
   (OSDU entity type **RiskCategory** in group-type reference-data) Description: _Proposed reference values: hydraulics, mechanical, time related, wellbore stability, directional drilling, bit, equipment failure, completion, casing, other, HSE, unknown_<br>
