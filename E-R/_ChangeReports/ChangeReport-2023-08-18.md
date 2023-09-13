@@ -257,7 +257,7 @@
 |&rarr; [`osdu:wks:master-data--RigUtilization:1.1.0`](../master-data/RigUtilization.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Risk:1.0.0`](../master-data/Risk.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Risk:1.1.0`](../master-data/Risk.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:master-data--Risk:1.2.0`](../master-data/Risk.1.2.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--Risk:1.2.0`](../master-data/Risk.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--RockSample:1.0.0`](../master-data/RockSample.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--RockSample:1.1.0`](../master-data/RockSample.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--RockVolumeFeature:1.0.0`](../master-data/RockVolumeFeature.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -953,5 +953,5 @@
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
-|&rarr; [`osdu:wks:master-data--Risk:1.2.0`](../master-data/Risk.1.2.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--Risk:1.2.0`](../master-data/Risk.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.5.1`](../work-product-component/SeismicTraceData.1.5.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

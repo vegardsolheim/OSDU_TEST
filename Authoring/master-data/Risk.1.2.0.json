@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/Risk.1.2.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Risk",
@@ -301,7 +301,7 @@
         "RiskResponsiblesByReferenceIDs": {
           "type": "array",
           "title": "Risk Responsibles By Reference IDs",
-          "description": "Describes the references to responsibles (person/role/entity) for managing the risk 'by reference to UserProfile. An alternative to the 'by value' property data.RiskResponsibles[].",
+          "description": "Describes the references to responsibles (person/role/entity) for managing the risk 'by reference' to UserProfile, an alternative to the 'by value' property data.RiskResponsibles[].",
           "items": {
             "type": "string",
             "pattern": "^[\\w\\-\\.]+:master-data\\-\\-UserProfile:[\\w\\-\\.\\:\\%]+:[0-9]*$"

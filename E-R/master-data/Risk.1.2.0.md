@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# Risk [Status: Pending]
+# Risk [Status: Accepted]
 Possible risk potentially encountered during the run of a drilling program or a single string run.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Risk:1.2.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Migration Guide (M21)** [`osdu:wks:master-data--Risk:1.1.0` &rarr; `osdu:wks:master-data--Risk:1.2.0`](../../Guides/MigrationGuides/M21/master-data--Risk.1.1.0.md)
 * Link to &rarr; Proposal workbook [Risk.1.2.0.xlsx](../../Proposals/master-data/Risk.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -254,7 +254,7 @@ Possible risk potentially encountered during the run of a drilling program or a 
 |data.RiskResponsibles[].Comment|[AbstractContact.1.1.0](../abstract/AbstractContact.1.1.0.md)|string|optional|Comment|Additional information about the contact|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RiskResponsibles[].OrganisationID &rarr; [Organisation](Organisation.1.2.0.md)|[AbstractContact.1.1.0](../abstract/AbstractContact.1.1.0.md)|string|optional|Organisation ID|Reference to the company the contact is associated with.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RiskResponsibles[].Name|[AbstractContact.1.1.0](../abstract/AbstractContact.1.1.0.md)|string|optional|Name|Name of the individual contact. Property may be left empty where it is inappropriate to provide personally identifiable information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.RiskResponsiblesByReferenceIDs[] &rarr; [UserProfile](UserProfile.1.0.0.md)| |string|optional|Risk Responsibles By Reference IDs|Describes the references to responsibles (person/role/entity) for managing the risk 'by reference to UserProfile. An alternative to the 'by value' property data.RiskResponsibles[].|<code>^[\w\-\.]+:master-data\-\-UserProfile:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UserProfile](UserProfile.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.RiskResponsiblesByReferenceIDs[] &rarr; [UserProfile](UserProfile.1.0.0.md)| |string|optional|Risk Responsibles By Reference IDs|Describes the references to responsibles (person/role/entity) for managing the risk 'by reference' to UserProfile, an alternative to the 'by value' property data.RiskResponsibles[].|<code>^[\w\-\.]+:master-data\-\-UserProfile:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UserProfile](UserProfile.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExtendedRiskCategory| |string|optional|Extended Risk Category|Custom string to further extend the risk categorization|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NetSeverity| |number|optional|Net Severity|Assumes PREVENTION AND MITIGATION barriers are in place to manage the risk event|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NetProbability| |number|optional|Net Probability|Assumes PREVENTION AND MITIGATION barriers are in place to manage the risk event|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
