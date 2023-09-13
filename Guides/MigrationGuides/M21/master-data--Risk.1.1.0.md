@@ -11,6 +11,10 @@ Changes between [osdu:wks:master-data--Risk:1.1.0](../../../E-R/master-data/Risk
 
 # Schema Changes
 
+* Changed Description
+  * Old Description: _Possible risk potentially encountered during the run of a drilling program or a single string run._
+  * New Description: **_The exposure to the possibility of loss, injury, or other adverse or unwelcome circumstance; a chance or situation involving such a possibility. For example, the possible loss, injury, or other adverse or unwelcome circumstance encountered during the run of a drilling program or a single drilling string run._**
+
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
 |_data.Preventions[].Responsibles[]_|_object_|_Abstract Contact_|_List of the staff responsible to proceed with the response. This is the 'by value' alternative to the 'by reference' data.Preventions[].ResponsiblesByReferenceIDs[]. Fragment Description: An object with properties that describe a specific person or other point-of-contact (like an email distribution list) that is relevant in this context (like a given data set or business project). The contact specified may be either internal or external to the organisation (something denoted via the Organisation object that is referenced). Note that some properties contain personally identifiable information, so it might not be appropriate to populate all properties in all scenarios._|Changes in: Description|

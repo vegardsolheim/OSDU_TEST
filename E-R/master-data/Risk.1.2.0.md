@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # Risk [Status: Accepted]
-Possible risk potentially encountered during the run of a drilling program or a single string run.
+The exposure to the possibility of loss, injury, or other adverse or unwelcome circumstance; a chance or situation involving such a possibility. For example, the possible loss, injury, or other adverse or unwelcome circumstance encountered during the run of a drilling program or a single drilling string run.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Risk:1.2.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
