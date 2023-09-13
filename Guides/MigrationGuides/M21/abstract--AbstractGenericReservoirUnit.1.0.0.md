@@ -14,7 +14,8 @@ Changes between [osdu:wks:AbstractGenericReservoirUnit:1.0.0](../../../E-R/abstr
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
 |SectorID &rarr; [PersistedCollection](../../../E-R/work-product-component/PersistedCollection.1.2.0.md)|string|Sector Identifier|Identifier of the Persisted Collection in which are referred the whole set of child segments constituting a comprehensive sector. A Persisted Collection is only used when no full-fledged earth model is available. See also ReservoirCompartmentInterpretationID.|Changes in: Description|
-|ReservoirCompartmentInterpretationID &rarr; [ReservoirCompartmentInterpretation](../../../E-R/work-product-component/ReservoirCompartmentInterpretation.1.2.0.md)|string|Reservoir Compartment Interpretation Identifier|If a full-fledged earth model is built, this property takes the role of SectorID to refer to a ReservoirCompartmentInterpretation.|Added property|
+|CompartmentInterpretationID &rarr; [ReservoirCompartmentInterpretation](../../../E-R/work-product-component/ReservoirCompartmentInterpretation.1.2.0.md)|string|Reservoir Compartment Interpretation Identifier|If a full-fledged earth model is built, this property takes the role of SectorID to refer to a ReservoirCompartmentInterpretation.|Added property|
+|CompartmentMemberIdentifier|string|Compartment Member Identifier|If CompartmentInterpretationID is populated, this identifier established the member of the data.ReservoirCompartmentUnits[]. Such a member refers to the intersecting RockFluidUnitInterpretation and StratigraphicUnitInterpretation instances.|Added property|
 
 [Back to TOC](#TOC)
 
