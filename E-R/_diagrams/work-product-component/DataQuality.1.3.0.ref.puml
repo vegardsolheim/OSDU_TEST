@@ -64,6 +64,8 @@ GeoPoliticalEntity  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 GeoPoliticalEntity  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 GeometricTargetSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 GeometricTargetSet  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 HoleSection  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 HoleSection  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 IsolatedInterval  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID

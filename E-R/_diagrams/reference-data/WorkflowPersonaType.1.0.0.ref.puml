@@ -121,6 +121,11 @@ GeometricTargetSet  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 GeometricTargetSet  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 GeometricTargetSet  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 GeometricTargetSet  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 HoleSection  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 HoleSection  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 HoleSection  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID

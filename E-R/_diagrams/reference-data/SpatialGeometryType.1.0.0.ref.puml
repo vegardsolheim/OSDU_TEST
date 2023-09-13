@@ -51,6 +51,7 @@ FluidsProgram  →  SpatialLocation.SpatialGeometryTypeID
 FluidsReport  →  SpatialLocation.SpatialGeometryTypeID
 GeoPoliticalEntity  →  SpatialLocation.SpatialGeometryTypeID
 GeometricTargetSet  →  SpatialLocation.SpatialGeometryTypeID
+GravityMagneticAcquisitionSurvey  →  SpatialLocation.SpatialGeometryTypeID
 HoleSection  →  SpatialLocation.SpatialGeometryTypeID
 IsolatedInterval  →  SpatialLocation.SpatialGeometryTypeID
 ModelFeature  →  SpatialLocation.SpatialGeometryTypeID

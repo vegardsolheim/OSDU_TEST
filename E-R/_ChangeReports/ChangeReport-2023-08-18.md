@@ -217,7 +217,7 @@
 |&rarr; [`osdu:wks:master-data--GeoPoliticalEntity:1.1.0`](../master-data/GeoPoliticalEntity.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--GeometricTargetSet:1.0.0`](../master-data/GeometricTargetSet.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--GeometricTargetSet:1.1.0`](../master-data/GeometricTargetSet.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|`osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0`|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0`](../master-data/GravityMagneticAcquisitionSurvey.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--HoleSection:1.0.0`](../master-data/HoleSection.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--HoleSection:1.1.0`](../master-data/HoleSection.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--HoleSection:1.2.0`](../master-data/HoleSection.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -328,8 +328,8 @@
 |&rarr; [`osdu:wks:reference-data--AdditiveType:1.0.0`](../reference-data/AdditiveType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--AdditiveType:1.0.1`](../reference-data/AdditiveType.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--AgreementType:1.0.0`](../reference-data/AgreementType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|`osdu:wks:reference-data--AirborneClearanceMethod:1.0.0`|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:reference-data--AirborneInstrumentation:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--AirborneClearanceMethod:1.0.0`](../reference-data/AirborneClearanceMethod.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--AirborneInstrumentation:1.0.0`](../reference-data/AirborneInstrumentation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--AliasNameType:1.0.0`](../reference-data/AliasNameType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--AliasNameTypeClass:1.0.0`](../reference-data/AliasNameTypeClass.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--AnisotropyType:1.0.0`](../reference-data/AnisotropyType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -420,8 +420,8 @@
 |&rarr; [`osdu:wks:reference-data--GrainSizeAnalysisMethod:1.0.0`](../reference-data/GrainSizeAnalysisMethod.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--GrainSizeClassification:1.0.0`](../reference-data/GrainSizeClassification.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--GrainSizeClassificationScheme:1.0.0`](../reference-data/GrainSizeClassificationScheme.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|`osdu:wks:reference-data--GravityMagneticAcquisitionPlatform:1.0.0`|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--GravityMagneticAcquisitionPlatform:1.0.0`](../reference-data/GravityMagneticAcquisitionPlatform.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0`](../reference-data/GravityMagneticDataAcquisitionType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--HeaderKeyName:1.0.0`](../reference-data/HeaderKeyName.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--IjkCellFace:1.0.0`](../reference-data/IjkCellFace.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ImageLightingCondition:1.0.0`](../reference-data/ImageLightingCondition.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -906,14 +906,14 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
- 
+
 # Summary of New Schemas
 **Number of new Schemas: 5**
- 
+
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
-|`osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0`|**New schema**|PUBLISHED|-|
-|`osdu:wks:reference-data--AirborneClearanceMethod:1.0.0`|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:reference-data--AirborneInstrumentation:1.0.0`|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:reference-data--GravityMagneticAcquisitionPlatform:1.0.0`|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0`](../master-data/GravityMagneticAcquisitionSurvey.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--AirborneClearanceMethod:1.0.0`](../reference-data/AirborneClearanceMethod.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--AirborneInstrumentation:1.0.0`](../reference-data/AirborneInstrumentation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--GravityMagneticAcquisitionPlatform:1.0.0`](../reference-data/GravityMagneticAcquisitionPlatform.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0`](../reference-data/GravityMagneticDataAcquisitionType.1.0.0.md)|**New schema**|DEVELOPMENT|-|

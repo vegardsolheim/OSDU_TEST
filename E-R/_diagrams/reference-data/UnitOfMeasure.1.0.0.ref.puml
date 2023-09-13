@@ -52,6 +52,7 @@ Wellbore  →  FacilitySpecifications[].UnitOfMeasureID
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
 Coring  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 HoleSection  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 IsolatedInterval  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 PPFGDataset  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
@@ -90,6 +91,7 @@ FluidsProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 FluidsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 GeoPoliticalEntity  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 GeometricTargetSet  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+GravityMagneticAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 HoleSection  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 IsolatedInterval  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 ModelFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -143,6 +145,7 @@ BHARun  →  ProjectSpecifications[].UnitOfMeasureID
 ConnectedSourceDataJob  →  ProjectSpecifications[].UnitOfMeasureID
 ConnectedSourceRegistryEntry  →  ProjectSpecifications[].UnitOfMeasureID
 EvaluationPlan  →  ProjectSpecifications[].UnitOfMeasureID
+GravityMagneticAcquisitionSurvey  →  ProjectSpecifications[].UnitOfMeasureID
 RigUtilization  →  ProjectSpecifications[].UnitOfMeasureID
 Seismic2DInterpretationSet  →  ProjectSpecifications[].UnitOfMeasureID
 Seismic3DInterpretationSet  →  ProjectSpecifications[].UnitOfMeasureID

@@ -38,6 +38,7 @@ SeismicBinGrid  →  ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalCo
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
 Coring  →  VerticalMeasurement.VerticalCRSID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalCRSID
+GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.VerticalCRSID
 HoleSection  →  VerticalMeasurement.VerticalCRSID
 IsolatedInterval  →  VerticalMeasurement.VerticalCRSID
 PPFGDataset  →  VerticalMeasurement.VerticalCRSID
@@ -93,6 +94,8 @@ GeoPoliticalEntity  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferen
 GeoPoliticalEntity  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 GeometricTargetSet  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 GeometricTargetSet  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GravityMagneticAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+GravityMagneticAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 HoleSection  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 HoleSection  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 IsolatedInterval  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
@@ -494,6 +497,9 @@ VerticalCoordinateReferenceSystemID
 }
 package "master-data Entities" as MasterData <<frame>>
 {
+class "GravityMagneticAcquisitionSurvey" <<master-data>> {
+VerticalCoordinateReferenceSystemID
+}
 class "Well" <<master-data>> {
 DefaultVerticalCRSID
 }

@@ -64,6 +64,8 @@ GeoPoliticalEntity  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatu
 GeoPoliticalEntity  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 GeometricTargetSet  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 GeometricTargetSet  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 HoleSection  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 HoleSection  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 IsolatedInterval  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID

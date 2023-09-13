@@ -51,6 +51,7 @@ FluidsProgram  →  SpatialLocation.SpatialParameterTypeID
 FluidsReport  →  SpatialLocation.SpatialParameterTypeID
 GeoPoliticalEntity  →  SpatialLocation.SpatialParameterTypeID
 GeometricTargetSet  →  SpatialLocation.SpatialParameterTypeID
+GravityMagneticAcquisitionSurvey  →  SpatialLocation.SpatialParameterTypeID
 HoleSection  →  SpatialLocation.SpatialParameterTypeID
 IsolatedInterval  →  SpatialLocation.SpatialParameterTypeID
 ModelFeature  →  SpatialLocation.SpatialParameterTypeID

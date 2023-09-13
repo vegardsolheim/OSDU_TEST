@@ -51,6 +51,7 @@ FluidsProgram  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 FluidsReport  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 GeoPoliticalEntity  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 GeometricTargetSet  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+GravityMagneticAcquisitionSurvey  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 HoleSection  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 IsolatedInterval  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 ModelFeature  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
