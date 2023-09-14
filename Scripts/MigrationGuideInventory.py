@@ -95,6 +95,10 @@ class MigrationGuideInventory(object):
                 c_kind_wo_version = MigrationGuideInventory.__kind_wo_version(c_kind)
                 if c_kind_wo_version == kind_wo_version:
                     return c_kind
+            # try name/group-type migration
+            key = '.'.join(to_kind.split(':')[2:])
+            if old_kind := EntityDependencies.ENTITY_DEPENDENCIES.get(key, {}).get(Constants.SUPERSEDING):
+                return old_kind
         return None
 
     @staticmethod
@@ -105,7 +109,7 @@ class MigrationGuideInventory(object):
             words = line.split()
             for word in words:
                 if 'osdu:wks:' in word:
-                    fragment = word.replace('`', '') if name_to_search in word else None
+                    fragment = word.replace('`', '')  # if name_to_search in word else None
                     if fragment is not None:
                         links = list(MigrationGuideInventory.INLINE_LINK_RE.findall(fragment))
                         for key, value in links:

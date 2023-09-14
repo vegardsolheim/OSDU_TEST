@@ -5,7 +5,7 @@ class ProposalConstants(object):
     HDR_OBJ_ROW = 1
     HDR_PRP_ROW = 4
     HDR_OBJ = ['Version', 'Object Name', 'Title', 'Description', 'Group Type',
-               'Governance Model', 'Governance Authorities', 'Supported File Formats']
+               'Governance Model', 'Governance Authorities', 'Supported File Formats', 'Superseding Kind']
     HDR_VERSION = 0
     HDR_ENTITY_TYPE = 1
     HDR_TITLE = 2
@@ -14,6 +14,7 @@ class ProposalConstants(object):
     HDR_GOV_MODEL = 5
     HDR_GOV_AUTHORITIES = 6
     HDR_SUPPORTED_FORMATS = 7
+    HDR_SUPERSEDING_KIND = 8
     HDR_PRP = ['Name', 'Title', 'Description', 'Type', 'Format', 'Constant', 'Example', 'Referenced Object',
                'RO Version', 'RO Group Type', 'Is Required?', 'Is Derived?', 'Is Indexed?', 'State', 'Action',
                'Frame of Reference', 'Authority', 'Publication', 'Revision', 'Existing Standard']

@@ -34,8 +34,10 @@ class MigrationGuide(object):
     NO_REFERENCE_VALUE_CHANGES = '**_No Reference Value Changes._**'
     MANIFEST_SPREADSHEET = '# Value Spreadsheet and Manifest'
     GOVERNANCE_KEY = '* Reference value type, governance model: '
-    AUTO_UPDATE_SETTING = '[//]: # "The Schema property change table contains manual comments, which must be protected? (Yes/No):'
-    END_MANUAL_EDIT = '[//]: # "Please do not add any comments below this line. The following lines are auto-generated."'
+    AUTO_UPDATE_SETTING = \
+        '[//]: # "The Schema property change table contains manual comments, which must be protected? (Yes/No):'
+    END_MANUAL_EDIT = \
+        '[//]: # "Please do not add any comments below this line. The following lines are auto-generated."'
     END_SCHEMA_CHANGES = '[//]: # "End of section Schema Changes"'
     END_VALUE_CHANGES = '[//]: # "End of section Reference Data Changes"'
     BACK_TO_TOC = ['', '[Back to TOC](#TOC)', '', '---', '']
@@ -83,10 +85,11 @@ class MigrationGuide(object):
 
     def __create_template(self, old_md: str, new_md: str) -> str:
         path = os.path.join(self.milestone_folder, old_md)
+        new_group_type = new_md.split(Constants.SEPARATOR_UNESCAPED)[0]
         old_md = old_md.split(Constants.SEPARATOR_UNESCAPED)[-1]  # incoming value has embedded group-type, strip
         new_md = new_md.split(Constants.SEPARATOR_UNESCAPED)[-1]  # incoming value has embedded group-type, strip
         old_er_md = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, self.__group_type, old_md)
-        new_er_md = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, self.__group_type, new_md)
+        new_er_md = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, new_group_type, new_md)
         old_er_md = pathlib.Path(os.path.relpath(old_er_md, self.milestone_folder)).as_posix()
         new_er_md = pathlib.Path(os.path.relpath(new_er_md, self.milestone_folder)).as_posix()
         old_link = f'[{self.__old_kind}]({old_er_md})'
@@ -160,7 +163,8 @@ class MigrationGuide(object):
         if superseded not in EntityDependencies.ENTITY_DEPENDENCIES:  # happens for merged reference value lists
             return
         if superseded and (superseded != entity or force):
-            folder = os.path.dirname(md_path)
+            folder = os.path.join(os.path.dirname(os.path.dirname(md_path)),
+                                  superseded.split(Constants.SEPARATOR_UNESCAPED)[0])
             ev = os.path.basename(md_path)
             gt = os.path.basename(os.path.dirname(md_path))
             migration_guide = MigrationGuide.__find_migration_guide(f'{gt}{Constants.SEPARATOR_UNESCAPED}{ev}', force)
@@ -203,8 +207,10 @@ class MigrationGuide(object):
         return False
 
     @staticmethod
-    def __changed_properties(old_property_doc: dict[str, str], old_info: dict[str, str],
-                             new_property_doc: dict[str, str], new_info: dict[str, str]) -> Tuple[list[str], list[str], list[str]]:
+    def __changed_properties(old_property_doc: dict[str, str],
+                             old_info: dict[str, str],
+                             new_property_doc: dict[str, str],
+                             new_info: dict[str, str]) -> Tuple[list[str], list[str], list[str]]:
         breaking = []
         lines = []
         info_lines = []
@@ -277,8 +283,8 @@ class MigrationGuide(object):
             for i, label in enumerate(Constants.REPORT_COLUMNS)
             if old_cells[i + 1] != new_cells[i + 1]
         ]
-        if Constants.REPORT_COLUMNS[1] in changes :
-            if  len(changes) == 1:
+        if Constants.REPORT_COLUMNS[1] in changes:
+            if len(changes) == 1:
                 return ''  # the only change is in the included fragment version, skip
             for i, change in enumerate(changes):
                 if change == Constants.REPORT_COLUMNS[1]:
@@ -631,7 +637,6 @@ class ChangeReport(object):
         all_files = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT)
         e_to_md = EntityTypeToMarkdown()
         last_gty = ''
-        older = ''
         summary_new = []
         summary_chg = []
         for file in sorted(all_files):
@@ -649,8 +654,8 @@ class ChangeReport(object):
                 SchemaInfo.set_schema_status(kind, review_status)
                 self.local_schemas[kind] = file
             status_loc = SchemaInfo.get_schema_status(kind)
+            older = self.__get_older_sem_version_file(kind)
             sem_version_report = self.__check_semantic_version(older, file)
-            older = file
             gty = os.path.basename(os.path.dirname(file))
             if gty != last_gty:
                 self.lines.extend(['', f'# `{gty}` Schemas', '', self.TBL_FMT.format(*self.TBL_HEADERS),
@@ -712,7 +717,8 @@ class ChangeReport(object):
         comparer = SemanticVersionComparison(older, younger)
         if older != '' and comparer.is_versioned():
             kind = Constants.kind_from_file_path(younger)
-            skip = SchemaInfo.is_in_remote(kind)
+            skip = SchemaInfo.is_in_remote(kind) or os.path.dirname(older) != os.path.dirname(younger)
+            msg = '; group-type migration' if os.path.dirname(older) != os.path.dirname(younger) else ''
             action = 'Skipping' if skip else 'Checking'
             print(f'{action} {comparer.report_context()}')
             Logger.stage_info_push(f'{action} {comparer.report_context()}')
@@ -726,7 +732,7 @@ class ChangeReport(object):
                 ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, file_path)
                 result = '; {}<br />{}'.format(result.replace('->', '&rarr;'), all_errors.replace('\n', '<br />'))
             else:
-                result = '; Conformal with semantic versioning'
+                result = msg or '; Conformal with semantic versioning'
             MigrationGuide(older, younger)
             Logger.stage_info_pop()
         return result
@@ -734,7 +740,7 @@ class ChangeReport(object):
     @staticmethod
     def __trace_to_source_schema(generated_path: str) -> str:
         gt = os.path.basename(os.path.dirname(generated_path))
-        xls  = os.path.splitext(os.path.basename(generated_path))[0] + Constants.EXCEL_EXTENSION
+        xls = os.path.splitext(os.path.basename(generated_path))[0] + Constants.EXCEL_EXTENSION
         if gt == Constants.REFERENCE_DATA_GROUP_TYPE:
             xls = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{xls}'
         xls = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, gt, xls)
@@ -889,11 +895,26 @@ class ChangeReport(object):
         if write_md:
             Utility.save_md(lines, path)
 
+    def __get_older_sem_version_file(self, kind: str) -> str:
+        kind_key = '.'.join(kind.split(':')[2:])
+        if Constants.SEPARATOR_UNESCAPED not in kind_key:
+            kind_key = f'{Constants.ABSTRACT}{Constants.SEPARATOR_UNESCAPED}{kind_key}'
+        for key, dep in self.dependencies.items():
+            if dep.get(Constants.SUPERSEDED_BY, '') == kind_key:
+                gt = key.split(Constants.SEPARATOR_UNESCAPED)[0]
+                en = f'{key.split(Constants.SEPARATOR_UNESCAPED)[-1]}{Constants.JSON_EXTENSION}'
+                file = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, gt, en)
+                if os.path.isfile(file):
+                    return file
+                else:
+                    return ''
+        return ''
+
 
 if __name__ == '__main__':
     # MigrationGuide('osdu:wks:work-product-component--FormationIntegrityTest:1.1.0', 'osdu:wks:work-product-component--FormationIntegrityTest:1.2.0')
     # MigrationGuide.update_guide('work-product-component--FormationIntegrityTest.1.1.0',
     #                             'C:\\Users\\gehrmann\\git_repos\\PyCharm\\osdu-schema\\E-R\\work-product-component\\FormationIntegrityTest.1.1.0.md', True)
-    MigrationGuide.update_guide('work-product-component--DataQuality.1.3.0',
-                                'C:\\Users\\gehrmann\\git_repos\\PyCharm\\osdu-schema\\E-R\\work-product-component\\DataQuality.1.3.0.md')
+    MigrationGuide.update_guide('work-product-component--TubularAssembly.1.3.0',
+                                '/Users/tomg/PycharmProjects/schema/E-R/work-product-component/TubularAssembly.1.3.0.md')
     # ChangeReport.update_change_report_links()
