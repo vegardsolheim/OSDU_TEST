@@ -54,6 +54,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractFileCollection:1.0.0](abstract/AbstractFileCollection.1.0.0.md)|DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractGenericReservoirUnit:1.0.0](abstract/AbstractGenericReservoirUnit.1.0.0.md)|Status[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0](abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.md)|PointProperties[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractGeoJson.PropertiesSeismic2DLineNavigation:1.0.0](abstract/AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0.md)|LineStringProperties[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractGridRepresentation:1.0.0](abstract/AbstractGridRepresentation.1.0.0.md)|IndexableElementCount[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractMaster:1.0.0](abstract/AbstractMaster.1.0.0.md)|NameAliases[]|nested|-|
 |&rarr; [osdu:wks:AbstractMaster:1.0.0](abstract/AbstractMaster.1.0.0.md)|GeoContexts[]|nested|-|
@@ -144,6 +145,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |Kind|Cumulative Name|Indexer Hint|Comment|
 |----|----|----|----|
 |&rarr; [osdu:wks:content--SeismicHistogram:1.0.0](content/SeismicHistogram.1.0.0.md)|Histograms[]|object (default)|-|
+|&rarr; [osdu:wks:content--SeismicTraceNavigation:1.0.0](content/SeismicTraceNavigation.1.0.0.md)|LineSegments[]|object (default)|-|
 
 [Back to TOC](#TOC)
 

@@ -901,6 +901,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **File Seismic Histogram**<br>
   (OSDU entity type **File.SeismicHistogram** in group-type dataset) Description: _Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms._<br>
     &rarr; _OSDU types/schemas:_ [dataset--File.SeismicHistogram](../../E-R/dataset/File.SeismicHistogram.1.0.0.md)
+<a name="File-Seismic-Line-Geometry"></a>
+* **File Seismic Line Geometry**<br>
+  (OSDU entity type **File.SeismicLineGeometry** in group-type dataset) Description: _A dedicated dataset type referring to seismic 2D line geometry. The associated file format is content--TraceNavigation._<br>
+    &rarr; _OSDU types/schemas:_ [dataset--File.SeismicLineGeometry](../../E-R/dataset/File.SeismicLineGeometry.1.0.0.md)
 <a name="File-WITSML"></a>
 * **File WITSML**<br>
   (OSDU entity type **File.WITSML** in group-type dataset) Description: _Schema describing a WITSML file resource._<br>

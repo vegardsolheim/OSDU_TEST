@@ -83,6 +83,7 @@ The schema fragment representing single files
 | Included by | [File.OGC.GeoTIFF.1.0.0](../dataset/File.OGC.GeoTIFF.1.0.0.md) | allOf | one |  |
 | Included by | [File.PRODML.1.0.0](../dataset/File.PRODML.1.0.0.md) | allOf | one |  |
 | Included by | [File.SeismicHistogram.1.0.0](../dataset/File.SeismicHistogram.1.0.0.md) | allOf | one |  |
+| Included by | [File.SeismicLineGeometry.1.0.0](../dataset/File.SeismicLineGeometry.1.0.0.md) | allOf | one |  |
 | Included by | [File.WITSML.1.0.0](../dataset/File.WITSML.1.0.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

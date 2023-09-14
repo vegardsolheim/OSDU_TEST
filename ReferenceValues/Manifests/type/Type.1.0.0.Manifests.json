@@ -246,6 +246,36 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:SeismicTraceNavigation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SeismicTraceNavigation",
+        "Description": "The OSDU standard content schema for seismic trace navigation, typically for post-stack seismic 2D lines.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/content/SeismicTraceNavigation.1.0.0.json",
+        "SchemaKind": "osdu:wks:SeismicTraceNavigation:1.0.0",
+        "GroupType": "None",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": []
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:ConnectedSource.Generic",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -686,6 +716,38 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.SeismicHistogram.1.0.0.json",
         "SchemaKind": "osdu:wks:dataset--File.SeismicHistogram:1.0.0",
+        "GroupType": "dataset",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:File.SeismicLineGeometry",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "File.SeismicLineGeometry",
+        "Description": "A dedicated dataset type referring to seismic 2D line geometry. The associated file format is content--TraceNavigation.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.SeismicLineGeometry.1.0.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.SeismicLineGeometry:1.0.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
