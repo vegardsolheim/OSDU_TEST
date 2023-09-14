@@ -24,7 +24,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 67
+Total number of schemas in this group-type: 68
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
@@ -56,6 +56,7 @@ Total number of schemas in this group-type: 67
 * [AbstractGeoContext.1.0.0](abstract/AbstractGeoContext.1.0.0.md) &mdash; _A geographic context to an entity. It can be either a reference to a GeoPoliticalEntity, Basin, Field, Play or Prospect._
 * [AbstractGeoFieldContext.1.0.0](abstract/AbstractGeoFieldContext.1.0.0.md) &mdash; _A single, typed field entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties._
 * [AbstractGeoJson.PropertiesBinGridCorners.1.0.0](abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.md) &mdash; _A compact BinGrid corner point annotation, which is used to validate orthogonality and linearity of a BinGrid. It associates the BinGrid corner coordinates to the inline and crossline number._
+* [AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0](abstract/AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0.md) &mdash; _The schema fragment for OSDU seismic 2D line navigation annotation in GeoJSON or GeoJSON like structures._
 * [AbstractGeologicUnitInterpretation.1.0.0](abstract/AbstractGeologicUnitInterpretation.1.0.0.md) &mdash; _Common properties for entities describing an opinion of a volume-based geologic feature or unit._
 * [AbstractGeoPlayContext.1.0.0](abstract/AbstractGeoPlayContext.1.0.0.md) &mdash; _A single, typed Play entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties._
 * [AbstractGeoPoliticalContext.1.0.0](abstract/AbstractGeoPoliticalContext.1.0.0.md) &mdash; _A single, typed geo-political entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties._
@@ -99,11 +100,12 @@ Total number of schemas in this group-type: 67
 
 ## "content" Group-Type Schemas
 
-Total number of schemas in this group-type: 1
+Total number of schemas in this group-type: 2
 
 &rarr; [Usage Guide documentation for group type `content`, Chapter 2.6.4 Content](../Guides/Chapters/02-GroupType.md#264-content)
 
 * [SeismicHistogram.1.0.0](content/SeismicHistogram.1.0.0.md) &mdash; _A content record related to a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms._
+* [SeismicTraceNavigation.1.0.0](content/SeismicTraceNavigation.1.0.0.md) &mdash; _The OSDU standard content schema for seismic trace navigation, typically for post-stack seismic 2D lines._
 
 ---
 
@@ -120,7 +122,7 @@ Total number of schemas in this group-type: 1
 
 ## "dataset" Group-Type Schemas
 
-Total number of schemas in this group-type: 25
+Total number of schemas in this group-type: 26
 
 &rarr; [Usage Guide documentation for group type `dataset`, Chapter 2.3 Dataset](../Guides/Chapters/02-GroupType.md#23-dataset)
 
@@ -138,6 +140,7 @@ Total number of schemas in this group-type: 25
 * [File.OGC.GeoTIFF.1.0.0](dataset/File.OGC.GeoTIFF.1.0.0.md) &mdash; _File.OGC.GeoTIFF represents a standard, tagged image file format defined by the Open Geospatial Consortium. The geospatial metadata are included or 'inlined' in the file. The geospatial information includes map projection, coordinate systems, ellipsoids, datums, and everything else necessary to establish the exact spatial reference for the file._
 * [File.PRODML.1.0.0](dataset/File.PRODML.1.0.0.md) &mdash; _A PRODML file is the expression of a PRODML Entity (Energistics industry-specific standard). PRODML is a set of standards for optimizing producing oil and gas wells, with a focus on data from the reservoir-wellbore boundary to the custody transfer point. PRODML files follow xml conventions._
 * [File.SeismicHistogram.1.0.0](dataset/File.SeismicHistogram.1.0.0.md) &mdash; _Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms._
+* [File.SeismicLineGeometry.1.0.0](dataset/File.SeismicLineGeometry.1.0.0.md) &mdash; _A dedicated dataset type referring to seismic 2D line geometry. The associated file format is content--TraceNavigation._
 * [File.WITSML.1.0.0](dataset/File.WITSML.1.0.0.md) &mdash; _Schema describing a WITSML file resource._
 * [FileCollection.Bluware.OpenVDS.1.1.0](dataset/FileCollection.Bluware.OpenVDS.1.1.0.md) &mdash; _The dataset representation for optimized seismic access using the OpenVDS (Open Volume Data Store) framework._
 * [FileCollection.EPC.1.0.0](dataset/FileCollection.EPC.1.0.0.md) &mdash; _Energistics Packaging Convention  (EPC) supports complex, multi-file datasets. This file collection allows to keep the EPC file with its external parts (in most cases a single HDF5 file) all together._

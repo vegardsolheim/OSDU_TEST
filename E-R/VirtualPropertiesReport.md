@@ -27,6 +27,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0](dataset/File.OGC.GeoTIFF.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.PRODML:1.0.0](dataset/File.PRODML.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.SeismicHistogram:1.0.0](dataset/File.SeismicHistogram.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.SeismicLineGeometry:1.0.0](dataset/File.SeismicLineGeometry.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.WITSML:1.0.0](dataset/File.WITSML.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0](dataset/FileCollection.Bluware.OpenVDS.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0](dataset/FileCollection.Bluware.OpenVDS.1.1.0.md) |  - | data.Name | No location defined in schema|

@@ -64,6 +64,9 @@
   "osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0": {
     "PointProperties[]": "object"
   },
+  "osdu:wks:AbstractGeoJson.PropertiesSeismic2DLineNavigation:1.0.0": {
+    "LineStringProperties[]": "object"
+  },
   "osdu:wks:AbstractGridRepresentation:1.0.0": {
     "IndexableElementCount[]": "object"
   },
@@ -202,6 +205,9 @@
   },
   "osdu:wks:content--SeismicHistogram:1.0.0": {
     "Histograms[]": "object"
+  },
+  "osdu:wks:content--SeismicTraceNavigation:1.0.0": {
+    "LineSegments[]": "object"
   },
   "osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0": {
     "data.VectorHeaderMapping[]": "object"
