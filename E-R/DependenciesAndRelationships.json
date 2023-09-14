@@ -13014,6 +13014,7 @@
     "superseded_by_latest": "master-data--SurveyProgram.1.2.0"
   },
   "master-data--TubularAssembly.1.0.0": {
+    "SupersedingKind": "osdu:wks:work-product-component--TubularAssembly:1.3.0",
     "dependencies": [
       "AbstractMaster.1.2.0",
       "AbstractFacilityVerticalMeasurement.1.0.0"
@@ -40870,7 +40871,7 @@
       }
     ],
     "superseded_by": "work-product-component--TubularAssembly.1.1.0",
-    "superseded_by_latest": "work-product-component--TubularAssembly.1.3.0"
+    "superseded_by_latest": "master-data--TubularAssembly.1.0.0"
   },
   "work-product-component--TubularAssembly.1.1.0": {
     "dependencies": [
@@ -40967,7 +40968,7 @@
       }
     ],
     "superseded_by": "work-product-component--TubularAssembly.1.2.0",
-    "superseded_by_latest": "work-product-component--TubularAssembly.1.3.0"
+    "superseded_by_latest": "master-data--TubularAssembly.1.0.0"
   },
   "work-product-component--TubularAssembly.1.2.0": {
     "dependencies": [
@@ -41071,7 +41072,7 @@
       }
     ],
     "superseded_by": "work-product-component--TubularAssembly.1.3.0",
-    "superseded_by_latest": "work-product-component--TubularAssembly.1.3.0"
+    "superseded_by_latest": "master-data--TubularAssembly.1.0.0"
   },
   "work-product-component--TubularAssembly.1.3.0": {
     "dependencies": [
@@ -41181,7 +41182,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "work-product-component--TubularAssembly.1.3.0"
+    "superseded_by": "master-data--TubularAssembly.1.0.0",
+    "superseded_by_latest": "master-data--TubularAssembly.1.0.0"
   },
   "work-product-component--TubularComponent.1.0.0": {
     "dependencies": [
