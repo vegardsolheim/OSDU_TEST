@@ -292,7 +292,6 @@
                       "type": "string",
                       "title": "Clearance Method ID",
                       "description": "The airborne survey ground clearance method, for example, constant or drape.",
-                      "example": "Constant",
                       "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AirborneClearanceMethod:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                       "x-osdu-relationship": [
                         {

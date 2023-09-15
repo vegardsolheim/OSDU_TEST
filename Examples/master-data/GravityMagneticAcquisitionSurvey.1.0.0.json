@@ -376,7 +376,7 @@
       "PrimaryLineSpacing": 12345.6,
       "TieLineSpacing": 12345.6,
       "FlyingHeightParameters": {
-        "ClearanceMethodID": "Constant",
+        "ClearanceMethodID": "namespace:reference-data--AirborneClearanceMethod:Constant:",
         "MeasurementInstrumentationIDs": [
           "namespace:reference-data--AirborneInstrumentation:Laser:"
         ],
