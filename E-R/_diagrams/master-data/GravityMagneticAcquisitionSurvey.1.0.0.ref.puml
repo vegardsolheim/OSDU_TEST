@@ -38,5 +38,7 @@ abstract "AbstractMaster" <<Abstraction>>
 "GravityMagneticAcquisitionSurvey" -right-|>  "AbstractMaster"
 abstract "AbstractProject" <<Abstraction>>
 "GravityMagneticAcquisitionSurvey" -right-|>  "AbstractProject"
+abstract "AbstractProjectActivity" <<Abstraction>>
+"GravityMagneticAcquisitionSurvey" -right-|>  "AbstractProjectActivity"
 }
 @enduml

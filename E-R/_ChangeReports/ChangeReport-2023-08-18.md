@@ -906,10 +906,10 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-
+ 
 # Summary of New Schemas
 **Number of new Schemas: 5**
-
+ 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0`](../master-data/GravityMagneticAcquisitionSurvey.1.0.0.md)|**New schema**|PUBLISHED|-|

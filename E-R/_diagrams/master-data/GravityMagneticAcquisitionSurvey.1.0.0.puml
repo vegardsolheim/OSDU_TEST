@@ -25,8 +25,19 @@ skinparam class {
 package "GravityMagneticAcquisitionSurvey Outgoing Relationships View" <<rectangle>>
 {
 class "<size:48>GravityMagneticAcquisitionSurvey</size>" as GravityMagneticAcquisitionSurvey <<master-data>>
+class "AnyGroupTypeObject" <<any-group-type>>
+abstract "Parameters[]" <<nested array>>
+"GravityMagneticAcquisitionSurvey" *-- "*" "Parameters[]"
+"Parameters[]" --> "1" "AnyGroupTypeObject" : "DataObjectParameter"
+abstract "Keys[]" <<nested array>>
+"Parameters[]" *-- "*" "Keys[]"
+"Keys[]" --> "1" "AnyGroupTypeObject" : "ObjectParameterKey"
+class "ActivityTemplate" <<master-data>>
+"GravityMagneticAcquisitionSurvey" --> "1" "ActivityTemplate" : "ActivityTemplateID"
 class "Agreement" <<master-data>>
 "GravityMagneticAcquisitionSurvey" --> "*" "Agreement" : "ContractIDs[]"
+class "AnyMasterData" <<master-data>>
+"GravityMagneticAcquisitionSurvey" --> "1" "AnyMasterData" : "ParentProjectID"
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "GravityMagneticAcquisitionSurvey" *-- "*" "GeoContexts[]"
@@ -80,6 +91,9 @@ class "WellboreTrajectory" <<work-product-component>>
 class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.AcquisitionPlatformMethodID" → GravityMagneticAcquisitionPlatform
+==
+"data.ActivityStates[].ActivityStatusID" → ActivityStatus
+==
 "data.ClearanceMethodID" → AirborneClearanceMethod
 ==
 "data.Contractors[].ContractorTypeID" → ContractorType
@@ -93,12 +107,18 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.GeoContexts[].GeoTypeID" → PlayType
 "data.GeoContexts[].GeoTypeID" → ProspectType
 ==
+"data.LastActivityState.ActivityStatusID" → ActivityStatus
+==
 "data.MeasurementInstrumentationIDs[]" → AirborneInstrumentation
 ==
 "data.NameAliases[].AliasNameTypeID" → AliasNameType
 "data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
 ==
 "data.OperatingEnvironmentIDs[]" → OperatingEnvironment
+==
+"data.Parameters[].DataQuantityParameterUOMID" → UnitOfMeasure
+"data.Parameters[].ParameterKindID" → ParameterKind
+"data.Parameters[].ParameterRoleID" → ParameterRole
 ==
 "data.Personnel[].ProjectRoleID" → ProjectRole
 ==
@@ -153,5 +173,7 @@ abstract "AbstractMaster" <<Abstraction>>
 "GravityMagneticAcquisitionSurvey" -right-|>  "AbstractMaster"
 abstract "AbstractProject" <<Abstraction>>
 "GravityMagneticAcquisitionSurvey" -right-|>  "AbstractProject"
+abstract "AbstractProjectActivity" <<Abstraction>>
+"GravityMagneticAcquisitionSurvey" -right-|>  "AbstractProjectActivity"
 }
 @enduml

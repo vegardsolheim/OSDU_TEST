@@ -100,6 +100,9 @@
           "$ref": "../abstract/AbstractProject.1.0.0.json"
         },
         {
+          "$ref": "../abstract/AbstractProjectActivity.1.2.0.json"
+        },
+        {
           "type": "object",
           "properties": {
             "DataAcquisitionTypeIDs": {
@@ -415,6 +418,10 @@
     {
       "name": "Project",
       "kind": "osdu:wks:AbstractProject:1.0.0"
+    },
+    {
+      "name": "Activity",
+      "kind": "osdu:wks:AbstractProjectActivity:1.2.0"
     }
   ]
 }

@@ -760,6 +760,9 @@
     "data.Personnel[]": "flattened",
     "data.ProjectSpecifications[]": "flattened",
     "data.ProjectStates[]": "flattened",
+    "data.Parameters[]": "nested",
+    "data.Parameters[].Keys[]": "object",
+    "data.ActivityStates[]": "flattened",
     "data.EquipmentDetails[]": "object",
     "data.EquipmentDetails[].Remarks[]": "object",
     "data.Remarks[]": "object"
