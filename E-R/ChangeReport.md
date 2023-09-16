@@ -1592,8 +1592,9 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
 Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-2023-08-18.md).
 
 1. **Generic Domain**
-    1. [`osdu:wks:master-data--Risk:1.2.0`](./master-data/Risk.1.2.0.md) cam now also relate to responsible parties by
-       reference to master-data--UserProfile in addition to the 'by value' inclusion of AbstractContact. The alternative
+    1. [`osdu:wks:master-data--Risk:1.2.0`](./master-data/Risk.1.2.0.md) can now also relate to responsible parties by
+       reference to [master-data--UserProfile](./master-data/UserProfile.1.0.0.md) in addition to the 'by value' 
+       inclusion of [AbstractContact](./abstract/AbstractContact.1.1.0.md). The alternative
        descriptions of contacts and UserProfiles can be justified by the different purposes of the records: the explicit
        values in the included AbstractContact describe the actual state of the contact at the time of the risk
        evaluation and the 'by reference' UserProfile can relate to the master-data record of the user; the user may move
