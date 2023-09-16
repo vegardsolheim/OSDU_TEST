@@ -304,6 +304,19 @@
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "RiskStartDepth": 12345.6,
     "RiskEndDepth": 12345.6,
+    "Test": [
+      {
+        "EmailAddress": "support@company.com",
+        "PhoneNumber": "1-555-281-5555",
+        "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
+        "DataGovernanceRoleTypeID": "namespace:reference-data--DataGovernanceRoleType:ExecutiveSponsor:",
+        "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:All:",
+        "Comment": "Example Comment",
+        "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+        "Name": "Example Name",
+        "UserProfileID": "namespace:master-data--UserProfile:JohnSmith:"
+      }
+    ],
     "ExtensionProperties": {}
   }
 }

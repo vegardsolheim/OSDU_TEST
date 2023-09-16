@@ -663,6 +663,31 @@
     ],
     "superseded_by_latest": "abstract--AbstractContact.1.1.0"
   },
+  "abstract--AbstractContactUserProfile.1.0.0": {
+    "dependencies": [
+      "AbstractContact.1.1.0"
+    ],
+    "entity_name": "AbstractContactUserProfile",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractContactUserProfile:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractContact.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "UserProfileID",
+        "targetEntity": "UserProfile",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
   "abstract--AbstractContent.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractContent",
