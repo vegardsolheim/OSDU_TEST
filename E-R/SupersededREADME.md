@@ -78,7 +78,7 @@ Total number of schemas in this group-type: 5
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 84
+Total number of schemas in this group-type: 85
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -161,6 +161,7 @@ Total number of schemas in this group-type: 84
 * [Wellbore.1.1.1](master-data/Wellbore.1.1.1.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [Wellbore.1.2.0](master-data/Wellbore.1.2.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [Wellbore.1.3.0](master-data/Wellbore.1.3.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
+* [Wellbore.1.4.0](master-data/Wellbore.1.4.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [WellboreArchitecture.1.0.0](master-data/WellboreArchitecture.1.0.0.md) &mdash; _Describes the physical structures for a borehole_
 * [WellboreOpening.1.0.0](master-data/WellboreOpening.1.0.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._
 * [WellboreOpening.1.1.0](master-data/WellboreOpening.1.1.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._

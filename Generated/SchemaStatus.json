@@ -264,6 +264,7 @@
   "osdu:wks:master-data--Wellbore:1.2.0": "PUBLISHED",
   "osdu:wks:master-data--Wellbore:1.3.0": "PUBLISHED",
   "osdu:wks:master-data--Wellbore:1.4.0": "PUBLISHED",
+  "osdu:wks:master-data--Wellbore:1.5.0": "DEVELOPMENT",
   "osdu:wks:master-data--WellboreArchitecture:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--WellboreArchitecture:1.1.0": "PUBLISHED",
   "osdu:wks:master-data--WellboreOpening:1.0.0": "PUBLISHED",
