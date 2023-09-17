@@ -2060,8 +2060,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [master-data--RigUtilization](../../E-R/master-data/RigUtilization.1.1.0.md)
 <a name="Risk"></a>
 * **Risk**<br>
-  (OSDU entity type **Risk** in group-type master-data) Description: _Possible risk potentially encountered during the run of a drilling program or a single string run._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--Risk](../../E-R/master-data/Risk.1.1.0.md)
+  (OSDU entity type **Risk** in group-type master-data) Description: _The exposure to the possibility of loss, injury, or other adverse or unwelcome circumstance; a chance or situation involving such a possibility. For example, the possible loss, injury, or other adverse or unwelcome circumstance encountered during the run of a drilling program or a single drilling string run._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--Risk](../../E-R/master-data/Risk.1.2.0.md)
 <a name="Risk-Category"></a>
 * **Risk Category**<br>
   (OSDU entity type **RiskCategory** in group-type reference-data) Description: _Proposed reference values: hydraulics, mechanical, time related, wellbore stability, directional drilling, bit, equipment failure, completion, casing, other, HSE, unknown_<br>

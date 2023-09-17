@@ -167,6 +167,7 @@ Area within organisation where risks will be most applicable, includes Well-leve
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | RiskHierarchyLevelID | one |  |
 | Referred to by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | RiskHierarchyLevelID | one |  |
+| Referred to by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | RiskHierarchyLevelID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

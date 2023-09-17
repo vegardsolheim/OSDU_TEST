@@ -1144,6 +1144,19 @@
     "data.Mitigations[].Responsibles[]": "object",
     "data.RiskResponsibles[]": "object"
   },
+  "osdu:wks:master-data--Risk:1.2.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.Preventions[]": "object",
+    "data.Preventions[].Responsibles[]": "object",
+    "data.Mitigations[]": "object",
+    "data.Mitigations[].Responsibles[]": "object",
+    "data.RiskResponsibles[]": "object"
+  },
   "osdu:wks:master-data--RockSample:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
