@@ -62,11 +62,11 @@
     "Name": "KKS1 Core #2, LPSA KK-36",
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
-      "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:KKS1:",
       "VerticalMeasurement": 0.0,
       "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
-      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
+      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth.",
+      "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:KKS1:"
     },
     "LabSampleIdentifier": "KK-36",
     "DataSource": "Chevron through Terratek DrySieve/LPSA results",

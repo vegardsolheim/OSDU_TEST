@@ -108,7 +108,8 @@
       "VerticalMeasurement": 0.0,
       "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
-      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
+      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth.",
+      "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:KKS1:"
     },
     "AnalysisDate": "2013-04-29",
     "TopDepth": 2435.15,
