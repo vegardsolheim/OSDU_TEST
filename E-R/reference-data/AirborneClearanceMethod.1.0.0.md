@@ -9,7 +9,7 @@ Enter a meaningful description for AirborneClearanceMethod.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AirborneClearanceMethod:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
-* Reference value type, governance model: LOCAL
+* Reference value type, governance model: OPEN
 * Reference value workbook [AirborneClearanceMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/AirborneClearanceMethod.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-AirborneClearanceMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-AirborneClearanceMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AirborneClearanceMethod.1.0.0.json](../../Authoring/reference-data/AirborneClearanceMethod.1.0.0.json)
@@ -130,15 +130,15 @@ Enter a meaningful description for AirborneClearanceMethod.
 # Reference Values for AirborneClearanceMethod.1.0.0
 
 * Status: Authoring
-* Governance: LOCAL
+* Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [AirborneClearanceMethod](../../ReferenceValues/Manifests/reference-data/LOCAL/AirborneClearanceMethod.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [AirborneClearanceMethod](../../ReferenceValues/Manifests/reference-data/OPEN/AirborneClearanceMethod.1.0.0.json).
 * Link to the reference value workbook for &rarr; [AirborneClearanceMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/AirborneClearanceMethod.1.0.0.xlsx).
 
-|`id` with prefix `namespace:reference-data--AirborneClearanceMethod:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Constant|Constant|Constant|-|TBA|Constant|OSDU|Workbook ReferenceValues/Authoring/AirborneClearanceMethod.1.0.0.xlsx; commit SHA 68fb6c36.|2023-09-12T04:54:03+00:00|
-|Drape|Drape|Drape|-|TBA|Drape|OSDU|Workbook ReferenceValues/Authoring/AirborneClearanceMethod.1.0.0.xlsx; commit SHA 68fb6c36.|2023-09-12T04:54:03+00:00|
+|`id` with prefix `namespace:reference-data--AirborneClearanceMethod:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Constant|Constant|Constant|-|Constant height relative to datum such as Mean Sea Level|Constant|OSDU|Workbook ReferenceValues/Authoring/AirborneClearanceMethod.1.0.0.xlsx; commit SHA No SHA yet.|
+|Drape|Drape|Drape|-|Flying height relative to the topography|Drape|OSDU|Workbook ReferenceValues/Authoring/AirborneClearanceMethod.1.0.0.xlsx; commit SHA No SHA yet.|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

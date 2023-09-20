@@ -9,7 +9,7 @@ Enter a meaningful description for GravityMagneticAcquisitionPlatform.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GravityMagneticAcquisitionPlatform:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
-* Reference value type, governance model: LOCAL
+* Reference value type, governance model: OPEN
 * Reference value workbook [GravityMagneticAcquisitionPlatform.1.0.0.xlsx](../../ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-GravityMagneticAcquisitionPlatform.1.0.0.xlsx](../../Proposals/reference-data/schema-GravityMagneticAcquisitionPlatform.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GravityMagneticAcquisitionPlatform.1.0.0.json](../../Authoring/reference-data/GravityMagneticAcquisitionPlatform.1.0.0.json)
@@ -130,19 +130,20 @@ Enter a meaningful description for GravityMagneticAcquisitionPlatform.
 # Reference Values for GravityMagneticAcquisitionPlatform.1.0.0
 
 * Status: Authoring
-* Governance: LOCAL
-* The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [GravityMagneticAcquisitionPlatform](../../ReferenceValues/Manifests/reference-data/LOCAL/GravityMagneticAcquisitionPlatform.1.0.0.json).
+* Governance: OPEN
+* The table below shows all 7 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [GravityMagneticAcquisitionPlatform](../../ReferenceValues/Manifests/reference-data/OPEN/GravityMagneticAcquisitionPlatform.1.0.0.json).
 * Link to the reference value workbook for &rarr; [GravityMagneticAcquisitionPlatform.1.0.0.xlsx](../../ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx).
 
-|`id` with prefix `namespace:reference-data--GravityMagneticAcquisitionPlatform:`|Code|Name|Alias|Description|NameAlias|ID|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Airborne|Airborne|Airborne|-|TBA|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Air"<br>&nbsp;&nbsp;}<br>]|Airborne|OSDU|Workbook ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx; commit SHA 68fb6c36.|2023-09-12T04:54:03+00:00|
-|Land|Land|Land|-|TBA|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Ground"<br>&nbsp;&nbsp;}<br>]|Land|OSDU|Workbook ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx; commit SHA 68fb6c36.|2023-09-12T04:54:03+00:00|
-|Marine|Marine|Marine|-|TBA|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Sea"<br>&nbsp;&nbsp;}<br>]|Marine|OSDU|Workbook ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx; commit SHA 68fb6c36.|2023-09-12T04:54:03+00:00|
-|Satellite|Satellite|Satellite|-|TBA|-|Satellite|OSDU|Workbook ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx; commit SHA 68fb6c36.|2023-09-12T04:54:03+00:00|
-|UAV|UAV|UAV|-|TBA|-|UAV|OSDU|Workbook ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx; commit SHA 68fb6c36.|2023-09-12T04:54:03+00:00|
-|Wellbore|Wellbore|Wellbore|-|TBA|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Borehole"<br>&nbsp;&nbsp;}<br>]|Wellbore|OSDU|Workbook ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx; commit SHA 68fb6c36.|2023-09-12T04:54:03+00:00|
+|`id` with prefix `namespace:reference-data--GravityMagneticAcquisitionPlatform:`|Code|Name|Alias|Description|NameAlias|ID|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Airborne|Airborne|Airborne|-|Gravity and magnetics data measured from airborne instruments, such as a piloted airplane or a helicopter. Note there are separate values for both unmanned aerial vehicles (UAV) and Satellites.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Air"<br>&nbsp;&nbsp;}<br>]|Airborne|OSDU|Workbook ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx; commit SHA No SHA yet.|
+|Land|Land|Land|-|Gravity and magnetics data measured from land or ground based instruments.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Ground"<br>&nbsp;&nbsp;}<br>]|Land|OSDU|Workbook ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx; commit SHA No SHA yet.|
+|Marine|Marine|Marine|-|Gravity and magnetics data measured from instruments deployed in marine environments such as oceans and seas. Note there are separate values for Ocean bottom.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Sea"<br>&nbsp;&nbsp;}<br>]|Marine|OSDU|Workbook ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx; commit SHA No SHA yet.|
+|OceanBottom|OceanBottom|Ocean Bottom|-|Gravity and magnetics data measured from instruments positions on the ocean bottom, seafloor or the bottom of a body of water.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Seafloor"<br>&nbsp;&nbsp;}<br>]|OceanBottom|OSDU|Workbook ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx; commit SHA No SHA yet.|
+|Satellite|Satellite|Satellite|-|Either Satellite derived gravity from radar altimeter data or gravity and magnetics data measured from satellite mounted instruments.|-|Satellite|OSDU|Workbook ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx; commit SHA No SHA yet.|
+|UAV|UAV|UAV|-|Gravity and magnetics data measured from an unmanned aerial vehicle (UAV), or a remotely controlled or autonomous vehicle mounted instruments. Airborne UAVs are commonly known as drones.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Drone"<br>&nbsp;&nbsp;}<br>]|UAV|OSDU|Workbook ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx; commit SHA No SHA yet.|
+|Wellbore|Wellbore|Wellbore|-|Gravity and magnetics data measured from instruments placed within or near a wellbore or borehole.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Borehole"<br>&nbsp;&nbsp;}<br>]|Wellbore|OSDU|Workbook ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx; commit SHA No SHA yet.|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

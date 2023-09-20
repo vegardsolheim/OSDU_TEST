@@ -135,11 +135,11 @@ Enter a meaningful description for AirborneInstrumentation.
 * Link to the full reference value manifest for &rarr; [AirborneInstrumentation](../../ReferenceValues/Manifests/reference-data/OPEN/AirborneInstrumentation.1.0.0.json).
 * Link to the reference value workbook for &rarr; [AirborneInstrumentation.1.0.0.xlsx](../../ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx).
 
-|`id` with prefix `namespace:reference-data--AirborneInstrumentation:`|Code|Name|Alias|Description|NameAlias|ID|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|GPS|GPS|GPS|-|TBA|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"GNSS"<br>&nbsp;&nbsp;}<br>]|GPS|OSDU|Workbook ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx; commit SHA 68fb6c36.|2023-09-12T04:54:03+00:00|
-|Laser|Laser|Laser Scanner|-|TBA|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Laser"<br>&nbsp;&nbsp;}<br>]|Laser|OSDU|Workbook ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx; commit SHA 68fb6c36.|2023-09-12T04:54:03+00:00|
-|Radar|Radar|Radar Altimeter|-|TBA|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Radar"<br>&nbsp;&nbsp;}<br>]|Radar|OSDU|Workbook ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx; commit SHA 68fb6c36.|2023-09-12T04:54:03+00:00|
+|`id` with prefix `namespace:reference-data--AirborneInstrumentation:`|Code|Name|Alias|Description|NameAlias|ID|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|GPS|GPS|GPS|-|GPS, or Global Positioning System, is a satellite-based navigation system that provides precise location and tracking worldwide. It works by receiving signals from multiple satellites to calculate your 3D position (latitude, longitude, and altitude).|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"GNSS"<br>&nbsp;&nbsp;}<br>]|GPS|OSDU|Workbook ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx; commit SHA No SHA yet.|
+|Laser|Laser|Laser Scanner|-|Laser scanning is a technology and methodology used for capturing detailed three-dimensional (3D) representations of objects, environments, or surfaces using laser beams.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Laser"<br>&nbsp;&nbsp;}<br>]|Laser|OSDU|Workbook ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx; commit SHA No SHA yet.|
+|Radar|Radar|Radar Altimeter|-|A radar altimeter, also known as a radio altimeter, is an instrument used to measure the distance between an aircraft and the Earth&#x27;s surface, or another target object, directly below it. This technology operates based on radar principles and provides accurate and continuous altitude information.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Radar"<br>&nbsp;&nbsp;}<br>]|Radar|OSDU|Workbook ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx; commit SHA No SHA yet.|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
