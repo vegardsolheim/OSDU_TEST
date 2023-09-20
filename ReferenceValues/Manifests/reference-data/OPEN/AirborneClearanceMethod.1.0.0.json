@@ -23,11 +23,10 @@
       "data": {
         "Name": "Constant",
         "ID": "Constant",
-        "Description": "TBA",
+        "Description": "Constant height relative to datum such as Mean Sea Level ",
         "Code": "Constant",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/AirborneClearanceMethod.1.0.0.xlsx; commit SHA 68fb6c36.",
-        "CommitDate": "2023-09-12T04:54:03+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/AirborneClearanceMethod.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -52,11 +51,10 @@
       "data": {
         "Name": "Drape",
         "ID": "Drape",
-        "Description": "TBA",
+        "Description": "Flying height relative to the topography",
         "Code": "Drape",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/AirborneClearanceMethod.1.0.0.xlsx; commit SHA 68fb6c36.",
-        "CommitDate": "2023-09-12T04:54:03+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/AirborneClearanceMethod.1.0.0.xlsx; commit SHA No SHA yet."
       }
     }
   ]

@@ -28,11 +28,10 @@
           }
         ],
         "ID": "Laser",
-        "Description": "TBA",
+        "Description": "Laser scanning is a technology and methodology used for capturing detailed three-dimensional (3D) representations of objects, environments, or surfaces using laser beams.",
         "Code": "Laser",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx; commit SHA 68fb6c36.",
-        "CommitDate": "2023-09-12T04:54:03+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -62,11 +61,10 @@
           }
         ],
         "ID": "Radar",
-        "Description": "TBA",
+        "Description": "A radar altimeter, also known as a radio altimeter, is an instrument used to measure the distance between an aircraft and the Earth's surface, or another target object, directly below it. This technology operates based on radar principles and provides accurate and continuous altitude information.",
         "Code": "Radar",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx; commit SHA 68fb6c36.",
-        "CommitDate": "2023-09-12T04:54:03+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -96,11 +94,10 @@
           }
         ],
         "ID": "GPS",
-        "Description": "TBA",
+        "Description": "GPS, or Global Positioning System, is a satellite-based navigation system that provides precise location and tracking worldwide. It works by receiving signals from multiple satellites to calculate your 3D position (latitude, longitude, and altitude).",
         "Code": "GPS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx; commit SHA 68fb6c36.",
-        "CommitDate": "2023-09-12T04:54:03+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx; commit SHA No SHA yet."
       }
     }
   ]
