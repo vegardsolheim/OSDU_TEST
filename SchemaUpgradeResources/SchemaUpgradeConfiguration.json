@@ -190,6 +190,10 @@
   "osdu:wks:master-data--Risk:1.1.0": [
     "osdu:wks:master-data--Risk:1.0.0"
   ],
+  "osdu:wks:master-data--Risk:1.2.0": [
+    "osdu:wks:master-data--Risk:1.0.0",
+    "osdu:wks:master-data--Risk:1.1.0"
+  ],
   "osdu:wks:master-data--RockSample:1.1.0": [
     "osdu:wks:master-data--RockSample:1.0.0"
   ],

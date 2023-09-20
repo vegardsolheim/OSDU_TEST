@@ -174,6 +174,7 @@ Organisational unit accountable for maintaining appropriate focus on a risk and 
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | RiskDisciplineID | one |  |
 | Referred to by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | RiskDisciplineID | one |  |
+| Referred to by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | RiskDisciplineID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -161,6 +161,7 @@ Properties shared with all master-data schema instances.
 | Included by | [Rig.1.2.0](../master-data/Rig.1.2.0.md) | allOf | one |  |
 | Included by | [RigUtilization.1.1.0](../master-data/RigUtilization.1.1.0.md) | allOf | one |  |
 | Included by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | allOf | one |  |
+| Included by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | allOf | one |  |
 | Included by | [RockSample.1.1.0](../master-data/RockSample.1.1.0.md) | allOf | one |  |
 | Included by | [RockVolumeFeature.1.1.0](../master-data/RockVolumeFeature.1.1.0.md) | allOf | one |  |
 | Included by | [Seismic2DInterpretationSet.1.2.0](../master-data/Seismic2DInterpretationSet.1.2.0.md) | allOf | one |  |

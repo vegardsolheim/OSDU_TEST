@@ -1,0 +1,26 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractContactUserProfile.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractContactUserProfile",
+  "description": "A schema fragment, which can hold explicit contact information (contact by value) and a relationship to a UserProfile (contact by reference). Both ways of capturing contact information can be used simultaneously : the 'by value' may capture the state of the contact at the time of recording, while the 'by reference' relationship to UserProfile captures the current state of the contact.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractContact.1.1.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "UserProfileID": {
+          "type": "string",
+          "title": "User Profile ID",
+          "description": "The contact information by reference to a UserProfile record.",
+          "example": "namespace:master-data--UserProfile:JohnSmith:",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-UserProfile:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
+      },
+      "title": "AbstractContactUserProfile"
+    }
+  ]
+}

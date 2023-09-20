@@ -101,6 +101,7 @@ SeismicFieldTraceData  →  LiveTraceOutline.SpatialGeometryTypeID
 SeismicLineGeometry  →  FirstLocation.SpatialGeometryTypeID
 SeismicLineGeometry  →  LastLocation.SpatialGeometryTypeID
 SeismicTraceData  →  LiveTraceOutline.SpatialGeometryTypeID
+SeismicTraceNavigation  →  SpatialLocation.SpatialGeometryTypeID
 Wellbore  →  GeographicBottomHoleLocation.SpatialGeometryTypeID
 Wellbore  →  ProjectedBottomHoleLocation.SpatialGeometryTypeID
 WorkProduct  →  SpatialArea.SpatialGeometryTypeID

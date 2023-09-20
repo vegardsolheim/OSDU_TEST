@@ -1591,7 +1591,26 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
 
 Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-2023-08-18.md).
 
-* master-data &rarr; work-product-component
+1. **Generic Domain**
+    1. [`osdu:wks:master-data--Risk:1.2.0`](./master-data/Risk.1.2.0.md) can now also relate to responsible parties by
+       reference to [master-data--UserProfile](./master-data/UserProfile.1.0.0.md) in addition to the 'by value' 
+       inclusion of [AbstractContact](./abstract/AbstractContact.1.1.0.md). The alternative
+       descriptions of contacts and UserProfiles can be justified by the different purposes of the records: the explicit
+       values in the included AbstractContact describe the actual state of the contact at the time of the risk
+       evaluation and the 'by reference' UserProfile can relate to the master-data record of the user; the user may move
+       on to other roles and responsibilities than recorded in the AbstractContact.
+2. **Seismic Domain**<br>
+   Support for seismic 2D line navigation content. Thies is achieved by 
+    1. a specialized [`osdu:wks:dataset--File.SeismicLineGeometry.1.0.0`](./dataset/File.SeismicLineGeometry.1.0.0.md), 
+       and
+    2. a content schema [`osdu:wks:content--SeismicTraceNavigation:1.0.0`](./content/SeismicTraceNavigation.1.0.0.md), 
+       employing AbstractSpatialLocation with a GeoJSON property schema
+    3. [`osdu:wks:AbstractGeoJson.PropertiesSeismic2DLineNavigation:1.0.0`](./abstract/AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0.md) 
+       to carry seismic trace labels.
+3. **Schema Fragments**
+    1. [`osdu:wks:AbstractContactUserProfile.1.0.0`](./abstract/AbstractContactUserProfile.1.0.0.md), a convenience
+       schema fragment combining 'by value' AbstractContact with a 'by reference' relationship to UserProfile.
+4. Well Delivery master-data &rarr; work-product-component
   * [master-data--FluidsReport](./master-data/FluidsReport.1.2.0.md) &rarr; [work-product-component--WellFluidsReport](./work-product-component/WellFluidsReport.1.0.0.md)
   * [master-data--OperationsReport](./master-data/OperationsReport.1.4.0.md) &rarr; [work-product-component--WellOperationsReport](work-product-component/WellOperationsReport.1.0.0.md)
 * work-product-component &rarr; master-data
