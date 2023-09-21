@@ -181,9 +181,11 @@ class MigrationGuide(object):
             superseded_md_path = os.path.join(folder, f'{entity}.{version}.md')
             if os.path.isfile(superseded_md_path):
                 old_property_doc, old_info = MigrationGuide.__read_property_doc(md_path,
-                                                                                Constants.REPORT_COLUMNS, md_path)
+                                                                                Constants.REPORT_COLUMNS,
+                                                                                md_path)
                 new_property_doc, new_info = MigrationGuide.__read_property_doc(superseded_md_path,
-                                                                                Constants.REPORT_COLUMNS, md_path)
+                                                                                Constants.REPORT_COLUMNS,
+                                                                                superseded_md_path)
                 breaking_changes, \
                     changed_properties, \
                     changed_info = MigrationGuide.__changed_properties(old_property_doc, old_info,
