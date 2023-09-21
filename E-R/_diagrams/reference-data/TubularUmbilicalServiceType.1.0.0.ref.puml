@@ -33,14 +33,7 @@ class "TubularUmbilical" <<master-data>> {
 ServiceTypeID
 }
 }
-package "work-product-component Entities" as WorkProductComponent <<frame>>
-{
-class "TubularUmbilical" <<work-product-component>> {
-ServiceTypeID
-}
-}
 "MasterData" -->  "TubularUmbilicalServiceType"
-"WorkProductComponent" -->  "TubularUmbilicalServiceType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "TubularUmbilicalServiceType" -right-|>  "AbstractReferenceType"
 }

@@ -607,7 +607,7 @@ Total number of schemas in this group-type: 1
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 69
+Total number of schemas in this group-type: 66
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -666,9 +666,6 @@ Total number of schemas in this group-type: 69
 * [StructuralOrganizationInterpretation.1.2.0](work-product-component/StructuralOrganizationInterpretation.1.2.0.md) &mdash; _Structural Model Interpretations related to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [SubRepresentation.1.2.0](work-product-component/SubRepresentation.1.2.0.md) &mdash; _An ordered list of indexable elements and/or indexable element pairs of existing representations_
 * [TimeSeries.1.2.0](work-product-component/TimeSeries.1.2.0.md) &mdash; _Stores an ordered list of times, for example used for time-dependent properties (saturation) or geometries (varying reservoir geometry through time)._
-* [TubularComponent.1.3.0](work-product-component/TubularComponent.1.3.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
-* [TubularExternalComponent.1.1.0](work-product-component/TubularExternalComponent.1.1.0.md) &mdash; _An External Component aka Jewellery is any equipment attached to the outside of a tubular assembly. Examples include Casing Centralizers or Scratchers, Friction Reduction Devices for a Drillstring, Clamps for Umbilical Lines._
-* [TubularUmbilical.1.2.0](work-product-component/TubularUmbilical.1.2.0.md) &mdash; _An umbilical is any control, power or sensor cable or tube run through an outlet on the wellhead down to a particular receptacle on a downhole component (power or hydraulic line) or simply to a specific depth (sensors). Examples include Gas lift injection tube, Subsea valve control line, ESP power cable, iWire for external gauges, external Fiber Optic Sensor cable. Umbilicals are run outside of the casing or completion assembly and are typically attached by clamps. Umbilicals are run in hole same time as the host assembly. Casing Umbilicals may be cemented in place e.g. Fiber Optic._
 * [UnsealedSurfaceFramework.1.3.0](work-product-component/UnsealedSurfaceFramework.1.3.0.md) &mdash; _Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [UnstructuredColumnLayerGridRepresentation.1.2.0](work-product-component/UnstructuredColumnLayerGridRepresentation.1.2.0.md) &mdash; _Definition of a collection of polyhedra which are only organized by column._
 * [UnstructuredGridRepresentation.1.2.0](work-product-component/UnstructuredGridRepresentation.1.2.0.md) &mdash; _Definition of a collection of polyhedra which are not organized in any dimension._

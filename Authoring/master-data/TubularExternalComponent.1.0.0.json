@@ -5,6 +5,7 @@
   "title": "Tubular External Component",
   "description": "An External Component aka Jewellery is any equipment attached to the outside of a tubular assembly. Examples include Casing Centralizers or Scratchers, Friction Reduction Devices for a Drillstring, Clamps for Umbilical Lines.",
   "type": "object",
+  "x-osdu-superseding-kind": "osdu:wks:work-product-component--TubularExternalComponent:1.1.0",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
       "type": "string",

@@ -789,10 +789,6 @@ ServiceCompanyID
 class "RockSampleAnalysis" <<work-product-component>> {
 AnalysisOrganisationID
 }
-class "TubularComponent" <<work-product-component>> {
-ManufacturerID
-SupplierID
-}
 class "WellFluidsReport" <<work-product-component>> {
 Fluid[].CompanyID
 }

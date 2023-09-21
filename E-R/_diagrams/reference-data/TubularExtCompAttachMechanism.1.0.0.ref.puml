@@ -33,14 +33,7 @@ class "TubularExternalComponent" <<master-data>> {
 AttachMechanismID
 }
 }
-package "work-product-component Entities" as WorkProductComponent <<frame>>
-{
-class "TubularExternalComponent" <<work-product-component>> {
-AttachMechanismID
-}
-}
 "MasterData" -->  "TubularExtCompAttachMechanism"
-"WorkProductComponent" -->  "TubularExtCompAttachMechanism"
 abstract "AbstractReferenceType" <<Abstraction>>
 "TubularExtCompAttachMechanism" -right-|>  "AbstractReferenceType"
 }

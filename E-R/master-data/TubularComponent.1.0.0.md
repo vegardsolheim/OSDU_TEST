@@ -9,6 +9,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--TubularComponent:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
+* **Migration Guide (M21)** [`osdu:wks:work-product-component--TubularComponent:1.3.0` &rarr; `osdu:wks:master-data--TubularComponent:1.0.0`](../../Guides/MigrationGuides/M21/work-product-component--TubularComponent.1.3.0.md)
 * Link to &rarr; Proposal workbook [TubularComponent.1.0.0.xlsx](../../Proposals/master-data/TubularComponent.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularComponent.1.0.0.json](../../Authoring/master-data/TubularComponent.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularComponent.1.0.0.json](../../Generated/master-data/TubularComponent.1.0.0.json)

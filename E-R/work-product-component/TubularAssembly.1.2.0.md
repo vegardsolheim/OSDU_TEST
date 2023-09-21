@@ -10,7 +10,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--TubularAssembly:1.3.0`](TubularAssembly.1.3.0.md); **latest version**  &rarr; [`osdu:wks:master-data--TubularAssembly:1.0.0`](TubularAssembly.1.0.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--TubularAssembly:1.3.0`](TubularAssembly.1.3.0.md); **latest version**  &rarr; [`osdu:wks:master-data--TubularAssembly:1.0.0`](../master-data/TubularAssembly.1.0.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--TubularAssembly:1.2.0` &rarr; `osdu:wks:work-product-component--TubularAssembly:1.3.0`](../../Guides/MigrationGuides/M19/work-product-component--TubularAssembly.1.2.0.md)
 * **Migration Guide (M18)** [`osdu:wks:work-product-component--TubularAssembly:1.1.0` &rarr; `osdu:wks:work-product-component--TubularAssembly:1.2.0`](../../Guides/MigrationGuides/M18/TubularAssembly.1.1.0.md)
 * Link to &rarr; Proposal workbook [TubularAssembly.1.2.0.xlsx](../../Proposals/work-product-component/TubularAssembly.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

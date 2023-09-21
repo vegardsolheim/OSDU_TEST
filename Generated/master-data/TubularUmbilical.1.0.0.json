@@ -213,6 +213,7 @@
   ],
   "additionalProperties": false,
   "x-osdu-review-status": "Pending",
+  "x-osdu-superseding-kind": "osdu:wks:work-product-component--TubularUmbilical:1.2.0",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
       "type": "string",
