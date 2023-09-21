@@ -54,7 +54,6 @@ GeometricTargetSet  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 HoleSection  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 IsolatedInterval  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 ModelFeature  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
-OperationsReport  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Organisation  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 PerforationInterval  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 PerforationJob  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
@@ -84,6 +83,7 @@ Well  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellActivity  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellActivityProgram  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellBarrierElementTest  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+WellOperationsReport  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellPlanningWell  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellPlanningWellbore  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Wellbore  →  SpatialLocation.QualitativeSpatialAccuracyTypeID

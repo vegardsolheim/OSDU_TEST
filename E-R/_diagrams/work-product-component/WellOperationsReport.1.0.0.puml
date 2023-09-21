@@ -67,6 +67,10 @@ class "Play" <<master-data>>
 "GeoContexts[]" --> "1" "Play" : "PlayID"
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "TubularAssembly" <<master-data>>
+"OperationsActivity[]" --> "1" "TubularAssembly" : "TubularID"
+class "UserProfile" <<master-data>>
+"JobContact[]" --> "1" "UserProfile" : "UserProfileID"
 class "WellActivity" <<master-data>>
 "WellOperationsReport" --> "1" "WellActivity" : "WellActivityID"
 class "Wellbore" <<master-data>>
@@ -83,8 +87,6 @@ class "Document" <<work-product-component>>
 "OperationsActivity[]" --> "*" "Document" : "AttachmentIDs[]"
 class "PPFGDataset" <<work-product-component>>
 "WellOperationsReport" --> "*" "PPFGDataset" : "PorePressure[]"
-class "TubularAssembly" <<work-product-component>>
-"OperationsActivity[]" --> "1" "TubularAssembly" : "TubularID"
 class "WellFluidsReport" <<work-product-component>>
 "WellOperationsReport" --> "*" "WellFluidsReport" : "FluidsIDs[]"
 

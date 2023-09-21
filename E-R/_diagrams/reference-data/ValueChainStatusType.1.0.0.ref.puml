@@ -70,8 +70,6 @@ IsolatedInterval  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusT
 IsolatedInterval  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 ModelFeature  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 ModelFeature  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
-OperationsReport  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
-OperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 Organisation  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 Organisation  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 PerforationInterval  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
@@ -130,6 +128,8 @@ WellActivityProgram  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStat
 WellActivityProgram  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 WellPlanningWell  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 WellPlanningWell  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 WellPlanningWellbore  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID

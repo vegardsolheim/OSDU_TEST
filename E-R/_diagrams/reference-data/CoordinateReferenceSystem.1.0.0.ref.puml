@@ -100,8 +100,6 @@ IsolatedInterval  →  SpatialLocation.AsIngestedCoordinates.CoordinateReference
 IsolatedInterval  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 ModelFeature  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 ModelFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
-OperationsReport  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
-OperationsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Organisation  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 Organisation  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 PerforationInterval  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
@@ -160,6 +158,8 @@ WellActivityProgram  →  SpatialLocation.AsIngestedCoordinates.CoordinateRefere
 WellActivityProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 WellBarrierElementTest  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 WellBarrierElementTest  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellOperationsReport  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellOperationsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 WellPlanningWell  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 WellPlanningWell  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 WellPlanningWellbore  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID

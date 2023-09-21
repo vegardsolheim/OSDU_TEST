@@ -48,6 +48,8 @@ class "Play" <<master-data>>
 "GeoContexts[]" --> "1" "Play" : "PlayID"
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "TubularAssembly" <<master-data>>
+"CasingDesign" --> "1" "TubularAssembly" : "TubularID"
 class "Wellbore" <<master-data>>
 "CasingDesign" --> "1" "Wellbore" : "WellboreID"
 class "DataQuality" <<work-product-component>>
@@ -59,8 +61,6 @@ abstract "UnacceptableUsage[]" <<nested array>>
 "UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
 class "PPFGDataset" <<work-product-component>>
 "CasingDesign" --> "1" "PPFGDataset" : "PPFGDatasetID"
-class "TubularAssembly" <<work-product-component>>
-"CasingDesign" --> "1" "TubularAssembly" : "TubularID"
 class "WellboreTrajectory" <<work-product-component>>
 "CasingDesign" --> "1" "WellboreTrajectory" : "TrajectoryID"
 

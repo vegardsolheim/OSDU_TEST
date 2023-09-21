@@ -50,7 +50,6 @@ GeometricTargetSet  →  GeoContexts[].BasinID
 HoleSection  →  GeoContexts[].BasinID
 IsolatedInterval  →  GeoContexts[].BasinID
 ModelFeature  →  GeoContexts[].BasinID
-OperationsReport  →  GeoContexts[].BasinID
 Organisation  →  GeoContexts[].BasinID
 PerforationInterval  →  GeoContexts[].BasinID
 PerforationJob  →  GeoContexts[].BasinID
@@ -80,6 +79,7 @@ Well  →  GeoContexts[].BasinID
 WellActivity  →  GeoContexts[].BasinID
 WellActivityProgram  →  GeoContexts[].BasinID
 WellBarrierElementTest  →  GeoContexts[].BasinID
+WellOperationsReport  →  GeoContexts[].BasinID
 WellPlanningWell  →  GeoContexts[].BasinID
 WellPlanningWellbore  →  GeoContexts[].BasinID
 Wellbore  →  GeoContexts[].BasinID

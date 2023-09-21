@@ -174,7 +174,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 55
+Total number of schemas in this group-type: 54
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -198,7 +198,6 @@ Total number of schemas in this group-type: 55
 * [HoleSection.1.3.0](master-data/HoleSection.1.3.0.md) &mdash; _A section of a wellbore drilled with a constant bit and/or under-reamer diameter_
 * [IsolatedInterval.1.1.0](master-data/IsolatedInterval.1.1.0.md) &mdash; _A hydraulic/pressure isolated interval in one or more Wellbores that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement._
 * [ModelFeature.1.1.0](master-data/ModelFeature.1.1.0.md) &mdash; _A ModelFeature is an explicit description of the relationships between geologic features such as rock volume features (e.g. stratigraphic units, geobodies, phase unit) and boundary features (e.g., genetic, tectonic, and fluid boundaries)._
-* [OperationsReport.1.4.0](master-data/OperationsReport.1.4.0.md) &mdash; _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._
 * [Organisation.1.2.0](master-data/Organisation.1.2.0.md) &mdash; _A legal or administrative body, institution, or company, or any of its divisions._
 * [PerforationInterval.1.1.0](master-data/PerforationInterval.1.1.0.md) &mdash; _A Perforation Interval is associated to a Perforation Job. An interval is the Top & Base depth range that a specific Perforating Gun suite was fired in unison to produce Openings. An interval should be created for each Gun suite fired. A interval should also be created for a specific Tubing Punch firing also._
 * [PerforationJob.1.1.0](master-data/PerforationJob.1.1.0.md) &mdash; _A Perforation Job describes an activity performed on a well for the purpose of firing perforation guns or puncher inside Casing, Liner or Tubing to create a flow path between the reservoir outside the pipe and the production annulus within the pipe. A Squeeze job is a remedial effort performed to create a temporary flow path to allow cement to be pumped outside the casing to repair the annular seal. Perf Intervals result in the creation of equivalent Wellbore Openings where they are managed as part of the Completion. A Squeeze job would not result in creation of Wellbore Openings as these are temporary to better seal that interval._

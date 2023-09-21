@@ -110,10 +110,6 @@ ModelFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 ModelFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 ModelFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 ModelFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
-OperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
-OperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
-OperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
-OperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 Organisation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 Organisation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 Organisation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
@@ -230,6 +226,10 @@ WellBarrierElementTest  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsa
 WellBarrierElementTest  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 WellBarrierElementTest  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 WellPlanningWell  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 WellPlanningWell  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 WellPlanningWell  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage

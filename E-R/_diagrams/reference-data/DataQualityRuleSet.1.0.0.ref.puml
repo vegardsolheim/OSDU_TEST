@@ -70,8 +70,6 @@ IsolatedInterval  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSe
 IsolatedInterval  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 ModelFeature  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 ModelFeature  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
-OperationsReport  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
-OperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 Organisation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 Organisation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 PerforationInterval  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
@@ -130,6 +128,8 @@ WellActivityProgram  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRul
 WellActivityProgram  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 WellBarrierElementTest  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 WellBarrierElementTest  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 WellPlanningWell  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 WellPlanningWell  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 WellPlanningWellbore  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID

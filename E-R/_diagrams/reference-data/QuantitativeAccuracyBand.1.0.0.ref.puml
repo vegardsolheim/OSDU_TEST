@@ -54,7 +54,6 @@ GeometricTargetSet  →  SpatialLocation.QuantitativeAccuracyBandID
 HoleSection  →  SpatialLocation.QuantitativeAccuracyBandID
 IsolatedInterval  →  SpatialLocation.QuantitativeAccuracyBandID
 ModelFeature  →  SpatialLocation.QuantitativeAccuracyBandID
-OperationsReport  →  SpatialLocation.QuantitativeAccuracyBandID
 Organisation  →  SpatialLocation.QuantitativeAccuracyBandID
 PerforationInterval  →  SpatialLocation.QuantitativeAccuracyBandID
 PerforationJob  →  SpatialLocation.QuantitativeAccuracyBandID
@@ -84,6 +83,7 @@ Well  →  SpatialLocation.QuantitativeAccuracyBandID
 WellActivity  →  SpatialLocation.QuantitativeAccuracyBandID
 WellActivityProgram  →  SpatialLocation.QuantitativeAccuracyBandID
 WellBarrierElementTest  →  SpatialLocation.QuantitativeAccuracyBandID
+WellOperationsReport  →  SpatialLocation.QuantitativeAccuracyBandID
 WellPlanningWell  →  SpatialLocation.QuantitativeAccuracyBandID
 WellPlanningWellbore  →  SpatialLocation.QuantitativeAccuracyBandID
 Wellbore  →  SpatialLocation.QuantitativeAccuracyBandID

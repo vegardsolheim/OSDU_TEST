@@ -30,10 +30,12 @@ class "WorkflowPersonaType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractContact" <<abstract>> {
-OperationsReport  →  JobContact[].WorkflowPersonaTypeID
 Risk  →  Mitigations[].Responsibles[].WorkflowPersonaTypeID
 Risk  →  Preventions[].Responsibles[].WorkflowPersonaTypeID
 Risk  →  RiskResponsibles[].WorkflowPersonaTypeID
+WellOperationsReport  →  JobContact[].WorkflowPersonaTypeID
+}
+abstract "AbstractContactUserProfile" <<abstract>> {
 WellOperationsReport  →  JobContact[].WorkflowPersonaTypeID
 }
 abstract "AbstractMaster" <<Abstraction>> {
@@ -137,11 +139,6 @@ ModelFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 ModelFeature  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 ModelFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 ModelFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
-OperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
-OperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
-OperationsReport  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
-OperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
-OperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 Organisation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 Organisation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 Organisation  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
@@ -287,6 +284,11 @@ WellBarrierElementTest  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPer
 WellBarrierElementTest  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 WellBarrierElementTest  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+WellOperationsReport  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 WellPlanningWell  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 WellPlanningWell  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 WellPlanningWell  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID

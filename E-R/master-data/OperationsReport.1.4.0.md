@@ -9,6 +9,8 @@ A standard report of all drilling, completion or well work events conducted on a
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--OperationsReport:1.4.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--WellOperationsReport:1.0.0`](WellOperationsReport.1.0.0.md)
+* **Migration Guide (M21)** [`osdu:wks:master-data--OperationsReport:1.4.0` &rarr; `osdu:wks:work-product-component--WellOperationsReport:1.0.0`](../../Guides/MigrationGuides/M21/master-data--OperationsReport.1.4.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--OperationsReport:1.3.0` &rarr; `osdu:wks:master-data--OperationsReport:1.4.0`](../../Guides/MigrationGuides/M19/master-data--OperationsReport.1.3.0.md)
 * Link to &rarr; Proposal workbook [OperationsReport.1.4.0.xlsx](../../Proposals/master-data/OperationsReport.1.4.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema OperationsReport.1.4.0.json](../../Authoring/master-data/OperationsReport.1.4.0.json)

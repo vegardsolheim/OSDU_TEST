@@ -947,7 +947,8 @@
         "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:All:",
         "Comment": "Example Comment",
         "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-        "Name": "Example Name"
+        "Name": "Example Name",
+        "UserProfileID": "namespace:master-data--UserProfile:JohnSmith:"
       }
     ],
     "GasReading": [

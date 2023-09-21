@@ -3076,7 +3076,7 @@
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen",
               "items": {
-                "$ref": "../abstract/AbstractContact.1.1.0.json"
+                "$ref": "../abstract/AbstractContactUserProfile.1.0.0.json"
               }
             },
             "GasReading": {
@@ -3367,6 +3367,7 @@
   ],
   "additionalProperties": false,
   "x-osdu-review-status": "Pending",
+  "x-osdu-superseding-kind": "osdu:wks:master-data--OperationsReport:1.4.0",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",

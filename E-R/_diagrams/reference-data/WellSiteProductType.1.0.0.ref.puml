@@ -27,19 +27,12 @@ package "WellSiteProductType Referenced-by View" <<rectangle>>
 class "<size:16>WellSiteProductType</size>" as WellSiteProductType <<reference-data>>
 left to right direction
 class "WellSiteProductType" <<reference-data>>
-package "master-data Entities" as MasterData <<frame>>
-{
-class "OperationsReport" <<master-data>> {
-Cost[].ProductType
-}
-}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "WellOperationsReport" <<work-product-component>> {
 Cost[].ProductType
 }
 }
-"MasterData" -->  "WellSiteProductType"
 "WorkProductComponent" -->  "WellSiteProductType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "WellSiteProductType" -right-|>  "AbstractReferenceType"

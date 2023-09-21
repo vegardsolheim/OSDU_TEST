@@ -72,7 +72,6 @@ GeometricTargetSet  →  NameAliases[].AliasNameTypeID
 HoleSection  →  NameAliases[].AliasNameTypeID
 IsolatedInterval  →  NameAliases[].AliasNameTypeID
 ModelFeature  →  NameAliases[].AliasNameTypeID
-OperationsReport  →  NameAliases[].AliasNameTypeID
 Organisation  →  NameAliases[].AliasNameTypeID
 PerforationInterval  →  NameAliases[].AliasNameTypeID
 PerforationJob  →  NameAliases[].AliasNameTypeID
@@ -102,6 +101,7 @@ Well  →  NameAliases[].AliasNameTypeID
 WellActivity  →  NameAliases[].AliasNameTypeID
 WellActivityProgram  →  NameAliases[].AliasNameTypeID
 WellBarrierElementTest  →  NameAliases[].AliasNameTypeID
+WellOperationsReport  →  NameAliases[].AliasNameTypeID
 WellPlanningWell  →  NameAliases[].AliasNameTypeID
 WellPlanningWellbore  →  NameAliases[].AliasNameTypeID
 Wellbore  →  NameAliases[].AliasNameTypeID

@@ -32,9 +32,6 @@ package "master-data Entities" as MasterData <<frame>>
 class "CasingDesign" <<master-data>> {
 PPFGDatasetID
 }
-class "OperationsReport" <<master-data>> {
-PorePressure[]
-}
 class "WellPlanningWellbore" <<master-data>> {
 PPFGDatasetID
 }

@@ -94,7 +94,6 @@ GeometricTargetSet  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 HoleSection  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 IsolatedInterval  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 ModelFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-OperationsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Organisation  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 PerforationInterval  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 PerforationJob  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -124,6 +123,7 @@ Well  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellActivity  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellActivityProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellBarrierElementTest  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+WellOperationsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellPlanningWell  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellPlanningWellbore  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Wellbore  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID

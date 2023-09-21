@@ -24,16 +24,18 @@ skinparam class {
 }
 package "DataGovernanceRoleType Referenced-by View" <<rectangle>>
 {
-class "<size:16>DataGovernanceRoleType</size>" as DataGovernanceRoleType <<reference-data>>
+class "<size:24>DataGovernanceRoleType</size>" as DataGovernanceRoleType <<reference-data>>
 left to right direction
 class "DataGovernanceRoleType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractContact" <<abstract>> {
-OperationsReport  →  JobContact[].DataGovernanceRoleTypeID
 Risk  →  Mitigations[].Responsibles[].DataGovernanceRoleTypeID
 Risk  →  Preventions[].Responsibles[].DataGovernanceRoleTypeID
 Risk  →  RiskResponsibles[].DataGovernanceRoleTypeID
+WellOperationsReport  →  JobContact[].DataGovernanceRoleTypeID
+}
+abstract "AbstractContactUserProfile" <<abstract>> {
 WellOperationsReport  →  JobContact[].DataGovernanceRoleTypeID
 }
 abstract "AbstractMaster" <<Abstraction>> {
@@ -57,7 +59,6 @@ GeometricTargetSet  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTyp
 HoleSection  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 IsolatedInterval  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ModelFeature  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
-OperationsReport  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Organisation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 PerforationInterval  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 PerforationJob  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
@@ -87,6 +88,7 @@ Well  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellActivity  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellActivityProgram  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+WellOperationsReport  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellPlanningWell  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellPlanningWellbore  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Wellbore  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

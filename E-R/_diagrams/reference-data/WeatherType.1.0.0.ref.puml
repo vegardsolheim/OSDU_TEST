@@ -27,19 +27,12 @@ package "WeatherType Referenced-by View" <<rectangle>>
 class "<size:16>WeatherType</size>" as WeatherType <<reference-data>>
 left to right direction
 class "WeatherType" <<reference-data>>
-package "master-data Entities" as MasterData <<frame>>
-{
-class "OperationsReport" <<master-data>> {
-Weather[].WeatherType
-}
-}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "WellOperationsReport" <<work-product-component>> {
 Weather[].WeatherType
 }
 }
-"MasterData" -->  "WeatherType"
 "WorkProductComponent" -->  "WeatherType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "WeatherType" -right-|>  "AbstractReferenceType"

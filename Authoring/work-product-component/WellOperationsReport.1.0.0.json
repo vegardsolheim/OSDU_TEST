@@ -5,6 +5,7 @@
   "title": "WellOperationsReport",
   "description": "A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone.",
   "type": "object",
+  "x-osdu-superseding-kind": "osdu:wks:master-data--OperationsReport:1.4.0",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",
@@ -2857,7 +2858,7 @@
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "evergreen",
           "items": {
-            "$ref": "../abstract/AbstractContact.1.1.0.json"
+            "$ref": "../abstract/AbstractContactUserProfile.1.0.0.json"
           }
         },
         "GasReading": {

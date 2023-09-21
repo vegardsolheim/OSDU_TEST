@@ -29,9 +29,6 @@ left to right direction
 class "WellActivityPhaseType" <<reference-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
-class "OperationsReport" <<master-data>> {
-Cost[].ActivityPhaseID
-}
 class "WellActivityProgram" <<master-data>> {
 Phases[].TypeID
 }

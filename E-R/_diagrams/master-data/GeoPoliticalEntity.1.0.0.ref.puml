@@ -50,7 +50,6 @@ GeometricTargetSet  →  GeoContexts[].GeoPoliticalEntityID
 HoleSection  →  GeoContexts[].GeoPoliticalEntityID
 IsolatedInterval  →  GeoContexts[].GeoPoliticalEntityID
 ModelFeature  →  GeoContexts[].GeoPoliticalEntityID
-OperationsReport  →  GeoContexts[].GeoPoliticalEntityID
 Organisation  →  GeoContexts[].GeoPoliticalEntityID
 PerforationInterval  →  GeoContexts[].GeoPoliticalEntityID
 PerforationJob  →  GeoContexts[].GeoPoliticalEntityID
@@ -80,6 +79,7 @@ Well  →  GeoContexts[].GeoPoliticalEntityID
 WellActivity  →  GeoContexts[].GeoPoliticalEntityID
 WellActivityProgram  →  GeoContexts[].GeoPoliticalEntityID
 WellBarrierElementTest  →  GeoContexts[].GeoPoliticalEntityID
+WellOperationsReport  →  GeoContexts[].GeoPoliticalEntityID
 WellPlanningWell  →  GeoContexts[].GeoPoliticalEntityID
 WellPlanningWellbore  →  GeoContexts[].GeoPoliticalEntityID
 Wellbore  →  GeoContexts[].GeoPoliticalEntityID

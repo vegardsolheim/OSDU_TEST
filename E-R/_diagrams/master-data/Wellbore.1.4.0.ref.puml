@@ -87,10 +87,6 @@ class "IsolatedInterval" <<master-data>> {
 IsolatedIntervalBases[].WellboreID
 WellboreID
 }
-class "OperationsReport" <<master-data>> {
-OperationsActivity[].WellboreID
-WellboreID
-}
 class "PerforationInterval" <<master-data>> {
 WellboreID
 }
@@ -159,9 +155,6 @@ WellboreID
 }
 class "SoilGasMonitoring" <<work-product-component>> {
 WellboreIDs[]
-}
-class "TubularAssembly" <<work-product-component>> {
-ParentWellboreID
 }
 class "TubularComponent" <<work-product-component>> {
 ParentWellboreID

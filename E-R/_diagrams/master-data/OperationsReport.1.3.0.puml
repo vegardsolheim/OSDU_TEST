@@ -59,6 +59,9 @@ class "Play" <<master-data>>
 "GeoContexts[]" --> "1" "Play" : "PlayID"
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "TubularAssembly" <<master-data>>
+"DrillActivity[]" --> "1" "TubularAssembly" : "TubularID"
+"OperationsActivity[]" --> "1" "TubularAssembly" : "TubularID"
 class "WellActivity" <<master-data>>
 "OperationsReport" --> "1" "WellActivity" : "WellActivityID"
 class "Wellbore" <<master-data>>
@@ -69,9 +72,6 @@ class "Document" <<work-product-component>>
 "OperationsActivity[]" --> "*" "Document" : "AttachmentIDs[]"
 class "PPFGDataset" <<work-product-component>>
 "OperationsReport" --> "*" "PPFGDataset" : "PorePressure[]"
-class "TubularAssembly" <<work-product-component>>
-"DrillActivity[]" --> "1" "TubularAssembly" : "TubularID"
-"OperationsActivity[]" --> "1" "TubularAssembly" : "TubularID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==

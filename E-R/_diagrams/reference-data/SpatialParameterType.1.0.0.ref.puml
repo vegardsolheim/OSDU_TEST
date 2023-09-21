@@ -54,7 +54,6 @@ GeometricTargetSet  →  SpatialLocation.SpatialParameterTypeID
 HoleSection  →  SpatialLocation.SpatialParameterTypeID
 IsolatedInterval  →  SpatialLocation.SpatialParameterTypeID
 ModelFeature  →  SpatialLocation.SpatialParameterTypeID
-OperationsReport  →  SpatialLocation.SpatialParameterTypeID
 Organisation  →  SpatialLocation.SpatialParameterTypeID
 PerforationInterval  →  SpatialLocation.SpatialParameterTypeID
 PerforationJob  →  SpatialLocation.SpatialParameterTypeID
@@ -84,6 +83,7 @@ Well  →  SpatialLocation.SpatialParameterTypeID
 WellActivity  →  SpatialLocation.SpatialParameterTypeID
 WellActivityProgram  →  SpatialLocation.SpatialParameterTypeID
 WellBarrierElementTest  →  SpatialLocation.SpatialParameterTypeID
+WellOperationsReport  →  SpatialLocation.SpatialParameterTypeID
 WellPlanningWell  →  SpatialLocation.SpatialParameterTypeID
 WellPlanningWellbore  →  SpatialLocation.SpatialParameterTypeID
 Wellbore  →  SpatialLocation.SpatialParameterTypeID

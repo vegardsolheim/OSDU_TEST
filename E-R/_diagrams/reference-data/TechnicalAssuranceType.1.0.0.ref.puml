@@ -82,8 +82,6 @@ IsolatedInterval  →  TechnicalAssuranceTypeID
 IsolatedInterval  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ModelFeature  →  TechnicalAssuranceTypeID
 ModelFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-OperationsReport  →  TechnicalAssuranceTypeID
-OperationsReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 Organisation  →  TechnicalAssuranceTypeID
 Organisation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 PerforationInterval  →  TechnicalAssuranceTypeID
@@ -142,6 +140,8 @@ WellActivityProgram  →  TechnicalAssuranceTypeID
 WellActivityProgram  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellBarrierElementTest  →  TechnicalAssuranceTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+WellOperationsReport  →  TechnicalAssuranceTypeID
+WellOperationsReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellPlanningWell  →  TechnicalAssuranceTypeID
 WellPlanningWell  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellPlanningWellbore  →  TechnicalAssuranceTypeID

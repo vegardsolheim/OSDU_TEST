@@ -33,11 +33,13 @@ abstract "AbstractAliasNames" <<abstract>> {
 PhysicalMedia  →  NameAliases[].DefinitionOrganisationID
 }
 abstract "AbstractContact" <<abstract>> {
-OperationsReport  →  JobContact[].OrganisationID
 Reservoir  →  BusinessAssociate.OrganisationID
 Risk  →  Mitigations[].Responsibles[].OrganisationID
 Risk  →  Preventions[].Responsibles[].OrganisationID
 Risk  →  RiskResponsibles[].OrganisationID
+WellOperationsReport  →  JobContact[].OrganisationID
+}
+abstract "AbstractContactUserProfile" <<abstract>> {
 WellOperationsReport  →  JobContact[].OrganisationID
 }
 abstract "AbstractFacility" <<abstract>> {
@@ -103,8 +105,6 @@ IsolatedInterval  →  NameAliases[].DefinitionOrganisationID
 IsolatedInterval  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ModelFeature  →  NameAliases[].DefinitionOrganisationID
 ModelFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
-OperationsReport  →  NameAliases[].DefinitionOrganisationID
-OperationsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Organisation  →  NameAliases[].DefinitionOrganisationID
 Organisation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 PerforationInterval  →  NameAliases[].DefinitionOrganisationID
@@ -163,6 +163,8 @@ WellActivityProgram  →  NameAliases[].DefinitionOrganisationID
 WellActivityProgram  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellBarrierElementTest  →  NameAliases[].DefinitionOrganisationID
 WellBarrierElementTest  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellOperationsReport  →  NameAliases[].DefinitionOrganisationID
+WellOperationsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellPlanningWell  →  NameAliases[].DefinitionOrganisationID
 WellPlanningWell  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellPlanningWellbore  →  NameAliases[].DefinitionOrganisationID
@@ -734,17 +736,6 @@ FluidsSupplierID
 class "FluidsReport" <<master-data>> {
 Fluid[].CompanyID
 }
-class "OperationsReport" <<master-data>> {
-CustomerId
-DrillActivity[].OperatorID
-DrillActivity[].ServiceProviderID
-Incident[].OrganisationID
-OperationsActivity[].OperatorID
-OperationsActivity[].ServiceProviderID
-Personnel[].OrganizationID
-StewardingCompanyID
-StewardingCompanyTeamID
-}
 class "Organisation" <<master-data>> {
 ParentOrganisationID
 }
@@ -810,10 +801,15 @@ CompanyID
 ServiceCompanyID
 }
 class "WellOperationsReport" <<work-product-component>> {
+CustomerId
+DrillActivity[].OperatorID
+DrillActivity[].ServiceProviderID
 Incident[].OrganisationID
 OperationsActivity[].OperatorID
 OperationsActivity[].ServiceProviderID
 Personnel[].OrganizationID
+StewardingCompanyID
+StewardingCompanyTeamID
 }
 class "WellboreTrajectory" <<work-product-component>> {
 CompanyID

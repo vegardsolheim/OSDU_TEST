@@ -30,11 +30,13 @@ class "ContactRoleType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractContact" <<abstract>> {
-OperationsReport  →  JobContact[].RoleTypeID
 Reservoir  →  BusinessAssociate.RoleTypeID
 Risk  →  Mitigations[].Responsibles[].RoleTypeID
 Risk  →  Preventions[].Responsibles[].RoleTypeID
 Risk  →  RiskResponsibles[].RoleTypeID
+WellOperationsReport  →  JobContact[].RoleTypeID
+}
+abstract "AbstractContactUserProfile" <<abstract>> {
 WellOperationsReport  →  JobContact[].RoleTypeID
 }
 abstract "AbstractMaster" <<Abstraction>> {
@@ -58,7 +60,6 @@ GeometricTargetSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 HoleSection  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 IsolatedInterval  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ModelFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-OperationsReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Organisation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 PerforationInterval  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 PerforationJob  →  TechnicalAssurances[].Reviewers[].RoleTypeID
@@ -88,6 +89,7 @@ Well  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellActivity  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellActivityProgram  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+WellOperationsReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellPlanningWell  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellPlanningWellbore  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Wellbore  →  TechnicalAssurances[].Reviewers[].RoleTypeID

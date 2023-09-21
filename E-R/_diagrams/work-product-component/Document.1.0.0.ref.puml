@@ -29,10 +29,6 @@ left to right direction
 class "Document" <<work-product-component>>
 package "master-data Entities" as MasterData <<frame>>
 {
-class "OperationsReport" <<master-data>> {
-DrillActivity[].AttachmentIDs[]
-OperationsActivity[].AttachmentIDs[]
-}
 class "WellBarrierElementTest" <<master-data>> {
 TestSteps[].SchematicID
 }
@@ -40,6 +36,7 @@ TestSteps[].SchematicID
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "WellOperationsReport" <<work-product-component>> {
+DrillActivity[].AttachmentIDs[]
 OperationsActivity[].AttachmentIDs[]
 }
 }
