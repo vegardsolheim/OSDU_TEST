@@ -13,6 +13,7 @@ class ProposalConstants(object):
     HDR_GROUP_TYPE = 4
     HDR_GOV_MODEL = 5
     HDR_GOV_AUTHORITIES = 6
+    HDR_OBJ_REQUIRED = HDR_GOV_AUTHORITIES
     HDR_SUPPORTED_FORMATS = 7
     HDR_SUPERSEDING_KIND = 8
     HDR_PRP = ['Name', 'Title', 'Description', 'Type', 'Format', 'Constant', 'Example', 'Referenced Object',
