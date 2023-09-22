@@ -513,6 +513,7 @@ class ProposalGenerator(object):
             Pgc.HDR_TIT: en,
             Pgc.HDR_DSC: description,
             Pgc.HDR_GTY: group_type,
+            Pgc.HDR_SSK: ''
         }
 
         if group_type == 'reference-data':
