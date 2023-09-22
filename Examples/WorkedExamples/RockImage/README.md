@@ -184,11 +184,14 @@ The schema documentation for RockImage can be found
 
 <summary markdown="span">RockImage - Data Block, <code>work-product-component--RockImage</code> example.</summary>
 
-<OsduImportJSON>[RockImage](record/RockImage.1.0.0-kks1-1mCore-2435.97-2437-Photo.json#only.data.RockSampleIDs|WellboreID|CoringID|RockImageTypeID|TopDepthMeasuredDepth|BaseDepthMeasuredDepth|VerticalMeasurement|DepthShiftID|ServiceCompanyID|ReferenceIdentifier|Remark|FormatInterval|TextualHeader|LightingConditionID|Magnification)</OsduImportJSON>
+<OsduImportJSON>[RockImage](record/RockImage.1.0.0-kks1-1mCore-2435.97-2437-Photo.json#only.data.Datasets|RockSampleIDs|WellboreID|CoringID|RockImageTypeID|TopDepthMeasuredDepth|BaseDepthMeasuredDepth|VerticalMeasurement|DepthShiftID|ServiceCompanyID|ReferenceIdentifier|Remark|FormatInterval|TextualHeader|LightingConditionID|Magnification)</OsduImportJSON>
 
 ```json
 {
   "data": {
+    "Datasets": [
+      "namespace:dataset--File.Image.JPEG:Photo-3f60865f-1c5c-413c-a721-08734eda94d9:"
+    ],
     "RockSampleIDs": [
       "namespace:master-data--RockSample:KKS1-CORE2-2435.97-2437:"
     ],
@@ -240,7 +243,7 @@ The schema documentation for RockImage can be found
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Datasets": [
-      "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
+      "namespace:dataset--File.Image.JPEG:Photo-3f60865f-1c5c-413c-a721-08734eda94d9:"
     ],
     "Artefacts": [
       {
@@ -368,15 +371,65 @@ The schema documentation for RockImage can be found
 </details>
 
 ## Example RockImages
-Figure 3 below is an example 1 metre interval core photograph RockImage from the KKS1 wellbore. This RockImage is associated to the [RockSample.1.0.0-kks1-core2-2435.97-2437](record/RockSample.1.0.0-kks1-core2-2435.97-2437.json) RockSample record and to the [File.Image.JPEG-KKS1-CorePhoto](dataset/File.Image.JPEG-KKS1-CorePhoto.json)  dataset.
+
+Figure 3 below is an example 1-metre interval core photograph RockImage from the KKS1 wellbore. This RockImage is associated to the [RockSample.1.0.0-kks1-core2-2435.97-2437](record/RockSample.1.0.0-kks1-core2-2435.97-2437.json) RockSample record and to the [File.Image.JPEG-KKS1-CorePhoto](dataset/File.Image.JPEG-KKS1-CorePhoto.json)  dataset.
+
 #### Figure 3. 1-metre core photograph image
+
 ![1m Core Photograph Image](dataset/RockImage-kks1-CorePhoto-1m-Interval-2435.97-2437.jpg)
 
 Figure 4 below is an example 1 metre interval core CT (JPEG image file) RockImage from the KKS1 wellbore. This RockImage is associated to the [RockSample.1.0.0-kks1-core2-2435.97-2437](record/RockSample.1.0.0-kks1-core2-2435.97-2437.json)  RockSample record and to the [File.Image.JPEG-KKS1-CoreCT](dataset/File.Image.JPEG-KKS1-CoreCT.json)  dataset. CT parameters can be captured in the RockImage data.Remark property, for example "kV130, mA125, Slice Window 1200, Slice Level 1350"
+
 #### Figure 4. 1-metre core CT image
+
 ![1m Core CT Image](dataset/RockImage-kks1-CT-1m-Interval-2435.97-2437.jpg)
 
-Figure 5 below is an example 4 metre interval core photograph RockImage from the KKS1 wellbore. This RockImage record can be associated to one or more RockSamples and/or a Coring records, as an array. For example, this RockImage can be associated to several RockSample records representing the 2434.97-2435.97m, 2435.97-2437m, 2537-2438m and 2438-2439m depth range as illustrated in the core photograph.
+The RockImage record detail for this CT image looks like this:
+
+<details>
+
+<summary markdown="span">RockImage - CT Image Data Block, <code>work-product-component--RockImage</code> example.</summary>
+
+<OsduImportJSON>[CT RockImage, full record](record/RockImage.1.0.0-kks1-1mCore-2435.97-2437-CT.json#only.data.Datasets|RockSampleIDs|WellboreID|CoringID|RockImageTypeID|TopDepthMeasuredDepth|BaseDepthMeasuredDepth|VerticalMeasurement|DepthShiftID|ServiceCompanyID|ReferenceIdentifier|Remark|FormatInterval|TextualHeader|LightingConditionID|Magnification)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Datasets": [
+      "namespace:dataset--File.Image.JPEG:CT-2eb3aced-f079-432d-9b47-8efebc9b6c9a:"
+    ],
+    "RockSampleIDs": [
+      "namespace:master-data--RockSample:KKS1-CORE2-2435.97-2437:"
+    ],
+    "WellboreID": "namespace:master-data--Wellbore:KKS1:",
+    "CoringID": "namespace:master-data--Coring:SomeUniqueCoringID:",
+    "RockImageTypeID": "namespace:reference-data--RockImageType:ComputedTomography:",
+    "TopDepthMeasuredDepth": 2435.97,
+    "BaseDepthMeasuredDepth": 2437,
+    "VerticalMeasurement": {
+      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
+      "VerticalReferenceID": "ZDP",
+      "VerticalReferenceEntityID": "namespace:master-data--Wellbore:KKS1:",
+      "VerticalMeasurementDescription": "Vertical reference inherited from parent wellbore's ZDP."
+    },
+    "DepthShiftID": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "ServiceCompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+    "ReferenceIdentifier": "Tube 1F",
+    "Remark": "kV130, mA125, Slice Window 1200, Slice Level 1350.",
+    "FormatInterval": 1.0,
+    "TextualHeader": [
+      "File Size: 322 kB\nFile Type: JPEG\nMIME Type: image/jpeg\nImage Width: 1231\nImage Height: 927\nEncoding Process: Baseline DCT, Huffman coding\nBits Per Sample: 8\nColor Components: 3\nX Resolution: 1\nY Resolution: 1\nSoftware: Google\nYCbCr Sub Sampling: YCbCr4:2:0 (2 2)"
+    ],
+    "LightingConditionID": "namespace:reference-data--ImageLightingCondition:Ultraviolet:",
+    "Magnification": 1.0
+  }
+}
+```
+</details>
+
+
+
+Figure 5 below is an example 4-metre interval core photograph RockImage from the KKS1 wellbore. This RockImage record can be associated to one or more RockSamples and/or a Coring records, as an array. For example, this RockImage can be associated to several RockSample records representing the 2434.97-2435.97m, 2435.97-2437m, 2537-2438m and 2438-2439m depth range as illustrated in the core photograph.
 
 #### Figure 5. 4-metre interval core photograph image
 ![4m Interval Core Photograph](dataset/RockImage-kks1-CorePhoto-4m-Interval-2434.97-2439.jpg)

@@ -53,7 +53,7 @@
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Datasets": [
-      "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
+      "namespace:dataset--File.Image.JPEG:CT-2eb3aced-f079-432d-9b47-8efebc9b6c9a:"
     ],
     "Artefacts": [
       {
