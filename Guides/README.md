@@ -210,6 +210,7 @@
   * [Appendix C.12 Deprecation](Chapters/92-Proposals.md#appendix-c12-deprecation)
     * [Appendix C.12.1 Property Deprecation](Chapters/92-Proposals.md#appendix-c121-property-deprecation)
     * [Appendix C.12.2 Entity Type Deprecation](Chapters/92-Proposals.md#appendix-c122-entity-type-deprecation)
+    * [Appendix C.12.3 Group Type Migration](Chapters/92-Proposals.md#appendix-c123-group-type-migration)
 * [Appendix D OSDU Schemas](Chapters/93-OSDU-Schemas.md#appendix-d-osdu-schemas)
   * [Appendix D.1 Basics](Chapters/93-OSDU-Schemas.md#appendix-d1-basics)
     * [Appendix D.1.1 Known Deviations](Chapters/93-OSDU-Schemas.md#appendix-d11-known-deviations)
