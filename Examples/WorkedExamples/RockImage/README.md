@@ -175,7 +175,7 @@ Guide.
 
 ## RockImage Schema
 The schema documentation for RockImage can be found
-[here](../../../E-R/work-product-component/RockImage.1.2.0.md). A RockImage record captures an image of a particular [RockSample](../../../E-R/master-data/RockSample.1.1.0.md). The rock image record
+[here](../../../E-R/work-product-component/RockImage.1.3.0.md). A RockImage record captures an image of a particular [RockSample](../../../E-R/master-data/RockSample.1.1.0.md). The rock image record
 **_refers_** to a wellbore, a rock sample (preferred relationship) or coring event (optional relationship).
 
 #### Below is a schema fragment of the RockImage .data block with example values
@@ -192,7 +192,7 @@ The schema documentation for RockImage can be found
     "RockSampleIDs": [
       "namespace:master-data--RockSample:KKS1-CORE2-2435.97-2437:"
     ],
-    "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
+    "WellboreID": "namespace:master-data--Wellbore:KKS1:",
     "CoringID": "namespace:master-data--Coring:SomeUniqueCoringID:",
     "RockImageTypeID": "namespace:reference-data--RockImageType:Photograph:",
     "TopDepthMeasuredDepth": 2435.97,
@@ -224,7 +224,7 @@ The schema documentation for RockImage can be found
 ```json
 {
   "id": "namespace:work-product-component--RockImage:b92f5747-63a5-54e7-b994-313e0b01caf1",
-  "kind": "osdu:wks:work-product-component--RockImage:1.2.0",
+  "kind": "osdu:wks:work-product-component--RockImage:1.3.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -376,11 +376,17 @@ The schema documentation for RockImage can be found
     "RockSampleIDs": [
       "namespace:master-data--RockSample:KKS1-CORE2-2435.97-2437:"
     ],
-    "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
+    "WellboreID": "namespace:master-data--Wellbore:KKS1:",
     "CoringID": "namespace:master-data--Coring:SomeUniqueCoringID:",
     "RockImageTypeID": "namespace:reference-data--RockImageType:Photograph:",
     "TopDepthMeasuredDepth": 2435.97,
     "BaseDepthMeasuredDepth": 2437,
+    "VerticalMeasurement": {
+      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
+      "VerticalReferenceID": "ZDP",
+      "VerticalReferenceEntityID": "namespace:master-data--Wellbore:KKS1:",
+      "VerticalMeasurementDescription": "Vertical reference inherited from parent wellbore's ZDP."
+    },
     "DepthShiftID": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "AcquisitionDate": "2022-09-09",
     "ServiceCompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",

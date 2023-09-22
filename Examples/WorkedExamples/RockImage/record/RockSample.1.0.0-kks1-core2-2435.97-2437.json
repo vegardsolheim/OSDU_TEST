@@ -123,7 +123,8 @@
     "VerticalMeasurement": {
       "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalReferenceID": "ZDP",
-      "VerticalReferenceEntityID": "namespace:master-data--Wellbore:KKS1:"
+      "VerticalReferenceEntityID": "namespace:master-data--Wellbore:KKS1:",
+      "VerticalMeasurementDescription": "Vertical reference inherited from parent wellbore's ZDP."
     },
     "LabSampleIdentifier": "Example Laboratory Sample Identifier",
     "DataSource": "Example Data Source",
