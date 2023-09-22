@@ -88,7 +88,6 @@ Coring  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 EvaluationPlan  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Field  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 FluidsProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-FluidsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 GeoPoliticalEntity  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 GeometricTargetSet  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 HoleSection  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -123,6 +122,7 @@ Well  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellActivity  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellActivityProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellBarrierElementTest  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+WellFluidsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellOperationsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellPlanningWell  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellPlanningWellbore  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID

@@ -32,9 +32,6 @@ package "master-data Entities" as MasterData <<frame>>
 class "BHARun" <<master-data>> {
 DrillingParams[].MudClass
 }
-class "FluidsReport" <<master-data>> {
-Fluid[].MudClass
-}
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {

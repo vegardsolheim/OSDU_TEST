@@ -7959,7 +7959,7 @@
       }
     ],
     "superseded_by": "master-data--FluidsReport.1.1.0",
-    "superseded_by_latest": "master-data--FluidsReport.1.2.0"
+    "superseded_by_latest": "work-product-component--WellFluidsReport.1.0.0"
   },
   "master-data--FluidsReport.1.1.0": {
     "dependencies": [
@@ -8007,7 +8007,7 @@
       }
     ],
     "superseded_by": "master-data--FluidsReport.1.2.0",
-    "superseded_by_latest": "master-data--FluidsReport.1.2.0"
+    "superseded_by_latest": "work-product-component--WellFluidsReport.1.0.0"
   },
   "master-data--FluidsReport.1.2.0": {
     "dependencies": [
@@ -8054,7 +8054,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "master-data--FluidsReport.1.2.0"
+    "superseded_by": "work-product-component--WellFluidsReport.1.0.0",
+    "superseded_by_latest": "work-product-component--WellFluidsReport.1.0.0"
   },
   "master-data--GeoPoliticalEntity.1.0.0": {
     "dependencies": [
@@ -43661,6 +43662,7 @@
     "superseded_by_latest": "work-product-component--VoidageGroupInterpretation.1.2.0"
   },
   "work-product-component--WellFluidsReport.1.0.0": {
+    "SupersedingKind": "osdu:wks:master-data--FluidsReport:1.2.0",
     "dependencies": [
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0"

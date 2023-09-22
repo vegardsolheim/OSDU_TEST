@@ -9,6 +9,7 @@ Used to capture an analysis of the drilling mud, completion fluid or other fluid
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--WellFluidsReport:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
+* **Migration Guide (M21)** [`osdu:wks:master-data--FluidsReport:1.2.0` &rarr; `osdu:wks:work-product-component--WellFluidsReport:1.0.0`](../../Guides/MigrationGuides/M21/master-data--FluidsReport.1.2.0.md)
 * Link to &rarr; Proposal workbook [WellFluidsReport.1.0.0.xlsx](../../Proposals/work-product-component/WellFluidsReport.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellFluidsReport.1.0.0.json](../../Authoring/work-product-component/WellFluidsReport.1.0.0.json)
 * Link to &rarr; [Generated Schema WellFluidsReport.1.0.0.json](../../Generated/work-product-component/WellFluidsReport.1.0.0.json)

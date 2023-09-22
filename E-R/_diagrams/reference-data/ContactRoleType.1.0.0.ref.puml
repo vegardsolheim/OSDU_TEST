@@ -54,7 +54,6 @@ Coring  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 EvaluationPlan  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Field  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 FluidsProgram  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-FluidsReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GeometricTargetSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 HoleSection  →  TechnicalAssurances[].Reviewers[].RoleTypeID
@@ -89,6 +88,7 @@ Well  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellActivity  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellActivityProgram  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+WellFluidsReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellOperationsReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellPlanningWell  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellPlanningWellbore  →  TechnicalAssurances[].Reviewers[].RoleTypeID

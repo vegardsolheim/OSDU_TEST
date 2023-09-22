@@ -93,8 +93,6 @@ Field  →  NameAliases[].DefinitionOrganisationID
 Field  →  TechnicalAssurances[].Reviewers[].OrganisationID
 FluidsProgram  →  NameAliases[].DefinitionOrganisationID
 FluidsProgram  →  TechnicalAssurances[].Reviewers[].OrganisationID
-FluidsReport  →  NameAliases[].DefinitionOrganisationID
-FluidsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GeoPoliticalEntity  →  NameAliases[].DefinitionOrganisationID
 GeoPoliticalEntity  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GeometricTargetSet  →  NameAliases[].DefinitionOrganisationID
@@ -163,6 +161,8 @@ WellActivityProgram  →  NameAliases[].DefinitionOrganisationID
 WellActivityProgram  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellBarrierElementTest  →  NameAliases[].DefinitionOrganisationID
 WellBarrierElementTest  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellFluidsReport  →  NameAliases[].DefinitionOrganisationID
+WellFluidsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellOperationsReport  →  NameAliases[].DefinitionOrganisationID
 WellOperationsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellPlanningWell  →  NameAliases[].DefinitionOrganisationID
@@ -732,9 +732,6 @@ ServiceCompanyID
 }
 class "FluidsProgram" <<master-data>> {
 FluidsSupplierID
-}
-class "FluidsReport" <<master-data>> {
-Fluid[].CompanyID
 }
 class "Organisation" <<master-data>> {
 ParentOrganisationID

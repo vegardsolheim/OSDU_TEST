@@ -48,7 +48,6 @@ Coring  →  SpatialLocation.SpatialParameterTypeID
 EvaluationPlan  →  SpatialLocation.SpatialParameterTypeID
 Field  →  SpatialLocation.SpatialParameterTypeID
 FluidsProgram  →  SpatialLocation.SpatialParameterTypeID
-FluidsReport  →  SpatialLocation.SpatialParameterTypeID
 GeoPoliticalEntity  →  SpatialLocation.SpatialParameterTypeID
 GeometricTargetSet  →  SpatialLocation.SpatialParameterTypeID
 HoleSection  →  SpatialLocation.SpatialParameterTypeID
@@ -83,6 +82,7 @@ Well  →  SpatialLocation.SpatialParameterTypeID
 WellActivity  →  SpatialLocation.SpatialParameterTypeID
 WellActivityProgram  →  SpatialLocation.SpatialParameterTypeID
 WellBarrierElementTest  →  SpatialLocation.SpatialParameterTypeID
+WellFluidsReport  →  SpatialLocation.SpatialParameterTypeID
 WellOperationsReport  →  SpatialLocation.SpatialParameterTypeID
 WellPlanningWell  →  SpatialLocation.SpatialParameterTypeID
 WellPlanningWellbore  →  SpatialLocation.SpatialParameterTypeID

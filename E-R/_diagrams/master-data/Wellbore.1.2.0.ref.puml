@@ -74,9 +74,6 @@ WellboreID
 class "FluidsProgram" <<master-data>> {
 WellboreID
 }
-class "FluidsReport" <<master-data>> {
-WellboreID
-}
 class "GeometricTargetSet" <<master-data>> {
 WellboreID
 }

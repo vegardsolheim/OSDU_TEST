@@ -48,7 +48,6 @@ Coring  →  SpatialLocation.QuantitativeAccuracyBandID
 EvaluationPlan  →  SpatialLocation.QuantitativeAccuracyBandID
 Field  →  SpatialLocation.QuantitativeAccuracyBandID
 FluidsProgram  →  SpatialLocation.QuantitativeAccuracyBandID
-FluidsReport  →  SpatialLocation.QuantitativeAccuracyBandID
 GeoPoliticalEntity  →  SpatialLocation.QuantitativeAccuracyBandID
 GeometricTargetSet  →  SpatialLocation.QuantitativeAccuracyBandID
 HoleSection  →  SpatialLocation.QuantitativeAccuracyBandID
@@ -83,6 +82,7 @@ Well  →  SpatialLocation.QuantitativeAccuracyBandID
 WellActivity  →  SpatialLocation.QuantitativeAccuracyBandID
 WellActivityProgram  →  SpatialLocation.QuantitativeAccuracyBandID
 WellBarrierElementTest  →  SpatialLocation.QuantitativeAccuracyBandID
+WellFluidsReport  →  SpatialLocation.QuantitativeAccuracyBandID
 WellOperationsReport  →  SpatialLocation.QuantitativeAccuracyBandID
 WellPlanningWell  →  SpatialLocation.QuantitativeAccuracyBandID
 WellPlanningWellbore  →  SpatialLocation.QuantitativeAccuracyBandID

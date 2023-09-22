@@ -31,8 +31,6 @@ abstract "GeoContexts[]" <<nested array>>
 "GeoContexts[]" --> "1" "Basin" : "BasinID"
 class "Field" <<master-data>>
 "GeoContexts[]" --> "1" "Field" : "FieldID"
-class "FluidsReport" <<master-data>>
-"OperationsReport" --> "*" "FluidsReport" : "FluidsIDs[]"
 class "GeoPoliticalEntity" <<master-data>>
 "GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 class "Organisation" <<master-data>>
@@ -64,6 +62,8 @@ class "Document" <<work-product-component>>
 "DrillActivity[]" --> "*" "Document" : "AttachmentIDs[]"
 class "PPFGDataset" <<work-product-component>>
 "OperationsReport" --> "*" "PPFGDataset" : "PorePressure[]"
+class "WellFluidsReport" <<work-product-component>>
+"OperationsReport" --> "*" "WellFluidsReport" : "FluidsIDs[]"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==

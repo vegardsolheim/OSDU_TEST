@@ -32,9 +32,6 @@ package "master-data Entities" as MasterData <<frame>>
 class "FluidsProgram" <<master-data>> {
 FluidIntervals[].FluidTypeID
 }
-class "FluidsReport" <<master-data>> {
-Fluid[].Type
-}
 class "WellBarrierElementTest" <<master-data>> {
 TestSteps[].TestFluids[].TestFluidTypeID
 }

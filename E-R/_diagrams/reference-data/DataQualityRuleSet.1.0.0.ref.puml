@@ -58,8 +58,6 @@ Field  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 Field  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 FluidsProgram  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 FluidsProgram  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
-FluidsReport  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
-FluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 GeoPoliticalEntity  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 GeoPoliticalEntity  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 GeometricTargetSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
@@ -128,6 +126,8 @@ WellActivityProgram  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRul
 WellActivityProgram  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 WellBarrierElementTest  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 WellBarrierElementTest  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+WellFluidsReport  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+WellFluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 WellPlanningWell  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID

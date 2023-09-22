@@ -53,7 +53,6 @@ Coring  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 EvaluationPlan  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Field  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 FluidsProgram  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
-FluidsReport  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GeometricTargetSet  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 HoleSection  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
@@ -88,6 +87,7 @@ Well  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellActivity  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellActivityProgram  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+WellFluidsReport  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellOperationsReport  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellPlanningWell  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellPlanningWellbore  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

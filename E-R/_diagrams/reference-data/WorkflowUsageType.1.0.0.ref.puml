@@ -86,10 +86,6 @@ FluidsProgram  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 FluidsProgram  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 FluidsProgram  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 FluidsProgram  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
-FluidsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
-FluidsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
-FluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
-FluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 GeoPoliticalEntity  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
@@ -226,6 +222,10 @@ WellBarrierElementTest  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsa
 WellBarrierElementTest  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 WellBarrierElementTest  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+WellFluidsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+WellFluidsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+WellFluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+WellFluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage

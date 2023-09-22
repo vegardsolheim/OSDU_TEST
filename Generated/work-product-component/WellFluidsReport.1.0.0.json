@@ -1053,6 +1053,7 @@
   ],
   "additionalProperties": false,
   "x-osdu-review-status": "Pending",
+  "x-osdu-superseding-kind": "osdu:wks:master-data--FluidsReport:1.2.0",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",

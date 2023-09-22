@@ -70,8 +70,6 @@ Field  →  TechnicalAssuranceTypeID
 Field  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 FluidsProgram  →  TechnicalAssuranceTypeID
 FluidsProgram  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-FluidsReport  →  TechnicalAssuranceTypeID
-FluidsReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GeoPoliticalEntity  →  TechnicalAssuranceTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GeometricTargetSet  →  TechnicalAssuranceTypeID
@@ -140,6 +138,8 @@ WellActivityProgram  →  TechnicalAssuranceTypeID
 WellActivityProgram  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellBarrierElementTest  →  TechnicalAssuranceTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+WellFluidsReport  →  TechnicalAssuranceTypeID
+WellFluidsReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellOperationsReport  →  TechnicalAssuranceTypeID
 WellOperationsReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellPlanningWell  →  TechnicalAssuranceTypeID

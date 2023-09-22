@@ -88,8 +88,6 @@ Field  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 Field  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 FluidsProgram  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 FluidsProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
-FluidsReport  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
-FluidsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 GeoPoliticalEntity  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 GeoPoliticalEntity  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 GeometricTargetSet  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
@@ -158,6 +156,8 @@ WellActivityProgram  →  SpatialLocation.AsIngestedCoordinates.CoordinateRefere
 WellActivityProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 WellBarrierElementTest  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 WellBarrierElementTest  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellFluidsReport  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellFluidsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 WellOperationsReport  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 WellOperationsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 WellPlanningWell  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID

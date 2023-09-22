@@ -44,7 +44,6 @@ Coring  →  GeoContexts[].GeoTypeID
 EvaluationPlan  →  GeoContexts[].GeoTypeID
 Field  →  GeoContexts[].GeoTypeID
 FluidsProgram  →  GeoContexts[].GeoTypeID
-FluidsReport  →  GeoContexts[].GeoTypeID
 GeoPoliticalEntity  →  GeoContexts[].GeoTypeID
 GeometricTargetSet  →  GeoContexts[].GeoTypeID
 HoleSection  →  GeoContexts[].GeoTypeID
@@ -79,6 +78,7 @@ Well  →  GeoContexts[].GeoTypeID
 WellActivity  →  GeoContexts[].GeoTypeID
 WellActivityProgram  →  GeoContexts[].GeoTypeID
 WellBarrierElementTest  →  GeoContexts[].GeoTypeID
+WellFluidsReport  →  GeoContexts[].GeoTypeID
 WellOperationsReport  →  GeoContexts[].GeoTypeID
 WellPlanningWell  →  GeoContexts[].GeoTypeID
 WellPlanningWellbore  →  GeoContexts[].GeoTypeID
