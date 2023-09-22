@@ -184,7 +184,7 @@ The schema documentation for RockImage can be found
 
 <summary markdown="span">RockImage - Data Block, <code>work-product-component--RockImage</code> example.</summary>
 
-<OsduImportJSON>[RockImage](record/RockImage.1.0.0-kks1-1mCore-2435.97-2437-Photo.json#only.data.RockSampleIDs|WellboreID|CoringID|RockImageTypeID|TopDepthMeasuredDepth|BaseDepthMeasuredDepth|DepthShiftID|ServiceCompanyID|ReferenceIdentifier|Remark|FormatInterval|TextualHeader|LightingConditionID|Magnification)</OsduImportJSON>
+<OsduImportJSON>[RockImage](record/RockImage.1.0.0-kks1-1mCore-2435.97-2437-Photo.json#only.data.RockSampleIDs|WellboreID|CoringID|RockImageTypeID|TopDepthMeasuredDepth|BaseDepthMeasuredDepth|VerticalMeasurement|DepthShiftID|ServiceCompanyID|ReferenceIdentifier|Remark|FormatInterval|TextualHeader|LightingConditionID|Magnification)</OsduImportJSON>
 
 ```json
 {
@@ -197,6 +197,12 @@ The schema documentation for RockImage can be found
     "RockImageTypeID": "namespace:reference-data--RockImageType:Photograph:",
     "TopDepthMeasuredDepth": 2435.97,
     "BaseDepthMeasuredDepth": 2437,
+    "VerticalMeasurement": {
+      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
+      "VerticalReferenceID": "ZDP",
+      "VerticalReferenceEntityID": "namespace:master-data--Wellbore:KKS1:",
+      "VerticalMeasurementDescription": "Vertical reference inherited from parent wellbore's ZDP."
+    },
     "DepthShiftID": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ServiceCompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "ReferenceIdentifier": "JOB 112",
@@ -213,59 +219,16 @@ The schema documentation for RockImage can be found
 </details>
 
 
-#### Below is a complete generated schema with example values
+#### Below is a complete, generated schema with example values
 
 <details>
 
-<summary markdown="span">RockImage - Generated, <code>work-product-component--RockImage</code> example.</summary>
+<summary markdown="span">RockImage - data block, <code>work-product-component--RockImage</code> example.</summary>
 
-<OsduImportJSON>[RockImage](record/RockImage.1.0.0-kks1-1mCore-2435.97-2437-Photo.json)</OsduImportJSON>
+<OsduImportJSON>[RockImage](record/RockImage.1.0.0-kks1-1mCore-2435.97-2437-Photo.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "namespace:work-product-component--RockImage:b92f5747-63a5-54e7-b994-313e0b01caf1",
-  "kind": "osdu:wks:work-product-component--RockImage:1.3.0",
-  "version": 1562066009929332,
-  "acl": {
-    "owners": [
-      "someone@company.com"
-    ],
-    "viewers": [
-      "someone@company.com"
-    ]
-  },
-  "legal": {
-    "legaltags": [
-      "Example legaltags"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ],
-    "status": "compliant"
-  },
-  "tags": {
-    "NameOfKey": "String value"
-  },
-  "createTime": "2020-12-16T11:46:20.163Z",
-  "createUser": "some-user@some-company-cloud.com",
-  "modifyTime": "2020-12-16T11:52:24.477Z",
-  "modifyUser": "some-user@some-company-cloud.com",
-  "ancestry": {
-    "parents": []
-  },
-  "meta": [
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-      "propertyNames": [
-        "TopDepthMeasuredDepth",
-        "BaseDepthMeasuredDepth",
-        "FormatInterval"
-      ]
-    }
-  ],
   "data": {
     "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
