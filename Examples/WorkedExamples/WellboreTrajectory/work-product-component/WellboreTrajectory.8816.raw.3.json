@@ -31,7 +31,8 @@
     "AzimuthReferenceType": "partition-id:reference-data--AzimuthReferenceType:GridNorth:",
     "ProjectedCRSID": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::23095_EPSG::1133:",
     "VerticalMeasurement": {
-      "VerticalReferenceID": "Measured_From"
+      "VerticalReferenceID": "Measured_From",
+      "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:8816:"
     },
     "AvailableTrajectoryStationProperties": [
       {

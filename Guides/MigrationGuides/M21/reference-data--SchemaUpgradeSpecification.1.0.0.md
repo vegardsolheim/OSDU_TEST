@@ -19,8 +19,7 @@ Changes between [osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0](../.
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
-| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--Reservoir:1.1.0 | osdu:wks:master-data--Reservoir:1.1.0 | Schema upgrade instructions for Storage records from kind osdu:wks:master-data--Reservoir:1.0.0 to osdu:wks:master-data--Reservoir:1.1.0 | Value added. |
-| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ReservoirSegment:1.1.0 | osdu:wks:master-data--ReservoirSegment:1.1.0 | Schema upgrade instructions for Storage records from kind osdu:wks:master-data--ReservoirSegment:1.0.0 to osdu:wks:master-data--ReservoirSegment:1.1.0 | Value added. |
+| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--Risk:1.2.0 | osdu:wks:master-data--Risk:1.2.0 | Schema upgrade instructions for Storage records from kind osdu:wks:master-data--Risk:1.1.0 to osdu:wks:master-data--Risk:1.2.0 | Value added. |
 | partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.5.1 | osdu:wks:work-product-component--SeismicTraceData:1.5.1 | Schema upgrade instructions for Storage records from kind osdu:wks:work-product-component--SeismicTraceData:1.5.0 to osdu:wks:work-product-component--SeismicTraceData:1.5.1 | Value added. |
 
 # Value Spreadsheet and Manifest

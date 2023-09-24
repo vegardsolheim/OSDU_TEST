@@ -9,13 +9,14 @@ Possible risk potentially encountered during the run of a drilling program or a 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Risk:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--Risk:1.2.0`](Risk.1.2.0.md)
+* **Migration Guide (M21)** [`osdu:wks:master-data--Risk:1.1.0` &rarr; `osdu:wks:master-data--Risk:1.2.0`](../../Guides/MigrationGuides/M21/master-data--Risk.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--Risk:1.0.0` &rarr; `osdu:wks:master-data--Risk:1.1.0`](../../Guides/MigrationGuides/M19/master-data--Risk.1.0.0.md)
 * Link to &rarr; Proposal workbook [Risk.1.1.0.xlsx](../../Proposals/master-data/Risk.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Risk.1.1.0.json](../../Authoring/master-data/Risk.1.1.0.json)
 * Link to &rarr; [Generated Schema Risk.1.1.0.json](../../Generated/master-data/Risk.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource Risk.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/Risk.1.1.0.json)
 * Link to &rarr; [Example Record Risk.1.1.0.json](../../Examples/master-data/Risk.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

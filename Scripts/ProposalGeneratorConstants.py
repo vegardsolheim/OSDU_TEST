@@ -1,7 +1,7 @@
 class ProposalGeneratorConstants(object):
     DEFAULT_SHEET = '1.0.0'
     HDR_NAMES = ['Version', 'Object Name', 'Title', 'Description', 'Group Type',
-                 'Governance Model', 'Governance Authorities', 'Supported File Formats']
+                 'Governance Model', 'Governance Authorities', 'Supported File Formats', 'Superseding Kind']
     HDR_ROW = 1
     HDR_VER = HDR_NAMES[0]
     HDR_NAM = HDR_NAMES[1]
@@ -11,6 +11,7 @@ class ProposalGeneratorConstants(object):
     HDR_GOV = HDR_NAMES[5]
     HDR_AUT = HDR_NAMES[6]
     HDR_SFT = HDR_NAMES[7]
+    HDR_SSK = HDR_NAMES[8]
     REC_NAMES = ['Name', 'Title', 'Description', 'Type', 'Format', 'Frame of Reference', 'Constant', 'Example',
                  'Authority', 'Publication', 'Revision', 'Referenced Object', 'RO Version', 'RO Group Type',
                  'Existing Standard', 'Is Required?', 'Is Derived?', 'Is Indexed?', 'Action', 'State',

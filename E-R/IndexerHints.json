@@ -67,6 +67,9 @@
   "osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0": {
     "PointProperties[]": "object"
   },
+  "osdu:wks:AbstractGeoJson.PropertiesSeismic2DLineNavigation:1.0.0": {
+    "LineStringProperties[]": "object"
+  },
   "osdu:wks:AbstractGridRepresentation:1.0.0": {
     "IndexableElementCount[]": "object"
   },
@@ -205,6 +208,9 @@
   },
   "osdu:wks:content--SeismicHistogram:1.0.0": {
     "Histograms[]": "object"
+  },
+  "osdu:wks:content--SeismicTraceNavigation:1.0.0": {
+    "LineSegments[]": "object"
   },
   "osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0": {
     "data.VectorHeaderMapping[]": "object"
@@ -1147,6 +1153,19 @@
     "data.RiskResponsibles[]": "object"
   },
   "osdu:wks:master-data--Risk:1.1.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.Preventions[]": "object",
+    "data.Preventions[].Responsibles[]": "object",
+    "data.Mitigations[]": "object",
+    "data.Mitigations[].Responsibles[]": "object",
+    "data.RiskResponsibles[]": "object"
+  },
+  "osdu:wks:master-data--Risk:1.2.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.TechnicalAssurances[]": "nested",
