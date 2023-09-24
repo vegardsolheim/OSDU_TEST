@@ -171,6 +171,8 @@ class ProposalGenerator(object):
             self.included_fragments = IncludedSchemaFragments(self.generated, self.new_version)
             self.workbook.add_fragment_version_sheet(self.included_fragments)
             self.workbook.add_virtual_properties_sheet(self.virtual_properties)
+        elif self.virtual_properties.value_dict:  # preserve virtual properties although not needed
+            self.workbook.add_virtual_properties_sheet(self.virtual_properties)
         self.workbook.save()
 
     def __scan_properties(self, ws: WS, schema=None, start_idx=0):
@@ -278,7 +280,8 @@ class ProposalGenerator(object):
     @staticmethod
     def __prepare_example(prp: dict) -> str:
         example = prp.get(Constants.EXAMPLE, '')
-        relations = prp.get(Constants.OSDU_RELATIONSHIP) or prp.get(Constants.ITEMS, {}).get(Constants.OSDU_RELATIONSHIP)
+        relations = (prp.get(Constants.OSDU_RELATIONSHIP) or
+                     prp.get(Constants.ITEMS, {}).get(Constants.OSDU_RELATIONSHIP))
         if relations is None:  # this is not a relationship, pattern needs to be merged with example
             pattern = prp.get(Constants.PATTERN) or prp.get(Constants.ITEMS, {}).get(Constants.PATTERN)
             default = prp.get(Constants.DEFAULT)
@@ -325,7 +328,7 @@ class ProposalGenerator(object):
         typ = self.__get_array_type_from_item(item)
         result[Pgc.REC_FMT] = typ
         self.__make_relationship(item, result)
-        sheet_name = self.__create_sheet_name(result)
+        sheet_name = self.__create_sheet_name(result, item)
         if Constants.PROPERTIES in item:
             self.__duplicate_decorations_in_item(prp, item)
             self.__set_up_nested_sheet(result, item, sheet_name, parent_name, Constants.NESTED)
@@ -365,7 +368,7 @@ class ProposalGenerator(object):
 
     @staticmethod
     def __singularise(name: str) -> str:
-        if name.endswith('s') and not name.endswith('Properties'):  # R2 style schemas
+        if name.endswith('s') and not name.endswith('Status') and not name.endswith('Properties'):  # R2 style schemas
             name = name[:-1]
         return name
 
@@ -383,10 +386,13 @@ class ProposalGenerator(object):
             self.__set_up_nested_sheet(result, prp, sheet_name, prp_name, Constants.NESTED_ALL_OF)
 
     @staticmethod
-    def __create_sheet_name(result: dict) -> str:
-        name = result.get(Pgc.REC_TIT, '')
-        if len(name) == 0:
-            name = result.get(Pgc.REC_NAM, 'UnknownStructure')
+    def __create_sheet_name(result: dict, item=None) -> str:
+        if isinstance(item, dict) and Constants.TITLE in item:
+            name = item.get(Constants.TITLE)
+        else:
+            name = result.get(Pgc.REC_TIT, '')
+            if len(name) == 0:
+                name = result.get(Pgc.REC_NAM, 'UnknownStructure')
         name = name.replace(' ', '')
         if len(name) > 31:  # Excel limitation
             name = name[:30]
@@ -488,7 +494,8 @@ class ProposalGenerator(object):
         source = self.__adjust_sem_version_number_in_path(source)
         entity = os.path.basename(source).replace(Constants.JSON_EXTENSION, Constants.EXCEL_EXTENSION)
         self.folder = os.path.basename(os.path.dirname(source))
-        fn = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{entity}' if self.folder == Constants.REFERENCE_DATA_GROUP_TYPE else entity
+        fn = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{entity}' \
+            if self.folder == Constants.REFERENCE_DATA_GROUP_TYPE else entity
         wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, self.folder, fn)
         if os.path.isfile(wb_path):
             if self.overwrite:
