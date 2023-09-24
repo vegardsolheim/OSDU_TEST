@@ -235,10 +235,10 @@
       "EffectiveDateTime": "2020-02-13",
       "TerminationDateTime": "2020-02-13"
     },
-    "SectorID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "ParentReservoirEntityID": "namespace:master-data--ReservoirSegment:SomeUniqueReservoirSegmentID:",
     "CompartmentInterpretationID": "namespace:work-product-component--ReservoirCompartmentInterpretation:ReservoirCompartmentInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "CompartmentMemberIdentifier": "Example Compartment Member Identifier",
-    "ParentReservoirEntityID": "namespace:master-data--ReservoirSegment:SomeUniqueReservoirSegmentID:",
+    "SectorID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "IsIsolated": true,
     "OriginalHydrocarbonPoreVolume": 12345.6,
     "StructuralOrganizationInterpretationID": "namespace:work-product-component--StructuralOrganizationInterpretation:StructuralOrganizationInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",

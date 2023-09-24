@@ -37,6 +37,7 @@ ReservoirSegment  →  ParentReservoirEntityID
 package "master-data Entities" as MasterData <<frame>>
 {
 class "ReservoirSegment" <<master-data>> {
+ParentReservoirEntityID
 ReservoirID
 }
 class "WellboreOpening" <<master-data>> {

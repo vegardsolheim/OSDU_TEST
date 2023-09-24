@@ -1261,13 +1261,6 @@
       },
       {
         "cardinality": "1",
-        "name": "CompartmentInterpretationID",
-        "targetEntity": "ReservoirCompartmentInterpretation",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
         "name": "ParentReservoirEntityID",
         "targetEntity": "Reservoir",
         "targetGroup": "master-data",
@@ -11184,6 +11177,34 @@
         "targetEntity": "AbstractGenericReservoirUnit.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentReservoirEntityID",
+        "targetEntity": "Reservoir",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentReservoirEntityID",
+        "targetEntity": "ReservoirSegment",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CompartmentInterpretationID",
+        "targetEntity": "ReservoirCompartmentInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SectorID",
+        "targetEntity": "PersistedCollection",
+        "targetGroup": "work-product-component",
+        "type": "relation"
       },
       {
         "cardinality": "1",

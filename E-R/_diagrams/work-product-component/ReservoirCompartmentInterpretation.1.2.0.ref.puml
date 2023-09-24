@@ -27,11 +27,10 @@ package "ReservoirCompartmentInterpretation Referenced-by View" <<rectangle>>
 class "<size:16>ReservoirCompartmentInterpretation</size>" as ReservoirCompartmentInterpretation <<work-product-component>>
 left to right direction
 class "ReservoirCompartmentInterpretation" <<work-product-component>>
-package "abstract Entities" as Abstract <<frame>>
+package "master-data Entities" as MasterData <<frame>>
 {
-abstract "AbstractGenericReservoirUnit" <<abstract>> {
-Reservoir  →  CompartmentInterpretationID
-ReservoirSegment  →  CompartmentInterpretationID
+class "ReservoirSegment" <<master-data>> {
+CompartmentInterpretationID
 }
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
@@ -40,7 +39,7 @@ class "VoidageGroupInterpretation" <<work-product-component>> {
 MemberIDs[]
 }
 }
-"Abstract" -->  "ReservoirCompartmentInterpretation"
+"MasterData" -->  "ReservoirCompartmentInterpretation"
 "WorkProductComponent" -->  "ReservoirCompartmentInterpretation"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "ReservoirCompartmentInterpretation" -right-|>  "AbstractWPCGroupType"

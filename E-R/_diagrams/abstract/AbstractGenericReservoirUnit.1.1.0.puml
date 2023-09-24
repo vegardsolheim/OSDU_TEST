@@ -24,15 +24,13 @@ skinparam class {
 }
 package "AbstractGenericReservoirUnit Outgoing Relationships View" <<rectangle>>
 {
-abstract "<size:24>AbstractGenericReservoirUnit</size>" as AbstractGenericReservoirUnit <<abstract>>
+abstract "<size:16>AbstractGenericReservoirUnit</size>" as AbstractGenericReservoirUnit <<abstract>>
 class "Reservoir" <<master-data>>
 "AbstractGenericReservoirUnit" --> "1" "Reservoir" : "ParentReservoirEntityID"
 class "ReservoirSegment" <<master-data>>
 "AbstractGenericReservoirUnit" --> "1" "ReservoirSegment" : "ParentReservoirEntityID"
 class "PersistedCollection" <<work-product-component>>
 "AbstractGenericReservoirUnit" --> "1" "PersistedCollection" : "SectorID"
-class "ReservoirCompartmentInterpretation" <<work-product-component>>
-"AbstractGenericReservoirUnit" --> "1" "ReservoirCompartmentInterpretation" : "CompartmentInterpretationID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
