@@ -44,6 +44,7 @@ IsolatedInterval  →  VerticalMeasurement.VerticalCRSID
 PPFGDataset  →  VerticalMeasurement.VerticalCRSID
 PerforationInterval  →  VerticalMeasurement.VerticalCRSID
 PerforationJob  →  VerticalMeasurement.VerticalCRSID
+RockImage  →  VerticalMeasurement.VerticalCRSID
 RockSample  →  VerticalMeasurement.VerticalCRSID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalCRSID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalCRSID
