@@ -135,12 +135,7 @@
     "AuthorIDs": [
       "Example AuthorIDs"
     ],
-    "LineageAssertions": [
-      {
-        "ID": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
-        "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
-      }
-    ],
+    "LineageAssertions": [],
     "RockSampleIDs": [
       "namespace:master-data--RockSample:KKS1-CORE2-2435.97-2437:"
     ],

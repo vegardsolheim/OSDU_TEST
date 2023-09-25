@@ -55,24 +55,8 @@
     }
   ],
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
-    "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:AWSEastUSA:"
-    ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
-    "Source": "Example Data Source",
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-    "NameAliases": [
-      {
-        "AliasName": "Example AliasName",
-        "AliasNameTypeID": "namespace:reference-data--AliasNameType:RegulatoryIdentifier:",
-        "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
-      }
-    ],
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Actual:",
+    "NameAliases": [],
     "GeoContexts": [
       {
         "GeoPoliticalEntityID": "namespace:master-data--GeoPoliticalEntity:3298:",
@@ -119,7 +103,7 @@
     "WellboreID": "namespace:master-data--Wellbore:KKS1:",
     "CoringID": "namespace:master-data--Coring:SomeUniqueCoringID:",
     "ParentSampleID": "namespace:master-data--RockSample:SomeUniqueRockSampleID:",
-    "Name": "Core 2 2435.97-24397",
+    "Name": "Core 2; Sample 2; 2435.97-2437",
     "VerticalMeasurement": {
       "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalReferenceID": "ZDP",
@@ -130,17 +114,16 @@
     "DataSource": "Example Data Source",
     "SampleTypeID": "namespace:reference-data--RockSampleType:ConventionalCore:",
     "TopDepth": 2435.97,
-    "BottomDepth": 2437,
+    "BottomDepth": 2437.0,
     "SampleInterval": 0,
     "SampleAcquiredDate": "2020-02-13T09:13:15.55Z",
     "SampleStorageLocations": [
       {
-        "StorageLocationDescription": "Example StorageLocationDescription",
-        "StorageFacilityID": "namespace:master-data--StorageFacility:SomeUniqueStorageFacilityID:",
-        "StorageOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-        "EffectiveDateTime": "2020-02-13",
-        "TerminationDateTime": "2020-02-13",
-        "SampleIdentifier": "Example SampleIdentifier"
+        "SampleIdentifier": "67635841-6470-4f4a-a406-9b7e0ecc6415",
+        "StorageLocationDescription": "Chevron Sample Store, Perth, WA",
+        "StorageFacilityID": "partition-id:master-data--StorageFacility:Chevron-SampleStore-Perth-WA:",
+        "StorageOrganisationID": "partition-id:master-data--Organisation:ChevronAustraliaPtyLtd:",
+        "EffectiveDateTime": "2013-02-02"
       }
     ],
     "SampleRemarks": [
@@ -150,10 +133,10 @@
         "RemarkSource": "Core Shed"
       }
     ],
-    "SampleOwnerID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-    "SampleWeight": 0,
+    "SampleOwnerID": "namespace:master-data--Organisation:ChevronAustraliaPtyLtd:",
+    "SampleWeight": 10.1,
     "SampleLength": 1.03,
-    "SampleDiameter": 102,
+    "SampleDiameter": 0.102,
     "IsCoreSlabbed": true,
     "IsPlugCleaned": true,
     "AreCuttingsWashedAndDried": true,

@@ -153,6 +153,8 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
 ```
 </details>
 
+[Back to TOC](#TOC)
+
 #### Figure 1. Location Map
 
 ![Illustrations/KKS1-location.png](../RockSampleAnalysis/Illustrations/KKS1-location.png)
@@ -162,6 +164,8 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
 ![RockSampleAnalysisConceptualModel.png](../../../Guides/Chapters/Illustrations/12/RockSampleAnalysisConceptualModel.png)
 
 Worked examples for Well, Wellbore and Coring are provided in the [RockSampleAnalysis](../RockSampleAnalysis/README.md) README.
+
+[Back to TOC](#TOC)
 
 ## Schema Usage Guide References
 
@@ -221,6 +225,7 @@ The schema documentation for RockImage can be found
 ```
 </details>
 
+[Back to TOC](#TOC)
 
 #### Below is a complete, generated schema with example values
 
@@ -245,13 +250,7 @@ The schema documentation for RockImage can be found
     "Datasets": [
       "namespace:dataset--File.Image.JPEG:Photo-3f60865f-1c5c-413c-a721-08734eda94d9:"
     ],
-    "Artefacts": [
-      {
-        "RoleID": "namespace:reference-data--ArtefactRole:AdaptedContent:",
-        "ResourceKind": "namespace:source_name:group_type--IndividualType:0.0.0",
-        "ResourceID": "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
-      }
-    ],
+    "Artefacts": [],
     "IsExtendedLoad": true,
     "IsDiscoverable": true,
     "TechnicalAssurances": [
@@ -333,12 +332,7 @@ The schema documentation for RockImage can be found
     "AuthorIDs": [
       "Example AuthorIDs"
     ],
-    "LineageAssertions": [
-      {
-        "ID": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
-        "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
-      }
-    ],
+    "LineageAssertions": [],
     "RockSampleIDs": [
       "namespace:master-data--RockSample:KKS1-CORE2-2435.97-2437:"
     ],
@@ -370,6 +364,8 @@ The schema documentation for RockImage can be found
 ```
 </details>
 
+[Back to TOC](#TOC)
+
 ## Example RockImages
 
 Figure 3 below is an example 1-metre interval core photograph RockImage from the KKS1 wellbore. This RockImage is associated to the [RockSample.1.0.0-kks1-core2-2435.97-2437](record/RockSample.1.0.0-kks1-core2-2435.97-2437.json) RockSample record and to the [File.Image.JPEG-KKS1-CorePhoto](dataset/File.Image.JPEG-KKS1-CorePhoto.json)  dataset.
@@ -378,7 +374,9 @@ Figure 3 below is an example 1-metre interval core photograph RockImage from the
 
 ![1m Core Photograph Image](dataset/RockImage-kks1-CorePhoto-1m-Interval-2435.97-2437.jpg)
 
-Figure 4 below is an example 1 metre interval core CT (JPEG image file) RockImage from the KKS1 wellbore. This RockImage is associated to the [RockSample.1.0.0-kks1-core2-2435.97-2437](record/RockSample.1.0.0-kks1-core2-2435.97-2437.json)  RockSample record and to the [File.Image.JPEG-KKS1-CoreCT](dataset/File.Image.JPEG-KKS1-CoreCT.json)  dataset. CT parameters can be captured in the RockImage data.Remark property, for example "kV130, mA125, Slice Window 1200, Slice Level 1350"
+[Back to TOC](#TOC)
+
+Figure 4 below is an example 1-metre interval core CT (JPEG image file) RockImage from the KKS1 wellbore. This RockImage is associated to the [RockSample.1.0.0-kks1-core2-2435.97-2437](record/RockSample.1.0.0-kks1-core2-2435.97-2437.json)  RockSample record and to the [File.Image.JPEG-KKS1-CoreCT](dataset/File.Image.JPEG-KKS1-CoreCT.json)  dataset. CT parameters can be captured in the RockImage data.Remark property, for example "kV130, mA125, Slice Window 1200, Slice Level 1350"
 
 #### Figure 4. 1-metre core CT image
 
@@ -433,5 +431,185 @@ Figure 5 below is an example 4-metre interval core photograph RockImage from the
 
 #### Figure 5. 4-metre interval core photograph image
 ![4m Interval Core Photograph](dataset/RockImage-kks1-CorePhoto-4m-Interval-2434.97-2439.jpg)
+
+This example image covers multiple samples in one image.
+
+<details>
+
+<summary markdown="span">RockImage - Image of 4 Samples, <code>work-product-component--RockImage</code>.</summary>
+
+<OsduImportJSON>[Combined RockImage, full record](record/RockImage.1.0.0-kks1-4mCore-2435.97-2439-Photo.json#only.data.Datasets|RockSampleIDs|WellboreID|CoringID|RockImageTypeID|TopDepthMeasuredDepth|BaseDepthMeasuredDepth|VerticalMeasurement|DepthShiftID|ServiceCompanyID|ReferenceIdentifier|Remark|FormatInterval|TextualHeader|LightingConditionID|Magnification)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Datasets": [
+      "namespace:dataset--File.Image.JPEG:Photo-624b918f-19b4-4e4d-a232-a309b9390989:"
+    ],
+    "RockSampleIDs": [
+      "namespace:master-data--RockSample:KKS1-CORE2-2434.97-2435.97:",
+      "namespace:master-data--RockSample:KKS1-CORE2-2435.97-2437:",
+      "namespace:master-data--RockSample:KKS1-CORE2-2437-2438:",
+      "namespace:master-data--RockSample:KKS1-CORE2-2438-2439:"
+    ],
+    "WellboreID": "namespace:master-data--Wellbore:KKS1:",
+    "CoringID": "namespace:master-data--Coring:SomeUniqueCoringID:",
+    "RockImageTypeID": "namespace:reference-data--RockImageType:Photograph:",
+    "TopDepthMeasuredDepth": 2434.97,
+    "BaseDepthMeasuredDepth": 2439.0,
+    "VerticalMeasurement": {
+      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
+      "VerticalReferenceID": "ZDP",
+      "VerticalReferenceEntityID": "namespace:master-data--Wellbore:KKS1:",
+      "VerticalMeasurementDescription": "Vertical reference inherited from parent wellbore's ZDP."
+    },
+    "DepthShiftID": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "ServiceCompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+    "ReferenceIdentifier": "JOB 112",
+    "Remark": "4x1m interval. Taken in lab.",
+    "FormatInterval": 1.0,
+    "TextualHeader": [
+      "File Size: 561 kB\nFile Type: JPEG\nMIME Type: image/jpeg\nImage Width: 1476\nImage Height: 1949\nEncoding Process: Baseline DCT, Huffman coding\nBits Per Sample: 8\nColor Components: 3\nX Resolution: 1\nY Resolution: 1\nSoftware: Google\nYCbCr Sub Sampling: YCbCr4:2:0 (2 2)"
+    ],
+    "LightingConditionID": "namespace:reference-data--ImageLightingCondition:Natural:",
+    "Magnification": 1.0
+  }
+}
+```
+</details>
+
+The referenced sample records are as follows:
+
+<details>
+
+<summary markdown="span">1. RockSample 2434.97-2435.97.</summary>
+
+<OsduImportJSON>[1. RockSample, full record](record/RockSample.1.0.0-kks1-core2-2434.97-2435.97.json#only.data.WellboreID|Name|VerticalMeasurement|TopDepth|BottomDepth|SampleStorageLocations)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "WellboreID": "namespace:master-data--Wellbore:KKS1:",
+    "Name": "Core 2; Sample 1; 2434.97-2435.97",
+    "VerticalMeasurement": {
+      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
+      "VerticalReferenceID": "ZDP",
+      "VerticalReferenceEntityID": "namespace:master-data--Wellbore:KKS1:",
+      "VerticalMeasurementDescription": "Vertical reference inherited from parent wellbore's ZDP."
+    },
+    "TopDepth": 2434.97,
+    "BottomDepth": 2435.97,
+    "SampleStorageLocations": [
+      {
+        "SampleIdentifier": "3d5dba2c-4025-4184-b618-8f258ea38d04",
+        "StorageLocationDescription": "Chevron Sample Store, Perth, WA",
+        "StorageFacilityID": "partition-id:master-data--StorageFacility:Chevron-SampleStore-Perth-WA:",
+        "StorageOrganisationID": "partition-id:master-data--Organisation:ChevronAustraliaPtyLtd:",
+        "EffectiveDateTime": "2013-02-02"
+      }
+    ]
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">2. RockSample 2435.97-2437.</summary>
+
+<OsduImportJSON>[2. RockSample, full record](record/RockSample.1.0.0-kks1-core2-2435.97-2437.json#only.data.WellboreID|Name|VerticalMeasurement|TopDepth|BottomDepth|SampleStorageLocations)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "WellboreID": "namespace:master-data--Wellbore:KKS1:",
+    "Name": "Core 2; Sample 2; 2435.97-2437",
+    "VerticalMeasurement": {
+      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
+      "VerticalReferenceID": "ZDP",
+      "VerticalReferenceEntityID": "namespace:master-data--Wellbore:KKS1:",
+      "VerticalMeasurementDescription": "Vertical reference inherited from parent wellbore's ZDP."
+    },
+    "TopDepth": 2435.97,
+    "BottomDepth": 2437.0,
+    "SampleStorageLocations": [
+      {
+        "SampleIdentifier": "67635841-6470-4f4a-a406-9b7e0ecc6415",
+        "StorageLocationDescription": "Chevron Sample Store, Perth, WA",
+        "StorageFacilityID": "partition-id:master-data--StorageFacility:Chevron-SampleStore-Perth-WA:",
+        "StorageOrganisationID": "partition-id:master-data--Organisation:ChevronAustraliaPtyLtd:",
+        "EffectiveDateTime": "2013-02-02"
+      }
+    ]
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">3. RockSample 2437-2438.</summary>
+
+<OsduImportJSON>[3. RockSample, full record](record/RockSample.1.0.0-kks1-core2-2437-2438.json#only.data.WellboreID|Name|VerticalMeasurement|TopDepth|BottomDepth|SampleStorageLocations)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "WellboreID": "namespace:master-data--Wellbore:KKS1:",
+    "Name": "Core 2; Sample 3; 2437-2438",
+    "VerticalMeasurement": {
+      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
+      "VerticalReferenceID": "ZDP",
+      "VerticalReferenceEntityID": "namespace:master-data--Wellbore:KKS1:",
+      "VerticalMeasurementDescription": "Vertical reference inherited from parent wellbore's ZDP."
+    },
+    "TopDepth": 2437.0,
+    "BottomDepth": 2438.0,
+    "SampleStorageLocations": [
+      {
+        "SampleIdentifier": "6f431d05-dee4-4874-9e76-b87c81b64a89",
+        "StorageLocationDescription": "Chevron Sample Store, Perth, WA",
+        "StorageFacilityID": "partition-id:master-data--StorageFacility:Chevron-SampleStore-Perth-WA:",
+        "StorageOrganisationID": "partition-id:master-data--Organisation:ChevronAustraliaPtyLtd:",
+        "EffectiveDateTime": "2013-02-02"
+      }
+    ]
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">4. RockSample 2438-2439.</summary>
+
+<OsduImportJSON>[4. RockSample, full record](record/RockSample.1.0.0-kks1-core2-2438-2439.json#only.data.WellboreID|Name|VerticalMeasurement|TopDepth|BottomDepth|SampleStorageLocations)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "WellboreID": "namespace:master-data--Wellbore:KKS1:",
+    "Name": "Core 2; Sample 4; 2438-2439",
+    "VerticalMeasurement": {
+      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
+      "VerticalReferenceID": "ZDP",
+      "VerticalReferenceEntityID": "namespace:master-data--Wellbore:KKS1:",
+      "VerticalMeasurementDescription": "Vertical reference inherited from parent wellbore's ZDP."
+    },
+    "TopDepth": 2438.0,
+    "BottomDepth": 2439.0,
+    "SampleStorageLocations": [
+      {
+        "SampleIdentifier": "7e2963cc-7dc2-4cad-85e9-3ace5db4e7c6",
+        "StorageLocationDescription": "Chevron Sample Store, Perth, WA",
+        "StorageFacilityID": "partition-id:master-data--StorageFacility:Chevron-SampleStore-Perth-WA:",
+        "StorageOrganisationID": "partition-id:master-data--Organisation:ChevronAustraliaPtyLtd:",
+        "EffectiveDateTime": "2013-02-02"
+      }
+    ]
+  }
+}
+```
+</details>
 
 [Back to TOC](#TOC)

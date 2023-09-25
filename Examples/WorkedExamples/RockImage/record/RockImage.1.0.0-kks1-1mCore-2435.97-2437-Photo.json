@@ -55,13 +55,7 @@
     "Datasets": [
       "namespace:dataset--File.Image.JPEG:Photo-3f60865f-1c5c-413c-a721-08734eda94d9:"
     ],
-    "Artefacts": [
-      {
-        "RoleID": "namespace:reference-data--ArtefactRole:AdaptedContent:",
-        "ResourceKind": "namespace:source_name:group_type--IndividualType:0.0.0",
-        "ResourceID": "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
-      }
-    ],
+    "Artefacts": [],
     "IsExtendedLoad": true,
     "IsDiscoverable": true,
     "TechnicalAssurances": [
@@ -143,12 +137,7 @@
     "AuthorIDs": [
       "Example AuthorIDs"
     ],
-    "LineageAssertions": [
-      {
-        "ID": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
-        "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
-      }
-    ],
+    "LineageAssertions": [],
     "RockSampleIDs": [
       "namespace:master-data--RockSample:KKS1-CORE2-2435.97-2437:"
     ],
