@@ -31,7 +31,7 @@ This rank holds the list of unit interpretations:
 The Horizon sequence derives from the StratigraphicUnitInterpretation sequence:
 
 * **Horizon-0** &rarr; HorizonInterpretation &larr; StratigraphicUnitInterpretation data.ColumnStratigraphicHorizonTopID
-  * **StratigraphicUnit-0** &rarr; StratigraphicUnitInterpretation &rarr; {Local}RockVolumeFeature "Blue"
+  * **StratigraphicUnit-0** &rarr; StratigraphicUnitInterpretation &rarr; {Local}RockVolumeFeature "Orange"
 * **Horizon-1** &rarr; HorizonInterpretation &larr; StratigraphicUnitInterpretation data.ColumnStratigraphicHorizonTopID
   * **StratigraphicUnit-1** &rarr; StratigraphicUnitInterpretation &rarr; {Local}RockVolumeFeature "Blue"
 * **Horizon-2** &rarr; HorizonInterpretation &larr; StratigraphicUnitInterpretation data.ColumnStratigraphicHorizonTopID
@@ -52,7 +52,7 @@ Fluid view below:
 
 ![ReservoirFluids.png](../Illustrations/ReservoirFluids.png)
 
-Here we have three hydraulically independant fluid columns:
+Here we have three hydraulically independent fluid columns:
 
 ### Fluid Column A
 
