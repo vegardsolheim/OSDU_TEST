@@ -1610,3 +1610,6 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
 3. **Schema Fragments**
     1. [`osdu:wks:AbstractContactUserProfile.1.0.0`](./abstract/AbstractContactUserProfile.1.0.0.md), a convenience
        schema fragment combining 'by value' AbstractContact with a 'by reference' relationship to UserProfile.
+4. **Rock Image**<br>
+   Adding a new incremental schema version [`osdu:wks:work-product-component--RockImage:1.3.0`](./work-product-component/RockImage.1.3.0.md)
+   allowing a firm vertical referencing of the image depths as well as the driller's or logger's depth classification.

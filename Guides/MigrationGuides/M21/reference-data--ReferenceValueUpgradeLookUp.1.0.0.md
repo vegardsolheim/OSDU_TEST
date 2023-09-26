@@ -24,6 +24,7 @@ Changes between [osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](../
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:QuantitativeAccuracyBand | QuantitativeAccuracyBand | Reference value upgrade look-up table and usage references for QuantitativeAccuracyBand. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:SeismicMigrationType | SeismicMigrationType | Reference value upgrade look-up table and usage references for SeismicMigrationType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:SeismicWaveType | SeismicWaveType | Reference value upgrade look-up table and usage references for SeismicWaveType. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementPath | VerticalMeasurementPath | Reference value upgrade look-up table and usage references for VerticalMeasurementPath. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementType | VerticalMeasurementType | Reference value upgrade look-up table and usage references for VerticalMeasurementType. | Changes in UsingKinds |
 
 # Value Spreadsheet and Manifest
