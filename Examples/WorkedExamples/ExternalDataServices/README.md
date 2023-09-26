@@ -121,7 +121,7 @@ The `dataset--ConnectedSource.Generic` refers back to the
 
 The use of OSDU [the activity concepts](../../../E-R/abstract/AbstractProjectActivity.1.1.0.md) offers flexible
 adaptation and customizations of ConnectedSourceDataJob instances. Frequently used properties are conveniently modelled
-as properties while others are expressed via named parameters. 
+as properties while others are expressed via named parameters.
 
 For some applications it turned out that an additional schema authority identifier for the source system/platform
 instance. for this a `data.Parameter` with the Title "ConnectedSourceSchemaAuthority" was added.
@@ -167,8 +167,8 @@ instance. for this a `data.Parameter` with the Title "ConnectedSourceSchemaAutho
 
 Please note the `data.ActivityTemplateID` in the example above — this reference identifies an ActivityTemplate record,
 which defines the expected parameter details — which value type, cardinality, and potential defaults. The example
-ActivityTemplate record contains only one parameter definition, the parameter with title 
-"ConnectedSourceSchemaAuthority". 
+ActivityTemplate record contains only one parameter definition, the parameter with title
+"ConnectedSourceSchemaAuthority".
 
 <details>
 
@@ -220,12 +220,12 @@ ActivityTemplate record contains only one parameter definition, the parameter wi
 
 ### ConnectedSourceRegistryEntry as Activity
 
-Similar to ConnectedSourceDataJob, the use of OSDU 
+Similar to ConnectedSourceDataJob, the use of OSDU
 [the activity concepts](../../../E-R/abstract/AbstractProjectActivity.1.1.0.md) offers flexible
-adaptation and customizations of ConnectedSourceRegistryEntry instances. Frequently used properties are conveniently 
-modelled as properties while others are expressed via named parameters. 
+adaptation and customizations of ConnectedSourceRegistryEntry instances. Frequently used properties are conveniently
+modelled as properties while others are expressed via named parameters.
 
-At the moment no concrete examples are provided, they would, however, work similarly to the example in 
+At the moment no concrete examples are provided, they would, however, work similarly to the example in
 [ConnectedSourceDataJob](#connectedsourcedatajob-as-activity).
 
 [Back to TOC](#TOC)
@@ -237,16 +237,16 @@ At the moment no concrete examples are provided, they would, however, work simil
 Over time support for matching and value mapping has been added. One of the challenges is to match parent objects on the
 connected source system to the appropriate, existing parent in the target platform.
 
-OSDU offers ways to configure and customize the mapping via [reference-data--ParentMatchingRuleSets](../../../E-R/reference-data/ParentMatchingRuleSets.1.1.0.md).
-This reference value list is under LOCAL governance; the OSDU shipped content is only considered as an example. The 
-delivered values can, however, serve as a useful example here. 
+OSDU offers ways to configure and customize the mapping via [reference-data--ParentMatchingRuleSets](../../../E-R/reference-data/ParentMatchingRuleSets.1.2.0.md).
+This reference value list is under LOCAL governance; the OSDU shipped content is only considered as an example. The
+delivered values can, however, serve as a useful example here.
 
 ### Use Case 'Match Wellbore Parent'
 
 The example is based on the user story "The matching rules to identify a parent Well for a Wellbore in the EDS matching
-namespace". Matching rules may be defined for different sources, thus a namespace is defined to disambiguate competing 
-rules. The example uses `ExternalCatalogNamespace:EDS`, which is also repeated in the `Code`. In reality, a namespace 
-specific to the source should be defined and selected 
+namespace". Matching rules may be defined for different sources, thus a namespace is defined to disambiguate competing
+rules. The example uses `ExternalCatalogNamespace:EDS`, which is also repeated in the `Code`. In reality, a namespace
+specific to the source should be defined and selected
 ([ExternalCatalogNamespace Schema](../../../E-R/reference-data/ExternalCatalogNamespace.1.0.0.md)).
 
 
@@ -276,6 +276,10 @@ specific to the source should be defined and selected
 The rules are defined via the `MatchingRuleSets[]` array. It delivers a prioritized list of matching rules, with each
 member listing the conditions which **all** have to be satisfied (logical AND).
 
+[Back to TOC](#TOC)
+
+#### Rule 'Match by FacilityName'
+
 <details>
 
 <summary markdown="span">ParentMatchingRuleSets, MatchingRuleSets Name=MatchByFacilityName and ReplaceAttributes specifications</summary>
@@ -294,13 +298,8 @@ member listing the conditions which **all** have to be satisfied (logical AND).
             {
               "SourceProperty": "data.FacilityName",
               "TargetKind": "master-data--Well:1.0.0",
-              "TargetProperty": "data.FacilityName"
-            }
-          ],
-          "ReplaceAttributes": [
-            {
-              "SourceSystemAttribute": "master-data--Wellbore:data.WellID",
-              "TargetSystemAttribute": "master-data--Well:data.ID"
+              "TargetProperty": "data.FacilityName",
+              "ReplaceProperty": "data.WellID"
             }
           ]
         }
@@ -311,6 +310,10 @@ member listing the conditions which **all** have to be satisfied (logical AND).
 ```
 
 </details>
+
+[Back to TOC](#TOC)
+
+### Use Case 'Match WellLog's Wellbore Parent'
 
 <details>
 
@@ -330,7 +333,8 @@ member listing the conditions which **all** have to be satisfied (logical AND).
             {
               "SourceProperty": "data.Name",
               "TargetKind": "master-data--Wellbore:1.0.0",
-              "TargetProperty": "data.FacilityName"
+              "TargetProperty": "data.FacilityName",
+              "ReplaceProperty": "data.WellboreID"
             }
           ]
         },
@@ -341,7 +345,55 @@ member listing the conditions which **all** have to be satisfied (logical AND).
             {
               "SourceProperty": "data.ServiceCompanyID",
               "TargetKind": "master-data--Wellbore:1.0.0",
-              "TargetProperty": "data.InitialOperatorID:master-data--Organisation"
+              "TargetProperty": "data.InitialOperatorID",
+              "ReplaceProperty": "data.ServiceCompanyID"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
+```
+
+</details>
+
+[Back to TOC](#TOC)
+
+### Use Case 'Match Organisation to SeismicAcquisitionSurvey'
+
+<details>
+
+<summary markdown="span">ParentMatchingRuleSets, MatchingRuleSets Name=MatchByOrganisationName and Name=MatchByContractorContractorTypeID</summary>
+
+<OsduImportJSON>[ParentMatchingRuleSets manifest, full record](../../../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.2.0.json#only.ReferenceData[2].data.MatchingRuleSets)</OsduImportJSON>
+
+```json
+{
+  "ReferenceData": {
+    "data": {
+      "MatchingRuleSets": [
+        {
+          "RuleName": "MatchByOrganisationName",
+          "Description": "Match between source Operator and target OrganisationName",
+          "Conditions": [
+            {
+              "SourceProperty": "data.Operator",
+              "TargetKind": "master-data--Organisation:1.0.0",
+              "TargetProperty": "data.OrganisationName",
+              "ReplaceProperty": "data.Operator"
+            }
+          ]
+        },
+        {
+          "RuleName": "MatchByContractorContractorTypeID",
+          "Description": "Match between source ContractorTypeID and target OrganisationName",
+          "Conditions": [
+            {
+              "SourceProperty": "data.Contractors.ContractorTypeID:opendes:reference-data--ContractorType:AcquisitionContractor",
+              "TargetKind": "master-data--Organisation:1.0.0",
+              "TargetProperty": "data.OrganisationName",
+              "ReplaceProperty": "data.Contractors.ContractorOrganisationID"
             }
           ]
         }
@@ -361,9 +413,9 @@ member listing the conditions which **all** have to be satisfied (logical AND).
 ## Reference Value Mapping
 
 Reference values need to be mapped between source and target platform. OSDU offers a dedicated reference value mapping
-schema employing the 
+schema employing the
 [reference-data--ExternalReferenceValueMapping](../../../E-R/reference-data/ExternalReferenceValueMapping.1.0.0.md).
-For details, please refer to the dedicated, worked example 
+For details, please refer to the dedicated, worked example
 [Reference Value Mappings (Ingestion)](../ReferenceValueMappings/README.md)
 
 [Back to TOC](#TOC)

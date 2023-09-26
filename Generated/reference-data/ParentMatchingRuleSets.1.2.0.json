@@ -163,7 +163,7 @@
                         "TargetKind": {
                           "type": "string",
                           "title": "Target Kind",
-                          "description": "DEPRECATED: Not used, previously: The target kind to query for."
+                          "description": "The target kind to query for."
                         },
                         "TargetProperty": {
                           "type": "string",
@@ -174,7 +174,7 @@
                         "ReplaceProperty": {
                           "type": "string",
                           "title": "Replace Property",
-                          "description": "This value is used to is used to identify the source property that needs replacing in the source record."
+                          "description": "This value is used to identify the source property that needs replacing in the source record (see data.SourceKind)."
                         },
                         "NumericalTolerance": {
                           "type": "number",
@@ -193,28 +193,28 @@
                   "ReplaceAttributes": {
                     "type": "array",
                     "title": "Replace Attributes",
-                    "description": "The specifications for system attribute replacements.",
+                    "description": "DEPRECATED: Combined with Conditions, no longer in use. The specifications for system attribute replacements.",
                     "items": {
                       "type": "object",
                       "title": "ReplaceAttribute",
-                      "description": "A source and target system attribute specification to replace values.",
+                      "description": "DEPRECATED: No longer in use. A source and target system attribute specification to replace values.",
                       "properties": {
                         "SourceSystemAttribute": {
                           "type": "string",
                           "title": "SourceSystemAttribute",
-                          "description": "The source system attribute delivering the value to replace.",
+                          "description": "DEPRECATED: No longer in use. The source system attribute delivering the value to replace.",
                           "example": "master-data--Wellbore:data.WellID"
                         },
                         "TargetSystemAttribute": {
                           "type": "string",
                           "title": "TargetSystemAttribute",
-                          "description": "The target system attribute receiving the value to replace.",
+                          "description": "DEPRECATED: No longer in use. The target system attribute receiving the value to replace.",
                           "example": "master-data--Well:data.ID"
                         },
                         "Description": {
                           "type": "string",
                           "title": "Description",
-                          "description": "An optional descriptive remark explaining the purpose of the replacement.",
+                          "description": "DEPRECATED: No longer in use. An optional descriptive remark explaining the purpose of the replacement.",
                           "example": "Replace the well's data ID by the wellbore's WellID."
                         }
                       }
@@ -244,7 +244,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "LOCAL",
   "x-osdu-governance-authorities": [
     "Platform Operators"

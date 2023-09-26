@@ -78,17 +78,11 @@
         "Conditions": [
           {
             "SourceProperty": "uwi",
+            "TargetKind": "Example Target Kind",
             "TargetProperty": "data.WellUWI",
             "ReplaceProperty": "Example Replace Property",
             "NumericalTolerance": 12345.6,
             "Description": "Example Description"
-          }
-        ],
-        "ReplaceAttributes": [
-          {
-            "SourceSystemAttribute": "master-data--Wellbore:data.WellID",
-            "TargetSystemAttribute": "master-data--Well:data.ID",
-            "Description": "Replace the well's data ID by the wellbore's WellID."
           }
         ]
       }

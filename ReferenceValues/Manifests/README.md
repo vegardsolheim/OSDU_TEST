@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2023-09-26T11:04:17+00:00 UTC**
+**Youngest commit date for all manifests: 2023-09-26T15:29:18+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -191,7 +191,7 @@ There are some interdependencies between different reference value types, which 
 |ParameterKind:1.0.0|OPEN|Published|7|`23475672`|Committed|&rarr; [ParameterKind.1.0.0.xlsx](../Published/ParameterKind.1.0.0.xlsx)|&rarr; [ParameterKind.1.0.0.json](reference-data/OPEN/ParameterKind.1.0.0.json) [182]|<tt>2023&#8209;03&#8209;20T16:52:18</tt>|
 |ParameterRole:1.0.0|OPEN|Published|10|`ad1bf0bf`|Committed|&rarr; [ParameterRole.1.0.0.xlsx](../Published/ParameterRole.1.0.0.xlsx)|&rarr; [ParameterRole.1.0.0.json](reference-data/OPEN/ParameterRole.1.0.0.json) [183]|<tt>2021&#8209;06&#8209;15T11:10:32</tt>|
 |ParameterType:1.0.0|OPEN|Published|2|`ad1bf0bf`|Committed|&rarr; [ParameterType.1.0.0.xlsx](../Published/ParameterType.1.0.0.xlsx)|&rarr; [ParameterType.1.0.0.json](reference-data/OPEN/ParameterType.1.0.0.json) [184]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
-|ParentMatchingRuleSets:1.2.0|LOCAL|Authoring|3|`9ce00222`|Committed|&rarr; [ParentMatchingRuleSets.1.2.0.xlsx](../Authoring/ParentMatchingRuleSets.1.2.0.xlsx)|&rarr; [ParentMatchingRuleSets.1.2.0.json](reference-data/LOCAL/ParentMatchingRuleSets.1.2.0.json) [185]|<tt>2023&#8209;09&#8209;26T11:04:17</tt>|
+|ParentMatchingRuleSets:1.2.0|LOCAL|Authoring|3|`e4109a85`|Committed|&rarr; [ParentMatchingRuleSets.1.2.0.xlsx](../Authoring/ParentMatchingRuleSets.1.2.0.xlsx)|&rarr; [ParentMatchingRuleSets.1.2.0.json](reference-data/LOCAL/ParentMatchingRuleSets.1.2.0.json) [185]|<tt>2023&#8209;09&#8209;26T15:29:18</tt>|
 |PerforationCentralizationMethodType:1.0.0|OPEN|Published|3|`ad1bf0bf`|Committed|&rarr; [PerforationCentralizationMethodType.1.0.0.xlsx](../Published/PerforationCentralizationMethodType.1.0.0.xlsx)|&rarr; [PerforationCentralizationMethodType.1.0.0.json](reference-data/OPEN/PerforationCentralizationMethodType.1.0.0.json) [186]|<tt>2022&#8209;08&#8209;04T07:24:50</tt>|
 |PerforationConveyedMethod:1.0.0|OPEN|Published|8|`ad1bf0bf`|Committed|&rarr; [PerforationConveyedMethod.1.0.0.xlsx](../Published/PerforationConveyedMethod.1.0.0.xlsx)|&rarr; [PerforationConveyedMethod.1.0.0.json](reference-data/OPEN/PerforationConveyedMethod.1.0.0.json) [187]|<tt>2022&#8209;08&#8209;04T07:24:50</tt>|
 |PerforationGunCarrierCategory:1.0.0|FIXED|Published|3|`ad1bf0bf`|Committed|&rarr; [PerforationGunCarrierCategory.1.0.0.xlsx](../Published/PerforationGunCarrierCategory.1.0.0.xlsx)|&rarr; [PerforationGunCarrierCategory.1.0.0.json](reference-data/FIXED/PerforationGunCarrierCategory.1.0.0.json) [188]|<tt>2022&#8209;08&#8209;04T07:24:50</tt>|
