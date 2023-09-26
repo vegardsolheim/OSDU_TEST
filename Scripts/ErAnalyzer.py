@@ -128,7 +128,7 @@ class ErAnalyzer(object):
             VirtualPropertiesReport.reset()
             MigrationGuideInventory.reset()
             SchemaInfo.reset()
-            Report.ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
+            Report.reset()
             workbook_reader = ReferenceValueManifestReader(self.pub_proposed_priority)
             for entity in entities:
                 if self.__do_reporting(entity):

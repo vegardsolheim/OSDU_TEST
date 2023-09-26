@@ -98,6 +98,7 @@ SeismicFieldTraceData  →  LiveTraceOutline.SpatialParameterTypeID
 SeismicLineGeometry  →  FirstLocation.SpatialParameterTypeID
 SeismicLineGeometry  →  LastLocation.SpatialParameterTypeID
 SeismicTraceData  →  LiveTraceOutline.SpatialParameterTypeID
+SeismicTraceNavigation  →  SpatialLocation.SpatialParameterTypeID
 Wellbore  →  GeographicBottomHoleLocation.SpatialParameterTypeID
 Wellbore  →  ProjectedBottomHoleLocation.SpatialParameterTypeID
 WorkProduct  →  SpatialArea.SpatialParameterTypeID
@@ -108,6 +109,8 @@ Activity  →  SpatialArea.SpatialParameterTypeID
 Activity  →  SpatialPoint.SpatialParameterTypeID
 AquiferInterpretation  →  SpatialArea.SpatialParameterTypeID
 AquiferInterpretation  →  SpatialPoint.SpatialParameterTypeID
+CementJob  →  SpatialArea.SpatialParameterTypeID
+CementJob  →  SpatialPoint.SpatialParameterTypeID
 ColumnBasedTable  →  SpatialArea.SpatialParameterTypeID
 ColumnBasedTable  →  SpatialPoint.SpatialParameterTypeID
 DataQuality  →  SpatialArea.SpatialParameterTypeID

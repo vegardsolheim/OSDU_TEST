@@ -21,6 +21,16 @@ Describes the sequence of expected lithologic intervals for the Wellbore
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for work-product-component--PlannedLithology
+
+* Governing Domain: &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
+* Consuming Domains: &rarr; [Subsurface Reservoir](../_SubDomains/Domain-Subsurface.Reservoir.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams PlannedLithology
 
 
@@ -207,7 +217,7 @@ Describes the sequence of expected lithologic intervals for the Wellbore
 |data.GeologyIntervals[].IntervalTVDTop| |number|optional|Interval True Vertical Depth Top|True vertical depth at top of the section.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GeologyIntervals[].IntervalTVDBase| |number|optional|Interval True Vertical Depth Base|True vertical depth at base of interval.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GeologyIntervals[].LithostratigraphicIDs[] &rarr; [LithoStratigraphy](../reference-data/LithoStratigraphy.1.0.0.md)| |string|optional|Lithostratigraphic|Name of lithostratigraphy, regionally dependent.|<code>^[\w\-\.]+:reference-data\-\-LithoStratigraphy:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LithoStratigraphy](../reference-data/LithoStratigraphy.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.GeologyIntervals[].ChronostratigraphicIDs[] &rarr; [ChronoStratigraphy](../reference-data/ChronoStratigraphy.1.0.0.md)| |string|optional|Chronostratigraphic|Chronostratigraphic classification.|<code>^[\w\-\.]+:reference-data\-\-ChronoStratigraphy:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ChronoStratigraphy](../reference-data/ChronoStratigraphy.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.GeologyIntervals[].ChronostratigraphicIDs[] &rarr; [ChronoStratigraphy](../reference-data/ChronoStratigraphy.1.1.0.md)| |string|optional|Chronostratigraphic|Chronostratigraphic classification.|<code>^[\w\-\.]+:reference-data\-\-ChronoStratigraphy:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ChronoStratigraphy](../reference-data/ChronoStratigraphy.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GeologyIntervals[].Description| |string|optional|Description|Description of item and details.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GeologyIntervals[].ReferenceWellboreTrajectoryID &rarr; [WellboreTrajectory](WellboreTrajectory.1.3.0.md)| |string|optional|Reference Wellbore Trajectory ID|Identifier of the reference trajectory for TVD measurements|<code>^[\w\-\.]+:work-product-component\-\-WellboreTrajectory:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreTrajectory](WellboreTrajectory.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GeologyIntervals[].ReferenceDatum| |string|optional|Reference Datum|Description of the Reference Datum used for Depth Measurement|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

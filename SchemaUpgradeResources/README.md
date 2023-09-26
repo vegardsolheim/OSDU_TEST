@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 287 configurations defined.
+There are 292 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -61,6 +61,7 @@ There are 287 configurations defined.
 |[osdu:wks:master-data--Rig:1.2.0](master-data/Rig.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--RigUtilization:1.1.0](master-data/RigUtilization.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Risk:1.1.0](master-data/Risk.1.1.0.json)|_Default_|
+|[osdu:wks:master-data--Risk:1.2.0](master-data/Risk.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--RockSample:1.1.0](master-data/RockSample.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--RockVolumeFeature:1.1.0](master-data/RockVolumeFeature.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0](master-data/Seismic2DInterpretationSet.1.1.0.json)|_Default_|
@@ -99,6 +100,7 @@ There are 287 configurations defined.
 |[osdu:wks:reference-data--ActivityType:1.0.1](reference-data/ActivityType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--AdditiveType:1.0.1](reference-data/AdditiveType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--BitType:1.0.1](reference-data/BitType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--ChronoStratigraphy:1.1.0](reference-data/ChronoStratigraphy.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--ConventionalCoreType:1.0.1](reference-data/ConventionalCoreType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0](reference-data/CoordinateReferenceSystem.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--CoordinateTransformation:1.1.0](reference-data/CoordinateTransformation.1.1.0.json)|_Default_|
@@ -134,6 +136,7 @@ There are 287 configurations defined.
 |[osdu:wks:reference-data--SeismicProcessingStageType:1.0.1](reference-data/SeismicProcessingStageType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicWaveType:1.0.1](reference-data/SeismicWaveType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SidewallCoreType:1.0.1](reference-data/SidewallCoreType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0](reference-data/StratigraphicColumnRankUnitType.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--TubularComponentType:1.1.0](reference-data/TubularComponentType.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--ValueChainStatusType:1.0.1](reference-data/ValueChainStatusType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1](reference-data/VelocityAnalysisMethod.1.0.1.json)|_Default_|
@@ -221,6 +224,7 @@ There are 287 configurations defined.
 |[osdu:wks:work-product-component--RockFluidUnitInterpretation:1.2.0](work-product-component/RockFluidUnitInterpretation.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--RockImage:1.1.0](work-product-component/RockImage.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--RockImage:1.2.0](work-product-component/RockImage.1.2.0.json)|_Default_|
+|[osdu:wks:work-product-component--RockImage:1.3.0](work-product-component/RockImage.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--RockSampleAnalysis:1.1.0](work-product-component/RockSampleAnalysis.1.1.0.json)|**Customized**|
 |[osdu:wks:work-product-component--RockSampleAnalysis:1.2.0](work-product-component/RockSampleAnalysis.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--RockSampleAnalysis:1.3.0](work-product-component/RockSampleAnalysis.1.3.0.json)|_Default_|
@@ -245,6 +249,7 @@ There are 287 configurations defined.
 |[osdu:wks:work-product-component--SeismicTraceData:1.3.0](work-product-component/SeismicTraceData.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicTraceData:1.4.0](work-product-component/SeismicTraceData.1.4.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicTraceData:1.5.0](work-product-component/SeismicTraceData.1.5.0.json)|_Default_|
+|[osdu:wks:work-product-component--SeismicTraceData:1.5.1](work-product-component/SeismicTraceData.1.5.1.json)|_Default_|
 |[osdu:wks:work-product-component--SoilGasMonitoring:1.1.0](work-product-component/SoilGasMonitoring.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--StratigraphicColumn:1.1.0](work-product-component/StratigraphicColumn.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--StratigraphicColumn:1.2.0](work-product-component/StratigraphicColumn.1.2.0.json)|_Default_|

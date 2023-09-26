@@ -349,6 +349,8 @@ class ExcelProposalParser(object):
             ProposalConstants.HDR_OBJ[ProposalConstants.HDR_GOV_AUTHORITIES])
         supported_formats = self.pps.header_obj_values.get(
             ProposalConstants.HDR_OBJ[ProposalConstants.HDR_SUPPORTED_FORMATS])
+        superseding_kind = self.pps.header_obj_values.get(
+            ProposalConstants.HDR_OBJ[ProposalConstants.HDR_SUPERSEDING_KIND])
         self.schema = {
             Constants.OSDU_REVIEW_STATUS: self.pps.approval_state,
             Constants.X_SUPPORTED_FORMATS: [],
@@ -368,9 +370,9 @@ class ExcelProposalParser(object):
             ),
             Constants.TYPE: Constants.OBJECT,
         }
-        self.__set_governance(gov_model, gov_authorities, supported_formats)
+        self.__set_governance(gov_model, gov_authorities, supported_formats, superseding_kind)
 
-    def __set_governance(self, gov_model, gov_authorities, supported_formats):
+    def __set_governance(self, gov_model, gov_authorities, supported_formats, superseding_kind):
         if gov_model is None:
             self.schema = self.__delete_schema_key(self.schema, Constants.X_GOVERNANCE_MODEL)
         elif isinstance(gov_model, str):
@@ -385,6 +387,8 @@ class ExcelProposalParser(object):
         else:
             formats = supported_formats.split(Constants.WORKBOOK_ARRAY_SEPARATOR)
             self.schema[Constants.X_SUPPORTED_FORMATS] = formats
+        if superseding_kind:
+            self.schema[Constants.X_OSDU_SUPERSEDING_KIND] = superseding_kind
 
     @staticmethod
     def __delete_schema_key(schema: dict, key: str) -> dict:

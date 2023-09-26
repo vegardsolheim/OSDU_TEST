@@ -21,6 +21,22 @@ A measured depth range within a Wellbore that is constructed to put the Wellbore
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for master-data--WellboreOpening
+
+* Governing Domain: &rarr; [Well Wellbore](../_SubDomains/Domain-Well.Wellbore.md)
+* Consuming Domains:
+  * &rarr; [Subsurface](../_SubDomains/Domain-Subsurface.md)
+  * &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
+  * &rarr; [Subsurface Reservoir](../_SubDomains/Domain-Subsurface.Reservoir.md)
+  * &rarr; [Production ProductionAccounting](../_SubDomains/Domain-Production.ProductionAccounting.md)
+  * &rarr; [Production ProductionOptimization](../_SubDomains/Domain-Production.ProductionOptimization.md)
+  * &rarr; [Production ProductionForecast](../_SubDomains/Domain-Production.ProductionForecast.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams WellboreOpening
 
 
@@ -186,6 +202,7 @@ A measured depth range within a Wellbore that is constructed to put the Wellbore
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | SqueezeWellboreOpeningID[] | many (as array) |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

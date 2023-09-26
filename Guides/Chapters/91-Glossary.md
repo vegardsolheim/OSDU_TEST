@@ -10,7 +10,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="4D"></a>
 * **4D**<br>
   (OSDU Seismic) 3D seismic data that is acquired to assess changes in the subsurface over time and is accomplished by acquiring new 3D seismic over an existing 3D survey, typically using the previous 3D survey geometry<br>
-    &rarr; _OSDU types/schemas:_ [master-data--SeismicAcquisitionSurvey](../../E-R/master-data/SeismicAcquisitionSurvey.1.4.0.md), [master-data--SeismicProcessingProject](../../E-R/master-data/SeismicProcessingProject.1.3.0.md), [work-product-component--SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.5.0.md), [work-product-component--TimeSeries](../../E-R/work-product-component/TimeSeries.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--SeismicAcquisitionSurvey](../../E-R/master-data/SeismicAcquisitionSurvey.1.4.0.md), [master-data--SeismicProcessingProject](../../E-R/master-data/SeismicProcessingProject.1.3.0.md), [work-product-component--SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.5.1.md), [work-product-component--TimeSeries](../../E-R/work-product-component/TimeSeries.1.2.0.md)
 
 Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
@@ -167,6 +167,22 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Bin Grid Definition Method Type**<br>
   (OSDU entity type **BinGridDefinitionMethodType** in group-type reference-data) Description: _Mathematical model describing generation of nodes for a regular grid.  Either 4 corner points using perspective transformation or P6 for origin and direction using affine operation._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--BinGridDefinitionMethodType](../../E-R/reference-data/BinGridDefinitionMethodType.1.0.0.md)
+<a name="Biostratigraphic-Count-Methods"></a>
+* **Biostratigraphic Count Methods**<br>
+  (OSDU entity type **BiostratigraphicCountMethods** in group-type reference-data) Description: _Methodology used  for counting fossil occurrences._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BiostratigraphicCountMethods](../../E-R/reference-data/BiostratigraphicCountMethods.1.0.0.md)
+<a name="Biostratigraphic-Discipline"></a>
+* **Biostratigraphic Discipline**<br>
+  (OSDU entity type **BiostratigraphicDiscipline** in group-type reference-data) Description: _List of biostratigraphic disciplines which are defined by the fossil group analysed, e.g., palynology._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BiostratigraphicDiscipline](../../E-R/reference-data/BiostratigraphicDiscipline.1.0.0.md)
+<a name="Biostratigraphic-Event-Type"></a>
+* **Biostratigraphic Event Type**<br>
+  (OSDU entity type **BiostratigraphicEventType** in group-type reference-data) Description: _Definitions of various types of biostratigraphic events, such as the first downhole occurrence of an event taxa._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BiostratigraphicEventType](../../E-R/reference-data/BiostratigraphicEventType.1.0.0.md)
+<a name="Biozone"></a>
+* **Biozone**<br>
+  (OSDU entity type **Biozone** in group-type reference-data) Description: _Biostratigraphically defined type of WellboreIntervalSet defined by marker bio-events. Reference list of published biozones with defined age per zone. Various biozone schemas can be assigned per region._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--Biozone](../../E-R/reference-data/Biozone.1.0.0.md)
 <a name="Bit-Dull-Code"></a>
 * **Bit Dull Code**<br>
   (OSDU entity type **BitDullCode** in group-type reference-data) Description: _The IADC bit dull codes_<br>
@@ -248,18 +264,130 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Cell Shape Type**<br>
   (OSDU entity type **CellShapeType** in group-type reference-data) Description: _An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, pyramidal, prism, hexahedral, polyhedral._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--CellShapeType](../../E-R/reference-data/CellShapeType.1.0.0.md)
+<a name="Cement-Constant-Gas-Method"></a>
+* **Cement Constant Gas Method**<br>
+  (OSDU entity type **CementConstantGasMethod** in group-type reference-data) Description: _Constant gas ratio method for measuring average density._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementConstantGasMethod](../../E-R/reference-data/CementConstantGasMethod.1.0.0.md)
+<a name="Cement-Eval-Log-Type"></a>
+* **Cement Eval Log Type**<br>
+  (OSDU entity type **CementEvalLogType** in group-type reference-data) Description: _The type of Cement evaluation logging tool._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementEvalLogType](../../E-R/reference-data/CementEvalLogType.1.0.0.md)
+<a name="Cement-Excess-Vol-Calc-Method"></a>
+* **Cement Excess Vol Calc Method**<br>
+  (OSDU entity type **CementExcessVolCalcMethod** in group-type reference-data) Description: _The method used to derive the planned excess volume of Cement slurry pumped. The method is not limited to measurements or software simulations._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementExcessVolCalcMethod](../../E-R/reference-data/CementExcessVolCalcMethod.1.0.0.md)
+<a name="Cement-Fluid-Product-Name"></a>
+* **Cement Fluid Product Name**<br>
+  (OSDU entity type **CementFluidProductName** in group-type reference-data) Description: _The vendor product name of the Cementing Fluid._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementFluidProductName](../../E-R/reference-data/CementFluidProductName.1.0.0.md)
+<a name="Cement-Fluid-Type"></a>
+* **Cement Fluid Type**<br>
+  (OSDU entity type **CementFluidType** in group-type reference-data) Description: _High-level type definition of the main fluid types used during a Cement job (includes circulation pre- and post-pumping of Cement slurry)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementFluidType](../../E-R/reference-data/CementFluidType.1.0.0.md)
+<a name="Cement-Gas-Foam-Type"></a>
+* **Cement Gas Foam Type**<br>
+  (OSDU entity type **CementGasFoamType** in group-type reference-data) Description: _Type of Gas foam Cement (for foam Cementing jobs)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementGasFoamType](../../E-R/reference-data/CementGasFoamType.1.0.0.md)
+<a name="Cement-Job"></a>
+* **Cement Job**<br>
+  (OSDU entity type **CementJob** in group-type work-product-component) Description: _An actual single cement job post-job report/description/summary._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--CementJob](../../E-R/work-product-component/CementJob.1.0.0.md)
+<a name="Cement-Job-Quality"></a>
+* **Cement Job Quality**<br>
+  (OSDU entity type **CementJobQuality** in group-type reference-data) Description: _Cement Job Quality Assessment - A post-job assessment of the quality of the cement job (open assessment method)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementJobQuality](../../E-R/reference-data/CementJobQuality.1.0.0.md)
 <a name="Cement-Job-Type"></a>
 * **Cement Job Type**<br>
   (OSDU entity type **CementJobType** in group-type reference-data) Description: _A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--CementJobType](../../E-R/reference-data/CementJobType.1.0.0.md)
+<a name="Cement-Mass-Unit-Type"></a>
+* **Cement Mass Unit Type**<br>
+  (OSDU entity type **CementMassUnitType** in group-type reference-data) Description: _Cement Mass unit type to be defined to give necessary context to other volume and mass calculations._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementMassUnitType](../../E-R/reference-data/CementMassUnitType.1.0.0.md)
+<a name="Cement-Mix-Fluid-Type"></a>
+* **Cement Mix Fluid Type**<br>
+  (OSDU entity type **CementMixFluidType** in group-type reference-data) Description: _High-level definition of the Cement slurry mixing fluid type._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementMixFluidType](../../E-R/reference-data/CementMixFluidType.1.0.0.md)
+<a name="Cement-Mud-Type"></a>
+* **Cement Mud Type**<br>
+  (OSDU entity type **CementMudType** in group-type reference-data) Description: _Sub-level type definition of one (of potentially several) mud systems used during the cement job._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementMudType](../../E-R/reference-data/CementMudType.1.0.0.md)
+<a name="Cement-Placement-Method"></a>
+* **Cement Placement Method**<br>
+  (OSDU entity type **CementPlacementMethod** in group-type reference-data) Description: _Further details on the Cement plug placement methods (pump and pull, or balanced)  or chosen circulation path (reverse or forward)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementPlacementMethod](../../E-R/reference-data/CementPlacementMethod.1.0.0.md)
+<a name="Cement-Plug-Base-Support-Type"></a>
+* **Cement Plug Base Support Type**<br>
+  (OSDU entity type **CementPlugBaseSupportType** in group-type reference-data) Description: _The technology used to support the base of the Plug slurry._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementPlugBaseSupportType](../../E-R/reference-data/CementPlugBaseSupportType.1.0.0.md)
+<a name="Cement-Plug-Status-Type"></a>
+* **Cement Plug Status Type**<br>
+  (OSDU entity type **CementPlugStatusType** in group-type reference-data) Description: _A status attribute of the Cement plug (whether it is installed in place or has since changed status, including drill out, dressed, etc.)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementPlugStatusType](../../E-R/reference-data/CementPlugStatusType.1.0.0.md)
+<a name="Cement-Plug-Type"></a>
+* **Cement Plug Type**<br>
+  (OSDU entity type **CementPlugType** in group-type reference-data) Description: _The type of stage Cement if of type 'plug'. Closely tied with the Cement plug objective._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementPlugType](../../E-R/reference-data/CementPlugType.1.0.0.md)
+<a name="Cement-Pump-Equipment-Type"></a>
+* **Cement Pump Equipment Type**<br>
+  (OSDU entity type **CementPumpEquipmentType** in group-type reference-data) Description: _Equipment pumping the fluid (whether stationary or mobile)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementPumpEquipmentType](../../E-R/reference-data/CementPumpEquipmentType.1.0.0.md)
+<a name="Cement-Pump-Through-Equipment-Type"></a>
+* **Cement Pump Through Equipment Type**<br>
+  (OSDU entity type **CementPumpThroughEquipmentType** in group-type reference-data) Description: _Main surface pump-through equipment (also referred to as 'line-up')._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementPumpThroughEquipmentType](../../E-R/reference-data/CementPumpThroughEquipmentType.1.0.0.md)
+<a name="Cement-Shoe-Test-Type"></a>
+* **Cement Shoe Test Type**<br>
+  (OSDU entity type **CementShoeTestType** in group-type reference-data) Description: _Type of (pressure) test to determine the strength of the Cement surrounding the shoe (after drill-out)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementShoeTestType](../../E-R/reference-data/CementShoeTestType.1.0.0.md)
+<a name="Cement-Slurry-Class"></a>
+* **Cement Slurry Class**<br>
+  (OSDU entity type **CementSlurryClass** in group-type reference-data) Description: _Cement slurry classes from Class A-H and unique blends like Diacell, Microsphere Blend._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementSlurryClass](../../E-R/reference-data/CementSlurryClass.1.0.0.md)
+<a name="Cement-Slurry-Mix-Method"></a>
+* **Cement Slurry Mix Method**<br>
+  (OSDU entity type **CementSlurryMixMethod** in group-type reference-data) Description: _The method used to mix the Cement Slurry._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementSlurryMixMethod](../../E-R/reference-data/CementSlurryMixMethod.1.0.0.md)
+<a name="Cement-Slurry-Type"></a>
+* **Cement Slurry Type**<br>
+  (OSDU entity type **CementSlurryType** in group-type reference-data) Description: _High-level definition of the slurry type, which often relates to the objective of the Cement slurry._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementSlurryType](../../E-R/reference-data/CementSlurryType.1.0.0.md)
+<a name="Cement-Squeeze-Method"></a>
+* **Cement Squeeze Method**<br>
+  (OSDU entity type **CementSqueezeMethod** in group-type reference-data) Description: _Method used to achieve squeeze._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementSqueezeMethod](../../E-R/reference-data/CementSqueezeMethod.1.0.0.md)
+<a name="Cement-Squeeze-Objective"></a>
+* **Cement Squeeze Objective**<br>
+  (OSDU entity type **CementSqueezeObjective** in group-type reference-data) Description: _Cement Squeeze Objective - Defines the objective of the Cement Squeeze job._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementSqueezeObjective](../../E-R/reference-data/CementSqueezeObjective.1.0.0.md)
+<a name="Cement-Squeeze-Type"></a>
+* **Cement Squeeze Type**<br>
+  (OSDU entity type **CementSqueezeType** in group-type reference-data) Description: _The method used to perform the Cement squeeze._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementSqueezeType](../../E-R/reference-data/CementSqueezeType.1.0.0.md)
+<a name="Cement-Stage-Type"></a>
+* **Cement Stage Type**<br>
+  (OSDU entity type **CementStageType** in group-type reference-data) Description: _Defines the Cement job stage(s). Allows combination of several stages for one Cement Job. Most conventional jobs constitute one stage._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementStageType](../../E-R/reference-data/CementStageType.1.0.0.md)
+<a name="Cement-TOC-Locate-Method"></a>
+* **Cement TOC Locate Method**<br>
+  (OSDU entity type **CementTOCLocateMethod** in group-type reference-data) Description: _Method of determining/measuring or estimating/calculating the Top Of Cement (TOC). TOC is the top of the Cement column._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementTOCLocateMethod](../../E-R/reference-data/CementTOCLocateMethod.1.0.0.md)
+<a name="Cement-Tool-Type"></a>
+* **Cement Tool Type**<br>
+  (OSDU entity type **CementToolType** in group-type reference-data) Description: _Tool type used during Cementing._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CementToolType](../../E-R/reference-data/CementToolType.1.0.0.md)
 <a name="Channel"></a>
 * **Channel**<br>
   (ProspectType) Reservoir is sand fill in a river channel. Channel is represented as ProspectType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoProspectContext](../../E-R/abstract/AbstractGeoProspectContext.1.0.0.md), [master-data--Prospect](../../E-R/master-data/Prospect.1.1.0.md)
+<a name="Chrono-Stratigraphic-Scheme"></a>
+* **Chrono Stratigraphic Scheme**<br>
+  (OSDU entity type **ChronoStratigraphicScheme** in group-type reference-data) Description: _ChronoStratigraphicScheme defines a scheme, which groups ChronoStratigraphy records into a consistent set. The schemes are associated to well-known publications._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ChronoStratigraphicScheme](../../E-R/reference-data/ChronoStratigraphicScheme.1.0.0.md)
 <a name="Chrono-Stratigraphy"></a>
 * **Chrono Stratigraphy**<br>
   (OSDU entity type **ChronoStratigraphy** in group-type reference-data) Description: _The reference value type for Chronostratigraphic classification. The purpose of chronostratigraphic classification is to organize systematically the rocks forming the Earth's crust into named units (chronostratigraphic units) that represent intervals of geologic time (geochronologic units) to serve as references in narratives about Earth history including the evolution of life. Records of this kind represent chronostratigraphic units, i.e., bodies of rocks that include all rocks representative of a specific interval of geologic time, and only this time span. Chronostratigraphic units are bounded by isochronous horizons which mark specific moments of geological time. The rank (via data.ChronostratigraphicHierarchy) and relative magnitude of the units in the chronostratigraphic hierarchy are a function of the durations they represent._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ChronoStratigraphy](../../E-R/reference-data/ChronoStratigraphy.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--ChronoStratigraphy](../../E-R/reference-data/ChronoStratigraphy.1.1.0.md)
 <a name="City"></a>
 * **City**<br>
   (GeoPoliticalEntityType) Area governed by a City-like related system.City is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -773,6 +901,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **File Seismic Histogram**<br>
   (OSDU entity type **File.SeismicHistogram** in group-type dataset) Description: _Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms._<br>
     &rarr; _OSDU types/schemas:_ [dataset--File.SeismicHistogram](../../E-R/dataset/File.SeismicHistogram.1.0.0.md)
+<a name="File-Seismic-Line-Geometry"></a>
+* **File Seismic Line Geometry**<br>
+  (OSDU entity type **File.SeismicLineGeometry** in group-type dataset) Description: _A dedicated dataset type referring to seismic 2D line geometry. The associated file format is content--TraceNavigation._<br>
+    &rarr; _OSDU types/schemas:_ [dataset--File.SeismicLineGeometry](../../E-R/dataset/File.SeismicLineGeometry.1.0.0.md)
 <a name="File-WITSML"></a>
 * **File WITSML**<br>
   (OSDU entity type **File.WITSML** in group-type dataset) Description: _Schema describing a WITSML file resource._<br>
@@ -785,6 +917,26 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **FIXED**<br>
   (OSDU Reference Value Governance) A reference value governance mode for enumeration-like reference value lists, which are not intended to be extended.<br>
     &rarr; _Schema Usage Guide:_ [2.2 Reference Data](02-GroupType.md#22-reference-data), [Appendix D.3.6 Reference Value Governance Definition](93-OSDU-Schemas.md#appendix-d36-reference-value-governance-definition)
+<a name="Fluid-Additive-Conc-Unit-Of-Measure"></a>
+* **Fluid Additive Conc Unit Of Measure**<br>
+  (OSDU entity type **FluidAdditiveConcUnitOfMeasure** in group-type reference-data) Description: _Fluid Additive Concentration Unit of Measure - Unit of measurement for the selected Additive concentration._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidAdditiveConcUnitOfMeasure](../../E-R/reference-data/FluidAdditiveConcUnitOfMeasure.1.0.0.md)
+<a name="Fluid-Additive-Concentration-Type"></a>
+* **Fluid Additive Concentration Type**<br>
+  (OSDU entity type **FluidAdditiveConcentrationType** in group-type reference-data) Description: _Fluid Additive Concentration Type - Percentage concentration of additive in fluid and basis for that percentage representation._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidAdditiveConcentrationType](../../E-R/reference-data/FluidAdditiveConcentrationType.1.0.0.md)
+<a name="Fluid-Additive-Formulation-Type"></a>
+* **Fluid Additive Formulation Type**<br>
+  (OSDU entity type **FluidAdditiveFormulationType** in group-type reference-data) Description: _Fluid Additive Formulation Type - Whether wet or dry._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidAdditiveFormulationType](../../E-R/reference-data/FluidAdditiveFormulationType.1.0.0.md)
+<a name="Fluid-Additive-Name"></a>
+* **Fluid Additive Name**<br>
+  (OSDU entity type **FluidAdditiveName** in group-type reference-data) Description: _Any additive added to any fluid defined as part of the cement job._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidAdditiveName](../../E-R/reference-data/FluidAdditiveName.1.0.0.md)
+<a name="Fluid-Additive-Unit-Of-Measure"></a>
+* **Fluid Additive Unit Of Measure**<br>
+  (OSDU entity type **FluidAdditiveUnitOfMeasure** in group-type reference-data) Description: _Fluid Additive Unit Of Measure - Definition of the additive unit of measure._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidAdditiveUnitOfMeasure](../../E-R/reference-data/FluidAdditiveUnitOfMeasure.1.0.0.md)
 <a name="Fluid-Boundary-Interpretation"></a>
 * **Fluid Boundary Interpretation**<br>
   (OSDU entity type **FluidBoundaryInterpretation** in group-type work-product-component) Description: _FluidBoundary information  associated to Fluid boundary-related objects  (planes, triangulated surfaces)_<br>
@@ -793,6 +945,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Fluid Contact Type**<br>
   (OSDU entity type **FluidContactType** in group-type reference-data) Description: _Describes the kind of contact of this boundary._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--FluidContactType](../../E-R/reference-data/FluidContactType.1.0.0.md)
+<a name="Fluid-Density-Measurement-Method"></a>
+* **Fluid Density Measurement Method**<br>
+  (OSDU entity type **FluidDensityMeasurementMethod** in group-type reference-data) Description: _Fluid density measurement methods whether downhole or surface, automatic or manual._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidDensityMeasurementMethod](../../E-R/reference-data/FluidDensityMeasurementMethod.1.0.0.md)
 <a name="Fluid-Phase-Type"></a>
 * **Fluid Phase Type**<br>
   (OSDU entity type **FluidPhaseType** in group-type reference-data) Description: _The fluid phase present in a geological unit's pore space. Examples: aquifer, gas cap, oil column, etc._<br>
@@ -809,6 +965,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Fluid Rheological Model Type**<br>
   (OSDU entity type **FluidRheologicalModelType** in group-type reference-data) Description: _Mathematical model used in cement calculations_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--FluidRheologicalModelType](../../E-R/reference-data/FluidRheologicalModelType.1.0.1.md)
+<a name="Fluid-Rheometer-Temp-Direction"></a>
+* **Fluid Rheometer Temp Direction**<br>
+  (OSDU entity type **FluidRheometerTempDirection** in group-type reference-data) Description: _The temperature trend when rheometer readings are taken._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FluidRheometerTempDirection](../../E-R/reference-data/FluidRheometerTempDirection.1.0.0.md)
 <a name="Fluid-Role"></a>
 * **Fluid Role**<br>
   (OSDU entity type **FluidRole** in group-type reference-data) Description: _Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid_<br>
@@ -872,6 +1032,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Formation Pressure Test Type**<br>
   (OSDU entity type **FormationPressureTestType** in group-type reference-data) Description: _FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Off Test, Extended Leak Off Test_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--FormationPressureTestType](../../E-R/reference-data/FormationPressureTestType.1.0.0.md)
+<a name="Fossil-Preservation"></a>
+* **Fossil Preservation**<br>
+  (OSDU entity type **FossilPreservation** in group-type reference-data) Description: _Descriptive terms for the quality and condition of fossils within a sample._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FossilPreservation](../../E-R/reference-data/FossilPreservation.1.0.0.md)
+<a name="Fossil-Recovery"></a>
+* **Fossil Recovery**<br>
+  (OSDU entity type **FossilRecovery** in group-type reference-data) Description: _Descriptive terms for the quantity of fossils within a sample._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FossilRecovery](../../E-R/reference-data/FossilRecovery.1.0.0.md)
 <a name="Framework"></a>
 * **Framework**<br>
   A framework is a structure of assumptions, values, principles, and rules that holds together the ideas comprising a broad concept.  In some cases, a framework may be supported by implementation to facilitate adherence to these values, principles and rules; however, the enduring element of the framework are the ideas.
@@ -1387,6 +1555,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Organisation Type**<br>
   (OSDU entity type **OrganisationType** in group-type reference-data) Description: _A general category of an enterprise,  government or other industrial group._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--OrganisationType](../../E-R/reference-data/OrganisationType.1.0.0.md)
+<a name="Osdu-Domain"></a>
+* **Osdu Domain**<br>
+  (OSDU entity type **OsduDomain** in group-type reference-data) Description: _A multi-level domain hierarchy with a domain definition in description._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--OsduDomain](../../E-R/reference-data/OsduDomain.1.0.0.md)
 <a name="OSDU-Json-Extensions"></a>
 * **OSDU Json Extensions**<br>
   (OSDU entity type **OSDUJsonExtensions** in group-type reference-data) Description: _These records build the catalog of OSDU JSON extensions tags, which are known to the system._<br>
@@ -1888,8 +2060,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [master-data--RigUtilization](../../E-R/master-data/RigUtilization.1.1.0.md)
 <a name="Risk"></a>
 * **Risk**<br>
-  (OSDU entity type **Risk** in group-type master-data) Description: _Possible risk potentially encountered during the run of a drilling program or a single string run._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--Risk](../../E-R/master-data/Risk.1.1.0.md)
+  (OSDU entity type **Risk** in group-type master-data) Description: _The exposure to the possibility of loss, injury, or other adverse or unwelcome circumstance; a chance or situation involving such a possibility. For example, the possible loss, injury, or other adverse or unwelcome circumstance encountered during the run of a drilling program or a single drilling string run._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--Risk](../../E-R/master-data/Risk.1.2.0.md)
 <a name="Risk-Category"></a>
 * **Risk Category**<br>
   (OSDU entity type **RiskCategory** in group-type reference-data) Description: _Proposed reference values: hydraulics, mechanical, time related, wellbore stability, directional drilling, bit, equipment failure, completion, casing, other, HSE, unknown_<br>
@@ -1933,7 +2105,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Rock-Image"></a>
 * **Rock Image**<br>
   (OSDU entity type **RockImage** in group-type work-product-component) Description: _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--RockImage](../../E-R/work-product-component/RockImage.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--RockImage](../../E-R/work-product-component/RockImage.1.3.0.md)
 <a name="Rock-Image-Type"></a>
 * **Rock Image Type**<br>
   (OSDU entity type **RockImageType** in group-type reference-data) Description: _The type of image taken of a rock sample. For example a photograph or CT image_<br>
@@ -2143,7 +2315,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Seismic-Trace-Data"></a>
 * **Seismic Trace Data**<br>
   (OSDU entity type **SeismicTraceData** in group-type work-product-component) Description: _A single logical dataset containing seismic samples._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.5.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.5.1.md)
 <a name="Seismic-Trace-Data-Dimensionality-Type"></a>
 * **Seismic Trace Data Dimensionality Type**<br>
   (OSDU entity type **SeismicTraceDataDimensionalityType** in group-type reference-data) Description: _The dimensionality of trace data sets (not as acquired but as in the dataset), such as 2D, 3D, 4D._<br>
@@ -2278,7 +2450,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Stratigraphic-Column-Rank-Unit-Type"></a>
 * **Stratigraphic Column Rank Unit Type**<br>
   (OSDU entity type **StratigraphicColumnRankUnitType** in group-type reference-data) Description: _The reference value type defining a column position in a stratigraphic chart, which is ordered by rank (increasing from left to right)._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--StratigraphicColumnRankUnitType](../../E-R/reference-data/StratigraphicColumnRankUnitType.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--StratigraphicColumnRankUnitType](../../E-R/reference-data/StratigraphicColumnRankUnitType.1.1.0.md)
 <a name="Stratigraphic-Column-Validity-Area-Type"></a>
 * **Stratigraphic Column Validity Area Type**<br>
   (OSDU entity type **StratigraphicColumnValidityAreaType** in group-type reference-data) Description: _Member where the custom stratigraphic column has been produced._<br>
@@ -2383,7 +2555,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Timelapse-Seismic"></a>
 * **Timelapse Seismic**<br>
   (OSDU Seismic) Seismic that is acquired to assess changes in the subsurface over time and is accomplished by acquiring new seismic over an existing survey, typically using the previous survey acquisition geometry.<br>
-    &rarr; _OSDU types/schemas:_ [master-data--SeismicAcquisitionSurvey](../../E-R/master-data/SeismicAcquisitionSurvey.1.4.0.md), [master-data--SeismicProcessingProject](../../E-R/master-data/SeismicProcessingProject.1.3.0.md), [work-product-component--SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.5.0.md), [work-product-component--TimeSeries](../../E-R/work-product-component/TimeSeries.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--SeismicAcquisitionSurvey](../../E-R/master-data/SeismicAcquisitionSurvey.1.4.0.md), [master-data--SeismicProcessingProject](../../E-R/master-data/SeismicProcessingProject.1.3.0.md), [work-product-component--SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.5.1.md), [work-product-component--TimeSeries](../../E-R/work-product-component/TimeSeries.1.2.0.md)
 <a name="Town"></a>
 * **Town**<br>
   (GeoPoliticalEntityType) Area governed by a Town-like related system. Town is represented as GeoPoliticalEntityType in OSDU.<br>

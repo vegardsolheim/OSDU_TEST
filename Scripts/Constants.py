@@ -59,6 +59,7 @@ class Constants(object):
     PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
     ER_FOLDER = ['E-R']
     DIAGRAMS_FOLDER = '_diagrams'
+    GEO_JSON_FEATURES = 'features'
     GEO_JSON_OSDU_PROPERTIES = 'GeoJsonWithOsduProperties'
     ANY_CRS_GEO_JSON_OSDU_PROPERTIES = 'AnyCrsGeoJsonWithOsduProperties'
     RESOURCES = 'AbstractSystemProperties.1.0.0.json'
@@ -162,6 +163,7 @@ class Constants(object):
                         DESCRIPTION: "The data block containing the kind-specific payload. The actual schema "
                                      "is defined by the 'kind', resolvable via the Schema Service."}
     DEPRECATED = 'DEPRECATED'
+    SUPERSEDING = 'SupersedingKind'
     # Manifest constants
     LEGAL_TAGS = ['{{LEGAL_TAG}}']
     OTHER_RELEVANT_COUNTRIES = [
@@ -196,6 +198,7 @@ class Constants(object):
     X_SCHEMA_SOURCE = 'x-osdu-schema-source'
     X_INHERITING_FROM = 'x-osdu-inheriting-from-kind'
     X_SUPPORTED_FORMATS = 'x-osdu-supported-file-formats'
+    X_OSDU_SUPERSEDING_KIND = 'x-osdu-superseding-kind'
     X_SIDE_CAR = 'x-osdu-side-car-type-to'
     ABSTRACT_SPATIAL_LOCATION = 'AbstractSpatialLocation'
     # ABSTRACTIONS is for schema generation; only add new abstractions (not existing ones)
@@ -220,6 +223,7 @@ class Constants(object):
     VIRTUAL_DEFAULT_LOCATION = 'data.VirtualProperties.DefaultLocation'
     VIRTUAL_PRIORITY = 'priority'
     PATH = 'path'
+    RELATIVE_PATH = 'relative_path'
     # exceptional reference-value workbook
     OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     # Exception property names

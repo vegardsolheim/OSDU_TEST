@@ -18,6 +18,15 @@ A user profile for an individual using the OSDU data platform. This profile repr
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for master-data--UserProfile
+
+* Governing Domain: &rarr; [Generic Organisation](../_SubDomains/Domain-Generic.Organisation.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams UserProfile
 
 
@@ -198,6 +207,7 @@ A user profile for an individual using the OSDU data platform. This profile repr
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractContactUserProfile.1.0.0](../abstract/AbstractContactUserProfile.1.0.0.md) | UserProfileID | one |  |
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
@@ -215,6 +225,9 @@ A user profile for an individual using the OSDU data platform. This profile repr
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [Risk.1.2.0](Risk.1.2.0.md) | Preventions[].ResponsiblesByReferenceIDs[] | many (as array) |  |
+| Referred to by | [Risk.1.2.0](Risk.1.2.0.md) | Mitigations[].ResponsiblesByReferenceIDs[] | many (as array) |  |
+| Referred to by | [Risk.1.2.0](Risk.1.2.0.md) | RiskResponsiblesByReferenceIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

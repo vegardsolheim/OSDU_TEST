@@ -30,6 +30,7 @@ class "VerticalMeasurementType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+CementJob  →  VerticalMeasurement.VerticalMeasurementTypeID
 Coring  →  VerticalMeasurement.VerticalMeasurementTypeID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalMeasurementTypeID
 GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementTypeID
@@ -38,6 +39,7 @@ IsolatedInterval  →  VerticalMeasurement.VerticalMeasurementTypeID
 PPFGDataset  →  VerticalMeasurement.VerticalMeasurementTypeID
 PerforationInterval  →  VerticalMeasurement.VerticalMeasurementTypeID
 PerforationJob  →  VerticalMeasurement.VerticalMeasurementTypeID
+RockImage  →  VerticalMeasurement.VerticalMeasurementTypeID
 RockSample  →  VerticalMeasurement.VerticalMeasurementTypeID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalMeasurementTypeID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementTypeID

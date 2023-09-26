@@ -30,6 +30,7 @@ class "Well" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+CementJob  →  VerticalMeasurement.VerticalReferenceEntityID
 Coring  →  VerticalMeasurement.VerticalReferenceEntityID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalReferenceEntityID
 GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.VerticalReferenceEntityID
@@ -38,6 +39,7 @@ IsolatedInterval  →  VerticalMeasurement.VerticalReferenceEntityID
 PPFGDataset  →  VerticalMeasurement.VerticalReferenceEntityID
 PerforationInterval  →  VerticalMeasurement.VerticalReferenceEntityID
 PerforationJob  →  VerticalMeasurement.VerticalReferenceEntityID
+RockImage  →  VerticalMeasurement.VerticalReferenceEntityID
 RockSample  →  VerticalMeasurement.VerticalReferenceEntityID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalReferenceEntityID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalReferenceEntityID

@@ -25,10 +25,12 @@ from Scripts.VirtualProperties import VirtualProperties
 from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
 from Scripts.WorkedExamples import WorkedExamples
 from Scripts.UserGuide import UsageGuide
+from Scripts.DomainManagement import EntityDomainAssignments, DomainAssignment
 
 
 class Report(object):
     ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
+    __DOMAIN_ASSOC = EntityDomainAssignments()
     CUM_NAME = 0
     PARENT_TYPE = 1
     VALUE_TYPE = 2
@@ -113,6 +115,7 @@ class Report(object):
         lines.extend(self.__report_type_meta(schema, md_path))
         self.__links_to_json_schemas(kind, entity, path, md_path, lines)
         self.__back_to_overview(lines)
+        lines.extend(self.__domain_report(kind))
         self.__add_diagrams(title, path, md_path, lines)
         lines.extend(['', f'# {title} Properties', ''])
         cn, n = self.__count_number_of_headers(all_properties)
@@ -252,7 +255,6 @@ class Report(object):
             is_experimental = ' - Experimental schema, which will be updated in place and require re-indexing of data.' \
                 if major == "0" else ''
             lines.append(f'* Schema status: {status}{is_experimental}')
-
         governance_model = Constants.get_governance_model(schema)
         governance_authorities = Constants.get_governance_authorities(schema)
         ref_val = Constants.is_schema_a_reference_data_type(schema)
@@ -264,6 +266,26 @@ class Report(object):
             formats = Constants.formatted_comma_separated_list(schema)
             lines.append(f'* Supported formats: {formats}')
         return lines
+
+    def __domain_report(self, kind: str) -> list[str]:
+        if domain_association := Report.__DOMAIN_ASSOC.domain_assignment(kind):
+            link = DomainAssignment.domain_hyperlink(domain_association.data_domain(), self.md_path)
+            result = ['', f'## Data Domain for {domain_association.group_type__entity_type()}', '',
+                      f'* Governing Domain: {link}']
+            if consuming := domain_association.consuming_domains():
+                header = '* Consuming Domains: '
+                if len(consuming) > 1:
+                    indent = '  * '
+                    result.append(header)
+                else:
+                    indent = header
+                for one in consuming:
+                    result.append(f'{indent}{DomainAssignment.domain_hyperlink(one, self.md_path)}')
+            result.append(DomainDescriptions.BACK_TO_DOMAIN_OVERVIEW)
+            result.append(DomainDescriptions.BACK_TO_GETTING_STARTED)
+            self.__back_to_overview(result)
+            return result
+        return []
 
     @staticmethod
     def __reference_value_links(kind: str, model: str, md_path: str, lines: list[str]):
@@ -776,18 +798,19 @@ class Report(object):
         superseded = EntityDependencies.ENTITY_DEPENDENCIES[entity].get(Constants.SUPERSEDED_BY)
         latest_superseded = EntityDependencies.ENTITY_DEPENDENCIES[entity].get(Constants.SUPERSEDED_BY_LATEST)
         if superseded and superseded != entity and superseded in EntityDependencies.ENTITY_DEPENDENCIES:
-            f_entity = entity.split(Constants.SEPARATOR_UNESCAPED)[-1]
-            rel_s_md, s_kd = Report.__get_superseded_md_and_kind(f_entity, superseded, md_path)
+            rel_s_md, s_kd = Report.__get_superseded_md_and_kind(superseded, md_path)
             line = f'* **Superseded by** &rarr; [`{s_kd}`]({rel_s_md})'
             if latest_superseded and latest_superseded != superseded:
-                rel_s_md, s_kd = Report.__get_superseded_md_and_kind(f_entity, latest_superseded, md_path)
+                rel_s_md, s_kd = Report.__get_superseded_md_and_kind(latest_superseded, md_path)
                 line = f'{line}; **latest version**  &rarr; [`{s_kd}`]({rel_s_md})'
             lines.append(line)
 
     @staticmethod
-    def __get_superseded_md_and_kind(f_entity, superseded, md_path):
-        f_superseded = superseded.split(Constants.SEPARATOR_UNESCAPED)[-1]
-        s_md = md_path.replace(f_entity, f_superseded)
+    def __get_superseded_md_and_kind(superseded, md_path):
+        superseded_gt = superseded.split(Constants.SEPARATOR_UNESCAPED)[0]
+        superseded_en = superseded.split(Constants.SEPARATOR_UNESCAPED)[-1]
+        root = os.path.dirname(os.path.dirname(md_path))
+        s_md = os.path.join(root, superseded_gt, superseded_en + '.md')
         rel_s_md = pathlib.Path(os.path.relpath(s_md, os.path.dirname(md_path))).as_posix()
         s_kd = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND, 'Error')
         return rel_s_md, s_kd
@@ -1017,6 +1040,11 @@ class Report(object):
                                                                    dir_path)).as_posix()
                                 Report.GROUP_TYPE_GUIDE[gt] = Constants.ARROW_LINK.format(lbl, ref)
                                 break
+
+    @staticmethod
+    def reset():
+        Report.ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
+        Report.__DOMAIN_ASSOC = EntityDomainAssignments()
 
 
 if __name__ == '__main__':

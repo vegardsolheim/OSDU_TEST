@@ -30,6 +30,7 @@ class "WellboreTrajectory" <<work-product-component>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+CementJob  →  VerticalMeasurement.WellboreTVDTrajectoryID
 Coring  →  VerticalMeasurement.WellboreTVDTrajectoryID
 FormationIntegrityTest  →  VerticalMeasurement.WellboreTVDTrajectoryID
 GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.WellboreTVDTrajectoryID
@@ -38,6 +39,7 @@ IsolatedInterval  →  VerticalMeasurement.WellboreTVDTrajectoryID
 PPFGDataset  →  VerticalMeasurement.WellboreTVDTrajectoryID
 PerforationInterval  →  VerticalMeasurement.WellboreTVDTrajectoryID
 PerforationJob  →  VerticalMeasurement.WellboreTVDTrajectoryID
+RockImage  →  VerticalMeasurement.WellboreTVDTrajectoryID
 RockSample  →  VerticalMeasurement.WellboreTVDTrajectoryID
 RockSampleAnalysis  →  VerticalMeasurement.WellboreTVDTrajectoryID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.WellboreTVDTrajectoryID

@@ -1516,12 +1516,62 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
        decision, which header locations to inspect. A relationship to StorageFacility allows references to physical
        storage of e.g. tapes and their tape and box labels. All changes
        are [summarised in the migration guide](../Guides/MigrationGuides/M20/dataset--FileCollection.SEGY.1.1.0.md).
-3. **Schema Fragment** (abstract)
+3. **Well Delivery Domain**
+    1. The [`osdu:wks:master-data--PlannedCementJob:1.2.0`](./master-data/PlannedCementJob.1.2.0.md) is now followed by 
+       an actual CementJob [`osdu:wks:work-product-component--CementJob:1.0.0`](./work-product-component/CementJob.1.0.0.md).
+    2. CementJob refers to 33 new reference value lists specific to cementing:
+        1. [`osdu:wks:reference-data--CementConstantGasMethod:1.0.0`](./reference-data/CementConstantGasMethod.1.0.0.md)
+        2. [`osdu:wks:reference-data--CementEvalLogType:1.0.0`](./reference-data/CementEvalLogType.1.0.0.md)
+        3. [`osdu:wks:reference-data--CementExcessVolCalcMethod:1.0.0`](./reference-data/CementExcessVolCalcMethod.1.0.0.md)
+        4. [`osdu:wks:reference-data--CementFluidProductName:1.0.0`](./reference-data/CementFluidProductName.1.0.0.md)
+        5. [`osdu:wks:reference-data--CementFluidType:1.0.0`](./reference-data/CementFluidType.1.0.0.md)
+        6. [`osdu:wks:reference-data--CementGasFoamType:1.0.0`](./reference-data/CementGasFoamType.1.0.0.md)
+        7. [`osdu:wks:reference-data--CementJobQuality:1.0.0`](./reference-data/CementJobQuality.1.0.0.md)
+        8. [`osdu:wks:reference-data--CementMassUnitType:1.0.0`](./reference-data/CementMassUnitType.1.0.0.md)
+        9. [`osdu:wks:reference-data--CementMixFluidType:1.0.0`](./reference-data/CementMixFluidType.1.0.0.md)
+        10. [`osdu:wks:reference-data--CementMudType:1.0.0`](./reference-data/CementMudType.1.0.0.md)
+        11. [`osdu:wks:reference-data--CementPlacementMethod:1.0.0`](./reference-data/CementPlacementMethod.1.0.0.md)
+        12. [`osdu:wks:reference-data--CementPlugBaseSupportType:1.0.0`](./reference-data/CementPlugBaseSupportType.1.0.0.md)
+        13. [`osdu:wks:reference-data--CementPlugStatusType:1.0.0`](./reference-data/CementPlugStatusType.1.0.0.md)
+        14. [`osdu:wks:reference-data--CementPlugType:1.0.0`](./reference-data/CementPlugType.1.0.0.md)
+        15. [`osdu:wks:reference-data--CementPumpEquipmentType:1.0.0`](./reference-data/CementPumpEquipmentType.1.0.0.md)
+        16. [`osdu:wks:reference-data--CementPumpThroughEquipmentType:1.0.0`](./reference-data/CementPumpThroughEquipmentType.1.0.0.md)
+        17. [`osdu:wks:reference-data--CementShoeTestType:1.0.0`](./reference-data/CementShoeTestType.1.0.0.md)
+        18. [`osdu:wks:reference-data--CementSlurryClass:1.0.0`](./reference-data/CementSlurryClass.1.0.0.md)
+        19. [`osdu:wks:reference-data--CementSlurryMixMethod:1.0.0`](./reference-data/CementSlurryMixMethod.1.0.0.md)
+        20. [`osdu:wks:reference-data--CementSlurryType:1.0.0`](./reference-data/CementSlurryType.1.0.0.md)
+        21. [`osdu:wks:reference-data--CementSqueezeMethod:1.0.0`](./reference-data/CementSqueezeMethod.1.0.0.md)
+        22. [`osdu:wks:reference-data--CementSqueezeObjective:1.0.0`](./reference-data/CementSqueezeObjective.1.0.0.md)
+        23. [`osdu:wks:reference-data--CementSqueezeType:1.0.0`](./reference-data/CementSqueezeType.1.0.0.md)
+        24. [`osdu:wks:reference-data--CementStageType:1.0.0`](./reference-data/CementStageType.1.0.0.md)
+        25. [`osdu:wks:reference-data--CementTOCLocateMethod:1.0.0`](./reference-data/CementTOCLocateMethod.1.0.0.md)
+        26. [`osdu:wks:reference-data--CementToolType:1.0.0`](./reference-data/CementToolType.1.0.0.md)
+        27. [`osdu:wks:reference-data--FluidAdditiveConcUnitOfMeasure:1.0.0`](./reference-data/FluidAdditiveConcUnitOfMeasure.1.0.0.md)
+        28. [`osdu:wks:reference-data--FluidAdditiveConcentrationType:1.0.0`](./reference-data/FluidAdditiveConcentrationType.1.0.0.md)
+        29. [`osdu:wks:reference-data--FluidAdditiveFormulationType:1.0.0`](./reference-data/FluidAdditiveFormulationType.1.0.0.md)
+        30. [`osdu:wks:reference-data--FluidAdditiveName:1.0.0`](./reference-data/FluidAdditiveName.1.0.0.md)
+        31. [`osdu:wks:reference-data--FluidAdditiveUnitOfMeasure:1.0.0`](./reference-data/FluidAdditiveUnitOfMeasure.1.0.0.md)
+        32. [`osdu:wks:reference-data--FluidDensityMeasurementMethod:1.0.0`](./reference-data/FluidDensityMeasurementMethod.1.0.0.md)
+        33. [`osdu:wks:reference-data--FluidRheometerTempDirection:1.0.0`](./reference-data/FluidRheometerTempDirection.1.0.0.md)
+4. **Stratigraphy**
+    1. ChronoStratigraphy - to be able to keep multiple schemes in parallel, a new
+        1. [`osdu:wks:reference-data--ChronoStratigraphicScheme:1.0.0`](./reference-data/ChronoStratigraphicScheme.1.0.0.md) 
+           has been added with populated reference values for well-known schemes. New schema versions now refer to ChronoStratigraphicScheme for
+        2. [`osdu:wks:reference-data--ChronoStratigraphy:1.1.0`](./reference-data/ChronoStratigraphy.1.1.0.md), and
+        3. [`osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0`](./reference-data/StratigraphicColumnRankUnitType.1.1.0.md).
+    2. New reference value lists in support of Biostratigraphy:
+        1. [`osdu:wks:reference-data--BiostratigraphicCountMethods:1.0.0`](./reference-data/BiostratigraphicCountMethods.1.0.0.md)
+        2. [`osdu:wks:reference-data--BiostratigraphicDiscipline:1.0.0`](./reference-data/BiostratigraphicDiscipline.1.0.0.md) 
+        3. [`osdu:wks:reference-data--BiostratigraphicEventType:1.0.0`](./reference-data/BiostratigraphicEventType.1.0.0.md)
+        4. [`osdu:wks:reference-data--Biozone:1.0.0`](./reference-data/Biozone.1.0.0.md)
+        5. [`osdu:wks:reference-data--FossilPreservation:1.0.0`](./reference-data/FossilPreservation.1.0.0.md)
+        6. [`osdu:wks:reference-data--FossilRecovery:1.0.0`](./reference-data/FossilRecovery.1.0.0.md)
+5. **Schema Fragment** (abstract)
     1. [`osdu:wks:AbstractRemark:1.0.0`](./abstract/AbstractRemark.1.0.0.md) is a re-usable fragment, which can be
        included as single object or as part of an array of remarks.
     2. Corrected descriptions
        in [AbstractWPCActivity:1.2.1](../Guides/MigrationGuides/M20/abstract--AbstractWPCActivity.1.2.0.md).
-4. **Reference Data**
+6. **Reference Data**
     1. [`osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0`](../Guides/MigrationGuides/M20/reference-data--ParentMatchingRuleSets.1.0.0.md)
        is extended with definitions how attribute values are to be replaced during successful matches.
        The [example reference values](../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.1.0.json)
@@ -1533,8 +1583,33 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
     4. A new value set for [`ResourceLifecycleStatus`](./reference-data/ResourceLifecycleStatus.1.0.0.md) with
        recommended usage described in
        the [Schema Usage Guide](../Guides/Chapters/06-LifecycleProperties.md#62-abstract-common-resources).
+    5. All PPDM curated reference value lists have been updated to carry the AttributionAuthority "PPDM Association" (52 lists in total). 
+       [Details here](../Guides/MigrationGuides/M20/README.md#changes-in-attributionauthority-only). 
 
 
-# Snapshot 2023-08-18
+# Snapshot 2023-08-18 (towards M21)
 
 Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-2023-08-18.md).
+
+1. **Generic Domain**
+    1. [`osdu:wks:master-data--Risk:1.2.0`](./master-data/Risk.1.2.0.md) can now also relate to responsible parties by
+       reference to [master-data--UserProfile](./master-data/UserProfile.1.0.0.md) in addition to the 'by value' 
+       inclusion of [AbstractContact](./abstract/AbstractContact.1.1.0.md). The alternative
+       descriptions of contacts and UserProfiles can be justified by the different purposes of the records: the explicit
+       values in the included AbstractContact describe the actual state of the contact at the time of the risk
+       evaluation and the 'by reference' UserProfile can relate to the master-data record of the user; the user may move
+       on to other roles and responsibilities than recorded in the AbstractContact.
+2. **Seismic Domain**<br>
+   Support for seismic 2D line navigation content. Thies is achieved by 
+    1. a specialized [`osdu:wks:dataset--File.SeismicLineGeometry.1.0.0`](./dataset/File.SeismicLineGeometry.1.0.0.md), 
+       and
+    2. a content schema [`osdu:wks:content--SeismicTraceNavigation:1.0.0`](./content/SeismicTraceNavigation.1.0.0.md), 
+       employing AbstractSpatialLocation with a GeoJSON property schema
+    3. [`osdu:wks:AbstractGeoJson.PropertiesSeismic2DLineNavigation:1.0.0`](./abstract/AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0.md) 
+       to carry seismic trace labels.
+3. **Schema Fragments**
+    1. [`osdu:wks:AbstractContactUserProfile.1.0.0`](./abstract/AbstractContactUserProfile.1.0.0.md), a convenience
+       schema fragment combining 'by value' AbstractContact with a 'by reference' relationship to UserProfile.
+4. **Rock Image**<br>
+   Adding a new incremental schema version [`osdu:wks:work-product-component--RockImage:1.3.0`](./work-product-component/RockImage.1.3.0.md)
+   allowing a firm vertical referencing of the image depths as well as the driller's or logger's depth classification.

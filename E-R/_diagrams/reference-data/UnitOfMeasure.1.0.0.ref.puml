@@ -50,6 +50,7 @@ Well  →  FacilitySpecifications[].UnitOfMeasureID
 Wellbore  →  FacilitySpecifications[].UnitOfMeasureID
 }
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+CementJob  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 Coring  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
@@ -58,6 +59,7 @@ IsolatedInterval  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 PPFGDataset  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 PerforationInterval  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 PerforationJob  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+RockImage  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 RockSample  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
@@ -178,6 +180,7 @@ SeismicFieldTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalUnitI
 SeismicLineGeometry  →  FirstLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicLineGeometry  →  LastLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalUnitID
+SeismicTraceNavigation  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Wellbore  →  GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
 Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
 }
@@ -198,6 +201,8 @@ Activity  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 Activity  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 AquiferInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 AquiferInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+CementJob  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+CementJob  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 ColumnBasedTable  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 ColumnBasedTable  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 DataQuality  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID

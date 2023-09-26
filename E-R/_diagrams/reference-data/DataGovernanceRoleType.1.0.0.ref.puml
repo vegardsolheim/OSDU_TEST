@@ -92,6 +92,7 @@ WellboreOpening  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 abstract "AbstractWPCGroupType" <<Abstraction>> {
 Activity  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 AquiferInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+CementJob  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ColumnBasedTable  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 DataQuality  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Document  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

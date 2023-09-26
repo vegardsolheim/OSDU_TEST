@@ -58,9 +58,9 @@ parsers to extract traces correctly **without re-writing** the datasets.
 
 ### SEG-Y Header Mapping
 
-Sometimes trace header values appear in non-standard locations. OSDU uses 
+Sometimes trace header values appear in non-standard locations. OSDU uses
 [AbstractVectorHeaderMapping](../../../E-R/abstract/AbstractVectorHeaderMapping.1.1.0.md) to associate well-known
-[HeaderKeyName](../../../E-R/reference-data/HeaderKeyName.1.0.0.md) with corrected byte locations. A hypothetical 
+[HeaderKeyName](../../../E-R/reference-data/HeaderKeyName.1.0.0.md) with corrected byte locations. A hypothetical
 example for `VectorHeaderMapping[]` is shown below:
 
 <details>
@@ -106,10 +106,10 @@ example for `VectorHeaderMapping[]` is shown below:
 
 ### SEG-Y Header Value Overrides
 
-The values at the header locations may also be incorrect and require overrides. Based on the 
+The values at the header locations may also be incorrect and require overrides. Based on the
 [HeaderKeyName](../../../E-R/reference-data/HeaderKeyName.1.0.0.md) it is possible to set up `TraceHeaderOverrides[]`
-to compute - during parsing - corrected trace header values. In the hypothetical example below the shot point number 
-SP is corrected to "`SP = TraceNumber + 101`" and the common mid-point number CMP is corrected to 
+to compute - during parsing - corrected trace header values. In the hypothetical example below the shot point number
+SP is corrected to "`SP = TraceNumber + 101`" and the common mid-point number CMP is corrected to
 "`CMP = SP * 2 + 100`".
 
 <details>
@@ -573,7 +573,7 @@ The activity instances can refer to an ActivityTemplate, which defines the expec
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-1",
-        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.0",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.1",
         "acl": {
           "owners": [
             "someone@company.com"
@@ -725,7 +725,7 @@ Outcome (WorkProduct instance is omitted):
 ```json
 {
   "id": "partition-id:work-product-component--SeismicTraceData:1f855537-dea8-5b2a-a6d6-63fc9a0bbac1",
-  "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.0",
+  "kind": "osdu:wks:work-product-component--SeismicTraceData:1.5.1",
   "version": 1605873241000221,
   "acl": {
     "owners": [
@@ -1334,7 +1334,7 @@ Example records:
 
 Here the schemas involved in this exercise:
 * [Manifest](../../../E-R/manifest/Manifest.1.0.0.md)
-* [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.5.0.md)
+* [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.5.1.md)
 * [FileCollection.SEGY](../../../E-R/dataset/FileCollection.SEGY.1.2.0.md)
 * [FileCollection.Bluware.OVDS](../../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.1.0.md)
 * [FileCollection.Slb.OpenZGY](../../../E-R/dataset/FileCollection.Slb.OpenZGY.1.1.0.md)

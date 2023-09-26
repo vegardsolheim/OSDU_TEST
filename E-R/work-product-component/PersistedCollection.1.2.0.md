@@ -15,6 +15,16 @@ A persisted collection of objects ingested in the data platform. The collection 
 * Link to &rarr; [Generated Schema PersistedCollection.1.2.0.json](../../Generated/work-product-component/PersistedCollection.1.2.0.json)
 * Link to &rarr; [Community Schema Registration Resource PersistedCollection.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/PersistedCollection.1.2.0.json)
 * Link to &rarr; [Example Record PersistedCollection.1.2.0.json](../../Examples/work-product-component/PersistedCollection.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Reservoir Management](../../Examples/WorkedExamples/ReservoirManagement/README.md)
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## Data Domain for work-product-component--PersistedCollection
+
+* Governing Domain: &rarr; [Generic ProjectActivityStudyLifecycle](../_SubDomains/Domain-Generic.ProjectActivityStudyLifecycle.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -253,6 +263,7 @@ A persisted collection of objects ingested in the data platform. The collection 
 | Referred to by | [ReservoirModelScenario.1.0.0](ReservoirModelScenario.1.0.0.md) | ReservoirSegmentCollectionID | one |  |
 | Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | RelatedRiskSetID | one |  |
 | Referred to by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | RelatedRiskSetID | one |  |
+| Referred to by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | RelatedRiskSetID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |

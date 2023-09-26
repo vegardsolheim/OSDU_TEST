@@ -436,7 +436,7 @@ class GeoRepository(object):
     QUERY_FMT = '?{}includeDeprecated=true&includeWorld=true&page=0&pageSize=20000'
     GEO_REPOSITORY_URL = GEO_REPOSITORY_URL_ROOT + '{}/{}'
     TOKEN = None
-    LOCAL_CACHE = os.path.join(os.path.dirname(__file__), '.http_cache-orig')
+    LOCAL_CACHE = os.path.join(os.path.dirname(__file__), '.http_cache')
     CRS = 'CoordRefSystem'
     CRS_WGS84 = 'CoordRefSystem.WGS84'
     EPSG4326 = 4326
@@ -936,6 +936,11 @@ class EpsgManifestGenerator(object):
                                  'requires a value "*" for "all" or a keyword search query value. '
                                  'An absent -doBoundCRSs argument does not alter the catalog result.',
                             default=None)
+        parser.add_argument('-doDynamicWKT', '--doDynamicWKT',
+                            action='store_true',
+                            help='By default the EpsgManifestGenerator will use lookup tables to extract ESRI WKT for both CRS and CTs'
+                                 'By adding the argument "-doDynamicWKT", Esri WKT gets generated dynamically for every CRS and CT. No use of lookup tables.',
+                            default=None)
         parser.add_argument('-crs', type=str,
                             help='Single CRS catalog augmentation; the EPSG code of the CRS',
                             default=None)
@@ -971,6 +976,7 @@ class EpsgManifestGenerator(object):
         self.chunk_count = 0
         self.desired_catalog = None
         arguments = parser.parse_args()
+        self.doDynamicWKT = arguments.doDynamicWKT
         self.eb_crs_name = arguments.ebcrsname
         self.esri = EsriWkt.EsriWkt()
         if arguments.check:
@@ -1855,6 +1861,7 @@ class EpsgManifestGenerator(object):
             usages.append(usage)
         if usages:
             if len(usages) > 1:
+                print(f'Multi-Usage {family} {len(usages)}')
                 preferred = self.__merge_multi_usage(family, usages)
             target_object.usages = usages
             target_object.preferred_usage = family.PreferredUsage.from_dict(preferred.to_dict())
@@ -2002,7 +2009,7 @@ class EpsgManifestGenerator(object):
     def __create_lb_pr(self, authority: str, code: str , kind: str) -> Union[str, None]:
         pr = None
         info = self.esri.LOOKUP_CRS.get(code)
-        if info is not None:
+        if self.doDynamicWKT is None and info is not None:
             wkt = info.get('wkt')
             name = info.get('name')
             if wkt is not None and name is not None:
@@ -2011,11 +2018,12 @@ class EpsgManifestGenerator(object):
                                                        auth_code, self.PR_VERSION)
                 pr = json.dumps(lb.to_dict(), sort_keys=True, separators=(',', ':'))
         else:
-            if kind == 'projected': 
-                wkt = EsriWktDynamicGenerator.get_esri_for_crs(GeoRepository.HEADERS, EpsgManifestGenerator.CRS,GeoRepository.GEO_REPOSITORY_URL_ROOT,code)
+            auth_code = PersistableReference.AuthorityCode(authority, code)
+            if kind != 'geocentric':
+                wkt = EsriWktDynamicGenerator.get_esri_for_crs(GeoRepository.HEADERS, EpsgManifestGenerator.CRS,
+                                                            GeoRepository.GEO_REPOSITORY_URL_ROOT,auth_code)
                 if wkt is not None:
                     name = wkt.split(',')[0].split('"')[1].strip('\\')
-                    auth_code = PersistableReference.AuthorityCode(authority, code)
                     lb = PersistableReference.LateBoundCRS(name, PersistableReference.HorzLateBoundCRSType.LBC, wkt,
                                                            auth_code, self.PR_VERSION)
                     pr = json.dumps(lb.to_dict(), sort_keys=True, separators=(',', ':'))
@@ -2043,7 +2051,7 @@ class EpsgManifestGenerator(object):
             pr.ver = self.PR_VERSION
         else:
             info = self.esri.LOOKUP_TRF.get(code) 
-            if info is not None:
+            if self.doDynamicWKT is None and info is not None:
                 wkt = info.get('wkt')
                 name = info.get('name')
                 if wkt is not None and name is not None:

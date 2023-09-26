@@ -98,6 +98,7 @@ SeismicFieldTraceData  →  LiveTraceOutline.QualitativeSpatialAccuracyTypeID
 SeismicLineGeometry  →  FirstLocation.QualitativeSpatialAccuracyTypeID
 SeismicLineGeometry  →  LastLocation.QualitativeSpatialAccuracyTypeID
 SeismicTraceData  →  LiveTraceOutline.QualitativeSpatialAccuracyTypeID
+SeismicTraceNavigation  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Wellbore  →  GeographicBottomHoleLocation.QualitativeSpatialAccuracyTypeID
 Wellbore  →  ProjectedBottomHoleLocation.QualitativeSpatialAccuracyTypeID
 WorkProduct  →  SpatialArea.QualitativeSpatialAccuracyTypeID
@@ -108,6 +109,8 @@ Activity  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 Activity  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 AquiferInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 AquiferInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+CementJob  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+CementJob  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 ColumnBasedTable  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 ColumnBasedTable  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 DataQuality  →  SpatialArea.QualitativeSpatialAccuracyTypeID

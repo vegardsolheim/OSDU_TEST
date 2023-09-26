@@ -10,12 +10,21 @@ A single logical dataset containing seismic samples.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `SEGY`, `OpenVDS`, `OpenZGY`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.1.0`](SeismicTraceData.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.5.0`](SeismicTraceData.1.5.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.1.0`](SeismicTraceData.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.5.1`](SeismicTraceData.1.5.1.md)
 * **Migration Guide (M10)** [`osdu:wks:work-product-component--SeismicTraceData:1.0.0` &rarr; `osdu:wks:work-product-component--SeismicTraceData:1.1.0`](../../Guides/MigrationGuides/M10/SeismicTraceData.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicTraceData.1.0.0.json](../../Authoring/work-product-component/SeismicTraceData.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicTraceData.1.0.0.json](../../Generated/work-product-component/SeismicTraceData.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SeismicTraceData.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/SeismicTraceData.1.0.0.json)
 * Link to &rarr; [Example Record SeismicTraceData.1.0.0.json](../../Examples/work-product-component/SeismicTraceData.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## Data Domain for work-product-component--SeismicTraceData
+
+* Governing Domain: &rarr; [Subsurface Geophysics](../_SubDomains/Domain-Subsurface.Geophysics.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

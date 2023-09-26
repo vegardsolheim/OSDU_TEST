@@ -1,6 +1,7 @@
 import itertools
 import json
 import os
+import pathlib
 import re
 import copy
 from typing import Union, Tuple
@@ -301,7 +302,7 @@ class EntityDependencies(object):
             if dep.get(Constants.DEPRECATED, False):
                 continue
             if (Constants.SUPERSEDED_BY_LATEST in dep and dep.get(Constants.SUPERSEDED_BY_LATEST) == key) or \
-                        Constants.SUPERSEDED_BY_LATEST not in dep:
+                    Constants.SUPERSEDED_BY_LATEST not in dep:
                 result[key] = {EntityDependencies.ENTITY_NAME: dep.get(EntityDependencies.ENTITY_NAME, ''),
                                EntityDependencies.ENTITY_GROUP: dep.get(EntityDependencies.ENTITY_GROUP, ''),
                                Constants.SYS_KIND: dep.get(Constants.SYS_KIND)}
@@ -318,7 +319,8 @@ class EntityDependencies(object):
             if group_type in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES and group_type != Constants.CONTENT:
                 continue
             if kind := dep.get(Constants.SYS_KIND):
-                latest_version = EntityDependencies.ENTITY_DEPENDENCIES.get(dep.get(Constants.SUPERSEDED_BY_LATEST,''), {}).get(Constants.SYS_KIND, kind)
+                latest_version = EntityDependencies.ENTITY_DEPENDENCIES.get(dep.get(Constants.SUPERSEDED_BY_LATEST, ''),
+                                                                            {}).get(Constants.SYS_KIND, kind)
                 max_kind = ''
                 ei = EntityInfo.from_kind(kind)
                 major_v = ei.major_version
@@ -357,7 +359,7 @@ class EntityDependencies(object):
         if not max_kind:
             max_kind = kind
         preferred_schema_version = {'Code': major, 'Name': name,
-                                    'Description': f'Minimum, maximum and preferred schema version ' 
+                                    'Description': f'Minimum, maximum and preferred schema version '
                                                    f'(also known as kind) for "{major}".',
                                     EntityDependencies.PRF_KIND_VER: max_kind,
                                     EntityDependencies.MAX_KIND_VER: max_kind,
@@ -367,7 +369,8 @@ class EntityDependencies(object):
         default[major] = preferred_schema_version
 
     @staticmethod
-    def update_proposal_commands_for_fragment(fragment_to_update: str, increment='minor', status='Pending') -> list[str]:
+    def update_proposal_commands_for_fragment(fragment_to_update: str, increment='minor', status='Pending') -> list[
+        str]:
         key = f'{Constants.ABSTRACT}{Constants.SEPARATOR_UNESCAPED}{fragment_to_update}'
         if not EntityDependencies.ENTITY_DEPENDENCIES:
             EntityDependencies()
@@ -379,12 +382,12 @@ class EntityDependencies(object):
         result = []
         for et, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
             if '*' in et or dep.get(EntityDependencies.ENTITY_GROUP, '') in \
-                        [Constants.MANIFEST, Constants.DATA_COLLECTION]:
+                    [Constants.MANIFEST, Constants.DATA_COLLECTION]:
                 continue
             if dependencies := dep.get(EntityDependencies.ED_DEPENDENCIES):
                 is_latest_version = \
-                        (Constants.SUPERSEDED_BY_LATEST in dep and dep.get(Constants.SUPERSEDED_BY_LATEST) == et) or \
-                        Constants.SUPERSEDED_BY_LATEST not in dep
+                    (Constants.SUPERSEDED_BY_LATEST in dep and dep.get(Constants.SUPERSEDED_BY_LATEST) == et) or \
+                    Constants.SUPERSEDED_BY_LATEST not in dep
                 if fragment_to_update in dependencies and is_latest_version:
                     kind = dep[Constants.SYS_KIND]
                     ev = EntityInfo.from_kind(kind)
@@ -404,7 +407,6 @@ class EntityDependencies(object):
         print('\n'.join(result))
         print('\n\n')
         return result
-
 
     @staticmethod
     def list_superseded_kinds() -> list[str]:
@@ -438,6 +440,38 @@ class EntityDependencies(object):
                         s_key = n_dep.get(Constants.SUPERSEDED_BY)
                     else:
                         return result
+        return result
+
+    @staticmethod
+    def get_schema_and_e_r_md_path_for_kind(kind: str) -> Tuple[str, str]:
+        ei = EntityInfo.from_kind(kind)
+        if ei.is_ok():
+            md_fn = f'{ei.name_with_version()}.md'
+            js_fn = f'{ei.name_with_version()}{Constants.JSON_EXTENSION}'
+            md_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, ei.group_type, md_fn)
+            js_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, ei.group_type, js_fn)
+            return js_path, md_path
+        return '', ''
+
+    @staticmethod
+    def get_latest_description_and_e_r_md_for_entity_key(group_type__entity_type: str, path: str) \
+            -> dict[str, dict[str, str]]:
+        result = {}
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
+        for key, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
+            key_wo_version = '.'.join(key.split('.')[:-3])
+            if key_wo_version == group_type__entity_type:
+                if latest_kind := EntityDependencies.latest_superseded_minor_version_kind(
+                        dep.get(Constants.SYS_KIND, '')):
+                    js_path, md_path = EntityDependencies.get_schema_and_e_r_md_path_for_kind(latest_kind)
+                    if schema := Utility.load_json(js_path):
+                        if description := schema.get(Constants.DESCRIPTION):
+                            if description.startswith(Constants.DEPRECATED):
+                                description = f'{Constants.STRIKE}{description}{Constants.STRIKE}'
+                            rel_path = pathlib.Path(Utility.get_relative_path(md_path, path)).as_posix()
+                            result[latest_kind] = {Constants.DESCRIPTION: description.replace('\n', ''),
+                                                   Constants.RELATIVE_PATH: rel_path}
         return result
 
 

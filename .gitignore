@@ -55,3 +55,6 @@ Proposals/*/ProposalTest.xlsx
 
 # draw.io backup files
 **/.$*.bkp
+
+# scratch CSV file to compare to/merge with the official Domains-and-datatypes-Registry.csv
+/_doc/_Domain/Domains-and-datatypes-Registry.csv.csv
