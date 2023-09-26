@@ -174,7 +174,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 51
+Total number of schemas in this group-type: 52
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -195,6 +195,7 @@ Total number of schemas in this group-type: 51
 * [FluidsReport.1.2.0](master-data/FluidsReport.1.2.0.md) &mdash; _Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._
 * [GeometricTargetSet.1.1.0](master-data/GeometricTargetSet.1.1.0.md) &mdash; _Targets (in the geometrical point of view) for a drilling plan_
 * [GeoPoliticalEntity.1.1.0](master-data/GeoPoliticalEntity.1.1.0.md) &mdash; _A named geographical area which is defined and administered by an official entity._
+* [GravityMagneticAcquisitionSurvey.1.0.0](master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) &mdash; _A gravity and magnetics acquisition survey is a type of a geophysical survey acquisition and a business project that deploys resources to the field to record (passive) gravity and or magnetic geophysical measurement data.Several types of gravity and magnetic data can be acquired simultaneously from the same survey, and different acquisition platforms can be used to acquire the data, for example, land, air, marine, satellite and borehole.It may be referred to as a field survey, acquisition survey, or field program._
 * [HoleSection.1.3.0](master-data/HoleSection.1.3.0.md) &mdash; _A section of a wellbore drilled with a constant bit and/or under-reamer diameter_
 * [IsolatedInterval.1.1.0](master-data/IsolatedInterval.1.1.0.md) &mdash; _A hydraulic/pressure isolated interval in one or more Wellbores that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement._
 * [ModelFeature.1.1.0](master-data/ModelFeature.1.1.0.md) &mdash; _A ModelFeature is an explicit description of the relationships between geologic features such as rock volume features (e.g. stratigraphic units, geobodies, phase unit) and boundary features (e.g., genetic, tectonic, and fluid boundaries)._
@@ -236,7 +237,7 @@ Total number of schemas in this group-type: 51
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 345
+Total number of schemas in this group-type: 349
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -250,6 +251,8 @@ Total number of schemas in this group-type: 345
 * [AdditiveRole.1.0.0](reference-data/AdditiveRole.1.0.0.md) &mdash; _The chief purpose or reason for adding a substance to a fluid used in a downhole operation._
 * [AdditiveType.1.0.1](reference-data/AdditiveType.1.0.1.md) &mdash; _A liquid, solid or gaseous substance used to manipulate the function or properties of a fluid._
 * [AgreementType.1.0.0](reference-data/AgreementType.1.0.0.md) &mdash; _A kind of document, record or other publication containing the terms of an agreed understanding, undertaking, contract or mutual consent between two or more parties._
+* [AirborneClearanceMethod.1.0.0](reference-data/AirborneClearanceMethod.1.0.0.md) &mdash; _Enter a meaningful description for AirborneClearanceMethod._
+* [AirborneInstrumentation.1.0.0](reference-data/AirborneInstrumentation.1.0.0.md) &mdash; _Enter a meaningful description for AirborneInstrumentation._
 * [AliasNameType.1.0.0](reference-data/AliasNameType.1.0.0.md) &mdash; _Used to describe the type of name aliases._
 * [AliasNameTypeClass.1.0.0](reference-data/AliasNameTypeClass.1.0.0.md) &mdash; _Used to describe the type of alias name types. AliasNameTypeClass is intended to be used to categorize alias name types by their general purpose, with values like "Standard Identifier", "System Identifier", and "Moniker". Combined with the AliasNameType, and DefinitionOrganisation one can define a complete context for a particular identifier or name. For example, a standard identifier of type Regulatory ID, from API, is the US standards regulatory ID; a standard identifier of type company ID, from BigOil, is BigOil's Standard ID; System Identifiers would be particular to systems of record, or other systems, and Monikers, things like display names, plot labels, etc._
 * [AnisotropyType.1.0.0](reference-data/AnisotropyType.1.0.0.md) &mdash; _Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HTI, TTI, Orthorhombic._
@@ -372,6 +375,8 @@ Total number of schemas in this group-type: 345
 * [GrainSizeAnalysisMethod.1.0.0](reference-data/GrainSizeAnalysisMethod.1.0.0.md) &mdash; _A reference-value record describing a GrainSizeAnalysis method._
 * [GrainSizeClassification.1.0.0](reference-data/GrainSizeClassification.1.0.0.md) &mdash; _The textual label of a grain size classification interval. GrainSizeClassification codes are referred to by GrainSizeClassificationSchemes, which will associate an actual grain size range and optionally ASTM sieve number to a GrainSizeClassification._
 * [GrainSizeClassificationScheme.1.0.0](reference-data/GrainSizeClassificationScheme.1.0.0.md) &mdash; _GrainSizeClassificationScheme contains a table of particle size to GrainSizeClassification associations as well as optionally ASTM sieve numbers._
+* [GravityMagneticAcquisitionPlatform.1.0.0](reference-data/GravityMagneticAcquisitionPlatform.1.0.0.md) &mdash; _Enter a meaningful description for GravityMagneticAcquisitionPlatform._
+* [GravityMagneticDataAcquisitionType.1.0.0](reference-data/GravityMagneticDataAcquisitionType.1.0.0.md) &mdash; _Enter a meaningful description for GravityMagneticDataAcquisitionType._
 * [HeaderKeyName.1.0.0](reference-data/HeaderKeyName.1.0.0.md) &mdash; _Reference data for header names of standard fields used in storage file formats, such as CDPX, INLINE in SEGY._
 * [IjkCellFace.1.0.0](reference-data/IjkCellFace.1.0.0.md) &mdash; _An enumeration of the face of a cell in an IJK grid._
 * [ImageLightingCondition.1.0.1](reference-data/ImageLightingCondition.1.0.1.md) &mdash; _The light used to illuminate a rock sample._

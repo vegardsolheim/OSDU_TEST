@@ -135,10 +135,10 @@ Enter a meaningful description for AirborneClearanceMethod.
 * Link to the full reference value manifest for &rarr; [AirborneClearanceMethod](../../ReferenceValues/Manifests/reference-data/OPEN/AirborneClearanceMethod.1.0.0.json).
 * Link to the reference value workbook for &rarr; [AirborneClearanceMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/AirborneClearanceMethod.1.0.0.xlsx).
 
-|`id` with prefix `namespace:reference-data--AirborneClearanceMethod:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Constant|Constant|Constant|-|Constant height relative to datum such as Mean Sea Level|Constant|OSDU|Workbook ReferenceValues/Authoring/AirborneClearanceMethod.1.0.0.xlsx; commit SHA No SHA yet.|
-|Drape|Drape|Drape|-|Flying height relative to the topography|Drape|OSDU|Workbook ReferenceValues/Authoring/AirborneClearanceMethod.1.0.0.xlsx; commit SHA No SHA yet.|
+|`id` with prefix `namespace:reference-data--AirborneClearanceMethod:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Constant|Constant|Constant|-|Constant height relative to a datum such as mean sea level|Constant|OSDU|Workbook ReferenceValues/Authoring/AirborneClearanceMethod.1.0.0.xlsx; commit SHA ed6c0aca.|2023-09-26T05:35:45+00:00|
+|Drape|Drape|Drape|-|Flying height relative to the topography|Drape|OSDU|Workbook ReferenceValues/Authoring/AirborneClearanceMethod.1.0.0.xlsx; commit SHA ed6c0aca.|2023-09-26T05:35:45+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
