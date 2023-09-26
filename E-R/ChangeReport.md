@@ -1574,7 +1574,7 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
 6. **Reference Data**
     1. [`osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0`](../Guides/MigrationGuides/M20/reference-data--ParentMatchingRuleSets.1.0.0.md)
        is extended with definitions how attribute values are to be replaced during successful matches.
-       The [example reference values](../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.1.0.json)
+       The [example reference values](../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.2.0.json)
        are updated.
     2. [AliasNameType](../Guides/MigrationGuides/M20/reference-data--AliasNameType.1.0.0.md) was extended by an External
        Data Services specific value `EDSConnectedSourceIdentifier`.
