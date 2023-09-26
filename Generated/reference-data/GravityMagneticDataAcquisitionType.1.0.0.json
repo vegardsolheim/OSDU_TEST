@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0",
   "title": "GravityMagneticDataAcquisitionType",
-  "description": "Enter a meaningful description for GravityMagneticDataAcquisitionType.",
+  "description": "The type of gravity and magnetics geophysical data acquired in this survey, for example, gravity, magnetic, full tensor gradiometry/airborne gravity gradiometry.\nThis could be one or several acquisition types that were acquired simultaneously in the same survey.",
   "type": "object",
   "properties": {
     "id": {
@@ -119,7 +119,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
     "OSDU"

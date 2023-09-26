@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--AirborneInstrumentation:1.0.0",
   "title": "AirborneInstrumentation",
-  "description": "Enter a meaningful description for AirborneInstrumentation.",
+  "description": "The instruments or equipment used to measure the specified flying height. This can be one or several different types of equipment, for example, laser scanner, GPS, radar altimeter.",
   "type": "object",
   "properties": {
     "id": {
@@ -119,7 +119,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
     "OSDU"

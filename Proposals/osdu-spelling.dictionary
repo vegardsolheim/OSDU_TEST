@@ -195,7 +195,9 @@ geomorphology
 geosteering
 goc
 gp
+gps
 gr
+gradiometry
 grav
 greencyn
 grouptype
@@ -463,6 +465,7 @@ sq
 sqrt
 srd
 srn
+srtm
 ss
 ssl
 st

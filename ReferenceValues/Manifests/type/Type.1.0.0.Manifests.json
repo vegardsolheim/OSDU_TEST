@@ -3207,7 +3207,7 @@
       },
       "data": {
         "Name": "AirborneClearanceMethod",
-        "Description": "Enter a meaningful description for AirborneClearanceMethod.",
+        "Description": "The airborne survey ground clearance method, for example, constant or drape.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/AirborneClearanceMethod.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--AirborneClearanceMethod:1.0.0",
@@ -3244,7 +3244,7 @@
       },
       "data": {
         "Name": "AirborneInstrumentation",
-        "Description": "Enter a meaningful description for AirborneInstrumentation.",
+        "Description": "The instruments or equipment used to measure the specified flying height. This can be one or several different types of equipment, for example, laser scanner, GPS, radar altimeter.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/AirborneInstrumentation.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--AirborneInstrumentation:1.0.0",
@@ -7800,7 +7800,7 @@
       },
       "data": {
         "Name": "GravityMagneticAcquisitionPlatform",
-        "Description": "Enter a meaningful description for GravityMagneticAcquisitionPlatform.",
+        "Description": "The acquisition platform method for this survey, for example, airborne, marine, land, satellite, borehole, ocean bottom, UAV, etc.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/GravityMagneticAcquisitionPlatform.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--GravityMagneticAcquisitionPlatform:1.0.0",
@@ -7837,7 +7837,7 @@
       },
       "data": {
         "Name": "GravityMagneticDataAcquisitionType",
-        "Description": "Enter a meaningful description for GravityMagneticDataAcquisitionType.",
+        "Description": "The type of gravity and magnetics geophysical data acquired in this survey, for example, gravity, magnetic, full tensor gradiometry/airborne gravity gradiometry.\nThis could be one or several acquisition types that were acquired simultaneously in the same survey.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/GravityMagneticDataAcquisitionType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0",

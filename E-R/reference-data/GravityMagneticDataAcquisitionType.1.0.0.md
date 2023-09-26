@@ -4,8 +4,9 @@
 
 [[_TOC_]]
 
-# GravityMagneticDataAcquisitionType [Status: Pending]
-Enter a meaningful description for GravityMagneticDataAcquisitionType.
+# GravityMagneticDataAcquisitionType [Status: Accepted]
+The type of gravity and magnetics geophysical data acquired in this survey, for example, gravity, magnetic, full tensor gradiometry/airborne gravity gradiometry.
+This could be one or several acquisition types that were acquired simultaneously in the same survey.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU

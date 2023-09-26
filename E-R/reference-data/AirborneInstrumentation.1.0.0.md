@@ -4,8 +4,8 @@
 
 [[_TOC_]]
 
-# AirborneInstrumentation [Status: Pending]
-Enter a meaningful description for AirborneInstrumentation.
+# AirborneInstrumentation [Status: Accepted]
+The instruments or equipment used to measure the specified flying height. This can be one or several different types of equipment, for example, laser scanner, GPS, radar altimeter.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AirborneInstrumentation:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU

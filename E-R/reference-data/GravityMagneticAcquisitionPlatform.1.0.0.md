@@ -4,8 +4,8 @@
 
 [[_TOC_]]
 
-# GravityMagneticAcquisitionPlatform [Status: Pending]
-Enter a meaningful description for GravityMagneticAcquisitionPlatform.
+# GravityMagneticAcquisitionPlatform [Status: Accepted]
+The acquisition platform method for this survey, for example, airborne, marine, land, satellite, borehole, ocean bottom, UAV, etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GravityMagneticAcquisitionPlatform:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU

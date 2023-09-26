@@ -48,7 +48,7 @@
         "AcquisitionPlatformMethodID": {
           "type": "string",
           "title": "Acquisition Platform Method",
-          "description": "The acquisition platform method for this survey, for example, airborne, marine, land, satellite, borehole, ocean bottom sensors, UAV, etc.",
+          "description": "The acquisition platform method for this survey, for example, airborne, marine, land, satellite, borehole, ocean bottom, UAV, etc.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-GravityMagneticAcquisitionPlatform:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "OperatingEnvironmentIDs": {

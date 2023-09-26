@@ -4,8 +4,8 @@
 
 [[_TOC_]]
 
-# AirborneClearanceMethod [Status: Pending]
-Enter a meaningful description for AirborneClearanceMethod.
+# AirborneClearanceMethod [Status: Accepted]
+The airborne survey ground clearance method, for example, constant or drape.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AirborneClearanceMethod:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
