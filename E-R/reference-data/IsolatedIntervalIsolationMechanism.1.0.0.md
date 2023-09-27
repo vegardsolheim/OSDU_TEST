@@ -10,7 +10,7 @@ Isolated interval isolation mechanism, for example, Swellable Packers, Cement, H
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [IsolatedIntervalIsolationMechanism.1.0.0.xlsx](../../ReferenceValues/Authoring/IsolatedIntervalIsolationMechanism.1.0.0.xlsx)
+* Reference value workbook [IsolatedIntervalIsolationMechanism.1.0.0.xlsx](../../ReferenceValues/Published/IsolatedIntervalIsolationMechanism.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-IsolatedIntervalIsolationMechanism.1.0.0.xlsx](../../Proposals/reference-data/schema-IsolatedIntervalIsolationMechanism.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema IsolatedIntervalIsolationMechanism.1.0.0.json](../../Authoring/reference-data/IsolatedIntervalIsolationMechanism.1.0.0.json)
 * Link to &rarr; [Generated Schema IsolatedIntervalIsolationMechanism.1.0.0.json](../../Generated/reference-data/IsolatedIntervalIsolationMechanism.1.0.0.json)
@@ -129,20 +129,20 @@ Isolated interval isolation mechanism, for example, Swellable Packers, Cement, H
 
 # Reference Values for IsolatedIntervalIsolationMechanism.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [IsolatedIntervalIsolationMechanism](../../ReferenceValues/Manifests/reference-data/OPEN/IsolatedIntervalIsolationMechanism.1.0.0.json).
-* Link to the reference value workbook for &rarr; [IsolatedIntervalIsolationMechanism.1.0.0.xlsx](../../ReferenceValues/Authoring/IsolatedIntervalIsolationMechanism.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [IsolatedIntervalIsolationMechanism.1.0.0.xlsx](../../ReferenceValues/Published/IsolatedIntervalIsolationMechanism.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--IsolatedIntervalIsolationMechanism:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Cement|Cement|Cement|-|Isolation achieved through Cement|OSDU|Workbook ReferenceValues/Authoring/IsolatedIntervalIsolationMechanism.1.0.0.xlsx; commit SHA 5053d359.|2023-08-12T10:17:01+00:00|
-|HydraulicSwellPackers|HydraulicSwellPackers|Hydraulic Swell Packers|-|Isolation achieved using Hydraulic Swell Packers|OSDU|Workbook ReferenceValues/Authoring/IsolatedIntervalIsolationMechanism.1.0.0.xlsx; commit SHA 5053d359.|2023-08-12T10:17:01+00:00|
-|InflatablePackers|InflatablePackers|Inflatable Packers|-|Isolation achieved using Inflatable Packers|OSDU|Workbook ReferenceValues/Authoring/IsolatedIntervalIsolationMechanism.1.0.0.xlsx; commit SHA 5053d359.|2023-08-12T10:17:01+00:00|
-|None|-|-|-|No isolating mechanism|OSDU|Workbook ReferenceValues/Authoring/IsolatedIntervalIsolationMechanism.1.0.0.xlsx; commit SHA 5053d359.|2023-08-12T10:17:01+00:00|
-|Other|Other|Other|-|Isolation achieved using Other mechanism|OSDU|Workbook ReferenceValues/Authoring/IsolatedIntervalIsolationMechanism.1.0.0.xlsx; commit SHA 5053d359.|2023-08-12T10:17:01+00:00|
-|SwellablePackers|SwellablePackers|Swellable Packers|-|Isolation achieved through use of Swellable Packers|OSDU|Workbook ReferenceValues/Authoring/IsolatedIntervalIsolationMechanism.1.0.0.xlsx; commit SHA 5053d359.|2023-08-12T10:17:01+00:00|
+|Cement|Cement|Cement|-|Isolation achieved through Cement|OSDU|Workbook Published/IsolatedIntervalIsolationMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
+|HydraulicSwellPackers|HydraulicSwellPackers|Hydraulic Swell Packers|-|Isolation achieved using Hydraulic Swell Packers|OSDU|Workbook Published/IsolatedIntervalIsolationMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
+|InflatablePackers|InflatablePackers|Inflatable Packers|-|Isolation achieved using Inflatable Packers|OSDU|Workbook Published/IsolatedIntervalIsolationMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
+|None|-|-|-|No isolating mechanism|OSDU|Workbook Published/IsolatedIntervalIsolationMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
+|Other|Other|Other|-|Isolation achieved using Other mechanism|OSDU|Workbook Published/IsolatedIntervalIsolationMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
+|SwellablePackers|SwellablePackers|Swellable Packers|-|Isolation achieved through use of Swellable Packers|OSDU|Workbook Published/IsolatedIntervalIsolationMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

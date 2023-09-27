@@ -10,7 +10,7 @@ Isolated interval zone access mechanism, for example, Abrasive Jet, Casing Deplo
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx](../../ReferenceValues/Authoring/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx)
+* Reference value workbook [IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx](../../ReferenceValues/Published/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx](../../Proposals/reference-data/schema-IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema IsolatedIntervalZoneAccessMechanism.1.0.0.json](../../Authoring/reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.json)
 * Link to &rarr; [Generated Schema IsolatedIntervalZoneAccessMechanism.1.0.0.json](../../Generated/reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.json)
@@ -129,21 +129,21 @@ Isolated interval zone access mechanism, for example, Abrasive Jet, Casing Deplo
 
 # Reference Values for IsolatedIntervalZoneAccessMechanism.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [IsolatedIntervalZoneAccessMechanism](../../ReferenceValues/Manifests/reference-data/OPEN/IsolatedIntervalZoneAccessMechanism.1.0.0.json).
-* Link to the reference value workbook for &rarr; [IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx](../../ReferenceValues/Authoring/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx](../../ReferenceValues/Published/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--IsolatedIntervalZoneAccessMechanism:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|AbrasiveJet|AbrasiveJet|Abrasive Jet|-|Abrasive Jet (Coiled Tubing deployed)|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"AJ"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx; commit SHA 1f6e2de9.|2023-08-12T10:20:59+00:00|
-|Barefoot|Barefoot|Barefoot|-|Barefoot open hole, no additional operation required to create flow path|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"BRFT"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx; commit SHA 1f6e2de9.|2023-08-12T10:20:59+00:00|
-|CasingDeployedPerforation|CasingDeployedPerforation|Casing Deployed Perforation|-|Perforation guns deployed with casing/liner assembly|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CDPF"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx; commit SHA 1f6e2de9.|2023-08-12T10:20:59+00:00|
-|Other|Other|Other|-|Other - should be specified|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OTHR"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx; commit SHA 1f6e2de9.|2023-08-12T10:20:59+00:00|
-|PumpDownPlugPerf|PumpDownPlugPerf|Pump down, Plug &amp; Perf|-|Pump down perforating guns run with leading plug. Usually performed on conjunction with a fracking operation. Plug can be sealed through a ball drop.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PDPP"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx; commit SHA 1f6e2de9.|2023-08-12T10:20:59+00:00|
-|SlidingSleeve|SlidingSleeve|Sliding Sleeve|-|Sliding Sleeves create flow path through control of completion string annulus|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SS"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx; commit SHA 1f6e2de9.|2023-08-12T10:20:59+00:00|
-|TubingConveyedPerforation|TubingConveyedPerforation|Tubing Conveyed Perforation|-|Perforating guns run on tubing and/or drill pipe.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TCP"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx; commit SHA 1f6e2de9.|2023-08-12T10:20:59+00:00|
+|AbrasiveJet|AbrasiveJet|Abrasive Jet|-|Abrasive Jet (Coiled Tubing deployed)|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"AJ"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
+|Barefoot|Barefoot|Barefoot|-|Barefoot open hole, no additional operation required to create flow path|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"BRFT"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
+|CasingDeployedPerforation|CasingDeployedPerforation|Casing Deployed Perforation|-|Perforation guns deployed with casing/liner assembly|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CDPF"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
+|Other|Other|Other|-|Other - should be specified|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OTHR"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
+|PumpDownPlugPerf|PumpDownPlugPerf|Pump down, Plug &amp; Perf|-|Pump down perforating guns run with leading plug. Usually performed on conjunction with a fracking operation. Plug can be sealed through a ball drop.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PDPP"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
+|SlidingSleeve|SlidingSleeve|Sliding Sleeve|-|Sliding Sleeves create flow path through control of completion string annulus|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SS"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
+|TubingConveyedPerforation|TubingConveyedPerforation|Tubing Conveyed Perforation|-|Perforating guns run on tubing and/or drill pipe.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TCP"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

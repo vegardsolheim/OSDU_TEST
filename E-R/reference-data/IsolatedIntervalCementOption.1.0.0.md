@@ -10,7 +10,7 @@ Cement option used for the isolated interval, for example, Cemented, Uncemented.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [IsolatedIntervalCementOption.1.0.0.xlsx](../../ReferenceValues/Authoring/IsolatedIntervalCementOption.1.0.0.xlsx)
+* Reference value workbook [IsolatedIntervalCementOption.1.0.0.xlsx](../../ReferenceValues/Published/IsolatedIntervalCementOption.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-IsolatedIntervalCementOption.1.0.0.xlsx](../../Proposals/reference-data/schema-IsolatedIntervalCementOption.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema IsolatedIntervalCementOption.1.0.0.json](../../Authoring/reference-data/IsolatedIntervalCementOption.1.0.0.json)
 * Link to &rarr; [Generated Schema IsolatedIntervalCementOption.1.0.0.json](../../Generated/reference-data/IsolatedIntervalCementOption.1.0.0.json)
@@ -129,16 +129,16 @@ Cement option used for the isolated interval, for example, Cemented, Uncemented.
 
 # Reference Values for IsolatedIntervalCementOption.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [IsolatedIntervalCementOption](../../ReferenceValues/Manifests/reference-data/OPEN/IsolatedIntervalCementOption.1.0.0.json).
-* Link to the reference value workbook for &rarr; [IsolatedIntervalCementOption.1.0.0.xlsx](../../ReferenceValues/Authoring/IsolatedIntervalCementOption.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [IsolatedIntervalCementOption.1.0.0.xlsx](../../ReferenceValues/Published/IsolatedIntervalCementOption.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--IsolatedIntervalCementOption:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Cemented|Cemented|Cemented|-|Isolated Interval is cemented requiring perforations to create a flowpath between the formation/reservoir and the production annulus|OSDU|Workbook ReferenceValues/Authoring/IsolatedIntervalCementOption.1.0.0.xlsx; commit SHA 0184321c.|2023-08-12T10:05:44+00:00|
-|Uncemented|Uncemented|Uncemented|-|Isolated Interval is not cemented so using natural flowpath from the formation/reservoir into the production annulus|OSDU|Workbook ReferenceValues/Authoring/IsolatedIntervalCementOption.1.0.0.xlsx; commit SHA 0184321c.|2023-08-12T10:05:44+00:00|
+|Cemented|Cemented|Cemented|-|Isolated Interval is cemented requiring perforations to create a flowpath between the formation/reservoir and the production annulus|OSDU|Workbook Published/IsolatedIntervalCementOption.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
+|Uncemented|Uncemented|Uncemented|-|Isolated Interval is not cemented so using natural flowpath from the formation/reservoir into the production annulus|OSDU|Workbook Published/IsolatedIntervalCementOption.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
