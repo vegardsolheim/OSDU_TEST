@@ -876,34 +876,10 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
-    "kind": "reference-data--IsolatedIntervalCementOption:1.0.0",
-    "Key": "IsolatedIntervalCementOption.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/IsolatedIntervalCementOption.1.0.0.json",
-    "LastCommitDate": "2023-08-12T10:05:44+00:00"
-  },
-  {
-    "kind": "reference-data--IsolatedIntervalClassification:1.0.0",
-    "Key": "IsolatedIntervalClassification.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/IsolatedIntervalClassification.1.0.0.json",
-    "LastCommitDate": "2023-08-12T10:17:01+00:00"
-  },
-  {
-    "kind": "reference-data--IsolatedIntervalIsolationMechanism:1.0.0",
-    "Key": "IsolatedIntervalIsolationMechanism.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/IsolatedIntervalIsolationMechanism.1.0.0.json",
-    "LastCommitDate": "2023-08-12T10:17:01+00:00"
-  },
-  {
     "kind": "reference-data--IsolatedIntervalType:1.0.0",
     "Key": "IsolatedIntervalType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/IsolatedIntervalType.1.0.0.json",
     "LastCommitDate": "2022-09-14T11:28:34+02:00"
-  },
-  {
-    "kind": "reference-data--IsolatedIntervalZoneAccessMechanism:1.0.0",
-    "Key": "IsolatedIntervalZoneAccessMechanism.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/IsolatedIntervalZoneAccessMechanism.1.0.0.json",
-    "LastCommitDate": "2023-08-12T10:20:59+00:00"
   },
   {
     "kind": "reference-data--KDirectionType:1.0.0",
@@ -1134,10 +1110,10 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
-    "kind": "reference-data--ParentMatchingRuleSets:1.1.0",
-    "Key": "ParentMatchingRuleSets.1.1.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.1.0.json",
-    "LastCommitDate": "2023-07-13T10:28:43+00:00"
+    "kind": "reference-data--ParentMatchingRuleSets:1.2.0",
+    "Key": "ParentMatchingRuleSets.1.2.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.2.0.json",
+    "LastCommitDate": "2023-09-26T15:29:18+00:00"
   },
   {
     "kind": "reference-data--PerforationCentralizationMethodType:1.0.0",
@@ -1545,13 +1521,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2023-08-21T11:31:56+00:00"
+    "LastCommitDate": "2023-09-26T11:03:48+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2023-08-21T11:31:56+00:00"
+    "LastCommitDate": "2023-09-26T11:03:48+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2073,6 +2049,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-09-02T11:07:17+00:00"
+    "LastCommitDate": "2023-09-22T12:21:06+00:00"
   }
 ]

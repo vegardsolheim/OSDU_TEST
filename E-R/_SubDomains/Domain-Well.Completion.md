@@ -14,6 +14,7 @@
 
 * **master-data--IsolatedInterval** &mdash; [osdu:wks:master-data--IsolatedInterval:1.1.0](../master-data/IsolatedInterval.1.1.0.md)<br>_A hydraulic/pressure isolated interval in one or more Wellbores that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement._
 * **master-data--PerforationInterval** &mdash; [osdu:wks:master-data--PerforationInterval:1.1.0](../master-data/PerforationInterval.1.1.0.md)<br>_A Perforation Interval is associated to a Perforation Job. An interval is the Top & Base depth range that a specific Perforating Gun suite was fired in unison to produce Openings. An interval should be created for each Gun suite fired. A interval should also be created for a specific Tubing Punch firing also._
+* **work-product-component--CementJob** &mdash; [osdu:wks:work-product-component--CementJob:1.0.0](../work-product-component/CementJob.1.0.0.md)<br>_An actual single cement job post-job report/description/summary._
 
 [Back to TOC](#TOC)
 

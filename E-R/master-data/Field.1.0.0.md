@@ -19,6 +19,21 @@ A mineral deposit that has been exploited for commercial purposes.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for master-data--Field
+
+* Governing Domain: &rarr; [Generic Location](../_SubDomains/Domain-Generic.Location.md)
+* Consuming Domains:
+  * &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
+  * &rarr; [Subsurface Geophysics](../_SubDomains/Domain-Subsurface.Geophysics.md)
+  * &rarr; [Subsurface Reservoir](../_SubDomains/Domain-Subsurface.Reservoir.md)
+  * &rarr; [Production](../_SubDomains/Domain-Production.md)
+  * &rarr; [Production ProductionAccounting](../_SubDomains/Domain-Production.ProductionAccounting.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams Field
 
 

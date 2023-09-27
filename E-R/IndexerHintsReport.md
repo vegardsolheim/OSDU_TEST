@@ -54,6 +54,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractFileCollection:1.0.0](abstract/AbstractFileCollection.1.0.0.md)|DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractGenericReservoirUnit:1.0.0](abstract/AbstractGenericReservoirUnit.1.0.0.md)|Status[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0](abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.md)|PointProperties[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractGeoJson.PropertiesSeismic2DLineNavigation:1.0.0](abstract/AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0.md)|LineStringProperties[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractGridRepresentation:1.0.0](abstract/AbstractGridRepresentation.1.0.0.md)|IndexableElementCount[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractMaster:1.0.0](abstract/AbstractMaster.1.0.0.md)|NameAliases[]|nested|-|
 |&rarr; [osdu:wks:AbstractMaster:1.0.0](abstract/AbstractMaster.1.0.0.md)|GeoContexts[]|nested|-|
@@ -144,6 +145,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |Kind|Cumulative Name|Indexer Hint|Comment|
 |----|----|----|----|
 |&rarr; [osdu:wks:content--SeismicHistogram:1.0.0](content/SeismicHistogram.1.0.0.md)|Histograms[]|object (default)|-|
+|&rarr; [osdu:wks:content--SeismicTraceNavigation:1.0.0](content/SeismicTraceNavigation.1.0.0.md)|LineSegments[]|object (default)|-|
 
 [Back to TOC](#TOC)
 
@@ -904,6 +906,17 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--Risk:1.1.0](master-data/Risk.1.1.0.md)|data.Mitigations[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Risk:1.1.0](master-data/Risk.1.1.0.md)|data.Mitigations[].Responsibles[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Risk:1.1.0](master-data/Risk.1.1.0.md)|data.RiskResponsibles[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--Risk:1.2.0](master-data/Risk.1.2.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--Risk:1.2.0](master-data/Risk.1.2.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--Risk:1.2.0](master-data/Risk.1.2.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--Risk:1.2.0](master-data/Risk.1.2.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--Risk:1.2.0](master-data/Risk.1.2.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--Risk:1.2.0](master-data/Risk.1.2.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--Risk:1.2.0](master-data/Risk.1.2.0.md)|data.Preventions[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--Risk:1.2.0](master-data/Risk.1.2.0.md)|data.Preventions[].Responsibles[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--Risk:1.2.0](master-data/Risk.1.2.0.md)|data.Mitigations[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--Risk:1.2.0](master-data/Risk.1.2.0.md)|data.Mitigations[].Responsibles[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--Risk:1.2.0](master-data/Risk.1.2.0.md)|data.RiskResponsibles[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--RockSample:1.0.0](master-data/RockSample.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--RockSample:1.0.0](master-data/RockSample.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--RockSample:1.0.0](master-data/RockSample.1.0.0.md)|data.SampleStorageLocations[]|flattened|-|
@@ -1617,6 +1630,10 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0](reference-data/ParentMatchingRuleSets.1.1.0.md)|data.MatchingRuleSets[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0](reference-data/ParentMatchingRuleSets.1.1.0.md)|data.MatchingRuleSets[].Conditions[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0](reference-data/ParentMatchingRuleSets.1.1.0.md)|data.MatchingRuleSets[].ReplaceAttributes[]|object (default)|-|
+|&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0](reference-data/ParentMatchingRuleSets.1.2.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0](reference-data/ParentMatchingRuleSets.1.2.0.md)|data.MatchingRuleSets[]|object (default)|-|
+|&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0](reference-data/ParentMatchingRuleSets.1.2.0.md)|data.MatchingRuleSets[].Conditions[]|object (default)|-|
+|&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0](reference-data/ParentMatchingRuleSets.1.2.0.md)|data.MatchingRuleSets[].ReplaceAttributes[]|object (default)|Deprecated|
 |&rarr; [osdu:wks:reference-data--PerforationCentralizationMethodType:1.0.0](reference-data/PerforationCentralizationMethodType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PerforationConveyedMethod:1.0.0](reference-data/PerforationConveyedMethod.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PerforationGunCarrierCategory:1.0.0](reference-data/PerforationGunCarrierCategory.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -2849,6 +2866,14 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--RockImage:1.2.0](work-product-component/RockImage.1.2.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--RockImage:1.2.0](work-product-component/RockImage.1.2.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--RockImage:1.2.0](work-product-component/RockImage.1.2.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--RockImage:1.3.0](work-product-component/RockImage.1.3.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--RockImage:1.3.0](work-product-component/RockImage.1.3.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--RockImage:1.3.0](work-product-component/RockImage.1.3.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--RockImage:1.3.0](work-product-component/RockImage.1.3.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--RockImage:1.3.0](work-product-component/RockImage.1.3.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--RockImage:1.3.0](work-product-component/RockImage.1.3.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--RockImage:1.3.0](work-product-component/RockImage.1.3.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--RockImage:1.3.0](work-product-component/RockImage.1.3.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.0.0](work-product-component/RockSampleAnalysis.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.0.0](work-product-component/RockSampleAnalysis.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.0.0](work-product-component/RockSampleAnalysis.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|

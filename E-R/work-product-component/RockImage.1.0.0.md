@@ -10,13 +10,22 @@ An image taken of a rock sample such as a core, sidewall core or thin section sl
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `JPEG`, `PNG`, `TIFF`, `DICOM`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--RockImage:1.1.0`](RockImage.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--RockImage:1.2.0`](RockImage.1.2.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--RockImage:1.1.0`](RockImage.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--RockImage:1.3.0`](RockImage.1.3.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--RockImage:1.0.0` &rarr; `osdu:wks:work-product-component--RockImage:1.1.0`](../../Guides/MigrationGuides/M17/RockImage.1.0.0.md)
 * Link to &rarr; Proposal workbook [RockImage.1.0.0.xlsx](../../Proposals/work-product-component/RockImage.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RockImage.1.0.0.json](../../Authoring/work-product-component/RockImage.1.0.0.json)
 * Link to &rarr; [Generated Schema RockImage.1.0.0.json](../../Generated/work-product-component/RockImage.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource RockImage.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/RockImage.1.0.0.json)
 * Link to &rarr; [Example Record RockImage.1.0.0.json](../../Examples/work-product-component/RockImage.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## Data Domain for work-product-component--RockImage
+
+* Governing Domain: &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

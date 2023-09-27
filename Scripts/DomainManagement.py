@@ -1,7 +1,7 @@
 import os
 import csv
 import pathlib
-from typing import Tuple, Union #, Self in 3.11
+from typing import Tuple, Union  # , Self in 3.11
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.EntityDependencies import EntityDependencies
@@ -94,6 +94,12 @@ class DomainAssignment(object):
     def consuming_domains(self) -> list[str]:
         return self.__d_a.get(DomainConstants.CONSUMED, [])
 
+    @staticmethod
+    def domain_hyperlink(domain_code: str, from_md: str) -> str:
+        path = DomainDescriptions.sub_domain_path(domain_code)
+        rel_path = pathlib.Path(Utility.get_relative_path(path, os.path.dirname(from_md))).as_posix()
+        return Constants.ARROW_LINK.format(domain_code.replace('.', ' '), rel_path)
+
     def __str__(self):
         return f'{self.group_type__entity_type()}' \
                f';DataDom={self.data_domain()}' \
@@ -120,7 +126,6 @@ class EntityDomainAssignments(object):
     __DUPLICATION = ' duplication: '
     __LINK = '**{}** &mdash; [{}]({})<br>_{}_'
     __BACK_TO_TOC = ['', '[Back to TOC](#TOC)', '', '---']
-
 
     def __init__(self):
         path = os.path.join(Constants.SCHEMA_ROOT, '_doc', '_Domain', 'Domains-and-datatypes-Registry.csv')
@@ -181,9 +186,15 @@ class EntityDomainAssignments(object):
         self.save(p)
 
     def __set_header(self, row: list[str]):
+        n = 0
         for i, cell in enumerate(row):
             self.__header[i] = cell.strip()
             self.__columns[cell.strip()] = i
+            n = i
+        for key in [self.__X1, self.__X2, self.__X3]:
+            if key not in self.__columns:
+                self.__columns[key] = n + 1
+                n += 1
 
     def __set_entity_row(self, row: list[str]):
         extensions = {}
@@ -213,8 +224,10 @@ class EntityDomainAssignments(object):
         self.__assignments[key] = record
         self.__domain_assignments[key] = DomainAssignment(key, record)
 
-    def domain_assignment(self, group_type_entity_type: str) -> Union[DomainAssignment, None]:
-        return self.__domain_assignments.get(group_type_entity_type)
+    def domain_assignment(self, kind_or_group_type_entity_type: str) -> Union[DomainAssignment, None]:
+        gt_et = kind_or_group_type_entity_type.split(':')[2] if ':' in kind_or_group_type_entity_type \
+            else kind_or_group_type_entity_type
+        return self.__domain_assignments.get(gt_et)
 
     def __set_producer_consumer(self, cell: str, domain: str, level: str, record: dict[str]):
         if cell == self.__P:
@@ -250,14 +263,18 @@ class EntityDomainAssignments(object):
                                 quotechar='"', quoting=csv.QUOTE_MINIMAL)
             writer.writerow(self.__columns.keys())
             keys = sorted(self.__assignments.keys())  # , key=str.casefold)
-            for key in keys:
+            for i, key in enumerate(keys):
                 record = self.__assignments[key]
-                row = self.__fill_a_row(key, record)
+                row = self.__fill_a_row(i, key, record)
                 writer.writerow(row)
 
-    def __fill_a_row(self, key: str, record: dict[str, str]) -> list[str]:
+    def __fill_a_row(self, n: int, key: str, record: dict[str, str]) -> list[str]:
         ok = False
         row = ['' for _ in range(len(self.__header))]
+        if n < len(self.__extensions):
+            extension = self.__extensions[n]
+            for k, v in extension.items():
+                row[self.__columns[k]] = v
         row[self.__columns[self.__GT]] = key.split(Constants.SEPARATOR_UNESCAPED)[0]
         row[self.__columns[self.__NM]] = key.split(Constants.SEPARATOR_UNESCAPED)[-1]
         for k, v in record.items():
@@ -275,6 +292,9 @@ class EntityDomainAssignments(object):
                     if d in self.__header.values():
                         i = self.__columns[d]
                         row[i] = self.__CU
+            elif k in self.__header.values():
+                i = self.__columns[k]
+                row[i] = v
         if self.__GC in record:
             self.__reset_duplicates(record, row)
         else:
@@ -366,7 +386,7 @@ class DomainDescriptions(object):
         sub_domain_found = False
         for domain in domains:
             DomainDescriptions.__report_sub_domain(domain)
-            dom_path = DomainDescriptions.__sub_domain_path(domain.code)
+            dom_path = DomainDescriptions.sub_domain_path(domain.code)
             rel_path = pathlib.Path(Utility.get_relative_path(dom_path, path)).as_posix()
             cells = [f'[{domain.name}]({rel_path})', domain.description.replace('\n', '<br>')]
             cell = DomainDescriptions.__sub_domains_to_cell(domain, path)
@@ -401,7 +421,7 @@ class DomainDescriptions(object):
             lines.extend(['', f'* This subdomain belongs to the parent [{parent_domain}](Domain-{parent_domain}.md).'])
         lines.append(DomainDescriptions.BACK_TO_DOMAIN_OVERVIEW)
         lines.append(DomainDescriptions.BACK_TO_GETTING_STARTED)
-        path = DomainDescriptions.__sub_domain_path(domain.code)
+        path = DomainDescriptions.sub_domain_path(domain.code)
         if details:
             if er_lines := DomainDescriptions.__E_D_ASSIGNMENTS.report_entity(domain, path):
                 lines.extend(er_lines)
@@ -411,7 +431,7 @@ class DomainDescriptions(object):
         Utility.save_md(lines, path)
 
     @staticmethod
-    def __sub_domain_path(code: str) -> str:
+    def sub_domain_path(code: str) -> str:
         return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, DomainDescriptions.DOMAIN_FOLDER,
                             f'Domain-{code}.md')
 
@@ -421,7 +441,7 @@ class DomainDescriptions(object):
             return DomainDescriptions.NO_SUB_DOMAINS
         sds = []
         for sd in domain.sub_domains:
-            target_path = DomainDescriptions.__sub_domain_path(sd.code)
+            target_path = DomainDescriptions.sub_domain_path(sd.code)
             rel_path = pathlib.Path(Utility.get_relative_path(target_path, path)).as_posix()
             sds.append(f'<li>[{sd.name}]({rel_path})</li>')
         ul = f'<ul>{"".join(sds)}</ul>'

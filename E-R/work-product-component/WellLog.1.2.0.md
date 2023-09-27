@@ -22,6 +22,19 @@ A well log is a data type that correlates a particular measurement or multiple m
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for work-product-component--WellLog
+
+* Governing Domain: &rarr; [Well](../_SubDomains/Domain-Well.md)
+* Consuming Domains:
+  * &rarr; [Subsurface](../_SubDomains/Domain-Subsurface.md)
+  * &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
+  * &rarr; [Well Well](../_SubDomains/Domain-Well.Well.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams WellLog
 
 
@@ -308,6 +321,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 | Referred to by | [RockImage.1.0.0](RockImage.1.0.0.md) | DepthShiftID | one |  |
 | Referred to by | [RockImage.1.1.0](RockImage.1.1.0.md) | DepthShiftID | one |  |
 | Referred to by | [RockImage.1.2.0](RockImage.1.2.0.md) | DepthShiftID | one |  |
+| Referred to by | [RockImage.1.3.0](RockImage.1.3.0.md) | DepthShiftID | one |  |
 | Referred to by | [RockSampleAnalysis.1.0.0](RockSampleAnalysis.1.0.0.md) | DepthShiftsID | one |  |
 | Referred to by | [RockSampleAnalysis.1.1.0](RockSampleAnalysis.1.1.0.md) | DepthShiftsID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](RockSampleAnalysis.1.2.0.md) | DepthShiftsID | one |  |

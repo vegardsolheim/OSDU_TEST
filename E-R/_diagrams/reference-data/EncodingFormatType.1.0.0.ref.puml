@@ -44,6 +44,7 @@ File.Image.WorldFile  →  EncodingFormatTypeID
 File.OGC.GeoTIFF  →  EncodingFormatTypeID
 File.PRODML  →  EncodingFormatTypeID
 File.SeismicHistogram  →  EncodingFormatTypeID
+File.SeismicLineGeometry  →  EncodingFormatTypeID
 File.WITSML  →  EncodingFormatTypeID
 FileCollection.Bluware.OpenVDS  →  EncodingFormatTypeID
 FileCollection.EPC  →  EncodingFormatTypeID
@@ -69,6 +70,7 @@ File.Image.WorldFile  →  FileSourceInfo.EncodingFormatTypeID
 File.OGC.GeoTIFF  →  FileSourceInfo.EncodingFormatTypeID
 File.PRODML  →  FileSourceInfo.EncodingFormatTypeID
 File.SeismicHistogram  →  FileSourceInfo.EncodingFormatTypeID
+File.SeismicLineGeometry  →  FileSourceInfo.EncodingFormatTypeID
 File.WITSML  →  FileSourceInfo.EncodingFormatTypeID
 }
 abstract "AbstractFileCollection" <<Abstraction>> {

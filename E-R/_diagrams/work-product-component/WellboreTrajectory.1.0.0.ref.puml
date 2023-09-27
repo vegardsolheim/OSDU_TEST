@@ -38,6 +38,7 @@ IsolatedInterval  →  VerticalMeasurement.WellboreTVDTrajectoryID
 PPFGDataset  →  VerticalMeasurement.WellboreTVDTrajectoryID
 PerforationInterval  →  VerticalMeasurement.WellboreTVDTrajectoryID
 PerforationJob  →  VerticalMeasurement.WellboreTVDTrajectoryID
+RockImage  →  VerticalMeasurement.WellboreTVDTrajectoryID
 RockSample  →  VerticalMeasurement.WellboreTVDTrajectoryID
 RockSampleAnalysis  →  VerticalMeasurement.WellboreTVDTrajectoryID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.WellboreTVDTrajectoryID

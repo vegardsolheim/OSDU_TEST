@@ -1574,7 +1574,7 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
 6. **Reference Data**
     1. [`osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0`](../Guides/MigrationGuides/M20/reference-data--ParentMatchingRuleSets.1.0.0.md)
        is extended with definitions how attribute values are to be replaced during successful matches.
-       The [example reference values](../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.1.0.json)
+       The [example reference values](../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.2.0.json)
        are updated.
     2. [AliasNameType](../Guides/MigrationGuides/M20/reference-data--AliasNameType.1.0.0.md) was extended by an External
        Data Services specific value `EDSConnectedSourceIdentifier`.
@@ -1590,3 +1590,29 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
 # Snapshot 2023-08-18 (towards M21)
 
 Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-2023-08-18.md).
+
+1. **Generic Domain**
+    1. [`osdu:wks:master-data--Risk:1.2.0`](./master-data/Risk.1.2.0.md) can now also relate to responsible parties by
+       reference to [master-data--UserProfile](./master-data/UserProfile.1.0.0.md) in addition to the 'by value' 
+       inclusion of [AbstractContact](./abstract/AbstractContact.1.1.0.md). The alternative
+       descriptions of contacts and UserProfiles can be justified by the different purposes of the records: the explicit
+       values in the included AbstractContact describe the actual state of the contact at the time of the risk
+       evaluation and the 'by reference' UserProfile can relate to the master-data record of the user; the user may move
+       on to other roles and responsibilities than recorded in the AbstractContact.
+    2. [`osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0`](./reference-data/ParentMatchingRuleSets.1.2.0.md) is 
+       revised/extended in the data.MatchingRules[].Conditions[] with a new ReplaceProperty, 
+       [see changes](../Guides/MigrationGuides/M21/reference-data--ParentMatchingRuleSets.1.1.0.md).
+2. **Seismic Domain**<br>
+   Support for seismic 2D line navigation content. Thies is achieved by 
+    1. a specialized [`osdu:wks:dataset--File.SeismicLineGeometry.1.0.0`](./dataset/File.SeismicLineGeometry.1.0.0.md), 
+       and
+    2. a content schema [`osdu:wks:content--SeismicTraceNavigation:1.0.0`](./content/SeismicTraceNavigation.1.0.0.md), 
+       employing AbstractSpatialLocation with a GeoJSON property schema
+    3. [`osdu:wks:AbstractGeoJson.PropertiesSeismic2DLineNavigation:1.0.0`](./abstract/AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0.md) 
+       to carry seismic trace labels.
+3. **Schema Fragments**
+    1. [`osdu:wks:AbstractContactUserProfile.1.0.0`](./abstract/AbstractContactUserProfile.1.0.0.md), a convenience
+       schema fragment combining 'by value' AbstractContact with a 'by reference' relationship to UserProfile.
+4. **Rock Image**<br>
+   Adding a new incremental schema version [`osdu:wks:work-product-component--RockImage:1.3.0`](./work-product-component/RockImage.1.3.0.md)
+   allowing a firm vertical referencing of the image depths as well as the driller's or logger's depth classification.

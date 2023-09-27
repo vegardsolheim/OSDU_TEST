@@ -58,6 +58,7 @@ IsolatedInterval  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 PPFGDataset  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 PerforationInterval  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 PerforationJob  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+RockImage  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 RockSample  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
@@ -175,6 +176,7 @@ SeismicFieldTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalUnitI
 SeismicLineGeometry  →  FirstLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicLineGeometry  →  LastLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalUnitID
+SeismicTraceNavigation  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Wellbore  →  GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
 Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
 }
