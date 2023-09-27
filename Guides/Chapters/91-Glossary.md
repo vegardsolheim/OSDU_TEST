@@ -1595,7 +1595,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Parent-Matching-Rule-Sets"></a>
 * **Parent Matching Rule Sets**<br>
   (OSDU entity type **ParentMatchingRuleSets** in group-type reference-data) Description: _Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ParentMatchingRuleSets](../../E-R/reference-data/ParentMatchingRuleSets.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--ParentMatchingRuleSets](../../E-R/reference-data/ParentMatchingRuleSets.1.2.0.md)
 <a name="Parish"></a>
 * **Parish**<br>
   (GeoPoliticalEntityType) Area governed by a Parish-like related system. Parish is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -1949,7 +1949,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Reservoir"></a>
 * **Reservoir**<br>
   (OSDU entity type **Reservoir** in group-type master-data) Description: _A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--Reservoir](../../E-R/master-data/Reservoir.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--Reservoir](../../E-R/master-data/Reservoir.1.0.0.md)
 <a name="Reservoir-Compartment-Interpretation"></a>
 * **Reservoir Compartment Interpretation**<br>
   (OSDU entity type **ReservoirCompartmentInterpretation** in group-type work-product-component) Description: _A portion of a reservoir rock which is differentiated laterally from other portions of the same reservoir stratum. This differentiation could be due to being in a different fault block or a different channel or other stratigraphic or structural aspect. A reservoir compartment may or may not be in contact with other reservoir compartments._<br>
@@ -1974,7 +1974,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Reservoir Segment**<br>
   (OSDU entity type **ReservoirSegment** in group-type master-data) Description: _A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.<br>
   A comprehensive set of Segments can be built with a PersistedCollection._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ReservoirSegment](../../E-R/master-data/ReservoirSegment.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ReservoirSegment](../../E-R/master-data/ReservoirSegment.1.0.0.md)
 <a name="Reservoir-Segment-Type"></a>
 * **Reservoir Segment Type**<br>
   (OSDU entity type **ReservoirSegmentType** in group-type reference-data) Description: _List of brief reservoir segment description such as intent/purpose/use_<br>

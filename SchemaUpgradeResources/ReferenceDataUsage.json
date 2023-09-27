@@ -2763,6 +2763,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--PerforationCentralizationMethodType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -21024,6 +21030,12 @@
       }
     ],
     "osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0": [
+      {
+        "Path": "data.NamespaceID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0": [
       {
         "Path": "data.NamespaceID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -52761,6 +52773,12 @@
       }
     ],
     "osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"

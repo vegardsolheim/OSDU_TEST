@@ -9544,8 +9544,8 @@
         "Name": "ParentMatchingRuleSets",
         "Description": "Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ParentMatchingRuleSets.1.1.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ParentMatchingRuleSets.1.2.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [

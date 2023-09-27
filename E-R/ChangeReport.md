@@ -1574,7 +1574,7 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
 6. **Reference Data**
     1. [`osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0`](../Guides/MigrationGuides/M20/reference-data--ParentMatchingRuleSets.1.0.0.md)
        is extended with definitions how attribute values are to be replaced during successful matches.
-       The [example reference values](../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.1.0.json)
+       The [example reference values](../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.2.0.json)
        are updated.
     2. [AliasNameType](../Guides/MigrationGuides/M20/reference-data--AliasNameType.1.0.0.md) was extended by an External
        Data Services specific value `EDSConnectedSourceIdentifier`.
@@ -1599,6 +1599,9 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
        values in the included AbstractContact describe the actual state of the contact at the time of the risk
        evaluation and the 'by reference' UserProfile can relate to the master-data record of the user; the user may move
        on to other roles and responsibilities than recorded in the AbstractContact.
+    2. [`osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0`](./reference-data/ParentMatchingRuleSets.1.2.0.md) is 
+       revised/extended in the data.MatchingRules[].Conditions[] with a new ReplaceProperty, 
+       [see changes](../Guides/MigrationGuides/M21/reference-data--ParentMatchingRuleSets.1.1.0.md).
 2. **Seismic Domain**<br>
    Support for seismic 2D line navigation content. Thies is achieved by 
     1. a specialized [`osdu:wks:dataset--File.SeismicLineGeometry.1.0.0`](./dataset/File.SeismicLineGeometry.1.0.0.md), 
