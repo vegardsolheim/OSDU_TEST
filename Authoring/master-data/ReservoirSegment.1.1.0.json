@@ -48,7 +48,7 @@
         "CompartmentMemberIdentifier": {
           "type": "string",
           "title": "Compartment Member Identifier",
-          "description": "If CompartmentInterpretationID is populated, this identifier established the member of the data.ReservoirCompartmentUnits[]. Such a member refers to the intersecting RockFluidUnitInterpretation and StratigraphicUnitInterpretation instances."
+          "description": "If CompartmentInterpretationID is populated, this identifies the member of the data.ReservoirCompartmentUnits[]. Such a member refers to the intersecting RockFluidUnitInterpretation and StratigraphicUnitInterpretation instances."
         },
         "SectorID": {
           "type": "string",
