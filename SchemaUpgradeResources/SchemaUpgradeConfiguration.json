@@ -371,6 +371,10 @@
   "osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0": [
     "osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0"
   ],
+  "osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0": [
+    "osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0",
+    "osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0"
+  ],
   "osdu:wks:reference-data--PerforationGunPhasingType:1.0.1": [
     "osdu:wks:reference-data--PerforationGunPhasingType:1.0.0"
   ],
