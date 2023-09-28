@@ -658,14 +658,10 @@ Time-lapse or 4D acquisition surveys are accommodated by populating the `Precedi
 
 [Back to TOC](#TOC)
 
-## Schema Usage Guide References (TO DO)
+## Schema Usage Guide References
 
-[12.1 Rock Samples](../../../../Guides/Chapters/12-RockAndFluidSampleAnalysis.md#121-rock-samples) in the Schema Usage
+[9.10 Non Seismic Geophysics](../../../../Guides/Chapters/09-SeismicProjectsAndRelatedData.md#910-non-seismic-geophysics) in the Schema Usage
 Guide.
 
-[12.1.2 Rock Sample Analysis](../../../../Guides/Chapters/12-RockAndFluidSampleAnalysis.md#1212-rocksampleanalysis) in the Schema Usage
-Guide.
-
-[12.1.3 Rock Image](../../../../Guides/Chapters/12-RockAndFluidSampleAnalysis.md#1213-rockimage) in the Schema Usage Guide.
 
 [Back to TOC](#TOC)
