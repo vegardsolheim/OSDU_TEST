@@ -343,6 +343,8 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [IsolatedInterval.1.0.0](IsolatedInterval.1.0.0.md) | IsolatedIntervalBases[].WellboreID | many (as array) |  |
 | Referred to by | [IsolatedInterval.1.1.0](IsolatedInterval.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [IsolatedInterval.1.1.0](IsolatedInterval.1.1.0.md) | IsolatedIntervalBases[].WellboreID | many (as array) |  |
+| Referred to by | [IsolatedInterval.1.2.0](IsolatedInterval.1.2.0.md) | WellboreID | one |  |
+| Referred to by | [IsolatedInterval.1.2.0](IsolatedInterval.1.2.0.md) | IsolatedIntervalBases[].WellboreID | many (as array) |  |
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | OperationsActivity[].WellboreID | many (as array) |  |
 | Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | WellboreID | one |  |
@@ -371,6 +373,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [RockImage.1.0.0](../work-product-component/RockImage.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [RockImage.1.1.0](../work-product-component/RockImage.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [RockImage.1.2.0](../work-product-component/RockImage.1.2.0.md) | WellboreID | one |  |
+| Referred to by | [RockImage.1.3.0](../work-product-component/RockImage.1.3.0.md) | WellboreID | one |  |
 | Referred to by | [RockSample.1.0.0](RockSample.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [RockSample.1.1.0](RockSample.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | WellboreID | one |  |

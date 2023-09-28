@@ -196,7 +196,7 @@ Total number of schemas in this group-type: 51
 * [GeometricTargetSet.1.1.0](master-data/GeometricTargetSet.1.1.0.md) &mdash; _Targets (in the geometrical point of view) for a drilling plan_
 * [GeoPoliticalEntity.1.1.0](master-data/GeoPoliticalEntity.1.1.0.md) &mdash; _A named geographical area which is defined and administered by an official entity._
 * [HoleSection.1.3.0](master-data/HoleSection.1.3.0.md) &mdash; _A section of a wellbore drilled with a constant bit and/or under-reamer diameter_
-* [IsolatedInterval.1.1.0](master-data/IsolatedInterval.1.1.0.md) &mdash; _A hydraulic/pressure isolated interval in one or more Wellbores that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement._
+* [IsolatedInterval.1.2.0](master-data/IsolatedInterval.1.2.0.md) &mdash; _A hydraulic/pressure isolated interval in one or more Wellbores that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement._
 * [ModelFeature.1.1.0](master-data/ModelFeature.1.1.0.md) &mdash; _A ModelFeature is an explicit description of the relationships between geologic features such as rock volume features (e.g. stratigraphic units, geobodies, phase unit) and boundary features (e.g., genetic, tectonic, and fluid boundaries)._
 * [OperationsReport.1.4.0](master-data/OperationsReport.1.4.0.md) &mdash; _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._
 * [Organisation.1.2.0](master-data/Organisation.1.2.0.md) &mdash; _A legal or administrative body, institution, or company, or any of its divisions._
@@ -236,7 +236,7 @@ Total number of schemas in this group-type: 51
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 345
+Total number of schemas in this group-type: 349
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -383,7 +383,11 @@ Total number of schemas in this group-type: 345
 * [InSARPolarisation.1.0.0](reference-data/InSARPolarisation.1.0.0.md) &mdash; _the reference value type defining the radar polarisation utilised for the image acquisition. The polarisation being the direction of the electromagnetic wave._
 * [InSARProcessingType.1.0.0](reference-data/InSARProcessingType.1.0.0.md) &mdash; _Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired_
 * [InterpolationMethod.1.0.0](reference-data/InterpolationMethod.1.0.0.md) &mdash; _Mathematical form of velocity interpolation between discretely sample nodes, such as linear in space, bicubic spline, linear in time, trilinear, horizon-based, constant vertically up, constant vertically down, constant vertically both ways._
+* [IsolatedIntervalCementOption.1.0.0](reference-data/IsolatedIntervalCementOption.1.0.0.md) &mdash; _Cement option used for the isolated interval, for example, Cemented, Uncemented._
+* [IsolatedIntervalClassification.1.0.0](reference-data/IsolatedIntervalClassification.1.0.0.md) &mdash; _Isolated interval classification, for example, Single Completion, Dual Completion, Mixed Water Injection, Produced Water Injection, Reservoir Surveillance, Sour Gas Producer, Sour Oil Producer, Sweet Gas Producer, Sweet Oil Producer._
+* [IsolatedIntervalIsolationMechanism.1.0.0](reference-data/IsolatedIntervalIsolationMechanism.1.0.0.md) &mdash; _Isolated interval isolation mechanism, for example, Swellable Packers, Cement, Hydraulic Swell Packers, Inflatable Packers, etc._
 * [IsolatedIntervalType.1.0.0](reference-data/IsolatedIntervalType.1.0.0.md) &mdash; _The classification of an IsolatedInterval (aka. Completion). Values are CasedHole.FullString, CaseHole.ProductionLiner and OpenHole._
+* [IsolatedIntervalZoneAccessMechanism.1.0.0](reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.md) &mdash; _Isolated interval zone access mechanism, for example, Abrasive Jet, Casing Deployed Perforations, Pump down, Plug & Perf, Tubing Conveyed Perforation, Sliding Sleeves, etc._
 * [KDirectionType.1.0.0](reference-data/KDirectionType.1.0.0.md) &mdash; _An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not monotonic._
 * [LaheeClass.1.0.0](reference-data/LaheeClass.1.0.0.md) &mdash; _A traditional, commonly accepted, scheme to categorize wells by the general degree of risk assumed by the operator at the time of drilling._
 * [LegalStatus.1.0.0](reference-data/LegalStatus.1.0.0.md) &mdash; _The status of a legal status evaluation. Typical values are "compliant" and "incompliant"._
@@ -414,7 +418,7 @@ Total number of schemas in this group-type: 345
 * [ParameterKind.1.0.0](reference-data/ParameterKind.1.0.0.md) &mdash; _ParameterKind describes the value type of the parameter. Known values are integer, double, string, timestamp, subActivity, dataObject._
 * [ParameterRole.1.0.0](reference-data/ParameterRole.1.0.0.md) &mdash; _Reference value type describing how an activity  parameter was used by an activity, such as input, output, control, constraint, agent, predecessor activity, successor activity._
 * [ParameterType.1.0.0](reference-data/ParameterType.1.0.0.md) &mdash; _Used to describe the type of parameters._
-* [ParentMatchingRuleSets.1.1.0](reference-data/ParentMatchingRuleSets.1.1.0.md) &mdash; _Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching._
+* [ParentMatchingRuleSets.1.2.0](reference-data/ParentMatchingRuleSets.1.2.0.md) &mdash; _Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching._
 * [PerforationCentralizationMethodType.1.0.0](reference-data/PerforationCentralizationMethodType.1.0.0.md) &mdash; _The Perforating Gun Centralization Method Type used in a perforation interval._
 * [PerforationConveyedMethod.1.0.0](reference-data/PerforationConveyedMethod.1.0.0.md) &mdash; _Equipment type used to run perforation equipment downhole._
 * [PerforationGunCarrierCategory.1.0.0](reference-data/PerforationGunCarrierCategory.1.0.0.md) &mdash; _The Perforating Gun Category used in a perforation interval._
@@ -642,7 +646,7 @@ Total number of schemas in this group-type: 68
 * [ReservoirModelScenario.1.0.0](work-product-component/ReservoirModelScenario.1.0.0.md) &mdash; _Represents a comprehensive set of objects – aiming to represent a specific model hypothesis from a real studied reservoir context_
 * [RockFluidOrganizationInterpretation.1.2.0](work-product-component/RockFluidOrganizationInterpretation.1.2.0.md) &mdash; _A collection of RockFluid unit interpretations which are part of a same organization i.e. which are inter related._
 * [RockFluidUnitInterpretation.1.2.0](work-product-component/RockFluidUnitInterpretation.1.2.0.md) &mdash; _A type of rock fluid feature-interpretation , this class identifies a rock fluid feature by its phase._
-* [RockImage.1.2.0](work-product-component/RockImage.1.2.0.md) &mdash; _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._
+* [RockImage.1.3.0](work-product-component/RockImage.1.3.0.md) &mdash; _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._
 * [RockSampleAnalysis.1.3.0](work-product-component/RockSampleAnalysis.1.3.0.md) &mdash; _The meta-data about a rock sample analysis related to core or outcrop rock samples._
 * [SealedSurfaceFramework.1.2.0](work-product-component/SealedSurfaceFramework.1.2.0.md) &mdash; _Sealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [SealedVolumeFramework.1.2.0](work-product-component/SealedVolumeFramework.1.2.0.md) &mdash; _Sealed volume model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._

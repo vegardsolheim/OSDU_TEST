@@ -38,6 +38,7 @@ IsolatedInterval  →  VerticalMeasurement.VerticalMeasurementSourceID
 PPFGDataset  →  VerticalMeasurement.VerticalMeasurementSourceID
 PerforationInterval  →  VerticalMeasurement.VerticalMeasurementSourceID
 PerforationJob  →  VerticalMeasurement.VerticalMeasurementSourceID
+RockImage  →  VerticalMeasurement.VerticalMeasurementSourceID
 RockSample  →  VerticalMeasurement.VerticalMeasurementSourceID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalMeasurementSourceID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementSourceID

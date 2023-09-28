@@ -181,7 +181,7 @@ rules are executed.
         "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PlugBackDepth:",
         "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MeasuredDepth:",
         "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-        "VerticalReferenceID": "Example VerticalReferenceID"
+        "VerticalReferenceID": "Measured_From"
       },
       {
         "VerticalMeasurementID": "KB",
@@ -189,7 +189,7 @@ rules are executed.
         "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:KellyBushing:",
         "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MeasuredDepth:",
         "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-        "VerticalReferenceID": "Example VerticalReferenceID"
+        "VerticalReferenceID": "Measured_From"
       }
     ],
     "DefaultVerticalMeasurementID": "Measured_From",
