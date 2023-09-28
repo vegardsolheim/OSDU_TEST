@@ -876,10 +876,34 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
+    "kind": "reference-data--IsolatedIntervalCementOption:1.0.0",
+    "Key": "IsolatedIntervalCementOption.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/IsolatedIntervalCementOption.1.0.0.json",
+    "LastCommitDate": "2023-09-27T08:31:01+00:00"
+  },
+  {
+    "kind": "reference-data--IsolatedIntervalClassification:1.0.0",
+    "Key": "IsolatedIntervalClassification.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/IsolatedIntervalClassification.1.0.0.json",
+    "LastCommitDate": "2023-09-27T08:31:01+00:00"
+  },
+  {
+    "kind": "reference-data--IsolatedIntervalIsolationMechanism:1.0.0",
+    "Key": "IsolatedIntervalIsolationMechanism.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/IsolatedIntervalIsolationMechanism.1.0.0.json",
+    "LastCommitDate": "2023-09-27T08:31:01+00:00"
+  },
+  {
     "kind": "reference-data--IsolatedIntervalType:1.0.0",
     "Key": "IsolatedIntervalType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/IsolatedIntervalType.1.0.0.json",
     "LastCommitDate": "2022-09-14T11:28:34+02:00"
+  },
+  {
+    "kind": "reference-data--IsolatedIntervalZoneAccessMechanism:1.0.0",
+    "Key": "IsolatedIntervalZoneAccessMechanism.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/IsolatedIntervalZoneAccessMechanism.1.0.0.json",
+    "LastCommitDate": "2023-09-27T08:31:01+00:00"
   },
   {
     "kind": "reference-data--KDirectionType:1.0.0",
