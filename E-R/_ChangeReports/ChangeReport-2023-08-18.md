@@ -310,7 +310,7 @@
 |&rarr; [`osdu:wks:master-data--Wellbore:1.2.0`](../master-data/Wellbore.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Wellbore:1.3.0`](../master-data/Wellbore.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Wellbore:1.4.0`](../master-data/Wellbore.1.4.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:master-data--Wellbore:1.5.0`](../master-data/Wellbore.1.5.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--Wellbore:1.5.0`](../master-data/Wellbore.1.5.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--WellboreArchitecture:1.0.0`](../master-data/WellboreArchitecture.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--WellboreArchitecture:1.1.0`](../master-data/WellboreArchitecture.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--WellboreOpening:1.0.0`](../master-data/WellboreOpening.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -971,7 +971,7 @@
 |&rarr; [`osdu:wks:dataset--File.SeismicLineGeometry:1.0.0`](../dataset/File.SeismicLineGeometry.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--IsolatedInterval:1.2.0`](../master-data/IsolatedInterval.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--Risk:1.2.0`](../master-data/Risk.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|&rarr; [`osdu:wks:master-data--Wellbore:1.5.0`](../master-data/Wellbore.1.5.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--Wellbore:1.5.0`](../master-data/Wellbore.1.5.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--IsolatedIntervalCementOption:1.0.0`](../reference-data/IsolatedIntervalCementOption.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--IsolatedIntervalClassification:1.0.0`](../reference-data/IsolatedIntervalClassification.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--IsolatedIntervalIsolationMechanism:1.0.0`](../reference-data/IsolatedIntervalIsolationMechanism.1.0.0.md)|**New schema**|PUBLISHED|-|

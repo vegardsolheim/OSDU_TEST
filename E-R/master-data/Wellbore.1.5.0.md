@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# Wellbore [Status: Pending]
+# Wellbore [Status: Accepted]
 A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Wellbore:1.5.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Migration Guide (M21)** [`osdu:wks:master-data--Wellbore:1.4.0` &rarr; `osdu:wks:master-data--Wellbore:1.5.0`](../../Guides/MigrationGuides/M21/master-data--Wellbore.1.4.0.md)
 * Link to &rarr; Proposal workbook [Wellbore.1.5.0.xlsx](../../Proposals/master-data/Wellbore.1.5.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
