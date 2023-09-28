@@ -1611,8 +1611,24 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
     3. [`osdu:wks:AbstractGeoJson.PropertiesSeismic2DLineNavigation:1.0.0`](./abstract/AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0.md) 
        to carry seismic trace labels.
 3. **Schema Fragments**
-    1. [`osdu:wks:AbstractContactUserProfile.1.0.0`](./abstract/AbstractContactUserProfile.1.0.0.md), a convenience
+    1. [`osdu:wks:AbstractContactUserProfile:1.0.0`](./abstract/AbstractContactUserProfile.1.0.0.md), a convenience
        schema fragment combining 'by value' AbstractContact with a 'by reference' relationship to UserProfile.
 4. **Rock Image**<br>
    Adding a new incremental schema version [`osdu:wks:work-product-component--RockImage:1.3.0`](./work-product-component/RockImage.1.3.0.md)
    allowing a firm vertical referencing of the image depths as well as the driller's or logger's depth classification.
+5. **Well Domain**
+   1. Extensions to [osdu:wks:master-data--IsolatedInterval:1.2.0](./master-data/IsolatedInterval.1.2.0.md), 
+      [added properties listed here](../Guides/MigrationGuides/M21/master-data--IsolatedInterval.1.1.0.md) with 
+      relations to new reference-data types: 
+      1. [`osdu:wks:reference-data--IsolatedIntervalCementOption:1.0.0`](./reference-data/IsolatedIntervalCementOption.1.0.0.md)
+         _Cement option used for the isolated interval, for example, Cemented, Uncemented._
+      2. [`osdu:wks:reference-data--IsolatedIntervalClassification:1.0.0`](./reference-data/IsolatedIntervalClassification.1.0.0.md)
+         _Isolated interval classification, for example, Single Completion, Dual Completion, Mixed Water Injection,
+         Produced Water Injection, Reservoir Surveillance, Sour Gas Producer, Sour Oil Producer, Sweet Gas Producer,
+         Sweet Oil Producer._
+      3. [`osdu:wks:reference-data--IsolatedIntervalIsolationMechanism:1.0.0`](./reference-data/IsolatedIntervalIsolationMechanism.1.0.0.md)
+         _Isolated interval isolation mechanism, for example, Swellable Packers, Cement, Hydraulic Swell Packers,
+         Inflatable Packers, etc._
+      4. [`osdu:wks:reference-data--IsolatedIntervalZoneAccessMechanism:1.0.0`](./reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.md)
+         _Isolated interval zone access mechanism, for example, Abrasive Jet, Casing Deployed Perforations, Pump down,
+         Plug & Perf, Tubing Conveyed Perforation, Sliding Sleeves, etc._

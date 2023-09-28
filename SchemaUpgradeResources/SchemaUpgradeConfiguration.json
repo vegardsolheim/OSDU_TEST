@@ -117,6 +117,10 @@
   "osdu:wks:master-data--IsolatedInterval:1.1.0": [
     "osdu:wks:master-data--IsolatedInterval:1.0.0"
   ],
+  "osdu:wks:master-data--IsolatedInterval:1.2.0": [
+    "osdu:wks:master-data--IsolatedInterval:1.0.0",
+    "osdu:wks:master-data--IsolatedInterval:1.1.0"
+  ],
   "osdu:wks:master-data--ModelFeature:1.1.0": [
     "osdu:wks:master-data--ModelFeature:1.0.0"
   ],

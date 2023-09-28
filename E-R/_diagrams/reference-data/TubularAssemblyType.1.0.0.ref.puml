@@ -27,13 +27,20 @@ package "TubularAssemblyType Referenced-by View" <<rectangle>>
 class "<size:16>TubularAssemblyType</size>" as TubularAssemblyType <<reference-data>>
 left to right direction
 class "TubularAssemblyType" <<reference-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "IsolatedInterval" <<master-data>> {
+TubularAssemblyTypeID
+}
+}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "TubularAssembly" <<work-product-component>> {
 TubularAssemblyTypeID
 }
 }
-"WorkProductComponent" -->  "TubularAssemblyType" 
+"MasterData" -->  "TubularAssemblyType"
+"WorkProductComponent" -->  "TubularAssemblyType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "TubularAssemblyType" -right-|>  "AbstractReferenceType"
 }

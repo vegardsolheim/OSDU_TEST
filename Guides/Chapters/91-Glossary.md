@@ -1271,11 +1271,27 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Isolated-Interval"></a>
 * **Isolated Interval**<br>
   (OSDU entity type **IsolatedInterval** in group-type master-data) Description: _A hydraulic/pressure isolated interval in one or more Wellbores that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--IsolatedInterval](../../E-R/master-data/IsolatedInterval.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--IsolatedInterval](../../E-R/master-data/IsolatedInterval.1.2.0.md)
+<a name="Isolated-Interval-Cement-Option"></a>
+* **Isolated Interval Cement Option**<br>
+  (OSDU entity type **IsolatedIntervalCementOption** in group-type reference-data) Description: _Cement option used for the isolated interval, for example, Cemented, Uncemented._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--IsolatedIntervalCementOption](../../E-R/reference-data/IsolatedIntervalCementOption.1.0.0.md)
+<a name="Isolated-Interval-Classification"></a>
+* **Isolated Interval Classification**<br>
+  (OSDU entity type **IsolatedIntervalClassification** in group-type reference-data) Description: _Isolated interval classification, for example, Single Completion, Dual Completion, Mixed Water Injection, Produced Water Injection, Reservoir Surveillance, Sour Gas Producer, Sour Oil Producer, Sweet Gas Producer, Sweet Oil Producer._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--IsolatedIntervalClassification](../../E-R/reference-data/IsolatedIntervalClassification.1.0.0.md)
+<a name="Isolated-Interval-Isolation-Mechanism"></a>
+* **Isolated Interval Isolation Mechanism**<br>
+  (OSDU entity type **IsolatedIntervalIsolationMechanism** in group-type reference-data) Description: _Isolated interval isolation mechanism, for example, Swellable Packers, Cement, Hydraulic Swell Packers, Inflatable Packers, etc._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--IsolatedIntervalIsolationMechanism](../../E-R/reference-data/IsolatedIntervalIsolationMechanism.1.0.0.md)
 <a name="Isolated-Interval-Type"></a>
 * **Isolated Interval Type**<br>
   (OSDU entity type **IsolatedIntervalType** in group-type reference-data) Description: _The classification of an IsolatedInterval (aka. Completion). Values are CasedHole.FullString, CaseHole.ProductionLiner and OpenHole._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--IsolatedIntervalType](../../E-R/reference-data/IsolatedIntervalType.1.0.0.md)
+<a name="Isolated-Interval-Zone-Access-Mechanism"></a>
+* **Isolated Interval Zone Access Mechanism**<br>
+  (OSDU entity type **IsolatedIntervalZoneAccessMechanism** in group-type reference-data) Description: _Isolated interval zone access mechanism, for example, Abrasive Jet, Casing Deployed Perforations, Pump down, Plug & Perf, Tubing Conveyed Perforation, Sliding Sleeves, etc._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--IsolatedIntervalZoneAccessMechanism](../../E-R/reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.md)
 
 Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
