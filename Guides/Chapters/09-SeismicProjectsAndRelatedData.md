@@ -281,6 +281,15 @@ has `data.PrecedingTimeLapseSurveyID` referring to the preceding survey.
 Please refer to the WorkedExamples section for further details:
 * [Seismic 4D](../../Examples/WorkedExamples/Seismic4D/README.md)
 
+## 9.10 Non Seismic Geophysics 
+
+Non seismic geophysical methods and objects are gradually be being introduced into the OSDU Data Platform, beginning with gravity and magnetic acquisition survey. See figure below:
+
+![GravityMagnetic](../../Examples/WorkedExamples/GravityMagnetic/AcquisitionSurvey/illustrations/GravMag_Overview_WorkedExample.png)
+
+Please refer to the WorkedExamples section for further details:
+* [GravityMagneticAcquisitionSurvey](../../Examples/WorkedExamples/GravityMagnetic/AcquisitionSurvey/README.md)
+
 ---
 
 ## Links
