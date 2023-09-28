@@ -166,6 +166,12 @@
               "title": "Is Moving Platform Survey Flag",
               "description": "A boolean flag indicating if the survey was acquired from a moving platform, for example, airborne, marine vessel or other moving vehicle. \nThis boolean flag also permits a moving platform survey to be identified prior to the loading of the moving platform related properties. \nThis should be true if any of the below moving platform properties could be populated now or in the future."
             },
+            "SamplingIntervalTime": {
+              "type": "number",
+              "title": "Sampling Interval Time",
+              "description": "The sampling station intervals recorded in time. Sampling intervals are often received in 1 second intervals or similar and/or p190 for marine data",
+              "x-osdu-frame-of-reference": "UOM:time"
+            },
             "CalculatedLineLength": {
               "type": "number",
               "title": "Calculated Line Length",

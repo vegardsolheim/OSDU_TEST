@@ -7,7 +7,7 @@
 # AirborneInstrumentation [Status: Accepted]
 The instruments or equipment used to measure the specified flying height. This can be one or several different types of equipment, for example, laser scanner, GPS, radar altimeter.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AirborneInstrumentation:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [AirborneInstrumentation.1.0.0.xlsx](../../ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx)

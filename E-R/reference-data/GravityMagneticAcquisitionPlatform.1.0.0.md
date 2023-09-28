@@ -7,7 +7,7 @@
 # GravityMagneticAcquisitionPlatform [Status: Accepted]
 The acquisition platform method for this survey, for example, airborne, marine, land, satellite, borehole, ocean bottom, UAV, etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GravityMagneticAcquisitionPlatform:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [GravityMagneticAcquisitionPlatform.1.0.0.xlsx](../../ReferenceValues/Authoring/GravityMagneticAcquisitionPlatform.1.0.0.xlsx)
