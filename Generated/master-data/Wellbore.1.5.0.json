@@ -492,7 +492,7 @@
                 "properties": {
                   "ActivityTypeID": {
                     "type": "string",
-                    "title": "Well Activity Phase Type ID",
+                    "title": "Well Activity Type ID",
                     "description": "The activity type, to which the Cost property is attributed to. The intended target reference-data type is WellActivityType; Wellbore:1.3.0 and Wellbore:1.4.0 used WellActivityPhaseType incorrectly.",
                     "pattern": "^[\\w\\-\\.]+:(reference-data\\-\\-WellActivityPhaseType|reference-data\\-\\-WellActivityType):[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [

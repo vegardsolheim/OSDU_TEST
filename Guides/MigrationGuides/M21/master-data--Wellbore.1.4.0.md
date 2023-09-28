@@ -13,7 +13,7 @@ Changes between [osdu:wks:master-data--Wellbore:1.4.0](../../../E-R/master-data/
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
-|data.WellboreCosts[].ActivityTypeID &rarr; [WellActivityPhaseType](../../../E-R/reference-data/WellActivityPhaseType.1.0.0.md) &rarr; [WellActivityType](../../../E-R/reference-data/WellActivityType.1.0.0.md)|string|Well Activity Phase Type ID|The activity type, to which the Cost property is attributed to. The intended target reference-data type is WellActivityType; Wellbore:1.3.0 and Wellbore:1.4.0 used WellActivityPhaseType incorrectly.|Changes in: Relationship Targets, Description, Pattern|
+|data.WellboreCosts[].ActivityTypeID &rarr; [WellActivityPhaseType](../../../E-R/reference-data/WellActivityPhaseType.1.0.0.md) &rarr; [WellActivityType](../../../E-R/reference-data/WellActivityType.1.0.0.md)|string|Well Activity Type ID|The activity type, to which the Cost property is attributed to. The intended target reference-data type is WellActivityType; Wellbore:1.3.0 and Wellbore:1.4.0 used WellActivityPhaseType incorrectly.|Changes in: Relationship Targets, Title, Description, Pattern|
 
 [Back to TOC](#TOC)
 

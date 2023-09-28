@@ -1632,3 +1632,4 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
       4. [`osdu:wks:reference-data--IsolatedIntervalZoneAccessMechanism:1.0.0`](./reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.md)
          _Isolated interval zone access mechanism, for example, Abrasive Jet, Casing Deployed Perforations, Pump down,
          Plug & Perf, Tubing Conveyed Perforation, Sliding Sleeves, etc._
+   2. Correction of  
