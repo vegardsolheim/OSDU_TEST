@@ -11993,6 +11993,24 @@
     ],
     "superseded_by_latest": "master-data--RockVolumeFeature.1.1.0"
   },
+  "master-data--Sample.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0"
+    ],
+    "entity_name": "Sample",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--Sample:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "master-data--Seismic2DInterpretationSet.1.0.0": {
     "dependencies": [
       "AbstractMaster.1.0.0",
@@ -23210,6 +23228,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--SampleOrientationType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--SamplesAnalysisCategoryTag.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SamplesAnalysisCategoryTag",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SamplesAnalysisCategoryTag:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -35848,6 +35889,166 @@
       }
     ],
     "superseded_by_latest": "work-product-component--RockSampleAnalysis.1.3.0"
+  },
+  "work-product-component--SamplesAnalysesReport.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractRemark.1.0.0"
+    ],
+    "entity_name": "SamplesAnalysesReport",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DocumentTypeID",
+        "targetEntity": "DocumentType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SampleIDs[]",
+        "targetEntity": "Sample",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SampleAnalysisTypeIDs[]",
+        "targetEntity": "SampleAnalysisType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SamplesAnalysisCategoryTagIDs[]",
+        "targetEntity": "SamplesAnalysisCategoryTag",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "LaboratoryIDs[]",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "work-product-component--SamplesAnalysis.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractWPCActivity.1.2.1",
+      "AbstractRemark.1.0.0"
+    ],
+    "entity_name": "SamplesAnalysis",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      },
+      {
+        "kind": "osdu:wks:AbstractWPCActivity:1.2.1",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--SamplesAnalysis:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCActivity.1.2.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "SampleIDs[]",
+        "targetEntity": "Sample",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "LaboratoryIDs[]",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "ParentSamplesAnalysesReports[].ParentSamplesAnalysesReportID",
+        "targetEntity": "SamplesAnalysesReport",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SampleAnalysisTypeIDs[]",
+        "targetEntity": "SampleAnalysisType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SamplesAnalysisCategoryTagIDs[]",
+        "targetEntity": "SamplesAnalysisCategoryTag",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
   },
   "work-product-component--SealedSurfaceFramework.1.0.0": {
     "dependencies": [
