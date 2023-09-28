@@ -797,6 +797,20 @@
     "data.FacilitySpecifications[]": "flattened",
     "data.IsolatedIntervalBases[]": "nested"
   },
+  "osdu:wks:master-data--IsolatedInterval:1.2.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.FacilityOperators[]": "nested",
+    "data.FacilityNameAliases[]": "object",
+    "data.FacilityStates[]": "nested",
+    "data.FacilityEvents[]": "nested",
+    "data.FacilitySpecifications[]": "flattened",
+    "data.IsolatedIntervalBases[]": "nested"
+  },
   "osdu:wks:master-data--ModelFeature:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested"
@@ -2230,7 +2244,19 @@
   "osdu:wks:reference-data--InterpolationMethod:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--IsolatedIntervalCementOption:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--IsolatedIntervalClassification:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--IsolatedIntervalIsolationMechanism:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--IsolatedIntervalType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--IsolatedIntervalZoneAccessMechanism:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--KDirectionType:1.0.0": {
@@ -2362,6 +2388,12 @@
     "data.MatchingRuleSets[].Conditions[]": "object"
   },
   "osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0": {
+    "data.NameAlias[]": "nested",
+    "data.MatchingRuleSets[]": "object",
+    "data.MatchingRuleSets[].Conditions[]": "object",
+    "data.MatchingRuleSets[].ReplaceAttributes[]": "object"
+  },
+  "osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0": {
     "data.NameAlias[]": "nested",
     "data.MatchingRuleSets[]": "object",
     "data.MatchingRuleSets[].Conditions[]": "object",
