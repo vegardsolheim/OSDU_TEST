@@ -141,7 +141,7 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
 
 #### Figure 2. Conceptual Model
 
-The current release of gravity and magnetic geophysical data only supports the survey acquisition as a master-data group type. Future releases are expected to include futher objects such as a processing activity, processed data channels, grids and maps.  
+The current release of gravity and magnetic geophysical data only supports the survey acquisition as a master-data group type. Future releases are expected to include futher objects such as a processing activity, processed data channels, grids and maps.
 
 ![GravMag_Overview_WorkedExample.png](../../GravityMagnetic/AcquisitionSurvey/illustrations/GravMag_Overview_WorkedExample.png)
 
@@ -150,11 +150,11 @@ The current release of gravity and magnetic geophysical data only supports the s
 
 ## Gravity Magnetic Acquisition Survey Schema
 
-The Gravity Magnetic Acquisition Survey schema is of a group type master-data and the schema documentation can be found [here](../../../../E-R/master-data/GravityMagneticAcquisitionSurvey.1.0.0.md). 
+The Gravity Magnetic Acquisition Survey schema is of a group type master-data and the schema documentation can be found [here](../../../../E-R/master-data/GravityMagneticAcquisitionSurvey.1.0.0.md).
 
 A Gravity Magnetic Acquisition Survey record captures the information related to a particular gravity, including gravity gradiometry, and magnetic geophysical acquisition survey. Information captured includes properties related to the overall acquisition project activity, such as financial and human resources information, location, spatial and technical assurance information, and gravity and magnetic survey acquisition specific properties such as; an array of data acquisition types, for example gravity, gradiometry, and magnetic, the platform method, such as land, airborne, marine, satellite and wellbore, the details of all the equipment used to acquire the geophysical data and the flying parameters for airborne surveys.
 
-Relationships to other objects can be seen in figure 2 above and include; [SeismicAcquisitionSurvey](../../../../E-R/master-data/SeismicAcquisitionSurvey.1.4.0.md) record, applicable when gravity and magnetic surveys are carried out at the same time as a seismic survey, typically through a marine platform, and a [Wellbore](../../../../E-R/master-data/Wellbore.1.4.0.md) record, applicable  when gravity and magnetic surveys are acquired from a borehole or wellbore platform. When a wellbore survey is acquired the included wellbore [VerticalMeasurement](../../../../E-R/abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) properties may also be required to be captured to identify the zero datum for that survey. 
+Relationships to other objects can be seen in figure 2 above and include; [SeismicAcquisitionSurvey](../../../../E-R/master-data/SeismicAcquisitionSurvey.1.4.0.md) record, applicable when gravity and magnetic surveys are carried out at the same time as a seismic survey, typically through a marine platform, and a [Wellbore](../../../../E-R/master-data/Wellbore.1.5.0.md) record, applicable  when gravity and magnetic surveys are acquired from a borehole or wellbore platform. When a wellbore survey is acquired the included wellbore [VerticalMeasurement](../../../../E-R/abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) properties may also be required to be captured to identify the zero datum for that survey.
 
 Time-lapse or 4D acquisition surveys are accommodated by populating the `PrecedingTimeLapseSurveyID` property. This property identifies the preceding Gravity Magnetic Acquisition Survey by the `GravityMagneticAcquisitionSurveyID`. The first survey record in the sequence has an empty or absent `PrecedingTimeLapseSurveyID` property.
 
