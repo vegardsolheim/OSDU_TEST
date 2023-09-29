@@ -68,6 +68,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Agreement Type**<br>
   (OSDU entity type **AgreementType** in group-type reference-data) Description: _A kind of document, record or other publication containing the terms of an agreed understanding, undertaking, contract or mutual consent between two or more parties._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--AgreementType](../../E-R/reference-data/AgreementType.1.0.0.md)
+<a name="Airborne-Clearance-Method"></a>
+* **Airborne Clearance Method**<br>
+  (OSDU entity type **AirborneClearanceMethod** in group-type reference-data) Description: _The airborne survey ground clearance method, for example, constant or drape._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--AirborneClearanceMethod](../../E-R/reference-data/AirborneClearanceMethod.1.0.0.md)
+<a name="Airborne-Instrumentation"></a>
+* **Airborne Instrumentation**<br>
+  (OSDU entity type **AirborneInstrumentation** in group-type reference-data) Description: _The instruments or equipment used to measure the specified flying height. This can be one or several different types of equipment, for example, laser scanner, GPS, radar altimeter._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--AirborneInstrumentation](../../E-R/reference-data/AirborneInstrumentation.1.0.0.md)
 <a name="Alias-Name-Type"></a>
 * **Alias Name Type**<br>
   (OSDU entity type **AliasNameType** in group-type reference-data) Description: _Used to describe the type of name aliases._<br>
@@ -1141,6 +1149,23 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Graph Database**<br>
   A graph database, also called a graph-oriented database, is a type of NoSQL database that uses graph theory to store, map and query relationships. The OSDU schemas identify properties representing relationships so that the relationships can be 'indexed' in a graph database.<br>
     &rarr; _See also_ [Relationship](#Relationship).
+<a name="Gravity-Magnetic-Acquisition-Platform"></a>
+* **Gravity Magnetic Acquisition Platform**<br>
+  (OSDU entity type **GravityMagneticAcquisitionPlatform** in group-type reference-data) Description: _The acquisition platform method for this survey, for example, airborne, marine, land, satellite, borehole, ocean bottom, UAV, etc._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--GravityMagneticAcquisitionPlatform](../../E-R/reference-data/GravityMagneticAcquisitionPlatform.1.0.0.md)
+<a name="Gravity-Magnetic-Acquisition-Survey"></a>
+* **Gravity Magnetic Acquisition Survey**<br>
+  (OSDU entity type **GravityMagneticAcquisitionSurvey** in group-type master-data) Description: _A gravity and magnetics acquisition survey is a type of a geophysical survey acquisition and a business project that deploys resources to the field to record (passive) gravity and or magnetic geophysical measurement data.<br>
+  <br>
+  Several types of gravity and magnetic data can be acquired simultaneously from the same survey, and different acquisition platforms can be used to acquire the data, for example, land, air, marine, satellite and borehole.<br>
+  <br>
+  It may be referred to as a field survey, acquisition survey, or field program._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--GravityMagneticAcquisitionSurvey](../../E-R/master-data/GravityMagneticAcquisitionSurvey.1.0.0.md)
+<a name="Gravity-Magnetic-Data-Acquisition-Type"></a>
+* **Gravity Magnetic Data Acquisition Type**<br>
+  (OSDU entity type **GravityMagneticDataAcquisitionType** in group-type reference-data) Description: _The type of gravity and magnetics geophysical data acquired in this survey, for example, gravity, magnetic, full tensor gradiometry/airborne gravity gradiometry.<br>
+  This could be one or several acquisition types that were acquired simultaneously in the same survey._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--GravityMagneticDataAcquisitionType](../../E-R/reference-data/GravityMagneticDataAcquisitionType.1.0.0.md)
 <a name="Grid-Connection-Set-Representation"></a>
 * **Grid Connection Set Representation**<br>
   (OSDU entity type **GridConnectionSetRepresentation** in group-type work-product-component) Description: _A list of cell (and optionally local face) connections in a grid._<br>

@@ -10,7 +10,6 @@ IndexPropertyPathConfiguration contains the de-normalization configuration setti
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [IndexPropertyPathConfiguration.1.0.0.xlsx](../../ReferenceValues/Authoring/IndexPropertyPathConfiguration.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-IndexPropertyPathConfiguration.1.0.0.xlsx](../../Proposals/reference-data/schema-IndexPropertyPathConfiguration.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema IndexPropertyPathConfiguration.1.0.0.json](../../Authoring/reference-data/IndexPropertyPathConfiguration.1.0.0.json)
 * Link to &rarr; [Generated Schema IndexPropertyPathConfiguration.1.0.0.json](../../Generated/reference-data/IndexPropertyPathConfiguration.1.0.0.json)
