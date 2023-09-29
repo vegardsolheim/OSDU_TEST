@@ -42,19 +42,51 @@
     "Tags": [
       "Example Tags"
     ],
-    "SpatialPoint": {
+    "SpatialArea": {
       "AsIngestedCoordinates": {
         "type": "AnyCrsFeatureCollection",
-        "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::28349_EPSG::1150:",
-        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"28349001\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"28349\"},\"name\":\"GDA_1994_MGA_Zone_49\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"GDA_1994_MGA_Zone_49\\\",GEOGCS[\\\"GCS_GDA_1994\\\",DATUM[\\\"D_GDA_1994\\\",SPHEROID[\\\"GRS_1980\\\",6378137.0,298.257222101]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",10000000.0],PARAMETER[\\\"Central_Meridian\\\",111.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",28349]]\"},\"name\":\"GDA94 * EPSG-Aus / Map Grid of Australia zone 49 [28349,1150]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1150\"},\"name\":\"GDA_1994_To_WGS_1984\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"GDA_1994_To_WGS_1984\\\",GEOGCS[\\\"GCS_GDA_1994\\\",DATUM[\\\"D_GDA_1994\\\",SPHEROID[\\\"GRS_1980\\\",6378137.0,298.257222101]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",0.0],PARAMETER[\\\"Y_Axis_Translation\\\",0.0],PARAMETER[\\\"Z_Axis_Translation\\\",0.0],PARAMETER[\\\"X_Axis_Rotation\\\",0.0],PARAMETER[\\\"Y_Axis_Rotation\\\",0.0],PARAMETER[\\\"Z_Axis_Rotation\\\",0.0],PARAMETER[\\\"Scale_Difference\\\",0.0],OPERATIONACCURACY[3.2],AUTHORITY[\\\"EPSG\\\",1150]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
+        "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:Projected:EPSG::32752:",
+        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32752\"},\"name\":\"WGS_1984_UTM_Zone_52S\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"WGS_1984_UTM_Zone_52S\\\",GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",10000000.0],PARAMETER[\\\"Central_Meridian\\\",129.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",32752]]\"}",
         "features": [
           {
             "type": "AnyCrsFeature",
             "geometry": {
-              "type": "AnyCrsPoint",
+              "type": "AnyCrsPolygon",
               "coordinates": [
-                689960.85,
-                7811747.53
+                [
+                  [
+                    451953.97,
+                    8471277
+                  ],
+                  [
+                    447406.47,
+                    8489704
+                  ],
+                  [
+                    445379,
+                    8507672
+                  ],
+                  [
+                    509149.88,
+                    8507727
+                  ],
+                  [
+                    509127.56,
+                    8443214
+                  ],
+                  [
+                    473154,
+                    8443201
+                  ],
+                  [
+                    468184.28,
+                    8452412
+                  ],
+                  [
+                    451953.97,
+                    8471277
+                  ]
+                ]
               ]
             },
             "properties": {}
@@ -67,10 +99,42 @@
           {
             "type": "Feature",
             "geometry": {
-              "type": "Point",
+              "type": "Polygon",
               "coordinates": [
-                112.81324757107716,
-                -19.7808907610266
+                [
+                  [
+                    128.5554244464313,
+                    -13.827768104087594
+                  ],
+                  [
+                    128.51369076769933,
+                    -13.661073926184496
+                  ],
+                  [
+                    128.4952877854856,
+                    -13.498570668494214
+                  ],
+                  [
+                    129.08454821767512,
+                    -13.498566875843691
+                  ],
+                  [
+                    129.08455166491348,
+                    -14.081902627779284
+                  ],
+                  [
+                    128.7513170613719,
+                    -14.081906817108287
+                  ],
+                  [
+                    128.70538781909215,
+                    -13.998570519262502
+                  ],
+                  [
+                    128.5554244464313,
+                    -13.827768104087594
+                  ]
+                ]
               ]
             },
             "properties": {}
@@ -78,8 +142,7 @@
         ]
       },
       "AppliedOperations": [
-        "conversion from GDA_1994_MGA_Zone_49 to GCS_GDA_1994; 1 points converted",
-        "transformation GCS_GDA_1994 to GCS_WGS_1984 using GDA_1994_To_WGS_1984; 1 points successfully transformed"
+        "conversion from WGS_1984_UTM_Zone_52S to GCS_WGS_1984; 8 points converted"
       ]
     },
     "GeoContexts": [
@@ -102,7 +165,7 @@
     "LineageAssertions": [
       {
         "ID": "partition-id:master-data--GravityMagneticAcquisitionSurvey:Falcon-FAS1663:",
-        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Direct"
+        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Direct:"
       }
     ],
     "DocumentTypeID": "partition-id:reference-data--DocumentType:SurveyAcquisitionReport:",

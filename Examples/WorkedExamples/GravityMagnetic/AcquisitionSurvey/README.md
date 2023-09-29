@@ -58,19 +58,51 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
     "Tags": [
       "Example Tags"
     ],
-    "SpatialPoint": {
+    "SpatialArea": {
       "AsIngestedCoordinates": {
         "type": "AnyCrsFeatureCollection",
-        "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::28349_EPSG::1150:",
-        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"28349001\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"28349\"},\"name\":\"GDA_1994_MGA_Zone_49\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"GDA_1994_MGA_Zone_49\\\",GEOGCS[\\\"GCS_GDA_1994\\\",DATUM[\\\"D_GDA_1994\\\",SPHEROID[\\\"GRS_1980\\\",6378137.0,298.257222101]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",10000000.0],PARAMETER[\\\"Central_Meridian\\\",111.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",28349]]\"},\"name\":\"GDA94 * EPSG-Aus / Map Grid of Australia zone 49 [28349,1150]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1150\"},\"name\":\"GDA_1994_To_WGS_1984\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"GDA_1994_To_WGS_1984\\\",GEOGCS[\\\"GCS_GDA_1994\\\",DATUM[\\\"D_GDA_1994\\\",SPHEROID[\\\"GRS_1980\\\",6378137.0,298.257222101]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",0.0],PARAMETER[\\\"Y_Axis_Translation\\\",0.0],PARAMETER[\\\"Z_Axis_Translation\\\",0.0],PARAMETER[\\\"X_Axis_Rotation\\\",0.0],PARAMETER[\\\"Y_Axis_Rotation\\\",0.0],PARAMETER[\\\"Z_Axis_Rotation\\\",0.0],PARAMETER[\\\"Scale_Difference\\\",0.0],OPERATIONACCURACY[3.2],AUTHORITY[\\\"EPSG\\\",1150]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
+        "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:Projected:EPSG::32752:",
+        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32752\"},\"name\":\"WGS_1984_UTM_Zone_52S\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"WGS_1984_UTM_Zone_52S\\\",GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",10000000.0],PARAMETER[\\\"Central_Meridian\\\",129.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",32752]]\"}",
         "features": [
           {
             "type": "AnyCrsFeature",
             "geometry": {
-              "type": "AnyCrsPoint",
+              "type": "AnyCrsPolygon",
               "coordinates": [
-                689960.85,
-                7811747.53
+                [
+                  [
+                    451953.97,
+                    8471277
+                  ],
+                  [
+                    447406.47,
+                    8489704
+                  ],
+                  [
+                    445379,
+                    8507672
+                  ],
+                  [
+                    509149.88,
+                    8507727
+                  ],
+                  [
+                    509127.56,
+                    8443214
+                  ],
+                  [
+                    473154,
+                    8443201
+                  ],
+                  [
+                    468184.28,
+                    8452412
+                  ],
+                  [
+                    451953.97,
+                    8471277
+                  ]
+                ]
               ]
             },
             "properties": {}
@@ -83,10 +115,42 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
           {
             "type": "Feature",
             "geometry": {
-              "type": "Point",
+              "type": "Polygon",
               "coordinates": [
-                112.81324757107716,
-                -19.7808907610266
+                [
+                  [
+                    128.5554244464313,
+                    -13.827768104087594
+                  ],
+                  [
+                    128.51369076769933,
+                    -13.661073926184496
+                  ],
+                  [
+                    128.4952877854856,
+                    -13.498570668494214
+                  ],
+                  [
+                    129.08454821767512,
+                    -13.498566875843691
+                  ],
+                  [
+                    129.08455166491348,
+                    -14.081902627779284
+                  ],
+                  [
+                    128.7513170613719,
+                    -14.081906817108287
+                  ],
+                  [
+                    128.70538781909215,
+                    -13.998570519262502
+                  ],
+                  [
+                    128.5554244464313,
+                    -13.827768104087594
+                  ]
+                ]
               ]
             },
             "properties": {}
@@ -94,8 +158,7 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
         ]
       },
       "AppliedOperations": [
-        "conversion from GDA_1994_MGA_Zone_49 to GCS_GDA_1994; 1 points converted",
-        "transformation GCS_GDA_1994 to GCS_WGS_1984 using GDA_1994_To_WGS_1984; 1 points successfully transformed"
+        "conversion from WGS_1984_UTM_Zone_52S to GCS_WGS_1984; 8 points converted"
       ]
     },
     "GeoContexts": [
@@ -118,7 +181,7 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
     "LineageAssertions": [
       {
         "ID": "partition-id:master-data--GravityMagneticAcquisitionSurvey:Falcon-FAS1663:",
-        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Direct"
+        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Direct:"
       }
     ],
     "DocumentTypeID": "partition-id:reference-data--DocumentType:SurveyAcquisitionReport:",
@@ -137,18 +200,156 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
 
 #### Figure 1. Location Map
 
-![Illustrations/KKS1-location.png](../../GravityMagnetic/AcquisitionSurvey/illustrations/Figure%201%20Survey%20Area%20NT-P66.png)
+![Illustrations/Figure 1 Survey Area NT-P66.png](../../GravityMagnetic/AcquisitionSurvey/illustrations/Figure%201%20Survey%20Area%20NT-P66.png)
 
-#### Figure 2. Conceptual Model
+The figure above has been taken from the report, page 2. The coordinates in the table were converted into a GeoJSON polygon in original coordinates:
 
-The current release of gravity and magnetic geophysical data only supports the survey acquisition as a master-data group type. Future releases are expected to include futher objects such as a processing activity, processed data channels, grids and maps.
+<details>
 
-![GravMag_Overview_WorkedExample.png](../../GravityMagnetic/AcquisitionSurvey/illustrations/GravMag_Overview_WorkedExample.png)
+<summary markdown="span">Wgs84Coordinates of survey area with 'WGS 84 / UTM zone 52S'.</summary>
+
+<OsduImportJSON>[Survey AsIngestedCoordinates, Full record](../../GravityMagnetic/AcquisitionSurvey/records/FalconGravityMagneticAcquisitionSurvey.1.0.0.json#only.data.SpatialLocation.AsIngestedCoordinates)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "SpatialLocation": {
+      "AsIngestedCoordinates": {
+        "type": "AnyCrsFeatureCollection",
+        "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:Projected:EPSG::32752:",
+        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32752\"},\"name\":\"WGS_1984_UTM_Zone_52S\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"WGS_1984_UTM_Zone_52S\\\",GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",10000000.0],PARAMETER[\\\"Central_Meridian\\\",129.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",32752]]\"}",
+        "features": [
+          {
+            "type": "AnyCrsFeature",
+            "geometry": {
+              "type": "AnyCrsPolygon",
+              "coordinates": [
+                [
+                  [
+                    451953.97,
+                    8471277
+                  ],
+                  [
+                    447406.47,
+                    8489704
+                  ],
+                  [
+                    445379,
+                    8507672
+                  ],
+                  [
+                    509149.88,
+                    8507727
+                  ],
+                  [
+                    509127.56,
+                    8443214
+                  ],
+                  [
+                    473154,
+                    8443201
+                  ],
+                  [
+                    468184.28,
+                    8452412
+                  ],
+                  [
+                    451953.97,
+                    8471277
+                  ]
+                ]
+              ]
+            },
+            "properties": {}
+          }
+        ]
+      }
+    }
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">Wgs84Coordinates of survey area (GeoJSON).</summary>
+
+<OsduImportJSON>[Survey Wgs84Coordinates, Full record](../../GravityMagnetic/AcquisitionSurvey/records/FalconGravityMagneticAcquisitionSurvey.1.0.0.json#only.data.SpatialLocation.Wgs84Coordinates)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "SpatialLocation": {
+      "Wgs84Coordinates": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    128.5554244464313,
+                    -13.827768104087594
+                  ],
+                  [
+                    128.51369076769933,
+                    -13.661073926184496
+                  ],
+                  [
+                    128.4952877854856,
+                    -13.498570668494214
+                  ],
+                  [
+                    129.08454821767512,
+                    -13.498566875843691
+                  ],
+                  [
+                    129.08455166491348,
+                    -14.081902627779284
+                  ],
+                  [
+                    128.7513170613719,
+                    -14.081906817108287
+                  ],
+                  [
+                    128.70538781909215,
+                    -13.998570519262502
+                  ],
+                  [
+                    128.5554244464313,
+                    -13.827768104087594
+                  ]
+                ]
+              ]
+            },
+            "properties": {}
+          }
+        ]
+      }
+    }
+  }
+}
+```
+</details>
+
+### Figure 2. GeoJSON Polygon
+
+The GeoJSON object can be visualized in generic tools like https://geojson.io:
+
+![illustrations/SurveyAreaViaGeoJSON.png](../../GravityMagnetic/AcquisitionSurvey/illustrations/SurveyAreaViaGeoJSON.png)
 
 
 [Back to TOC](#TOC)
 
 ## Gravity Magnetic Acquisition Survey Schema
+
+The current release of gravity and magnetic geophysical data only supports the survey acquisition as a master-data group type. Future releases are expected to include futher objects such as a processing activity, processed data channels, grids and maps.
+
+### Figure 3. Conceptual Model
+
+![GravMag_Overview_WorkedExample.png](../../GravityMagnetic/AcquisitionSurvey/illustrations/GravMag_Overview_WorkedExample.png)
 
 The Gravity Magnetic Acquisition Survey schema is of a group type master-data and the schema documentation can be found [here](../../../../E-R/master-data/GravityMagneticAcquisitionSurvey.1.0.0.md).
 
@@ -172,16 +373,16 @@ Time-lapse or 4D acquisition surveys are accommodated by populating the `Precedi
   "data": {
     "Datasets": {},
     "DataAcquisitionTypeIDs": [
-      "namespace:reference-data--GravityMagneticDataAcquisitionType:GravityGradiometry:",
-      "namespace:reference-data--GravityMagneticDataAcquisitionType:Magnetic:"
+      "partition-id:reference-data--GravityMagneticDataAcquisitionType:GravityGradiometry:",
+      "partition-id:reference-data--GravityMagneticDataAcquisitionType:Magnetic:"
     ],
-    "AcquisitionPlatformMethodID": "namespace:reference-data--GravityMagneticAcquisitionPlatform:Airborne:",
+    "AcquisitionPlatformMethodID": "partition-id:reference-data--GravityMagneticAcquisitionPlatform:Airborne:",
     "OperatingEnvironmentIDs": [
-      "namespace:reference-data--OperatingEnvironment:Offshore:"
+      "partition-id:reference-data--OperatingEnvironment:Offshore:"
     ],
-    "AreaCalculated": 3742000,
-    "AreaNominal": 3742000,
-    "AverageStationDistance": 12345.6,
+    "AreaCalculated": 7485,
+    "AreaNominal": 7485,
+    "AverageStationDistance": 60,
     "EquipmentDetails": [
       {
         "Name": "Falcon Airborne Gravity Gradiometer",
@@ -228,7 +429,7 @@ Time-lapse or 4D acquisition surveys are accommodated by populating the `Precedi
       "StartDate": "2004-06-10",
       "EndDate": "2004-06-24"
     },
-    "ServiceCompanyID": "namespace:master-data--Organisation:Fugro:",
+    "ServiceCompanyID": "partition-id:master-data--Organisation:Fugro:",
     "Remarks": [
       {
         "RemarkSequenceNumber": 1,
@@ -237,20 +438,7 @@ Time-lapse or 4D acquisition surveys are accommodated by populating the `Precedi
         "RemarkDate": "2023-09-28"
       }
     ],
-    "VerticalMeasurement": {
-      "EffectiveDateTime": "2023-02-13T09:13:15.55Z",
-      "VerticalMeasurement": 12345.6,
-      "TerminationDateTime": "2020-02-13T09:13:15.55Z",
-      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:ArbitraryPoint:",
-      "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MeasuredDepth:",
-      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
-      "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-      "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
-      "VerticalReferenceID": "Example VerticalReferenceID",
-      "VerticalReferenceEntityID": "namespace:master-data--Rig:SomeUniqueRigID:",
-      "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
-    },
+    "VerticalMeasurement": {},
     "MovingPlatform": {
       "IsMovingPlatformSurvey": true,
       "SamplingIntervalTime": 0.1,
@@ -259,20 +447,20 @@ Time-lapse or 4D acquisition surveys are accommodated by populating the `Precedi
       "PrimaryLineSpacing": 500,
       "TieLineSpacing": 10000,
       "FlyingHeightParameters": {
-        "ClearanceMethodID": "namespace:reference-data--AirborneClearanceMethod:Constant:",
+        "ClearanceMethodID": "partition-id:reference-data--AirborneClearanceMethod:Constant:",
         "MeasurementInstrumentationIDs": [
-          "namespace:reference-data--AirborneInstrumentation:Laser:",
-          "namespace:reference-data--AirborneInstrumentation:Radar:",
-          "namespace:reference-data--AirborneInstrumentation:GPS:"
+          "partition-id:reference-data--AirborneInstrumentation:Laser:",
+          "partition-id:reference-data--AirborneInstrumentation:Radar:",
+          "partition-id:reference-data--AirborneInstrumentation:GPS:"
         ],
-        "VerticalCoordinateReferenceSystemID": "namespace::reference-data--CoordinateReferenceSystem:Projected:EPSG::32751:",
+        "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
         "ExternalTopographicalInformation": "SRTM  v3",
         "AverageFlyingHeight": 120
       },
-      "SeismicAcquisitionSurveyID": "namespace:master-data--SeismicAcquisitionSurvey:SomeUniqueSeismicAcquisitionSurveyID:",
+      "SeismicAcquisitionSurveyID": "partition-id:master-data--SeismicAcquisitionSurvey:SomeUniqueSeismicAcquisitionSurveyID:",
       "PlatformName": "Cessna 208B, Grand Caravan, registration VH-FAY"
     },
-    "PrecedingTimeLapseSurveyID": "namespace:master-data--GravityMagneticAcquisitionSurvey:SomeUniqueGravityMagneticAcquisitionSurveyID:"
+    "PrecedingTimeLapseSurveyID": "partition-id:master-data--GravityMagneticAcquisitionSurvey:SomeUniqueGravityMagneticAcquisitionSurveyID:"
   }
 }
 ```
@@ -291,93 +479,100 @@ Time-lapse or 4D acquisition surveys are accommodated by populating the `Precedi
 ```json
 {
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
+    "ResourceHomeRegionID": "partition-id:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:AWSEastUSA:"
+      "partition-id:reference-data--OSDURegion:AWSEastUSA:"
     ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
+    "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:Created:",
+    "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:Loading:",
+    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Australian NOPTA Database",
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:Actual:",
+    "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
     "NameAliases": [
       {
         "AliasName": "NT/P66",
-        "AliasNameTypeID": "namespace:reference-data--AliasNameType:RegulatoryIdentifier:",
-        "DefinitionOrganisationID": "namespace:master-data--Organisation:NOPTA:",
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:RegulatoryIdentifier:",
+        "DefinitionOrganisationID": "partition-id:master-data--Organisation:NOPTA:",
         "EffectiveDateTime": "2023-02-13T09:13:15.55Z",
         "TerminationDateTime": "2023-02-13T09:13:15.55Z"
       }
     ],
     "GeoContexts": [
       {
-        "GeoPoliticalEntityID": "namespace:master-data--GeoPoliticalEntity:P66:",
-        "GeoTypeID": "namespace:reference-data--GeoPoliticalEntityType:Area:"
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:P66:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:Area:"
       },
       {
-        "BasinID": "namespace:master-data--Basin:Bonaparte:",
-        "GeoTypeID": "namespace:reference-data--BasinType:PassiveMargin:"
+        "BasinID": "partition-id:master-data--Basin:Bonaparte:",
+        "GeoTypeID": "partition-id:reference-data--BasinType:PassiveMargin:"
       },
       {
-        "FieldID": "namespace:master-data--Field:P66:",
+        "FieldID": "partition-id:master-data--Field:P66:",
         "GeoTypeID": "Field"
       },
       {
-        "PlayID": "namespace:master-data--Play:P66A1:",
-        "GeoTypeID": "namespace:reference-data--PlayType:CarbonCaptureAndStorage:"
+        "PlayID": "partition-id:master-data--Play:P66A1:",
+        "GeoTypeID": "partition-id:reference-data--PlayType:CarbonCaptureAndStorage:"
       },
       {
-        "ProspectID": "namespace:master-data--Prospect:P66A:",
-        "GeoTypeID": "namespace:reference-data--ProspectType:Structural.Anticline:"
+        "ProspectID": "partition-id:master-data--Prospect:P66A:",
+        "GeoTypeID": "partition-id:reference-data--ProspectType:Structural.Anticline:"
       }
     ],
     "SpatialLocation": {
-      "SpatialLocationCoordinatesDate": "2004-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
-      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Assumed:",
-      "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
-      "CoordinateQualityCheckDateTime": "2023-02-13T09:13:15.55Z",
+      "QuantitativeAccuracyBandID": "partition-id:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
+      "QualitativeSpatialAccuracyTypeID": "partition-id:reference-data--QualitativeSpatialAccuracyType:Assumed:",
       "CoordinateQualityCheckRemarks": [
         "Good as Gold"
       ],
       "AsIngestedCoordinates": {
         "type": "AnyCrsFeatureCollection",
-        "CoordinateReferenceSystemID": "namespace::reference-data--CoordinateReferenceSystem:Projected:EPSG::32751:",
-        "VerticalCoordinateReferenceSystemID": "namespace::reference-data--CoordinateReferenceSystem:Projected:EPSG::32751:",
-        "VerticalUnitID": "namespace:reference-data--UnitOfMeasure:m:",
-        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"32021079\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32021\"},\"name\":\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Lambert_Conformal_Conic\\\"],PARAMETER[\\\"False_Easting\\\",2000000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-100.5],PARAMETER[\\\"Standard_Parallel_1\\\",46.18333333333333],PARAMETER[\\\"Standard_Parallel_2\\\",47.48333333333333],PARAMETER[\\\"Latitude_Of_Origin\\\",45.66666666666666],UNIT[\\\"Foot_US\\\",0.3048006096012192],AUTHORITY[\\\"EPSG\\\",32021]]\"},\"name\":\"NAD27 * OGP-Usa Conus / North Dakota CS27 South zone [32021,15851]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],OPERATIONACCURACY[5.0],AUTHORITY[\\\"EPSG\\\",15851]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
-        "persistableReferenceVerticalCrs": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5714\"},\"name\":\"MSL_Height\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"VERTCS[\\\"MSL_Height\\\",VDATUM[\\\"Mean_Sea_Level\\\"],PARAMETER[\\\"Vertical_Shift\\\",0.0],PARAMETER[\\\"Direction\\\",1.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",5714]]\"}",
-        "persistableReferenceUnitZ": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
+        "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:Projected:EPSG::32752:",
+        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32752\"},\"name\":\"WGS_1984_UTM_Zone_52S\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"WGS_1984_UTM_Zone_52S\\\",GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",10000000.0],PARAMETER[\\\"Central_Meridian\\\",129.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",32752]]\"}",
         "features": [
           {
             "type": "AnyCrsFeature",
-            "properties": {},
             "geometry": {
-              "type": "AnyCrsPoint",
+              "type": "AnyCrsPolygon",
               "coordinates": [
-                12345.6,
-                12345.6
-              ],
-              "bbox": [
-                12345.6,
-                12345.6,
-                12345.6,
-                12345.6
+                [
+                  [
+                    451953.97,
+                    8471277
+                  ],
+                  [
+                    447406.47,
+                    8489704
+                  ],
+                  [
+                    445379,
+                    8507672
+                  ],
+                  [
+                    509149.88,
+                    8507727
+                  ],
+                  [
+                    509127.56,
+                    8443214
+                  ],
+                  [
+                    473154,
+                    8443201
+                  ],
+                  [
+                    468184.28,
+                    8452412
+                  ],
+                  [
+                    451953.97,
+                    8471277
+                  ]
+                ]
               ]
             },
-            "bbox": [
-              12345.6,
-              12345.6,
-              12345.6,
-              12345.6
-            ]
+            "properties": {}
           }
-        ],
-        "bbox": [
-          12345.6,
-          12345.6,
-          12345.6,
-          12345.6
         ]
       },
       "Wgs84Coordinates": {
@@ -385,72 +580,85 @@ Time-lapse or 4D acquisition surveys are accommodated by populating the `Precedi
         "features": [
           {
             "type": "Feature",
-            "properties": {},
             "geometry": {
-              "type": "Point",
+              "type": "Polygon",
               "coordinates": [
-                12345.6,
-                12345.6
-              ],
-              "bbox": [
-                12345.6,
-                12345.6,
-                12345.6,
-                12345.6
+                [
+                  [
+                    128.5554244464313,
+                    -13.827768104087594
+                  ],
+                  [
+                    128.51369076769933,
+                    -13.661073926184496
+                  ],
+                  [
+                    128.4952877854856,
+                    -13.498570668494214
+                  ],
+                  [
+                    129.08454821767512,
+                    -13.498566875843691
+                  ],
+                  [
+                    129.08455166491348,
+                    -14.081902627779284
+                  ],
+                  [
+                    128.7513170613719,
+                    -14.081906817108287
+                  ],
+                  [
+                    128.70538781909215,
+                    -13.998570519262502
+                  ],
+                  [
+                    128.5554244464313,
+                    -13.827768104087594
+                  ]
+                ]
               ]
             },
-            "bbox": [
-              12345.6,
-              12345.6,
-              12345.6,
-              12345.6
-            ]
+            "properties": {}
           }
-        ],
-        "bbox": [
-          12345.6,
-          12345.6,
-          12345.6,
-          12345.6
         ]
       },
       "AppliedOperations": [
-        "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted",
-        "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_24; 1 points successfully transformed"
+        "conversion from WGS_1984_UTM_Zone_52S to GCS_WGS_1984; 8 points converted"
       ],
-      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:Outline:",
-      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
+      "SpatialParameterTypeID": "partition-id:reference-data--SpatialParameterType:Outline:",
+      "SpatialGeometryTypeID": "partition-id:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Initial loading into the OSDU Data Platform",
-    "TechnicalAssuranceTypeID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
+    "TechnicalAssuranceTypeID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
     "TechnicalAssurances": [
       {
-        "TechnicalAssuranceTypeID": "namespace:reference-data--TechnicalAssuranceType:Trusted:",
+        "TechnicalAssuranceTypeID": "partition-id:reference-data--TechnicalAssuranceType:Trusted:",
         "Reviewers": [
           {
-            "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
-            "DataGovernanceRoleTypeID": "namespace:reference-data--DataGovernanceRoleType:SME:",
-            "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
-            "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+            "RoleTypeID": "partition-id:reference-data--ContactRoleType:AccountOwner:",
+            "DataGovernanceRoleTypeID": "partition-id:reference-data--DataGovernanceRoleType:SME:",
+            "WorkflowPersonaTypeID": "partition-id:reference-data--WorkflowPersonaType:SeismicProcessor:",
+            "OrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
             "Name": "John Smith"
           }
         ],
         "AcceptableUsage": [
           {
-            "WorkflowUsageTypeID": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
-            "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
-            "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:SeismicProcessingQCRuleSet:",
-            "DataQualityID": "namespace:work-product-component--DataQuality:6a433d16-07c8-4f4d-9ddc-5608e2ec4234:1562066077849221",
-            "ValueChainStatusTypeID": "namespace:reference-data--ValueChainStatusType:Exploration:"
+            "WorkflowUsageTypeID": "partition-id:reference-data--WorkflowUsageType:SeismicProcessing:",
+            "WorkflowPersonaTypeID": "partition-id:reference-data--WorkflowPersonaType:SeismicProcessor:",
+            "DataQualityRuleSetID": "partition-id:reference-data--DataQualityRuleSet:SeismicProcessingQCRuleSet:",
+            "DataQualityID": "partition-id:work-product-component--DataQuality:6a433d16-07c8-4f4d-9ddc-5608e2ec4234:1562066077849221",
+            "ValueChainStatusTypeID": "partition-id:reference-data--ValueChainStatusType:Exploration:"
           }
         ],
         "UnacceptableUsage": [
           {
-            "WorkflowUsageTypeID": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
-            "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:",
-            "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:SeismicInterpretationQCRuleSet:",
-            "DataQualityID": "namespace:work-product-component--DataQuality:d79bf97c-ff7c-4b82-89b5-c88520c15017:1562066009929332",
-            "ValueChainStatusTypeID": "namespace:reference-data--ValueChainStatusType:FieldDevelopment:"
+            "WorkflowUsageTypeID": "partition-id:reference-data--WorkflowUsageType:SeismicInterpretation:",
+            "WorkflowPersonaTypeID": "partition-id:reference-data--WorkflowPersonaType:SeismicInterpreter:",
+            "DataQualityRuleSetID": "partition-id:reference-data--DataQualityRuleSet:SeismicInterpretationQCRuleSet:",
+            "DataQualityID": "partition-id:work-product-component--DataQuality:d79bf97c-ff7c-4b82-89b5-c88520c15017:1562066009929332",
+            "ValueChainStatusTypeID": "partition-id:reference-data--ValueChainStatusType:FieldDevelopment:"
           }
         ],
         "EffectiveDate": "2023-02-13",
@@ -467,25 +675,25 @@ Time-lapse or 4D acquisition surveys are accommodated by populating the `Precedi
         "AuthorizationID": "GoSpendBig",
         "EffectiveDateTime": "2004-01-10T09:13:15.55Z",
         "FundsAmount": 5000000,
-        "CurrencyID": "namespace:reference-data--Currency:AUD:"
+        "CurrencyID": "partition-id:reference-data--Currency:AUD:"
       }
     ],
     "ContractIDs": [
-      "namespace:master-data--Agreement:FugroFAS1663:"
+      "partition-id:master-data--Agreement:FugroFAS1663:"
     ],
-    "Operator": "namespace:master-data--Organisation:BHP:",
+    "Operator": "partition-id:master-data--Organisation:BHP:",
     "Contractors": [
       {
-        "ContractorOrganisationID": "namespace:master-data--Organisation:Fugro:",
+        "ContractorOrganisationID": "partition-id:master-data--Organisation:Fugro:",
         "ContractorCrew": "Every man and his dog",
-        "ContractorTypeID": "namespace:reference-data--ContractorType:Record:"
+        "ContractorTypeID": "partition-id:reference-data--ContractorType:Record:"
       }
     ],
     "Personnel": [
       {
         "PersonName": "Fido",
-        "CompanyOrganisationID": "namespace:master-data--Organisation:Fugro:",
-        "ProjectRoleID": "namespace:reference-data--ProjectRole:ProjMgr:"
+        "CompanyOrganisationID": "partition-id:master-data--Organisation:Fugro:",
+        "ProjectRoleID": "partition-id:reference-data--ProjectRole:ProjMgr:"
       }
     ],
     "ProjectSpecifications": [
@@ -496,19 +704,19 @@ Time-lapse or 4D acquisition surveys are accommodated by populating the `Precedi
         "ProjectSpecificationDateTime": "2020-02-13T09:13:15.55Z",
         "ProjectSpecificationIndicator": true,
         "ProjectSpecificationText": "Example ProjectSpecificationText",
-        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-        "ParameterTypeID": "namespace:reference-data--ParameterType:SlotName:"
+        "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "ParameterTypeID": "partition-id:reference-data--ParameterType:SlotName:"
       }
     ],
     "ProjectStates": [
       {
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "TerminationDateTime": "2020-02-13T09:13:15.55Z",
-        "ProjectStateTypeID": "namespace:reference-data--ProjectStateType:Prop:"
+        "ProjectStateTypeID": "partition-id:reference-data--ProjectStateType:Prop:"
       }
     ],
-    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:SomeUniqueActivityTemplateID:",
-    "ParentProjectID": "namespace:master-data--AnyMasterData:SomeUniqueAnyMasterDataID:",
+    "ActivityTemplateID": "partition-id:master-data--ActivityTemplate:SomeUniqueActivityTemplateID:",
+    "ParentProjectID": "partition-id:master-data--AnyMasterData:SomeUniqueAnyMasterDataID:",
     "Parameters": [
       {
         "Title": "Example Title",
@@ -516,49 +724,49 @@ Time-lapse or 4D acquisition surveys are accommodated by populating the `Precedi
         "Selection": "Example Selection",
         "Keys": [
           {
-            "ObjectParameterKey": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
+            "ObjectParameterKey": "partition-id:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
             "TimeIndexParameterKey": "11:13:15.55+02:00",
             "ParameterKey": "Example Internal Parameter Key",
             "IntegerParameterKey": 2,
             "StringParameterKey": "Example String Parameter Key"
           }
         ],
-        "DataObjectParameter": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
+        "DataObjectParameter": "partition-id:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
         "DataQuantityParameter": 12345.6,
         "IntegerQuantityParameter": 2,
         "StringParameter": "Example String Parameter",
         "TimeIndexParameter": "2020-02-13T09:13:15.55Z",
         "BooleanParameter": true,
-        "ParameterKindID": "namespace:reference-data--ParameterKind:Integer:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m:"
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:Integer:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:",
+        "DataQuantityParameterUOMID": "partition-id:reference-data--UnitOfMeasure:m:"
       }
     ],
     "ActivityStates": [
       {
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "TerminationDateTime": "2020-02-13T09:13:15.55Z",
-        "ActivityStatusID": "namespace:reference-data--ActivityStatus:Planned:",
+        "ActivityStatusID": "partition-id:reference-data--ActivityStatus:Planned:",
         "Remark": "Example Remark"
       }
     ],
     "LastActivityState": {
       "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
       "TerminationDateTime": "2020-02-13T09:13:15.55Z",
-      "ActivityStatusID": "namespace:reference-data--ActivityStatus:Planned:",
+      "ActivityStatusID": "partition-id:reference-data--ActivityStatus:Planned:",
       "Remark": "Example Remark"
     },
     "DataAcquisitionTypeIDs": [
-      "namespace:reference-data--GravityMagneticDataAcquisitionType:GravityGradiometry:",
-      "namespace:reference-data--GravityMagneticDataAcquisitionType:Magnetic:"
+      "partition-id:reference-data--GravityMagneticDataAcquisitionType:GravityGradiometry:",
+      "partition-id:reference-data--GravityMagneticDataAcquisitionType:Magnetic:"
     ],
-    "AcquisitionPlatformMethodID": "namespace:reference-data--GravityMagneticAcquisitionPlatform:Airborne:",
+    "AcquisitionPlatformMethodID": "partition-id:reference-data--GravityMagneticAcquisitionPlatform:Airborne:",
     "OperatingEnvironmentIDs": [
-      "namespace:reference-data--OperatingEnvironment:Offshore:"
+      "partition-id:reference-data--OperatingEnvironment:Offshore:"
     ],
-    "AreaCalculated": 3742000,
-    "AreaNominal": 3742000,
-    "AverageStationDistance": 12345.6,
+    "AreaCalculated": 7485,
+    "AreaNominal": 7485,
+    "AverageStationDistance": 60,
     "EquipmentDetails": [
       {
         "Name": "Falcon Airborne Gravity Gradiometer",
@@ -605,7 +813,7 @@ Time-lapse or 4D acquisition surveys are accommodated by populating the `Precedi
       "StartDate": "2004-06-10",
       "EndDate": "2004-06-24"
     },
-    "ServiceCompanyID": "namespace:master-data--Organisation:Fugro:",
+    "ServiceCompanyID": "partition-id:master-data--Organisation:Fugro:",
     "Remarks": [
       {
         "RemarkSequenceNumber": 1,
@@ -614,20 +822,7 @@ Time-lapse or 4D acquisition surveys are accommodated by populating the `Precedi
         "RemarkDate": "2023-09-28"
       }
     ],
-    "VerticalMeasurement": {
-      "EffectiveDateTime": "2023-02-13T09:13:15.55Z",
-      "VerticalMeasurement": 12345.6,
-      "TerminationDateTime": "2020-02-13T09:13:15.55Z",
-      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:ArbitraryPoint:",
-      "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MeasuredDepth:",
-      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
-      "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-      "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
-      "VerticalReferenceID": "Example VerticalReferenceID",
-      "VerticalReferenceEntityID": "namespace:master-data--Rig:SomeUniqueRigID:",
-      "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
-    },
+    "VerticalMeasurement": {},
     "MovingPlatform": {
       "IsMovingPlatformSurvey": true,
       "SamplingIntervalTime": 0.1,
@@ -636,20 +831,20 @@ Time-lapse or 4D acquisition surveys are accommodated by populating the `Precedi
       "PrimaryLineSpacing": 500,
       "TieLineSpacing": 10000,
       "FlyingHeightParameters": {
-        "ClearanceMethodID": "namespace:reference-data--AirborneClearanceMethod:Constant:",
+        "ClearanceMethodID": "partition-id:reference-data--AirborneClearanceMethod:Constant:",
         "MeasurementInstrumentationIDs": [
-          "namespace:reference-data--AirborneInstrumentation:Laser:",
-          "namespace:reference-data--AirborneInstrumentation:Radar:",
-          "namespace:reference-data--AirborneInstrumentation:GPS:"
+          "partition-id:reference-data--AirborneInstrumentation:Laser:",
+          "partition-id:reference-data--AirborneInstrumentation:Radar:",
+          "partition-id:reference-data--AirborneInstrumentation:GPS:"
         ],
-        "VerticalCoordinateReferenceSystemID": "namespace::reference-data--CoordinateReferenceSystem:Projected:EPSG::32751:",
+        "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
         "ExternalTopographicalInformation": "SRTM  v3",
         "AverageFlyingHeight": 120
       },
-      "SeismicAcquisitionSurveyID": "namespace:master-data--SeismicAcquisitionSurvey:SomeUniqueSeismicAcquisitionSurveyID:",
+      "SeismicAcquisitionSurveyID": "partition-id:master-data--SeismicAcquisitionSurvey:SomeUniqueSeismicAcquisitionSurveyID:",
       "PlatformName": "Cessna 208B, Grand Caravan, registration VH-FAY"
     },
-    "PrecedingTimeLapseSurveyID": "namespace:master-data--GravityMagneticAcquisitionSurvey:SomeUniqueGravityMagneticAcquisitionSurveyID:",
+    "PrecedingTimeLapseSurveyID": "partition-id:master-data--GravityMagneticAcquisitionSurvey:SomeUniqueGravityMagneticAcquisitionSurveyID:",
     "ExtensionProperties": {}
   }
 }
@@ -660,7 +855,7 @@ Time-lapse or 4D acquisition surveys are accommodated by populating the `Precedi
 
 ## Schema Usage Guide References
 
-[9.10 Non-Seismic Geophysics](../../../../Guides/Chapters/09-SeismicProjectsAndRelatedData.md#910-non-seismic-geophysics) in the Schema Usage
+See also [9.10 Non-Seismic Geophysics](../../../../Guides/Chapters/09-SeismicProjectsAndRelatedData.md#910-non-seismic-geophysics) in the Schema Usage
 Guide.
 
 
