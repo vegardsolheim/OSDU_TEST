@@ -252,7 +252,11 @@ InSARProcessingType  →  NameAlias[].AliasNameTypeID
 IndexPropertyPathConfiguration  →  NameAlias[].AliasNameTypeID
 IndexableElement  →  NameAlias[].AliasNameTypeID
 InterpolationMethod  →  NameAlias[].AliasNameTypeID
+IsolatedIntervalCementOption  →  NameAlias[].AliasNameTypeID
+IsolatedIntervalClassification  →  NameAlias[].AliasNameTypeID
+IsolatedIntervalIsolationMechanism  →  NameAlias[].AliasNameTypeID
 IsolatedIntervalType  →  NameAlias[].AliasNameTypeID
+IsolatedIntervalZoneAccessMechanism  →  NameAlias[].AliasNameTypeID
 KDirectionType  →  NameAlias[].AliasNameTypeID
 LaheeClass  →  NameAlias[].AliasNameTypeID
 LegalStatus  →  NameAlias[].AliasNameTypeID
