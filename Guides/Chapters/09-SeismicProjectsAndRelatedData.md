@@ -306,6 +306,22 @@ has `data.PrecedingTimeLapseSurveyID` referring to the preceding survey.
 Please refer to the WorkedExamples section for further details:
 * [Seismic 4D](../../Examples/WorkedExamples/Seismic4D/README.md)
 
+## 9.10 Non-Seismic Geophysics 
+
+Non-seismic geophysical methods and schemas are gradually be being introduced into the OSDU Data Platform, beginning with the [Gravity Magnetic Acquisition Survey](../../E-R/master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) master-data schema. 
+
+A Gravity Magnetic Acquisition Survey record captures the information related to a particular gravity, including gravity gradiometry, and magnetic geophysical acquisition survey. Information captured includes properties related to the overall acquisition project activity, such as financial and human resources information, location, spatial and technical assurance information, and gravity and magnetic survey acquisition specific properties such as; an array of data acquisition types, for example gravity, gradiometry, and magnetic, the platform method, such as land, airborne, marine, satellite and wellbore, the details of all the equipment used to acquire the geophysical data and the flying parameters for airborne surveys.
+
+Relationships to other objects can be seen in the figure below and include; [SeismicAcquisitionSurvey](../../../../E-R/master-data/SeismicAcquisitionSurvey.1.4.0.md) record, applicable when gravity and magnetic surveys are carried out at the same time as a seismic survey, typically through a marine platform, and a [Wellbore](../../../../E-R/master-data/Wellbore.1.4.0.md) record, applicable  when gravity and magnetic surveys are acquired from a borehole or wellbore platform. When a wellbore survey is acquired the included wellbore [VerticalMeasurement](../../../../E-R/abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) properties may also be required to be captured to identify the zero datum for that survey. 
+
+Time-lapse or 4D acquisition surveys are accommodated by populating the `PrecedingTimeLapseSurveyID` property. This property identifies the preceding Gravity Magnetic Acquisition Survey by the `GravityMagneticAcquisitionSurveyID`. The first survey record in the sequence has an empty or absent `PrecedingTimeLapseSurveyID` property.
+
+
+![GravityMagnetic](../../Examples/WorkedExamples/GravityMagnetic/AcquisitionSurvey/illustrations/GravMag_Overview_WorkedExample.png)
+
+Please refer to the WorkedExamples section for further details:
+* [GravityMagneticAcquisitionSurvey](../../Examples/WorkedExamples/GravityMagnetic/AcquisitionSurvey/README.md)
+
 ---
 
 ## Links

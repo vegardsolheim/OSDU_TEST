@@ -56,6 +56,15 @@
         "AreaCalculated",
         "AreaNominal"
       ]
+    },
+    {
+      "kind": "Unit",
+      "name": "s",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"s\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:s:",
+      "propertyNames": [
+        "MovingPlatform.SamplingIntervalTime"
+      ]
     }
   ],
   "data": {
@@ -371,6 +380,7 @@
     },
     "MovingPlatform": {
       "IsMovingPlatformSurvey": true,
+      "SamplingIntervalTime": 12345.6,
       "CalculatedLineLength": 12345.6,
       "NominalLineLength": 12345.6,
       "PrimaryLineSpacing": 12345.6,
@@ -380,7 +390,7 @@
         "MeasurementInstrumentationIDs": [
           "namespace:reference-data--AirborneInstrumentation:Laser:"
         ],
-        "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
+        "VerticalCoordinateReferenceSystemID": "namespace::reference-data--CoordinateReferenceSystem:Projected:EPSG::32751",
         "ExternalTopographicalInformation": "SRTM  v3",
         "AverageFlyingHeight": 200.0
       },

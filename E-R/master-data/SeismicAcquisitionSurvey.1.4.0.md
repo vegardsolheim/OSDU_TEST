@@ -16,6 +16,7 @@ A seismic acquisition project is a type of business project that deploys resourc
 * Link to &rarr; [Community Schema Registration Resource SeismicAcquisitionSurvey.1.4.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/SeismicAcquisitionSurvey.1.4.0.json)
 * Link to &rarr; [Example Record SeismicAcquisitionSurvey.1.4.0.json](../../Examples/master-data/SeismicAcquisitionSurvey.1.4.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: 4D Seismic Definition & Examples](../../Examples/WorkedExamples/Seismic4D/README.md)
+* Link to worked examples in context &rarr; [Topic: Gravity Magnetic Acquisition Survey, Falcon NT/P66](../../Examples/WorkedExamples/GravityMagnetic/AcquisitionSurvey/README.md)
 * Link to worked examples in context &rarr; [Topic: Seismic Pre-Stack](../../Examples/WorkedExamples/SeismicPreStack/README.md)
 * Link to worked examples in context &rarr; [Topic: Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md)
 
