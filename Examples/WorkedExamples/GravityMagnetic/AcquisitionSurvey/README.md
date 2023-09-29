@@ -660,7 +660,7 @@ Time-lapse or 4D acquisition surveys are accommodated by populating the `Precedi
 
 ## Schema Usage Guide References
 
-[9.10 Non Seismic Geophysics](../../../../Guides/Chapters/09-SeismicProjectsAndRelatedData.md#910-non-seismic-geophysics) in the Schema Usage
+[9.10 Non-Seismic Geophysics](../../../../Guides/Chapters/09-SeismicProjectsAndRelatedData.md#910-non-seismic-geophysics) in the Schema Usage
 Guide.
 
 

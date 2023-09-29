@@ -142,6 +142,7 @@
     * [9.7.2 Optimized Content](Chapters/09-SeismicProjectsAndRelatedData.md#972-optimized-content)
   * [9.8 Seismic Interpretation Representations](Chapters/09-SeismicProjectsAndRelatedData.md#98-seismic-interpretation-representations)
   * [9.9 4D/Timelapse](Chapters/09-SeismicProjectsAndRelatedData.md#99-4dtimelapse)
+  * [9.10 Non Seismic Geophysics](Chapters/09-SeismicProjectsAndRelatedData.md#910-non-seismic-geophysics)
 * [10 Well Domain](Chapters/10-WellBasics.md#10-well-domain)
 * [11 Well Planning and Execution](Chapters/11-WellPlanningExecution.md#11-well-planning-and-execution)
 * [12 Rock and Fluid Sample Analysis](Chapters/12-RockAndFluidSampleAnalysis.md#12-rock-and-fluid-sample-analysis)

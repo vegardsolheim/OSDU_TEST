@@ -281,9 +281,9 @@ has `data.PrecedingTimeLapseSurveyID` referring to the preceding survey.
 Please refer to the WorkedExamples section for further details:
 * [Seismic 4D](../../Examples/WorkedExamples/Seismic4D/README.md)
 
-## 9.10 Non Seismic Geophysics 
+## 9.10 Non-Seismic Geophysics 
 
-Non seismic geophysical methods and schemas are gradually be being introduced into the OSDU Data Platform, beginning with the [Gravity Magnetic Acquisition Survey](../../E-R/master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) master-data schema. 
+Non-seismic geophysical methods and schemas are gradually be being introduced into the OSDU Data Platform, beginning with the [Gravity Magnetic Acquisition Survey](../../E-R/master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) master-data schema. 
 
 A Gravity Magnetic Acquisition Survey record captures the information related to a particular gravity, including gravity gradiometry, and magnetic geophysical acquisition survey. Information captured includes properties related to the overall acquisition project activity, such as financial and human resources information, location, spatial and technical assurance information, and gravity and magnetic survey acquisition specific properties such as; an array of data acquisition types, for example gravity, gradiometry, and magnetic, the platform method, such as land, airborne, marine, satellite and wellbore, the details of all the equipment used to acquire the geophysical data and the flying parameters for airborne surveys.
 
