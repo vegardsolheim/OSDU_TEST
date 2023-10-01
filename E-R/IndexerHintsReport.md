@@ -625,6 +625,18 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--IsolatedInterval:1.1.0](master-data/IsolatedInterval.1.1.0.md)|data.FacilityEvents[]|nested|-|
 |&rarr; [osdu:wks:master-data--IsolatedInterval:1.1.0](master-data/IsolatedInterval.1.1.0.md)|data.FacilitySpecifications[]|flattened|-|
 |&rarr; [osdu:wks:master-data--IsolatedInterval:1.1.0](master-data/IsolatedInterval.1.1.0.md)|data.IsolatedIntervalBases[]|nested|-|
+|&rarr; [osdu:wks:master-data--IsolatedInterval:1.2.0](master-data/IsolatedInterval.1.2.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--IsolatedInterval:1.2.0](master-data/IsolatedInterval.1.2.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--IsolatedInterval:1.2.0](master-data/IsolatedInterval.1.2.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--IsolatedInterval:1.2.0](master-data/IsolatedInterval.1.2.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--IsolatedInterval:1.2.0](master-data/IsolatedInterval.1.2.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--IsolatedInterval:1.2.0](master-data/IsolatedInterval.1.2.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--IsolatedInterval:1.2.0](master-data/IsolatedInterval.1.2.0.md)|data.FacilityOperators[]|nested|-|
+|&rarr; [osdu:wks:master-data--IsolatedInterval:1.2.0](master-data/IsolatedInterval.1.2.0.md)|data.FacilityNameAliases[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:master-data--IsolatedInterval:1.2.0](master-data/IsolatedInterval.1.2.0.md)|data.FacilityStates[]|nested|-|
+|&rarr; [osdu:wks:master-data--IsolatedInterval:1.2.0](master-data/IsolatedInterval.1.2.0.md)|data.FacilityEvents[]|nested|-|
+|&rarr; [osdu:wks:master-data--IsolatedInterval:1.2.0](master-data/IsolatedInterval.1.2.0.md)|data.FacilitySpecifications[]|flattened|-|
+|&rarr; [osdu:wks:master-data--IsolatedInterval:1.2.0](master-data/IsolatedInterval.1.2.0.md)|data.IsolatedIntervalBases[]|nested|-|
 |&rarr; [osdu:wks:master-data--ModelFeature:1.0.0](master-data/ModelFeature.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--ModelFeature:1.0.0](master-data/ModelFeature.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--ModelFeature:1.1.0](master-data/ModelFeature.1.1.0.md)|data.NameAliases[]|nested|-|
@@ -1415,6 +1427,21 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--Wellbore:1.4.0](master-data/Wellbore.1.4.0.md)|data.DrillingReasons[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Wellbore:1.4.0](master-data/Wellbore.1.4.0.md)|data.HistoricalInterests[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Wellbore:1.4.0](master-data/Wellbore.1.4.0.md)|data.WellboreCosts[]|nested|-|
+|&rarr; [osdu:wks:master-data--Wellbore:1.5.0](master-data/Wellbore.1.5.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--Wellbore:1.5.0](master-data/Wellbore.1.5.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--Wellbore:1.5.0](master-data/Wellbore.1.5.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--Wellbore:1.5.0](master-data/Wellbore.1.5.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--Wellbore:1.5.0](master-data/Wellbore.1.5.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--Wellbore:1.5.0](master-data/Wellbore.1.5.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--Wellbore:1.5.0](master-data/Wellbore.1.5.0.md)|data.FacilityOperators[]|nested|-|
+|&rarr; [osdu:wks:master-data--Wellbore:1.5.0](master-data/Wellbore.1.5.0.md)|data.FacilityNameAliases[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:master-data--Wellbore:1.5.0](master-data/Wellbore.1.5.0.md)|data.FacilityStates[]|nested|-|
+|&rarr; [osdu:wks:master-data--Wellbore:1.5.0](master-data/Wellbore.1.5.0.md)|data.FacilityEvents[]|nested|-|
+|&rarr; [osdu:wks:master-data--Wellbore:1.5.0](master-data/Wellbore.1.5.0.md)|data.FacilitySpecifications[]|flattened|-|
+|&rarr; [osdu:wks:master-data--Wellbore:1.5.0](master-data/Wellbore.1.5.0.md)|data.VerticalMeasurements[]|nested|-|
+|&rarr; [osdu:wks:master-data--Wellbore:1.5.0](master-data/Wellbore.1.5.0.md)|data.DrillingReasons[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--Wellbore:1.5.0](master-data/Wellbore.1.5.0.md)|data.HistoricalInterests[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--Wellbore:1.5.0](master-data/Wellbore.1.5.0.md)|data.WellboreCosts[]|nested|-|
 |&rarr; [osdu:wks:master-data--WellboreArchitecture:1.0.0](master-data/WellboreArchitecture.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--WellboreArchitecture:1.0.0](master-data/WellboreArchitecture.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--WellboreArchitecture:1.0.0](master-data/WellboreArchitecture.1.0.0.md)|data.InstalledTubulars[]|object (default)|-|
@@ -1629,7 +1656,11 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--InSARPolarisation:1.0.0](reference-data/InSARPolarisation.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--InSARProcessingType:1.0.0](reference-data/InSARProcessingType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--InterpolationMethod:1.0.0](reference-data/InterpolationMethod.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--IsolatedIntervalCementOption:1.0.0](reference-data/IsolatedIntervalCementOption.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--IsolatedIntervalClassification:1.0.0](reference-data/IsolatedIntervalClassification.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--IsolatedIntervalIsolationMechanism:1.0.0](reference-data/IsolatedIntervalIsolationMechanism.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--IsolatedIntervalType:1.0.0](reference-data/IsolatedIntervalType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--IsolatedIntervalZoneAccessMechanism:1.0.0](reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--KDirectionType:1.0.0](reference-data/KDirectionType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--LaheeClass:1.0.0](reference-data/LaheeClass.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--LegalStatus:1.0.0](reference-data/LegalStatus.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -1670,6 +1701,10 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0](reference-data/ParentMatchingRuleSets.1.1.0.md)|data.MatchingRuleSets[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0](reference-data/ParentMatchingRuleSets.1.1.0.md)|data.MatchingRuleSets[].Conditions[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0](reference-data/ParentMatchingRuleSets.1.1.0.md)|data.MatchingRuleSets[].ReplaceAttributes[]|object (default)|-|
+|&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0](reference-data/ParentMatchingRuleSets.1.2.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0](reference-data/ParentMatchingRuleSets.1.2.0.md)|data.MatchingRuleSets[]|object (default)|-|
+|&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0](reference-data/ParentMatchingRuleSets.1.2.0.md)|data.MatchingRuleSets[].Conditions[]|object (default)|-|
+|&rarr; [osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0](reference-data/ParentMatchingRuleSets.1.2.0.md)|data.MatchingRuleSets[].ReplaceAttributes[]|object (default)|Deprecated|
 |&rarr; [osdu:wks:reference-data--PerforationCentralizationMethodType:1.0.0](reference-data/PerforationCentralizationMethodType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PerforationConveyedMethod:1.0.0](reference-data/PerforationConveyedMethod.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PerforationGunCarrierCategory:1.0.0](reference-data/PerforationGunCarrierCategory.1.0.0.md)|data.NameAlias[]|nested|-|

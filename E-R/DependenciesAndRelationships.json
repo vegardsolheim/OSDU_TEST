@@ -8467,7 +8467,7 @@
       }
     ],
     "superseded_by": "master-data--IsolatedInterval.1.1.0",
-    "superseded_by_latest": "master-data--IsolatedInterval.1.1.0"
+    "superseded_by_latest": "master-data--IsolatedInterval.1.2.0"
   },
   "master-data--IsolatedInterval.1.1.0": {
     "dependencies": [
@@ -8537,7 +8537,113 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "master-data--IsolatedInterval.1.1.0"
+    "superseded_by": "master-data--IsolatedInterval.1.2.0",
+    "superseded_by_latest": "master-data--IsolatedInterval.1.2.0"
+  },
+  "master-data--IsolatedInterval.1.2.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0",
+      "AbstractFacility.1.1.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "IsolatedInterval",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--IsolatedInterval:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFacility.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "IsolatedIntervalID",
+        "targetEntity": "IsolatedInterval",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "IsolatedIntervalTypeID",
+        "targetEntity": "IsolatedIntervalType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "IsolatedIntervalBases[].WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "WellboreOpeningIDs[]",
+        "targetEntity": "WellboreOpening",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ClassificationID",
+        "targetEntity": "IsolatedIntervalClassification",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularAssemblyTypeID",
+        "targetEntity": "TubularAssemblyType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementOptionID",
+        "targetEntity": "IsolatedIntervalCementOption",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ZoneAccessMechanismID",
+        "targetEntity": "IsolatedIntervalZoneAccessMechanism",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "IsolationMechanismID",
+        "targetEntity": "IsolatedIntervalIsolationMechanism",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "master-data--IsolatedInterval.1.2.0"
   },
   "master-data--ModelFeature.1.0.0": {
     "dependencies": [
@@ -15070,7 +15176,7 @@
       }
     ],
     "superseded_by": "master-data--Wellbore.1.1.0",
-    "superseded_by_latest": "master-data--Wellbore.1.4.0"
+    "superseded_by_latest": "master-data--Wellbore.1.5.0"
   },
   "master-data--Wellbore.1.1.0": {
     "dependencies": [
@@ -15269,7 +15375,7 @@
       }
     ],
     "superseded_by": "master-data--Wellbore.1.1.1",
-    "superseded_by_latest": "master-data--Wellbore.1.4.0"
+    "superseded_by_latest": "master-data--Wellbore.1.5.0"
   },
   "master-data--Wellbore.1.1.1": {
     "dependencies": [
@@ -15468,7 +15574,7 @@
       }
     ],
     "superseded_by": "master-data--Wellbore.1.2.0",
-    "superseded_by_latest": "master-data--Wellbore.1.4.0"
+    "superseded_by_latest": "master-data--Wellbore.1.5.0"
   },
   "master-data--Wellbore.1.2.0": {
     "dependencies": [
@@ -15667,7 +15773,7 @@
       }
     ],
     "superseded_by": "master-data--Wellbore.1.3.0",
-    "superseded_by_latest": "master-data--Wellbore.1.4.0"
+    "superseded_by_latest": "master-data--Wellbore.1.5.0"
   },
   "master-data--Wellbore.1.3.0": {
     "dependencies": [
@@ -15880,7 +15986,7 @@
       }
     ],
     "superseded_by": "master-data--Wellbore.1.4.0",
-    "superseded_by_latest": "master-data--Wellbore.1.4.0"
+    "superseded_by_latest": "master-data--Wellbore.1.5.0"
   },
   "master-data--Wellbore.1.4.0": {
     "dependencies": [
@@ -16092,7 +16198,227 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "master-data--Wellbore.1.4.0"
+    "superseded_by": "master-data--Wellbore.1.5.0",
+    "superseded_by_latest": "master-data--Wellbore.1.5.0"
+  },
+  "master-data--Wellbore.1.5.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0",
+      "AbstractFacility.1.1.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0",
+      "AbstractWellboreDrillingReason.1.1.0",
+      "AbstractSpatialLocation.1.1.0"
+    ],
+    "entity_name": "Wellbore",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--Wellbore:1.5.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFacility.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellID",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RigID",
+        "targetEntity": "Rig",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurements[].allOf",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "DrillingReasons[]",
+        "targetEntity": "AbstractWellboreDrillingReason.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreReasonID",
+        "targetEntity": "WellboreReason",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "KickOffWellbore",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TrajectoryTypeID",
+        "targetEntity": "WellboreTrajectoryType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DefinitiveTrajectoryID",
+        "targetEntity": "WellboreTrajectory",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TargetFormation",
+        "targetEntity": "GeologicalFormation",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PrimaryMaterialID",
+        "targetEntity": "MaterialType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ProjectedBottomHoleLocation",
+        "targetEntity": "AbstractSpatialLocation.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "GeographicBottomHoleLocation",
+        "targetEntity": "AbstractSpatialLocation.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "BusinessIntentionID",
+        "targetEntity": "WellBusinessIntention",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RoleID",
+        "targetEntity": "WellRole",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterestTypeID",
+        "targetEntity": "WellInterestType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "HistoricalInterests[].InterestTypeID",
+        "targetEntity": "WellInterestType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreTrajectoryTypeID",
+        "targetEntity": "WellboreTrajectoryType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PrimaryProductTypeID",
+        "targetEntity": "WellProductType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SecondaryProductTypeID",
+        "targetEntity": "WellProductType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TertiaryProductTypeID",
+        "targetEntity": "WellProductType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ShowProductTypeID",
+        "targetEntity": "WellProductType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ConditionID",
+        "targetEntity": "WellCondition",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FluidDirectionID",
+        "targetEntity": "WellFluidDirection",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "OutcomeID",
+        "targetEntity": "WellBusinessIntentionOutcome",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StatusSummaryID",
+        "targetEntity": "WellStatusSummary",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "WellboreCosts[].ActivityTypeID",
+        "targetEntity": "WellActivityPhaseType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "WellboreCosts[].ActivityTypeID",
+        "targetEntity": "WellActivityType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "master-data--Wellbore.1.5.0"
   },
   "master-data--WellboreArchitecture.1.0.0": {
     "dependencies": [
@@ -20495,6 +20821,75 @@
       }
     ]
   },
+  "reference-data--IsolatedIntervalCementOption.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "IsolatedIntervalCementOption",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--IsolatedIntervalCementOption:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--IsolatedIntervalClassification.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "IsolatedIntervalClassification",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--IsolatedIntervalClassification:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--IsolatedIntervalIsolationMechanism.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "IsolatedIntervalIsolationMechanism",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--IsolatedIntervalIsolationMechanism:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--IsolatedIntervalType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -20508,6 +20903,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--IsolatedIntervalType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--IsolatedIntervalZoneAccessMechanism.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "IsolatedIntervalZoneAccessMechanism",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--IsolatedIntervalZoneAccessMechanism:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -21568,7 +21986,7 @@
       }
     ],
     "superseded_by": "reference-data--ParentMatchingRuleSets.1.1.0",
-    "superseded_by_latest": "reference-data--ParentMatchingRuleSets.1.1.0"
+    "superseded_by_latest": "reference-data--ParentMatchingRuleSets.1.2.0"
   },
   "reference-data--ParentMatchingRuleSets.1.1.0": {
     "dependencies": [
@@ -21599,7 +22017,39 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "reference-data--ParentMatchingRuleSets.1.1.0"
+    "superseded_by": "reference-data--ParentMatchingRuleSets.1.2.0",
+    "superseded_by_latest": "reference-data--ParentMatchingRuleSets.1.2.0"
+  },
+  "reference-data--ParentMatchingRuleSets.1.2.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ParentMatchingRuleSets",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "NamespaceID",
+        "targetEntity": "ExternalCatalogNamespace",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "reference-data--ParentMatchingRuleSets.1.2.0"
   },
   "reference-data--PerforationCentralizationMethodType.1.0.0": {
     "dependencies": [

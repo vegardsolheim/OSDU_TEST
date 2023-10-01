@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 302 configurations defined.
+There are 295 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -33,7 +33,6 @@ There are 302 configurations defined.
 |[osdu:wks:master-data--EvaluationPlan:1.1.0](master-data/EvaluationPlan.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Field:1.1.0](master-data/Field.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--FluidsProgram:1.1.0](master-data/FluidsProgram.1.1.0.json)|_Default_|
-|[osdu:wks:master-data--FluidsProgram:1.2.0](master-data/FluidsProgram.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--FluidsReport:1.1.0](master-data/FluidsReport.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--FluidsReport:1.2.0](master-data/FluidsReport.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--GeoPoliticalEntity:1.1.0](master-data/GeoPoliticalEntity.1.1.0.json)|_Default_|
@@ -42,6 +41,7 @@ There are 302 configurations defined.
 |[osdu:wks:master-data--HoleSection:1.2.0](master-data/HoleSection.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--HoleSection:1.3.0](master-data/HoleSection.1.3.0.json)|_Default_|
 |[osdu:wks:master-data--IsolatedInterval:1.1.0](master-data/IsolatedInterval.1.1.0.json)|_Default_|
+|[osdu:wks:master-data--IsolatedInterval:1.2.0](master-data/IsolatedInterval.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--ModelFeature:1.1.0](master-data/ModelFeature.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--OperationsReport:1.2.0](master-data/OperationsReport.1.2.0.json)|_Default_|
@@ -80,10 +80,6 @@ There are 302 configurations defined.
 |[osdu:wks:master-data--StorageFacility:1.2.0](master-data/StorageFacility.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--SurveyProgram:1.1.0](master-data/SurveyProgram.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--SurveyProgram:1.2.0](master-data/SurveyProgram.1.2.0.json)|_Default_|
-|[osdu:wks:master-data--TubularAssembly:1.0.0](master-data/TubularAssembly.1.0.0.json)|_Default_|
-|[osdu:wks:master-data--TubularComponent:1.0.0](master-data/TubularComponent.1.0.0.json)|_Default_|
-|[osdu:wks:master-data--TubularExternalComponent:1.0.0](master-data/TubularExternalComponent.1.0.0.json)|_Default_|
-|[osdu:wks:master-data--TubularUmbilical:1.0.0](master-data/TubularUmbilical.1.0.0.json)|_Default_|
 |[osdu:wks:master-data--Well:1.1.0](master-data/Well.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Well:1.2.0](master-data/Well.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--Well:1.3.0](master-data/Well.1.3.0.json)|_Default_|
@@ -91,7 +87,6 @@ There are 302 configurations defined.
 |[osdu:wks:master-data--WellActivity:1.2.0](master-data/WellActivity.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--WellActivityProgram:1.1.0](master-data/WellActivityProgram.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--WellBarrierElementTest:1.1.0](master-data/WellBarrierElementTest.1.1.0.json)|_Default_|
-|[osdu:wks:master-data--WellBarrierElementTest:1.2.0](master-data/WellBarrierElementTest.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--WellPlanningWell:1.1.0](master-data/WellPlanningWell.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--WellPlanningWellbore:1.1.0](master-data/WellPlanningWellbore.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Wellbore:1.1.0](master-data/Wellbore.1.1.0.json)|_Default_|
@@ -99,6 +94,7 @@ There are 302 configurations defined.
 |[osdu:wks:master-data--Wellbore:1.2.0](master-data/Wellbore.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--Wellbore:1.3.0](master-data/Wellbore.1.3.0.json)|_Default_|
 |[osdu:wks:master-data--Wellbore:1.4.0](master-data/Wellbore.1.4.0.json)|_Default_|
+|[osdu:wks:master-data--Wellbore:1.5.0](master-data/Wellbore.1.5.0.json)|_Default_|
 |[osdu:wks:master-data--WellboreArchitecture:1.1.0](master-data/WellboreArchitecture.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--WellboreOpening:1.1.0](master-data/WellboreOpening.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--WellboreOpening:1.2.0](master-data/WellboreOpening.1.2.0.json)|_Default_|
@@ -112,15 +108,14 @@ There are 302 configurations defined.
 |[osdu:wks:reference-data--CoordinateTransformation:1.1.0](reference-data/CoordinateTransformation.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--CorePreservationType:1.0.1](reference-data/CorePreservationType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--FluidRheologicalModelType:1.0.1](reference-data/FluidRheologicalModelType.1.0.1.json)|_Default_|
-|[osdu:wks:reference-data--FluidRole:1.0.1](reference-data/FluidRole.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--FluidType:1.0.1](reference-data/FluidType.1.0.1.json)|_Default_|
-|[osdu:wks:reference-data--FluidType:1.0.2](reference-data/FluidType.1.0.2.json)|_Default_|
 |[osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1](reference-data/GrainDensityMeasurementType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ImageLightingCondition:1.0.1](reference-data/ImageLightingCondition.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--LogCurveFamily:1.1.0](reference-data/LogCurveFamily.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--LogCurveType:1.1.0](reference-data/LogCurveType.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--MarkerType:1.0.1](reference-data/MarkerType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0](reference-data/ParentMatchingRuleSets.1.1.0.json)|_Default_|
+|[osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0](reference-data/ParentMatchingRuleSets.1.2.0.json)|_Default_|
 |[osdu:wks:reference-data--PerforationGunPhasingType:1.0.1](reference-data/PerforationGunPhasingType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--PlugType:1.0.1](reference-data/PlugType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--QualityDataRule:1.1.0](reference-data/QualityDataRule.1.1.0.json)|_Default_|
@@ -293,12 +288,10 @@ There are 302 configurations defined.
 |[osdu:wks:work-product-component--VelocityModeling:1.3.0](work-product-component/VelocityModeling.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--VoidageGroupInterpretation:1.1.0](work-product-component/VoidageGroupInterpretation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--VoidageGroupInterpretation:1.2.0](work-product-component/VoidageGroupInterpretation.1.2.0.json)|_Default_|
-|[osdu:wks:work-product-component--WellFluidsReport:1.0.0](work-product-component/WellFluidsReport.1.0.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellLog:1.1.0](work-product-component/WellLog.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellLog:1.2.0](work-product-component/WellLog.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellLog:1.3.0](work-product-component/WellLog.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellLog:1.4.0](work-product-component/WellLog.1.4.0.json)|_Default_|
-|[osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellboreIntervalSet:1.1.0](work-product-component/WellboreIntervalSet.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellboreIntervalSet:1.2.0](work-product-component/WellboreIntervalSet.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellboreMarkerSet:1.1.0](work-product-component/WellboreMarkerSet.1.1.0.json)|_Default_|

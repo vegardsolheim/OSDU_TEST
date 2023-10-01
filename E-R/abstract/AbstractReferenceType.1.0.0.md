@@ -232,7 +232,11 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [InSARPolarisation.1.0.0](../reference-data/InSARPolarisation.1.0.0.md) | allOf | one |  |
 | Included by | [InSARProcessingType.1.0.0](../reference-data/InSARProcessingType.1.0.0.md) | allOf | one |  |
 | Included by | [InterpolationMethod.1.0.0](../reference-data/InterpolationMethod.1.0.0.md) | allOf | one |  |
+| Included by | [IsolatedIntervalCementOption.1.0.0](../reference-data/IsolatedIntervalCementOption.1.0.0.md) | allOf | one |  |
+| Included by | [IsolatedIntervalClassification.1.0.0](../reference-data/IsolatedIntervalClassification.1.0.0.md) | allOf | one |  |
+| Included by | [IsolatedIntervalIsolationMechanism.1.0.0](../reference-data/IsolatedIntervalIsolationMechanism.1.0.0.md) | allOf | one |  |
 | Included by | [IsolatedIntervalType.1.0.0](../reference-data/IsolatedIntervalType.1.0.0.md) | allOf | one |  |
+| Included by | [IsolatedIntervalZoneAccessMechanism.1.0.0](../reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.md) | allOf | one |  |
 | Included by | [KDirectionType.1.0.0](../reference-data/KDirectionType.1.0.0.md) | allOf | one |  |
 | Included by | [LaheeClass.1.0.0](../reference-data/LaheeClass.1.0.0.md) | allOf | one |  |
 | Included by | [LegalStatus.1.0.0](../reference-data/LegalStatus.1.0.0.md) | allOf | one |  |
@@ -268,6 +272,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ParameterType.1.0.0](../reference-data/ParameterType.1.0.0.md) | allOf | one |  |
 | Included by | [ParentMatchingRuleSets.1.0.0](../reference-data/ParentMatchingRuleSets.1.0.0.md) | allOf | one |  |
 | Included by | [ParentMatchingRuleSets.1.1.0](../reference-data/ParentMatchingRuleSets.1.1.0.md) | allOf | one |  |
+| Included by | [ParentMatchingRuleSets.1.2.0](../reference-data/ParentMatchingRuleSets.1.2.0.md) | allOf | one |  |
 | Included by | [PerforationCentralizationMethodType.1.0.0](../reference-data/PerforationCentralizationMethodType.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationConveyedMethod.1.0.0](../reference-data/PerforationConveyedMethod.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationGunCarrierCategory.1.0.0](../reference-data/PerforationGunCarrierCategory.1.0.0.md) | allOf | one |  |

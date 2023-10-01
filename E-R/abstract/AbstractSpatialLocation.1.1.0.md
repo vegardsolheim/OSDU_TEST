@@ -98,6 +98,8 @@ A geographic object which can be described by a set of points.
 | Included by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | GeographicBottomHoleLocation | one |  |
 | Included by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | ProjectedBottomHoleLocation | one |  |
 | Included by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | GeographicBottomHoleLocation | one |  |
+| Included by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | ProjectedBottomHoleLocation | one |  |
+| Included by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | GeographicBottomHoleLocation | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

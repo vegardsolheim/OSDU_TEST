@@ -20,7 +20,7 @@
 
 ## Types Consumed by the "Process Facility" Data Domain
 
-* **master-data--Risk** &mdash; [osdu:wks:master-data--Risk:1.1.0](../master-data/Risk.1.1.0.md)<br>_Possible risk potentially encountered during the run of a drilling program or a single string run._
+* **master-data--Risk** &mdash; [osdu:wks:master-data--Risk:1.2.0](../master-data/Risk.1.2.0.md)<br>_The exposure to the possibility of loss, injury, or other adverse or unwelcome circumstance; a chance or situation involving such a possibility. For example, the possible loss, injury, or other adverse or unwelcome circumstance encountered during the run of a drilling program or a single drilling string run._
 * **master-data--StorageFacility** &mdash; [osdu:wks:master-data--StorageFacility:1.2.0](../master-data/StorageFacility.1.2.0.md)<br>_A generic storage facility for e.g., core and rock or fluid samples, seismic tapes, etc._
 * **master-data--Well** &mdash; [osdu:wks:master-data--Well:1.3.0](../master-data/Well.1.3.0.md)<br>_The origin of a set of wellbores._
 * **work-product-component--Activity** &mdash; [osdu:wks:work-product-component--Activity:1.4.0](../work-product-component/Activity.1.4.0.md)<br>_Instance of a given activity_
