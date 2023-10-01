@@ -13,7 +13,13 @@ class GenerateProposedReferenceValueWorkbooks(object):
     """Scan all Generated/reference-data schema definitions, which include AbstractReferenceType.1.0.0.json
     and check whether a proposal workbook in the reference-values repo path (via environment REFERENCE_VALUES_REPO)
     exists. If not, create an empty workbook with the schema's properties."""
-    EXCLUDED = ['UnitOfMeasureConfiguration.1.0.0', 'QualityDataRuleSet.2.0.0', 'QualityDataRule.1.1.0']
+    EXCLUDED = [
+        'IndexPropertyPathConfiguration.1.0.0',
+        'QualityDataRuleSet.2.0.0',
+        'QualityDataRuleSet.2.0.1',
+        'QualityDataRule.1.1.0',
+        'UnitOfMeasureConfiguration.1.0.0'
+    ]
 
     def __init__(self):
         if Constants.REFERENCE_VALUES_REPO is None:
