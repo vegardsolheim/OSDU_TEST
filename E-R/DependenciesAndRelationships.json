@@ -1836,6 +1836,14 @@
       }
     ]
   },
+  "abstract--AbstractPTCondition.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractPTCondition",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractPTCondition:1.0.0",
+    "relations": []
+  },
   "abstract--AbstractPersistableReference.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractPersistableReference",
