@@ -57,9 +57,9 @@ added to the list. The same procedure should be executed for selected other enti
 
 Keep the app open for the following steps.
 
-### Step 2: Function menu "Augment Entity - Domain Association CSV"
+### Step 2: Function menu "Domain Update: augment Entity - Domain Association CSV and update Domain pages"
 
-This step updates the scratch file `_doc/_Domain/Domains-and-datatypes-Registry.csv.csv`, which is **not** committed. 
+This step updates the scratch file `_doc/_Domain/Domains-and-datatypes-Registry.csv.csv`, which is **not** committed (it is included in `.gitignore`). 
 
 Now compare the scratch file with the official CSV:
 * `_doc/_Domain/Domains-and-datatypes-Registry.csv.csv`

@@ -186,6 +186,8 @@ Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geomet
 | Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | WellboreTrajectoryTypeID | one |  |
 | Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | TrajectoryTypeID | one |  |
 | Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | WellboreTrajectoryTypeID | one |  |
+| Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | TrajectoryTypeID | one |  |
+| Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | WellboreTrajectoryTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
