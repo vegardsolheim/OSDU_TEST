@@ -1,0 +1,207 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/GenericDecision.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GenericDecision",
+  "description": "The record of a technical or business decision capturing the context of the decision.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.ProjectName"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.2.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractProject.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractProjectActivity.1.2.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "RiskAssessmentDocument": {
+          "type": "string",
+          "title": "Risk Assessment Document",
+          "description": "The document containing the risk assessment.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Document:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "RiskIDs": {
+          "type": "array",
+          "title": "Risk IDs",
+          "description": "The list of identified risks.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Risk:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "ApprovalStatusID": {
+          "type": "string",
+          "title": "Approval Status ID",
+          "description": "The relationship to the current DecisionApprovalStatus. (The reference value list is not yet done).",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DecisionApprovalStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "DecisionLevelID": {
+          "type": "string",
+          "title": "Decision Level ID",
+          "description": "The relationship to the current DecisionLevel. (The reference value list is not yet done).",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DecisionLevel:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "DecisionDueDate": {
+          "type": "string",
+          "title": "Decision Due Date",
+          "description": "The planned due date for the decision to be taken.",
+          "format": "date",
+          "x-osdu-frame-of-reference": "DateTime"
+        },
+        "DecisionDate": {
+          "type": "string",
+          "title": "Decision Date",
+          "description": "The actual date when the decision was taken.",
+          "format": "date",
+          "x-osdu-frame-of-reference": "DateTime"
+        },
+        "Contributors": {
+          "type": "array",
+          "title": "Contributors",
+          "description": "Individuals involved in the decision, including those who might not be decision makers or owners. Decision contributors might gather alternatives, data points, and decision criteria that are ultimately used by decision makers.",
+          "x-osdu-indexing": {
+            "type": "nested"
+          },
+          "items": {
+            "$ref": "../abstract/AbstractContactUserProfile.1.0.0.json"
+          }
+        },
+        "DecisionOwners": {
+          "type": "array",
+          "title": "DecisionOwners",
+          "description": "Individuals who are responsible for taking action based on the decision that was made and defending the option chosen, or reviewing it in the future if change is needed.",
+          "x-osdu-indexing": {
+            "type": "nested"
+          },
+          "items": {
+            "$ref": "../abstract/AbstractContactUserProfile.1.0.0.json"
+          }
+        },
+        "DecisionMakers": {
+          "type": "array",
+          "title": "Decision Makers",
+          "description": "Individuals who decide on one option upon which to take action, usually by comparison with other option alternatives. Decision makers are usually responsible for the decision date and weighing decision alternatives.",
+          "x-osdu-indexing": {
+            "type": "nested"
+          },
+          "items": {
+            "$ref": "../abstract/AbstractContactUserProfile.1.0.0.json"
+          }
+        },
+        "DecisionQualities": {
+          "type": "object",
+          "title": "Decision Qualities",
+          "description": "The 6-component decision quality object.",
+          "properties": {
+            "AppropriateFrame": {
+              "$ref": "../abstract/AbstractDecisionQualityElement.1.0.0.json",
+              "title": "Appropriate Frame",
+              "description": "Context about the decision quality 'appropriate frame' element."
+            },
+            "DoableAlternatives": {
+              "type": "array",
+              "title": "Doable Alternatives",
+              "description": "Context about the decision quality 'creative, doable alternatives' element.",
+              "items": {
+                "$ref": "../abstract/AbstractDecisionQualityElement.1.0.0.json"
+              }
+            },
+            "InformationReliability": {
+              "$ref": "../abstract/AbstractDecisionQualityElement.1.0.0.json",
+              "title": "Information Reliability",
+              "description": "Context about the decision quality 'meaningful, reliable information' element."
+            },
+            "TradeOffAnalysis": {
+              "$ref": "../abstract/AbstractDecisionQualityElement.1.0.0.json",
+              "title": "Trade-Off Analysis",
+              "description": "Context about the decision quality 'clear values and trade-off' element."
+            },
+            "ReasoningCorrectness": {
+              "$ref": "../abstract/AbstractDecisionQualityElement.1.0.0.json",
+              "title": "Reasoning Correctness",
+              "description": "Context about the decision quality 'logically correct reasoning' element."
+            },
+            "CommitmentToAction": {
+              "$ref": "../abstract/AbstractDecisionQualityElement.1.0.0.json",
+              "title": "Commitment to Action",
+              "description": "Context about the decision quality 'commitment to action' element."
+            }
+          }
+        },
+        "Remarks": {
+          "type": "array",
+          "title": "Remarks",
+          "description": "An array of free remarks or annotations.",
+          "x-osdu-indexing": {
+            "type": "flattened"
+          },
+          "items": {
+            "$ref": "../abstract/AbstractRemark.1.0.0.json"
+          }
+        },
+        "Triggers": {
+          "type": "array",
+          "title": "Triggers",
+          "description": "Any events, that may cause a re-evaluation of the decision.",
+          "x-osdu-indexing": {
+            "type": "nested"
+          },
+          "items": {
+            "type": "object",
+            "title": "Trigger",
+            "description": "A condition, which causes a re-evaluation of the decision and optionally the re-execution of a workflow.",
+            "properties": {
+              "Condition": {
+                "type": "string",
+                "title": "Condition",
+                "description": "The condition expressed as human readable text, which triggers the re-evaluation of the decision."
+              },
+              "Remarks": {
+                "type": "array",
+                "title": "Remarks",
+                "description": "An array of free remarks or annotations.",
+                "x-osdu-indexing": {
+                  "type": "flattened"
+                },
+                "items": {
+                  "$ref": "../abstract/AbstractRemark.1.0.0.json"
+                }
+              },
+              "WorkflowIDs": {
+                "type": "array",
+                "title": "Workflow IDs",
+                "description": "Relationships to zero or more activity templates representing workflows, which need to be executed when the condition is met.",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[\\w\\-\\.]+:master-data\\-\\-ActivityTemplate:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

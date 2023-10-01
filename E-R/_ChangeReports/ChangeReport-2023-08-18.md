@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 603-wellbore-costs</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 608-business-decisions</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2023-08-18 06:37:34+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [slb]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|cacf5864f65a53dd37618268c4908d763d1e3028|_To be updated manually when publishing to the community repository._|
@@ -39,6 +39,7 @@
 |&rarr; [`osdu:wks:AbstractContent:1.0.0`](../abstract/AbstractContent.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractCoordinates:1.0.0`](../abstract/AbstractCoordinates.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractDataset:1.0.0`](../abstract/AbstractDataset.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|`osdu:wks:AbstractDecisionQualityElement:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractFacet:1.0.0`](../abstract/AbstractFacet.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractFacility:1.0.0`](../abstract/AbstractFacility.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractFacility:1.1.0`](../abstract/AbstractFacility.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -217,6 +218,7 @@
 |&rarr; [`osdu:wks:master-data--FluidsReport:1.0.0`](../master-data/FluidsReport.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--FluidsReport:1.1.0`](../master-data/FluidsReport.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--FluidsReport:1.2.0`](../master-data/FluidsReport.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|`osdu:wks:master-data--GenericDecision:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--GeoPoliticalEntity:1.0.0`](../master-data/GeoPoliticalEntity.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--GeoPoliticalEntity:1.1.0`](../master-data/GeoPoliticalEntity.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--GeometricTargetSet:1.0.0`](../master-data/GeometricTargetSet.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -340,6 +342,7 @@
 |&rarr; [`osdu:wks:reference-data--AnnularFluidType:1.0.0`](../reference-data/AnnularFluidType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ArtefactRole:1.0.0`](../reference-data/ArtefactRole.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ArtificialLiftType:1.0.0`](../reference-data/ArtificialLiftType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|`osdu:wks:reference-data--AssessedDecisionQuality:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--AzimuthReferenceType:1.0.0`](../reference-data/AzimuthReferenceType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--BasinType:1.0.0`](../reference-data/BasinType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--BhaStatus:1.0.0`](../reference-data/BhaStatus.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -411,6 +414,8 @@
 |&rarr; [`osdu:wks:reference-data--DataQualityRuleStatus:1.0.0`](../reference-data/DataQualityRuleStatus.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DataRuleDimensionType:1.0.0`](../reference-data/DataRuleDimensionType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DataRulePurposeType:1.0.0`](../reference-data/DataRulePurposeType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|`osdu:wks:reference-data--DecisionApprovalStatus:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:reference-data--DecisionLevel:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--DepositionGeometryType:1.0.0`](../reference-data/DepositionGeometryType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DimensionType:1.0.0`](../reference-data/DimensionType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DiscoverabilityBySearch:1.0.0`](../reference-data/DiscoverabilityBySearch.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -961,17 +966,22 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
  
 # Summary of New Schemas
-**Number of new Schemas: 14**
+**Number of new Schemas: 19**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractContactUserProfile:1.0.0`](../abstract/AbstractContactUserProfile.1.0.0.md)|**New schema**|PUBLISHED|-|
+|`osdu:wks:AbstractDecisionQualityElement:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractGeoJson.PropertiesSeismic2DLineNavigation:1.0.0`](../abstract/AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:content--SeismicTraceNavigation:1.0.0`](../content/SeismicTraceNavigation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:dataset--File.SeismicLineGeometry:1.0.0`](../dataset/File.SeismicLineGeometry.1.0.0.md)|**New schema**|PUBLISHED|-|
+|`osdu:wks:master-data--GenericDecision:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--IsolatedInterval:1.2.0`](../master-data/IsolatedInterval.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--Risk:1.2.0`](../master-data/Risk.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--Wellbore:1.5.0`](../master-data/Wellbore.1.5.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|`osdu:wks:reference-data--AssessedDecisionQuality:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:reference-data--DecisionApprovalStatus:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:reference-data--DecisionLevel:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--IsolatedIntervalCementOption:1.0.0`](../reference-data/IsolatedIntervalCementOption.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--IsolatedIntervalClassification:1.0.0`](../reference-data/IsolatedIntervalClassification.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--IsolatedIntervalIsolationMechanism:1.0.0`](../reference-data/IsolatedIntervalIsolationMechanism.1.0.0.md)|**New schema**|PUBLISHED|-|
