@@ -37,6 +37,9 @@
     "Columns[].FacetIDs[]": "object",
     "ColumnValues[]": "object"
   },
+  "osdu:wks:AbstractDecisionQualityElement:1.0.0": {
+    "Remarks[]": "flattened"
+  },
   "osdu:wks:AbstractFacility:1.0.0": {
     "FacilityOperators[]": "nested",
     "FacilityNameAliases[]": "object",
@@ -722,6 +725,36 @@
     "data.Fluid[]": "object",
     "data.Fluid[].Rheometer[]": "object",
     "data.Fluid[].Rheometer[].RheometerViscosities[]": "object"
+  },
+  "osdu:wks:master-data--GenericDecision:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.ProjectNames[]": "object",
+    "data.FundsAuthorizations[]": "nested",
+    "data.Contractors[]": "nested",
+    "data.Personnel[]": "flattened",
+    "data.ProjectSpecifications[]": "flattened",
+    "data.ProjectStates[]": "flattened",
+    "data.Parameters[]": "nested",
+    "data.Parameters[].Keys[]": "object",
+    "data.ActivityStates[]": "flattened",
+    "data.Contributors[]": "nested",
+    "data.DecisionOwners[]": "nested",
+    "data.DecisionMakers[]": "nested",
+    "data.DecisionQualities.AppropriateFrame.Remarks[]": "flattened",
+    "data.DecisionQualities.DoableAlternatives[]": "object",
+    "data.DecisionQualities.DoableAlternatives[].Remarks[]": "flattened",
+    "data.DecisionQualities.InformationReliability.Remarks[]": "flattened",
+    "data.DecisionQualities.TradeOffAnalysis.Remarks[]": "flattened",
+    "data.DecisionQualities.ReasoningCorrectness.Remarks[]": "flattened",
+    "data.DecisionQualities.CommitmentToAction.Remarks[]": "flattened",
+    "data.Remarks[]": "flattened",
+    "data.Triggers[]": "nested",
+    "data.Triggers[].Remarks[]": "flattened"
   },
   "osdu:wks:master-data--GeoPoliticalEntity:1.0.0": {
     "data.NameAliases[]": "nested",
@@ -1836,6 +1869,9 @@
   "osdu:wks:reference-data--ArtificialLiftType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--AssessedDecisionQuality:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--AzimuthReferenceType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -2058,6 +2094,12 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--DataRulePurposeType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--DecisionApprovalStatus:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--DecisionLevel:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--DepositionGeometryType:1.0.0": {

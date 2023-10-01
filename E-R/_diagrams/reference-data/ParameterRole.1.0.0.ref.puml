@@ -36,6 +36,7 @@ abstract "AbstractProjectActivity" <<Abstraction>> {
 ConnectedSourceDataJob  →  Parameters[].ParameterRoleID
 ConnectedSourceRegistryEntry  →  Parameters[].ParameterRoleID
 Coring  →  Parameters[].ParameterRoleID
+GenericDecision  →  Parameters[].ParameterRoleID
 Seismic2DInterpretationSet  →  Parameters[].ParameterRoleID
 Seismic3DInterpretationSet  →  Parameters[].ParameterRoleID
 SeismicAcquisitionSurvey  →  Parameters[].ParameterRoleID
@@ -47,7 +48,7 @@ Activity  →  Parameters[].ParameterRoleID
 RockSampleAnalysis  →  Parameters[].ParameterRoleID
 }
 }
-"Abstract" -->  "ParameterRole" 
+"Abstract" -->  "ParameterRole"
 abstract "AbstractReferenceType" <<Abstraction>>
 "ParameterRole" -right-|>  "AbstractReferenceType"
 }

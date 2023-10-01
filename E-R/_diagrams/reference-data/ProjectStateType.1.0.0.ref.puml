@@ -35,6 +35,7 @@ BHARun  →  ProjectStates[].ProjectStateTypeID
 ConnectedSourceDataJob  →  ProjectStates[].ProjectStateTypeID
 ConnectedSourceRegistryEntry  →  ProjectStates[].ProjectStateTypeID
 EvaluationPlan  →  ProjectStates[].ProjectStateTypeID
+GenericDecision  →  ProjectStates[].ProjectStateTypeID
 RigUtilization  →  ProjectStates[].ProjectStateTypeID
 Seismic2DInterpretationSet  →  ProjectStates[].ProjectStateTypeID
 Seismic3DInterpretationSet  →  ProjectStates[].ProjectStateTypeID

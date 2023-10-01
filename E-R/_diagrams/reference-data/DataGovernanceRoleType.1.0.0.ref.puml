@@ -24,7 +24,7 @@ skinparam class {
 }
 package "DataGovernanceRoleType Referenced-by View" <<rectangle>>
 {
-class "<size:16>DataGovernanceRoleType</size>" as DataGovernanceRoleType <<reference-data>>
+class "<size:24>DataGovernanceRoleType</size>" as DataGovernanceRoleType <<reference-data>>
 left to right direction
 class "DataGovernanceRoleType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
@@ -34,6 +34,11 @@ OperationsReport  →  JobContact[].DataGovernanceRoleTypeID
 Risk  →  Mitigations[].Responsibles[].DataGovernanceRoleTypeID
 Risk  →  Preventions[].Responsibles[].DataGovernanceRoleTypeID
 Risk  →  RiskResponsibles[].DataGovernanceRoleTypeID
+}
+abstract "AbstractContactUserProfile" <<abstract>> {
+GenericDecision  →  Contributors[].DataGovernanceRoleTypeID
+GenericDecision  →  DecisionMakers[].DataGovernanceRoleTypeID
+GenericDecision  →  DecisionOwners[].DataGovernanceRoleTypeID
 }
 abstract "AbstractMaster" <<Abstraction>> {
 ActivityPlan  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
@@ -51,6 +56,7 @@ EvaluationPlan  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Field  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 FluidsProgram  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 FluidsReport  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+GenericDecision  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GeometricTargetSet  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 HoleSection  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

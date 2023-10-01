@@ -1,0 +1,133 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--DecisionApprovalStatus:TechnicalAuthority3",
+      "kind": "osdu:wks:reference-data--DecisionApprovalStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Technical Authority 3",
+        "NameAlias": [
+          {
+            "AliasName": "TA3"
+          }
+        ],
+        "Description": "Technical Authority 3 - Peer review (mandated and documented review)",
+        "Code": "TechnicalAuthority3",
+        "Source": "Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA bc4d1454.",
+        "CommitDate": "2023-10-01T13:33:36+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DecisionApprovalStatus:TechnicalAuthority2",
+      "kind": "osdu:wks:reference-data--DecisionApprovalStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Technical Authority 2",
+        "NameAlias": [
+          {
+            "AliasName": "TA2"
+          }
+        ],
+        "Description": "Technical Authority 2 - Discipline Expert (SME/Principal) Review",
+        "Code": "TechnicalAuthority2",
+        "Source": "Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA bc4d1454.",
+        "CommitDate": "2023-10-01T13:33:36+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DecisionApprovalStatus:TechnicalAuthority1",
+      "kind": "osdu:wks:reference-data--DecisionApprovalStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Technical Authority 1",
+        "NameAlias": [
+          {
+            "AliasName": "TA1"
+          }
+        ],
+        "Description": "Technical Authority 1 - Holistic Integration SME / Senior Principals / Chiefs (Technical)",
+        "Code": "TechnicalAuthority1",
+        "Source": "Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA bc4d1454.",
+        "CommitDate": "2023-10-01T13:33:36+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DecisionApprovalStatus:TechnicalAuthority0",
+      "kind": "osdu:wks:reference-data--DecisionApprovalStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Technical Authority 0",
+        "NameAlias": [
+          {
+            "AliasName": "TA0"
+          }
+        ],
+        "Description": "Technical Authority 0 - Holistic Integration SME / Senior Principals / Chiefs (Technical + Commercial + Technology)",
+        "Code": "TechnicalAuthority0",
+        "Source": "Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA bc4d1454.",
+        "CommitDate": "2023-10-01T13:33:36+00:00"
+      }
+    }
+  ]
+}

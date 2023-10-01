@@ -39,6 +39,11 @@ Risk  →  Mitigations[].Responsibles[].OrganisationID
 Risk  →  Preventions[].Responsibles[].OrganisationID
 Risk  →  RiskResponsibles[].OrganisationID
 }
+abstract "AbstractContactUserProfile" <<abstract>> {
+GenericDecision  →  Contributors[].OrganisationID
+GenericDecision  →  DecisionMakers[].OrganisationID
+GenericDecision  →  DecisionOwners[].OrganisationID
+}
 abstract "AbstractFacility" <<abstract>> {
 IsolatedInterval  →  CurrentOperatorID
 IsolatedInterval  →  DataSourceOrganisationID
@@ -92,6 +97,8 @@ FluidsProgram  →  NameAliases[].DefinitionOrganisationID
 FluidsProgram  →  TechnicalAssurances[].Reviewers[].OrganisationID
 FluidsReport  →  NameAliases[].DefinitionOrganisationID
 FluidsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
+GenericDecision  →  NameAliases[].DefinitionOrganisationID
+GenericDecision  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GeoPoliticalEntity  →  NameAliases[].DefinitionOrganisationID
 GeoPoliticalEntity  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GeometricTargetSet  →  NameAliases[].DefinitionOrganisationID
@@ -181,6 +188,9 @@ ConnectedSourceRegistryEntry  →  Personnel[].CompanyOrganisationID
 EvaluationPlan  →  Contractors[].ContractorOrganisationID
 EvaluationPlan  →  Operator
 EvaluationPlan  →  Personnel[].CompanyOrganisationID
+GenericDecision  →  Contractors[].ContractorOrganisationID
+GenericDecision  →  Operator
+GenericDecision  →  Personnel[].CompanyOrganisationID
 RigUtilization  →  Contractors[].ContractorOrganisationID
 RigUtilization  →  Operator
 RigUtilization  →  Personnel[].CompanyOrganisationID
@@ -225,6 +235,7 @@ AnisotropyType  →  NameAlias[].DefinitionOrganisationID
 AnnularFluidType  →  NameAlias[].DefinitionOrganisationID
 ArtefactRole  →  NameAlias[].DefinitionOrganisationID
 ArtificialLiftType  →  NameAlias[].DefinitionOrganisationID
+AssessedDecisionQuality  →  NameAlias[].DefinitionOrganisationID
 AzimuthReferenceType  →  NameAlias[].DefinitionOrganisationID
 BasinType  →  NameAlias[].DefinitionOrganisationID
 BhaStatus  →  NameAlias[].DefinitionOrganisationID
@@ -289,6 +300,8 @@ DataQualityRuleSet  →  NameAlias[].DefinitionOrganisationID
 DataQualityRuleStatus  →  NameAlias[].DefinitionOrganisationID
 DataRuleDimensionType  →  NameAlias[].DefinitionOrganisationID
 DataRulePurposeType  →  NameAlias[].DefinitionOrganisationID
+DecisionApprovalStatus  →  NameAlias[].DefinitionOrganisationID
+DecisionLevel  →  NameAlias[].DefinitionOrganisationID
 DepositionGeometryType  →  NameAlias[].DefinitionOrganisationID
 DimensionType  →  NameAlias[].DefinitionOrganisationID
 DiscoverabilityBySearch  →  NameAlias[].DefinitionOrganisationID

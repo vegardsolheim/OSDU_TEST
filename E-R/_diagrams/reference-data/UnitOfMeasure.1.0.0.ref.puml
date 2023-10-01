@@ -90,6 +90,7 @@ EvaluationPlan  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Field  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 FluidsProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 FluidsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+GenericDecision  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 GeoPoliticalEntity  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 GeometricTargetSet  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 HoleSection  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -145,6 +146,7 @@ BHARun  →  ProjectSpecifications[].UnitOfMeasureID
 ConnectedSourceDataJob  →  ProjectSpecifications[].UnitOfMeasureID
 ConnectedSourceRegistryEntry  →  ProjectSpecifications[].UnitOfMeasureID
 EvaluationPlan  →  ProjectSpecifications[].UnitOfMeasureID
+GenericDecision  →  ProjectSpecifications[].UnitOfMeasureID
 RigUtilization  →  ProjectSpecifications[].UnitOfMeasureID
 Seismic2DInterpretationSet  →  ProjectSpecifications[].UnitOfMeasureID
 Seismic3DInterpretationSet  →  ProjectSpecifications[].UnitOfMeasureID
@@ -159,6 +161,7 @@ abstract "AbstractProjectActivity" <<Abstraction>> {
 ConnectedSourceDataJob  →  Parameters[].DataQuantityParameterUOMID
 ConnectedSourceRegistryEntry  →  Parameters[].DataQuantityParameterUOMID
 Coring  →  Parameters[].DataQuantityParameterUOMID
+GenericDecision  →  Parameters[].DataQuantityParameterUOMID
 Seismic2DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID
 Seismic3DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID
 SeismicAcquisitionSurvey  →  Parameters[].DataQuantityParameterUOMID

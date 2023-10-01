@@ -36,6 +36,7 @@ abstract "AbstractProjectActivity" <<Abstraction>> {
 ConnectedSourceDataJob  →  Parameters[].ParameterKindID
 ConnectedSourceRegistryEntry  →  Parameters[].ParameterKindID
 Coring  →  Parameters[].ParameterKindID
+GenericDecision  →  Parameters[].ParameterKindID
 Seismic2DInterpretationSet  →  Parameters[].ParameterKindID
 Seismic3DInterpretationSet  →  Parameters[].ParameterKindID
 SeismicAcquisitionSurvey  →  Parameters[].ParameterKindID
@@ -53,8 +54,8 @@ class "ActivityTemplate" <<master-data>> {
 Parameters[].AllowedParameterKind
 }
 }
-"Abstract" -->  "ParameterKind" 
-"MasterData" -->  "ParameterKind" 
+"Abstract" -->  "ParameterKind"
+"MasterData" -->  "ParameterKind"
 abstract "AbstractReferenceType" <<Abstraction>>
 "ParameterKind" -right-|>  "AbstractReferenceType"
 }

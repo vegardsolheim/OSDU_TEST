@@ -70,6 +70,17 @@ A schema fragment, which can hold explicit contact information (contact by value
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# AbstractContactUserProfile.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [GenericDecision.1.0.0](../master-data/GenericDecision.1.0.0.md) | Contributors[] | many (as array) |  |
+| Included by | [GenericDecision.1.0.0](../master-data/GenericDecision.1.0.0.md) | DecisionOwners[] | many (as array) |  |
+| Included by | [GenericDecision.1.0.0](../master-data/GenericDecision.1.0.0.md) | DecisionMakers[] | many (as array) |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # About the Report
 
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:

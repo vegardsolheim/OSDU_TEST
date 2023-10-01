@@ -49,6 +49,7 @@ EvaluationPlan  →  SpatialLocation.SpatialParameterTypeID
 Field  →  SpatialLocation.SpatialParameterTypeID
 FluidsProgram  →  SpatialLocation.SpatialParameterTypeID
 FluidsReport  →  SpatialLocation.SpatialParameterTypeID
+GenericDecision  →  SpatialLocation.SpatialParameterTypeID
 GeoPoliticalEntity  →  SpatialLocation.SpatialParameterTypeID
 GeometricTargetSet  →  SpatialLocation.SpatialParameterTypeID
 HoleSection  →  SpatialLocation.SpatialParameterTypeID

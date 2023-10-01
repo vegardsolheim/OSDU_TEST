@@ -36,6 +36,11 @@ Risk  →  Mitigations[].Responsibles[].RoleTypeID
 Risk  →  Preventions[].Responsibles[].RoleTypeID
 Risk  →  RiskResponsibles[].RoleTypeID
 }
+abstract "AbstractContactUserProfile" <<abstract>> {
+GenericDecision  →  Contributors[].RoleTypeID
+GenericDecision  →  DecisionMakers[].RoleTypeID
+GenericDecision  →  DecisionOwners[].RoleTypeID
+}
 abstract "AbstractMaster" <<Abstraction>> {
 ActivityPlan  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ActivityTemplate  →  TechnicalAssurances[].Reviewers[].RoleTypeID
@@ -52,6 +57,7 @@ EvaluationPlan  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Field  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 FluidsProgram  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 FluidsReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+GenericDecision  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GeometricTargetSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 HoleSection  →  TechnicalAssurances[].Reviewers[].RoleTypeID

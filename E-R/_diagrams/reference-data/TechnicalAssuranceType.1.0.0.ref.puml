@@ -72,6 +72,8 @@ FluidsProgram  →  TechnicalAssuranceTypeID
 FluidsProgram  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 FluidsReport  →  TechnicalAssuranceTypeID
 FluidsReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+GenericDecision  →  TechnicalAssuranceTypeID
+GenericDecision  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GeoPoliticalEntity  →  TechnicalAssuranceTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GeometricTargetSet  →  TechnicalAssuranceTypeID

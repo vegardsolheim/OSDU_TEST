@@ -35,6 +35,7 @@ BHARun  →  Personnel[].ProjectRoleID
 ConnectedSourceDataJob  →  Personnel[].ProjectRoleID
 ConnectedSourceRegistryEntry  →  Personnel[].ProjectRoleID
 EvaluationPlan  →  Personnel[].ProjectRoleID
+GenericDecision  →  Personnel[].ProjectRoleID
 RigUtilization  →  Personnel[].ProjectRoleID
 Seismic2DInterpretationSet  →  Personnel[].ProjectRoleID
 Seismic3DInterpretationSet  →  Personnel[].ProjectRoleID

@@ -1,0 +1,86 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--AssessedDecisionQuality:Sufficient",
+      "kind": "osdu:wks:reference-data--AssessedDecisionQuality:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sufficient",
+        "Description": "The decision quality is deemed to be sufficient.",
+        "Code": "Sufficient",
+        "Source": "Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.0.0.xlsx; commit SHA bc4d1454.",
+        "CommitDate": "2023-10-01T13:33:36+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AssessedDecisionQuality:ResidualRisk",
+      "kind": "osdu:wks:reference-data--AssessedDecisionQuality:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Residual Risk",
+        "Description": "Risks remain with the decision. Decisions classified as ResidualRisk may only be used as reference with caution.",
+        "Code": "ResidualRisk",
+        "Source": "Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.0.0.xlsx; commit SHA bc4d1454.",
+        "CommitDate": "2023-10-01T13:33:36+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AssessedDecisionQuality:Insufficient",
+      "kind": "osdu:wks:reference-data--AssessedDecisionQuality:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Insufficient",
+        "Description": "The decision quality is considered to be insufficient. More elaboration is needed or this decision classified as Insufficient cannot be used as reference.",
+        "Code": "Insufficient",
+        "Source": "Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.0.0.xlsx; commit SHA bc4d1454.",
+        "CommitDate": "2023-10-01T13:33:36+00:00"
+      }
+    }
+  ]
+}

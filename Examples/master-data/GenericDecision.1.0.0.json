@@ -303,8 +303,8 @@
     "RiskIDs": [
       "namespace:master-data--Risk:SomeUniqueRiskID:"
     ],
-    "ApprovalStatusID": "namespace:reference-data--DecisionApprovalStatus:SomeUniqueDecisionApprovalStatusID:",
-    "DecisionLevelID": "namespace:reference-data--DecisionLevel:SomeUniqueDecisionLevelID:",
+    "ApprovalStatusID": "namespace:reference-data--DecisionApprovalStatus:TechnicalAuthority3:",
+    "DecisionLevelID": "namespace:reference-data--DecisionLevel:ManagementAuthority3:",
     "DecisionDueDate": "2020-02-13",
     "DecisionDate": "2020-02-13",
     "Contributors": [
@@ -359,7 +359,7 @@
             "RemarkDate": "2020-02-13"
           }
         ],
-        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:SomeUniqueAssessedDecisionQualityID:"
+        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
       },
       "DoableAlternatives": [
         {
@@ -374,7 +374,7 @@
               "RemarkDate": "2020-02-13"
             }
           ],
-          "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:SomeUniqueAssessedDecisionQualityID:"
+          "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
         }
       ],
       "InformationReliability": {
@@ -389,7 +389,7 @@
             "RemarkDate": "2020-02-13"
           }
         ],
-        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:SomeUniqueAssessedDecisionQualityID:"
+        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
       },
       "TradeOffAnalysis": {
         "EvidenceAsText": "Example Evidence as Text",
@@ -403,7 +403,7 @@
             "RemarkDate": "2020-02-13"
           }
         ],
-        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:SomeUniqueAssessedDecisionQualityID:"
+        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
       },
       "ReasoningCorrectness": {
         "EvidenceAsText": "Example Evidence as Text",
@@ -417,7 +417,7 @@
             "RemarkDate": "2020-02-13"
           }
         ],
-        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:SomeUniqueAssessedDecisionQualityID:"
+        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
       },
       "CommitmentToAction": {
         "EvidenceAsText": "Example Evidence as Text",
@@ -431,7 +431,7 @@
             "RemarkDate": "2020-02-13"
           }
         ],
-        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:SomeUniqueAssessedDecisionQualityID:"
+        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
       }
     },
     "Remarks": [

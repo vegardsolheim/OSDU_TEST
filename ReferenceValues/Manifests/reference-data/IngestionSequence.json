@@ -90,6 +90,12 @@
     "LastCommitDate": "2021-05-21T07:16:42+00:00"
   },
   {
+    "kind": "reference-data--AssessedDecisionQuality:1.0.0",
+    "Key": "AssessedDecisionQuality.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AssessedDecisionQuality.1.0.0.json",
+    "LastCommitDate": "2023-10-01T13:33:36+00:00"
+  },
+  {
     "kind": "reference-data--AzimuthReferenceType:1.0.0",
     "Key": "AzimuthReferenceType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AzimuthReferenceType.1.0.0.json",
@@ -526,6 +532,18 @@
     "Key": "DataQualityRuleStatus.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/DataQualityRuleStatus.1.0.0.json",
     "LastCommitDate": "2023-06-20T16:41:18+00:00"
+  },
+  {
+    "kind": "reference-data--DecisionApprovalStatus:1.0.0",
+    "Key": "DecisionApprovalStatus.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DecisionApprovalStatus.1.0.0.json",
+    "LastCommitDate": "2023-10-01T13:33:36+00:00"
+  },
+  {
+    "kind": "reference-data--DecisionLevel:1.0.0",
+    "Key": "DecisionLevel.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DecisionLevel.1.0.0.json",
+    "LastCommitDate": "2023-10-01T14:22:00+00:00"
   },
   {
     "kind": "reference-data--DepositionGeometryType:1.0.0",
@@ -2073,6 +2091,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-09-22T12:21:06+00:00"
+    "LastCommitDate": "2023-10-01T14:27:14+00:00"
   }
 ]

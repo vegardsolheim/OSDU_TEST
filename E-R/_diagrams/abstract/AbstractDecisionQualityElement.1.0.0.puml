@@ -1,0 +1,39 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "AbstractDecisionQualityElement Outgoing Relationships View" <<rectangle>>
+{
+abstract "<size:16>AbstractDecisionQualityElement</size>" as AbstractDecisionQualityElement <<abstract>>
+class "Document" <<work-product-component>>
+"AbstractDecisionQualityElement" --> "1" "Document" : "EvidenceDocumentID"
+class "PersistedCollection" <<work-product-component>>
+"AbstractDecisionQualityElement" --> "1" "PersistedCollection" : "EvidenceDataCollectionID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.AssessmentID" → AssessedDecisionQuality
+}
+"AbstractDecisionQualityElement" .up.> "Reference Data Relationships"
+}
+@enduml

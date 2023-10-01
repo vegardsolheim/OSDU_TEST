@@ -33,6 +33,7 @@ abstract "AbstractProjectActivity" <<Abstraction>> {
 ConnectedSourceDataJob  →  ActivityTemplateID
 ConnectedSourceRegistryEntry  →  ActivityTemplateID
 Coring  →  ActivityTemplateID
+GenericDecision  →  ActivityTemplateID
 Seismic2DInterpretationSet  →  ActivityTemplateID
 Seismic3DInterpretationSet  →  ActivityTemplateID
 SeismicAcquisitionSurvey  →  ActivityTemplateID
@@ -52,9 +53,12 @@ ActivityArcs[].SucceedingActivityTemplateID
 OutputInputArcs[].ConsumingActivityTemplateID
 OutputInputArcs[].ProducingActivityTemplateID
 }
+class "GenericDecision" <<master-data>> {
+Triggers[].WorkflowIDs[]
 }
-"Abstract" -->  "ActivityTemplate" 
-"MasterData" -->  "ActivityTemplate" 
+}
+"Abstract" -->  "ActivityTemplate"
+"MasterData" -->  "ActivityTemplate"
 abstract "AbstractMaster" <<Abstraction>>
 "ActivityTemplate" -right-|>  "AbstractMaster"
 }
