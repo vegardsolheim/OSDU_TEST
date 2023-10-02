@@ -43,7 +43,7 @@ match conditions, i.e., the property containing the value to be matched and the 
 
 The following example configurations cover each of the index extension capabilities.
 
-## Well Example
+## 1. Well Example
 
 The configuration adds three new queryable properties to the index for master-data--Well.1 (limited to major version 1):
 
@@ -168,7 +168,7 @@ The configuration adds three new queryable properties to the index for master-da
 
 [Back to TOC](#TOC)
 
-## Wellbore Example
+## 2. Wellbore Example
 
 The configuration adds three new queryable properties to the index for master-data--Wellbore.1 (limited to major version
 1):
@@ -288,7 +288,7 @@ The configuration adds three new queryable properties to the index for master-da
 
 [Back to TOC](#TOC)
 
-## WellLog Example
+## 3. WellLog Example
 
 WellLog index extensions for three properties:
 
@@ -422,6 +422,65 @@ WellLog index extensions for three properties:
 ```
 
 </details>
+
+
+[Back to TOC](#TOC)
+
+## 4. Document Example
+
+This example supports the use case "As a user I want to discover Wellbore and Well Names which are associated with the
+document.".
+
+<details>
+
+<summary markdown="span">Document Index Extension, <code>DocumentRelatedWellWellboreNames</code></summary>
+
+<OsduImportJSON>[Full Document IndexPropertyPathConfiguration](./Configurations/Document.IndexExtension.json#only.data.Configurations[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Configurations": [
+      {
+        "Name": "DocumentRelatedWellWellboreNames",
+        "Policy": "ExtractAllMatches",
+        "Paths": [
+          {
+            "RelatedObjectsSpec": {
+              "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
+              "RelatedObjectID": "data.LineageAssertions[].ID",
+              "RelatedConditionMatches": [
+                "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+$"
+              ],
+              "RelatedConditionProperty": "data.LineageAssertions[].ID"
+            },
+            "ValueExtraction": {
+              "ValuePath": "data.FacilityName"
+            }
+          },
+          {
+            "RelatedObjectsSpec": {
+              "RelatedObjectKind": "osdu:wks:master-data--Well:1.",
+              "RelatedObjectID": "data.LineageAssertions[].ID",
+              "RelatedConditionMatches": [
+                "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+$"
+              ],
+              "RelatedConditionProperty": "data.LineageAssertions[].ID"
+            },
+            "ValueExtraction": {
+              "ValuePath": "data.FacilityName"
+            }
+          }
+        ],
+        "UseCase": "As a user I want to discover Wellbore and Well Names which are associated with the document."
+      }
+    ]
+  }
+}
+```
+
+</details>
+
 
 ---
 
