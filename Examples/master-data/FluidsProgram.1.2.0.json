@@ -227,7 +227,7 @@
         "IntervalTopMeasuredDepth": 12345.6,
         "IntervalBaseMeasuredDepth": 12345.6,
         "HoleSectionID": "namespace:master-data--HoleSection:SomeUniqueHoleSectionID:",
-        "InstalledTubularAssemblyID": "namespace:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "InstalledTubularAssemblyID": "namespace:master-data--TubularAssembly:9_58ProdCasing:",
         "FluidTypeID": "namespace:reference-data--FluidType:WBM%20-%20PAD%20Mud:",
         "LabReferenceNumber": 12345.6,
         "ViscosityFunnel": 12345.6,

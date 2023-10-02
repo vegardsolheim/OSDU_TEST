@@ -61,6 +61,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--Agreement:1.1.0](master-data/Agreement.1.1.0.md) |  data.SpatialLocation | data.AgreementName | |
 |&rarr; [osdu:wks:master-data--BHARun:1.0.0](master-data/BHARun.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--BHARun:1.1.0](master-data/BHARun.1.1.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Basin:1.0.0](master-data/Basin.1.0.0.md) |  data.SpatialLocation | data.BasinName | |
 |&rarr; [osdu:wks:master-data--Basin:1.1.0](master-data/Basin.1.1.0.md) |  data.SpatialLocation | data.BasinName | |
 |&rarr; [osdu:wks:master-data--Basin:1.2.0](master-data/Basin.1.2.0.md) |  data.SpatialLocation | data.BasinName | |
@@ -68,6 +69,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--BoundaryFeature:1.1.0](master-data/BoundaryFeature.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--CasingDesign:1.0.0](master-data/CasingDesign.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--CasingDesign:1.1.0](master-data/CasingDesign.1.1.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--CasingDesign:1.2.0](master-data/CasingDesign.1.2.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:1.0.0](master-data/ConnectedSourceDataJob.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:1.1.0](master-data/ConnectedSourceDataJob.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:1.2.0](master-data/ConnectedSourceDataJob.1.2.0.md) |  data.SpatialLocation | data.Name | |
@@ -114,9 +116,11 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--PerforationInterval:1.1.0](master-data/PerforationInterval.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--PerforationJob:1.0.0](master-data/PerforationJob.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--PerforationJob:1.1.0](master-data/PerforationJob.1.1.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--PerforationJob:1.2.0](master-data/PerforationJob.1.2.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--PlannedCementJob:1.0.0](master-data/PlannedCementJob.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--PlannedCementJob:1.1.0](master-data/PlannedCementJob.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--PlannedCementJob:1.2.0](master-data/PlannedCementJob.1.2.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--PlannedCementJob:1.3.0](master-data/PlannedCementJob.1.3.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Play:1.0.0](master-data/Play.1.0.0.md) |  data.SpatialLocation | data.PlayName | |
 |&rarr; [osdu:wks:master-data--Play:1.1.0](master-data/Play.1.1.0.md) |  data.SpatialLocation | data.PlayName | |
 |&rarr; [osdu:wks:master-data--Prospect:1.0.0](master-data/Prospect.1.0.0.md) |  data.SpatialLocation | data.ProspectName | |
@@ -190,6 +194,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--Wellbore:1.5.0](master-data/Wellbore.1.5.0.md) | 1: data.ProjectedBottomHoleLocation<br>2: data.GeographicBottomHoleLocation<br>3: data.SpatialLocation | data.FacilityName | Spatial priority as per schema|
 |&rarr; [osdu:wks:master-data--WellboreArchitecture:1.0.0](master-data/WellboreArchitecture.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--WellboreArchitecture:1.1.0](master-data/WellboreArchitecture.1.1.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--WellboreArchitecture:1.2.0](master-data/WellboreArchitecture.1.2.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--WellboreOpening:1.0.0](master-data/WellboreOpening.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--WellboreOpening:1.1.0](master-data/WellboreOpening.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--WellboreOpening:1.2.0](master-data/WellboreOpening.1.2.0.md) |  data.SpatialLocation | data.Name | |
@@ -627,6 +632,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.1.0](work-product-component/AquiferInterpretation.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.2.0](work-product-component/AquiferInterpretation.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--CementJob:1.0.0](work-product-component/CementJob.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.0.0](work-product-component/ColumnBasedTable.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.1.0](work-product-component/ColumnBasedTable.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.2.0](work-product-component/ColumnBasedTable.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|

@@ -314,6 +314,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [CementJob.1.0.0](CementJob.1.0.0.md) | LogEvaluation[].LogID | many (as array) |  |
+| Referred to by | [CementJob.1.1.0](CementJob.1.1.0.md) | LogEvaluation[].LogID | many (as array) |  |
 | Referred to by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | PreferredDepthShiftsID | one |  |
 | Referred to by | [Coring.1.1.0](../master-data/Coring.1.1.0.md) | PreferredDepthShiftsID | one |  |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
@@ -327,6 +328,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationJob.1.0.0](../master-data/PerforationJob.1.0.0.md) | ReferenceLogID | one |  |
 | Referred to by | [PerforationJob.1.1.0](../master-data/PerforationJob.1.1.0.md) | ReferenceLogID | one |  |
+| Referred to by | [PerforationJob.1.2.0](../master-data/PerforationJob.1.2.0.md) | ReferenceLogID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

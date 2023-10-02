@@ -9,6 +9,8 @@ A Perforation Job describes an activity performed on a well for the purpose of f
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--PerforationJob:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--PerforationJob:1.2.0`](PerforationJob.1.2.0.md)
+* **Migration Guide (M21)** [`osdu:wks:master-data--PerforationJob:1.1.0` &rarr; `osdu:wks:master-data--PerforationJob:1.2.0`](../../Guides/MigrationGuides/M21/master-data--PerforationJob.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--PerforationJob:1.0.0` &rarr; `osdu:wks:master-data--PerforationJob:1.1.0`](../../Guides/MigrationGuides/M19/master-data--PerforationJob.1.0.0.md)
 * Link to &rarr; Proposal workbook [PerforationJob.1.1.0.xlsx](../../Proposals/master-data/PerforationJob.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PerforationJob.1.1.0.json](../../Authoring/master-data/PerforationJob.1.1.0.json)

@@ -72,7 +72,8 @@
                 "type": "string",
                 "title": "Installed Tubular Assembly ID",
                 "description": "The identifier of the tubular to be installed.",
-                "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                "example": "namespace:master-data--TubularAssembly:9_58ProdCasing:",
+                "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-TubularAssembly|work-product-component\\-\\-TubularAssembly):[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "FluidTypeID": {
                 "type": "string",

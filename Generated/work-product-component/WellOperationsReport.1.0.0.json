@@ -612,8 +612,12 @@
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen",
-                    "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-TubularAssembly|work-product-component\\-\\-TubularAssembly):[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
+                      {
+                        "GroupType": "master-data",
+                        "EntityType": "TubularAssembly"
+                      },
                       {
                         "GroupType": "work-product-component",
                         "EntityType": "TubularAssembly"
@@ -1405,13 +1409,25 @@
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
                   },
-                  "Tubular": {
+                  "TubularID": {
                     "type": "string",
-                    "title": "Tubular",
+                    "title": "Tubular ID",
                     "description": "A pointer to the tubular (assembly) used in this report period.",
+                    "example": "namespace:master-data--TubularAssembly:9_58ProdCasing:",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
-                    "x-osdu-attribution-revision": "evergreen"
+                    "x-osdu-attribution-revision": "evergreen",
+                    "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-TubularAssembly|work-product-component\\-\\-TubularAssembly):[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "master-data",
+                        "EntityType": "TubularAssembly"
+                      },
+                      {
+                        "GroupType": "work-product-component",
+                        "EntityType": "TubularAssembly"
+                      }
+                    ]
                   },
                   "CostDayMud": {
                     "type": "number",

@@ -303,9 +303,12 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [ActivityPlan.1.2.0](ActivityPlan.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [BHARun.1.0.0](BHARun.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [BHARun.1.1.0](BHARun.1.1.0.md) | WellboreID | one |  |
+| Referred to by | [BHARun.1.2.0](BHARun.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [CasingDesign.1.0.0](CasingDesign.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [CasingDesign.1.1.0](CasingDesign.1.1.0.md) | WellboreID | one |  |
+| Referred to by | [CasingDesign.1.2.0](CasingDesign.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [Coring.1.0.0](Coring.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [Coring.1.1.0](Coring.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
@@ -353,6 +356,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [PerforationInterval.1.1.0](PerforationInterval.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [PerforationJob.1.0.0](PerforationJob.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PerforationJob.1.1.0](PerforationJob.1.1.0.md) | WellboreID | one |  |
+| Referred to by | [PerforationJob.1.2.0](PerforationJob.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -415,6 +419,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [Wellbore.1.5.0](Wellbore.1.5.0.md) | KickOffWellbore | one |  |
 | Referred to by | [WellboreArchitecture.1.0.0](WellboreArchitecture.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreArchitecture.1.1.0](WellboreArchitecture.1.1.0.md) | WellboreID | one |  |
+| Referred to by | [WellboreArchitecture.1.2.0](WellboreArchitecture.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreIntervalSet.1.0.0](../work-product-component/WellboreIntervalSet.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreIntervalSet.1.1.0](../work-product-component/WellboreIntervalSet.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreIntervalSet.1.2.0](../work-product-component/WellboreIntervalSet.1.2.0.md) | WellboreID | one |  |

@@ -725,7 +725,7 @@
         "PresKickTol": 12345.6,
         "VolKickTol": 12345.6,
         "MAASP": 12345.6,
-        "Tubular": "Example Tubular",
+        "TubularID": "namespace:master-data--TubularAssembly:9_58ProdCasing:",
         "CostDayMud": 12345.6
       }
     ],

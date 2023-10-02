@@ -1,0 +1,33 @@
+<a name="TOC"></a>
+
+[[_TOC_]]
+
+# Migration to `osdu:wks:work-product-component--CementJob:1.1.0`
+
+Changes between [osdu:wks:work-product-component--CementJob:1.0.0](../../../E-R/work-product-component/CementJob.1.0.0.md) and [osdu:wks:work-product-component--CementJob:1.1.0](../../../E-R/work-product-component/CementJob.1.1.0.md) are listed below.
+
+[//]: # "The Schema property change table contains manual comments, which must be protected? (Yes/No): No"
+[//]: # "Please do not add any comments below this line. The following lines are auto-generated."
+
+# Schema Changes
+
+|Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
+|-----|-----|-----|-----|-----|
+|data.WellboreTubularID &rarr; [TubularAssembly](../../../E-R/master-data/TubularAssembly.1.0.0.md) &rarr; [TubularAssembly](../../../E-R/work-product-component/TubularAssembly.1.3.0.md)|string|Cemented Tubular Assembly|Installed Casing/Liner or other Tubular Assembly on which the Cement Job is performed. Not entered for Plug jobs in open hole.|Changes in: Relationship Targets, Pattern, Example|
+|data.WorkStringID &rarr; [TubularAssembly](../../../E-R/master-data/TubularAssembly.1.0.0.md) &rarr; [TubularAssembly](../../../E-R/work-product-component/TubularAssembly.1.3.0.md)|string|Work String ID|Identifier of the TubularAssembly that describes the cement work string|Changes in: Relationship Targets, Pattern, Example|
+|data.CementToolTubularComponentID &rarr; [TubularComponent](../../../E-R/master-data/TubularComponent.1.0.0.md) &rarr; [TubularComponent](../../../E-R/work-product-component/TubularComponent.1.3.0.md)|string|Cement Tool Tubular Component ID|The identifier of the TubularComponent within the Cemented String TubularAssembly used for Cementing the wellbore|Changes in: Relationship Targets, Pattern, Example|
+|data.PipePulledRate|const string|Pipe Pulled Rate|Rate pulled from cementing operation depth to surface|Changes in: Pattern, Frame of Reference|
+|data.PackerStingerMeasuredDepth|const string|Packer Stinger Measured Depth|Packer or Stinger Measured Depth|Changes in: Pattern, Frame of Reference|
+
+[Back to TOC](#TOC)
+
+---
+
+
+[//]: # "End of section Schema Changes"
+
+# Links
+
+* [Back to Milestone](README.md)
+* [Back to Migration Guides](../README.md)
+* [Back to Guides](../../README.md)

@@ -70,6 +70,7 @@ WorkStringID
 class "WellOperationsReport" <<work-product-component>> {
 DrillActivity[].TubularID
 OperationsActivity[].TubularID
+StatusInfo[].TubularID
 }
 }
 "MasterData" -->  "TubularAssembly"

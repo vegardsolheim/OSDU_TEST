@@ -9,6 +9,8 @@ A single cement job description for the purpose of planning.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--PlannedCementJob:1.2.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--PlannedCementJob:1.3.0`](PlannedCementJob.1.3.0.md)
+* **Migration Guide (M21)** [`osdu:wks:master-data--PlannedCementJob:1.2.0` &rarr; `osdu:wks:master-data--PlannedCementJob:1.3.0`](../../Guides/MigrationGuides/M21/master-data--PlannedCementJob.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--PlannedCementJob:1.1.0` &rarr; `osdu:wks:master-data--PlannedCementJob:1.2.0`](../../Guides/MigrationGuides/M19/master-data--PlannedCementJob.1.1.0.md)
 * Link to &rarr; Proposal workbook [PlannedCementJob.1.2.0.xlsx](../../Proposals/master-data/PlannedCementJob.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PlannedCementJob.1.2.0.json](../../Authoring/master-data/PlannedCementJob.1.2.0.json)
@@ -280,7 +282,7 @@ A single cement job description for the purpose of planning.
 |data.SqueezeMeasuredDepth| |number|optional|Squeeze Measured Depth|Measured depth of squeeze. DDepth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.IsCoilTubing| |boolean|optional|Is Coil Tubing|Coiled Tubing Used (true=CTU used). Values are "true" (or "1") and "false" (or "0").|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TubularAssemblyID &rarr; [TubularAssembly](../work-product-component/TubularAssembly.1.3.0.md)| |string|required|Tubular Assembly Identifier|Identifier of the tubular assembly actually installed or to be installed|<code>^[\w\-\.]+:work-product-component\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](../work-product-component/TubularAssembly.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellboreArchitectureID &rarr; [WellboreArchitecture](WellboreArchitecture.1.1.0.md)| |string|required|Wellbore Architecture ID|Identifier of the Wellbore Architecture describing the geometry of the installed tubular.|<code>^[\w\-\.]+:master-data\-\-WellboreArchitecture:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreArchitecture](WellboreArchitecture.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellboreArchitectureID &rarr; [WellboreArchitecture](WellboreArchitecture.1.2.0.md)| |string|required|Wellbore Architecture ID|Identifier of the Wellbore Architecture describing the geometry of the installed tubular.|<code>^[\w\-\.]+:master-data\-\-WellboreArchitecture:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreArchitecture](WellboreArchitecture.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EstimatedCementTopMeasuredDepth| |number|optional|Estimated Cement Top Measured Depth|The estimated Measured depth of the Top of Cement. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CementToolTubularComponentID &rarr; [TubularComponent](../work-product-component/TubularComponent.1.3.0.md)| |string|required|Cement Tool Tubular Component ID|The identifier of the TubularComponent used for Cementing the wellbore|<code>^[\w\-\.]+:work-product-component\-\-TubularComponent:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularComponent](../work-product-component/TubularComponent.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
@@ -306,6 +308,7 @@ A single cement job description for the purpose of planning.
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | PlannedCementJobID | one |  |
+| Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | PlannedCementJobID | one |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
