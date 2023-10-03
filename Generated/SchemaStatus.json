@@ -376,6 +376,7 @@
   "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ExternalUnitQuantity:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--FacetRole:1.0.0": "PUBLISHED",
+  "osdu:wks:reference-data--FacetRole:1.1.0": "DEVELOPMENT",
   "osdu:wks:reference-data--FacetType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--FacilityEventType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--FacilityStateType:1.0.0": "PUBLISHED",
