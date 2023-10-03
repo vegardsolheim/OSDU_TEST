@@ -76,6 +76,8 @@ GeoPoliticalEntity  →  TechnicalAssuranceTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GeometricTargetSet  →  TechnicalAssuranceTypeID
 GeometricTargetSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssuranceTypeID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 HoleSection  →  TechnicalAssuranceTypeID
 HoleSection  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 IsolatedInterval  →  TechnicalAssuranceTypeID
