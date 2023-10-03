@@ -9,9 +9,11 @@
 
 ## Introduction, Basic Concepts
 
-This document aims to offer insights into crafting JOLT configurations for managing JSON schema transformations within the context of the OSDU environment.
+This document aims to offer insights into crafting JOLT configurations for managing JSON schema transformations within
+the context of the OSDU environment.
 
-Frequently encountered transformation patterns within OSDU, along with their corresponding JOLT configurations, are documented herein.
+Frequently encountered transformation patterns within OSDU, along with their corresponding JOLT configurations, are
+documented herein.
 
 For in depth view of Jolt process refer to - https://docs.google.com/presentation/d/1sAiuiFC4Lzz4-064sg1p8EQt2ev0o442MfEbvrpD1ls/edit#slide=id.g99aac474_40 
 
@@ -38,9 +40,16 @@ example : SeismicAcquisitionSurvey.1.0.0.json to SeismicAcquisitionSurvey.1.1.0.
   ]
 }
 ```
-* "kind": { ... }: This specifies the "kind" property in the output JSON. The value of this property will be defined by the rules inside the curly braces.
-* "osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0": { ... }: This is a key-value pair inside the "kind" property. The key "osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0" represents the older version of data. The value of this key is an object with transformation rules.
-* "#osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0": "kind": This is a key-value pair inside the object with the key "osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0". The key "#osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0" represents a newer version of the data. The value "kind" suggests that it is updating the "kind" property to the newer version.
+
+* `"kind": { ... }`: This specifies the "kind" property in the output JSON. The value of this property will be defined by
+  the rules inside the curly braces.
+* `"osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0": { ... }`: This is a key-value pair inside the "kind" property.
+  The key "osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0" represents the older version of data. The value of this
+  key is an object with transformation rules.
+* `"#osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0": "kind"`: This is a key-value pair inside the object with the
+  key "osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0". The key 
+  "#osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0" represents a newer version of the data. The value "kind" 
+  suggests that it is updating the "kind" property to the newer version.
 
 ### Restructure attributes
 
@@ -72,14 +81,18 @@ example : SeismicAcquisitionSurvey.1.0.0.json to SeismicAcquisitionSurvey.1.1.0.
   }
 ]
 ```
-* `"\*": "&"`: This rule uses the wildcard `"*"` to match all keys at the root level and the `"&"` symbol to copy the original key-value pairs as they are to the output.
-* `"*": "data.&"`: This rule matches all keys at the root level of the "data" object and prepends "data." to the key in the output. For example, if the input had a key "foo" under "data," the output will have a key "data.foo."
-* next set of instructions within "data": { ... } is as per migration guide - https://community.opengroup.org/osdu/data/data-definitions/-/blob/master/Guides/MigrationGuides/M10/SeismicAcquisitionSurvey.1.0.0.md
 
+* `"\*": "&"`: This rule uses the wildcard `"*"` to match all keys at the root level and the `"&"` symbol to copy the
+  original key-value pairs as they are to the output.
+* `"*": "data.&"`: This rule matches all keys at the root level of the "data" object and prepends "data." to the key in
+  the output. For example, if the input had a key "foo" under "data," the output will have a key "data.foo."
+* next set of instructions within "data": { ... } is as per migration
+  guide - https://community.opengroup.org/osdu/data/data-definitions/-/blob/master/Guides/MigrationGuides/M10/SeismicAcquisitionSurvey.1.0.0.md
 
 ### Reference value update with structural update
 
-For situations where changes are required in both the structure of a schema and the update of reference values within it.
+For situations where changes are required in both the structure of a schema and the update of reference values within 
+it.
 
 example: DataQuality:1.3.0 to DataQuality:2.0.0
 
