@@ -2166,10 +2166,31 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Salt Dome**<br>
   (ProspectType) Porous rocks deformed and sealed by a salt diapir moving upward through the strata. Salt Dome is represented as ProspectType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoProspectContext](../../E-R/abstract/AbstractGeoProspectContext.1.0.0.md), [master-data--Prospect](../../E-R/master-data/Prospect.1.1.0.md)
+<a name="Sample"></a>
+* **Sample**<br>
+  (OSDU entity type **Sample** in group-type master-data) Description: _Enter a meaningful description for Sample._
+<a name="Sample-Analysis-Family"></a>
+* **Sample Analysis Family**<br>
+  (OSDU entity type **SampleAnalysisFamily** in group-type reference-data) Description: _The higher level of the hierarchy in organising sample analysis data for the purpose of ingestion and discovery. Family sometimes represents the trait measured. In other cases, Family represents a general method or suite of analysis, such as those where there are many traits measured, like "compositional analysis". The key considerations for adding to this list are (a) whether this information is relevant for searching and discovering the data record, and (b) keeping items on this list mutually exclusive._
+<a name="Sample-Analysis-Sub-Family"></a>
+* **Sample Analysis Sub Family**<br>
+  (OSDU entity type **SampleAnalysisSubFamily** in group-type reference-data) Description: _The lower level of the hierarchy in organising sample analysis data for the purpose of ingestion and discovery. SubFamily can represent the trait measured, the method by which a trait is measured, and/or highly relevant parameters for the analysis. The key considerations for adding to this list are (a) whether this information is relevant for searching and discovering the data record, and (b) keeping each combination of Family and SubFamily unique._
+<a name="Sample-Analysis-Type"></a>
+* **Sample Analysis Type**<br>
+  (OSDU entity type **SampleAnalysisType** in group-type reference-data) Description: _Enter a meaningful description for SampleAnalysisType._
 <a name="Sample-Orientation-Type"></a>
 * **Sample Orientation Type**<br>
   (OSDU entity type **SampleOrientationType** in group-type reference-data) Description: _The sample orientation direction, which describes the core sample's relationship to the bedding or drilling direction._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SampleOrientationType](../../E-R/reference-data/SampleOrientationType.1.0.0.md)
+<a name="Samples-Analyses-Report"></a>
+* **Samples Analyses Report**<br>
+  (OSDU entity type **SamplesAnalysesReport** in group-type work-product-component) Description: _Attributes needed to find and retrieve a delivered report containing rock and/or fluid sample analysis data. Often this report contains more than one data frame of analysis data and/or more than one Analysis Family. Examples of this could include end-of-well reports, well completion reports, regional multi-well studies, or SCAL reports. This report can be decomposed into analysis sets via the SamplesAnalysis work-product-component. In other cases, this report contains part of a dataset which could then be aggregated into a SamplesAnalysis work-product-component._
+<a name="Samples-Analysis"></a>
+* **Samples Analysis**<br>
+  (OSDU entity type **SamplesAnalysis** in group-type work-product-component) Description: _Attributes needed to find and retrieve the analysis of one particular rock or fluid sample analysis dataset, which generally contains one batch of analyses in one Analysis Family or SubFamily. For example, this could represent one table of data from a SamplesAnalysesReport,  or one dataset delivered as a work-product-component from a lab._
+<a name="Samples-Analysis-Category-Tag"></a>
+* **Samples Analysis Category Tag**<br>
+  (OSDU entity type **SamplesAnalysisCategoryTag** in group-type reference-data) Description: _List of higher level grouping terms for rock and fluid sample analyses that are often used within organisations to search for analysis types in addition to the formal SampleAnalysisType, but which are variable across organisations and therefore do not need to be governed strictly by the OSDU Forum. For example: SCAL, Static SCAL, Dynamic SCAL, Source Rock Analysis. We suggest you use a prefix, like the operators name, e.g., Shell.SCAL, BP.SCAL, Equinor.SCAL, Chevron.SCAL, Exxon.SCAL and so on._
 <a name="Sand-Bar"></a>
 * **Sand Bar**<br>
   (ProspectType) Reservoir is sand bar deposited in a river. Sand Bar is represented as ProspectType in OSDU.<br>

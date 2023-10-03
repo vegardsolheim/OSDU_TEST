@@ -3,7 +3,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/SamplesAnalysis.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "SamplesAnalysis",
-  "description": "Attributes needed to find and retrieve the analysis of one particular rock or fluid sample analysis dataset, which contains one batch of analysis in one Analysis Family. This dataset can represent analysis pertaining to one or multiple specimens/samples, depending on the Analysis Family. For example, this could represent one table of data from a SamplesAnalysesReport,  or one dataset delivered as a work-product-component from a lab.",
+  "description": "Attributes needed to find and retrieve the analysis of one particular rock or fluid sample analysis dataset, which generally contains one batch of analyses in one Analysis Family or SubFamily. For example, this could represent one table of data from a SamplesAnalysesReport,  or one dataset delivered as a work-product-component from a lab.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

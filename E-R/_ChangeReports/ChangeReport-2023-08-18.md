@@ -603,11 +603,11 @@
 |&rarr; [`osdu:wks:reference-data--RockSampleAnalysisType:1.0.0`](../reference-data/RockSampleAnalysisType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--RockSampleType:1.0.0`](../reference-data/RockSampleType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0`](../reference-data/SEGY-HeaderMappingTemplate.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|`osdu:wks:reference-data--SampleAnalysisFamily:1.0.0`|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:reference-data--SampleAnalysisFamily:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0`|**New schema**|PUBLISHED|-|
 |`osdu:wks:reference-data--SampleAnalysisType:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--SampleOrientationType:1.0.0`](../reference-data/SampleOrientationType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|`osdu:wks:reference-data--SamplesAnalysisCategoryTag:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:reference-data--SamplesAnalysisCategoryTag:1.0.0`|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SatelliteGeometry:1.0.0`](../reference-data/SatelliteGeometry.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SatelliteMission:1.0.0`](../reference-data/SatelliteMission.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SaturationMethodType:1.0.0`](../reference-data/SaturationMethodType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -987,10 +987,10 @@
 |&rarr; [`osdu:wks:reference-data--IsolatedIntervalIsolationMechanism:1.0.0`](../reference-data/IsolatedIntervalIsolationMechanism.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--IsolatedIntervalZoneAccessMechanism:1.0.0`](../reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0`](../reference-data/ParentMatchingRuleSets.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|`osdu:wks:reference-data--SampleAnalysisFamily:1.0.0`|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:reference-data--SampleAnalysisFamily:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0`|**New schema**|PUBLISHED|-|
 |`osdu:wks:reference-data--SampleAnalysisType:1.0.0`|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:reference-data--SamplesAnalysisCategoryTag:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:reference-data--SamplesAnalysisCategoryTag:1.0.0`|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--RockImage:1.3.0`](../work-product-component/RockImage.1.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |`osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0`|**New schema**|DEVELOPMENT|-|
 |`osdu:wks:work-product-component--SamplesAnalysis:1.0.0`|**New schema**|DEVELOPMENT|-|
