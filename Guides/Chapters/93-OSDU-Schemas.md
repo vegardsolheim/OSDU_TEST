@@ -527,7 +527,8 @@ OSDU data Definitions provides default schema upgrade configurations in the
 [SchemaUpgradeResources folder](../../SchemaUpgradeResources). Instructions are expressed as
 [JOLT operations](https://github.com/bazaarvoice/jolt#readme). The default transformation changes the record kind from
 the previous version to the next version. An expected value is added so that the data Definitions script can test that
-the values was actually transformed.
+the values was actually transformed. Please refer to the [JOLT CheatSheet](../../SchemaUpgradeResources/CheatSheet.md) 
+for further help in context of OSDU JOLT configurations.
 
 OSDU data Definitions and Operators can augment the operations list - the JOLT operations are kept in
 [reference-data--SchemaUpgradeSpecification](../../E-R/reference-data/SchemaUpgradeSpecification.1.0.0.md), which is
