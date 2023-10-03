@@ -6430,8 +6430,8 @@
         "Name": "FacetRole",
         "Description": "The role of a facet, e.g. maximum threshold, cumulative, surface condition, reservoir condition, oil, water, gas, condensate.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FacetRole.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--FacetRole:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FacetRole.1.1.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FacetRole:1.1.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [

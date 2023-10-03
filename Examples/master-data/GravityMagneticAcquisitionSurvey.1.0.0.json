@@ -390,7 +390,7 @@
         "MeasurementInstrumentationIDs": [
           "namespace:reference-data--AirborneInstrumentation:Laser:"
         ],
-        "VerticalCoordinateReferenceSystemID": "namespace::reference-data--CoordinateReferenceSystem:Projected:EPSG::32751",
+        "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
         "ExternalTopographicalInformation": "SRTM  v3",
         "AverageFlyingHeight": 200.0
       },

@@ -768,7 +768,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Facet-Role"></a>
 * **Facet Role**<br>
   (OSDU entity type **FacetRole** in group-type reference-data) Description: _The role of a facet, e.g. maximum threshold, cumulative, surface condition, reservoir condition, oil, water, gas, condensate._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--FacetRole](../../E-R/reference-data/FacetRole.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--FacetRole](../../E-R/reference-data/FacetRole.1.1.0.md)
 <a name="Facet-Type"></a>
 * **Facet Type**<br>
   (OSDU entity type **FacetType** in group-type reference-data) Description: _Enumerations of the type of qualifier that applies to a property type to provide additional context about the nature of the property. For example, may include conditions, direction, qualifiers, or statistics. Facets are used in RESQML to provide qualifiers to existing property types, which minimizes the need to create specialized property types._<br>

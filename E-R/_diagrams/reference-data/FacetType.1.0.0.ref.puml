@@ -43,7 +43,14 @@ ColumnBasedTableType  →  KeyColumns[].FacetIDs[].FacetTypeID
 GenericProperty  →  FacetIDs[].FacetTypeID
 }
 }
+package "reference-data Entities" as ReferenceData <<frame>>
+{
+class "FacetRole" <<reference-data>> {
+FacetTypeID
+}
+}
 "Abstract" -->  "FacetType"
+"ReferenceData" -->  "FacetType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "FacetType" -right-|>  "AbstractReferenceType"
 }
