@@ -47,6 +47,7 @@ FluidsProgram  →  GeoContexts[].FieldID
 FluidsReport  →  GeoContexts[].FieldID
 GeoPoliticalEntity  →  GeoContexts[].FieldID
 GeometricTargetSet  →  GeoContexts[].FieldID
+GravityMagneticAcquisitionSurvey  →  GeoContexts[].FieldID
 HoleSection  →  GeoContexts[].FieldID
 IsolatedInterval  →  GeoContexts[].FieldID
 ModelFeature  →  GeoContexts[].FieldID

@@ -35,6 +35,7 @@ BHARun  →  Contractors[].ContractorTypeID
 ConnectedSourceDataJob  →  Contractors[].ContractorTypeID
 ConnectedSourceRegistryEntry  →  Contractors[].ContractorTypeID
 EvaluationPlan  →  Contractors[].ContractorTypeID
+GravityMagneticAcquisitionSurvey  →  Contractors[].ContractorTypeID
 RigUtilization  →  Contractors[].ContractorTypeID
 Seismic2DInterpretationSet  →  Contractors[].ContractorTypeID
 Seismic3DInterpretationSet  →  Contractors[].ContractorTypeID

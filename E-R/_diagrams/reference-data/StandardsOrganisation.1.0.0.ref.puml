@@ -35,6 +35,7 @@ BHARun  →  ProjectNames[].DefinitionOrganisationID
 ConnectedSourceDataJob  →  ProjectNames[].DefinitionOrganisationID
 ConnectedSourceRegistryEntry  →  ProjectNames[].DefinitionOrganisationID
 EvaluationPlan  →  ProjectNames[].DefinitionOrganisationID
+GravityMagneticAcquisitionSurvey  →  ProjectNames[].DefinitionOrganisationID
 IsolatedInterval  →  FacilityNameAliases[].DefinitionOrganisationID
 PhysicalMedia  →  NameAliases[].DefinitionOrganisationID
 Rig  →  FacilityNameAliases[].DefinitionOrganisationID
@@ -69,6 +70,7 @@ FluidsProgram  →  NameAliases[].DefinitionOrganisationID
 FluidsReport  →  NameAliases[].DefinitionOrganisationID
 GeoPoliticalEntity  →  NameAliases[].DefinitionOrganisationID
 GeometricTargetSet  →  NameAliases[].DefinitionOrganisationID
+GravityMagneticAcquisitionSurvey  →  NameAliases[].DefinitionOrganisationID
 HoleSection  →  NameAliases[].DefinitionOrganisationID
 IsolatedInterval  →  NameAliases[].DefinitionOrganisationID
 ModelFeature  →  NameAliases[].DefinitionOrganisationID
@@ -114,6 +116,8 @@ ActivityType  →  NameAlias[].DefinitionOrganisationID
 AdditiveRole  →  NameAlias[].DefinitionOrganisationID
 AdditiveType  →  NameAlias[].DefinitionOrganisationID
 AgreementType  →  NameAlias[].DefinitionOrganisationID
+AirborneClearanceMethod  →  NameAlias[].DefinitionOrganisationID
+AirborneInstrumentation  →  NameAlias[].DefinitionOrganisationID
 AliasNameType  →  NameAlias[].DefinitionOrganisationID
 AliasNameTypeClass  →  NameAlias[].DefinitionOrganisationID
 AnisotropyType  →  NameAlias[].DefinitionOrganisationID
@@ -235,6 +239,8 @@ GrainDensityMeasurementType  →  NameAlias[].DefinitionOrganisationID
 GrainSizeAnalysisMethod  →  NameAlias[].DefinitionOrganisationID
 GrainSizeClassification  →  NameAlias[].DefinitionOrganisationID
 GrainSizeClassificationScheme  →  NameAlias[].DefinitionOrganisationID
+GravityMagneticAcquisitionPlatform  →  NameAlias[].DefinitionOrganisationID
+GravityMagneticDataAcquisitionType  →  NameAlias[].DefinitionOrganisationID
 HeaderKeyName  →  NameAlias[].DefinitionOrganisationID
 IjkCellFace  →  NameAlias[].DefinitionOrganisationID
 ImageLightingCondition  →  NameAlias[].DefinitionOrganisationID
