@@ -30,7 +30,7 @@
           {
             "ValueExtraction": {
               "RelatedConditionMatches": [
-                "partition-id:reference-data--FacilityEventType:Spud:"
+                "^[\\w\\-\\.]+:reference-data--FacilityEventType:Spud:$"
               ],
               "RelatedConditionProperty": "FacilityEvents[].FacilityEventTypeID",
               "ValuePath": "FacilityEvents[].EffectiveDateTime"

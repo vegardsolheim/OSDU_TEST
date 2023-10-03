@@ -608,7 +608,11 @@ Index extensibility is configurable by platform owners/operators via reference v
 The mechanism is explained with worked examples in the 
 [IndexExtensions section](../../Examples/WorkedExamples/IndexExtensions/README.md). For troubleshooting hints, please 
 refer to the 
-[Indexer Service Tutorial](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexerService.md).
+[Indexer Service Tutorial](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexerService.md) or the dedicated section for 
+[Index Augmentation](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexAugmenter.md).
+
+> **Note:**  Using regular expressions in `RelatedConditionMatches` is only supported in Milestone M21 (v0.24.*) and
+> later.
 
 ---
 
