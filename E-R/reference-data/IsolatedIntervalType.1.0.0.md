@@ -161,6 +161,7 @@ The classification of an IsolatedInterval (aka. Completion). Values are CasedHol
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | IsolatedIntervalTypeID | one |  |
 | Referred to by | [IsolatedInterval.1.1.0](../master-data/IsolatedInterval.1.1.0.md) | IsolatedIntervalTypeID | one |  |
+| Referred to by | [IsolatedInterval.1.2.0](../master-data/IsolatedInterval.1.2.0.md) | IsolatedIntervalTypeID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

@@ -29,6 +29,9 @@ left to right direction
 class "SeismicAcquisitionSurvey" <<master-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
+class "GravityMagneticAcquisitionSurvey" <<master-data>> {
+SeismicAcquisitionSurveyID
+}
 class "SeismicAcquisitionSurvey" <<master-data>> {
 PrecedingTimeLapseSurveyID
 }

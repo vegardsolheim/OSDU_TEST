@@ -8,22 +8,31 @@ This is relevant for Data Definitions workstream(s) in OSDU who intend to create
 entities). Use the Proposal Excel workbook template to define specific properties in the new data type, relationship to
 another data type, which Group Type this new data type belongs to, etc.
 
-To create a new master-data--EntityType.1.0.0 Proposal workbook for example, use `ProposalGenerator.py` with the
-following option:
+To create a new master-data--EntityType.1.0.0 Proposal workbook for example, use `OsduSchemaComposer.py` with the
+following option to start the user interface:
 
 ```shell
-python ProposalGenerator.py -g master-data -e EntityType.1.0.0
+python OsduSchemaComposer.py -app
 ```
+
+Then, under the menu options Proposals, select "Create new Proposal"
+
+![Proposal.CreateNewProposal.png](Illustrations/92/Proposal.CreateNewProposal.png)
+
+![Proposal.CreateNewProposal.EntityType.png](Illustrations/92/Proposal.CreateNewProposal.EntityType.png)
 
 This will create new `EntityType.1.0.0.xlsx` Excel workbook in `\Proposals\master-data` directory.
 
-Another usage is the creation of a proposal based on an existing schema. This will pre-populate the proposal with the
+Another usage is the creation of a proposal based on an **_existing_** schema. This will pre-populate the proposal with the
 properties as they are defined in the existing schema. Assuming the `osdu:wks:master-data--EntityType:1.0.0` exists in
 the schema repository, the command to create a proposal for the 1.1.0 version is:
 
-```shell
-python ProposalGenerator.py -g master-data -e EntityType.1.0.0 -v 1.1.0
-```
+![Proposal.UpgradeProposal.png](Illustrations/92/Proposal.UpgradeProposal.png)
+
+![Proposal.UpgradeProposal.UpgradeProposal.png](Illustrations/92/Proposal.UpgradeProposal.UpgradeProposal.png)
+
+The user interface will highlight in red color non-existing schema versions as source or already existing versions. New
+and upgraded proposals will always pick up the latest versions of schema fragments (`Abstract*`).
 
 This document explains the use of different Group Types and what schema fragments will be included given the different
 group-type and group-type specializations settings. There is one schema fragment, which is included in **_all_** schema
@@ -162,9 +171,9 @@ In a Proposal Excel workbook, select `master-data/Project` in the Group Type pul
     "ResourceHostRegionIDs": [
       "namespace:reference-data--OSDURegion:AWSEastUSA:"
     ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "NameAliases": [
@@ -358,7 +367,7 @@ at [here](../../E-R/abstract/AbstractProject.1.0.0.md#table-of-abstractproject-p
   OSDU Forum Member GitLab).
 
 Data types such as [`master-data--Well`](../../E-R/master-data/Well.1.3.0.md)
-and [`master-data--Wellbore`](../../E-R/master-data/Wellbore.1.4.0.md)
+and [`master-data--Wellbore`](../../E-R/master-data/Wellbore.1.5.0.md)
 are of well-known master-data Group Type in OSDU. They are often used in a shared context for interoperability with
 other data types across multiple domains. Some domains may have a requirement to create domain-specific data types that
 extend the definition of an existing data type in a specific functional area without necessarily having to modify the
@@ -854,9 +863,9 @@ In a Proposal Excel workbook, select `dataset` in the Group Type pull down menu:
     "ResourceHostRegionIDs": [
       "namespace:reference-data--OSDURegion:AWSEastUSA:"
     ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Name": "Dataset X221/15",
@@ -961,9 +970,9 @@ In a Proposal Excel workbook, select `dataset/FileCollection` in the Group Type 
     "ResourceHostRegionIDs": [
       "namespace:reference-data--OSDURegion:AWSEastUSA:"
     ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Name": "Dataset X221/15",
@@ -1092,11 +1101,18 @@ The figure below shows an example.
 
 ![Proposal.IncludedFragments.png](Illustrations/92/Proposal.IncludedFragments.png)
 
-The example above shows the result of a proposal derived from an existing schema, here
+The example above shows the result of a proposal derived from an existing schema, here using the schema composer with 
+user interface
 
 ```shell
-python ProposalGenerator.py -e Wellbore.1.0.0 -v 1.1.0
+python OsduSchemaComposer.py -app
 ```
+
+and running menu "Proposals" with option "Create new version proposal from an existing schema" with 
+
+> * Group Type: master-data
+> * Entity Name and Version: Wellbore.1.0.0
+> * New semantic version: 1.1.0
 
 It takes the Wellbore.1.0.0 and proposes and 'opportunistic' upgrade to version 1.1.0 by picking up the latest versions
 of each used schema fragment. The schema fragments included by the Group Type setting in the header are marked as
@@ -1290,6 +1306,20 @@ prefixed by the string DEPRECATED.
 
 In the entity list the [E-R/README.md "reference-data" Schemas](../../E-R/README.md) shows the entity type description in
 strike-through font, see ActualIndicatorType.1.0.0.
+
+---
+
+### Appendix C.12.3 Group Type Migration
+
+From time to time the initial group-type classification may turn out to be incorrect/inconvenient. Such group-type
+migrations are implying braking changes. Typically, one wants to keep the original schema untouched. In order to do so,
+the "Superseding Kind" field in the main header of the proposal gets populated (old proposals may not carry this header
+cell, but creating a new Proposal will add this). The cell below "Superseding Kind" must contain the `kind` of the
+schema being superseded. The schema generation will then treat the superseded kind as deprecated and prepare the schema
+upgrade resources as well as the (breaking) changes list in
+the [Migration Guides](../../Guides/MigrationGuides/README.md). Superseded entities are removed from the active list of
+schemas in the [documentation](../../E-R/README.md), individual schema version documentations are decorated with links
+to the preceding or superseding versions.
 
 ---
 

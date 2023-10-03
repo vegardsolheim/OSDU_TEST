@@ -24,11 +24,12 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 29
+Total number of schemas in this group-type: 30
 * [AbstractActivityParameter.1.0.0](abstract/AbstractActivityParameter.1.0.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractAnyCrsFeatureCollection.1.0.0](abstract/AbstractAnyCrsFeatureCollection.1.0.0.md) &mdash; _A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude/Easting/Westing/X first, followed by Latitude/Northing/Southing/Y, optionally height as third coordinate._
 * [AbstractBinGrid.1.0.0](abstract/AbstractBinGrid.1.0.0.md) &mdash; _The shared properties for a bin grid._
 * [AbstractColumnBasedTable.1.0.0](abstract/AbstractColumnBasedTable.1.0.0.md) &mdash; _The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize) included by types carrying embedded table properties. Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
+* [AbstractCommonResources.1.0.0](abstract/AbstractCommonResources.1.0.0.md) &mdash; _Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._
 * [AbstractCompressionInfo.1.0.0](abstract/AbstractCompressionInfo.1.0.0.md) &mdash; _A schema fragment containing information about the compression applied. This is typically included for types supporting compression in the dataset group-type._
 * [AbstractContact.1.0.0](abstract/AbstractContact.1.0.0.md) &mdash; _An object with properties that describe a specific person or other point-of-contact (like an email distribution list) that is relevant in this context (like a given data set or business project). The contact specified may be either internal or external to the organisation (something denoted via the Organisation object that is referenced). Note that some properties contain personally identifiable information, so it might not be appropriate to populate all properties in all scenarios._
 * [AbstractFacility.1.0.0](abstract/AbstractFacility.1.0.0.md) &mdash; _The schema fragment included by facilities. A facility is a grouping of equipment that is located within a specific geographic boundary or site and that is used in the context of energy-related activities such as exploration, extraction, generation, storage, processing, disposal, supply, or transfer. Clarifications: (1) A facility may be surface or subsurface located. (2) Usually facility equipment is commonly owned or operated. (3) Industry definitions may vary and differ from this one. This schema fragment is included by Well, Wellbore, Rig, as well as Tank Batteries, Compression Stations, Storage Facilities, Wind Farms, Wind Turbines, Mining Facilities, etc., once these types are included in to the OSDU._
@@ -77,7 +78,7 @@ Total number of schemas in this group-type: 5
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 82
+Total number of schemas in this group-type: 86
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -87,6 +88,7 @@ Total number of schemas in this group-type: 82
 * [ActivityTemplateArc.1.0.0](master-data/ActivityTemplateArc.1.0.0.md) &mdash; _An 'arc' establishing a link between ActivityTemplate output and input parameters._
 * [Agreement.1.0.0](master-data/Agreement.1.0.0.md) &mdash; _A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data._
 * [Basin.1.0.0](master-data/Basin.1.0.0.md) &mdash; _A natural geographic area covering a single depositional system._
+* [Basin.1.1.0](master-data/Basin.1.1.0.md) &mdash; _A natural geographic area covering a single depositional system._
 * [BHARun.1.0.0](master-data/BHARun.1.0.0.md) &mdash; _A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole._
 * [BoundaryFeature.1.0.0](master-data/BoundaryFeature.1.0.0.md) &mdash; _An interface between two geological objects, such as horizons and faults. It is a surface object._
 * [CasingDesign.1.0.0](master-data/CasingDesign.1.0.0.md) &mdash; _The design of the Casing in a wellbore_
@@ -109,6 +111,7 @@ Total number of schemas in this group-type: 82
 * [HoleSection.1.1.0](master-data/HoleSection.1.1.0.md) &mdash; _A section of a wellbore of a constant diameter_
 * [HoleSection.1.2.0](master-data/HoleSection.1.2.0.md) &mdash; _A section of a wellbore drilled with a constant bit and/or under-reamer diameter_
 * [IsolatedInterval.1.0.0](master-data/IsolatedInterval.1.0.0.md) &mdash; _A hydraulic/pressure isolated interval in one or more Wellbores that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement._
+* [IsolatedInterval.1.1.0](master-data/IsolatedInterval.1.1.0.md) &mdash; _A hydraulic/pressure isolated interval in one or more Wellbores that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement._
 * [ModelFeature.1.0.0](master-data/ModelFeature.1.0.0.md) &mdash; _A ModelFeature is an explicit description of the relationships between geologic features such as rock volume features (e.g. stratigraphic units, geobodies, phase unit) and boundary features (e.g., genetic, tectonic, and fluid boundaries)._
 * [OperationsReport.1.0.0](master-data/OperationsReport.1.0.0.md) &mdash; _Information about a series of drilling activities._
 * [OperationsReport.1.1.0](master-data/OperationsReport.1.1.0.md) &mdash; _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day._
@@ -129,6 +132,7 @@ Total number of schemas in this group-type: 82
 * [Rig.1.1.0](master-data/Rig.1.1.0.md) &mdash; _Definition of a drilling rig._
 * [RigUtilization.1.0.0](master-data/RigUtilization.1.0.0.md) &mdash; _The utilization of a rig during the drilling phase of a section_
 * [Risk.1.0.0](master-data/Risk.1.0.0.md) &mdash; _Possible risk potentially encountered during the run of a drilling program or a single string run._
+* [Risk.1.1.0](master-data/Risk.1.1.0.md) &mdash; _Possible risk potentially encountered during the run of a drilling program or a single string run._
 * [RockSample.1.0.0](master-data/RockSample.1.0.0.md) &mdash; _A rock sample retrieved from an outcrop or Well.  It can be core, sample cut from core, cutting, outcrop, slide etc._
 * [RockVolumeFeature.1.0.0](master-data/RockVolumeFeature.1.0.0.md) &mdash; _A volume of rock that is identified based on some specific attribute, like its mineral content or other physical characteristic. It exists typically in the scope of a model._
 * [Seismic2DInterpretationSet.1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md) &mdash; _A seismic 2D interpretation set is a collection of logical processed lines and associated trace datasets that represent an important and uniform set for interpretation.  It does not comprise all of the datasets with a common processing geometry, nor all of the lines/datasets from a processing project, nor all of the lines/datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include 2D lines and datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity.  Interpretation objects (horizons) are hung from an interpretation project to give context and to derive spatial location based on the processing geometry of the associated 2D lines. Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property._
@@ -158,6 +162,7 @@ Total number of schemas in this group-type: 82
 * [Wellbore.1.1.1](master-data/Wellbore.1.1.1.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [Wellbore.1.2.0](master-data/Wellbore.1.2.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [Wellbore.1.3.0](master-data/Wellbore.1.3.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
+* [Wellbore.1.4.0](master-data/Wellbore.1.4.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [WellboreArchitecture.1.0.0](master-data/WellboreArchitecture.1.0.0.md) &mdash; _Describes the physical structures for a borehole_
 * [WellboreOpening.1.0.0](master-data/WellboreOpening.1.0.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._
 * [WellboreOpening.1.1.0](master-data/WellboreOpening.1.1.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._
@@ -170,7 +175,7 @@ Total number of schemas in this group-type: 82
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 48
+Total number of schemas in this group-type: 52
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -178,6 +183,7 @@ Total number of schemas in this group-type: 48
 * [ActivityType.1.0.0](reference-data/ActivityType.1.0.0.md) &mdash; _Used to describe the type of activity the data results - such as RunActivity, PullActivity,..._
 * [AdditiveType.1.0.0](reference-data/AdditiveType.1.0.0.md) &mdash; _Items added to cement slurry or cement spacers, washes and fluids_
 * [BitType.1.0.0](reference-data/BitType.1.0.0.md) &mdash; _The IADC list of Bit Types_
+* [ChronoStratigraphy.1.0.0](reference-data/ChronoStratigraphy.1.0.0.md) &mdash; _The reference value type for Chronostratigraphic classification. The purpose of chronostratigraphic classification is to organize systematically the rocks forming the Earth's crust into named units (chronostratigraphic units) that represent intervals of geologic time (geochronologic units) to serve as references in narratives about Earth history including the evolution of life. Records of this kind represent chronostratigraphic units, i.e., bodies of rocks that include all rocks representative of a specific interval of geologic time, and only this time span. Chronostratigraphic units are bounded by isochronous horizons which mark specific moments of geological time. The rank (via data.ChronostratigraphicHierarchy) and relative magnitude of the units in the chronostratigraphic hierarchy are a function of the durations they represent._
 * [ConventionalCoreType.1.0.0](reference-data/ConventionalCoreType.1.0.0.md) &mdash; _A reference value type for Conventional Cores._
 * [CoordinateReferenceSystem.1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md) &mdash; _Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
 * [CoordinateTransformation.1.0.0](reference-data/CoordinateTransformation.1.0.0.md) &mdash; _Used to describe a coordinate operation between two geodetic CRSs. The type is identified by CoordinateTransformationType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
@@ -190,12 +196,14 @@ Total number of schemas in this group-type: 48
 * [LogCurveType.1.0.0](reference-data/LogCurveType.1.0.0.md) &mdash; _LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list_
 * [MarkerType.1.0.0](reference-data/MarkerType.1.0.0.md) &mdash; _Used to describe the type of markers._
 * [ParentMatchingRuleSets.1.0.0](reference-data/ParentMatchingRuleSets.1.0.0.md) &mdash; _Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching._
+* [ParentMatchingRuleSets.1.1.0](reference-data/ParentMatchingRuleSets.1.1.0.md) &mdash; _Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching._
 * [PerforationGunPhasingType.1.0.0](reference-data/PerforationGunPhasingType.1.0.0.md) &mdash; _The Perforating Gun Phasing (the angle between perforations), always measured in degrees of arc._
 * [PlugType.1.0.0](reference-data/PlugType.1.0.0.md) &mdash; _Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off._
 * [QualityDataRule.1.0.0](reference-data/QualityDataRule.1.0.0.md) &mdash; _Generic reference object quality rule_
 * [QualityDataRule.1.1.0](reference-data/QualityDataRule.1.1.0.md) &mdash; _Generic reference object quality rule_
 * [QualityDataRuleSet.1.0.0](reference-data/QualityDataRuleSet.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
 * [QualityDataRuleSet.2.0.0](reference-data/QualityDataRuleSet.2.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
+* [ResourceSecurityClassification.1.0.0](reference-data/ResourceSecurityClassification.1.0.0.md) &mdash; _Used to describe the resource security classifications._
 * [RiskCategory.1.0.0](reference-data/RiskCategory.1.0.0.md) &mdash; _Proposed reference values: hydraulics, mechanical, time related, wellbore stability, directional drilling, bit, equipment failure, completion, casing, other, HSE, unknown_
 * [RiskDiscipline.1.0.0](reference-data/RiskDiscipline.1.0.0.md) &mdash; _Organisational unit accountable for maintaining appropriate focus on a risk and its management and for appropriate consultation with stakeholders_
 * [RiskHierarchyLevel.1.0.0](reference-data/RiskHierarchyLevel.1.0.0.md) &mdash; _Area within organisation where risks will be most applicable, includes Well-level, Field-level, Region-level, Global-level_
@@ -212,6 +220,7 @@ Total number of schemas in this group-type: 48
 * [SeismicProcessingStageType.1.0.0](reference-data/SeismicProcessingStageType.1.0.0.md) &mdash; _Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired in the field, such as partial processing, migration, modeling result, synthetic model, inversion, phase rotation._
 * [SeismicWaveType.1.0.0](reference-data/SeismicWaveType.1.0.0.md) &mdash; _The observed wave mode type in this trace data set (P, Sv, etc)._
 * [SidewallCoreType.1.0.0](reference-data/SidewallCoreType.1.0.0.md) &mdash; _A reference value type for Sidewall Cores._
+* [StratigraphicColumnRankUnitType.1.0.0](reference-data/StratigraphicColumnRankUnitType.1.0.0.md) &mdash; _The reference value type defining a column position in a stratigraphic chart, which is ordered by rank (increasing from left to right)._
 * [TubularComponentType.1.0.0](reference-data/TubularComponentType.1.0.0.md) &mdash; _Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular)._
 * [ValueChainStatusType.1.0.0](reference-data/ValueChainStatusType.1.0.0.md) &mdash; _Phase of the value chain where the custom stratigraphic column has been produced._
 * [VelocityAnalysisMethod.1.0.0](reference-data/VelocityAnalysisMethod.1.0.0.md) &mdash; _Type of algorithm used to derive velocities such as Stacking NMO, Tomography._
@@ -229,7 +238,7 @@ Total number of schemas in this group-type: 48
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 150
+Total number of schemas in this group-type: 152
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -310,6 +319,7 @@ Total number of schemas in this group-type: 150
 * [RockFluidUnitInterpretation.1.1.0](work-product-component/RockFluidUnitInterpretation.1.1.0.md) &mdash; _A type of rock fluid feature-interpretation , this class identifies a rock fluid feature by its phase._
 * [RockImage.1.0.0](work-product-component/RockImage.1.0.0.md) &mdash; _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._
 * [RockImage.1.1.0](work-product-component/RockImage.1.1.0.md) &mdash; _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._
+* [RockImage.1.2.0](work-product-component/RockImage.1.2.0.md) &mdash; _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._
 * [RockSampleAnalysis.1.0.0](work-product-component/RockSampleAnalysis.1.0.0.md) &mdash; _The meta-data about a rock sample analysis related to core or outcrop rock samples._
 * [RockSampleAnalysis.1.1.0](work-product-component/RockSampleAnalysis.1.1.0.md) &mdash; _The meta-data about a rock sample analysis related to core or outcrop rock samples._
 * [RockSampleAnalysis.1.2.0](work-product-component/RockSampleAnalysis.1.2.0.md) &mdash; _The meta-data about a rock sample analysis related to core or outcrop rock samples._
@@ -334,6 +344,7 @@ Total number of schemas in this group-type: 150
 * [SeismicTraceData.1.2.0](work-product-component/SeismicTraceData.1.2.0.md) &mdash; _A single logical dataset containing seismic samples._
 * [SeismicTraceData.1.3.0](work-product-component/SeismicTraceData.1.3.0.md) &mdash; _A single logical dataset containing seismic samples._
 * [SeismicTraceData.1.4.0](work-product-component/SeismicTraceData.1.4.0.md) &mdash; _A single logical dataset containing seismic samples._
+* [SeismicTraceData.1.5.0](work-product-component/SeismicTraceData.1.5.0.md) &mdash; _A single logical dataset containing seismic samples._
 * [SoilGasMonitoring.1.0.0](work-product-component/SoilGasMonitoring.1.0.0.md) &mdash; _Soil Gas Monitoring is a type of environmental monitoring. Environment monitoring consists of tools, techniques and processes designed to observe an environment and characterise its quality for the purpose of accurately quantifying the impact an activity has on an environment. Other environmental monitoring types or techniques include air, water, contamination and erosion monitoring. And data is typically comprised of baseline and subsequent temporal data sets._
 * [StratigraphicColumn.1.0.0](work-product-component/StratigraphicColumn.1.0.0.md) &mdash; _Representation describing the vertical location of rock units in a particular area_
 * [StratigraphicColumn.1.1.0](work-product-component/StratigraphicColumn.1.1.0.md) &mdash; _Representation describing the vertical location of rock units in a particular area_

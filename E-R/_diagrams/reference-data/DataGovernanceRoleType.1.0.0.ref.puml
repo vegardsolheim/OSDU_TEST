@@ -53,6 +53,7 @@ FluidsProgram  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 FluidsReport  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GeometricTargetSet  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 HoleSection  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 IsolatedInterval  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ModelFeature  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
@@ -91,6 +92,7 @@ WellboreOpening  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 abstract "AbstractWPCGroupType" <<Abstraction>> {
 Activity  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 AquiferInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+CementJob  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ColumnBasedTable  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 DataQuality  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Document  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

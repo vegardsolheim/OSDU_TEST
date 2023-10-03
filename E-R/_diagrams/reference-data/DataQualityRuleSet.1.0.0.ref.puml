@@ -64,6 +64,8 @@ GeoPoliticalEntity  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRule
 GeoPoliticalEntity  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 GeometricTargetSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 GeometricTargetSet  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 HoleSection  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 HoleSection  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 IsolatedInterval  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
@@ -138,6 +140,8 @@ Activity  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 Activity  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 AquiferInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 AquiferInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+CementJob  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+CementJob  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 ColumnBasedTable  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 ColumnBasedTable  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 DataQuality  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID

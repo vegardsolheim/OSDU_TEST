@@ -51,6 +51,7 @@ FluidsProgram  →  SpatialLocation.QuantitativeAccuracyBandID
 FluidsReport  →  SpatialLocation.QuantitativeAccuracyBandID
 GeoPoliticalEntity  →  SpatialLocation.QuantitativeAccuracyBandID
 GeometricTargetSet  →  SpatialLocation.QuantitativeAccuracyBandID
+GravityMagneticAcquisitionSurvey  →  SpatialLocation.QuantitativeAccuracyBandID
 HoleSection  →  SpatialLocation.QuantitativeAccuracyBandID
 IsolatedInterval  →  SpatialLocation.QuantitativeAccuracyBandID
 ModelFeature  →  SpatialLocation.QuantitativeAccuracyBandID
@@ -97,6 +98,7 @@ SeismicFieldTraceData  →  LiveTraceOutline.QuantitativeAccuracyBandID
 SeismicLineGeometry  →  FirstLocation.QuantitativeAccuracyBandID
 SeismicLineGeometry  →  LastLocation.QuantitativeAccuracyBandID
 SeismicTraceData  →  LiveTraceOutline.QuantitativeAccuracyBandID
+SeismicTraceNavigation  →  SpatialLocation.QuantitativeAccuracyBandID
 Wellbore  →  GeographicBottomHoleLocation.QuantitativeAccuracyBandID
 Wellbore  →  ProjectedBottomHoleLocation.QuantitativeAccuracyBandID
 WorkProduct  →  SpatialArea.QuantitativeAccuracyBandID
@@ -107,6 +109,8 @@ Activity  →  SpatialArea.QuantitativeAccuracyBandID
 Activity  →  SpatialPoint.QuantitativeAccuracyBandID
 AquiferInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
 AquiferInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
+CementJob  →  SpatialArea.QuantitativeAccuracyBandID
+CementJob  →  SpatialPoint.QuantitativeAccuracyBandID
 ColumnBasedTable  →  SpatialArea.QuantitativeAccuracyBandID
 ColumnBasedTable  →  SpatialPoint.QuantitativeAccuracyBandID
 DataQuality  →  SpatialArea.QuantitativeAccuracyBandID

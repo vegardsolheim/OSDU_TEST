@@ -64,6 +64,8 @@ GeoPoliticalEntity  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 GeoPoliticalEntity  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 GeometricTargetSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 GeometricTargetSet  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 HoleSection  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 HoleSection  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 IsolatedInterval  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
@@ -138,6 +140,8 @@ Activity  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 Activity  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 AquiferInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 AquiferInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+CementJob  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+CementJob  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 ColumnBasedTable  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 ColumnBasedTable  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 DataQuality  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID

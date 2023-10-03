@@ -35,12 +35,15 @@ CementToolTubularComponentID
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "CementJob" <<work-product-component>> {
+CementToolTubularComponentID
+}
 class "TubularUmbilical" <<work-product-component>> {
 ConnectedTubularComponentID
 }
 }
-"MasterData" -->  "TubularComponent" 
-"WorkProductComponent" -->  "TubularComponent" 
+"MasterData" -->  "TubularComponent"
+"WorkProductComponent" -->  "TubularComponent"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "TubularComponent" -right-|>  "AbstractWPCGroupType"
 }

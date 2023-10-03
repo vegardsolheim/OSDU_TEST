@@ -1,6 +1,6 @@
 {
   "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Eonothem",
-  "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+  "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
   "acl": {
     "owners": [
       "{{DATA_OWNERS_GROUP}}"

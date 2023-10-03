@@ -27,15 +27,23 @@ b
 baid
 barite
 bbox
+bc
+bearden
 benchmarking
 bh
 bha
+bhct
+bhst
+bht
 bicubic
 binning
 biodegraded
 bioevent
 biostratigraphic
+biostratigraphically
 biostratigraphy
+biozone
+biozones
 bipm
 bluware
 bomford
@@ -49,6 +57,7 @@ bwobf
 bwoc
 bwow
 c
+cbl
 cc
 ccl
 ccs
@@ -59,6 +68,7 @@ centralizers
 checkshot
 checkshots
 checksum
+chlorides
 chron
 chronostratigraphic
 cmp
@@ -70,6 +80,7 @@ compressibility
 conc
 concatenated
 concatenating
+const
 coord
 coring
 corings
@@ -109,12 +120,14 @@ deprecated
 descriptors
 dh
 dhemw
+diacell
 dicom
 diffractions
 disambiguates
 discoverability
 discretisation
 discretised
+divisor
 dlis
 dms
 dotnet
@@ -157,6 +170,7 @@ exif
 extensible
 f
 facies
+fann
 favored
 fiber
 filtrate
@@ -181,7 +195,9 @@ geomorphology
 geosteering
 goc
 gp
+gps
 gr
+gradiometry
 grav
 greencyn
 grouptype
@@ -252,6 +268,7 @@ l
 lahee
 lb
 lbc
+lbf
 lbs
 lcm
 legaltags
@@ -280,8 +297,11 @@ md5
 metadata
 mf
 mfg
+microsphere
 min
 mitigations
+mixability
+mixable
 ml
 mm
 modeler
@@ -293,6 +313,8 @@ monotonically
 mpd
 mph
 mpp
+msds
+msdsid
 msl
 mudline
 multilook
@@ -333,6 +355,7 @@ p50
 p6
 packoffs
 paleocene
+palynology
 parameterization
 parameterized
 params
@@ -401,6 +424,7 @@ riserless
 rm
 rms
 rop
+rov
 rpm
 rrggbb
 rs
@@ -422,6 +446,7 @@ semver
 serialized
 sg
 shapefile
+shoetrack
 shotpoint
 shp
 shx
@@ -435,8 +460,12 @@ spacings
 specialisations
 specializations
 spline
+spm
+sq
+sqrt
 srd
 srn
+srtm
 ss
 ssl
 st
@@ -458,8 +487,10 @@ subsamples
 subsea
 superclass
 sv
+swellable
 t
 tabular
+taxa
 tct
 td
 templated
@@ -475,6 +506,8 @@ titlepage
 titration
 tl
 tls
+tocmd
+toctvd
 tol
 topdrive
 topologically
@@ -490,11 +523,13 @@ tti
 tubulars
 tuple
 turbidity
+tv
 tvd
 tvdss
 twt
 uad
 uint
+uncemented
 uncompressed
 unconformable
 unconformity
@@ -505,6 +540,7 @@ unevaluated
 unihead
 unitless
 unordered
+unpumped
 uo
 uom
 uomi
@@ -526,6 +562,7 @@ vertexes
 vh
 vibroseis
 visco
+viscometer
 viscosifier
 viscosities
 voidage
@@ -538,6 +575,7 @@ vti
 vv
 w
 watergun
+waterp
 wats
 wavelet
 wbe
@@ -560,6 +598,7 @@ wob
 woc
 workflows
 workover
+workstring
 wp
 wpc
 wt

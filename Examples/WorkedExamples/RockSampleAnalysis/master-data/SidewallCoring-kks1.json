@@ -75,7 +75,8 @@
       "VerticalMeasurement": 0.0,
       "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:LOG:",
-      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Logger's Depth."
+      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Logger's Depth.",
+      "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:KKS1:"
     },
     "ActivityTemplateID": "partition-id:master-data--ActivityTemplate:SidewallCoringActivity:",
     "Parameters": [

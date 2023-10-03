@@ -44,7 +44,7 @@ Formations.
 ## Stratigraphic Column Ranks
 
 The chrono-stratigraphic System and Series are represented as reference data (see reference data manifests). References
-to [`osdu:wks:reference-data--ChronoStratigraphic:1.0.0`](../../../../E-R/reference-data/ChronoStratigraphy.1.0.0.md)
+to [`osdu:wks:reference-data--ChronoStratigraphic:1.*.*`](../../../../E-R/reference-data/ChronoStratigraphy.1.1.0.md)
 are collected in the two `StratigraphicColumnRankInterpretation` records:
 
 ### Chrono-Stratigraphic Systems

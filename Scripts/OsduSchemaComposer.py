@@ -37,6 +37,9 @@ class OsduSchemaComposer(object):
         parser.add_argument('-app', action='store_true',
                             help='Run the OsduComposer via a User Interface.',
                             default=False)
+        parser.add_argument('-crs_manifest', action='store_true',
+                            help='Merge and order the EpsgManifestGenerator output into the CRS_CT.json manifest.',
+                            default=False)
         parser.add_argument('-e', type=str,
                             help='The entity name to compose (must match a file name with the same name); '
                                  'no argument: generate all schemas',
@@ -377,13 +380,26 @@ class OsduSchemaComposer(object):
                                               key=functools.cmp_to_key(SemanticVersionComparison.compare))
                 incremental_versions = list(reversed(incremental_versions))
                 names[name] = incremental_versions
-
+        # Next, the group-type migrations
+        self.__group_type_migrations(names)
         for entity, item in self.entity_dependencies.items():
             name = Constants.entity_name_from_entity_version(entity)
             if versions := names.get(name, []):
                 item[Constants.SUPERSEDED_BY_LATEST] = versions[0]
                 if idx := versions.index(entity) if entity in versions else None:
                     item[Constants.SUPERSEDED_BY] = versions[max(idx - 1, 0)]
+
+    def __group_type_migrations(self, names):
+        for entity, dep in self.entity_dependencies.items():
+            if superseding := dep.get(Constants.SUPERSEDING):
+                old_name = superseding.split(':')[2]
+                items = names.get(old_name)
+                new_name = dep.get(Constants.SYS_KIND)
+                if items and new_name:
+                    items.insert(0, '.'.join(new_name.split(':')[2:]))
+                    names[old_name] = items
+                else:
+                    Logger.log_error_or_warning(f'Error superseding {old_name} with {new_name}')
 
     @staticmethod
     def __get_group_from_entity(entity: str):
@@ -412,6 +428,7 @@ class OsduSchemaComposer(object):
         self.__extract_side_car_info()
         self.__process(self.raw_schema, my_dependencies, my_relations, self.entity_info.entity_type)
         deprecated = self.raw_schema.get(Constants.DESCRIPTION, '').startswith(Constants.DEPRECATED)
+        superseding = self.raw_schema.get(Constants.X_OSDU_SUPERSEDING_KIND)
         self.entity_dependencies[self.entity_info.entity_version()] = {EntityDependencies.ED_DEPENDENCIES: my_dependencies,
                                                                        'inherited_from': self.inherited_from,
                                                                        EntityDependencies.RELATIONS: my_relations,
@@ -419,11 +436,12 @@ class OsduSchemaComposer(object):
                                                                        'group': self.entity_info.group_type}
         if deprecated:
             self.entity_dependencies[self.entity_info.entity_version()][Constants.DEPRECATED] = True
+        if superseding:
+            self.entity_dependencies[self.entity_info.entity_version()][Constants.SUPERSEDING] = superseding
         for dep in my_dependencies:
             path = Utility.get_authoring_path(dep)
             if not os.path.isfile(path):
                 Logger.log_error_or_warning(f'Error: referencing a non existing schema fragment: {dep}')
-
                 return False
         return True
 
@@ -1113,7 +1131,8 @@ class OsduSchemaComposer(object):
             if dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE
                and self.__is_reference_data_type(dep)
                and dep.get('superseded_by', fn) == fn  # only use the latest semantic version
-               and not dep.get(Constants.DEPRECATED, False)
+               # and not dep.get(Constants.DEPRECATED, False)  # disabled because we need to be able to look up old
+               # values
         ]
         increment = self.__nof_schemas / (5 * len(ref_value_types))
         ref_value_types = sorted(ref_value_types)  # deterministic start sequence
@@ -1293,7 +1312,7 @@ class OsduSchemaComposer(object):
         """Check for special types, which need on-demand, on-the-fly extensions like GeoJSON with OSDU properties"""
         if Constants.GEO_JSON_OSDU_PROPERTIES in path or Constants.ANY_CRS_GEO_JSON_OSDU_PROPERTIES in path:
             properties_block = self.raw_schema.get(Constants.PROPERTIES, {}). \
-                get('features', {}). \
+                get(Constants.GEO_JSON_FEATURES, {}). \
                 get(Constants.ITEMS, {}). \
                 get(Constants.PROPERTIES, {}). \
                 get(Constants.PROPERTIES, {}). \
@@ -1301,8 +1320,9 @@ class OsduSchemaComposer(object):
                 get(Constants.ITEMS, {}).get(Constants.ANY_OF)
             if properties_block is not None:
                 fragments = self.__find_geo_json_fragments(os.path.dirname(path))
-                self.raw_schema[Constants.PROPERTIES]['features'][Constants.ITEMS][Constants.PROPERTIES][
-                    Constants.PROPERTIES][Constants.ONE_OF][-1][Constants.ITEMS][Constants.ANY_OF] = fragments
+                self.raw_schema[Constants.PROPERTIES][Constants.GEO_JSON_FEATURES][Constants.ITEMS][
+                    Constants.PROPERTIES][Constants.PROPERTIES][Constants.ONE_OF][-1][Constants.ITEMS][
+                    Constants.ANY_OF] = fragments
 
     @staticmethod
     def __find_geo_json_fragments(target_path: str) -> list:

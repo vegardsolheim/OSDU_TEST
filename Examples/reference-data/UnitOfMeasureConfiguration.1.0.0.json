@@ -35,9 +35,9 @@
     "ResourceHostRegionIDs": [
       "namespace:reference-data--OSDURegion:AWSEastUSA:"
     ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Name": "Example Name",
@@ -58,7 +58,7 @@
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
     "CommitDate": "2021-02-08T21:36:40-05:00",
-    "ParentConfigurationID": "namespace:reference-data--UnitOfMeasureConfiguration:SomeUniqueUnitOfMeasureConfigurationID:",
+    "ParentConfigurationID": "namespace:reference-data--UnitOfMeasureConfiguration:Shell-ShellUoMConfig:",
     "Configurations": [
       {
         "Name": "Diameter",

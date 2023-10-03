@@ -50,13 +50,16 @@ Well  →  FacilitySpecifications[].UnitOfMeasureID
 Wellbore  →  FacilitySpecifications[].UnitOfMeasureID
 }
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+CementJob  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 Coring  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 HoleSection  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 IsolatedInterval  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 PPFGDataset  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 PerforationInterval  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 PerforationJob  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+RockImage  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 RockSample  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
@@ -90,6 +93,7 @@ FluidsProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 FluidsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 GeoPoliticalEntity  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 GeometricTargetSet  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+GravityMagneticAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 HoleSection  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 IsolatedInterval  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 ModelFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -143,6 +147,7 @@ BHARun  →  ProjectSpecifications[].UnitOfMeasureID
 ConnectedSourceDataJob  →  ProjectSpecifications[].UnitOfMeasureID
 ConnectedSourceRegistryEntry  →  ProjectSpecifications[].UnitOfMeasureID
 EvaluationPlan  →  ProjectSpecifications[].UnitOfMeasureID
+GravityMagneticAcquisitionSurvey  →  ProjectSpecifications[].UnitOfMeasureID
 RigUtilization  →  ProjectSpecifications[].UnitOfMeasureID
 Seismic2DInterpretationSet  →  ProjectSpecifications[].UnitOfMeasureID
 Seismic3DInterpretationSet  →  ProjectSpecifications[].UnitOfMeasureID
@@ -157,6 +162,7 @@ abstract "AbstractProjectActivity" <<Abstraction>> {
 ConnectedSourceDataJob  →  Parameters[].DataQuantityParameterUOMID
 ConnectedSourceRegistryEntry  →  Parameters[].DataQuantityParameterUOMID
 Coring  →  Parameters[].DataQuantityParameterUOMID
+GravityMagneticAcquisitionSurvey  →  Parameters[].DataQuantityParameterUOMID
 Seismic2DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID
 Seismic3DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID
 SeismicAcquisitionSurvey  →  Parameters[].DataQuantityParameterUOMID
@@ -174,6 +180,7 @@ SeismicFieldTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalUnitI
 SeismicLineGeometry  →  FirstLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicLineGeometry  →  LastLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalUnitID
+SeismicTraceNavigation  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Wellbore  →  GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
 Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
 }
@@ -194,6 +201,8 @@ Activity  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 Activity  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 AquiferInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 AquiferInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+CementJob  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+CementJob  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 ColumnBasedTable  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 ColumnBasedTable  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 DataQuality  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID

@@ -78,11 +78,11 @@ class MainExampleGenerator(object):
             self.__suppress_known_errors = True
         else:
             arguments = ExampleGeneratorArguments()
+        self.__cache_geo_json_properties_schemas()
         AllSchemaProperties.reset()
         ReferenceValueExamples.reset()
         ReferenceValueExamples.initialize()
         self.__errors = len(Logger.ERRORS)
-        self.fragments = {}
         if just_initialize:
             return
         all_entities = self.__all_example_entities()
@@ -238,14 +238,23 @@ class MainExampleGenerator(object):
                 print('Manifest schema validation passed, analysing manifest components.')
                 self.__validate_manifest(record)
             else:
-                app = AllSchemaProperties(schema)
-                app.scan_record(record, MainExampleGenerator.RECORD_IN_CONTEXT)
-                print(f"The record {os.path.basename(record.get(Constants.SYS_ID, '(with no id)'))}"
-                      f" was successfully validated against schema {os.path.basename(path)}.")
+                self.__scan_for_gratuitous_properties(validator, schema, record, path)
 
         else:
             msg = f"Error in {path}; record id: {record.get(Constants.SYS_ID, 'No id found')}"
             Logger.log_error_or_warning(msg)
+
+    @staticmethod
+    def __scan_for_gratuitous_properties(validator: ExampleValidator, schema: dict, record, path: str):
+        app = AllSchemaProperties(schema)
+        app.scan_record(record, MainExampleGenerator.RECORD_IN_CONTEXT)
+        for kind, fragments in validator.geo_json_properties_fragments().items():
+            if sub_schema := validator.geo_json_properties_schemas().get(kind):
+                app = AllSchemaProperties(sub_schema)
+                for fragment in fragments:
+                    app.scan_record(fragment, MainExampleGenerator.RECORD_IN_CONTEXT + ' {AnyCrs}GeoJSON')
+        print(f"The record {os.path.basename(record.get(Constants.SYS_ID, '(with no id)'))}"
+              f" was successfully validated against schema {os.path.basename(path)}.")
 
     @staticmethod
     def __match_generic_kind(schema: dict, record: dict):
@@ -430,3 +439,13 @@ class MainExampleGenerator(object):
                 paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, f'{entity}*')
             result.extend(paths)
         return result
+
+    @staticmethod
+    def __cache_geo_json_properties_schemas():
+        gj_dict = {}
+        for path in Utility.find_files([*Constants.GENERATED_FOLDER, Constants.ABSTRACT],
+                                       Constants.SCHEMA_ROOT, 'AbstractGeoJson.Properties*'):
+            schema = Utility.load_json(path)
+            if kind := schema.get(Constants.X_SCHEMA_SOURCE):
+                gj_dict[kind] = SelfContainedSchema.clean(schema, True)
+        ExampleValidator.initialize_geo_json_property_schemas(gj_dict)

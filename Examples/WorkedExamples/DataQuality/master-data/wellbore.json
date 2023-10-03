@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--Wellbore:8816",
-  "kind": "osdu:wks:master-data--Wellbore:1.4.0",
+  "kind": "osdu:wks:master-data--Wellbore:1.5.0",
   "version": 1621149020029332,
   "acl": {
     "owners": [
@@ -92,7 +92,7 @@
         "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PlugBackDepth:",
         "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MeasuredDepth:",
         "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-        "VerticalReferenceID": "Example VerticalReferenceID"
+        "VerticalReferenceID": "Measured_From"
       },
       {
         "VerticalMeasurementID": "KB",
@@ -100,7 +100,7 @@
         "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:KellyBushing:",
         "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MeasuredDepth:",
         "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-        "VerticalReferenceID": "Example VerticalReferenceID"
+        "VerticalReferenceID": "Measured_From"
       }
     ],
     "DefaultVerticalMeasurementID": "Measured_From",

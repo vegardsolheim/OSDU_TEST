@@ -11,6 +11,7 @@ Describes the boundary relation of a body with surrounding stratigraphic units: 
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [BoundaryRelationType.1.0.0.xlsx](../../ReferenceValues/Published/BoundaryRelationType.1.0.0.xlsx)
+* **Migration Guide (M20)** [`osdu:wks:reference-data--BoundaryRelationType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--BoundaryRelationType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-BoundaryRelationType.1.0.0.xlsx](../../Proposals/reference-data/schema-BoundaryRelationType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BoundaryRelationType.1.0.0.json](../../Authoring/reference-data/BoundaryRelationType.1.0.0.json)
 * Link to &rarr; [Generated Schema BoundaryRelationType.1.0.0.json](../../Generated/reference-data/BoundaryRelationType.1.0.0.json)
@@ -131,13 +132,16 @@ Describes the boundary relation of a body with surrounding stratigraphic units: 
 
 * Status: Published
 * Governance: FIXED
-* The table below shows all 2 values in the reference-values repository's manifest.
+* The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [BoundaryRelationType](../../ReferenceValues/Manifests/reference-data/FIXED/BoundaryRelationType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [BoundaryRelationType.1.0.0.xlsx](../../ReferenceValues/Published/BoundaryRelationType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--BoundaryRelationType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Conformable|Conformable|Conformable|-|Unbroken deposition, no break or hiatus. The surface strata resulting is called a conformity.|Workbook Published/BoundaryRelationType.1.0.0.xlsx; commit SHA b751e829.|2022-01-07T08:21:42+00:00|
+|Fault|Fault|Fault|-|A boundary or contact between two rock layers that has been disrupted or offset by a fault|Workbook ReferenceValues/Published/BoundaryRelationType.1.0.0.xlsx; commit SHA ca433353.|2023-08-17T15:06:33+00:00|
+|NormalFault|NormalFault|Normal Fault|-|A boundary formed by extensional stress|Workbook ReferenceValues/Published/BoundaryRelationType.1.0.0.xlsx; commit SHA ca433353.|2023-08-17T15:06:33+00:00|
+|ReverseFault|ReverseFault|Reverse Fault|-|A boundary formed by compressional stress, which causes the rock layers to shorten and thicken, resulting in older rocks overlying younger at the fault boundary|Workbook ReferenceValues/Published/BoundaryRelationType.1.0.0.xlsx; commit SHA ca433353.|2023-08-17T15:06:33+00:00|
 |Unconformable|Unconformable|Unconformable|-|Period of erosion/non-deposition. The surface stratum resulting is called an unconformity|Workbook Published/BoundaryRelationType.1.0.0.xlsx; commit SHA b751e829.|2022-01-07T08:21:42+00:00|
 
 

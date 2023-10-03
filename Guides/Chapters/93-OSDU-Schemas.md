@@ -53,7 +53,8 @@ types[^2].
 
 It is safe to follow the OSDU naming convention which uses for
 
-1. schema authority lower case, e.g., osdu;
+1. schema authority lower case, e.g., osdu - **Exception:** the schema authority `system-meta-data`
+   is a reserved authority code for system metadata indexing and **_shall never be used_** by ordinary data schemas.
 2. schema source lower case, e.g., wks;
 3. group-type in lower case words, separated by dash (aka. kebab-case)
 4. entity-type name in PascalCase, i.e., each word capitalized. When the entity-type name contains abbreviations, this
@@ -607,7 +608,11 @@ Index extensibility is configurable by platform owners/operators via reference v
 The mechanism is explained with worked examples in the 
 [IndexExtensions section](../../Examples/WorkedExamples/IndexExtensions/README.md). For troubleshooting hints, please 
 refer to the 
-[Indexer Service Tutorial](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexerService.md).
+[Indexer Service Tutorial](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexerService.md) or the dedicated section for 
+[Index Augmentation](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexAugmenter.md).
+
+> **Note:**  Using regular expressions in `RelatedConditionMatches` is only supported in Milestone M21 (v0.24.*) and
+> later.
 
 ---
 

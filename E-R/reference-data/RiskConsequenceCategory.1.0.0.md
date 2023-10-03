@@ -166,6 +166,7 @@ Consequence category of the risk for possible effects on Asset, Business & Reput
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | ConsequenceCategoryID | one |  |
 | Referred to by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | ConsequenceCategoryID | one |  |
+| Referred to by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | ConsequenceCategoryID | one |  |
 | Referred to by | [RiskConsequenceSubCategory.1.0.0](RiskConsequenceSubCategory.1.0.0.md) | RiskConsequenceCategoryID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

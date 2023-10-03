@@ -191,7 +191,7 @@
         "Fluid[].TemperatureFlowLine",
         "Fluid[].TemperatureViscosity",
         "Fluid[].FiltrateTemperatureHthp",
-        "Fluid[].TemperatureRheometer"
+        "Fluid[].Rheometer[].TemperatureRheometer"
       ]
     },
     {

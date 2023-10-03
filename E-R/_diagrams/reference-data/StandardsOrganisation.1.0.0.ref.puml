@@ -35,7 +35,9 @@ BHARun  →  ProjectNames[].DefinitionOrganisationID
 ConnectedSourceDataJob  →  ProjectNames[].DefinitionOrganisationID
 ConnectedSourceRegistryEntry  →  ProjectNames[].DefinitionOrganisationID
 EvaluationPlan  →  ProjectNames[].DefinitionOrganisationID
+GravityMagneticAcquisitionSurvey  →  ProjectNames[].DefinitionOrganisationID
 IsolatedInterval  →  FacilityNameAliases[].DefinitionOrganisationID
+PhysicalMedia  →  NameAliases[].DefinitionOrganisationID
 Rig  →  FacilityNameAliases[].DefinitionOrganisationID
 RigUtilization  →  ProjectNames[].DefinitionOrganisationID
 Seismic2DInterpretationSet  →  ProjectNames[].DefinitionOrganisationID
@@ -68,6 +70,7 @@ FluidsProgram  →  NameAliases[].DefinitionOrganisationID
 FluidsReport  →  NameAliases[].DefinitionOrganisationID
 GeoPoliticalEntity  →  NameAliases[].DefinitionOrganisationID
 GeometricTargetSet  →  NameAliases[].DefinitionOrganisationID
+GravityMagneticAcquisitionSurvey  →  NameAliases[].DefinitionOrganisationID
 HoleSection  →  NameAliases[].DefinitionOrganisationID
 IsolatedInterval  →  NameAliases[].DefinitionOrganisationID
 ModelFeature  →  NameAliases[].DefinitionOrganisationID
@@ -113,6 +116,8 @@ ActivityType  →  NameAlias[].DefinitionOrganisationID
 AdditiveRole  →  NameAlias[].DefinitionOrganisationID
 AdditiveType  →  NameAlias[].DefinitionOrganisationID
 AgreementType  →  NameAlias[].DefinitionOrganisationID
+AirborneClearanceMethod  →  NameAlias[].DefinitionOrganisationID
+AirborneInstrumentation  →  NameAlias[].DefinitionOrganisationID
 AliasNameType  →  NameAlias[].DefinitionOrganisationID
 AliasNameTypeClass  →  NameAlias[].DefinitionOrganisationID
 AnisotropyType  →  NameAlias[].DefinitionOrganisationID
@@ -123,6 +128,10 @@ AzimuthReferenceType  →  NameAlias[].DefinitionOrganisationID
 BasinType  →  NameAlias[].DefinitionOrganisationID
 BhaStatus  →  NameAlias[].DefinitionOrganisationID
 BinGridDefinitionMethodType  →  NameAlias[].DefinitionOrganisationID
+BiostratigraphicCountMethods  →  NameAlias[].DefinitionOrganisationID
+BiostratigraphicDiscipline  →  NameAlias[].DefinitionOrganisationID
+BiostratigraphicEventType  →  NameAlias[].DefinitionOrganisationID
+Biozone  →  NameAlias[].DefinitionOrganisationID
 BitDullCode  →  NameAlias[].DefinitionOrganisationID
 BitReasonPulled  →  NameAlias[].DefinitionOrganisationID
 BitType  →  NameAlias[].DefinitionOrganisationID
@@ -131,7 +140,34 @@ BoundaryRelationType  →  NameAlias[].DefinitionOrganisationID
 CalculationMethodType  →  NameAlias[].DefinitionOrganisationID
 CatalogMapStateType  →  NameAlias[].DefinitionOrganisationID
 CellShapeType  →  NameAlias[].DefinitionOrganisationID
+CementConstantGasMethod  →  NameAlias[].DefinitionOrganisationID
+CementEvalLogType  →  NameAlias[].DefinitionOrganisationID
+CementExcessVolCalcMethod  →  NameAlias[].DefinitionOrganisationID
+CementFluidProductName  →  NameAlias[].DefinitionOrganisationID
+CementFluidType  →  NameAlias[].DefinitionOrganisationID
+CementGasFoamType  →  NameAlias[].DefinitionOrganisationID
+CementJobQuality  →  NameAlias[].DefinitionOrganisationID
 CementJobType  →  NameAlias[].DefinitionOrganisationID
+CementMassUnitType  →  NameAlias[].DefinitionOrganisationID
+CementMixFluidType  →  NameAlias[].DefinitionOrganisationID
+CementMudType  →  NameAlias[].DefinitionOrganisationID
+CementPlacementMethod  →  NameAlias[].DefinitionOrganisationID
+CementPlugBaseSupportType  →  NameAlias[].DefinitionOrganisationID
+CementPlugStatusType  →  NameAlias[].DefinitionOrganisationID
+CementPlugType  →  NameAlias[].DefinitionOrganisationID
+CementPumpEquipmentType  →  NameAlias[].DefinitionOrganisationID
+CementPumpThroughEquipmentType  →  NameAlias[].DefinitionOrganisationID
+CementShoeTestType  →  NameAlias[].DefinitionOrganisationID
+CementSlurryClass  →  NameAlias[].DefinitionOrganisationID
+CementSlurryMixMethod  →  NameAlias[].DefinitionOrganisationID
+CementSlurryType  →  NameAlias[].DefinitionOrganisationID
+CementSqueezeMethod  →  NameAlias[].DefinitionOrganisationID
+CementSqueezeObjective  →  NameAlias[].DefinitionOrganisationID
+CementSqueezeType  →  NameAlias[].DefinitionOrganisationID
+CementStageType  →  NameAlias[].DefinitionOrganisationID
+CementTOCLocateMethod  →  NameAlias[].DefinitionOrganisationID
+CementToolType  →  NameAlias[].DefinitionOrganisationID
+ChronoStratigraphicScheme  →  NameAlias[].DefinitionOrganisationID
 ChronoStratigraphy  →  NameAlias[].DefinitionOrganisationID
 CollectionPurpose  →  NameAlias[].DefinitionOrganisationID
 ColumnBasedTableType  →  NameAlias[].DefinitionOrganisationID
@@ -173,11 +209,18 @@ FacilityStateType  →  NameAlias[].DefinitionOrganisationID
 FacilityType  →  NameAlias[].DefinitionOrganisationID
 FaultThrowType  →  NameAlias[].DefinitionOrganisationID
 FeatureType  →  NameAlias[].DefinitionOrganisationID
+FluidAdditiveConcUnitOfMeasure  →  NameAlias[].DefinitionOrganisationID
+FluidAdditiveConcentrationType  →  NameAlias[].DefinitionOrganisationID
+FluidAdditiveFormulationType  →  NameAlias[].DefinitionOrganisationID
+FluidAdditiveName  →  NameAlias[].DefinitionOrganisationID
+FluidAdditiveUnitOfMeasure  →  NameAlias[].DefinitionOrganisationID
 FluidContactType  →  NameAlias[].DefinitionOrganisationID
+FluidDensityMeasurementMethod  →  NameAlias[].DefinitionOrganisationID
 FluidPhaseType  →  NameAlias[].DefinitionOrganisationID
 FluidPropertyFacetName  →  NameAlias[].DefinitionOrganisationID
 FluidPropertyName  →  NameAlias[].DefinitionOrganisationID
 FluidRheologicalModelType  →  NameAlias[].DefinitionOrganisationID
+FluidRheometerTempDirection  →  NameAlias[].DefinitionOrganisationID
 FluidRole  →  NameAlias[].DefinitionOrganisationID
 FluidType  →  NameAlias[].DefinitionOrganisationID
 FormationIntegrityPressureDataSource  →  NameAlias[].DefinitionOrganisationID
@@ -185,6 +228,8 @@ FormationIntegritySurfacePressureDataSource  →  NameAlias[].DefinitionOrganisa
 FormationIntegrityTestResult  →  NameAlias[].DefinitionOrganisationID
 FormationIntegrityTestType  →  NameAlias[].DefinitionOrganisationID
 FormationPressureTestType  →  NameAlias[].DefinitionOrganisationID
+FossilPreservation  →  NameAlias[].DefinitionOrganisationID
+FossilRecovery  →  NameAlias[].DefinitionOrganisationID
 GasReadingType  →  NameAlias[].DefinitionOrganisationID
 GeoPoliticalEntityType  →  NameAlias[].DefinitionOrganisationID
 GeoReferencedImageType  →  NameAlias[].DefinitionOrganisationID
@@ -194,6 +239,8 @@ GrainDensityMeasurementType  →  NameAlias[].DefinitionOrganisationID
 GrainSizeAnalysisMethod  →  NameAlias[].DefinitionOrganisationID
 GrainSizeClassification  →  NameAlias[].DefinitionOrganisationID
 GrainSizeClassificationScheme  →  NameAlias[].DefinitionOrganisationID
+GravityMagneticAcquisitionPlatform  →  NameAlias[].DefinitionOrganisationID
+GravityMagneticDataAcquisitionType  →  NameAlias[].DefinitionOrganisationID
 HeaderKeyName  →  NameAlias[].DefinitionOrganisationID
 IjkCellFace  →  NameAlias[].DefinitionOrganisationID
 ImageLightingCondition  →  NameAlias[].DefinitionOrganisationID
@@ -205,7 +252,11 @@ InSARProcessingType  →  NameAlias[].DefinitionOrganisationID
 IndexPropertyPathConfiguration  →  NameAlias[].DefinitionOrganisationID
 IndexableElement  →  NameAlias[].DefinitionOrganisationID
 InterpolationMethod  →  NameAlias[].DefinitionOrganisationID
+IsolatedIntervalCementOption  →  NameAlias[].DefinitionOrganisationID
+IsolatedIntervalClassification  →  NameAlias[].DefinitionOrganisationID
+IsolatedIntervalIsolationMechanism  →  NameAlias[].DefinitionOrganisationID
 IsolatedIntervalType  →  NameAlias[].DefinitionOrganisationID
+IsolatedIntervalZoneAccessMechanism  →  NameAlias[].DefinitionOrganisationID
 KDirectionType  →  NameAlias[].DefinitionOrganisationID
 LaheeClass  →  NameAlias[].DefinitionOrganisationID
 LegalStatus  →  NameAlias[].DefinitionOrganisationID
@@ -231,6 +282,7 @@ ObligationType  →  NameAlias[].DefinitionOrganisationID
 OperatingEnvironment  →  NameAlias[].DefinitionOrganisationID
 OrderingCriteriaType  →  NameAlias[].DefinitionOrganisationID
 OrganisationType  →  NameAlias[].DefinitionOrganisationID
+OsduDomain  →  NameAlias[].DefinitionOrganisationID
 PPFGContextType  →  NameAlias[].DefinitionOrganisationID
 PPFGCurveFamily  →  NameAlias[].DefinitionOrganisationID
 PPFGCurveLithoType  →  NameAlias[].DefinitionOrganisationID
@@ -409,6 +461,7 @@ WorkflowUsageType  →  NameAlias[].DefinitionOrganisationID
 abstract "AbstractWPCGroupType" <<Abstraction>> {
 Activity  →  NameAliases[].DefinitionOrganisationID
 AquiferInterpretation  →  NameAliases[].DefinitionOrganisationID
+CementJob  →  NameAliases[].DefinitionOrganisationID
 ColumnBasedTable  →  NameAliases[].DefinitionOrganisationID
 DataQuality  →  NameAliases[].DefinitionOrganisationID
 Document  →  NameAliases[].DefinitionOrganisationID
@@ -478,6 +531,9 @@ WellboreTrajectory  →  NameAliases[].DefinitionOrganisationID
 }
 package "reference-data Entities" as ReferenceData <<frame>>
 {
+class "FluidAdditiveName" <<reference-data>> {
+VendorOrganisationID
+}
 class "LogCurveType" <<reference-data>> {
 AcquisitionCompanyID
 }

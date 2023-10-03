@@ -8,7 +8,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":4.4482216152605,\"c\":0.00064516,\"d\":0.0},\"symbol\":\"psi\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:psi:",
       "propertyNames": [
-        "RCAMeasurements[].Conditions.Pressure"
+        "RoutineCoreAnalysis.RCAMeasurements[].Conditions.Pressure"
       ]
     },
     {
@@ -17,7 +17,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"K\",\"baseMeasurement\":{\"ancestry\":\"K\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:K:",
       "propertyNames": [
-        "RCAMeasurements[].Conditions.Temperature"
+        "RoutineCoreAnalysis.RCAMeasurements[].Conditions.Temperature"
       ]
     },
     {
@@ -36,7 +36,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1e-15,\"c\":1.01325,\"d\":0.0},\"symbol\":\"mD\",\"baseMeasurement\":{\"ancestry\":\"L2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:mD:",
       "propertyNames": [
-        "RCAMeasurements[].Permeability"
+        "RoutineCoreAnalysis.RCAMeasurements[].Permeability"
       ]
     },
     {
@@ -45,7 +45,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.01,\"c\":1.0,\"d\":0.0},\"symbol\":\"%\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:%25:",
       "propertyNames": [
-        "RCAMeasurements[].Porosity"
+        "RoutineCoreAnalysis.RCAMeasurements[].Porosity"
       ]
     },
     {
@@ -54,7 +54,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1000.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"g/cm3\",\"baseMeasurement\":{\"ancestry\":\"M/L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:g%2Fcm3:",
       "propertyNames": [
-        "RCAMeasurements[].GrainDensity"
+        "RoutineCoreAnalysis.GrainDensity"
       ]
     }
   ],
@@ -147,7 +147,8 @@
       "VerticalMeasurement": 0.0,
       "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
-      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
+      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth.",
+      "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:KKS1:"
     },
     "AnalysisDate": "2012-12-29",
     "TopDepth": 2423.26,

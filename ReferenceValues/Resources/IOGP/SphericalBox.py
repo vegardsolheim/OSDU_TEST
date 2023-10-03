@@ -113,20 +113,23 @@ class SphericalBox2(object):
     def extend_box(self, other):
         if not isinstance(other, SphericalBox2):
             return self
+        # No wrapping at the poles, extend to the minimum bottom_left and maximum top_right corners
         y0 = min(self.bottom_left.Y, other.bottom_left.Y)
         y1 = max(self.top_right.Y, other.top_right.Y)
-        x00 = self.bottom_left.X
-        if self.wraps_right_left:
+        # Compare west boundaries (stored in "left"). The extended box always starts with the smallest west longitude
+        # also in case the box crosses the antimeridian (in which case the "right longitude" is smaller than
+        # the "left", e.g., left=+170, right=-170)
+        x0 = min(self.bottom_left.X, other.bottom_left.X)
+        # Compare east boundaries (stored in "right"). Ensure continuity of longitudes in case antimeridian is crossed
+        # in 1 or both boxes by temporarily adding 360 (such that "max" finds the most east boundary).
+        x00 = self.top_right.X
+        if self.wraps_right_left:  #  antimeridian crossing: add 360 to the top_right
             x00 += 360
         x10 = other.top_right.X
-        if other.wraps_right_left:
+        if other.wraps_right_left:  # antimeridian crossing: add 360 to the top_right
             x10 += 360
-        x0 = min(x00, x10)
-        x1 = max(x00, x10)
-        if x1 > 360:
-            xn = x0  # prepare swap x1, x0
-            x0 = x1-360
-            x1 = xn
+        x1 = max(x00, x10)  # take the largest east longitude as top
+        if x1 > 180: x1 = round(x1 - 360, 5) # re-create the antimeridian crossing; avoid random digits.
         return SphericalBox2(Point2(x0, y0), Point2(x1, y1))
 
     def intersect(self, other):

@@ -1,6 +1,6 @@
 {
   "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic",
-  "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+  "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.1.0",
   "acl": {
     "owners": [
       "{{DATA_OWNERS_GROUP}}"

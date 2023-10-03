@@ -11,7 +11,7 @@ This site is used to maintain the OSDU resource type schemas. The sketch below d
 
 The latest incarnation ot the OsduSchemaComposer.py combines all the individual components as described below. It runs via a user interface and is simply invoked by the command 
 ```shell
-python OsduSchemaComposer.py -all
+python OsduSchemaComposer.py -app
 ```
 
 which launches this interface:<br>

@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--IsolatedInterval:11000091175501.1",
-  "kind": "osdu:wks:master-data--IsolatedInterval:1.1.0",
+  "kind": "osdu:wks:master-data--IsolatedInterval:1.2.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -140,6 +140,12 @@
       "partition-id:master-data--WellboreOpening:11000091175501.A.3:",
       "partition-id:master-data--WellboreOpening:11000091175501.A.4:"
     ],
+    "IsCommingled": false,
+    "ClassificationID": "namespace:reference-data--IsolatedIntervalClassification:SweetOilProduction:",
+    "TubularAssemblyTypeID": "namespace:reference-data--TubularAssemblyType:CompletionStringLong:",
+    "CementOptionID": "namespace:reference-data--IsolatedIntervalCementOption:Cemented:",
+    "ZoneAccessMechanismID": "namespace:reference-data--IsolatedIntervalZoneAccessMechanism:TubingConveyedPerforation:",
+    "IsolationMechanismID": "namespace:reference-data--IsolatedIntervalIsolationMechanism:InflatablePackers:",
     "ExtensionProperties": {}
   }
 }

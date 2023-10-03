@@ -936,6 +936,11 @@ class EpsgManifestGenerator(object):
                                  'requires a value "*" for "all" or a keyword search query value. '
                                  'An absent -doBoundCRSs argument does not alter the catalog result.',
                             default=None)
+        parser.add_argument('-doDynamicWKT', '--doDynamicWKT',
+                            action='store_true',
+                            help='By default the EpsgManifestGenerator will use lookup tables to extract ESRI WKT for both CRS and CTs'
+                                 'By adding the argument "-doDynamicWKT", Esri WKT gets generated dynamically for every CRS and CT. No use of lookup tables.',
+                            default=None)
         parser.add_argument('-crs', type=str,
                             help='Single CRS catalog augmentation; the EPSG code of the CRS',
                             default=None)
@@ -971,6 +976,7 @@ class EpsgManifestGenerator(object):
         self.chunk_count = 0
         self.desired_catalog = None
         arguments = parser.parse_args()
+        self.doDynamicWKT = arguments.doDynamicWKT
         self.eb_crs_name = arguments.ebcrsname
         self.esri = EsriWkt.EsriWkt()
         if arguments.check:
@@ -1902,8 +1908,15 @@ class EpsgManifestGenerator(object):
         preferred = family.PreferredUsage()
         preferred.name = fmt.format(joiner.join(extent_names))
         preferred.extent = family.PreferredExtent()
-        preferred.extent.name = fmt.format(joiner.join(extent_names))
-        preferred.extent.description = fmt.format(joiner.join(descriptions))
+        extent_names_no_dupes = list(set(extent_names))
+        if len(extent_names_no_dupes) == 1:
+            # Remove duplicated extents from preferred if multiple usages have the same
+            # (no need to do this check for scopes, only for extent)
+            preferred.extent.name = extent_names_no_dupes[0]
+            preferred.extent.description = descriptions[0]
+        else:
+            preferred.extent.name = fmt.format(joiner.join(extent_names))
+            preferred.extent.description = fmt.format(joiner.join(descriptions))
         if sb:
             preferred.extent.bounding_box_east_bound_longitude = sb.top_right.X
             preferred.extent.bounding_box_west_bound_longitude = sb.bottom_left.X
@@ -1996,7 +2009,7 @@ class EpsgManifestGenerator(object):
     def __create_lb_pr(self, authority: str, code: str , kind: str) -> Union[str, None]:
         pr = None
         info = self.esri.LOOKUP_CRS.get(code)
-        if info is not None:
+        if self.doDynamicWKT is None and info is not None:
             wkt = info.get('wkt')
             name = info.get('name')
             if wkt is not None and name is not None:
@@ -2005,11 +2018,12 @@ class EpsgManifestGenerator(object):
                                                        auth_code, self.PR_VERSION)
                 pr = json.dumps(lb.to_dict(), sort_keys=True, separators=(',', ':'))
         else:
-            if kind == 'projected': 
-                wkt = EsriWktDynamicGenerator.get_esri_for_crs(GeoRepository.HEADERS, EpsgManifestGenerator.CRS,GeoRepository.GEO_REPOSITORY_URL_ROOT,code)
+            auth_code = PersistableReference.AuthorityCode(authority, code)
+            if kind != 'geocentric':
+                wkt = EsriWktDynamicGenerator.get_esri_for_crs(GeoRepository.HEADERS, EpsgManifestGenerator.CRS,
+                                                            GeoRepository.GEO_REPOSITORY_URL_ROOT,auth_code)
                 if wkt is not None:
                     name = wkt.split(',')[0].split('"')[1].strip('\\')
-                    auth_code = PersistableReference.AuthorityCode(authority, code)
                     lb = PersistableReference.LateBoundCRS(name, PersistableReference.HorzLateBoundCRSType.LBC, wkt,
                                                            auth_code, self.PR_VERSION)
                     pr = json.dumps(lb.to_dict(), sort_keys=True, separators=(',', ':'))
@@ -2037,7 +2051,7 @@ class EpsgManifestGenerator(object):
             pr.ver = self.PR_VERSION
         else:
             info = self.esri.LOOKUP_TRF.get(code) 
-            if info is not None:
+            if self.doDynamicWKT is None and info is not None:
                 wkt = info.get('wkt')
                 name = info.get('name')
                 if wkt is not None and name is not None:

@@ -54,6 +54,7 @@ FluidsProgram  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 FluidsReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GeometricTargetSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 HoleSection  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 IsolatedInterval  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ModelFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
@@ -96,6 +97,7 @@ Manifest  →  WorkProductComponents[].TechnicalAssurances[].Reviewers[].RoleTyp
 abstract "AbstractWPCGroupType" <<Abstraction>> {
 Activity  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 AquiferInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+CementJob  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ColumnBasedTable  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 DataQuality  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Document  →  TechnicalAssurances[].Reviewers[].RoleTypeID

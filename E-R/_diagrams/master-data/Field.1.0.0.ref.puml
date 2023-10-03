@@ -47,6 +47,7 @@ FluidsProgram  →  GeoContexts[].FieldID
 FluidsReport  →  GeoContexts[].FieldID
 GeoPoliticalEntity  →  GeoContexts[].FieldID
 GeometricTargetSet  →  GeoContexts[].FieldID
+GravityMagneticAcquisitionSurvey  →  GeoContexts[].FieldID
 HoleSection  →  GeoContexts[].FieldID
 IsolatedInterval  →  GeoContexts[].FieldID
 ModelFeature  →  GeoContexts[].FieldID
@@ -85,6 +86,7 @@ WellboreOpening  →  GeoContexts[].FieldID
 abstract "AbstractWorkProductComponent" <<abstract>> {
 Activity  →  GeoContexts[].FieldID
 AquiferInterpretation  →  GeoContexts[].FieldID
+CementJob  →  GeoContexts[].FieldID
 ColumnBasedTable  →  GeoContexts[].FieldID
 DataQuality  →  GeoContexts[].FieldID
 Document  →  GeoContexts[].FieldID

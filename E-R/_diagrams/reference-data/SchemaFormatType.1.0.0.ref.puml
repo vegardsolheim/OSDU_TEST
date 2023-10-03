@@ -44,6 +44,7 @@ File.Image.WorldFile  →  SchemaFormatTypeID
 File.OGC.GeoTIFF  →  SchemaFormatTypeID
 File.PRODML  →  SchemaFormatTypeID
 File.SeismicHistogram  →  SchemaFormatTypeID
+File.SeismicLineGeometry  →  SchemaFormatTypeID
 File.WITSML  →  SchemaFormatTypeID
 FileCollection.Bluware.OpenVDS  →  SchemaFormatTypeID
 FileCollection.EPC  →  SchemaFormatTypeID
@@ -54,6 +55,7 @@ FileCollection.SEGB  →  SchemaFormatTypeID
 FileCollection.SEGD  →  SchemaFormatTypeID
 FileCollection.SEGY  →  SchemaFormatTypeID
 FileCollection.Slb.OpenZGY  →  SchemaFormatTypeID
+PhysicalMedia  →  SchemaFormatTypeID
 }
 }
 package "Manifest Entities" as Manifest <<frame>>
