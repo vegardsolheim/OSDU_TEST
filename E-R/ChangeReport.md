@@ -1602,6 +1602,13 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
     2. [`osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0`](./reference-data/ParentMatchingRuleSets.1.2.0.md) is 
        revised/extended in the data.MatchingRules[].Conditions[] with a new ReplaceProperty, 
        [see changes](../Guides/MigrationGuides/M21/reference-data--ParentMatchingRuleSets.1.1.0.md).
+    3. [`osdu:wks:reference-data--FacetRole:1.1.0`](./reference-data/FacetRole.1.1.0.md) got extended with a 
+       relationship to FacetType to clearly express the business rule, which FacetType the FacetRole is 
+       qualifying, and which values to be paired in [AbstractFacet](./abstract/AbstractFacet.1.0.0.md). The 
+       [reference values](../ReferenceValues/Published/FacetRole.1.1.0.xlsx) are updated with populated 
+       `FacetTypeID` relationships.
+    4. [`osdu:wks:AbstractContactUserProfile:1.0.0`](./abstract/AbstractContactUserProfile.1.0.0.md), a convenience
+       schema fragment combining 'by value' AbstractContact with a 'by reference' relationship to UserProfile.
 2. **Geophysics Domain**
    1. **Gravity and Magnetics**<br>
       Initial creation of a [`osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0`](./master-data/GravityMagneticAcquisitionSurvey.1.0.0.md)
@@ -1619,13 +1626,10 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
          employing AbstractSpatialLocation with a GeoJSON property schema
       3. [`osdu:wks:AbstractGeoJson.PropertiesSeismic2DLineNavigation:1.0.0`](./abstract/AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0.md) 
          to carry seismic trace labels.
-3. **Schema Fragments**
-    1. [`osdu:wks:AbstractContactUserProfile:1.0.0`](./abstract/AbstractContactUserProfile.1.0.0.md), a convenience
-       schema fragment combining 'by value' AbstractContact with a 'by reference' relationship to UserProfile.
-4. **Rock Image**<br>
+3. **Rock Image**<br>
    Adding a new incremental schema version [`osdu:wks:work-product-component--RockImage:1.3.0`](./work-product-component/RockImage.1.3.0.md)
    allowing a firm vertical referencing of the image depths as well as the driller's or logger's depth classification.
-5. **Well Domain**
+4. **Well Domain**
    1. [`osdu:wks:master-data--Wellbore:1.5.0`](./master-data/Wellbore.1.5.0.md): Correction of 
       `data.WellboreCosts[].ActivityTypeID` to refer to [reference-data--WellActivityType](./reference-data/WellActivityType.1.0.0.md).
    2. Extensions to [osdu:wks:master-data--IsolatedInterval:1.2.0](./master-data/IsolatedInterval.1.2.0.md), 
