@@ -859,8 +859,8 @@
 |&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](../work-product-component/RockSampleAnalysis.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.2.0`](../work-product-component/RockSampleAnalysis.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.3.0`](../work-product-component/RockSampleAnalysis.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|`osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0`|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:work-product-component--SamplesAnalysis:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:work-product-component--SamplesAnalysis:1.0.0`|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0`](../work-product-component/SealedSurfaceFramework.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SealedSurfaceFramework:1.1.0`](../work-product-component/SealedSurfaceFramework.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SealedSurfaceFramework:1.2.0`](../work-product-component/SealedSurfaceFramework.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -992,6 +992,6 @@
 |`osdu:wks:reference-data--SampleAnalysisType:1.0.0`|**New schema**|DEVELOPMENT|-|
 |`osdu:wks:reference-data--SamplesAnalysisCategoryTag:1.0.0`|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--RockImage:1.3.0`](../work-product-component/RockImage.1.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|`osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0`|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:work-product-component--SamplesAnalysis:1.0.0`|**New schema**|DEVELOPMENT|-|
+|`osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0`|**New schema**|PUBLISHED|-|
+|`osdu:wks:work-product-component--SamplesAnalysis:1.0.0`|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.5.1`](../work-product-component/SeismicTraceData.1.5.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
