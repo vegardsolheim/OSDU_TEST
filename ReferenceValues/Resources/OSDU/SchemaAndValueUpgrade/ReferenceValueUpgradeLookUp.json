@@ -835,6 +835,12 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
         }
       ],
+      "osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
       "osdu:wks:master-data--HoleSection:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -3109,6 +3115,12 @@
         }
       ],
       "osdu:wks:master-data--GeometricTargetSet:1.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
+      "osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -5462,6 +5474,12 @@
         {
           "Path": "data.Targets[].Geometry.GeometrySections[].Location.QuantitativeAccuracyBandID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ],
+      "osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         }
       ],
       "osdu:wks:master-data--HoleSection:1.0.0": [
@@ -9068,6 +9086,12 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         }
       ],
+      "osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
       "osdu:wks:master-data--HoleSection:1.1.0": [
         {
           "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
@@ -9602,6 +9626,12 @@
         }
       ],
       "osdu:wks:master-data--Coring:1.1.0": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0": [
         {
           "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"

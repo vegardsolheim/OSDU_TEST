@@ -35,6 +35,7 @@ BHARun  →  ProjectNames[].AliasNameTypeID
 ConnectedSourceDataJob  →  ProjectNames[].AliasNameTypeID
 ConnectedSourceRegistryEntry  →  ProjectNames[].AliasNameTypeID
 EvaluationPlan  →  ProjectNames[].AliasNameTypeID
+GravityMagneticAcquisitionSurvey  →  ProjectNames[].AliasNameTypeID
 IsolatedInterval  →  FacilityNameAliases[].AliasNameTypeID
 PhysicalMedia  →  NameAliases[].AliasNameTypeID
 Rig  →  FacilityNameAliases[].AliasNameTypeID
@@ -69,6 +70,7 @@ FluidsProgram  →  NameAliases[].AliasNameTypeID
 FluidsReport  →  NameAliases[].AliasNameTypeID
 GeoPoliticalEntity  →  NameAliases[].AliasNameTypeID
 GeometricTargetSet  →  NameAliases[].AliasNameTypeID
+GravityMagneticAcquisitionSurvey  →  NameAliases[].AliasNameTypeID
 HoleSection  →  NameAliases[].AliasNameTypeID
 IsolatedInterval  →  NameAliases[].AliasNameTypeID
 ModelFeature  →  NameAliases[].AliasNameTypeID
@@ -114,6 +116,8 @@ ActivityType  →  NameAlias[].AliasNameTypeID
 AdditiveRole  →  NameAlias[].AliasNameTypeID
 AdditiveType  →  NameAlias[].AliasNameTypeID
 AgreementType  →  NameAlias[].AliasNameTypeID
+AirborneClearanceMethod  →  NameAlias[].AliasNameTypeID
+AirborneInstrumentation  →  NameAlias[].AliasNameTypeID
 AliasNameType  →  NameAlias[].AliasNameTypeID
 AliasNameTypeClass  →  NameAlias[].AliasNameTypeID
 AnisotropyType  →  NameAlias[].AliasNameTypeID
@@ -235,6 +239,8 @@ GrainDensityMeasurementType  →  NameAlias[].AliasNameTypeID
 GrainSizeAnalysisMethod  →  NameAlias[].AliasNameTypeID
 GrainSizeClassification  →  NameAlias[].AliasNameTypeID
 GrainSizeClassificationScheme  →  NameAlias[].AliasNameTypeID
+GravityMagneticAcquisitionPlatform  →  NameAlias[].AliasNameTypeID
+GravityMagneticDataAcquisitionType  →  NameAlias[].AliasNameTypeID
 HeaderKeyName  →  NameAlias[].AliasNameTypeID
 IjkCellFace  →  NameAlias[].AliasNameTypeID
 ImageLightingCondition  →  NameAlias[].AliasNameTypeID
