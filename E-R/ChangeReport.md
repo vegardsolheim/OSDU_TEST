@@ -1619,7 +1619,7 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
       3. [`osdu:wks:reference-data--GravityMagneticAcquisitionPlatform:1.0.0`](reference-data/GravityMagneticAcquisitionPlatform.1.0.0.md) &mdash; _The acquisition platform method for this survey, for example, airborne, marine, land, satellite, borehole, ocean bottom, UAV, etc._
       4. [`osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0`](reference-data/GravityMagneticDataAcquisitionType.1.0.0.md) &mdash; _The type of gravity and magnetics geophysical data acquired in this survey, for example, gravity, magnetic, full tensor gradiometry/airborne gravity gradiometry.This could be one or several acquisition types that were acquired simultaneously in the same survey._
    2. **Seismic**<br>
-      Support for seismic 2D line navigation content. Thies is achieved by 
+      Support for seismic 2D line navigation content. This is achieved by 
       1. a specialized [`osdu:wks:dataset--File.SeismicLineGeometry.1.0.0`](./dataset/File.SeismicLineGeometry.1.0.0.md), 
          and
       2. a content schema [`osdu:wks:content--SeismicTraceNavigation:1.0.0`](./content/SeismicTraceNavigation.1.0.0.md), 
