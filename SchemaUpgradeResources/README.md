@@ -1,8 +1,7 @@
 # Schema Upgrade Configuration Resources
 
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
-The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by
-the JOLT upgrade configurations. Please refer to configuration instructions in the [CheatSheet](CheatSheet.md).
+The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
 There are 296 configurations defined.
 
