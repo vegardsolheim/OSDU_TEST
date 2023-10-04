@@ -23,6 +23,9 @@ Pore Pressure and Fracture (Pressure) Gradient (PPFG) data describes the predict
 ## Data Domain for work-product-component--PPFGDataset
 
 * Governing Domain: &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
+* Consuming Domains:
+  * &rarr; [Well](../_SubDomains/Domain-Well.md)
+  * &rarr; [Well WellPlan](../_SubDomains/Domain-Well.WellPlan.md)
 * Back to [Domain overview](../Domains.md).
 * Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 

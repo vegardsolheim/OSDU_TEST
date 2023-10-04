@@ -1667,6 +1667,41 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:GravityMagneticAcquisitionSurvey",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GravityMagneticAcquisitionSurvey",
+        "Description": "A gravity and magnetics acquisition survey is a type of a geophysical survey acquisition and a business project that deploys resources to the field to record (passive) gravity and or magnetic geophysical measurement data.\n\nSeveral types of gravity and magnetic data can be acquired simultaneously from the same survey, and different acquisition platforms can be used to acquire the data, for example, land, air, marine, satellite and borehole.\n\nIt may be referred to as a field survey, acquisition survey, or field program.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GravityMagneticAcquisitionSurvey.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.ProjectName"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:HoleSection",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -3181,6 +3216,80 @@
           "data.Name"
         ],
         "GovernanceModel": "LOCAL"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:AirborneClearanceMethod",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AirborneClearanceMethod",
+        "Description": "The airborne survey ground clearance method, for example, constant or drape.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/AirborneClearanceMethod.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--AirborneClearanceMethod:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:AirborneInstrumentation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AirborneInstrumentation",
+        "Description": "The instruments or equipment used to measure the specified flying height. This can be one or several different types of equipment, for example, laser scanner, GPS, radar altimeter.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/AirborneInstrumentation.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--AirborneInstrumentation:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -6353,8 +6462,8 @@
         "Name": "FacetRole",
         "Description": "The role of a facet, e.g. maximum threshold, cumulative, surface condition, reservoir condition, oil, water, gas, condensate.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FacetRole.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--FacetRole:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FacetRole.1.1.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FacetRole:1.1.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -7700,6 +7809,80 @@
           "data.Name"
         ],
         "GovernanceModel": "LOCAL"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:GravityMagneticAcquisitionPlatform",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GravityMagneticAcquisitionPlatform",
+        "Description": "The acquisition platform method for this survey, for example, airborne, marine, land, satellite, borehole, ocean bottom, UAV, etc.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/GravityMagneticAcquisitionPlatform.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--GravityMagneticAcquisitionPlatform:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:GravityMagneticDataAcquisitionType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GravityMagneticDataAcquisitionType",
+        "Description": "The type of gravity and magnetics geophysical data acquired in this survey, for example, gravity, magnetic, full tensor gradiometry/airborne gravity gradiometry.\nThis could be one or several acquisition types that were acquired simultaneously in the same survey.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/GravityMagneticDataAcquisitionType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
       }
     },
     {

@@ -1,9 +1,10 @@
 # Schema Upgrade Configuration Resources
 
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
-The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
+The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by
+the JOLT upgrade configurations. Please refer to configuration instructions in the [CheatSheet](CheatSheet.md).
 
-There are 295 configurations defined.
+There are 296 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -107,6 +108,7 @@ There are 295 configurations defined.
 |[osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0](reference-data/CoordinateReferenceSystem.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--CoordinateTransformation:1.1.0](reference-data/CoordinateTransformation.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--CorePreservationType:1.0.1](reference-data/CorePreservationType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--FacetRole:1.1.0](reference-data/FacetRole.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--FluidRheologicalModelType:1.0.1](reference-data/FluidRheologicalModelType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--FluidType:1.0.1](reference-data/FluidType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1](reference-data/GrainDensityMeasurementType.1.0.1.json)|_Default_|

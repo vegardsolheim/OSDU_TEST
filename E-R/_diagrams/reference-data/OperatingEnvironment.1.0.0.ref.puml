@@ -39,12 +39,15 @@ Wellbore  →  OperatingEnvironmentID
 }
 package "master-data Entities" as MasterData <<frame>>
 {
+class "GravityMagneticAcquisitionSurvey" <<master-data>> {
+OperatingEnvironmentIDs[]
+}
 class "SeismicAcquisitionSurvey" <<master-data>> {
 OperatingEnvironmentID
 }
 }
-"Abstract" -->  "OperatingEnvironment" 
-"MasterData" -->  "OperatingEnvironment" 
+"Abstract" -->  "OperatingEnvironment"
+"MasterData" -->  "OperatingEnvironment"
 abstract "AbstractReferenceType" <<Abstraction>>
 "OperatingEnvironment" -right-|>  "AbstractReferenceType"
 }
