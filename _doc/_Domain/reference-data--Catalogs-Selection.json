@@ -1,0 +1,10 @@
+[
+  "reference-data--CoordinateReferenceSystem",
+  "reference-data--CoordinateTransformation",
+  "reference-data--UnitQuantity",
+  "reference-data--UnitOfMeasure",
+  "reference-data--UnitOfMeasureConfiguration",
+  "reference-data--PropertyType",
+  "reference-data--ChronoStratigraphy",
+  "reference-data--ChronoStratigraphicScheme"
+]
