@@ -12,7 +12,7 @@
 
 ## Types Governed by the "Process Safety" Data Domain
 
-* **master-data--Risk** &mdash; [osdu:wks:master-data--Risk:1.1.0](../master-data/Risk.1.1.0.md)<br>_Possible risk potentially encountered during the run of a drilling program or a single string run._
+* **master-data--Risk** &mdash; [osdu:wks:master-data--Risk:1.2.0](../master-data/Risk.1.2.0.md)<br>_The exposure to the possibility of loss, injury, or other adverse or unwelcome circumstance; a chance or situation involving such a possibility. For example, the possible loss, injury, or other adverse or unwelcome circumstance encountered during the run of a drilling program or a single drilling string run._
 
 [Back to TOC](#TOC)
 

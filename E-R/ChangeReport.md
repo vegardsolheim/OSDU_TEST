@@ -1602,22 +1602,37 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
     2. [`osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0`](./reference-data/ParentMatchingRuleSets.1.2.0.md) is 
        revised/extended in the data.MatchingRules[].Conditions[] with a new ReplaceProperty, 
        [see changes](../Guides/MigrationGuides/M21/reference-data--ParentMatchingRuleSets.1.1.0.md).
-2. **Seismic Domain**<br>
-   Support for seismic 2D line navigation content. Thies is achieved by 
-    1. a specialized [`osdu:wks:dataset--File.SeismicLineGeometry.1.0.0`](./dataset/File.SeismicLineGeometry.1.0.0.md), 
-       and
-    2. a content schema [`osdu:wks:content--SeismicTraceNavigation:1.0.0`](./content/SeismicTraceNavigation.1.0.0.md), 
-       employing AbstractSpatialLocation with a GeoJSON property schema
-    3. [`osdu:wks:AbstractGeoJson.PropertiesSeismic2DLineNavigation:1.0.0`](./abstract/AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0.md) 
-       to carry seismic trace labels.
-3. **Schema Fragments**
-    1. [`osdu:wks:AbstractContactUserProfile:1.0.0`](./abstract/AbstractContactUserProfile.1.0.0.md), a convenience
+    3. [`osdu:wks:reference-data--FacetRole:1.1.0`](./reference-data/FacetRole.1.1.0.md) got extended with a 
+       relationship to FacetType to clearly express the business rule, which FacetType the FacetRole is 
+       qualifying, and which values to be paired in [AbstractFacet](./abstract/AbstractFacet.1.0.0.md). The 
+       [reference values](../ReferenceValues/Published/FacetRole.1.1.0.xlsx) are updated with populated 
+       `FacetTypeID` relationships.
+    4. [`osdu:wks:AbstractContactUserProfile:1.0.0`](./abstract/AbstractContactUserProfile.1.0.0.md), a convenience
        schema fragment combining 'by value' AbstractContact with a 'by reference' relationship to UserProfile.
-4. **Rock Image**<br>
+2. **Geophysics Domain**
+   1. **Gravity and Magnetics**<br>
+      Initial creation of a [`osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0`](./master-data/GravityMagneticAcquisitionSurvey.1.0.0.md)
+      capturing the acquisition of (passive) gravity and or magnetic geophysical measurements. The surveys can be 
+      further classified via the following reference new value lists:
+      1. [`osdu:wks:reference-data--AirborneClearanceMethod:1.0.0`](reference-data/AirborneClearanceMethod.1.0.0.md) &mdash; _The airborne survey ground clearance method, for example, constant or drape._
+      2. [`osdu:wks:reference-data--AirborneInstrumentation:1.0.0`](reference-data/AirborneInstrumentation.1.0.0.md) &mdash; _The instruments or equipment used to measure the specified flying height. This can be one or several different types of equipment, for example, laser scanner, GPS, radar altimeter._
+      3. [`osdu:wks:reference-data--GravityMagneticAcquisitionPlatform:1.0.0`](reference-data/GravityMagneticAcquisitionPlatform.1.0.0.md) &mdash; _The acquisition platform method for this survey, for example, airborne, marine, land, satellite, borehole, ocean bottom, UAV, etc._
+      4. [`osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0`](reference-data/GravityMagneticDataAcquisitionType.1.0.0.md) &mdash; _The type of gravity and magnetics geophysical data acquired in this survey, for example, gravity, magnetic, full tensor gradiometry/airborne gravity gradiometry.This could be one or several acquisition types that were acquired simultaneously in the same survey._
+   2. **Seismic**<br>
+      Support for seismic 2D line navigation content. This is achieved by 
+      1. a specialized [`osdu:wks:dataset--File.SeismicLineGeometry.1.0.0`](./dataset/File.SeismicLineGeometry.1.0.0.md), 
+         and
+      2. a content schema [`osdu:wks:content--SeismicTraceNavigation:1.0.0`](./content/SeismicTraceNavigation.1.0.0.md), 
+         employing AbstractSpatialLocation with a GeoJSON property schema
+      3. [`osdu:wks:AbstractGeoJson.PropertiesSeismic2DLineNavigation:1.0.0`](./abstract/AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0.md) 
+         to carry seismic trace labels.
+3. **Rock Image**<br>
    Adding a new incremental schema version [`osdu:wks:work-product-component--RockImage:1.3.0`](./work-product-component/RockImage.1.3.0.md)
    allowing a firm vertical referencing of the image depths as well as the driller's or logger's depth classification.
-5. **Well Domain**
-   1. Extensions to [osdu:wks:master-data--IsolatedInterval:1.2.0](./master-data/IsolatedInterval.1.2.0.md), 
+4. **Well Domain**
+   1. [`osdu:wks:master-data--Wellbore:1.5.0`](./master-data/Wellbore.1.5.0.md): Correction of 
+      `data.WellboreCosts[].ActivityTypeID` to refer to [reference-data--WellActivityType](./reference-data/WellActivityType.1.0.0.md).
+   2. Extensions to [osdu:wks:master-data--IsolatedInterval:1.2.0](./master-data/IsolatedInterval.1.2.0.md), 
       [added properties listed here](../Guides/MigrationGuides/M21/master-data--IsolatedInterval.1.1.0.md) with 
       relations to new reference-data types: 
       1. [`osdu:wks:reference-data--IsolatedIntervalCementOption:1.0.0`](./reference-data/IsolatedIntervalCementOption.1.0.0.md)

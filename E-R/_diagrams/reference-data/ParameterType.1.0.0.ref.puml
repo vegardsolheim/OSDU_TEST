@@ -42,6 +42,7 @@ BHARun  →  ProjectSpecifications[].ParameterTypeID
 ConnectedSourceDataJob  →  ProjectSpecifications[].ParameterTypeID
 ConnectedSourceRegistryEntry  →  ProjectSpecifications[].ParameterTypeID
 EvaluationPlan  →  ProjectSpecifications[].ParameterTypeID
+GravityMagneticAcquisitionSurvey  →  ProjectSpecifications[].ParameterTypeID
 RigUtilization  →  ProjectSpecifications[].ParameterTypeID
 Seismic2DInterpretationSet  →  ProjectSpecifications[].ParameterTypeID
 Seismic3DInterpretationSet  →  ProjectSpecifications[].ParameterTypeID

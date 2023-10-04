@@ -33,6 +33,7 @@ abstract "AbstractProjectActivity" <<Abstraction>> {
 ConnectedSourceDataJob  →  ActivityTemplateID
 ConnectedSourceRegistryEntry  →  ActivityTemplateID
 Coring  →  ActivityTemplateID
+GravityMagneticAcquisitionSurvey  →  ActivityTemplateID
 Seismic2DInterpretationSet  →  ActivityTemplateID
 Seismic3DInterpretationSet  →  ActivityTemplateID
 SeismicAcquisitionSurvey  →  ActivityTemplateID
@@ -53,8 +54,8 @@ OutputInputArcs[].ConsumingActivityTemplateID
 OutputInputArcs[].ProducingActivityTemplateID
 }
 }
-"Abstract" -->  "ActivityTemplate" 
-"MasterData" -->  "ActivityTemplate" 
+"Abstract" -->  "ActivityTemplate"
+"MasterData" -->  "ActivityTemplate"
 abstract "AbstractMaster" <<Abstraction>>
 "ActivityTemplate" -right-|>  "AbstractMaster"
 }

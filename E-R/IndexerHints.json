@@ -756,6 +756,26 @@
     "data.Targets[]": "object",
     "data.Targets[].Geometry.GeometrySections[]": "object"
   },
+  "osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.ProjectNames[]": "object",
+    "data.FundsAuthorizations[]": "nested",
+    "data.Contractors[]": "nested",
+    "data.Personnel[]": "flattened",
+    "data.ProjectSpecifications[]": "flattened",
+    "data.ProjectStates[]": "flattened",
+    "data.Parameters[]": "nested",
+    "data.Parameters[].Keys[]": "object",
+    "data.ActivityStates[]": "flattened",
+    "data.EquipmentDetails[]": "object",
+    "data.EquipmentDetails[].Remarks[]": "object",
+    "data.Remarks[]": "object"
+  },
   "osdu:wks:master-data--HoleSection:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested"
@@ -1750,6 +1770,23 @@
     "data.HistoricalInterests[]": "object",
     "data.WellboreCosts[]": "nested"
   },
+  "osdu:wks:master-data--Wellbore:1.5.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.FacilityOperators[]": "nested",
+    "data.FacilityNameAliases[]": "object",
+    "data.FacilityStates[]": "nested",
+    "data.FacilityEvents[]": "nested",
+    "data.FacilitySpecifications[]": "flattened",
+    "data.VerticalMeasurements[]": "nested",
+    "data.DrillingReasons[]": "object",
+    "data.HistoricalInterests[]": "object",
+    "data.WellboreCosts[]": "nested"
+  },
   "osdu:wks:master-data--WellboreArchitecture:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -1820,6 +1857,12 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--AgreementType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--AirborneClearanceMethod:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--AirborneInstrumentation:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--AliasNameType:1.0.0": {
@@ -2110,6 +2153,9 @@
   "osdu:wks:reference-data--FacetRole:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--FacetRole:1.1.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--FacetType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -2225,6 +2271,12 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--GrainSizeClassificationScheme:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--GravityMagneticAcquisitionPlatform:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--HeaderKeyName:1.0.0": {
