@@ -20,6 +20,8 @@
 * **master-data--RigUtilization** &mdash; [osdu:wks:master-data--RigUtilization:1.1.0](../master-data/RigUtilization.1.1.0.md)<br>_The utilization of a rig during the drilling phase of a section_
 * **master-data--WellActivity** &mdash; [osdu:wks:master-data--WellActivity:1.2.0](../master-data/WellActivity.1.2.0.md)<br>_A Well Activity is a operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well._
 * **master-data--WellActivityProgram** &mdash; [osdu:wks:master-data--WellActivityProgram:1.1.0](../master-data/WellActivityProgram.1.1.0.md)<br>_A complete description of an Activity Program for a unique or a set of Well(s) and/or Wellbore(s)_
+* **master-data--WellBarrierElementTest** &mdash; [osdu:wks:master-data--WellBarrierElementTest:1.1.0](../master-data/WellBarrierElementTest.1.1.0.md)<br>_Describes a complete sequence to test for the Well Integrity_
+* **work-product-component--CementJob** &mdash; [osdu:wks:work-product-component--CementJob:1.0.0](../work-product-component/CementJob.1.0.0.md)<br>_An actual single cement job post-job report/description/summary._
 * **work-product-component--FormationIntegrityTest** &mdash; [osdu:wks:work-product-component--FormationIntegrityTest:1.2.0](../work-product-component/FormationIntegrityTest.1.2.0.md)<br>_A downhole pressure test performed in open hole to measure formation strength._
 
 [Back to TOC](#TOC)
