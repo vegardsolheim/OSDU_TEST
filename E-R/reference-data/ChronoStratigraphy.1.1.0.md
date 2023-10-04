@@ -22,6 +22,21 @@ The reference value type for Chronostratigraphic classification. The purpose of 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for reference-data--ChronoStratigraphy
+
+* Governing Domain: &rarr; [Generic Catalogs](../_SubDomains/Domain-Generic.Catalogs.md)
+* Consuming Domains:
+  * &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
+  * &rarr; [Subsurface Geophysics](../_SubDomains/Domain-Subsurface.Geophysics.md)
+  * &rarr; [Subsurface Reservoir](../_SubDomains/Domain-Subsurface.Reservoir.md)
+  * &rarr; [Well](../_SubDomains/Domain-Well.md)
+  * &rarr; [Well WellPlan](../_SubDomains/Domain-Well.WellPlan.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams ChronoStratigraphy
 
 

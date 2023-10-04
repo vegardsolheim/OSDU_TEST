@@ -17,6 +17,15 @@ class DomainConstants(object):
     CONSUMED = 'Consumed'
     L1 = 'L1'
     L2 = 'L2'
+    CATALOG_SPEC = os.path.join(Constants.SCHEMA_ROOT, '_doc','_Domain','reference-data--Catalogs-Selection.json')
+
+    @staticmethod
+    def load_catalog_types() -> list[str]:
+        if os.path.isfile(DomainConstants.CATALOG_SPEC):
+            catalog_entities = Utility.load_json(DomainConstants.CATALOG_SPEC)
+            if isinstance(catalog_entities, list):
+                return catalog_entities
+        return []
 
 
 class Domain(object):
@@ -315,6 +324,7 @@ class EntityDomainAssignments(object):
                     row[i] = self.__P
 
     def __augment_entity_list(self):
+        catalog_types = DomainConstants.load_catalog_types()
         EntityDependencies.reset()
         EntityDependencies()
         entities = []
@@ -324,8 +334,9 @@ class EntityDomainAssignments(object):
             for g_t in EntityDependencies.list_active_entities()
         )
         for i, et in enumerate(entities):
-            gt_to_process = et.split(Constants.SEPARATOR_UNESCAPED)[0] in [Constants.MASTER_DATA_GROUP_TYPE,
-                                                                           Constants.WPC_GROUP_TYPE]
+            gt_to_process = (et.split(Constants.SEPARATOR_UNESCAPED)[0] in [Constants.MASTER_DATA_GROUP_TYPE,
+                                                                            Constants.WPC_GROUP_TYPE]
+                             or et in catalog_types)
             if i > 0 and gt_to_process and et not in self.__assignments:
                 self.__assignments[et] = {}
                 self.__domain_assignments[et] = DomainAssignment(et, {})

@@ -385,6 +385,8 @@ class Constants(object):
                     element[Constants.GROUP_TYPE_LABEL] = group_type
                     if entity != Constants.ANY_OBJECT:
                         element[Constants.ENTITY_TYPE_LABEL] = entity
+                elif entity != Constants.ANY_OBJECT:
+                    element[Constants.ENTITY_TYPE_LABEL] = entity
                 if element:
                     decoration.append(copy.deepcopy(element))
         return decoration
