@@ -257,7 +257,7 @@
 |&rarr; [`osdu:wks:master-data--Reservoir:1.1.0`](../master-data/Reservoir.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--ReservoirSegment:0.0.0`](../master-data/ReservoirSegment.0.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--ReservoirSegment:1.0.0`](../master-data/ReservoirSegment.1.0.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:master-data--ReservoirSegment:1.1.0`](../master-data/ReservoirSegment.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--ReservoirSegment:1.1.0`](../master-data/ReservoirSegment.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--Rig:1.0.0`](../master-data/Rig.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Rig:1.1.0`](../master-data/Rig.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Rig:1.2.0`](../master-data/Rig.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -974,7 +974,7 @@
 |&rarr; [`osdu:wks:dataset--File.SeismicLineGeometry:1.0.0`](../dataset/File.SeismicLineGeometry.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--IsolatedInterval:1.2.0`](../master-data/IsolatedInterval.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--Reservoir:1.1.0`](../master-data/Reservoir.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|&rarr; [`osdu:wks:master-data--ReservoirSegment:1.1.0`](../master-data/ReservoirSegment.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--ReservoirSegment:1.1.0`](../master-data/ReservoirSegment.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--Risk:1.2.0`](../master-data/Risk.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--IsolatedIntervalCementOption:1.0.0`](../reference-data/IsolatedIntervalCementOption.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--IsolatedIntervalClassification:1.0.0`](../reference-data/IsolatedIntervalClassification.1.0.0.md)|**New schema**|PUBLISHED|-|
