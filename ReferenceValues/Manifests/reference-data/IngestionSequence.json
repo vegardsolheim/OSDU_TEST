@@ -1089,7 +1089,7 @@
     "kind": "reference-data--OsduDomain:1.0.0",
     "Key": "OsduDomain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/OsduDomain.1.0.0.json",
-    "LastCommitDate": "2023-08-17T16:32:20+00:00"
+    "LastCommitDate": "2023-10-03T17:01:52+00:00"
   },
   {
     "kind": "reference-data--PPFGContextType:1.0.0",
