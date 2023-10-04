@@ -143,6 +143,9 @@
     "AcceptableUsage[]": "flattened",
     "UnacceptableUsage[]": "flattened"
   },
+  "osdu:wks:AbstractTrigger:1.0.0": {
+    "Remarks[]": "flattened"
+  },
   "osdu:wks:AbstractVectorHeaderMapping:1.0.0": {
     "VectorHeaderMapping[]": "object"
   },
@@ -746,8 +749,10 @@
     "data.DecisionOwners[]": "nested",
     "data.DecisionMakers[]": "nested",
     "data.DecisionQualities.AppropriateFrame.Remarks[]": "flattened",
-    "data.DecisionQualities.DoableAlternatives[]": "object",
+    "data.DecisionQualities.DoableAlternatives[]": "nested",
     "data.DecisionQualities.DoableAlternatives[].Remarks[]": "flattened",
+    "data.DecisionQualities.DoableAlternatives[].Triggers[]": "flattened",
+    "data.DecisionQualities.DoableAlternatives[].Triggers[].Remarks[]": "flattened",
     "data.DecisionQualities.InformationReliability.Remarks[]": "flattened",
     "data.DecisionQualities.TradeOffAnalysis.Remarks[]": "flattened",
     "data.DecisionQualities.ReasoningCorrectness.Remarks[]": "flattened",

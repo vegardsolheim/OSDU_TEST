@@ -97,6 +97,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractTechnicalAssurance:1.2.0](abstract/AbstractTechnicalAssurance.1.2.0.md)|Reviewers[]|flattened|-|
 |&rarr; [osdu:wks:AbstractTechnicalAssurance:1.2.0](abstract/AbstractTechnicalAssurance.1.2.0.md)|AcceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:AbstractTechnicalAssurance:1.2.0](abstract/AbstractTechnicalAssurance.1.2.0.md)|UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:AbstractTrigger:1.0.0](abstract/AbstractTrigger.1.0.0.md)|Remarks[]|flattened|-|
 |&rarr; [osdu:wks:AbstractVectorHeaderMapping:1.0.0](abstract/AbstractVectorHeaderMapping.1.0.0.md)|VectorHeaderMapping[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractVectorHeaderMapping:1.1.0](abstract/AbstractVectorHeaderMapping.1.1.0.md)|VectorHeaderMapping[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractVectorHeaderMapping:1.1.0](abstract/AbstractVectorHeaderMapping.1.1.0.md)|TraceHeaderOverrides[]|object (default)|-|
@@ -581,8 +582,10 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionOwners[]|nested|-|
 |&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionMakers[]|nested|-|
 |&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionQualities.AppropriateFrame.Remarks[]|flattened|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionQualities.DoableAlternatives[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionQualities.DoableAlternatives[]|nested|-|
 |&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionQualities.DoableAlternatives[].Remarks[]|flattened|-|
+|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionQualities.DoableAlternatives[].Triggers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionQualities.DoableAlternatives[].Triggers[].Remarks[]|flattened|-|
 |&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionQualities.InformationReliability.Remarks[]|flattened|-|
 |&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionQualities.TradeOffAnalysis.Remarks[]|flattened|-|
 |&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionQualities.ReasoningCorrectness.Remarks[]|flattened|-|

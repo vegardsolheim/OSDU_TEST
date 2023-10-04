@@ -217,8 +217,45 @@
                   "type": "array",
                   "title": "Doable Alternatives",
                   "description": "Context about the decision quality 'creative, doable alternatives' element.",
+                  "x-osdu-indexing": {
+                    "type": "nested"
+                  },
                   "items": {
-                    "$ref": "../abstract/AbstractDecisionQualityElement.1.0.0.json"
+                    "type": "object",
+                    "title": "OneAlternative",
+                    "description": "A condition, which causes a re-evaluation of the decision and optionally the re-execution of a workflow.",
+                    "properties": {
+                      "SequenceNumber": {
+                        "type": "integer",
+                        "title": "Sequence Number",
+                        "description": "The sequence number as key into the array of  DoableAlternatives. The sequence number stays invariant in the life of the record. The SequenceNumber is mandatory."
+                      },
+                      "Remarks": {
+                        "type": "array",
+                        "title": "Remarks",
+                        "description": "An array of free remarks or annotations.",
+                        "x-osdu-indexing": {
+                          "type": "flattened"
+                        },
+                        "items": {
+                          "$ref": "../abstract/AbstractRemark.1.0.0.json"
+                        }
+                      },
+                      "Triggers": {
+                        "type": "array",
+                        "title": "Triggers",
+                        "description": "The optional list of ActivityTemplates to trigger activities if the DoableAlternatives element is selected.",
+                        "x-osdu-indexing": {
+                          "type": "flattened"
+                        },
+                        "items": {
+                          "$ref": "../abstract/AbstractTrigger.1.0.0.json"
+                        }
+                      }
+                    },
+                    "required": [
+                      "SequenceNumber"
+                    ]
                   }
                 },
                 "InformationReliability": {
@@ -262,42 +299,20 @@
                 "type": "nested"
               },
               "items": {
-                "type": "object",
-                "title": "Trigger",
-                "description": "A condition, which causes a re-evaluation of the decision and optionally the re-execution of a workflow.",
-                "properties": {
-                  "Condition": {
-                    "type": "string",
-                    "title": "Condition",
-                    "description": "The condition expressed as human readable text, which triggers the re-evaluation of the decision."
-                  },
-                  "Remarks": {
-                    "type": "array",
-                    "title": "Remarks",
-                    "description": "An array of free remarks or annotations.",
-                    "x-osdu-indexing": {
-                      "type": "flattened"
-                    },
-                    "items": {
-                      "$ref": "../abstract/AbstractRemark.1.0.0.json"
-                    }
-                  },
-                  "WorkflowIDs": {
-                    "type": "array",
-                    "title": "Workflow IDs",
-                    "description": "Relationships to zero or more activity templates representing workflows, which need to be executed when the condition is met.",
-                    "items": {
-                      "type": "string",
-                      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-ActivityTemplate:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                      "x-osdu-relationship": [
-                        {
-                          "GroupType": "master-data",
-                          "EntityType": "ActivityTemplate"
-                        }
-                      ]
-                    }
-                  }
-                }
+                "$ref": "../abstract/AbstractTrigger.1.0.0.json"
+              }
+            },
+            "SelectedAlternativeSequenceNumber": {
+              "type": "integer",
+              "description": "If multiple DecisionQualities.DoableAlternatives[] are recorded, this property holds the SequenceNumber decided as the selected alternative."
+            },
+            "PriorActivityIDs": {
+              "type": "array",
+              "description": "The relationships to potential multiple preceding activity or projects.",
+              "items": {
+                "type": "string",
+                "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "x-osdu-relationship": []
               }
             }
           },

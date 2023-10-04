@@ -2932,6 +2932,31 @@
     ],
     "superseded_by_latest": "abstract--AbstractTechnicalAssurance.1.2.0"
   },
+  "abstract--AbstractTrigger.1.0.0": {
+    "dependencies": [
+      "AbstractRemark.1.0.0"
+    ],
+    "entity_name": "AbstractTrigger",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractTrigger:1.0.0",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "WorkflowIDs[]",
+        "targetEntity": "ActivityTemplate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
   "abstract--AbstractUnstructuredColumnLayerGridPatch.1.0.0": {
     "dependencies": [
       "AbstractColumnLayerGridPatch.1.0.0"
@@ -7984,7 +8009,8 @@
       "AbstractProjectActivity.1.2.0",
       "AbstractContactUserProfile.1.0.0",
       "AbstractDecisionQualityElement.1.0.0",
-      "AbstractRemark.1.0.0"
+      "AbstractRemark.1.0.0",
+      "AbstractTrigger.1.0.0"
     ],
     "entity_name": "GenericDecision",
     "group": "master-data",
@@ -8079,8 +8105,15 @@
       },
       {
         "cardinality": "*",
-        "name": "DoableAlternatives[]",
-        "targetEntity": "AbstractDecisionQualityElement.1.0.0",
+        "name": "DoableAlternatives[].Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "DoableAlternatives[].Triggers[]",
+        "targetEntity": "AbstractTrigger.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -8121,16 +8154,16 @@
       },
       {
         "cardinality": "*",
-        "name": "Triggers[].Remarks[]",
-        "targetEntity": "AbstractRemark.1.0.0",
+        "name": "Triggers[]",
+        "targetEntity": "AbstractTrigger.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
       {
         "cardinality": "*",
-        "name": "Triggers[].WorkflowIDs[]",
-        "targetEntity": "ActivityTemplate",
-        "targetGroup": "master-data",
+        "name": "PriorActivityIDs[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "any-group-type",
         "type": "relation"
       }
     ]

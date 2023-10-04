@@ -363,9 +363,7 @@
       },
       "DoableAlternatives": [
         {
-          "EvidenceAsText": "Example Evidence as Text",
-          "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-          "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+          "SequenceNumber": 2,
           "Remarks": [
             {
               "RemarkSequenceNumber": 1,
@@ -374,7 +372,22 @@
               "RemarkDate": "2020-02-13"
             }
           ],
-          "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
+          "Triggers": [
+            {
+              "Condition": "Example Condition",
+              "Remarks": [
+                {
+                  "RemarkSequenceNumber": 1,
+                  "Remark": "Example Remark",
+                  "RemarkSource": "Example Remark Source",
+                  "RemarkDate": "2020-02-13"
+                }
+              ],
+              "WorkflowIDs": [
+                "namespace:master-data--ActivityTemplate:SomeUniqueActivityTemplateID:"
+              ]
+            }
+          ]
         }
       ],
       "InformationReliability": {
@@ -457,6 +470,10 @@
           "namespace:master-data--ActivityTemplate:SomeUniqueActivityTemplateID:"
         ]
       }
+    ],
+    "SelectedAlternativeSequenceNumber": 2,
+    "PriorActivityIDs": [
+      "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:"
     ],
     "ExtensionProperties": {}
   }

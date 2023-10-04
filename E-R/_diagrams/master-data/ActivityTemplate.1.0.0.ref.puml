@@ -40,6 +40,10 @@ SeismicAcquisitionSurvey  →  ActivityTemplateID
 SeismicProcessingProject  →  ActivityTemplateID
 WellActivity  →  ActivityTemplateID
 }
+abstract "AbstractTrigger" <<abstract>> {
+GenericDecision  →  DoableAlternatives[].Triggers[].WorkflowIDs[]
+GenericDecision  →  Triggers[].WorkflowIDs[]
+}
 abstract "AbstractWPCActivity" <<Abstraction>> {
 Activity  →  ActivityTemplateID
 RockSampleAnalysis  →  ActivityTemplateID
@@ -52,9 +56,6 @@ ActivityArcs[].PrecedingActivityTemplateID
 ActivityArcs[].SucceedingActivityTemplateID
 OutputInputArcs[].ConsumingActivityTemplateID
 OutputInputArcs[].ProducingActivityTemplateID
-}
-class "GenericDecision" <<master-data>> {
-Triggers[].WorkflowIDs[]
 }
 }
 "Abstract" -->  "ActivityTemplate"

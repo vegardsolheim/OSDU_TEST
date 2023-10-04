@@ -32,11 +32,15 @@ abstract "Parameters[]" <<nested array>>
 abstract "Keys[]" <<nested array>>
 "Parameters[]" *-- "*" "Keys[]"
 "Keys[]" --> "1" "AnyGroupTypeObject" : "ObjectParameterKey"
+"GenericDecision" --> "*" "AnyGroupTypeObject" : "PriorActivityIDs[]"
 class "ActivityTemplate" <<master-data>>
 "GenericDecision" --> "1" "ActivityTemplate" : "ActivityTemplateID"
+abstract "DoableAlternatives[]" <<nested array>>
+"GenericDecision" *-- "*" "DoableAlternatives[]"
 abstract "Triggers[]" <<nested array>>
-"GenericDecision" *-- "*" "Triggers[]"
+"DoableAlternatives[]" *-- "*" "Triggers[]"
 "Triggers[]" --> "*" "ActivityTemplate" : "WorkflowIDs[]"
+"GenericDecision" *-- "*" "Triggers[]"
 class "Agreement" <<master-data>>
 "GenericDecision" --> "*" "Agreement" : "ContractIDs[]"
 class "AnyMasterData" <<master-data>>
@@ -98,9 +102,6 @@ abstract "AppropriateFrame" <<nested>>
 abstract "CommitmentToAction" <<nested>>
 "GenericDecision" *-- "1" "CommitmentToAction"
 "CommitmentToAction" --> "1" "Document" : "EvidenceDocumentID"
-abstract "DoableAlternatives[]" <<nested array>>
-"GenericDecision" *-- "*" "DoableAlternatives[]"
-"DoableAlternatives[]" --> "1" "Document" : "EvidenceDocumentID"
 abstract "InformationReliability" <<nested>>
 "GenericDecision" *-- "1" "InformationReliability"
 "InformationReliability" --> "1" "Document" : "EvidenceDocumentID"
@@ -114,7 +115,6 @@ abstract "TradeOffAnalysis" <<nested>>
 class "PersistedCollection" <<work-product-component>>
 "AppropriateFrame" --> "1" "PersistedCollection" : "EvidenceDataCollectionID"
 "CommitmentToAction" --> "1" "PersistedCollection" : "EvidenceDataCollectionID"
-"DoableAlternatives[]" --> "1" "PersistedCollection" : "EvidenceDataCollectionID"
 "InformationReliability" --> "1" "PersistedCollection" : "EvidenceDataCollectionID"
 "ReasoningCorrectness" --> "1" "PersistedCollection" : "EvidenceDataCollectionID"
 "TradeOffAnalysis" --> "1" "PersistedCollection" : "EvidenceDataCollectionID"
@@ -144,8 +144,6 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.DecisionOwners[].DataGovernanceRoleTypeID" → DataGovernanceRoleType
 "data.DecisionOwners[].RoleTypeID" → ContactRoleType
 "data.DecisionOwners[].WorkflowPersonaTypeID" → WorkflowPersonaType
-==
-"data.DoableAlternatives[].AssessmentID" → AssessedDecisionQuality
 ==
 "data.FundsAuthorizations[].CurrencyID" → Currency
 ==
