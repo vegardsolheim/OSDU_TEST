@@ -112,6 +112,7 @@ RigUtilization  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Risk  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 RockSample  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 RockVolumeFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+Sample  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Seismic2DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Seismic3DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -195,6 +196,7 @@ SEGY-HeaderMappingTemplate  →  VectorHeaderMapping[].UoM
 abstract "AbstractWPCActivity" <<Abstraction>> {
 Activity  →  Parameters[].DataQuantityParameterUOMID
 RockSampleAnalysis  →  Parameters[].DataQuantityParameterUOMID
+SamplesAnalysis  →  Parameters[].DataQuantityParameterUOMID
 }
 abstract "AbstractWorkProductComponent" <<abstract>> {
 Activity  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
@@ -275,6 +277,10 @@ RockImage  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 RockImage  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 RockSampleAnalysis  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 RockSampleAnalysis  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+SamplesAnalysesReport  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+SamplesAnalysesReport  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+SamplesAnalysis  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+SamplesAnalysis  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 SealedSurfaceFramework  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 SealedSurfaceFramework  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 SealedVolumeFramework  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID

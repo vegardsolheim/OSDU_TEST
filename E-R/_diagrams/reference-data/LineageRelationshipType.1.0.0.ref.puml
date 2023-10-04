@@ -69,6 +69,8 @@ RockFluidOrganizationInterpretation  →  LineageAssertions[].LineageRelationshi
 RockFluidUnitInterpretation  →  LineageAssertions[].LineageRelationshipType
 RockImage  →  LineageAssertions[].LineageRelationshipType
 RockSampleAnalysis  →  LineageAssertions[].LineageRelationshipType
+SamplesAnalysesReport  →  LineageAssertions[].LineageRelationshipType
+SamplesAnalysis  →  LineageAssertions[].LineageRelationshipType
 SealedSurfaceFramework  →  LineageAssertions[].LineageRelationshipType
 SealedVolumeFramework  →  LineageAssertions[].LineageRelationshipType
 SeismicAcquisitionDocuments  →  LineageAssertions[].LineageRelationshipType

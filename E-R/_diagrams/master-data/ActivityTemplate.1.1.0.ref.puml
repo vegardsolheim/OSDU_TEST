@@ -43,6 +43,7 @@ WellActivity  →  ActivityTemplateID
 abstract "AbstractWPCActivity" <<Abstraction>> {
 Activity  →  ActivityTemplateID
 RockSampleAnalysis  →  ActivityTemplateID
+SamplesAnalysis  →  ActivityTemplateID
 }
 }
 package "master-data Entities" as MasterData <<frame>>
