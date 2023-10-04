@@ -585,12 +585,12 @@
       },
       "data": {
         "Name": "Completion",
-        "Description": "Completion is a overloaded term that means many different things depending on context.  It has to do with all the things that have to be done between a borehole being finished drilling to TD, to the well being put on production. We have avoided using the term \"Completion\" in OSDU, preferring \"Perforated Interval\", \"Isolated Interval\", \"Wellbore Opening Interval\", \"Well Equipment\" as less ambiguous terms. ",
+        "Description": "Completion is a overloaded term that means many different things depending on context.  It has to do with all the things that have to be done between a borehole being finished drilling to TD, to the well being put on production. We have avoided using the term \"Completion\" in OSDU, preferring \"Perforation Interval\", \"Isolated Interval\", \"Wellbore Opening\" as less ambiguous terms. ",
         "Code": "Well.Completion",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Well:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 163b13f8.",
+        "CommitDate": "2023-10-03T17:01:52+00:00"
       }
     },
     {

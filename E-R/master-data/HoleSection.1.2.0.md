@@ -23,7 +23,7 @@ A section of a wellbore drilled with a constant bit and/or under-reamer diameter
 
 ## Data Domain for master-data--HoleSection
 
-* Governing Domain: &rarr; [Well WellPlan](../_SubDomains/Domain-Well.WellPlan.md)
+* Governing Domain: &rarr; [Well Wellbore](../_SubDomains/Domain-Well.Wellbore.md)
 * Consuming Domains:
   * &rarr; [Subsurface](../_SubDomains/Domain-Subsurface.md)
   * &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)

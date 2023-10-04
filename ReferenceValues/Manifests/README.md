@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2023-10-03T05:18:01+00:00 UTC**
+**Youngest commit date for all manifests: 2023-10-03T17:01:52+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -187,7 +187,7 @@ There are some interdependencies between different reference value types, which 
 |OperatingEnvironment:1.0.0|OPEN|Published|12|`2ead62c2`|Committed|&rarr; [OperatingEnvironment.1.0.0.xlsx](../Published/OperatingEnvironment.1.0.0.xlsx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Operating_Environment)|&rarr; [OperatingEnvironment.1.0.0.json](reference-data/OPEN/OperatingEnvironment.1.0.0.json) [178]|<tt>2023&#8209;02&#8209;09T08:31:51</tt>|
 |OrderingCriteriaType:1.0.0|FIXED|Published|3|`ad1bf0bf`|Committed|&rarr; [OrderingCriteriaType.1.0.0.xlsx](../Published/OrderingCriteriaType.1.0.0.xlsx)|&rarr; [OrderingCriteriaType.1.0.0.json](reference-data/FIXED/OrderingCriteriaType.1.0.0.json) [179]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
 |OrganisationType:1.0.0|OPEN|Published|13|`f79b8194`|Committed|&rarr; [OrganisationType.1.0.0.xlsx](../Published/OrganisationType.1.0.0.xlsx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Organization_Type)|&rarr; [OrganisationType.1.0.0.json](reference-data/OPEN/OrganisationType.1.0.0.json) [180]|<tt>2023&#8209;02&#8209;05T17:48:53</tt>|
-|OsduDomain:1.0.0|FIXED|Published|30|`2401b4be`|Committed|&rarr; [OsduDomain.1.0.0.xlsx](../Published/OsduDomain.1.0.0.xlsx)|&rarr; [OsduDomain.1.0.0.json](reference-data/FIXED/OsduDomain.1.0.0.json) [181]|<tt>2023&#8209;08&#8209;17T16:32:20</tt>|
+|OsduDomain:1.0.0|FIXED|Published|30|`163b13f8`|Committed|&rarr; [OsduDomain.1.0.0.xlsx](../Published/OsduDomain.1.0.0.xlsx)|&rarr; [OsduDomain.1.0.0.json](reference-data/FIXED/OsduDomain.1.0.0.json) [181]|<tt>2023&#8209;10&#8209;03T17:01:52</tt>|
 |PPFGContextType:1.0.0|LOCAL|Published|8|`ad1bf0bf`|Committed|&rarr; [PPFGContextType.1.0.0.xlsx](../Published/PPFGContextType.1.0.0.xlsx)|&rarr; [PPFGContextType.1.0.0.json](reference-data/LOCAL/PPFGContextType.1.0.0.json) [182]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |PPFGCurveFamily:1.0.0|LOCAL|Published|97|`ad1bf0bf`|Committed|&rarr; [PPFGCurveFamily.1.0.0.xlsx](../Published/PPFGCurveFamily.1.0.0.xlsx)|&rarr; [PPFGCurveFamily.1.0.0.json](reference-data/LOCAL/PPFGCurveFamily.1.0.0.json) [183]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |PPFGCurveLithoType:1.0.0|LOCAL|Published|6|`ad1bf0bf`|Committed|&rarr; [PPFGCurveLithoType.1.0.0.xlsx](../Published/PPFGCurveLithoType.1.0.0.xlsx)|&rarr; [PPFGCurveLithoType.1.0.0.json](reference-data/LOCAL/PPFGCurveLithoType.1.0.0.json) [184]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|

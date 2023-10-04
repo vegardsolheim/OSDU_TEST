@@ -22,7 +22,7 @@ A measured depth range within a Wellbore that is constructed to put the Wellbore
 
 ## Data Domain for master-data--WellboreOpening
 
-* Governing Domain: &rarr; [Well Wellbore](../_SubDomains/Domain-Well.Wellbore.md)
+* Governing Domain: &rarr; [Well Completion](../_SubDomains/Domain-Well.Completion.md)
 * Consuming Domains:
   * &rarr; [Subsurface](../_SubDomains/Domain-Subsurface.md)
   * &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
