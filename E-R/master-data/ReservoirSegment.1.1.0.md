@@ -27,6 +27,9 @@ A comprehensive set of Segments can be built with a PersistedCollection.
 * Consuming Domains:
   * &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
   * &rarr; [Subsurface Geophysics](../_SubDomains/Domain-Subsurface.Geophysics.md)
+  * &rarr; [Well](../_SubDomains/Domain-Well.md)
+  * &rarr; [Well Well](../_SubDomains/Domain-Well.Well.md)
+  * &rarr; [Well Wellbore](../_SubDomains/Domain-Well.Wellbore.md)
   * &rarr; [Production ProductionAccounting](../_SubDomains/Domain-Production.ProductionAccounting.md)
   * &rarr; [Production ProductionOptimization](../_SubDomains/Domain-Production.ProductionOptimization.md)
   * &rarr; [Production ProductionForecast](../_SubDomains/Domain-Production.ProductionForecast.md)
