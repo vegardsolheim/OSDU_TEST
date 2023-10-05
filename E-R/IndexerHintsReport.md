@@ -53,6 +53,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractFeatureCollection:1.0.0](abstract/AbstractFeatureCollection.1.0.0.md)|features[].geometry.geometries[]|object (default)|FeatureCollection-like structure indexed as GeoJSON|
 |&rarr; [osdu:wks:AbstractFileCollection:1.0.0](abstract/AbstractFileCollection.1.0.0.md)|DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractGenericReservoirUnit:1.0.0](abstract/AbstractGenericReservoirUnit.1.0.0.md)|Status[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractGenericReservoirUnit:1.1.0](abstract/AbstractGenericReservoirUnit.1.1.0.md)|Status[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0](abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.md)|PointProperties[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractGeoJson.PropertiesSeismic2DLineNavigation:1.0.0](abstract/AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0.md)|LineStringProperties[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractGridRepresentation:1.0.0](abstract/AbstractGridRepresentation.1.0.0.md)|IndexableElementCount[]|object (default)|-|
@@ -846,6 +847,13 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--Reservoir:1.0.0](master-data/Reservoir.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Reservoir:1.0.0](master-data/Reservoir.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Reservoir:1.0.0](master-data/Reservoir.1.0.0.md)|data.Status[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--Reservoir:1.1.0](master-data/Reservoir.1.1.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--Reservoir:1.1.0](master-data/Reservoir.1.1.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--Reservoir:1.1.0](master-data/Reservoir.1.1.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--Reservoir:1.1.0](master-data/Reservoir.1.1.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--Reservoir:1.1.0](master-data/Reservoir.1.1.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--Reservoir:1.1.0](master-data/Reservoir.1.1.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--Reservoir:1.1.0](master-data/Reservoir.1.1.0.md)|data.Status[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--ReservoirSegment:0.0.0](master-data/ReservoirSegment.0.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--ReservoirSegment:0.0.0](master-data/ReservoirSegment.0.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--ReservoirSegment:0.0.0](master-data/ReservoirSegment.0.0.0.md)|data.TechnicalAssurances[]|nested|-|
@@ -859,6 +867,13 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--ReservoirSegment:1.0.0](master-data/ReservoirSegment.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--ReservoirSegment:1.0.0](master-data/ReservoirSegment.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--ReservoirSegment:1.0.0](master-data/ReservoirSegment.1.0.0.md)|data.Status[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--ReservoirSegment:1.1.0](master-data/ReservoirSegment.1.1.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--ReservoirSegment:1.1.0](master-data/ReservoirSegment.1.1.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--ReservoirSegment:1.1.0](master-data/ReservoirSegment.1.1.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--ReservoirSegment:1.1.0](master-data/ReservoirSegment.1.1.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ReservoirSegment:1.1.0](master-data/ReservoirSegment.1.1.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ReservoirSegment:1.1.0](master-data/ReservoirSegment.1.1.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ReservoirSegment:1.1.0](master-data/ReservoirSegment.1.1.0.md)|data.Status[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Rig:1.0.0](master-data/Rig.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--Rig:1.0.0](master-data/Rig.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--Rig:1.0.0](master-data/Rig.1.0.0.md)|data.FacilityOperators[]|nested|-|

@@ -1647,3 +1647,17 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
       4. [`osdu:wks:reference-data--IsolatedIntervalZoneAccessMechanism:1.0.0`](./reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.md)
          _Isolated interval zone access mechanism, for example, Abrasive Jet, Casing Deployed Perforations, Pump down,
          Plug & Perf, Tubing Conveyed Perforation, Sliding Sleeves, etc._
+5. **Reservoir Management**<br>
+   Increased integration with the Earth Modeling domain by allowing references to data records created by the Reservoir
+   DDMS. An interaction scenario is worked out in the 
+   [WorkedExamples](../Examples/WorkedExamples/ReservoirManagement/ModelByCompartments/README.md) section.
+    1. [`osdu:wks:AbstractGenericReservoirUnit:1.1.0`](./abstract/AbstractGenericReservoirUnit.1.1.0.md) has some
+       deprecated properties, which were 'moved' to ReservoirSegment. Changes are
+       [detailed here](../Guides/MigrationGuides/M21/abstract--AbstractGenericReservoirUnit.1.0.0.md).
+    2. [`osdu:wks:master-data--Reservoir:1.1.0`](./master-data/Reservoir.1.1.0.md) is updated to include
+       the `AbstractGenericReservoirUnit:1.1.0`. Changes are
+       [detailed here](../Guides/MigrationGuides/M21/master-data--Reservoir.1.0.0.md).
+    3. [`osdu:wks:master-data--ReservoirSegment:1.1.0`](./master-data/ReservoirSegment.1.1.0.md) is updated to include
+       the `AbstractGenericReservoirUnit:1.1.0` and allows now relationships to ReservoirCompartmentInterpretation via
+       CompartmentInterpretationID and further identifying a CompartmentMemberIdentifier. Changes are
+       [detailed here](../Guides/MigrationGuides/M21/master-data--ReservoirSegment.1.0.0.md).
