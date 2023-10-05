@@ -31,6 +31,7 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractContact" <<abstract>> {
 OperationsReport  →  JobContact[].DataGovernanceRoleTypeID
+Reservoir  →  BusinessAssociate.DataGovernanceRoleTypeID
 Risk  →  Mitigations[].Responsibles[].DataGovernanceRoleTypeID
 Risk  →  Preventions[].Responsibles[].DataGovernanceRoleTypeID
 Risk  →  RiskResponsibles[].DataGovernanceRoleTypeID

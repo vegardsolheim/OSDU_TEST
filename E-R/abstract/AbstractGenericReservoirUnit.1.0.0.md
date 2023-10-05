@@ -8,11 +8,12 @@
 This abstract entity gathers all the properties universally required to describe any kind of reservoir - at any level considered (Reservoir, Reservoir Segment,….)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGenericReservoirUnit:1.0.0`
 * Schema status: PUBLISHED
+* **Superseded by** &rarr; [`osdu:wks:AbstractGenericReservoirUnit:1.1.0`](AbstractGenericReservoirUnit.1.1.0.md)
+* **Migration Guide (M21)** [`osdu:wks:AbstractGenericReservoirUnit:1.0.0` &rarr; `osdu:wks:AbstractGenericReservoirUnit:1.1.0`](../../Guides/MigrationGuides/M21/abstract--AbstractGenericReservoirUnit.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractGenericReservoirUnit.1.0.0.xlsx](../../Proposals/abstract/AbstractGenericReservoirUnit.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractGenericReservoirUnit.1.0.0.json](../../Authoring/abstract/AbstractGenericReservoirUnit.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractGenericReservoirUnit.1.0.0.json](../../Generated/abstract/AbstractGenericReservoirUnit.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractGenericReservoirUnit.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractGenericReservoirUnit.1.0.0.json)
-* Link to worked examples in context &rarr; [Topic: Reservoir Management](../../Examples/WorkedExamples/ReservoirManagement/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -65,7 +66,7 @@ This abstract entity gathers all the properties universally required to describe
 |CurrentStatus.EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which the reservoir status type becomes effective.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |CurrentStatus.TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the reservoir status type is no longer in effect.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |SectorID &rarr; [PersistedCollection](../work-product-component/PersistedCollection.1.2.0.md)| |string|optional|Sector Identifier|Identifier of the Persisted Collection in which are referred the whole set of child segments constituting a comprehensive sector.|<code>^[\w\-\.]+:work-product-component\-\-PersistedCollection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PersistedCollection](../work-product-component/PersistedCollection.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|ParentReservoirEntityID &rarr; [Reservoir](../master-data/Reservoir.1.0.0.md) &rarr; [ReservoirSegment](../master-data/ReservoirSegment.1.0.0.md)| |string|optional|Parent Reservoir Entity Identifier|Identifier linking to the parent reservoir entity (It could be either a segment or a reservoir)|<code>^[\w\-\.]+:(master-data\-\-Reservoir&#124;master-data\-\-ReservoirSegment):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Reservoir](../master-data/Reservoir.1.0.0.md) &rarr; [ReservoirSegment](../master-data/ReservoirSegment.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|ParentReservoirEntityID &rarr; [Reservoir](../master-data/Reservoir.1.1.0.md) &rarr; [ReservoirSegment](../master-data/ReservoirSegment.1.1.0.md)| |string|optional|Parent Reservoir Entity Identifier|Identifier linking to the parent reservoir entity (It could be either a segment or a reservoir)|<code>^[\w\-\.]+:(master-data\-\-Reservoir&#124;master-data\-\-ReservoirSegment):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Reservoir](../master-data/Reservoir.1.1.0.md) &rarr; [ReservoirSegment](../master-data/ReservoirSegment.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

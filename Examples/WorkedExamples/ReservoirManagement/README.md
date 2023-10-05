@@ -8,12 +8,21 @@
 
 ![OverviewER.png](Illustrations/OverviewER.png)
 
-* [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.0.0.md)
-  and/or [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.0.0.md) are referred to by the
-  well domain from [`master-data--WellboreOpening`](../../../E-R/master-data/WellboreOpening.1.2.0.md). The wellbore opening links to perforated interval or isolated intervals.
-* The [`work-product-component--ReservoirEstimatedVolumes`](../../../E-R/work-product-component/ReservoirEstimatedVolumes.1.0.0.md) 
-  link to the [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.0.0.md)
-  or [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.0.0.md) and are comprised of original
+* [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.1.0.md)
+  and/or [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.1.0.md) are referred to by the
+  well domain from [`master-data--WellboreOpening`](../../../E-R/master-data/WellboreOpening.1.2.0.md). The wellbore opening links to perforated interval or isolated 
+  intervals.
+  * [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.1.0.md) is subdividing the
+    [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.1.0.md) and permits relationships to earth modeling
+    entities supported by
+    the [Reservoir DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/reservoir/home/-/blob/main/README.md).
+    Reservoir segments can relate to 
+    * A [`work-product-component--ReservoirCompartmentInterpretation`](../../../E-R/work-product-component/ReservoirCompartmentInterpretation.1.2.0.md) via `CompartmentInterpretationID` and 
+    * refer to a `data.ReservoirCompartmentUnits[]` **_member_** of the ReservoirCompartmentInterpretation via `CompartmentMemberIdentifier`.
+  * See also a worked example of a segmented reservoir in this dedicated section [**Model by Compartments**](./ModelByCompartments/README.md).
+* The [`work-product-component--ReservoirEstimatedVolumes`](../../../E-R/work-product-component/ReservoirEstimatedVolumes.1.0.0.md)
+  link to the [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.1.0.md)
+  or [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.1.0.md) and are comprised of original
   in-place volumes and technical recoverables.
 * The [`work-product-component--ReservoirModelScenario`](../../../E-R/work-product-component/ReservoirModelScenario.1.0.0.md)
   represents a specific model hypothesis from a real studied reservoir context. Using multiple instances of reservoir
@@ -21,24 +30,54 @@
   static/dynamic models.
 * [`reference-data--ReservoirType`](../../../E-R/reference-data/ReservoirType.1.0.0.md) was added to describe whether
   the reservoir is conventional, or administrative, geological or oil sand deposit.
-* The [`reference-data--ReservoirSegmentType`](../../../E-R/reference-data/ReservoirSegmentType.1.0.0.md) is an 
+* The [`reference-data--ReservoirSegmentType`](../../../E-R/reference-data/ReservoirSegmentType.1.0.0.md) is an
   attribute to elaborate on the intent, purpose for which it is being segmented or to be used.
-* Both `master-data--Reservoir` and `master-data--ReservoirSegment` include 
-  [`AbstractGenericReservoirUnit`](../../../E-R/abstract/AbstractGenericReservoirUnit.1.0.0.md) containing
+* Both `master-data--Reservoir` and `master-data--ReservoirSegment` include
+  [`AbstractGenericReservoirUnit`](../../../E-R/abstract/AbstractGenericReservoirUnit.1.1.0.md) containing
   the common properties of a reservoir/reservoir segment:
-  * The [`reference-data--ReservoirStatusType`](../../../E-R/reference-data/ReservoirStatusType.1.0.0.md) is 
+  * A list of previous and current reservoir states, each containing a [`reference-data--ReservoirStatusType`](../../../E-R/reference-data/ReservoirStatusType.1.0.0.md) is
     a reference type: abandoned, active, discovery, first injection and first production.
-  * `SectorID` Property – linked to 
-    [work-product-component--PersistedCollection](../../../E-R/work-product-component/PersistedCollection.1.2.0.md) and 
-    created when a reservoir segment or reservoir is created, and the equivalent is `ReservoirSegmentCollectionID` 
-    (listed in the [`work-product-component--ReservoirModelScenario`](../../../E-R/work-product-component/ReservoirModelScenario.1.0.0.md)).
+  * A size indicator with an area measure as well as the pressure datum depth.
+  * An indicator whether the Reservoir or ReservoirSegment is (further) segmented.
 
 At this time, the worked examples are in progress, and we have provided the diagram to illustrate the relationships
 between data entities along with a summary description.
 
+[Back to TOC](#TOC)
+
+## Reservoir Segmentation 
+
+As with most OSDU schemas, properties are generally defined as optional. This allows the creation of records to manage
+reservoirs segmented or unsegmented. 
+
+Unsegmented reservoirs are represented by
+a [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.1.0.md) `"IsSegmented": false`. 
+
+Segmented reservoirs start with a '
+parent' [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.1.0.md) with  `"IsSegmented": true` and an arbitrarily deep
+hierarchy of [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.1.0.md).
+
+Further grouping across the hierarchy of segments can be achieved by
+defining [`work-product-component--PersistedCollections`](../../../E-R/work-product-component/PersistedCollection.1.2.0.md) via a `SectorID`.
+
+[`master-data--WellboreOpening`](../../../E-R/master-data/WellboreOpening.1.2.0.md) records can now relate to the Reservoir/ReservoirSegment.
+
+[Back to TOC](#TOC)
+
+## Reservoir Segmentation with Reference to Earth Models
+
+When a static or dynamic reservoir model has been built, the [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.1.0.md) 
+and [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.1.0.md) can be tied to earth model compartments 
+managed and created by the [Reservoir DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/reservoir/home/-/blob/main/README.md). 
+
+A scenario for a hypothetical faulted and segmented reservoir is demonstrated in the 
+[Model by Compartments](./ModelByCompartments/README.md) section.
+
+[Back to TOC](#TOC)
+
 ## ReservoirEstimatedVolumes
 
-This is an incomplete-worked example, just focussing on the column base table in the [ReservoirEstimatedVolumes](../../../E-R/work-product-component/ReservoirEstimatedVolumes.1.0.0.md).
+Below is a worked example, just focussing on the column base table in the [`work-product-component--ReservoirEstimatedVolumes`](../../../E-R/work-product-component/ReservoirEstimatedVolumes.1.0.0.md).
 
 Here is the simple use case:
 
@@ -57,7 +96,9 @@ replicated until all have homogenous unit contexts:
 | namespace:reference-data--ReservoirEstimatedVolumePropertyType:TotalGas: | 1064.1   | absent     | 699.0    | absent     | 424.1    | absent     |
 | namespace:reference-data--ReservoirEstimatedVolumePropertyType:Oil:      | absent   | 1753.0     | absent   | 1271.0     | absent   | 773.2      |
 
-#### Column Definition 
+[Back to TOC](#TOC)
+
+#### Column Definition
 
 <details>
 <summary markdown="span">First Column Definition embedded in <code>ReservoirEstimatedVolumes</code></summary>
@@ -83,7 +124,7 @@ replicated until all have homogenous unit contexts:
 ```
 </details>
 
-It is referring to reference values declared in 
+It is referring to reference values declared in
 [reference-data--ReservoirEstimatedVolumePropertyType](../../../E-R/reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md).
 Compared to the original table, the unit of measure is included in the column definition and homogenous for each column:
 
@@ -260,3 +301,5 @@ CSV file or spreadsheet associated via `data.Datasets[]`. Then the `data.Volumes
 association between `data.Volumes[].Columns[]` definitions and dataset columns.
 
 ---
+
+[Back to TOC](#TOC)

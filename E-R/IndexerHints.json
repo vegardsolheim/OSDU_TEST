@@ -61,6 +61,9 @@
   "osdu:wks:AbstractGenericReservoirUnit:1.0.0": {
     "Status[]": "object"
   },
+  "osdu:wks:AbstractGenericReservoirUnit:1.1.0": {
+    "Status[]": "object"
+  },
   "osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0": {
     "PointProperties[]": "object"
   },
@@ -1082,6 +1085,15 @@
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
     "data.Status[]": "object"
   },
+  "osdu:wks:master-data--Reservoir:1.1.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.Status[]": "object"
+  },
   "osdu:wks:master-data--ReservoirSegment:0.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -1091,6 +1103,15 @@
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
   },
   "osdu:wks:master-data--ReservoirSegment:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.Status[]": "object"
+  },
+  "osdu:wks:master-data--ReservoirSegment:1.1.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.TechnicalAssurances[]": "nested",
