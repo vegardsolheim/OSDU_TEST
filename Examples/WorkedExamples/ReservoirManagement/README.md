@@ -54,7 +54,7 @@ Unsegmented reservoirs are represented by
 a [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.1.0.md) `"IsSegmented": false`. 
 
 Segmented reservoirs start with a '
-parent' [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.1.0.md) with  `"IsSegmented": false` and an arbitrarily deep
+parent' [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.1.0.md) with  `"IsSegmented": true` and an arbitrarily deep
 hierarchy of [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.1.0.md).
 
 Further grouping across the hierarchy of segments can be achieved by
