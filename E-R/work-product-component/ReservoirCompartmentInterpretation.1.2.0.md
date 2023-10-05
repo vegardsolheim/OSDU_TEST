@@ -16,6 +16,7 @@ A portion of a reservoir rock which is differentiated laterally from other porti
 * Link to &rarr; [Generated Schema ReservoirCompartmentInterpretation.1.2.0.json](../../Generated/work-product-component/ReservoirCompartmentInterpretation.1.2.0.json)
 * Link to &rarr; [Community Schema Registration Resource ReservoirCompartmentInterpretation.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/ReservoirCompartmentInterpretation.1.2.0.json)
 * Link to &rarr; [Example Record ReservoirCompartmentInterpretation.1.2.0.json](../../Examples/work-product-component/ReservoirCompartmentInterpretation.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Reservoir Management](../../Examples/WorkedExamples/ReservoirManagement/README.md)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--VoidageGroup:1.0.0`](../../Examples/WorkedExamples/Reservoir%20Data/ReservoirCompartments/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

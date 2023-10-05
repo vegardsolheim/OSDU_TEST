@@ -13,6 +13,7 @@ This abstract entity gathers all the properties universally required to describe
 * Link to &rarr; [Authoring Schema AbstractGenericReservoirUnit.1.1.0.json](../../Authoring/abstract/AbstractGenericReservoirUnit.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractGenericReservoirUnit.1.1.0.json](../../Generated/abstract/AbstractGenericReservoirUnit.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractGenericReservoirUnit.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractGenericReservoirUnit.1.1.0.json)
+* Link to worked examples in context &rarr; [Topic: Reservoir Management](../../Examples/WorkedExamples/ReservoirManagement/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
