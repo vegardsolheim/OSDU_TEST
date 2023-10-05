@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # SampleAnalysisType [Status: Pending]
-Enter a meaningful description for SampleAnalysisType.
+A two-level, hierarchical sample analysis classification combining a higher level SampleAnalysisFamily (suite of analysis) with a lower level SampleAnalysisSubFamily (traits measured). The dot-separated code combination, SampleAnalysisFamily.SampleAnalysisSubFamily is designed to ease choices during ingestion and aid the discovery of SamplesAnalysis/SamplesAnalysesReport records holding relevant content.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleAnalysisType:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
@@ -114,8 +114,8 @@ Enter a meaningful description for SampleAnalysisType.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.FamilyID &rarr; [SampleAnalysisFamily](SampleAnalysisFamily.1.0.0.md)| |string|required|Family ID|(No description)|<code>^[\w\-\.]+:reference-data\-\-SampleAnalysisFamily:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SampleAnalysisFamily](SampleAnalysisFamily.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SubFamilyID &rarr; [SampleAnalysisSubFamily](SampleAnalysisSubFamily.1.0.0.md)| |string|optional|Sub-Family ID|(No description)|<code>^[\w\-\.]+:reference-data\-\-SampleAnalysisSubFamily:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SampleAnalysisSubFamily](SampleAnalysisSubFamily.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.FamilyID &rarr; [SampleAnalysisFamily](SampleAnalysisFamily.1.0.0.md)| |string|required|Family ID|The mandatory, higher level of the hierarchy in organizing sample analysis data for the purpose of ingestion and discovery. Family sometimes represents the trait measured. In other cases, Family represents a general method or suite of analysis, such as those where there are many traits measured, like "compositional analysis". The key considerations for adding to this list are (a) whether this information is relevant for searching and discovering the data record, and (b) keeping items on this list mutually exclusive.|<code>^[\w\-\.]+:reference-data\-\-SampleAnalysisFamily:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SampleAnalysisFamily](SampleAnalysisFamily.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SubFamilyID &rarr; [SampleAnalysisSubFamily](SampleAnalysisSubFamily.1.0.0.md)| |string|optional|Sub-Family ID|The lower level of the hierarchy in organizing sample analysis data for the purpose of ingestion and discovery. SubFamily can represent the trait measured, the method by which a trait is measured, and/or highly relevant parameters for the analysis. The key considerations for adding to this list are (a) whether this information is relevant for searching and discovering the data record, and (b) keeping each combination of Family and SubFamily unique. In some cases the SubFamilyID can be absent.|<code>^[\w\-\.]+:reference-data\-\-SampleAnalysisSubFamily:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SampleAnalysisSubFamily](SampleAnalysisSubFamily.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

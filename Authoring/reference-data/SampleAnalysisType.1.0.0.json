@@ -7,7 +7,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/SampleAnalysisType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "SampleAnalysisType",
-  "description": "Enter a meaningful description for SampleAnalysisType.",
+  "description": "A two-level, hierarchical sample analysis classification combining a higher level SampleAnalysisFamily (suite of analysis) with a lower level SampleAnalysisSubFamily (traits measured). The dot-separated code combination, SampleAnalysisFamily.SampleAnalysisSubFamily is designed to ease choices during ingestion and aid the discovery of SamplesAnalysis/SamplesAnalysesReport records holding relevant content.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
@@ -29,11 +29,13 @@
         "FamilyID": {
           "type": "string",
           "title": "Family ID",
+          "description": "The mandatory, higher level of the hierarchy in organizing sample analysis data for the purpose of ingestion and discovery. Family sometimes represents the trait measured. In other cases, Family represents a general method or suite of analysis, such as those where there are many traits measured, like \"compositional analysis\". The key considerations for adding to this list are (a) whether this information is relevant for searching and discovering the data record, and (b) keeping items on this list mutually exclusive.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleAnalysisFamily:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "SubFamilyID": {
           "type": "string",
           "title": "Sub-Family ID",
+          "description": "The lower level of the hierarchy in organizing sample analysis data for the purpose of ingestion and discovery. SubFamily can represent the trait measured, the method by which a trait is measured, and/or highly relevant parameters for the analysis. The key considerations for adding to this list are (a) whether this information is relevant for searching and discovering the data record, and (b) keeping each combination of Family and SubFamily unique. In some cases the SubFamilyID can be absent.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleAnalysisSubFamily:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       },
