@@ -357,7 +357,11 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [RockImageType.1.0.0](../reference-data/RockImageType.1.0.0.md) | allOf | one |  |
 | Included by | [RockSampleAnalysisType.1.0.0](../reference-data/RockSampleAnalysisType.1.0.0.md) | allOf | one |  |
 | Included by | [RockSampleType.1.0.0](../reference-data/RockSampleType.1.0.0.md) | allOf | one |  |
+| Included by | [SampleAnalysisFamily.1.0.0](../reference-data/SampleAnalysisFamily.1.0.0.md) | allOf | one |  |
+| Included by | [SampleAnalysisSubFamily.1.0.0](../reference-data/SampleAnalysisSubFamily.1.0.0.md) | allOf | one |  |
+| Included by | [SampleAnalysisType.1.0.0](../reference-data/SampleAnalysisType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleOrientationType.1.0.0](../reference-data/SampleOrientationType.1.0.0.md) | allOf | one |  |
+| Included by | [SamplesAnalysisCategoryTag.1.0.0](../reference-data/SamplesAnalysisCategoryTag.1.0.0.md) | allOf | one |  |
 | Included by | [SatelliteGeometry.1.0.0](../reference-data/SatelliteGeometry.1.0.0.md) | allOf | one |  |
 | Included by | [SatelliteMission.1.0.0](../reference-data/SatelliteMission.1.0.0.md) | allOf | one |  |
 | Included by | [SaturationMethodType.1.0.0](../reference-data/SaturationMethodType.1.0.0.md) | allOf | one |  |

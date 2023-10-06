@@ -70,6 +70,7 @@ RigUtilization  →  SpatialLocation.QuantitativeAccuracyBandID
 Risk  →  SpatialLocation.QuantitativeAccuracyBandID
 RockSample  →  SpatialLocation.QuantitativeAccuracyBandID
 RockVolumeFeature  →  SpatialLocation.QuantitativeAccuracyBandID
+Sample  →  SpatialLocation.QuantitativeAccuracyBandID
 Seismic2DInterpretationSet  →  SpatialLocation.QuantitativeAccuracyBandID
 Seismic3DInterpretationSet  →  SpatialLocation.QuantitativeAccuracyBandID
 SeismicAcquisitionSurvey  →  SpatialLocation.QuantitativeAccuracyBandID
@@ -183,6 +184,10 @@ RockImage  →  SpatialArea.QuantitativeAccuracyBandID
 RockImage  →  SpatialPoint.QuantitativeAccuracyBandID
 RockSampleAnalysis  →  SpatialArea.QuantitativeAccuracyBandID
 RockSampleAnalysis  →  SpatialPoint.QuantitativeAccuracyBandID
+SamplesAnalysesReport  →  SpatialArea.QuantitativeAccuracyBandID
+SamplesAnalysesReport  →  SpatialPoint.QuantitativeAccuracyBandID
+SamplesAnalysis  →  SpatialArea.QuantitativeAccuracyBandID
+SamplesAnalysis  →  SpatialPoint.QuantitativeAccuracyBandID
 SealedSurfaceFramework  →  SpatialArea.QuantitativeAccuracyBandID
 SealedSurfaceFramework  →  SpatialPoint.QuantitativeAccuracyBandID
 SealedVolumeFramework  →  SpatialArea.QuantitativeAccuracyBandID

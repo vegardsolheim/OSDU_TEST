@@ -134,6 +134,8 @@ RockSample  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystem
 RockSample  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 RockVolumeFeature  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 RockVolumeFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Sample  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Sample  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Seismic2DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 Seismic2DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Seismic3DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
@@ -378,6 +380,14 @@ RockSampleAnalysis  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSy
 RockSampleAnalysis  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 RockSampleAnalysis  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 RockSampleAnalysis  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SamplesAnalysesReport  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+SamplesAnalysesReport  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SamplesAnalysesReport  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+SamplesAnalysesReport  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SamplesAnalysis  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+SamplesAnalysis  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SamplesAnalysis  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+SamplesAnalysis  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SealedSurfaceFramework  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 SealedSurfaceFramework  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SealedSurfaceFramework  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
