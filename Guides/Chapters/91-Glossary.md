@@ -2205,7 +2205,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--SampleAnalysisSubFamily](../../E-R/reference-data/SampleAnalysisSubFamily.1.0.0.md)
 <a name="Sample-Analysis-Type"></a>
 * **Sample Analysis Type**<br>
-  (OSDU entity type **SampleAnalysisType** in group-type reference-data) Description: _A two-level, hierarchical sample analysis classification combining a higher level SampleAnalysisFamily (suite of analysis) with a lower level SampleAnalysisSubFamily (traits measured). The dot-separated code combination, SampleAnalysisFamily.SampleAnalysisSubFamily is designed to ease choices during ingestion and aid the discovery of SamplesAnalysis/SamplesAnalysesReport records holding relevant content._<br>
+  (OSDU entity type **SampleAnalysisType** in group-type reference-data) Description: _A two-level, hierarchical sample analysis classification combining a higher level SampleAnalysisFamily with a lower level SampleAnalysisSubFamily. Please see descriptions of those reference lists for detail. The dot-separated code combination, SampleAnalysisFamily.SampleAnalysisSubFamily is designed to ease choices during ingestion and aid the discovery of SamplesAnalysis or SamplesAnalysesReport records holding relevant content._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SampleAnalysisType](../../E-R/reference-data/SampleAnalysisType.1.0.0.md)
 <a name="Sample-Orientation-Type"></a>
 * **Sample Orientation Type**<br>
