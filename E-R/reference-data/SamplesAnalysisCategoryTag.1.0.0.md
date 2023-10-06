@@ -127,6 +127,22 @@ List of higher level grouping terms for rock and fluid sample analyses that are 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for SamplesAnalysisCategoryTag.1.0.0
+
+* Status: Authoring
+* Governance: LOCAL
+* The table below shows all 1 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SamplesAnalysisCategoryTag](../../ReferenceValues/Manifests/reference-data/LOCAL/SamplesAnalysisCategoryTag.1.0.0.json).
+* Link to the reference value workbook for &rarr; [SamplesAnalysisCategoryTag.1.0.0.xlsx](../../ReferenceValues/Authoring/SamplesAnalysisCategoryTag.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--SamplesAnalysisCategoryTag:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|GreenCompany.SCAL|GreenCompany.SCAL|GreenCompany&#x27;s SCAL Tag|-|SCAL has a specific meaning for the GreenCompany. It is expected that GreenCompany explains the expected content of Special Core Analysis here in this description. Since the term SCAL is used by other organizations the Code is prefixed by the organization&#x27;s name.|Workbook ReferenceValues/Authoring/SamplesAnalysisCategoryTag.1.0.0.xlsx; commit SHA ac2511a8.|2023-10-06T07:56:05+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # SamplesAnalysisCategoryTag.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
