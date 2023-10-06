@@ -10,7 +10,7 @@ The instruments or equipment used to measure the specified flying height. This c
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [AirborneInstrumentation.1.0.0.xlsx](../../ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx)
+* Reference value workbook [AirborneInstrumentation.1.0.0.xlsx](../../ReferenceValues/Published/AirborneInstrumentation.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-AirborneInstrumentation.1.0.0.xlsx](../../Proposals/reference-data/schema-AirborneInstrumentation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AirborneInstrumentation.1.0.0.json](../../Authoring/reference-data/AirborneInstrumentation.1.0.0.json)
 * Link to &rarr; [Generated Schema AirborneInstrumentation.1.0.0.json](../../Generated/reference-data/AirborneInstrumentation.1.0.0.json)
@@ -129,17 +129,17 @@ The instruments or equipment used to measure the specified flying height. This c
 
 # Reference Values for AirborneInstrumentation.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [AirborneInstrumentation](../../ReferenceValues/Manifests/reference-data/OPEN/AirborneInstrumentation.1.0.0.json).
-* Link to the reference value workbook for &rarr; [AirborneInstrumentation.1.0.0.xlsx](../../ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [AirborneInstrumentation.1.0.0.xlsx](../../ReferenceValues/Published/AirborneInstrumentation.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--AirborneInstrumentation:`|Code|Name|Alias|Description|NameAlias|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|GPS|GPS|GPS|-|GPS, or Global Positioning System, is a satellite-based navigation system that provides precise location and tracking worldwide. It works by receiving signals from multiple satellites to calculate your 3D position (latitude, longitude, and altitude).|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"GNSS"<br>&nbsp;&nbsp;}<br>]|GPS|OSDU|Workbook ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx; commit SHA ed6c0aca.|2023-09-26T05:35:45+00:00|
-|Laser|Laser|Laser Scanner|-|Laser scanning is a technology and methodology used for capturing detailed three-dimensional (3D) representations of objects, environments, or surfaces using laser beams.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Laser"<br>&nbsp;&nbsp;}<br>]|Laser|OSDU|Workbook ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx; commit SHA ed6c0aca.|2023-09-26T05:35:45+00:00|
-|Radar|Radar|Radar Altimeter|-|A radar altimeter, also known as a radio altimeter, is an instrument used to measure the distance between an aircraft or satellite and the Earth&#x27;s surface, or another target object, directly below it. This technology operates based on radar principles and provides accurate and continuous altitude information.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Radar"<br>&nbsp;&nbsp;}<br>]|Radar|OSDU|Workbook ReferenceValues/Authoring/AirborneInstrumentation.1.0.0.xlsx; commit SHA ed6c0aca.|2023-09-26T05:35:45+00:00|
+|GPS|GPS|GPS|-|GPS, or Global Positioning System, is a satellite-based navigation system that provides precise location and tracking worldwide. It works by receiving signals from multiple satellites to calculate your 3D position (latitude, longitude, and altitude).|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"GNSS"<br>&nbsp;&nbsp;}<br>]|GPS|OSDU|Workbook Published/AirborneInstrumentation.1.0.0.xlsx; commit SHA f20da8d6.|2023-10-06T10:04:13+00:00|
+|Laser|Laser|Laser Scanner|-|Laser scanning is a technology and methodology used for capturing detailed three-dimensional (3D) representations of objects, environments, or surfaces using laser beams.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Laser"<br>&nbsp;&nbsp;}<br>]|Laser|OSDU|Workbook Published/AirborneInstrumentation.1.0.0.xlsx; commit SHA f20da8d6.|2023-10-06T10:04:13+00:00|
+|Radar|Radar|Radar Altimeter|-|A radar altimeter, also known as a radio altimeter, is an instrument used to measure the distance between an aircraft or satellite and the Earth&#x27;s surface, or another target object, directly below it. This technology operates based on radar principles and provides accurate and continuous altitude information.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Radar"<br>&nbsp;&nbsp;}<br>]|Radar|OSDU|Workbook Published/AirborneInstrumentation.1.0.0.xlsx; commit SHA f20da8d6.|2023-10-06T10:04:13+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
