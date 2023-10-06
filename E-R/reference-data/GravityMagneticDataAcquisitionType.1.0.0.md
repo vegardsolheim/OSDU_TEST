@@ -11,7 +11,7 @@ This could be one or several acquisition types that were acquired simultaneously
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [GravityMagneticDataAcquisitionType.1.0.0.xlsx](../../ReferenceValues/Authoring/GravityMagneticDataAcquisitionType.1.0.0.xlsx)
+* Reference value workbook [GravityMagneticDataAcquisitionType.1.0.0.xlsx](../../ReferenceValues/Published/GravityMagneticDataAcquisitionType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-GravityMagneticDataAcquisitionType.1.0.0.xlsx](../../Proposals/reference-data/schema-GravityMagneticDataAcquisitionType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GravityMagneticDataAcquisitionType.1.0.0.json](../../Authoring/reference-data/GravityMagneticDataAcquisitionType.1.0.0.json)
 * Link to &rarr; [Generated Schema GravityMagneticDataAcquisitionType.1.0.0.json](../../Generated/reference-data/GravityMagneticDataAcquisitionType.1.0.0.json)
@@ -130,17 +130,17 @@ This could be one or several acquisition types that were acquired simultaneously
 
 # Reference Values for GravityMagneticDataAcquisitionType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [GravityMagneticDataAcquisitionType](../../ReferenceValues/Manifests/reference-data/OPEN/GravityMagneticDataAcquisitionType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [GravityMagneticDataAcquisitionType.1.0.0.xlsx](../../ReferenceValues/Authoring/GravityMagneticDataAcquisitionType.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [GravityMagneticDataAcquisitionType.1.0.0.xlsx](../../ReferenceValues/Published/GravityMagneticDataAcquisitionType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--GravityMagneticDataAcquisitionType:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|GravityGradiometry|GravityGradiometry|Gravity Gradiometry|-|Includes instrumentation for measuring the rate of change of gravitation acceleration.|GravityGradiometry|OSDU|Workbook ReferenceValues/Authoring/GravityMagneticDataAcquisitionType.1.0.0.xlsx; commit SHA ed6c0aca.|2023-09-26T05:35:45+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Full&nbsp;Tensor&nbsp;Gradiometry"<br>&nbsp;&nbsp;}<br>]|
-|Gravity|Gravity|Gravity|-|Includes instruments for measuring the difference in gravity from one place to another.|Gravity|OSDU|Workbook ReferenceValues/Authoring/GravityMagneticDataAcquisitionType.1.0.0.xlsx; commit SHA ed6c0aca.|2023-09-26T05:35:45+00:00|-|
-|Magnetic|Magnetic|Magnetic|-|Includes instruments for measuring the earths magnetic field.|Magnetic|OSDU|Workbook ReferenceValues/Authoring/GravityMagneticDataAcquisitionType.1.0.0.xlsx; commit SHA ed6c0aca.|2023-09-26T05:35:45+00:00|-|
+|GravityGradiometry|GravityGradiometry|Gravity Gradiometry|-|Includes instrumentation for measuring the rate of change of gravitation acceleration.|GravityGradiometry|OSDU|Workbook Published/GravityMagneticDataAcquisitionType.1.0.0.xlsx; commit SHA f20da8d6.|2023-10-06T10:04:13+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Full&nbsp;Tensor&nbsp;Gradiometry"<br>&nbsp;&nbsp;}<br>]|
+|Gravity|Gravity|Gravity|-|Includes instruments for measuring the difference in gravity from one place to another.|Gravity|OSDU|Workbook Published/GravityMagneticDataAcquisitionType.1.0.0.xlsx; commit SHA f20da8d6.|2023-10-06T10:04:13+00:00|-|
+|Magnetic|Magnetic|Magnetic|-|Includes instruments for measuring the earths magnetic field.|Magnetic|OSDU|Workbook Published/GravityMagneticDataAcquisitionType.1.0.0.xlsx; commit SHA f20da8d6.|2023-10-06T10:04:13+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
