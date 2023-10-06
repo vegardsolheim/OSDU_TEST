@@ -127,6 +127,32 @@ The higher level of the hierarchy in organising sample analysis data for the pur
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for SampleAnalysisFamily.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 11 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SampleAnalysisFamily](../../ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisFamily.1.0.0.json).
+* Link to the reference value workbook for &rarr; [SampleAnalysisFamily.1.0.0.xlsx](../../ReferenceValues/Authoring/SampleAnalysisFamily.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--SampleAnalysisFamily:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|BasicRockProperties|BasicRockProperties|Basic Rock Properties|-|Basic Rock Properties are the result of basic analysis typically performed on rock samples before performing more advanced measurements. This category includes a suite often called &quot;Routine Core Analysis&quot;, which is typically for conventional rocks like sandstone, but also basic analysis (like Crushed Rock Analysis) done on unconventional rocks like shale. This suite is characterized by measuring Porosity, Permeability, Density, and/or Saturation with a specific and basic set of methods.|Workbook ReferenceValues/Authoring/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 91dcba4b.|2023-10-06T07:08:51+00:00|
+|CapillaryPressure|CapillaryPressure|Capillary Pressure|-|Capillary pressure defines the fluid distribution within a porous media.  It measures the difference in pressure across the interface between two phases, which are typically oil/water, gas/water or gas/oil.|Workbook ReferenceValues/Authoring/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 91dcba4b.|2023-10-06T07:08:51+00:00|
+|ElectricalProperties|ElectricalProperties|Electrical Properties|-|Measurements of the electrical properties of rock provide fundamental input to calibrate and interpret resistivity log measurements for water saturation interpretation. The primary electrical property tests are: formation resistivity factor (F or FRF), resistivity index (I) and cation-exchange capacity tests (wet chemistry CEC and multiple salinity Qv methods). These data are applied in fluid saturation models.|Workbook ReferenceValues/Authoring/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 91dcba4b.|2023-10-06T07:08:51+00:00|
+|Extraction|Extraction|Extraction|-|Data related to the separation of a liquid (e.g. oil, water) from a rock sample. Data typically include weight/mass of the samples and methods of extraction.|Workbook ReferenceValues/Authoring/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 91dcba4b.|2023-10-06T07:08:51+00:00|
+|FlowAssuranceProperties|FlowAssuranceProperties|Flow Assurance Properties|-|Properties related to the prevention of scales, hydrates, asphaltene and paraffin deposits and other problems that could stop flow of fluid from the subsurface, wellhead or pipeline.|Workbook ReferenceValues/Authoring/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 91dcba4b.|2023-10-06T07:08:51+00:00|
+|FluidInclusion|FluidInclusion|Fluid Inclusion|-|This analysis family is used to identify any data associated with single fluid inclusions or fluid inclusion assemblages from a rock sample. Fluid inclusions are small bubbles of liquid that can become trapped within a crystal, or along healed crystal fractures. The properties of these inclusions can be used to infer the properties of reservoired or migrating fluids through time.|Workbook ReferenceValues/Authoring/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 91dcba4b.|2023-10-06T07:08:51+00:00|
+|GammaRay|GammaRay|Gamma Ray|-|Measurements of gamma radioactivity on a rock specimen.|Workbook ReferenceValues/Authoring/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 91dcba4b.|2023-10-06T07:08:51+00:00|
+|GasChromatographyGasChromatography|GasChromatographyGasChromatography|Gas Chromatography Gas Chromatography|-|Two-dimensional gas chromatography (GC×GC) is a multidimensional gas chromatography technique that utilizes two chromatographic columns with different stationary phases. In GC×GC, all of the effluent from the first dimension column is diverted to the second dimension column via a modulator. The modulator quickly traps, then &quot;injects&quot; the effluent from the first dimension column onto the second dimension. This process creates a retention plane of the 1st dimension separation x 2nd dimension separation.|Workbook ReferenceValues/Authoring/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 91dcba4b.|2023-10-06T07:08:51+00:00|
+|Isotope|Isotope|Isotope|-|Isotope analysis is the identification of isotopic signature, abundance of isotopes of chemical elements (including, but not limited to, C,H,O,N,S) within organic and inorganic compounds. Isotope ratios are measured using mass spectrometry, which separates the different isotopes of an element on the basis of their mass-to-charge ratio. Isotope compositions are expressed as delta values (δ) in permil (‰), i.e. parts per thousand differences relative to a standard. The standard should be specified as part of the data record.|Workbook ReferenceValues/Authoring/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 91dcba4b.|2023-10-06T07:08:51+00:00|
+|PVT|PVT|PVT|-|Analysis of the effect of pressure, volume, and temperature on the fluid properties.|Workbook ReferenceValues/Authoring/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 91dcba4b.|2023-10-06T07:08:51+00:00|
+|WaterAnalysis|WaterAnalysis|Water Analysis|-|Analysis of the properties of a water sample and substances found in a water sample.|Workbook ReferenceValues/Authoring/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 91dcba4b.|2023-10-06T07:08:51+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # SampleAnalysisFamily.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

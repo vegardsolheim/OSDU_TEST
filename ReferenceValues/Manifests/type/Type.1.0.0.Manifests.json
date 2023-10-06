@@ -12384,7 +12384,7 @@
       },
       "data": {
         "Name": "SampleAnalysisType",
-        "Description": "A two-level, hierarchical sample analysis classification combining a higher level SampleAnalysisFamily (suite of analysis) with a lower level SampleAnalysisSubFamily (traits measured). The dot-separated code combination, SampleAnalysisFamily.SampleAnalysisSubFamily is designed to ease choices during ingestion and aid the discovery of SamplesAnalysis/SamplesAnalysesReport records holding relevant content.",
+        "Description": "A two-level, hierarchical sample analysis classification combining a higher level SampleAnalysisFamily with a lower level SampleAnalysisSubFamily. Please see descriptions of those reference lists for detail. The dot-separated code combination, SampleAnalysisFamily.SampleAnalysisSubFamily is designed to ease choices during ingestion and aid the discovery of SamplesAnalysis or SamplesAnalysesReport records holding relevant content.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleAnalysisType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
