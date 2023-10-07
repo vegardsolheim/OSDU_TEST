@@ -166,7 +166,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="BHA-Run"></a>
 * **BHA Run**<br>
   (OSDU entity type **BHARun** in group-type master-data) Description: _A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--BHARun](../../E-R/master-data/BHARun.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--BHARun](../../E-R/master-data/BHARun.1.2.0.md)
 <a name="Bha-Status"></a>
 * **Bha Status**<br>
   (OSDU entity type **BhaStatus** in group-type reference-data) Description: _The status of the Bottom Hole Assembly. Proposed reference values: final, progress, plan, unknown_<br>
@@ -252,7 +252,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Casing-Design"></a>
 * **Casing Design**<br>
   (OSDU entity type **CasingDesign** in group-type master-data) Description: _The design of the Casing in a wellbore_<br>
-    &rarr; _OSDU types/schemas:_ [master-data--CasingDesign](../../E-R/master-data/CasingDesign.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--CasingDesign](../../E-R/master-data/CasingDesign.1.2.0.md)
 <a name="Catalog"></a>
 * **Catalog**<br>
   (Content versus Catalog) The term Catalog is often used as the category of schema group-types, which represent records held by the platform [Storage](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/api/storage_openapi.yaml) service<br>
@@ -299,7 +299,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Cement-Job"></a>
 * **Cement Job**<br>
   (OSDU entity type **CementJob** in group-type work-product-component) Description: _An actual single cement job post-job report/description/summary._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--CementJob](../../E-R/work-product-component/CementJob.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--CementJob](../../E-R/work-product-component/CementJob.1.1.0.md)
 <a name="Cement-Job-Quality"></a>
 * **Cement Job Quality**<br>
   (OSDU entity type **CementJobQuality** in group-type reference-data) Description: _Cement Job Quality Assessment - A post-job assessment of the quality of the cement job (open assessment method)._<br>
@@ -977,18 +977,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Fluid Rheometer Temp Direction**<br>
   (OSDU entity type **FluidRheometerTempDirection** in group-type reference-data) Description: _The temperature trend when rheometer readings are taken._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--FluidRheometerTempDirection](../../E-R/reference-data/FluidRheometerTempDirection.1.0.0.md)
-<a name="Fluid-Role"></a>
-* **Fluid Role**<br>
-  (OSDU entity type **FluidRole** in group-type reference-data) Description: _Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--FluidRole](../../E-R/reference-data/FluidRole.1.0.0.md)
-<a name="Fluid-Type"></a>
-* **Fluid Type**<br>
-  (OSDU entity type **FluidType** in group-type reference-data) Description: _Type of drilling or completions fluid_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--FluidType](../../E-R/reference-data/FluidType.1.0.1.md)
 <a name="Fluids-Program"></a>
 * **Fluids Program**<br>
   (OSDU entity type **FluidsProgram** in group-type master-data) Description: _The planned or actual drilling fluid program per hole section or depth interval._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--FluidsProgram](../../E-R/master-data/FluidsProgram.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--FluidsProgram](../../E-R/master-data/FluidsProgram.1.2.0.md)
 <a name="Fluids-Report"></a>
 * **Fluids Report**<br>
   (OSDU entity type **FluidsReport** in group-type master-data) Description: _Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._<br>
@@ -1708,7 +1700,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Perforation-Job"></a>
 * **Perforation Job**<br>
   (OSDU entity type **PerforationJob** in group-type master-data) Description: _A Perforation Job describes an activity performed on a well for the purpose of firing perforation guns or puncher inside Casing, Liner or Tubing to create a flow path between the reservoir outside the pipe and the production annulus within the pipe. A Squeeze job is a remedial effort performed to create a temporary flow path to allow cement to be pumped outside the casing to repair the annular seal. Perf Intervals result in the creation of equivalent Wellbore Openings where they are managed as part of the Completion. A Squeeze job would not result in creation of Wellbore Openings as these are temporary to better seal that interval._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--PerforationJob](../../E-R/master-data/PerforationJob.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--PerforationJob](../../E-R/master-data/PerforationJob.1.2.0.md)
 <a name="Perforation-Pill-Type"></a>
 * **Perforation Pill Type**<br>
   (OSDU entity type **PerforationPillType** in group-type reference-data) Description: _Liquid pill pumped to optimise perforation job, e.g., debris prevention._<br>
@@ -1764,7 +1756,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Planned-Cement-Job"></a>
 * **Planned Cement Job**<br>
   (OSDU entity type **PlannedCementJob** in group-type master-data) Description: _A single cement job description for the purpose of planning._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--PlannedCementJob](../../E-R/master-data/PlannedCementJob.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--PlannedCementJob](../../E-R/master-data/PlannedCementJob.1.3.0.md)
 <a name="Planned-Lithology"></a>
 * **Planned Lithology**<br>
   (OSDU entity type **PlannedLithology** in group-type work-product-component) Description: _Describes the sequence of expected lithologic intervals for the Wellbore_<br>
@@ -2642,9 +2634,13 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (BasinType) Mechanical and thermal subsidence of (narrow) ocean basin trapped between two convergent continental masses. Trapped Oceanic Crustal Sag Continent-Continent is represented as BasinType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Tubular-Assembly"></a>
-* **Tubular Assembly**<br>
-  (OSDU entity type **TubularAssembly** in group-type work-product-component) Description: _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--TubularAssembly](../../E-R/work-product-component/TubularAssembly.1.3.0.md)
+* **Tubular Assembly**
+  * **Tubular Assembly**<br>
+    (OSDU entity type **TubularAssembly** in group-type master-data) Description: _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._<br>
+      &rarr; _OSDU types/schemas:_ [master-data--TubularAssembly](../../E-R/master-data/TubularAssembly.1.0.0.md)
+  * **Tubular Assembly**<br>
+    (OSDU entity type **TubularAssembly** in group-type work-product-component) Description: _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._<br>
+      &rarr; _OSDU types/schemas:_ [work-product-component--TubularAssembly](../../E-R/work-product-component/TubularAssembly.1.3.0.md)
 <a name="Tubular-Assembly-Activity-Type"></a>
 * **Tubular Assembly Activity Type**<br>
   (OSDU entity type **TubularAssemblyActivityType** in group-type reference-data) Description: _Used to describe the type of activity on TubularAssembly, such as RunActivity, PullActivity,…_<br>
@@ -2658,9 +2654,13 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (OSDU entity type **TubularAssemblyType** in group-type reference-data) Description: _Used to describe the type of tubular assemblies._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--TubularAssemblyType](../../E-R/reference-data/TubularAssemblyType.1.0.0.md)
 <a name="Tubular-Component"></a>
-* **Tubular Component**<br>
-  (OSDU entity type **TubularComponent** in group-type work-product-component) Description: _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--TubularComponent](../../E-R/work-product-component/TubularComponent.1.3.0.md)
+* **Tubular Component**
+  * **Tubular Component**<br>
+    (OSDU entity type **TubularComponent** in group-type master-data) Description: _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._<br>
+      &rarr; _OSDU types/schemas:_ [master-data--TubularComponent](../../E-R/master-data/TubularComponent.1.0.0.md)
+  * **Tubular Component**<br>
+    (OSDU entity type **TubularComponent** in group-type work-product-component) Description: _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._<br>
+      &rarr; _OSDU types/schemas:_ [work-product-component--TubularComponent](../../E-R/work-product-component/TubularComponent.1.3.0.md)
 <a name="Tubular-Component-Connection-Type"></a>
 * **Tubular Component Connection Type**<br>
   (OSDU entity type **TubularComponentConnectionType** in group-type reference-data) Description: _Used to describe the type of tubular component connections._<br>
@@ -2677,6 +2677,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Tubular Component Type**<br>
   (OSDU entity type **TubularComponentType** in group-type reference-data) Description: _Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular)._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--TubularComponentType](../../E-R/reference-data/TubularComponentType.1.1.0.md)
+<a name="Tubular-Direction"></a>
+* **Tubular Direction**<br>
+  (OSDU entity type **TubularDirection** in group-type reference-data) Description: _The direction of the TubularAssembly/TubularComponent sequence._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--TubularDirection](../../E-R/reference-data/TubularDirection.1.0.0.md)
 <a name="Tubular-Ext-Comp-Attach-Mechanism"></a>
 * **Tubular Ext Comp Attach Mechanism**<br>
   (OSDU entity type **TubularExtCompAttachMechanism** in group-type reference-data) Description: _List of methods used to attach external components to a tubular assembly._<br>
@@ -2690,9 +2694,13 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (OSDU entity type **TubularExtCompType** in group-type reference-data) Description: _List of tubular assembly external component (equipment) types for drilling, casing/liner and completion assemblies._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--TubularExtCompType](../../E-R/reference-data/TubularExtCompType.1.0.0.md)
 <a name="Tubular-External-Component"></a>
-* **Tubular External Component**<br>
-  (OSDU entity type **TubularExternalComponent** in group-type work-product-component) Description: _An External Component aka Jewellery is any equipment attached to the outside of a tubular assembly. Examples include Casing Centralizers or Scratchers, Friction Reduction Devices for a Drillstring, Clamps for Umbilical Lines._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--TubularExternalComponent](../../E-R/work-product-component/TubularExternalComponent.1.1.0.md)
+* **Tubular External Component**
+  * **Tubular External Component**<br>
+    (OSDU entity type **TubularExternalComponent** in group-type master-data) Description: _An External Component aka Jewellery is any equipment attached to the outside of a tubular assembly. Examples include Casing Centralizers or Scratchers, Friction Reduction Devices for a Drillstring, Clamps for Umbilical Lines._<br>
+      &rarr; _OSDU types/schemas:_ [master-data--TubularExternalComponent](../../E-R/master-data/TubularExternalComponent.1.0.0.md)
+  * **Tubular External Component**<br>
+    (OSDU entity type **TubularExternalComponent** in group-type work-product-component) Description: _An External Component aka Jewellery is any equipment attached to the outside of a tubular assembly. Examples include Casing Centralizers or Scratchers, Friction Reduction Devices for a Drillstring, Clamps for Umbilical Lines._<br>
+      &rarr; _OSDU types/schemas:_ [work-product-component--TubularExternalComponent](../../E-R/work-product-component/TubularExternalComponent.1.1.0.md)
 <a name="Tubular-Material-Type"></a>
 * **Tubular Material Type**<br>
   (OSDU entity type **TubularMaterialType** in group-type reference-data) Description: _The general or specific description of the material used to make tubular goods (casing, pipe, etc.)_<br>
@@ -2702,9 +2710,13 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (OSDU entity type **TubularSectionType** in group-type reference-data) Description: _Used to describe the type of tubular sections._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--TubularSectionType](../../E-R/reference-data/TubularSectionType.1.0.0.md)
 <a name="Tubular-Umbilical"></a>
-* **Tubular Umbilical**<br>
-  (OSDU entity type **TubularUmbilical** in group-type work-product-component) Description: _An umbilical is any control, power or sensor cable or tube run through an outlet on the wellhead down to a particular receptacle on a downhole component (power or hydraulic line) or simply to a specific depth (sensors). Examples include Gas lift injection tube, Subsea valve control line, ESP power cable, iWire for external gauges, external Fiber Optic Sensor cable. Umbilicals are run outside of the casing or completion assembly and are typically attached by clamps. Umbilicals are run in hole same time as the host assembly. Casing Umbilicals may be cemented in place e.g. Fiber Optic._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--TubularUmbilical](../../E-R/work-product-component/TubularUmbilical.1.2.0.md)
+* **Tubular Umbilical**
+  * **Tubular Umbilical**<br>
+    (OSDU entity type **TubularUmbilical** in group-type master-data) Description: _An umbilical is any control, power or sensor cable or tube run through an outlet on the wellhead down to a particular receptacle on a downhole component (power or hydraulic line) or simply to a specific depth (sensors). Examples include Gas lift injection tube, Subsea valve control line, ESP power cable, iWire for external gauges, external Fiber Optic Sensor cable. Umbilicals are run outside of the casing or completion assembly and are typically attached by clamps. Umbilicals are run in hole same time as the host assembly. Casing Umbilicals may be cemented in place e.g. Fiber Optic._<br>
+      &rarr; _OSDU types/schemas:_ [master-data--TubularUmbilical](../../E-R/master-data/TubularUmbilical.1.0.0.md)
+  * **Tubular Umbilical**<br>
+    (OSDU entity type **TubularUmbilical** in group-type work-product-component) Description: _An umbilical is any control, power or sensor cable or tube run through an outlet on the wellhead down to a particular receptacle on a downhole component (power or hydraulic line) or simply to a specific depth (sensors). Examples include Gas lift injection tube, Subsea valve control line, ESP power cable, iWire for external gauges, external Fiber Optic Sensor cable. Umbilicals are run outside of the casing or completion assembly and are typically attached by clamps. Umbilicals are run in hole same time as the host assembly. Casing Umbilicals may be cemented in place e.g. Fiber Optic._<br>
+      &rarr; _OSDU types/schemas:_ [work-product-component--TubularUmbilical](../../E-R/work-product-component/TubularUmbilical.1.2.0.md)
 <a name="Tubular-Umbilical-Service-Type"></a>
 * **Tubular Umbilical Service Type**<br>
   (OSDU entity type **TubularUmbilicalServiceType** in group-type reference-data) Description: _Used to describe the service the umbilical is designed for (such as "Standard", "H2S Sour Service",...)._<br>
@@ -2871,7 +2883,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Well-Barrier-Element-Test"></a>
 * **Well Barrier Element Test**<br>
   (OSDU entity type **WellBarrierElementTest** in group-type master-data) Description: _Describes a complete sequence to test for the Well Integrity_<br>
-    &rarr; _OSDU types/schemas:_ [master-data--WellBarrierElementTest](../../E-R/master-data/WellBarrierElementTest.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--WellBarrierElementTest](../../E-R/master-data/WellBarrierElementTest.1.2.0.md)
 <a name="Well-Business-Intention"></a>
 * **Well Business Intention**<br>
   (OSDU entity type **WellBusinessIntention** in group-type reference-data) Description: _Business Intention [Well Business Intention] is the general purpose for which resources are approved for drilling a new well or subsequent wellbore(s)._<br>
@@ -2888,6 +2900,18 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Fluid Direction**<br>
   (OSDU entity type **WellFluidDirection** in group-type reference-data) Description: _Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead stream. The facet value can change over the life of the well._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellFluidDirection](../../E-R/reference-data/WellFluidDirection.1.0.0.md)
+<a name="Well-Fluid-Role"></a>
+* **Well Fluid Role**<br>
+  (OSDU entity type **WellFluidRole** in group-type reference-data) Description: _Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellFluidRole](../../E-R/reference-data/WellFluidRole.1.0.0.md)
+<a name="Well-Fluid-Type"></a>
+* **Well Fluid Type**<br>
+  (OSDU entity type **WellFluidType** in group-type reference-data) Description: _Type of drilling or completions fluid._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellFluidType](../../E-R/reference-data/WellFluidType.1.0.0.md)
+<a name="Well-Fluids-Report"></a>
+* **Well Fluids Report**<br>
+  (OSDU entity type **WellFluidsReport** in group-type work-product-component) Description: _Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured via data.Artefacts[]._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellFluidsReport](../../E-R/work-product-component/WellFluidsReport.1.0.0.md)
 <a name="Well-Interest-Type"></a>
 * **Well Interest Type**<br>
   (OSDU entity type **WellInterestType** in group-type reference-data) Description: _Well Business Interest [Well Interest Type] describes whether a company currently considers a well entity or its data to be a real or planned asset, and if so, the nature of and motivation for that company's interest._<br>
@@ -2900,6 +2924,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Log Sampling Domain Type**<br>
   (OSDU entity type **WellLogSamplingDomainType** in group-type reference-data) Description: _The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellLogSamplingDomainType](../../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md)
+<a name="Well-Operations-Report"></a>
+* **Well Operations Report**<br>
+  (OSDU entity type **WellOperationsReport** in group-type work-product-component) Description: _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellOperationsReport](../../E-R/work-product-component/WellOperationsReport.1.0.0.md)
 <a name="Well-Planning-Well"></a>
 * **Well Planning Well**<br>
   (OSDU entity type **WellPlanningWell** in group-type master-data) Description: _Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources._<br>
@@ -2938,7 +2966,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Wellbore-Architecture"></a>
 * **Wellbore Architecture**<br>
   (OSDU entity type **WellboreArchitecture** in group-type master-data) Description: _Describes the physical structures for a borehole_<br>
-    &rarr; _OSDU types/schemas:_ [master-data--WellboreArchitecture](../../E-R/master-data/WellboreArchitecture.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--WellboreArchitecture](../../E-R/master-data/WellboreArchitecture.1.2.0.md)
 <a name="Wellbore-Fluid-Type"></a>
 * **Wellbore Fluid Type**<br>
   (OSDU entity type **WellboreFluidType** in group-type reference-data) Description: _The type of fluid present in the wellbore at the time of the wellbore activity, not to be confused with WellProductType which is the produced fluid of the wellbore._<br>

@@ -11,7 +11,7 @@ Type of drilling or completions fluid
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--FluidType:1.0.2`](FluidType.1.0.2.md)
-* **Migration Guide (M21)** [`osdu:wks:reference-data--FluidType:1.0.1`](../../Guides/MigrationGuides/M21/reference-data--FluidType.1.0.1.md)
+* **Migration Guide (M22)** [`osdu:wks:reference-data--FluidType:1.0.1`](../../Guides/MigrationGuides/M22/reference-data--FluidType.1.0.1.md)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--FluidType:1.0.0` &rarr; `osdu:wks:reference-data--FluidType:1.0.1`](../../Guides/MigrationGuides/M17/FluidType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-FluidType.1.0.1.xlsx](../../Proposals/reference-data/schema-FluidType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidType.1.0.1.json](../../Authoring/reference-data/FluidType.1.0.1.json)

@@ -10,7 +10,7 @@ An actual single cement job post-job report/description/summary.
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`
-* **Migration Guide (M21)** [`osdu:wks:work-product-component--CementJob:1.0.0` &rarr; `osdu:wks:work-product-component--CementJob:1.1.0`](../../Guides/MigrationGuides/M21/work-product-component--CementJob.1.0.0.md)
+* **Migration Guide (M22)** [`osdu:wks:work-product-component--CementJob:1.0.0` &rarr; `osdu:wks:work-product-component--CementJob:1.1.0`](../../Guides/MigrationGuides/M22/work-product-component--CementJob.1.0.0.md)
 * Link to &rarr; Proposal workbook [CementJob.1.1.0.xlsx](../../Proposals/work-product-component/CementJob.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementJob.1.1.0.json](../../Authoring/work-product-component/CementJob.1.1.0.json)
 * Link to &rarr; [Generated Schema CementJob.1.1.0.json](../../Generated/work-product-component/CementJob.1.1.0.json)
@@ -22,7 +22,7 @@ An actual single cement job post-job report/description/summary.
 
 ## Data Domain for work-product-component--CementJob
 
-* Governing Domain: &rarr; [Well Completion](../_SubDomains/Domain-Well.Completion.md)
+* Governing Domain: &rarr; [Well WellActivity](../_SubDomains/Domain-Well.WellActivity.md)
 * Back to [Domain overview](../Domains.md).
 * Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 

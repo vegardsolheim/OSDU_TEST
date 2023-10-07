@@ -11,7 +11,7 @@ Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole C
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--FluidRole:1.0.1`](FluidRole.1.0.1.md)
-* **Migration Guide (M21)** [`osdu:wks:reference-data--FluidRole:1.0.0`](../../Guides/MigrationGuides/M21/reference-data--FluidRole.1.0.0.md)
+* **Migration Guide (M22)** [`osdu:wks:reference-data--FluidRole:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--FluidRole.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-FluidRole.1.0.0.xlsx](../../Proposals/reference-data/schema-FluidRole.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidRole.1.0.0.json](../../Authoring/reference-data/FluidRole.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidRole.1.0.0.json](../../Generated/reference-data/FluidRole.1.0.0.json)

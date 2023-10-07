@@ -175,7 +175,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 53
+Total number of schemas in this group-type: 55
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -184,27 +184,25 @@ Total number of schemas in this group-type: 53
 * [ActivityTemplateArc.1.1.0](master-data/ActivityTemplateArc.1.1.0.md) &mdash; _An 'arc' establishing a link between ActivityTemplate output and input parameters._
 * [Agreement.1.1.0](master-data/Agreement.1.1.0.md) &mdash; _A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data._
 * [Basin.1.2.0](master-data/Basin.1.2.0.md) &mdash; _A natural geographic area covering a single depositional system._
-* [BHARun.1.1.0](master-data/BHARun.1.1.0.md) &mdash; _A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole._
+* [BHARun.1.2.0](master-data/BHARun.1.2.0.md) &mdash; _A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole._
 * [BoundaryFeature.1.1.0](master-data/BoundaryFeature.1.1.0.md) &mdash; _An interface between two geological objects, such as horizons and faults. It is a surface object._
-* [CasingDesign.1.1.0](master-data/CasingDesign.1.1.0.md) &mdash; _The design of the Casing in a wellbore_
+* [CasingDesign.1.2.0](master-data/CasingDesign.1.2.0.md) &mdash; _The design of the Casing in a wellbore_
 * [ConnectedSourceDataJob.1.4.0](master-data/ConnectedSourceDataJob.1.4.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceRegistryEntry.1.3.0](master-data/ConnectedSourceRegistryEntry.1.3.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
 * [Coring.1.1.0](master-data/Coring.1.1.0.md) &mdash; _The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling._
 * [EvaluationPlan.1.1.0](master-data/EvaluationPlan.1.1.0.md) &mdash; _A planned evaluation on a drilling operation_
 * [Field.1.1.0](master-data/Field.1.1.0.md) &mdash; _A mineral deposit that has been exploited for commercial purposes._
-* [FluidsProgram.1.1.0](master-data/FluidsProgram.1.1.0.md) &mdash; _The planned or actual drilling fluid program per hole section or depth interval._
-* [FluidsReport.1.2.0](master-data/FluidsReport.1.2.0.md) &mdash; _Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._
+* [FluidsProgram.1.2.0](master-data/FluidsProgram.1.2.0.md) &mdash; _The planned or actual drilling fluid program per hole section or depth interval._
 * [GeometricTargetSet.1.1.0](master-data/GeometricTargetSet.1.1.0.md) &mdash; _Targets (in the geometrical point of view) for a drilling plan_
 * [GeoPoliticalEntity.1.1.0](master-data/GeoPoliticalEntity.1.1.0.md) &mdash; _A named geographical area which is defined and administered by an official entity._
 * [GravityMagneticAcquisitionSurvey.1.0.0](master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) &mdash; _A gravity and magnetics acquisition survey is a type of a geophysical survey acquisition and a business project that deploys resources to the field to record (passive) gravity and or magnetic geophysical measurement data.Several types of gravity and magnetic data can be acquired simultaneously from the same survey, and different acquisition platforms can be used to acquire the data, for example, land, air, marine, satellite and borehole.It may be referred to as a field survey, acquisition survey, or field program._
 * [HoleSection.1.3.0](master-data/HoleSection.1.3.0.md) &mdash; _A section of a wellbore drilled with a constant bit and/or under-reamer diameter_
 * [IsolatedInterval.1.2.0](master-data/IsolatedInterval.1.2.0.md) &mdash; _A hydraulic/pressure isolated interval in one or more Wellbores that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement._
 * [ModelFeature.1.1.0](master-data/ModelFeature.1.1.0.md) &mdash; _A ModelFeature is an explicit description of the relationships between geologic features such as rock volume features (e.g. stratigraphic units, geobodies, phase unit) and boundary features (e.g., genetic, tectonic, and fluid boundaries)._
-* [OperationsReport.1.4.0](master-data/OperationsReport.1.4.0.md) &mdash; _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._
 * [Organisation.1.2.0](master-data/Organisation.1.2.0.md) &mdash; _A legal or administrative body, institution, or company, or any of its divisions._
 * [PerforationInterval.1.1.0](master-data/PerforationInterval.1.1.0.md) &mdash; _A Perforation Interval is associated to a Perforation Job. An interval is the Top & Base depth range that a specific Perforating Gun suite was fired in unison to produce Openings. An interval should be created for each Gun suite fired. A interval should also be created for a specific Tubing Punch firing also._
-* [PerforationJob.1.1.0](master-data/PerforationJob.1.1.0.md) &mdash; _A Perforation Job describes an activity performed on a well for the purpose of firing perforation guns or puncher inside Casing, Liner or Tubing to create a flow path between the reservoir outside the pipe and the production annulus within the pipe. A Squeeze job is a remedial effort performed to create a temporary flow path to allow cement to be pumped outside the casing to repair the annular seal. Perf Intervals result in the creation of equivalent Wellbore Openings where they are managed as part of the Completion. A Squeeze job would not result in creation of Wellbore Openings as these are temporary to better seal that interval._
-* [PlannedCementJob.1.2.0](master-data/PlannedCementJob.1.2.0.md) &mdash; _A single cement job description for the purpose of planning._
+* [PerforationJob.1.2.0](master-data/PerforationJob.1.2.0.md) &mdash; _A Perforation Job describes an activity performed on a well for the purpose of firing perforation guns or puncher inside Casing, Liner or Tubing to create a flow path between the reservoir outside the pipe and the production annulus within the pipe. A Squeeze job is a remedial effort performed to create a temporary flow path to allow cement to be pumped outside the casing to repair the annular seal. Perf Intervals result in the creation of equivalent Wellbore Openings where they are managed as part of the Completion. A Squeeze job would not result in creation of Wellbore Openings as these are temporary to better seal that interval._
+* [PlannedCementJob.1.3.0](master-data/PlannedCementJob.1.3.0.md) &mdash; _A single cement job description for the purpose of planning._
 * [Play.1.1.0](master-data/Play.1.1.0.md) &mdash; _A named area that likely contains a combination of certain geological factors making it prospective for mineral exploration. It is often considered to be a set of prospects with a common set of characteristics._
 * [Prospect.1.1.0](master-data/Prospect.1.1.0.md) &mdash; _A named area or location, likely containing commercial deposits of a mineral, that is a candidate for extraction.  This normally means a candidate drilling location.._
 * [ReferenceLevel.1.1.0](master-data/ReferenceLevel.1.1.0.md) &mdash; _A reference level or horizontal reference surface, which can be re-used by many other entities. The area of use is indicated by data.SpatialLocation - as a polygon or as a point if used in context of a Well or Wellbore._
@@ -222,13 +220,17 @@ Total number of schemas in this group-type: 53
 * [SeismicProcessingProject.1.3.0](master-data/SeismicProcessingProject.1.3.0.md) &mdash; _A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (binning or bin grid), which is a work product component, although it typically defines a single binning.  A processing project may merge data from multiple field surveys, so it is not required to be equated to a single field survey.  Original processing and re-processing activities generate separate and independent processing projects._
 * [StorageFacility.1.2.0](master-data/StorageFacility.1.2.0.md) &mdash; _A generic storage facility for e.g., core and rock or fluid samples, seismic tapes, etc._
 * [SurveyProgram.1.2.0](master-data/SurveyProgram.1.2.0.md) &mdash; _The plan for obtaining directional survey data by survey sections, acquired during a drilling campaign or later post-drilling work._
+* [TubularAssembly.1.0.0](master-data/TubularAssembly.1.0.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
+* [TubularComponent.1.0.0](master-data/TubularComponent.1.0.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
+* [TubularExternalComponent.1.0.0](master-data/TubularExternalComponent.1.0.0.md) &mdash; _An External Component aka Jewellery is any equipment attached to the outside of a tubular assembly. Examples include Casing Centralizers or Scratchers, Friction Reduction Devices for a Drillstring, Clamps for Umbilical Lines._
+* [TubularUmbilical.1.0.0](master-data/TubularUmbilical.1.0.0.md) &mdash; _An umbilical is any control, power or sensor cable or tube run through an outlet on the wellhead down to a particular receptacle on a downhole component (power or hydraulic line) or simply to a specific depth (sensors). Examples include Gas lift injection tube, Subsea valve control line, ESP power cable, iWire for external gauges, external Fiber Optic Sensor cable. Umbilicals are run outside of the casing or completion assembly and are typically attached by clamps. Umbilicals are run in hole same time as the host assembly. Casing Umbilicals may be cemented in place e.g. Fiber Optic._
 * [UserProfile.1.0.0](master-data/UserProfile.1.0.0.md) &mdash; _A user profile for an individual using the OSDU data platform. This profile represents one given instance of the user activation._
 * [Well.1.3.0](master-data/Well.1.3.0.md) &mdash; _The origin of a set of wellbores._
 * [WellActivity.1.2.0](master-data/WellActivity.1.2.0.md) &mdash; _A Well Activity is a operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well._
 * [WellActivityProgram.1.1.0](master-data/WellActivityProgram.1.1.0.md) &mdash; _A complete description of an Activity Program for a unique or a set of Well(s) and/or Wellbore(s)_
-* [WellBarrierElementTest.1.1.0](master-data/WellBarrierElementTest.1.1.0.md) &mdash; _Describes a complete sequence to test for the Well Integrity_
+* [WellBarrierElementTest.1.2.0](master-data/WellBarrierElementTest.1.2.0.md) &mdash; _Describes a complete sequence to test for the Well Integrity_
 * [Wellbore.1.5.0](master-data/Wellbore.1.5.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
-* [WellboreArchitecture.1.1.0](master-data/WellboreArchitecture.1.1.0.md) &mdash; _Describes the physical structures for a borehole_
+* [WellboreArchitecture.1.2.0](master-data/WellboreArchitecture.1.2.0.md) &mdash; _Describes the physical structures for a borehole_
 * [WellboreOpening.1.2.0](master-data/WellboreOpening.1.2.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._
 * [WellPlanningWell.1.1.0](master-data/WellPlanningWell.1.1.0.md) &mdash; _Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources._
 * [WellPlanningWellbore.1.1.0](master-data/WellPlanningWellbore.1.1.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
@@ -239,7 +241,7 @@ Total number of schemas in this group-type: 53
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 357
+Total number of schemas in this group-type: 360
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -359,8 +361,8 @@ Total number of schemas in this group-type: 357
 * [FluidPropertyName.1.0.0](reference-data/FluidPropertyName.1.0.0.md) &mdash; _Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio_
 * [FluidRheologicalModelType.1.0.1](reference-data/FluidRheologicalModelType.1.0.1.md) &mdash; _Mathematical model used in cement calculations_
 * [FluidRheometerTempDirection.1.0.0](reference-data/FluidRheometerTempDirection.1.0.0.md) &mdash; _The temperature trend when rheometer readings are taken._
-* [FluidRole.1.0.0](reference-data/FluidRole.1.0.0.md) &mdash; _Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid_
-* [FluidType.1.0.1](reference-data/FluidType.1.0.1.md) &mdash; _Type of drilling or completions fluid_
+* [FluidRole.1.0.1](reference-data/FluidRole.1.0.1.md) &mdash; _~~DEPRECATED: Superseded by reference-data--WellFluidRole: Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid~~_
+* [FluidType.1.0.2](reference-data/FluidType.1.0.2.md) &mdash; _~~DEPRECATED: Superseded by reference-data--WellFluidType. Type of drilling or completions fluid.~~_
 * [FormationIntegrityPressureDataSource.1.0.0](reference-data/FormationIntegrityPressureDataSource.1.0.0.md) &mdash; _The data source location of the measured values acquired during a Formation Integrity Test._
 * [FormationIntegritySurfacePressureDataSource.1.0.0](reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.md) &mdash; _The measurement source for Formation Integrity Surface Pressure readings._
 * [FormationIntegrityTestResult.1.0.0](reference-data/FormationIntegrityTestResult.1.0.0.md) &mdash; _The set of outcome types from a completed Formation Integrity Test._
@@ -559,6 +561,7 @@ Total number of schemas in this group-type: 357
 * [TubularComponentGrade.1.0.0](reference-data/TubularComponentGrade.1.0.0.md) &mdash; _Id of tubing grade - eg. the tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing._
 * [TubularComponentPinBoxType.1.0.0](reference-data/TubularComponentPinBoxType.1.0.0.md) &mdash; _The type of collar used to couple the tubular with another tubing string._
 * [TubularComponentType.1.1.0](reference-data/TubularComponentType.1.1.0.md) &mdash; _Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular)._
+* [TubularDirection.1.0.0](reference-data/TubularDirection.1.0.0.md) &mdash; _The direction of the TubularAssembly/TubularComponent sequence._
 * [TubularExtCompAttachMechanism.1.0.0](reference-data/TubularExtCompAttachMechanism.1.0.0.md) &mdash; _List of methods used to attach external components to a tubular assembly._
 * [TubularExtCompAttachPattern.1.0.0](reference-data/TubularExtCompAttachPattern.1.0.0.md) &mdash; _List of external component placement patterns which describe frequency of the equipment being installed onto the tubular assembly._
 * [TubularExtCompType.1.0.0](reference-data/TubularExtCompType.1.0.0.md) &mdash; _List of tubular assembly external component (equipment) types for drilling, casing/liner and completion assemblies._
@@ -589,6 +592,8 @@ Total number of schemas in this group-type: 357
 * [WellBusinessIntentionOutcome.1.0.0](reference-data/WellBusinessIntentionOutcome.1.0.0.md) &mdash; _Outcome [Well Business Intention Outcome] is the result of attempting to accomplish the Business Intention [Well Business Intention]._
 * [WellCondition.1.0.0](reference-data/WellCondition.1.0.0.md) &mdash; _Condition [Well Condition] is the operational state of a well component relative to the Role [Well Role]._
 * [WellFluidDirection.1.0.0](reference-data/WellFluidDirection.1.0.0.md) &mdash; _Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead stream. The facet value can change over the life of the well._
+* [WellFluidRole.1.0.0](reference-data/WellFluidRole.1.0.0.md) &mdash; _Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid._
+* [WellFluidType.1.0.0](reference-data/WellFluidType.1.0.0.md) &mdash; _Type of drilling or completions fluid._
 * [WellheadConnection.1.0.0](reference-data/WellheadConnection.1.0.0.md) &mdash; _Current wellhead connection_
 * [WellInterestType.1.0.0](reference-data/WellInterestType.1.0.0.md) &mdash; _Well Business Interest [Well Interest Type] describes whether a company currently considers a well entity or its data to be a real or planned asset, and if so, the nature of and motivation for that company's interest._
 * [WellLogSamplingDomainType.1.0.0](reference-data/WellLogSamplingDomainType.1.0.0.md) &mdash; _The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime._
@@ -616,13 +621,13 @@ Total number of schemas in this group-type: 1
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 70
+Total number of schemas in this group-type: 68
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
 * [Activity.1.4.0](work-product-component/Activity.1.4.0.md) &mdash; _Instance of a given activity_
 * [AquiferInterpretation.1.2.0](work-product-component/AquiferInterpretation.1.2.0.md) &mdash; _An interpretation of a RockVolumeFeature as water-bearing rocks_
-* [CementJob.1.0.0](work-product-component/CementJob.1.0.0.md) &mdash; _An actual single cement job post-job report/description/summary._
+* [CementJob.1.1.0](work-product-component/CementJob.1.1.0.md) &mdash; _An actual single cement job post-job report/description/summary._
 * [ColumnBasedTable.1.2.0](work-product-component/ColumnBasedTable.1.2.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [DataQuality.2.0.0](work-product-component/DataQuality.2.0.0.md) &mdash; _This is used to store the result from a run of a Data Quality Metric Evaluation engine. Captures summary information, such as which rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed results may be associated with a dataset._
 * [Document.1.2.0](work-product-component/Document.1.2.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
@@ -677,10 +682,6 @@ Total number of schemas in this group-type: 70
 * [StructuralOrganizationInterpretation.1.2.0](work-product-component/StructuralOrganizationInterpretation.1.2.0.md) &mdash; _Structural Model Interpretations related to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [SubRepresentation.1.2.0](work-product-component/SubRepresentation.1.2.0.md) &mdash; _An ordered list of indexable elements and/or indexable element pairs of existing representations_
 * [TimeSeries.1.2.0](work-product-component/TimeSeries.1.2.0.md) &mdash; _Stores an ordered list of times, for example used for time-dependent properties (saturation) or geometries (varying reservoir geometry through time)._
-* [TubularAssembly.1.3.0](work-product-component/TubularAssembly.1.3.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
-* [TubularComponent.1.3.0](work-product-component/TubularComponent.1.3.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
-* [TubularExternalComponent.1.1.0](work-product-component/TubularExternalComponent.1.1.0.md) &mdash; _An External Component aka Jewellery is any equipment attached to the outside of a tubular assembly. Examples include Casing Centralizers or Scratchers, Friction Reduction Devices for a Drillstring, Clamps for Umbilical Lines._
-* [TubularUmbilical.1.2.0](work-product-component/TubularUmbilical.1.2.0.md) &mdash; _An umbilical is any control, power or sensor cable or tube run through an outlet on the wellhead down to a particular receptacle on a downhole component (power or hydraulic line) or simply to a specific depth (sensors). Examples include Gas lift injection tube, Subsea valve control line, ESP power cable, iWire for external gauges, external Fiber Optic Sensor cable. Umbilicals are run outside of the casing or completion assembly and are typically attached by clamps. Umbilicals are run in hole same time as the host assembly. Casing Umbilicals may be cemented in place e.g. Fiber Optic._
 * [UnsealedSurfaceFramework.1.3.0](work-product-component/UnsealedSurfaceFramework.1.3.0.md) &mdash; _Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [UnstructuredColumnLayerGridRepresentation.1.2.0](work-product-component/UnstructuredColumnLayerGridRepresentation.1.2.0.md) &mdash; _Definition of a collection of polyhedra which are only organized by column._
 * [UnstructuredGridRepresentation.1.2.0](work-product-component/UnstructuredGridRepresentation.1.2.0.md) &mdash; _Definition of a collection of polyhedra which are not organized in any dimension._
@@ -689,7 +690,9 @@ Total number of schemas in this group-type: 70
 * [WellboreIntervalSet.1.2.0](work-product-component/WellboreIntervalSet.1.2.0.md) &mdash; _Define the geologic unit (including stratigraphic units) or fluid intervals along the wellbore, independent or based on markers  (defined in one or several WellboreMarkerSets)._
 * [WellboreMarkerSet.1.4.0](work-product-component/WellboreMarkerSet.1.4.0.md) &mdash; _Wellbore Markers identify the depth in a wellbore, measured below a reference elevation, at which a person or an automated process identifies a noteworthy observation, which is usually a change in the rock that intersects that wellbore. Formation Marker data includes attributes/properties that put these depths in context. Formation Markers are sometimes known as picks or formation tops._
 * [WellboreTrajectory.1.3.0](work-product-component/WellboreTrajectory.1.3.0.md) &mdash; _Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space._
+* [WellFluidsReport.1.0.0](work-product-component/WellFluidsReport.1.0.0.md) &mdash; _Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured via data.Artefacts[]._
 * [WellLog.1.4.0](work-product-component/WellLog.1.4.0.md) &mdash; _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._
+* [WellOperationsReport.1.0.0](work-product-component/WellOperationsReport.1.0.0.md) &mdash; _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone._
 
 ---
 

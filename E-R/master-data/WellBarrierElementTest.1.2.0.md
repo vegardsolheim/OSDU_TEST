@@ -9,7 +9,7 @@ Describes a complete sequence to test for the Well Integrity
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellBarrierElementTest:1.2.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
-* **Migration Guide (M21)** [`osdu:wks:master-data--WellBarrierElementTest:1.1.0` &rarr; `osdu:wks:master-data--WellBarrierElementTest:1.2.0`](../../Guides/MigrationGuides/M21/master-data--WellBarrierElementTest.1.1.0.md)
+* **Migration Guide (M22)** [`osdu:wks:master-data--WellBarrierElementTest:1.1.0` &rarr; `osdu:wks:master-data--WellBarrierElementTest:1.2.0`](../../Guides/MigrationGuides/M22/master-data--WellBarrierElementTest.1.1.0.md)
 * Link to &rarr; Proposal workbook [WellBarrierElementTest.1.2.0.xlsx](../../Proposals/master-data/WellBarrierElementTest.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellBarrierElementTest.1.2.0.json](../../Authoring/master-data/WellBarrierElementTest.1.2.0.json)
 * Link to &rarr; [Generated Schema WellBarrierElementTest.1.2.0.json](../../Generated/master-data/WellBarrierElementTest.1.2.0.json)
@@ -21,7 +21,8 @@ Describes a complete sequence to test for the Well Integrity
 
 ## Data Domain for master-data--WellBarrierElementTest
 
-* Governing Domain: &rarr; [Well WellEquipment](../_SubDomains/Domain-Well.WellEquipment.md)
+* Governing Domain: &rarr; [Well WellActivity](../_SubDomains/Domain-Well.WellActivity.md)
+* Consuming Domains: &rarr; [Well WellEquipment](../_SubDomains/Domain-Well.WellEquipment.md)
 * Back to [Domain overview](../Domains.md).
 * Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 

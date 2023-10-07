@@ -10,7 +10,7 @@ An External Component aka Jewellery is any equipment attached to the outside of 
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--TubularExternalComponent:1.0.0`](../master-data/TubularExternalComponent.1.0.0.md)
-* **Migration Guide (M21)** [`osdu:wks:work-product-component--TubularExternalComponent:1.1.0` &rarr; `osdu:wks:master-data--TubularExternalComponent:1.0.0`](../../Guides/MigrationGuides/M21/work-product-component--TubularExternalComponent.1.1.0.md)
+* **Migration Guide (M22)** [`osdu:wks:work-product-component--TubularExternalComponent:1.1.0` &rarr; `osdu:wks:master-data--TubularExternalComponent:1.0.0`](../../Guides/MigrationGuides/M22/work-product-component--TubularExternalComponent.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--TubularExternalComponent:1.0.0` &rarr; `osdu:wks:work-product-component--TubularExternalComponent:1.1.0`](../../Guides/MigrationGuides/M19/work-product-component--TubularExternalComponent.1.0.0.md)
 * Link to &rarr; Proposal workbook [TubularExternalComponent.1.1.0.xlsx](../../Proposals/work-product-component/TubularExternalComponent.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularExternalComponent.1.1.0.json](../../Authoring/work-product-component/TubularExternalComponent.1.1.0.json)

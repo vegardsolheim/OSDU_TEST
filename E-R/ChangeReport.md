@@ -1678,8 +1678,13 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
     3. [`osdu:wks:master-data--ReservoirSegment:1.1.0`](./master-data/ReservoirSegment.1.1.0.md) is updated to include
        the `AbstractGenericReservoirUnit:1.1.0` and allows now relationships to ReservoirCompartmentInterpretation via
        CompartmentInterpretationID and further identifying a CompartmentMemberIdentifier. Changes are
-       [detailed here](../Guides/MigrationGuides/M21/master-data--ReservoirSegment.1.0.0.md).
-4. **Well Delivery** <br>group-type migrations
+       [detailed here](../Guides/MigrationGuides/M21/master-data--ReservoirSegment.1.0.0.md). 
+
+# Snapshot 2023-10-06 (towards M22)
+
+Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-2023-10-06.md).
+
+1**Well Delivery** <br>group-type migrations
    1. master-data &rarr; work-product-component
       * [master-data--FluidsReport](./master-data/FluidsReport.1.2.0.md) &rarr; [work-product-component--WellFluidsReport](./work-product-component/WellFluidsReport.1.0.0.md)
       * [master-data--OperationsReport](./master-data/OperationsReport.1.4.0.md) &rarr; [work-product-component--WellOperationsReport](work-product-component/WellOperationsReport.1.0.0.md)
@@ -1693,11 +1698,10 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
          &rarr; [reference-data--TubularAssemblyActivityType](reference-data/TubularAssemblyActivityType.1.0.0.md)
        * New [reference-data--TubularDirection](reference-data/TubularDirection.1.0.0.md)
        * Deprecated and
-         renamed [reference-data--FluidType](../Guides/MigrationGuides/M21/reference-data--FluidType.1.0.1.md)
+         renamed [reference-data--FluidType](../Guides/MigrationGuides/M22/reference-data--FluidType.1.0.1.md)
          &rarr; [reference-data--WellFluidType](./reference-data/WellFluidType.1.0.0.md). Types previously referring to
          FluidType are updated to also permit relationships to the new WellFluidType.
        * Deprecated and
-         renamed [reference-data--FluidRole](../Guides/MigrationGuides/M21/reference-data--FluidRole.1.0.0.md)
+         renamed [reference-data--FluidRole](../Guides/MigrationGuides/M22/reference-data--FluidRole.1.0.0.md)
          &rarr; [reference-data--WellFluidRole](./reference-data/WellFluidRole.1.0.0.md). Types previously referring to
          FluidRole are updated to also permit relationships to the new WellFluidRole.
-   
