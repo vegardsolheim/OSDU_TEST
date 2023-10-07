@@ -527,7 +527,8 @@ OSDU data Definitions provides default schema upgrade configurations in the
 [SchemaUpgradeResources folder](../../SchemaUpgradeResources). Instructions are expressed as
 [JOLT operations](https://github.com/bazaarvoice/jolt#readme). The default transformation changes the record kind from
 the previous version to the next version. An expected value is added so that the data Definitions script can test that
-the values was actually transformed.
+the values was actually transformed. Please refer to the [JOLT CheatSheet](../../SchemaUpgradeResources/CheatSheet.md) 
+for further help in context of OSDU JOLT configurations.
 
 OSDU data Definitions and Operators can augment the operations list - the JOLT operations are kept in
 [reference-data--SchemaUpgradeSpecification](../../E-R/reference-data/SchemaUpgradeSpecification.1.0.0.md), which is
@@ -608,7 +609,11 @@ Index extensibility is configurable by platform owners/operators via reference v
 The mechanism is explained with worked examples in the 
 [IndexExtensions section](../../Examples/WorkedExamples/IndexExtensions/README.md). For troubleshooting hints, please 
 refer to the 
-[Indexer Service Tutorial](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexerService.md).
+[Indexer Service Tutorial](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexerService.md) or the dedicated section for 
+[Index Augmentation](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexAugmenter.md).
+
+> **Note:**  Using regular expressions in `RelatedConditionMatches` is only supported in Milestone M21 (v0.24.*) and
+> later.
 
 ---
 

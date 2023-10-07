@@ -107,6 +107,7 @@ A Project is a business activity that consumes financial and human resources and
 | Included by | [ConnectedSourceRegistryEntry.1.3.0](../master-data/ConnectedSourceRegistryEntry.1.3.0.md) | allOf | one |  |
 | Included by | [EvaluationPlan.1.0.0](../master-data/EvaluationPlan.1.0.0.md) | allOf | one |  |
 | Included by | [EvaluationPlan.1.1.0](../master-data/EvaluationPlan.1.1.0.md) | allOf | one |  |
+| Included by | [GravityMagneticAcquisitionSurvey.1.0.0](../master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) | allOf | one |  |
 | Included by | [RigUtilization.1.0.0](../master-data/RigUtilization.1.0.0.md) | allOf | one |  |
 | Included by | [RigUtilization.1.1.0](../master-data/RigUtilization.1.1.0.md) | allOf | one |  |
 | Included by | [Seismic2DInterpretationSet.1.0.0](../master-data/Seismic2DInterpretationSet.1.0.0.md) | allOf | one |  |

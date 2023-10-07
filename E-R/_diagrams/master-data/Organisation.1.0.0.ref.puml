@@ -33,14 +33,11 @@ abstract "AbstractAliasNames" <<abstract>> {
 PhysicalMedia  →  NameAliases[].DefinitionOrganisationID
 }
 abstract "AbstractContact" <<abstract>> {
+OperationsReport  →  JobContact[].OrganisationID
 Reservoir  →  BusinessAssociate.OrganisationID
 Risk  →  Mitigations[].Responsibles[].OrganisationID
 Risk  →  Preventions[].Responsibles[].OrganisationID
 Risk  →  RiskResponsibles[].OrganisationID
-WellOperationsReport  →  JobContact[].OrganisationID
-}
-abstract "AbstractContactUserProfile" <<abstract>> {
-WellOperationsReport  →  JobContact[].OrganisationID
 }
 abstract "AbstractFacility" <<abstract>> {
 IsolatedInterval  →  CurrentOperatorID
@@ -93,16 +90,22 @@ Field  →  NameAliases[].DefinitionOrganisationID
 Field  →  TechnicalAssurances[].Reviewers[].OrganisationID
 FluidsProgram  →  NameAliases[].DefinitionOrganisationID
 FluidsProgram  →  TechnicalAssurances[].Reviewers[].OrganisationID
+FluidsReport  →  NameAliases[].DefinitionOrganisationID
+FluidsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GeoPoliticalEntity  →  NameAliases[].DefinitionOrganisationID
 GeoPoliticalEntity  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GeometricTargetSet  →  NameAliases[].DefinitionOrganisationID
 GeometricTargetSet  →  TechnicalAssurances[].Reviewers[].OrganisationID
+GravityMagneticAcquisitionSurvey  →  NameAliases[].DefinitionOrganisationID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].Reviewers[].OrganisationID
 HoleSection  →  NameAliases[].DefinitionOrganisationID
 HoleSection  →  TechnicalAssurances[].Reviewers[].OrganisationID
 IsolatedInterval  →  NameAliases[].DefinitionOrganisationID
 IsolatedInterval  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ModelFeature  →  NameAliases[].DefinitionOrganisationID
 ModelFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
+OperationsReport  →  NameAliases[].DefinitionOrganisationID
+OperationsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Organisation  →  NameAliases[].DefinitionOrganisationID
 Organisation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 PerforationInterval  →  NameAliases[].DefinitionOrganisationID
@@ -131,6 +134,8 @@ RockSample  →  NameAliases[].DefinitionOrganisationID
 RockSample  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RockVolumeFeature  →  NameAliases[].DefinitionOrganisationID
 RockVolumeFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
+Sample  →  NameAliases[].DefinitionOrganisationID
+Sample  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Seismic2DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Seismic3DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
@@ -143,14 +148,6 @@ StorageFacility  →  NameAliases[].DefinitionOrganisationID
 StorageFacility  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SurveyProgram  →  NameAliases[].DefinitionOrganisationID
 SurveyProgram  →  TechnicalAssurances[].Reviewers[].OrganisationID
-TubularAssembly  →  NameAliases[].DefinitionOrganisationID
-TubularAssembly  →  TechnicalAssurances[].Reviewers[].OrganisationID
-TubularComponent  →  NameAliases[].DefinitionOrganisationID
-TubularComponent  →  TechnicalAssurances[].Reviewers[].OrganisationID
-TubularExternalComponent  →  NameAliases[].DefinitionOrganisationID
-TubularExternalComponent  →  TechnicalAssurances[].Reviewers[].OrganisationID
-TubularUmbilical  →  NameAliases[].DefinitionOrganisationID
-TubularUmbilical  →  TechnicalAssurances[].Reviewers[].OrganisationID
 UserProfile  →  NameAliases[].DefinitionOrganisationID
 UserProfile  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Well  →  NameAliases[].DefinitionOrganisationID
@@ -161,10 +158,6 @@ WellActivityProgram  →  NameAliases[].DefinitionOrganisationID
 WellActivityProgram  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellBarrierElementTest  →  NameAliases[].DefinitionOrganisationID
 WellBarrierElementTest  →  TechnicalAssurances[].Reviewers[].OrganisationID
-WellFluidsReport  →  NameAliases[].DefinitionOrganisationID
-WellFluidsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
-WellOperationsReport  →  NameAliases[].DefinitionOrganisationID
-WellOperationsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellPlanningWell  →  NameAliases[].DefinitionOrganisationID
 WellPlanningWell  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellPlanningWellbore  →  NameAliases[].DefinitionOrganisationID
@@ -192,6 +185,9 @@ ConnectedSourceRegistryEntry  →  Personnel[].CompanyOrganisationID
 EvaluationPlan  →  Contractors[].ContractorOrganisationID
 EvaluationPlan  →  Operator
 EvaluationPlan  →  Personnel[].CompanyOrganisationID
+GravityMagneticAcquisitionSurvey  →  Contractors[].ContractorOrganisationID
+GravityMagneticAcquisitionSurvey  →  Operator
+GravityMagneticAcquisitionSurvey  →  Personnel[].CompanyOrganisationID
 RigUtilization  →  Contractors[].ContractorOrganisationID
 RigUtilization  →  Operator
 RigUtilization  →  Personnel[].CompanyOrganisationID
@@ -230,6 +226,8 @@ ActivityType  →  NameAlias[].DefinitionOrganisationID
 AdditiveRole  →  NameAlias[].DefinitionOrganisationID
 AdditiveType  →  NameAlias[].DefinitionOrganisationID
 AgreementType  →  NameAlias[].DefinitionOrganisationID
+AirborneClearanceMethod  →  NameAlias[].DefinitionOrganisationID
+AirborneInstrumentation  →  NameAlias[].DefinitionOrganisationID
 AliasNameType  →  NameAlias[].DefinitionOrganisationID
 AliasNameTypeClass  →  NameAlias[].DefinitionOrganisationID
 AnisotropyType  →  NameAlias[].DefinitionOrganisationID
@@ -351,6 +349,8 @@ GrainDensityMeasurementType  →  NameAlias[].DefinitionOrganisationID
 GrainSizeAnalysisMethod  →  NameAlias[].DefinitionOrganisationID
 GrainSizeClassification  →  NameAlias[].DefinitionOrganisationID
 GrainSizeClassificationScheme  →  NameAlias[].DefinitionOrganisationID
+GravityMagneticAcquisitionPlatform  →  NameAlias[].DefinitionOrganisationID
+GravityMagneticDataAcquisitionType  →  NameAlias[].DefinitionOrganisationID
 HeaderKeyName  →  NameAlias[].DefinitionOrganisationID
 IjkCellFace  →  NameAlias[].DefinitionOrganisationID
 ImageLightingCondition  →  NameAlias[].DefinitionOrganisationID
@@ -469,7 +469,11 @@ RockImageType  →  NameAlias[].DefinitionOrganisationID
 RockSampleAnalysisType  →  NameAlias[].DefinitionOrganisationID
 RockSampleType  →  NameAlias[].DefinitionOrganisationID
 SEGY-HeaderMappingTemplate  →  NameAlias[].DefinitionOrganisationID
+SampleAnalysisFamily  →  NameAlias[].DefinitionOrganisationID
+SampleAnalysisSubFamily  →  NameAlias[].DefinitionOrganisationID
+SampleAnalysisType  →  NameAlias[].DefinitionOrganisationID
 SampleOrientationType  →  NameAlias[].DefinitionOrganisationID
+SamplesAnalysisCategoryTag  →  NameAlias[].DefinitionOrganisationID
 SatelliteGeometry  →  NameAlias[].DefinitionOrganisationID
 SatelliteMission  →  NameAlias[].DefinitionOrganisationID
 SaturationMethodType  →  NameAlias[].DefinitionOrganisationID
@@ -526,7 +530,6 @@ TubularComponentConnectionType  →  NameAlias[].DefinitionOrganisationID
 TubularComponentGrade  →  NameAlias[].DefinitionOrganisationID
 TubularComponentPinBoxType  →  NameAlias[].DefinitionOrganisationID
 TubularComponentType  →  NameAlias[].DefinitionOrganisationID
-TubularDirection  →  NameAlias[].DefinitionOrganisationID
 TubularExtCompAttachMechanism  →  NameAlias[].DefinitionOrganisationID
 TubularExtCompAttachPattern  →  NameAlias[].DefinitionOrganisationID
 TubularExtCompType  →  NameAlias[].DefinitionOrganisationID
@@ -552,8 +555,6 @@ WellBusinessIntention  →  NameAlias[].DefinitionOrganisationID
 WellBusinessIntentionOutcome  →  NameAlias[].DefinitionOrganisationID
 WellCondition  →  NameAlias[].DefinitionOrganisationID
 WellFluidDirection  →  NameAlias[].DefinitionOrganisationID
-WellFluidRole  →  NameAlias[].DefinitionOrganisationID
-WellFluidType  →  NameAlias[].DefinitionOrganisationID
 WellInterestType  →  NameAlias[].DefinitionOrganisationID
 WellLogSamplingDomainType  →  NameAlias[].DefinitionOrganisationID
 WellProductType  →  NameAlias[].DefinitionOrganisationID
@@ -659,6 +660,10 @@ RockImage  →  NameAliases[].DefinitionOrganisationID
 RockImage  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RockSampleAnalysis  →  NameAliases[].DefinitionOrganisationID
 RockSampleAnalysis  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SamplesAnalysesReport  →  NameAliases[].DefinitionOrganisationID
+SamplesAnalysesReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SamplesAnalysis  →  NameAliases[].DefinitionOrganisationID
+SamplesAnalysis  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SealedSurfaceFramework  →  NameAliases[].DefinitionOrganisationID
 SealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SealedVolumeFramework  →  NameAliases[].DefinitionOrganisationID
@@ -709,12 +714,8 @@ VelocityModeling  →  NameAliases[].DefinitionOrganisationID
 VelocityModeling  →  TechnicalAssurances[].Reviewers[].OrganisationID
 VoidageGroupInterpretation  →  NameAliases[].DefinitionOrganisationID
 VoidageGroupInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
-WellFluidsReport  →  NameAliases[].DefinitionOrganisationID
-WellFluidsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellLog  →  NameAliases[].DefinitionOrganisationID
 WellLog  →  TechnicalAssurances[].Reviewers[].OrganisationID
-WellOperationsReport  →  NameAliases[].DefinitionOrganisationID
-WellOperationsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellboreIntervalSet  →  NameAliases[].DefinitionOrganisationID
 WellboreIntervalSet  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellboreMarkerSet  →  NameAliases[].DefinitionOrganisationID
@@ -736,6 +737,23 @@ ServiceCompanyID
 }
 class "FluidsProgram" <<master-data>> {
 FluidsSupplierID
+}
+class "FluidsReport" <<master-data>> {
+Fluid[].CompanyID
+}
+class "GravityMagneticAcquisitionSurvey" <<master-data>> {
+ServiceCompanyID
+}
+class "OperationsReport" <<master-data>> {
+CustomerId
+DrillActivity[].OperatorID
+DrillActivity[].ServiceProviderID
+Incident[].OrganisationID
+OperationsActivity[].OperatorID
+OperationsActivity[].ServiceProviderID
+Personnel[].OrganizationID
+StewardingCompanyID
+StewardingCompanyTeamID
 }
 class "Organisation" <<master-data>> {
 ParentOrganisationID
@@ -762,10 +780,6 @@ SampleOwnerID
 class "SurveyProgram" <<master-data>> {
 SurveySections[].SurveyCompanyID
 }
-class "TubularComponent" <<master-data>> {
-ManufacturerID
-SupplierID
-}
 class "UserProfile" <<master-data>> {
 UserCompanyID
 UserDataGovernanceRoles[].OrganisationID
@@ -790,23 +804,19 @@ ServiceCompanyID
 class "RockSampleAnalysis" <<work-product-component>> {
 AnalysisOrganisationID
 }
-class "WellFluidsReport" <<work-product-component>> {
-Fluid[].CompanyID
+class "SamplesAnalysesReport" <<work-product-component>> {
+LaboratoryIDs[]
+}
+class "SamplesAnalysis" <<work-product-component>> {
+LaboratoryIDs[]
+}
+class "TubularComponent" <<work-product-component>> {
+ManufacturerID
+SupplierID
 }
 class "WellLog" <<work-product-component>> {
 CompanyID
 ServiceCompanyID
-}
-class "WellOperationsReport" <<work-product-component>> {
-CustomerId
-DrillActivity[].OperatorID
-DrillActivity[].ServiceProviderID
-Incident[].OrganisationID
-OperationsActivity[].OperatorID
-OperationsActivity[].ServiceProviderID
-Personnel[].OrganizationID
-StewardingCompanyID
-StewardingCompanyTeamID
 }
 class "WellboreTrajectory" <<work-product-component>> {
 CompanyID

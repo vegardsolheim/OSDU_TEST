@@ -50,6 +50,7 @@ Field  →  SpatialLocation.SpatialGeometryTypeID
 FluidsProgram  →  SpatialLocation.SpatialGeometryTypeID
 GeoPoliticalEntity  →  SpatialLocation.SpatialGeometryTypeID
 GeometricTargetSet  →  SpatialLocation.SpatialGeometryTypeID
+GravityMagneticAcquisitionSurvey  →  SpatialLocation.SpatialGeometryTypeID
 HoleSection  →  SpatialLocation.SpatialGeometryTypeID
 IsolatedInterval  →  SpatialLocation.SpatialGeometryTypeID
 ModelFeature  →  SpatialLocation.SpatialGeometryTypeID
@@ -67,6 +68,7 @@ RigUtilization  →  SpatialLocation.SpatialGeometryTypeID
 Risk  →  SpatialLocation.SpatialGeometryTypeID
 RockSample  →  SpatialLocation.SpatialGeometryTypeID
 RockVolumeFeature  →  SpatialLocation.SpatialGeometryTypeID
+Sample  →  SpatialLocation.SpatialGeometryTypeID
 Seismic2DInterpretationSet  →  SpatialLocation.SpatialGeometryTypeID
 Seismic3DInterpretationSet  →  SpatialLocation.SpatialGeometryTypeID
 SeismicAcquisitionSurvey  →  SpatialLocation.SpatialGeometryTypeID
@@ -186,6 +188,10 @@ RockImage  →  SpatialArea.SpatialGeometryTypeID
 RockImage  →  SpatialPoint.SpatialGeometryTypeID
 RockSampleAnalysis  →  SpatialArea.SpatialGeometryTypeID
 RockSampleAnalysis  →  SpatialPoint.SpatialGeometryTypeID
+SamplesAnalysesReport  →  SpatialArea.SpatialGeometryTypeID
+SamplesAnalysesReport  →  SpatialPoint.SpatialGeometryTypeID
+SamplesAnalysis  →  SpatialArea.SpatialGeometryTypeID
+SamplesAnalysis  →  SpatialPoint.SpatialGeometryTypeID
 SealedSurfaceFramework  →  SpatialArea.SpatialGeometryTypeID
 SealedSurfaceFramework  →  SpatialPoint.SpatialGeometryTypeID
 SealedVolumeFramework  →  SpatialArea.SpatialGeometryTypeID

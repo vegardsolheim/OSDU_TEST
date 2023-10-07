@@ -69,6 +69,8 @@ RockFluidOrganizationInterpretation  →  Artefacts[].RoleID
 RockFluidUnitInterpretation  →  Artefacts[].RoleID
 RockImage  →  Artefacts[].RoleID
 RockSampleAnalysis  →  Artefacts[].RoleID
+SamplesAnalysesReport  →  Artefacts[].RoleID
+SamplesAnalysis  →  Artefacts[].RoleID
 SealedSurfaceFramework  →  Artefacts[].RoleID
 SealedVolumeFramework  →  Artefacts[].RoleID
 SeismicAcquisitionDocuments  →  Artefacts[].RoleID

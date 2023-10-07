@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:I",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -26,13 +26,14 @@
         "Code": "I",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:J",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -55,13 +56,14 @@
         "Code": "J",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:K",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -84,13 +86,14 @@
         "Code": "K",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:X",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -113,13 +116,14 @@
         "Code": "X",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:Y",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -142,13 +146,14 @@
         "Code": "Y",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:Z",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -171,13 +176,14 @@
         "Code": "Z",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:I%2B",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -200,13 +206,14 @@
         "Code": "I+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:J%2B",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -229,13 +236,14 @@
         "Code": "J+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:K%2B",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -258,13 +266,14 @@
         "Code": "K+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:X%2B",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -287,13 +296,14 @@
         "Code": "X+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:Y%2B",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -316,13 +326,14 @@
         "Code": "Y+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:Z%2B",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -345,13 +356,14 @@
         "Code": "Z+",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:I-",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -374,13 +386,14 @@
         "Code": "I-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:J-",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -403,13 +416,14 @@
         "Code": "J-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:K-",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -432,13 +446,14 @@
         "Code": "K-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:X-",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -461,13 +476,14 @@
         "Code": "X-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:Y-",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -490,13 +506,14 @@
         "Code": "Y-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 397fb3c4.",
-        "CommitDate": "2022-01-07T07:57:11+00:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:Z-",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -519,13 +536,14 @@
         "Code": "Z-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 397fb3c4.",
-        "CommitDate": "2022-01-07T07:57:11+00:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:net",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -548,13 +566,14 @@
         "Code": "net",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:netgross:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:gross",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -577,13 +596,14 @@
         "Code": "gross",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:netgross:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:plus",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -602,17 +622,18 @@
       },
       "data": {
         "Name": "plus",
-        "Description": "Linked to FacetType side: Indicates on which side of a surface the property applies, in this case it indicates a plus side",
+        "Description": "Linked to FacetType direction: Indicates on which side of a surface the property applies, in this case it indicates a plus side",
         "Code": "plus",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA efce1658.",
+        "CommitDate": "2023-10-03T05:18:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:minus",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -631,17 +652,18 @@
       },
       "data": {
         "Name": "minus",
-        "Description": "Linked to FacetType side: Indicates on which side of a surface the property applies, in this case it indicates a minus side",
+        "Description": "Linked to FacetType direction: Indicates on which side of a surface the property applies, in this case it indicates a minus side",
         "Code": "minus",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA efce1658.",
+        "CommitDate": "2023-10-03T05:18:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:average",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -660,17 +682,18 @@
       },
       "data": {
         "Name": "average",
-        "Description": "Linked to FacetType Statistics - Indicates that property value defines a average (i.e. average property) ",
+        "Description": "Linked to FacetType statistics: Indicates that property value defines a average (i.e. average property) ",
         "Code": "average",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:statistics:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:maximum",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -689,17 +712,18 @@
       },
       "data": {
         "Name": "maximum",
-        "Description": "Linked to FacetType Statistics - Indicates that property value defines a maximum ",
+        "Description": "Linked to FacetType statistics: Indicates that property value defines a maximum ",
         "Code": "maximum",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:statistics:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:minimum",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -718,17 +742,18 @@
       },
       "data": {
         "Name": "minimum",
-        "Description": "Linked to FacetType Statistics - Indicates that property value defines a minimum ",
+        "Description": "Linked to FacetType statistics: Indicates that property value defines a minimum ",
         "Code": "minimum",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:statistics:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:minimum%20threshold",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -747,17 +772,18 @@
       },
       "data": {
         "Name": "minimum threshold",
-        "Description": "Linked to FacetType Statistics - Indicates that property value defines a minimum threshold",
+        "Description": "Linked to FacetType statistics: Indicates that property value defines a minimum threshold",
         "Code": "minimum threshold",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:statistics:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:maximum%20threshold",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -776,17 +802,18 @@
       },
       "data": {
         "Name": "maximum threshold",
-        "Description": "Linked to FacetType Statistics - Indicates that property value defines a maximum threshold",
+        "Description": "Linked to FacetType statistics: Indicates that property value defines a maximum threshold",
         "Code": "maximum threshold",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:statistics:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:cumulative",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -805,17 +832,18 @@
       },
       "data": {
         "Name": "cumulative",
-        "Description": "Linked to FacetType \"statistics\". Indicates that the associated values are cumulated. Example : \"Cumulative\" for a property kind \"Volume\" indicates that the measured volume have been cumulated.",
+        "Description": "Linked to FacetType statistics: Indicates that the associated values are cumulated. Example : \"Cumulative\" for a property kind \"Volume\" indicates that the measured volume have been cumulated.",
         "Code": "cumulative",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:statistics:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:surface%20condition",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -838,13 +866,14 @@
         "Code": "surface condition",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 397fb3c4.",
-        "CommitDate": "2022-01-07T07:57:11+00:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:conditions:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:reservoir%20condition",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -867,13 +896,14 @@
         "Code": "reservoir condition",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:conditions:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:oil",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -892,17 +922,18 @@
       },
       "data": {
         "Name": "oil",
-        "Description": "Linked to FacetType \"what\". Indicates that the oil is the element a measure is based on. Example \"oil\" for a property kind \"saturation\" indicates that the quantity is a \"saturation\" of \"oil\".",
+        "Description": "Linked to FacetType what: Indicates that the oil is the element a measure is based on. Example \"oil\" for a property kind \"saturation\" indicates that the quantity is a \"saturation\" of \"oil\".",
         "Code": "oil",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:water",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -921,17 +952,18 @@
       },
       "data": {
         "Name": "water",
-        "Description": "Linked to FacetType \"what\". Indicates that the water is the element a measure is based on. Example \"water\" for a property kind \"saturation\" indicates that the quantity is a \"saturation\" of \"water\".",
+        "Description": "Linked to FacetType what: Indicates that the water is the element a measure is based on. Example \"water\" for a property kind \"saturation\" indicates that the quantity is a \"saturation\" of \"water\".",
         "Code": "water",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:gas",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -950,17 +982,18 @@
       },
       "data": {
         "Name": "gas",
-        "Description": "Linked to FacetType \"what\". Indicates that the gas is the element a measure is based on. Example \"gas\" for a property kind \"saturation\" indicates that the quantity is a \"saturation\" of \"gas\".",
+        "Description": "Linked to FacetType what: Indicates that the gas is the element a measure is based on. Example \"gas\" for a property kind \"saturation\" indicates that the quantity is a \"saturation\" of \"gas\".",
         "Code": "gas",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--FacetRole:condensate",
-      "kind": "osdu:wks:reference-data--FacetRole:1.0.0",
+      "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -979,12 +1012,13 @@
       },
       "data": {
         "Name": "condensate",
-        "Description": "Linked to FacetType \"what\". Indicates that condensate is the element a measure is based on. ",
+        "Description": "Linked to FacetType what: Indicates that condensate is the element a measure is based on. ",
         "Code": "condensate",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 75346d41.",
+        "CommitDate": "2023-10-02T16:14:01+00:00"
       }
     }
   ]

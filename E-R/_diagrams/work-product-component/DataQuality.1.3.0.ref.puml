@@ -62,6 +62,8 @@ GeoPoliticalEntity  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 GeoPoliticalEntity  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 GeometricTargetSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 GeometricTargetSet  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 HoleSection  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 HoleSection  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 IsolatedInterval  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
@@ -96,6 +98,8 @@ RockSample  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 RockSample  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 RockVolumeFeature  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 RockVolumeFeature  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+Sample  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+Sample  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 Seismic3DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
@@ -220,6 +224,10 @@ RockImage  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 RockImage  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 RockSampleAnalysis  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 RockSampleAnalysis  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+SamplesAnalysesReport  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+SamplesAnalysesReport  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+SamplesAnalysis  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+SamplesAnalysis  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 SealedSurfaceFramework  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 SealedSurfaceFramework  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 SealedVolumeFramework  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID

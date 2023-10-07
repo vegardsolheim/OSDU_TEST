@@ -27,6 +27,7 @@ Targets (in the geometrical point of view) for a drilling plan
   * &rarr; [Subsurface Reservoir](../_SubDomains/Domain-Subsurface.Reservoir.md)
   * &rarr; [Well](../_SubDomains/Domain-Well.md)
   * &rarr; [Well Wellbore](../_SubDomains/Domain-Well.Wellbore.md)
+  * &rarr; [Well WellPlan](../_SubDomains/Domain-Well.WellPlan.md)
 * Back to [Domain overview](../Domains.md).
 * Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 

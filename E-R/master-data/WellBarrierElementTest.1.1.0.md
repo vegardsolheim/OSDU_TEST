@@ -23,7 +23,8 @@ Describes a complete sequence to test for the Well Integrity
 
 ## Data Domain for master-data--WellBarrierElementTest
 
-* Governing Domain: &rarr; [Well WellEquipment](../_SubDomains/Domain-Well.WellEquipment.md)
+* Governing Domain: &rarr; [Well WellActivity](../_SubDomains/Domain-Well.WellActivity.md)
+* Consuming Domains: &rarr; [Well WellEquipment](../_SubDomains/Domain-Well.WellEquipment.md)
 * Back to [Domain overview](../Domains.md).
 * Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 

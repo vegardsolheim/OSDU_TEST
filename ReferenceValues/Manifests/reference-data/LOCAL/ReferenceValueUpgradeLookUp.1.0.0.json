@@ -2,70 +2,6 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:ActivityType",
-      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Code": "ActivityType",
-        "Description": "Reference value upgrade look-up table and usage references for ActivityType.",
-        "IsComplexUpgrade": true,
-        "LookUp": {
-          "{{NAMESPACE}}:reference-data--ActivityType:PullTubular:": {
-            "MigrateToKind": "osdu:wks:reference-data--TubularAssemblyActivityType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--TubularAssemblyActivityType:PullTubular:"
-          },
-          "{{NAMESPACE}}:reference-data--ActivityType:RunTubular:": {
-            "MigrateToKind": "osdu:wks:reference-data--TubularAssemblyActivityType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--TubularAssemblyActivityType:RunTubular:"
-          }
-        },
-        "Name": "ActivityType",
-        "UsingKinds": {
-          "osdu:wks:work-product-component--TubularAssembly:1.0.0": [
-            {
-              "Path": "data.ActivityTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
-          "osdu:wks:work-product-component--TubularAssembly:1.1.0": [
-            {
-              "Path": "data.ActivityTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
-          "osdu:wks:work-product-component--TubularAssembly:1.2.0": [
-            {
-              "Path": "data.ActivityTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
-          "osdu:wks:work-product-component--TubularAssembly:1.3.0": [
-            {
-              "Path": "data.ActivityTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ]
-        },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c78fd864.",
-        "CommitDate": "2023-10-02T06:32:15+00:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:AdditiveRole",
       "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
       "acl": {
@@ -102,12 +38,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
             }
           ],
-          "osdu:wks:master-data--PlannedCementJob:1.3.0": [
-            {
-              "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ],
           "osdu:wks:reference-data--FluidAdditiveName:1.0.0": [
             {
               "Path": "data.AdditiveRoleID",
@@ -119,16 +49,10 @@
               "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveRoleID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
             }
-          ],
-          "osdu:wks:work-product-component--CementJob:1.1.0": [
-            {
-              "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveRoleID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c78fd864.",
-        "CommitDate": "2023-10-02T06:32:15+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 77f9220d.",
+        "CommitDate": "2023-08-02T12:22:14+00:00"
       }
     },
     {
@@ -344,12 +268,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
             }
           ],
-          "osdu:wks:master-data--PlannedCementJob:1.3.0": [
-            {
-              "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ],
           "osdu:wks:reference-data--FluidAdditiveName:1.0.0": [
             {
               "Path": "data.AdditiveTypeID",
@@ -361,16 +279,10 @@
               "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
             }
-          ],
-          "osdu:wks:work-product-component--CementJob:1.1.0": [
-            {
-              "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c78fd864.",
-        "CommitDate": "2023-10-02T06:32:15+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 77f9220d.",
+        "CommitDate": "2023-08-02T12:22:14+00:00"
       }
     },
     {
@@ -509,16 +421,10 @@
               "Path": "data.BitRecord[].TypeBit",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
             }
-          ],
-          "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
-            {
-              "Path": "data.BitRecord[].TypeBit",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c78fd864.",
-        "CommitDate": "2023-10-02T06:32:15+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA bf357b15.",
+        "CommitDate": "2023-05-15T06:45:30+00:00"
       }
     },
     {
@@ -854,314 +760,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c78fd864.",
-        "CommitDate": "2023-10-02T06:32:15+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:FluidRole",
-      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Code": "FluidRole",
-        "Description": "Reference value upgrade look-up table and usage references for FluidRole.",
-        "IsComplexUpgrade": true,
-        "LookUp": {
-          "{{NAMESPACE}}:reference-data--FluidRole:Cement%20Displacement:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:CementDisplacement:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidRole:Chemical%20Wash:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:ChemicalWash:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidRole:Completion%20Fluid:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:CompletionFluid:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidRole:Drilling%20Fluid:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:DrillingFluid:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidRole:Flush:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:Flush:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidRole:Hole%20Cleaning%20Sweep:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:HoleCleaningSweep:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidRole:Packer%20Fluid:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:PackerFluid:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidRole:Pipe%20Release%20Pill:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:PipeReleasePill:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidRole:Plug:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:Plug:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidRole:Spacer:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:Spacer:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidRole:Suspension%20Fluid:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:SuspensionFluid:"
-          }
-        },
-        "Name": "FluidRole",
-        "UsingKinds": {
-          "osdu:wks:master-data--FluidsProgram:1.0.0": [
-            {
-              "Path": "data.FluidIntervals[].FluidsSystem.FluidPurposeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ],
-          "osdu:wks:master-data--FluidsProgram:1.1.0": [
-            {
-              "Path": "data.FluidIntervals[].FluidsSystem.FluidPurposeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ],
-          "osdu:wks:master-data--FluidsProgram:1.2.0": [
-            {
-              "Path": "data.FluidIntervals[].FluidsSystem.FluidPurposeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ]
-        },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c78fd864.",
-        "CommitDate": "2023-10-02T06:32:15+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:FluidType",
-      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Code": "FluidType",
-        "Description": "Reference value upgrade look-up table and usage references for FluidType.",
-        "IsComplexUpgrade": true,
-        "LookUp": {
-          "{{NAMESPACE}}:reference-data--FluidType:BopFluid:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:BopFluid:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20CaBr2:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineCaBr2:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20CaCl2:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineCaCl2:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20Cs%20Formate:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineCsFormate:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20K%20Formate:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineKFormate:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20Na%20Formate:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineNaFormate:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20NaBr:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineNaBr:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20NaCl%2C%20KCl:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineNaCl_KCl:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20ZnBr2:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineZnBr2:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:Direct%20Emulsion%20Fluid:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:DirectEmulsionFluid:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:Foam:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:Foam:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:Fresh%20Water:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:FreshWater:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:HydraulicFluid:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:HydraulicFluid:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:Invert%20Emulsion%20-%20Diesel:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:InvertEmulsion-Diesel:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:Invert%20Emulsion%20-%20Mineral%20Oil:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:InvertEmulsion-MineralOil:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:Invert%20Emulsion%20-%20RDF:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:InvertEmulsion-RDF:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:Invert%20Emulsion%20-%20Synthetic:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:InvertEmulsion-Synthetic:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:MonoethyleneGlycol:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:MonoethyleneGlycol:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:Seawater:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:Seawater:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20Flocculated:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-Flocculated:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20Gel:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-Gel:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20High%20Performance:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-HighPerformance:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20KCl%2FPolymer:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-KCl_Polymer:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20PAD%20Mud:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-PADMud:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20RDF:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-RDF:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20Salt%20Saturated:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-SaltSaturated:"
-          },
-          "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20Silicate:": {
-            "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-Silicate:"
-          }
-        },
-        "Name": "FluidType",
-        "UsingKinds": {
-          "osdu:wks:master-data--FluidsProgram:1.0.0": [
-            {
-              "Path": "data.FluidIntervals[].FluidTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ],
-          "osdu:wks:master-data--FluidsProgram:1.1.0": [
-            {
-              "Path": "data.FluidIntervals[].FluidTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ],
-          "osdu:wks:master-data--FluidsProgram:1.2.0": [
-            {
-              "Path": "data.FluidIntervals[].FluidTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ],
-          "osdu:wks:master-data--FluidsReport:1.0.0": [
-            {
-              "Path": "data.Fluid[].Type",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ],
-          "osdu:wks:master-data--FluidsReport:1.1.0": [
-            {
-              "Path": "data.Fluid[].Type",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ],
-          "osdu:wks:master-data--FluidsReport:1.2.0": [
-            {
-              "Path": "data.Fluid[].Type",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ],
-          "osdu:wks:master-data--WellBarrierElementTest:1.0.0": [
-            {
-              "Path": "data.TestSteps[].TestFluids[].TestFluidTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ],
-          "osdu:wks:master-data--WellBarrierElementTest:1.1.0": [
-            {
-              "Path": "data.TestSteps[].TestFluids[].TestFluidTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ],
-          "osdu:wks:master-data--WellBarrierElementTest:1.2.0": [
-            {
-              "Path": "data.TestSteps[].TestFluids[].TestFluidTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ],
-          "osdu:wks:work-product-component--CementJob:1.0.0": [
-            {
-              "Path": "data.CementStages[].CementingFluid[].BaseFluidTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ],
-          "osdu:wks:work-product-component--CementJob:1.1.0": [
-            {
-              "Path": "data.CementStages[].CementingFluid[].BaseFluidTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ],
-          "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
-            {
-              "Path": "data.Fluid[].Type",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ]
-        },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c78fd864.",
-        "CommitDate": "2023-10-02T06:32:15+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 2c23767a.",
+        "CommitDate": "2023-09-29T07:37:54+00:00"
       }
     },
     {
@@ -1260,12 +860,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
-          "osdu:wks:master-data--BHARun:1.2.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
           "osdu:wks:master-data--Basin:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -1303,12 +897,6 @@
             }
           ],
           "osdu:wks:master-data--CasingDesign:1.1.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
-          "osdu:wks:master-data--CasingDesign:1.2.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -1416,12 +1004,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
-          "osdu:wks:master-data--FluidsProgram:1.2.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
           "osdu:wks:master-data--FluidsReport:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -1467,6 +1049,12 @@
             }
           ],
           "osdu:wks:master-data--GeometricTargetSet:1.1.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -1598,12 +1186,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
-          "osdu:wks:master-data--PerforationJob:1.2.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
           "osdu:wks:master-data--PlannedCementJob:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -1617,12 +1199,6 @@
             }
           ],
           "osdu:wks:master-data--PlannedCementJob:1.2.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
-          "osdu:wks:master-data--PlannedCementJob:1.3.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -1760,6 +1336,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:master-data--Sample:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -1886,30 +1468,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
-          "osdu:wks:master-data--TubularAssembly:1.0.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
-          "osdu:wks:master-data--TubularComponent:1.0.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
-          "osdu:wks:master-data--TubularExternalComponent:1.0.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
-          "osdu:wks:master-data--TubularUmbilical:1.0.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
           "osdu:wks:master-data--UserProfile:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -1982,12 +1540,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
-          "osdu:wks:master-data--WellBarrierElementTest:1.2.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
           "osdu:wks:master-data--WellPlanningWell:1.1.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -2049,12 +1601,6 @@
             }
           ],
           "osdu:wks:master-data--WellboreArchitecture:1.1.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
-          "osdu:wks:master-data--WellboreArchitecture:1.2.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -2127,12 +1673,6 @@
             }
           ],
           "osdu:wks:work-product-component--CementJob:1.0.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
-          "osdu:wks:work-product-component--CementJob:1.1.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -2804,6 +2344,18 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:work-product-component--SamplesAnalysis:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -3296,12 +2848,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
-          "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
           "osdu:wks:work-product-component--WellLog:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -3327,12 +2873,6 @@
             }
           ],
           "osdu:wks:work-product-component--WellLog:1.4.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
-          "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -3417,8 +2957,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c78fd864.",
-        "CommitDate": "2023-10-02T06:32:15+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA a99c9bb2.",
+        "CommitDate": "2023-10-04T09:13:19+00:00"
       }
     },
     {
@@ -3471,8 +3011,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c78fd864.",
-        "CommitDate": "2023-10-02T06:32:15+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 2c23767a.",
+        "CommitDate": "2023-09-29T07:37:54+00:00"
       }
     },
     {
@@ -3719,12 +3259,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
-          "osdu:wks:master-data--BHARun:1.2.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
           "osdu:wks:master-data--Basin:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -3762,12 +3296,6 @@
             }
           ],
           "osdu:wks:master-data--CasingDesign:1.1.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
-          "osdu:wks:master-data--CasingDesign:1.2.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -3875,12 +3403,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
-          "osdu:wks:master-data--FluidsProgram:1.2.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
           "osdu:wks:master-data--FluidsReport:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -3918,6 +3440,12 @@
             }
           ],
           "osdu:wks:master-data--GeometricTargetSet:1.1.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -4049,12 +3577,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
-          "osdu:wks:master-data--PerforationJob:1.2.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
           "osdu:wks:master-data--PlannedCementJob:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -4068,12 +3590,6 @@
             }
           ],
           "osdu:wks:master-data--PlannedCementJob:1.2.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
-          "osdu:wks:master-data--PlannedCementJob:1.3.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -4219,6 +3735,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:master-data--Sample:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -4345,30 +3867,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
-          "osdu:wks:master-data--TubularAssembly:1.0.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
-          "osdu:wks:master-data--TubularComponent:1.0.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
-          "osdu:wks:master-data--TubularExternalComponent:1.0.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
-          "osdu:wks:master-data--TubularUmbilical:1.0.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
           "osdu:wks:master-data--UserProfile:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -4441,12 +3939,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
-          "osdu:wks:master-data--WellBarrierElementTest:1.2.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
           "osdu:wks:master-data--WellPlanningWell:1.1.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -4508,12 +4000,6 @@
             }
           ],
           "osdu:wks:master-data--WellboreArchitecture:1.1.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
-          "osdu:wks:master-data--WellboreArchitecture:1.2.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -4586,12 +4072,6 @@
             }
           ],
           "osdu:wks:work-product-component--CementJob:1.0.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
-          "osdu:wks:work-product-component--CementJob:1.1.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -5263,6 +4743,18 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:work-product-component--SamplesAnalysis:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -5755,12 +5247,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
-          "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
           "osdu:wks:work-product-component--WellLog:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -5786,12 +5272,6 @@
             }
           ],
           "osdu:wks:work-product-component--WellLog:1.4.0": [
-            {
-              "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-            }
-          ],
-          "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -5876,8 +5356,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c78fd864.",
-        "CommitDate": "2023-10-02T06:32:15+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA a99c9bb2.",
+        "CommitDate": "2023-10-04T09:13:19+00:00"
       }
     },
     {
@@ -6181,12 +5661,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
-          "osdu:wks:master-data--BHARun:1.2.0": [
-            {
-              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
           "osdu:wks:master-data--Basin:1.0.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
@@ -6224,12 +5698,6 @@
             }
           ],
           "osdu:wks:master-data--CasingDesign:1.1.0": [
-            {
-              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
-          "osdu:wks:master-data--CasingDesign:1.2.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -6337,12 +5805,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
-          "osdu:wks:master-data--FluidsProgram:1.2.0": [
-            {
-              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
           "osdu:wks:master-data--FluidsReport:1.0.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
@@ -6399,6 +5861,12 @@
             {
               "Path": "data.Targets[].Geometry.GeometrySections[].Location.QuantitativeAccuracyBandID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
+          "osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0": [
+            {
+              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
           "osdu:wks:master-data--HoleSection:1.0.0": [
@@ -6527,12 +5995,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
-          "osdu:wks:master-data--PerforationJob:1.2.0": [
-            {
-              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
           "osdu:wks:master-data--PlannedCementJob:1.0.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
@@ -6546,12 +6008,6 @@
             }
           ],
           "osdu:wks:master-data--PlannedCementJob:1.2.0": [
-            {
-              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
-          "osdu:wks:master-data--PlannedCementJob:1.3.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -6689,6 +6145,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:master-data--Sample:1.0.0": [
+            {
+              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
@@ -6815,30 +6277,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
-          "osdu:wks:master-data--TubularAssembly:1.0.0": [
-            {
-              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
-          "osdu:wks:master-data--TubularComponent:1.0.0": [
-            {
-              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
-          "osdu:wks:master-data--TubularExternalComponent:1.0.0": [
-            {
-              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
-          "osdu:wks:master-data--TubularUmbilical:1.0.0": [
-            {
-              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
           "osdu:wks:master-data--UserProfile:1.0.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
@@ -6906,12 +6344,6 @@
             }
           ],
           "osdu:wks:master-data--WellBarrierElementTest:1.1.0": [
-            {
-              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
-          "osdu:wks:master-data--WellBarrierElementTest:1.2.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -7039,12 +6471,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
-          "osdu:wks:master-data--WellboreArchitecture:1.2.0": [
-            {
-              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
           "osdu:wks:master-data--WellboreOpening:1.0.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
@@ -7164,16 +6590,6 @@
             }
           ],
           "osdu:wks:work-product-component--CementJob:1.0.0": [
-            {
-              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            },
-            {
-              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
-          "osdu:wks:work-product-component--CementJob:1.1.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -8309,6 +7725,26 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:work-product-component--SamplesAnalysis:1.0.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -9205,16 +8641,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
-          "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
-            {
-              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            },
-            {
-              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
           "osdu:wks:work-product-component--WellLog:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -9256,16 +8682,6 @@
             }
           ],
           "osdu:wks:work-product-component--WellLog:1.4.0": [
-            {
-              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            },
-            {
-              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
-          "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -9406,8 +8822,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c78fd864.",
-        "CommitDate": "2023-10-02T06:32:15+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA a99c9bb2.",
+        "CommitDate": "2023-10-04T09:13:19+00:00"
       }
     },
     {
@@ -10241,48 +9657,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:TubularAssemblyActivityType",
-      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Code": "TubularAssemblyActivityType",
-        "Description": "Reference value upgrade look-up table and usage references for TubularAssemblyActivityType.",
-        "IsComplexUpgrade": false,
-        "Name": "TubularAssemblyActivityType",
-        "UsingKinds": {
-          "osdu:wks:master-data--TubularAssembly:1.0.0": [
-            {
-              "Path": "data.ActivityTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
-          "osdu:wks:work-product-component--TubularAssembly:1.3.0": [
-            {
-              "Path": "data.ActivityTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ]
-        },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c78fd864.",
-        "CommitDate": "2023-10-02T06:32:15+00:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:VelocityAnalysisMethod",
       "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
       "acl": {
@@ -10389,6 +9763,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:master-data--HoleSection:1.1.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
@@ -10449,12 +9829,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
-          "osdu:wks:master-data--PerforationJob:1.2.0": [
-            {
-              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
           "osdu:wks:master-data--ReferenceLevel:1.0.0": [
             {
               "Path": "data.VerticalMeasurementPathID",
@@ -10498,12 +9872,6 @@
             }
           ],
           "osdu:wks:master-data--SurveyProgram:1.2.0": [
-            {
-              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
-          "osdu:wks:master-data--TubularAssembly:1.0.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -10606,12 +9974,6 @@
             }
           ],
           "osdu:wks:work-product-component--CementJob:1.0.0": [
-            {
-              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
-          "osdu:wks:work-product-component--CementJob:1.1.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -10850,8 +10212,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c78fd864.",
-        "CommitDate": "2023-10-02T06:32:15+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 2c23767a.",
+        "CommitDate": "2023-09-29T07:37:54+00:00"
       }
     },
     {
@@ -10968,6 +10330,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:master-data--HoleSection:1.1.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
@@ -11028,12 +10396,6 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
-          "osdu:wks:master-data--PerforationJob:1.2.0": [
-            {
-              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
           "osdu:wks:master-data--ReferenceLevel:1.0.0": [
             {
               "Path": "data.VerticalMeasurementTypeID",
@@ -11077,12 +10439,6 @@
             }
           ],
           "osdu:wks:master-data--SurveyProgram:1.2.0": [
-            {
-              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
-          "osdu:wks:master-data--TubularAssembly:1.0.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -11185,12 +10541,6 @@
             }
           ],
           "osdu:wks:work-product-component--CementJob:1.0.0": [
-            {
-              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
-            }
-          ],
-          "osdu:wks:work-product-component--CementJob:1.1.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -11579,92 +10929,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c78fd864.",
-        "CommitDate": "2023-10-02T06:32:15+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:WellFluidRole",
-      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Code": "WellFluidRole",
-        "Description": "Reference value upgrade look-up table and usage references for WellFluidRole.",
-        "IsComplexUpgrade": false,
-        "Name": "WellFluidRole",
-        "UsingKinds": {
-          "osdu:wks:master-data--FluidsProgram:1.2.0": [
-            {
-              "Path": "data.FluidIntervals[].FluidsSystem.FluidPurposeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ]
-        },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c78fd864.",
-        "CommitDate": "2023-10-02T06:32:15+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:WellFluidType",
-      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Code": "WellFluidType",
-        "Description": "Reference value upgrade look-up table and usage references for WellFluidType.",
-        "IsComplexUpgrade": false,
-        "Name": "WellFluidType",
-        "UsingKinds": {
-          "osdu:wks:master-data--FluidsProgram:1.2.0": [
-            {
-              "Path": "data.FluidIntervals[].FluidTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ],
-          "osdu:wks:master-data--WellBarrierElementTest:1.2.0": [
-            {
-              "Path": "data.TestSteps[].TestFluids[].TestFluidTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ],
-          "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
-            {
-              "Path": "data.Fluid[].Type",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-            }
-          ]
-        },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c78fd864.",
-        "CommitDate": "2023-10-02T06:32:15+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 2c23767a.",
+        "CommitDate": "2023-09-29T07:37:54+00:00"
       }
     }
   ]

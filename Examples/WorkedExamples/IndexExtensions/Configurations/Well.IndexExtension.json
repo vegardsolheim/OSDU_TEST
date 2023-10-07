@@ -30,7 +30,7 @@
           {
             "ValueExtraction": {
               "RelatedConditionMatches": [
-                "partition-id:reference-data--FacilityEventType:Spud:"
+                "^[\\w\\-\\.]+:reference-data--FacilityEventType:Spud:$"
               ],
               "RelatedConditionProperty": "FacilityEvents[].FacilityEventTypeID",
               "ValuePath": "FacilityEvents[].EffectiveDateTime"
@@ -46,11 +46,11 @@
           {
             "ValueExtraction": {
               "RelatedConditionMatches": [
-                "partition-id:reference-data--AliasNameType:UniqueIdentifier:",
-                "partition-id:reference-data--AliasNameType:RegulatoryName:",
-                "partition-id:reference-data--AliasNameType:PreferredName:",
-                "partition-id:reference-data--AliasNameType:CommonName:",
-                "partition-id:reference-data--AliasNameType:ShortName:"
+                "^[\\w\\-\\.]+:reference-data--AliasNameType:UniqueIdentifier:$",
+                "^[\\w\\-\\.]+:reference-data--AliasNameType:RegulatoryName:$",
+                "^[\\w\\-\\.]+:reference-data--AliasNameType:PreferredName:$",
+                "^[\\w\\-\\.]+:reference-data--AliasNameType:CommonName:$",
+                "^[\\w\\-\\.]+:reference-data--AliasNameType:ShortName:$"
               ],
               "RelatedConditionProperty": "NameAliases[].AliasNameTypeID",
               "ValuePath": "NameAliases[].AliasName"
@@ -69,7 +69,7 @@
               "RelatedObjectID": "GeoContexts[].GeoPoliticalEntityID",
               "RelatedObjectKind": "osdu:wks:master-data--GeoPoliticalEntity:1.",
               "RelatedConditionMatches": [
-                "partition-id:reference-data--GeoPoliticalEntityType:Country:"
+                "^[\\w\\-\\.]+:reference-data--GeoPoliticalEntityType:Country:$"
               ],
               "RelatedConditionProperty": "GeoContexts[].GeoTypeID"
             },

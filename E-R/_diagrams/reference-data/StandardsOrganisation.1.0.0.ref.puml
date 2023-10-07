@@ -35,6 +35,7 @@ BHARun  →  ProjectNames[].DefinitionOrganisationID
 ConnectedSourceDataJob  →  ProjectNames[].DefinitionOrganisationID
 ConnectedSourceRegistryEntry  →  ProjectNames[].DefinitionOrganisationID
 EvaluationPlan  →  ProjectNames[].DefinitionOrganisationID
+GravityMagneticAcquisitionSurvey  →  ProjectNames[].DefinitionOrganisationID
 IsolatedInterval  →  FacilityNameAliases[].DefinitionOrganisationID
 PhysicalMedia  →  NameAliases[].DefinitionOrganisationID
 Rig  →  FacilityNameAliases[].DefinitionOrganisationID
@@ -68,6 +69,7 @@ Field  →  NameAliases[].DefinitionOrganisationID
 FluidsProgram  →  NameAliases[].DefinitionOrganisationID
 GeoPoliticalEntity  →  NameAliases[].DefinitionOrganisationID
 GeometricTargetSet  →  NameAliases[].DefinitionOrganisationID
+GravityMagneticAcquisitionSurvey  →  NameAliases[].DefinitionOrganisationID
 HoleSection  →  NameAliases[].DefinitionOrganisationID
 IsolatedInterval  →  NameAliases[].DefinitionOrganisationID
 ModelFeature  →  NameAliases[].DefinitionOrganisationID
@@ -85,6 +87,7 @@ RigUtilization  →  NameAliases[].DefinitionOrganisationID
 Risk  →  NameAliases[].DefinitionOrganisationID
 RockSample  →  NameAliases[].DefinitionOrganisationID
 RockVolumeFeature  →  NameAliases[].DefinitionOrganisationID
+Sample  →  NameAliases[].DefinitionOrganisationID
 Seismic2DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
 Seismic3DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
 SeismicAcquisitionSurvey  →  NameAliases[].DefinitionOrganisationID
@@ -118,6 +121,8 @@ ActivityType  →  NameAlias[].DefinitionOrganisationID
 AdditiveRole  →  NameAlias[].DefinitionOrganisationID
 AdditiveType  →  NameAlias[].DefinitionOrganisationID
 AgreementType  →  NameAlias[].DefinitionOrganisationID
+AirborneClearanceMethod  →  NameAlias[].DefinitionOrganisationID
+AirborneInstrumentation  →  NameAlias[].DefinitionOrganisationID
 AliasNameType  →  NameAlias[].DefinitionOrganisationID
 AliasNameTypeClass  →  NameAlias[].DefinitionOrganisationID
 AnisotropyType  →  NameAlias[].DefinitionOrganisationID
@@ -239,6 +244,8 @@ GrainDensityMeasurementType  →  NameAlias[].DefinitionOrganisationID
 GrainSizeAnalysisMethod  →  NameAlias[].DefinitionOrganisationID
 GrainSizeClassification  →  NameAlias[].DefinitionOrganisationID
 GrainSizeClassificationScheme  →  NameAlias[].DefinitionOrganisationID
+GravityMagneticAcquisitionPlatform  →  NameAlias[].DefinitionOrganisationID
+GravityMagneticDataAcquisitionType  →  NameAlias[].DefinitionOrganisationID
 HeaderKeyName  →  NameAlias[].DefinitionOrganisationID
 IjkCellFace  →  NameAlias[].DefinitionOrganisationID
 ImageLightingCondition  →  NameAlias[].DefinitionOrganisationID
@@ -357,7 +364,11 @@ RockImageType  →  NameAlias[].DefinitionOrganisationID
 RockSampleAnalysisType  →  NameAlias[].DefinitionOrganisationID
 RockSampleType  →  NameAlias[].DefinitionOrganisationID
 SEGY-HeaderMappingTemplate  →  NameAlias[].DefinitionOrganisationID
+SampleAnalysisFamily  →  NameAlias[].DefinitionOrganisationID
+SampleAnalysisSubFamily  →  NameAlias[].DefinitionOrganisationID
+SampleAnalysisType  →  NameAlias[].DefinitionOrganisationID
 SampleOrientationType  →  NameAlias[].DefinitionOrganisationID
+SamplesAnalysisCategoryTag  →  NameAlias[].DefinitionOrganisationID
 SatelliteGeometry  →  NameAlias[].DefinitionOrganisationID
 SatelliteMission  →  NameAlias[].DefinitionOrganisationID
 SaturationMethodType  →  NameAlias[].DefinitionOrganisationID
@@ -499,6 +510,8 @@ RockFluidOrganizationInterpretation  →  NameAliases[].DefinitionOrganisationID
 RockFluidUnitInterpretation  →  NameAliases[].DefinitionOrganisationID
 RockImage  →  NameAliases[].DefinitionOrganisationID
 RockSampleAnalysis  →  NameAliases[].DefinitionOrganisationID
+SamplesAnalysesReport  →  NameAliases[].DefinitionOrganisationID
+SamplesAnalysis  →  NameAliases[].DefinitionOrganisationID
 SealedSurfaceFramework  →  NameAliases[].DefinitionOrganisationID
 SealedVolumeFramework  →  NameAliases[].DefinitionOrganisationID
 SeismicAcquisitionDocuments  →  NameAliases[].DefinitionOrganisationID

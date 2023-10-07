@@ -46,6 +46,7 @@ Field  →  GeoContexts[].FieldID
 FluidsProgram  →  GeoContexts[].FieldID
 GeoPoliticalEntity  →  GeoContexts[].FieldID
 GeometricTargetSet  →  GeoContexts[].FieldID
+GravityMagneticAcquisitionSurvey  →  GeoContexts[].FieldID
 HoleSection  →  GeoContexts[].FieldID
 IsolatedInterval  →  GeoContexts[].FieldID
 ModelFeature  →  GeoContexts[].FieldID
@@ -63,6 +64,7 @@ RigUtilization  →  GeoContexts[].FieldID
 Risk  →  GeoContexts[].FieldID
 RockSample  →  GeoContexts[].FieldID
 RockVolumeFeature  →  GeoContexts[].FieldID
+Sample  →  GeoContexts[].FieldID
 Seismic2DInterpretationSet  →  GeoContexts[].FieldID
 Seismic3DInterpretationSet  →  GeoContexts[].FieldID
 SeismicAcquisitionSurvey  →  GeoContexts[].FieldID
@@ -126,6 +128,8 @@ RockFluidOrganizationInterpretation  →  GeoContexts[].FieldID
 RockFluidUnitInterpretation  →  GeoContexts[].FieldID
 RockImage  →  GeoContexts[].FieldID
 RockSampleAnalysis  →  GeoContexts[].FieldID
+SamplesAnalysesReport  →  GeoContexts[].FieldID
+SamplesAnalysis  →  GeoContexts[].FieldID
 SealedSurfaceFramework  →  GeoContexts[].FieldID
 SealedVolumeFramework  →  GeoContexts[].FieldID
 SeismicAcquisitionDocuments  →  GeoContexts[].FieldID
