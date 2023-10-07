@@ -1679,3 +1679,7 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
        the `AbstractGenericReservoirUnit:1.1.0` and allows now relationships to ReservoirCompartmentInterpretation via
        CompartmentInterpretationID and further identifying a CompartmentMemberIdentifier. Changes are
        [detailed here](../Guides/MigrationGuides/M21/master-data--ReservoirSegment.1.0.0.md).
+
+# Snapshot 2023-10-06 (towards M22)
+
+Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-2023-10-06.md).
