@@ -52,6 +52,8 @@ Activity  →  ActivityStates[].ActivityStatusID
 Activity  →  LastActivityState.ActivityStatusID
 RockSampleAnalysis  →  ActivityStates[].ActivityStatusID
 RockSampleAnalysis  →  LastActivityState.ActivityStatusID
+SamplesAnalysis  →  ActivityStates[].ActivityStatusID
+SamplesAnalysis  →  LastActivityState.ActivityStatusID
 }
 }
 "Abstract" -->  "ActivityStatus"

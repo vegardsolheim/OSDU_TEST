@@ -49,6 +49,7 @@ bluware
 bomford
 boolean
 bottomhole
+bp
 bsee
 bulkley
 bushing
@@ -160,6 +161,7 @@ env
 envisat
 epc
 epsg
+equinor
 erathem
 erosional
 esd
@@ -224,6 +226,7 @@ html
 http
 https
 hv
+hyphens
 iadc
 iana
 iaxis
@@ -397,6 +400,7 @@ proj
 projjson
 prototyped
 pswc
+pt
 pv
 pvt
 pwd
@@ -433,6 +437,7 @@ rulebase
 ruleset
 s
 sarid
+scal
 scalability
 schemas
 schlumberger

@@ -24,7 +24,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 69
+Total number of schemas in this group-type: 70
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
@@ -74,6 +74,7 @@ Total number of schemas in this group-type: 69
 * [AbstractProject.1.0.0](abstract/AbstractProject.1.0.0.md) &mdash; _A Project is a business activity that consumes financial and human resources and produces (digital) work products._
 * [AbstractProjectActivity.1.2.0](abstract/AbstractProjectActivity.1.2.0.md) &mdash; _The activity abstraction for projects and surveys (master-data)._
 * [AbstractPropertyType.1.0.0](abstract/AbstractPropertyType.1.0.0.md) &mdash; _A nested object holding the relationship to a PropertyType by id (uuid) and a derived, human-readable name._
+* [AbstractPTCondition.1.0.0](abstract/AbstractPTCondition.1.0.0.md) &mdash; _The pair of absolute pressure and temperature values describing the condition for a particular volume measurement or estimation. The unit of measure context is defined via the meta[] block in the record. Search responses will return pressure in Pa (Pascal) and temperature in K (Kelvin)._
 * [AbstractQualityMetric.1.1.0](abstract/AbstractQualityMetric.1.1.0.md) &mdash; _Generic quality metric schema fragment containing the universal properties for data profiling and data metrics of OSDU objects._
 * [AbstractReferenceLevel.1.0.0](abstract/AbstractReferenceLevel.1.0.0.md) &mdash; _A reference level or horizontal reference surface definition, which can be used embedded in other schemas._
 * [AbstractReferencePropertyType.1.2.0](abstract/AbstractReferencePropertyType.1.2.0.md) &mdash; _The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type._
@@ -174,7 +175,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 52
+Total number of schemas in this group-type: 53
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -214,6 +215,7 @@ Total number of schemas in this group-type: 52
 * [Risk.1.2.0](master-data/Risk.1.2.0.md) &mdash; _The exposure to the possibility of loss, injury, or other adverse or unwelcome circumstance; a chance or situation involving such a possibility. For example, the possible loss, injury, or other adverse or unwelcome circumstance encountered during the run of a drilling program or a single drilling string run._
 * [RockSample.1.1.0](master-data/RockSample.1.1.0.md) &mdash; _A rock sample retrieved from an outcrop or Well.  It can be core, sample cut from core, cutting, outcrop, slide etc._
 * [RockVolumeFeature.1.1.0](master-data/RockVolumeFeature.1.1.0.md) &mdash; _A volume of rock that is identified based on some specific attribute, like its mineral content or other physical characteristic. It exists typically in the scope of a model._
+* [Sample.1.0.0](master-data/Sample.1.0.0.md) &mdash; _Enter a meaningful description for Sample._
 * [Seismic2DInterpretationSet.1.2.0](master-data/Seismic2DInterpretationSet.1.2.0.md) &mdash; _A seismic 2D interpretation set is a collection of logical processed lines and associated trace datasets that represent an important and uniform set for interpretation.  It does not comprise all of the datasets with a common processing geometry, nor all of the lines/datasets from a processing project, nor all of the lines/datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include 2D lines and datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity.  Interpretation objects (horizons) are hung from an interpretation project to give context and to derive spatial location based on the processing geometry of the associated 2D lines. Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property._
 * [Seismic3DInterpretationSet.1.2.0](master-data/Seismic3DInterpretationSet.1.2.0.md) &mdash; _A seismic 3D interpretation survey is a collection of trace datasets with a common bin grid that are important for interpretation.  It does not comprise all of the datasets with a common bin grid, nor all of the datasets from a processing project, nor all of the datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity. Interpretation objects (horizons) are hung from an interpretation survey to give context and to derive spatial location based on the common bin grid.  Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property._
 * [SeismicAcquisitionSurvey.1.4.0](master-data/SeismicAcquisitionSurvey.1.4.0.md) &mdash; _A seismic acquisition project is a type of business project that deploys resources to the field to record seismic data.  It may be referred to as a field survey, acquisition survey, or field program.  It is not the same as the geometry of the deployed equipment (nav), which is a work product component._
@@ -237,7 +239,7 @@ Total number of schemas in this group-type: 52
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 353
+Total number of schemas in this group-type: 357
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -495,7 +497,11 @@ Total number of schemas in this group-type: 353
 * [RockImageType.1.0.0](reference-data/RockImageType.1.0.0.md) &mdash; _The type of image taken of a rock sample. For example a photograph or CT image_
 * [RockSampleAnalysisType.1.0.0](reference-data/RockSampleAnalysisType.1.0.0.md) &mdash; _A reference value catalog containing the names of the nested analysis objects in the work-product-component--RockSampleAnalysis. Examples are RoutineCoreAnalysis, GrainSizeAnalysis. Using these values it will be possible to query for RockSampleAnalysis records containing a specific kind of analysis. This list is fixed and governed by OSDU._
 * [RockSampleType.1.0.0](reference-data/RockSampleType.1.0.0.md) &mdash; _The classification of rock samples._
+* [SampleAnalysisFamily.1.0.0](reference-data/SampleAnalysisFamily.1.0.0.md) &mdash; _The higher level of the hierarchy in organising sample analysis data for the purpose of ingestion and discovery. Family sometimes represents the trait measured. In other cases, Family represents a general method or suite of analysis, such as those where there are many traits measured, like "compositional analysis". The key considerations for adding to this list are (a) whether this information is relevant for searching and discovering the data record, and (b) keeping items on this list mutually exclusive._
+* [SampleAnalysisSubFamily.1.0.0](reference-data/SampleAnalysisSubFamily.1.0.0.md) &mdash; _The lower level of the hierarchy in organising sample analysis data for the purpose of ingestion and discovery. SubFamily can represent the trait measured, the method by which a trait is measured, and/or highly relevant parameters for the analysis. The key considerations for adding to this list are (a) whether this information is relevant for searching and discovering the data record, and (b) keeping each combination of Family and SubFamily unique._
+* [SampleAnalysisType.1.0.0](reference-data/SampleAnalysisType.1.0.0.md) &mdash; _A two-level, hierarchical sample analysis classification combining a higher level SampleAnalysisFamily with a lower level SampleAnalysisSubFamily. Please see descriptions of those reference lists for detail. The dot-separated code combination, SampleAnalysisFamily.SampleAnalysisSubFamily is designed to ease choices during ingestion and aid the discovery of SamplesAnalysis or SamplesAnalysesReport records holding relevant content._
 * [SampleOrientationType.1.0.0](reference-data/SampleOrientationType.1.0.0.md) &mdash; _The sample orientation direction, which describes the core sample's relationship to the bedding or drilling direction._
+* [SamplesAnalysisCategoryTag.1.0.0](reference-data/SamplesAnalysisCategoryTag.1.0.0.md) &mdash; _List of higher level grouping terms for rock and fluid sample analyses that are often used within organisations to search for analysis types in addition to the formal SampleAnalysisType, but which are variable across organisations and therefore do not need to be governed strictly by the OSDU Forum. For example: SCAL, Static SCAL, Dynamic SCAL, Source Rock Analysis. We suggest you use a prefix, like the operators name, e.g., Shell.SCAL, BP.SCAL, Equinor.SCAL, Chevron.SCAL, Exxon.SCAL and so on._
 * [SatelliteGeometry.1.0.0](reference-data/SatelliteGeometry.1.0.0.md) &mdash; _the reference value type defining the orbit or flight direction of the satellite over the image area_
 * [SatelliteMission.1.0.0](reference-data/SatelliteMission.1.0.0.md) &mdash; _The reference value type defining the satellite mission and the operational period_
 * [SaturationMethodType.1.0.1](reference-data/SaturationMethodType.1.0.1.md) &mdash; _The method used to measure water saturation in routine core analysis._
@@ -610,7 +616,7 @@ Total number of schemas in this group-type: 1
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 68
+Total number of schemas in this group-type: 70
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -653,6 +659,8 @@ Total number of schemas in this group-type: 68
 * [RockFluidUnitInterpretation.1.2.0](work-product-component/RockFluidUnitInterpretation.1.2.0.md) &mdash; _A type of rock fluid feature-interpretation , this class identifies a rock fluid feature by its phase._
 * [RockImage.1.3.0](work-product-component/RockImage.1.3.0.md) &mdash; _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._
 * [RockSampleAnalysis.1.3.0](work-product-component/RockSampleAnalysis.1.3.0.md) &mdash; _The meta-data about a rock sample analysis related to core or outcrop rock samples._
+* [SamplesAnalysesReport.1.0.0](work-product-component/SamplesAnalysesReport.1.0.0.md) &mdash; _Attributes needed to find and retrieve a delivered report containing rock and/or fluid sample analysis data. Often this report contains more than one data frame of analysis data and/or more than one Analysis Family. Examples of this could include end-of-well reports, well completion reports, regional multi-well studies, or SCAL reports. This report can be decomposed into analysis sets via the SamplesAnalysis work-product-component. In other cases, this report contains part of a dataset which could then be aggregated into a SamplesAnalysis work-product-component._
+* [SamplesAnalysis.1.0.0](work-product-component/SamplesAnalysis.1.0.0.md) &mdash; _Attributes needed to find and retrieve the analysis of one particular rock or fluid sample analysis dataset, which generally contains one batch of analyses in one Analysis Family or SubFamily. For example, this could represent one table of data from a SamplesAnalysesReport,  or one dataset delivered as a work-product-component from a lab._
 * [SealedSurfaceFramework.1.2.0](work-product-component/SealedSurfaceFramework.1.2.0.md) &mdash; _Sealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [SealedVolumeFramework.1.2.0](work-product-component/SealedVolumeFramework.1.2.0.md) &mdash; _Sealed volume model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [SeismicAcquisitionDocuments.1.1.0](work-product-component/SeismicAcquisitionDocuments.1.1.0.md) &mdash; _Files produced during the course of Seismic Acquisition, including observer logs, source and receiver information tables, and unprocessed navigation._

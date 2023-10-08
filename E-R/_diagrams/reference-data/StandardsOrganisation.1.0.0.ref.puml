@@ -89,6 +89,7 @@ RigUtilization  →  NameAliases[].DefinitionOrganisationID
 Risk  →  NameAliases[].DefinitionOrganisationID
 RockSample  →  NameAliases[].DefinitionOrganisationID
 RockVolumeFeature  →  NameAliases[].DefinitionOrganisationID
+Sample  →  NameAliases[].DefinitionOrganisationID
 Seismic2DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
 Seismic3DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
 SeismicAcquisitionSurvey  →  NameAliases[].DefinitionOrganisationID
@@ -359,7 +360,11 @@ RockImageType  →  NameAlias[].DefinitionOrganisationID
 RockSampleAnalysisType  →  NameAlias[].DefinitionOrganisationID
 RockSampleType  →  NameAlias[].DefinitionOrganisationID
 SEGY-HeaderMappingTemplate  →  NameAlias[].DefinitionOrganisationID
+SampleAnalysisFamily  →  NameAlias[].DefinitionOrganisationID
+SampleAnalysisSubFamily  →  NameAlias[].DefinitionOrganisationID
+SampleAnalysisType  →  NameAlias[].DefinitionOrganisationID
 SampleOrientationType  →  NameAlias[].DefinitionOrganisationID
+SamplesAnalysisCategoryTag  →  NameAlias[].DefinitionOrganisationID
 SatelliteGeometry  →  NameAlias[].DefinitionOrganisationID
 SatelliteMission  →  NameAlias[].DefinitionOrganisationID
 SaturationMethodType  →  NameAlias[].DefinitionOrganisationID
@@ -498,6 +503,8 @@ RockFluidOrganizationInterpretation  →  NameAliases[].DefinitionOrganisationID
 RockFluidUnitInterpretation  →  NameAliases[].DefinitionOrganisationID
 RockImage  →  NameAliases[].DefinitionOrganisationID
 RockSampleAnalysis  →  NameAliases[].DefinitionOrganisationID
+SamplesAnalysesReport  →  NameAliases[].DefinitionOrganisationID
+SamplesAnalysis  →  NameAliases[].DefinitionOrganisationID
 SealedSurfaceFramework  →  NameAliases[].DefinitionOrganisationID
 SealedVolumeFramework  →  NameAliases[].DefinitionOrganisationID
 SeismicAcquisitionDocuments  →  NameAliases[].DefinitionOrganisationID

@@ -73,6 +73,7 @@ RigUtilization  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Risk  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockSample  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockVolumeFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+Sample  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Seismic3DInterpretationSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicAcquisitionSurvey  →  TechnicalAssurances[].Reviewers[].RoleTypeID
@@ -134,6 +135,8 @@ RockFluidOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].Role
 RockFluidUnitInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockSampleAnalysis  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+SamplesAnalysesReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+SamplesAnalysis  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SealedVolumeFramework  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicAcquisitionDocuments  →  TechnicalAssurances[].Reviewers[].RoleTypeID

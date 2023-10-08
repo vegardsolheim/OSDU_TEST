@@ -19,6 +19,7 @@ from Scripts.SchemaInfo import SchemaInfo
 from Scripts.ProposalSheet import ProposalSheet
 from Scripts.EntityInfo import EntityInfo
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
+from Scripts.MigrationGuideInventory import MigrationGuideInventory
 
 
 class MigrationGuide(object):
@@ -437,6 +438,58 @@ class MigrationGuide(object):
             else:
                 table.append(new_line)
 
+    @staticmethod
+    def prepare_milestone_folder(next_milestone: str):
+        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.MIGRATION_FOLDER, next_milestone, 'README.md')
+        if not os.path.isfile(path):
+            lines = MigrationGuide.__milestone_readme_header(next_milestone)
+            lines.extend(MigrationGuide.__milestone_readme_footer())
+            Utility.save_md(lines, path)
+
+    @staticmethod
+    def __milestone_readme_header(milestone: str) -> list[str]:
+        return ['<a name="TOC"></a>', '', '[[_TOC_]]', '', f'# Milestone {milestone[1:]} Migration']
+
+    @staticmethod
+    def __milestone_readme_footer() -> list[str]:
+        return ['', '---', '', '# Links', '',
+                '* [Back to TOC](#TOC)', '* [Back to Migration Guides](../README.md)',
+                '* [Back to Guides](../../README.md)']
+
+    @staticmethod
+    def milestone_readme():
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
+        if not MigrationGuideInventory.INVENTORY:
+            MigrationGuideInventory()
+        MigrationGuide.get_milestone_folder()
+        ms = os.path.basename(MigrationGuide.CURRENT_MILESTONE)
+        lines = MigrationGuide.__milestone_readme_header(ms)
+        files = Utility.find_files([*Constants.MIGRATION_FOLDER, ms], Constants.SCHEMA_ROOT, '*.md')
+        type_dict = {}
+        for file in sorted(files):
+            bn = os.path.basename(file)
+            if Constants.SEPARATOR_UNESCAPED in bn:
+                parts = bn.split(Constants.SEPARATOR_UNESCAPED)
+                gt_members = type_dict.get(parts[0], [])
+                gt_members.append(bn)
+                type_dict[parts[0]] = gt_members
+        for key, entities in type_dict.items():
+            lines.extend(['', f'## {key} Group Type', ''])
+            for entity in entities:
+                text = MigrationGuide.__migration_info(entity)
+                lines.append(f'* [{text}]({entity})')
+            lines.extend(['', '---', '', '[Back to TOC](#TOC)'])
+        lines.extend(MigrationGuide.__milestone_readme_footer())
+        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.MIGRATION_FOLDER, MigrationGuide.CURRENT_MILESTONE,
+                            'README.md')
+        Utility.save_md(lines, path)
+
+    @staticmethod
+    def __migration_info(entity: str) -> str:
+        key = entity.replace(".md", "")
+        return MigrationGuideInventory.get_migration_info(key)
+
 
 class ReferenceValueChanges(object):
     SKIP = ['Source', 'CommitDate']
@@ -618,6 +671,7 @@ class ChangeReport(object):
             if community_repo.ok:
                 self.lines.extend(community_repo.report())
                 self.last_upd = community_repo.last_update_date()
+                self.next_milestone = community_repo.next_milestone_tag('Milestone')
                 self.report_dir_w_date = os.path.dirname(self.__get_change_report_path_with_date(self.last_upd))
             self.__load_reference_schema_paths()
             self.__load_local_schema_paths()
@@ -770,9 +824,11 @@ class ChangeReport(object):
                      (i + 2 < len(content) and (content[i + 2].startswith(search_lnk)))):
                 return  # we found a header already
         content.extend(
-            ['\n', '\n', search_hdr + '\n', '\n', search_lnk + '\n'])  # add a header and link to the new change report
+            ['\n', '\n', f'{search_hdr} (towards {self.next_milestone})' + '\n',
+             '\n', search_lnk + '\n'])  # add a header and link to the new change report
         with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines(''.join(content))
+        MigrationGuide.prepare_milestone_folder(self.next_milestone)
 
     def __analyse(self, kind: str, schema: dict) -> str:
         self.home_group_type = EntityInfo.from_kind(kind).group_type

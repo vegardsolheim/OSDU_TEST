@@ -90,6 +90,15 @@ The activity abstraction included by work-product-component group-type entities,
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# AbstractWPCActivity.1.2.1 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [SamplesAnalysis.1.0.0](../work-product-component/SamplesAnalysis.1.0.0.md) | allOf | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # About the Report
 
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:

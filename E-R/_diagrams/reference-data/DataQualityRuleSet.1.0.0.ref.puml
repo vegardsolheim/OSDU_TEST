@@ -102,6 +102,8 @@ RockSample  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 RockSample  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 RockVolumeFeature  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 RockVolumeFeature  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+Sample  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+Sample  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 Seismic3DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
@@ -214,6 +216,10 @@ RockImage  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 RockImage  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 RockSampleAnalysis  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 RockSampleAnalysis  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+SamplesAnalysesReport  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+SamplesAnalysesReport  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+SamplesAnalysis  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+SamplesAnalysis  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 SealedSurfaceFramework  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 SealedSurfaceFramework  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 SealedVolumeFramework  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
