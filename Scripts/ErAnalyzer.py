@@ -12,7 +12,6 @@ from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
 from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
 from Scripts.Progress import Progress
-from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 from Scripts.ProposalInventory import ProposalInventory
 from Scripts.MigrationGuideInventory import MigrationGuideInventory
 from Scripts.WorkedExamples import WorkedExamples
@@ -20,7 +19,8 @@ from Scripts.SchemaInfo import SchemaInfo
 from Scripts.ErDiagram import SimpleErDiagram, ErDefinition
 from Scripts.EntityInfo import EntityInfo
 from Scripts.LocalRepo import LocalRepo
-from Scripts.ChangeReport import ChangeReport
+from Scripts.ChangeReport import ChangeReport, MigrationGuide
+
 
 class ErAnalyzerArguments(argparse.Namespace):
     SUPPRESS_V = 'AbstractCommonResources,AbstractFeatureCollection,AbstractAnyCrsFeatureCollection,AbstractMetaItem'
@@ -108,6 +108,7 @@ class ErAnalyzer(object):
         supported_formats = SupportedFormatsReport()
         supported_formats.create_report()
         Logger.report(report_spelling=False)
+        MigrationGuide.milestone_readme()
 
     def __create_e_r_diagrams(self, entities: list):
         ErDefinition.reset()

@@ -1129,6 +1129,12 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
         }
       ],
+      "osdu:wks:master-data--Sample:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
       "osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -2126,6 +2132,18 @@
         }
       ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
+      "osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
+      "osdu:wks:work-product-component--SamplesAnalysis:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -3434,6 +3452,12 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
         }
       ],
+      "osdu:wks:master-data--Sample:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
       "osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -4431,6 +4455,18 @@
         }
       ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
+      "osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        }
+      ],
+      "osdu:wks:work-product-component--SamplesAnalysis:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -5789,6 +5825,12 @@
         }
       ],
       "osdu:wks:master-data--RockVolumeFeature:1.1.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:master-data--Sample:1.0.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -7359,6 +7401,26 @@
         }
       ],
       "osdu:wks:work-product-component--RockSampleAnalysis:1.3.0": [
+        {
+          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        },
+        {
+          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0": [
+        {
+          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        },
+        {
+          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product-component--SamplesAnalysis:1.0.0": [
         {
           "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"

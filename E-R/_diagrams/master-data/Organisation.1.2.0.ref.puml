@@ -134,6 +134,8 @@ RockSample  →  NameAliases[].DefinitionOrganisationID
 RockSample  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RockVolumeFeature  →  NameAliases[].DefinitionOrganisationID
 RockVolumeFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
+Sample  →  NameAliases[].DefinitionOrganisationID
+Sample  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Seismic2DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Seismic3DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
@@ -467,7 +469,11 @@ RockImageType  →  NameAlias[].DefinitionOrganisationID
 RockSampleAnalysisType  →  NameAlias[].DefinitionOrganisationID
 RockSampleType  →  NameAlias[].DefinitionOrganisationID
 SEGY-HeaderMappingTemplate  →  NameAlias[].DefinitionOrganisationID
+SampleAnalysisFamily  →  NameAlias[].DefinitionOrganisationID
+SampleAnalysisSubFamily  →  NameAlias[].DefinitionOrganisationID
+SampleAnalysisType  →  NameAlias[].DefinitionOrganisationID
 SampleOrientationType  →  NameAlias[].DefinitionOrganisationID
+SamplesAnalysisCategoryTag  →  NameAlias[].DefinitionOrganisationID
 SatelliteGeometry  →  NameAlias[].DefinitionOrganisationID
 SatelliteMission  →  NameAlias[].DefinitionOrganisationID
 SaturationMethodType  →  NameAlias[].DefinitionOrganisationID
@@ -654,6 +660,10 @@ RockImage  →  NameAliases[].DefinitionOrganisationID
 RockImage  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RockSampleAnalysis  →  NameAliases[].DefinitionOrganisationID
 RockSampleAnalysis  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SamplesAnalysesReport  →  NameAliases[].DefinitionOrganisationID
+SamplesAnalysesReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SamplesAnalysis  →  NameAliases[].DefinitionOrganisationID
+SamplesAnalysis  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SealedSurfaceFramework  →  NameAliases[].DefinitionOrganisationID
 SealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SealedVolumeFramework  →  NameAliases[].DefinitionOrganisationID
@@ -793,6 +803,12 @@ ServiceCompanyID
 }
 class "RockSampleAnalysis" <<work-product-component>> {
 AnalysisOrganisationID
+}
+class "SamplesAnalysesReport" <<work-product-component>> {
+LaboratoryIDs[]
+}
+class "SamplesAnalysis" <<work-product-component>> {
+LaboratoryIDs[]
 }
 class "TubularComponent" <<work-product-component>> {
 ManufacturerID

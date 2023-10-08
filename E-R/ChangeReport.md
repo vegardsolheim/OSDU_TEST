@@ -1626,9 +1626,27 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
          employing AbstractSpatialLocation with a GeoJSON property schema
       3. [`osdu:wks:AbstractGeoJson.PropertiesSeismic2DLineNavigation:1.0.0`](./abstract/AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0.md) 
          to carry seismic trace labels.
-3. **Rock Image**<br>
-   Adding a new incremental schema version [`osdu:wks:work-product-component--RockImage:1.3.0`](./work-product-component/RockImage.1.3.0.md)
-   allowing a firm vertical referencing of the image depths as well as the driller's or logger's depth classification.
+3. **Rock and Fluid Sample Analysis**<br>
+    1. Partial release of sample analysis entities, with a placeholder for a future `master-data--Sample`:
+        1. [`osdu:wks:work-product-component--SamplesAnalysis:1.0.0`](./work-product-component/SamplesAnalysis.1.0.0.md)
+           as the fully digital version of the analysis covering one or many samples. This work-product-component entity
+           provides generic discoverability via Search; content is queryable via
+           the [Rock and Fluids DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/README.md).
+       2. [`osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0`](./work-product-component/SamplesAnalysesReport.1.0.0.md),
+          similar to the above, however, primarily a report containing/referring to multiple sample analyses. When
+          parsed, the report may produce multiple SamplesAnalysis, which are tied back to the original report.
+       3. The analyses refer to samples, however, the
+          current [`osdu:wks:master-data--Sample:1.0.0`](./master-data/Sample.1.0.0.md) is not completed yet and acts as
+          a placeholder, which is extended in a later milestone to cover acquisition and activity details.
+       4. Sample analysis comes with classifications, which are captured by reference-data:
+          1. OPEN [`osdu:wks:reference-data--SampleAnalysisFamily:1.0.0`](./reference-data/SampleAnalysisFamily.1.0.0.md) and
+          2. OPEN [`osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0`](./reference-data/SampleAnalysisSubFamily.1.0.0.md) are combined in
+          3. OPEN [`osdu:wks:reference-data--SampleAnalysisType:1.0.0`](./reference-data/SampleAnalysisType.1.0.0.md) as the ultimate classification of analyses.
+          4. LOCAL [`osdu:wks:reference-data--SamplesAnalysisCategoryTag:1.0.0`](./reference-data/SamplesAnalysisCategoryTag.1.0.0.md) allows operator specific tagging of the analyses.
+    2. RockImage [`osdu:wks:work-product-component--RockImage:1.3.0`](./work-product-component/RockImage.1.3.0.md):
+       Adding a new incremental schema version
+       allowing a firm vertical referencing of the image depths as well as the driller's or logger's depth
+       classification.
 4. **Well Domain**
    1. [`osdu:wks:master-data--Wellbore:1.5.0`](./master-data/Wellbore.1.5.0.md): Correction of 
       `data.WellboreCosts[].ActivityTypeID` to refer to [reference-data--WellActivityType](./reference-data/WellActivityType.1.0.0.md).
@@ -1661,3 +1679,7 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
        the `AbstractGenericReservoirUnit:1.1.0` and allows now relationships to ReservoirCompartmentInterpretation via
        CompartmentInterpretationID and further identifying a CompartmentMemberIdentifier. Changes are
        [detailed here](../Guides/MigrationGuides/M21/master-data--ReservoirSegment.1.0.0.md).
+
+# Snapshot 2023-10-06 (towards M22)
+
+Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-2023-10-06.md).
