@@ -37,6 +37,7 @@ ConnectedSourceDataJob  →  Parameters[].ParameterRoleID
 ConnectedSourceRegistryEntry  →  Parameters[].ParameterRoleID
 Coring  →  Parameters[].ParameterRoleID
 GenericDecision  →  Parameters[].ParameterRoleID
+GravityMagneticAcquisitionSurvey  →  Parameters[].ParameterRoleID
 Seismic2DInterpretationSet  →  Parameters[].ParameterRoleID
 Seismic3DInterpretationSet  →  Parameters[].ParameterRoleID
 SeismicAcquisitionSurvey  →  Parameters[].ParameterRoleID
@@ -46,6 +47,7 @@ WellActivity  →  Parameters[].ParameterRoleID
 abstract "AbstractWPCActivity" <<Abstraction>> {
 Activity  →  Parameters[].ParameterRoleID
 RockSampleAnalysis  →  Parameters[].ParameterRoleID
+SamplesAnalysis  →  Parameters[].ParameterRoleID
 }
 }
 "Abstract" -->  "ParameterRole"

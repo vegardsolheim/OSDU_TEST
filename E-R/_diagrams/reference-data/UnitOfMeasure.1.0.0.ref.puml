@@ -53,6 +53,7 @@ abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
 CementJob  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 Coring  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 HoleSection  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 IsolatedInterval  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 PPFGDataset  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
@@ -93,6 +94,7 @@ FluidsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 GenericDecision  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 GeoPoliticalEntity  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 GeometricTargetSet  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+GravityMagneticAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 HoleSection  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 IsolatedInterval  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 ModelFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -111,6 +113,7 @@ RigUtilization  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Risk  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 RockSample  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 RockVolumeFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+Sample  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Seismic2DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Seismic3DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -147,6 +150,7 @@ ConnectedSourceDataJob  →  ProjectSpecifications[].UnitOfMeasureID
 ConnectedSourceRegistryEntry  →  ProjectSpecifications[].UnitOfMeasureID
 EvaluationPlan  →  ProjectSpecifications[].UnitOfMeasureID
 GenericDecision  →  ProjectSpecifications[].UnitOfMeasureID
+GravityMagneticAcquisitionSurvey  →  ProjectSpecifications[].UnitOfMeasureID
 RigUtilization  →  ProjectSpecifications[].UnitOfMeasureID
 Seismic2DInterpretationSet  →  ProjectSpecifications[].UnitOfMeasureID
 Seismic3DInterpretationSet  →  ProjectSpecifications[].UnitOfMeasureID
@@ -162,6 +166,7 @@ ConnectedSourceDataJob  →  Parameters[].DataQuantityParameterUOMID
 ConnectedSourceRegistryEntry  →  Parameters[].DataQuantityParameterUOMID
 Coring  →  Parameters[].DataQuantityParameterUOMID
 GenericDecision  →  Parameters[].DataQuantityParameterUOMID
+GravityMagneticAcquisitionSurvey  →  Parameters[].DataQuantityParameterUOMID
 Seismic2DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID
 Seismic3DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID
 SeismicAcquisitionSurvey  →  Parameters[].DataQuantityParameterUOMID
@@ -194,6 +199,7 @@ SEGY-HeaderMappingTemplate  →  VectorHeaderMapping[].UoM
 abstract "AbstractWPCActivity" <<Abstraction>> {
 Activity  →  Parameters[].DataQuantityParameterUOMID
 RockSampleAnalysis  →  Parameters[].DataQuantityParameterUOMID
+SamplesAnalysis  →  Parameters[].DataQuantityParameterUOMID
 }
 abstract "AbstractWorkProductComponent" <<abstract>> {
 Activity  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
@@ -274,6 +280,10 @@ RockImage  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 RockImage  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 RockSampleAnalysis  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 RockSampleAnalysis  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+SamplesAnalysesReport  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+SamplesAnalysesReport  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+SamplesAnalysis  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+SamplesAnalysis  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 SealedSurfaceFramework  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 SealedSurfaceFramework  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 SealedVolumeFramework  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID

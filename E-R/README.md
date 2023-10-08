@@ -242,7 +242,7 @@ Total number of schemas in this group-type: 54
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 357
+Total number of schemas in this group-type: 360
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 

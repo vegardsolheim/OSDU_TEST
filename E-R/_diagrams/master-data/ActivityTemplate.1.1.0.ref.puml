@@ -34,6 +34,7 @@ ConnectedSourceDataJob  →  ActivityTemplateID
 ConnectedSourceRegistryEntry  →  ActivityTemplateID
 Coring  →  ActivityTemplateID
 GenericDecision  →  ActivityTemplateID
+GravityMagneticAcquisitionSurvey  →  ActivityTemplateID
 Seismic2DInterpretationSet  →  ActivityTemplateID
 Seismic3DInterpretationSet  →  ActivityTemplateID
 SeismicAcquisitionSurvey  →  ActivityTemplateID
@@ -47,6 +48,7 @@ GenericDecision  →  Triggers[].WorkflowIDs[]
 abstract "AbstractWPCActivity" <<Abstraction>> {
 Activity  →  ActivityTemplateID
 RockSampleAnalysis  →  ActivityTemplateID
+SamplesAnalysis  →  ActivityTemplateID
 }
 }
 package "master-data Entities" as MasterData <<frame>>
