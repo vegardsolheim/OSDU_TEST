@@ -36,11 +36,14 @@ match conditions, i.e., the property containing the value to be matched and the 
   follow is specified in `RelatedObjectID`, so is the expected target kind. As in ValueExtraction, the selection can
   be filtered by a match condition (`RelatedConditionProperty` and `RelatedConditionMatches`).
 
+> **Note:**  Using regular expressions in `RelatedConditionMatches` is only supported in Milestone M21 (v0.24.*) and
+> later.
+
 # Examples
 
 The following example configurations cover each of the index extension capabilities.
 
-## Well Example
+## 1. Well Example
 
 The configuration adds three new queryable properties to the index for master-data--Well.1 (limited to major version 1):
 
@@ -67,7 +70,7 @@ The configuration adds three new queryable properties to the index for master-da
           {
             "ValueExtraction": {
               "RelatedConditionMatches": [
-                "partition-id:reference-data--FacilityEventType:Spud:"
+                "^[\\w\\-\\.]+:reference-data--FacilityEventType:Spud:$"
               ],
               "RelatedConditionProperty": "FacilityEvents[].FacilityEventTypeID",
               "ValuePath": "FacilityEvents[].EffectiveDateTime"
@@ -101,11 +104,11 @@ The configuration adds three new queryable properties to the index for master-da
           {
             "ValueExtraction": {
               "RelatedConditionMatches": [
-                "partition-id:reference-data--AliasNameType:UniqueIdentifier:",
-                "partition-id:reference-data--AliasNameType:RegulatoryName:",
-                "partition-id:reference-data--AliasNameType:PreferredName:",
-                "partition-id:reference-data--AliasNameType:CommonName:",
-                "partition-id:reference-data--AliasNameType:ShortName:"
+                "^[\\w\\-\\.]+:reference-data--AliasNameType:UniqueIdentifier:$",
+                "^[\\w\\-\\.]+:reference-data--AliasNameType:RegulatoryName:$",
+                "^[\\w\\-\\.]+:reference-data--AliasNameType:PreferredName:$",
+                "^[\\w\\-\\.]+:reference-data--AliasNameType:CommonName:$",
+                "^[\\w\\-\\.]+:reference-data--AliasNameType:ShortName:$"
               ],
               "RelatedConditionProperty": "NameAliases[].AliasNameTypeID",
               "ValuePath": "NameAliases[].AliasName"
@@ -142,7 +145,7 @@ The configuration adds three new queryable properties to the index for master-da
               "RelatedObjectID": "GeoContexts[].GeoPoliticalEntityID",
               "RelatedObjectKind": "osdu:wks:master-data--GeoPoliticalEntity:1.",
               "RelatedConditionMatches": [
-                "partition-id:reference-data--GeoPoliticalEntityType:Country:"
+                "^[\\w\\-\\.]+:reference-data--GeoPoliticalEntityType:Country:$"
               ],
               "RelatedConditionProperty": "GeoContexts[].GeoTypeID"
             },
@@ -165,7 +168,7 @@ The configuration adds three new queryable properties to the index for master-da
 
 [Back to TOC](#TOC)
 
-## Wellbore Example
+## 2. Wellbore Example
 
 The configuration adds three new queryable properties to the index for master-data--Wellbore.1 (limited to major version
 1):
@@ -230,7 +233,7 @@ The configuration adds three new queryable properties to the index for master-da
           {
             "ValueExtraction": {
               "RelatedConditionMatches": [
-                "partition-id:reference-data--FacilityEventType:Spud:"
+                "^[\\w\\-\\.]+:reference-data--FacilityEventType:Spud:$"
               ],
               "RelatedConditionProperty": "FacilityEvents[].FacilityEventTypeID",
               "ValuePath": "FacilityEvents[].EffectiveDateTime"
@@ -285,7 +288,7 @@ The configuration adds three new queryable properties to the index for master-da
 
 [Back to TOC](#TOC)
 
-## WellLog Example
+## 3. WellLog Example
 
 WellLog index extensions for three properties:
 
@@ -318,10 +321,10 @@ WellLog index extensions for three properties:
             },
             "ValueExtraction": {
               "RelatedConditionMatches": [
-                "partition-id:reference-data--AliasNameType:PreferredName:",
-                "partition-id:reference-data--AliasNameType:CommonName:",
-                "partition-id:reference-data--AliasNameType:RegulatoryName:",
-                "partition-id:reference-data--AliasNameType:ShortName:"
+                "^[\\w\\-\\.]+:reference-data--AliasNameType:PreferredName:$",
+                "^[\\w\\-\\.]+:reference-data--AliasNameType:CommonName:$",
+                "^[\\w\\-\\.]+:reference-data--AliasNameType:RegulatoryName:$",
+                "^[\\w\\-\\.]+:reference-data--AliasNameType:ShortName:$"
               ],
               "RelatedConditionProperty": "NameAliases[].AliasNameTypeID",
               "ValuePath": "NameAliases[].AliasName"
@@ -419,6 +422,65 @@ WellLog index extensions for three properties:
 ```
 
 </details>
+
+
+[Back to TOC](#TOC)
+
+## 4. Document Example
+
+This example supports the use case "As a user I want to discover Wellbore and Well Names which are associated with the
+document.".
+
+<details>
+
+<summary markdown="span">Document Index Extension, <code>DocumentRelatedWellWellboreNames</code></summary>
+
+<OsduImportJSON>[Full Document IndexPropertyPathConfiguration](./Configurations/Document.IndexExtension.json#only.data.Configurations[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Configurations": [
+      {
+        "Name": "DocumentRelatedWellWellboreNames",
+        "Policy": "ExtractAllMatches",
+        "Paths": [
+          {
+            "RelatedObjectsSpec": {
+              "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
+              "RelatedObjectID": "data.LineageAssertions[].ID",
+              "RelatedConditionMatches": [
+                "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+$"
+              ],
+              "RelatedConditionProperty": "data.LineageAssertions[].ID"
+            },
+            "ValueExtraction": {
+              "ValuePath": "data.FacilityName"
+            }
+          },
+          {
+            "RelatedObjectsSpec": {
+              "RelatedObjectKind": "osdu:wks:master-data--Well:1.",
+              "RelatedObjectID": "data.LineageAssertions[].ID",
+              "RelatedConditionMatches": [
+                "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+$"
+              ],
+              "RelatedConditionProperty": "data.LineageAssertions[].ID"
+            },
+            "ValueExtraction": {
+              "ValuePath": "data.FacilityName"
+            }
+          }
+        ],
+        "UseCase": "As a user I want to discover Wellbore and Well Names which are associated with the document."
+      }
+    ]
+  }
+}
+```
+
+</details>
+
 
 ---
 

@@ -33,6 +33,7 @@ abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
 CementJob  →  VerticalMeasurement.VerticalMeasurementPathID
 Coring  →  VerticalMeasurement.VerticalMeasurementPathID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalMeasurementPathID
+GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementPathID
 HoleSection  →  VerticalMeasurement.VerticalMeasurementPathID
 IsolatedInterval  →  VerticalMeasurement.VerticalMeasurementPathID
 PPFGDataset  →  VerticalMeasurement.VerticalMeasurementPathID

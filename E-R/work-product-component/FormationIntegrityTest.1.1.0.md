@@ -24,6 +24,9 @@ A downhole pressure test performed in open hole to measure formation strength.
 ## Data Domain for work-product-component--FormationIntegrityTest
 
 * Governing Domain: &rarr; [Well WellActivity](../_SubDomains/Domain-Well.WellActivity.md)
+* Consuming Domains:
+  * &rarr; [Subsurface](../_SubDomains/Domain-Subsurface.md)
+  * &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
 * Back to [Domain overview](../Domains.md).
 * Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 

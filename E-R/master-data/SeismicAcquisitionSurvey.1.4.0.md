@@ -16,6 +16,7 @@ A seismic acquisition project is a type of business project that deploys resourc
 * Link to &rarr; [Community Schema Registration Resource SeismicAcquisitionSurvey.1.4.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/SeismicAcquisitionSurvey.1.4.0.json)
 * Link to &rarr; [Example Record SeismicAcquisitionSurvey.1.4.0.json](../../Examples/master-data/SeismicAcquisitionSurvey.1.4.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: 4D Seismic Definition & Examples](../../Examples/WorkedExamples/Seismic4D/README.md)
+* Link to worked examples in context &rarr; [Topic: Gravity Magnetic Acquisition Survey, Falcon NT/P66](../../Examples/WorkedExamples/GravityMagnetic/AcquisitionSurvey/README.md)
 * Link to worked examples in context &rarr; [Topic: Seismic Pre-Stack](../../Examples/WorkedExamples/SeismicPreStack/README.md)
 * Link to worked examples in context &rarr; [Topic: Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md)
 
@@ -357,6 +358,7 @@ A seismic acquisition project is a type of business project that deploys resourc
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GravityMagneticAcquisitionSurvey.1.0.0](GravityMagneticAcquisitionSurvey.1.0.0.md) | SeismicAcquisitionSurveyID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

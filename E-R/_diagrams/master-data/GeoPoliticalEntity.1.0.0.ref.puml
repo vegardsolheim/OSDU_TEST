@@ -48,6 +48,7 @@ FluidsReport  →  GeoContexts[].GeoPoliticalEntityID
 GenericDecision  →  GeoContexts[].GeoPoliticalEntityID
 GeoPoliticalEntity  →  GeoContexts[].GeoPoliticalEntityID
 GeometricTargetSet  →  GeoContexts[].GeoPoliticalEntityID
+GravityMagneticAcquisitionSurvey  →  GeoContexts[].GeoPoliticalEntityID
 HoleSection  →  GeoContexts[].GeoPoliticalEntityID
 IsolatedInterval  →  GeoContexts[].GeoPoliticalEntityID
 ModelFeature  →  GeoContexts[].GeoPoliticalEntityID
@@ -66,6 +67,7 @@ RigUtilization  →  GeoContexts[].GeoPoliticalEntityID
 Risk  →  GeoContexts[].GeoPoliticalEntityID
 RockSample  →  GeoContexts[].GeoPoliticalEntityID
 RockVolumeFeature  →  GeoContexts[].GeoPoliticalEntityID
+Sample  →  GeoContexts[].GeoPoliticalEntityID
 Seismic2DInterpretationSet  →  GeoContexts[].GeoPoliticalEntityID
 Seismic3DInterpretationSet  →  GeoContexts[].GeoPoliticalEntityID
 SeismicAcquisitionSurvey  →  GeoContexts[].GeoPoliticalEntityID
@@ -123,6 +125,8 @@ RockFluidOrganizationInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 RockFluidUnitInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 RockImage  →  GeoContexts[].GeoPoliticalEntityID
 RockSampleAnalysis  →  GeoContexts[].GeoPoliticalEntityID
+SamplesAnalysesReport  →  GeoContexts[].GeoPoliticalEntityID
+SamplesAnalysis  →  GeoContexts[].GeoPoliticalEntityID
 SealedSurfaceFramework  →  GeoContexts[].GeoPoliticalEntityID
 SealedVolumeFramework  →  GeoContexts[].GeoPoliticalEntityID
 SeismicAcquisitionDocuments  →  GeoContexts[].GeoPoliticalEntityID

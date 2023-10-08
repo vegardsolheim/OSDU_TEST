@@ -174,8 +174,16 @@
   "osdu:wks:master-data--Reservoir:1.0.0": [
     "osdu:wks:master-data--Reservoir:0.0.0"
   ],
+  "osdu:wks:master-data--Reservoir:1.1.0": [
+    "osdu:wks:master-data--Reservoir:0.0.0",
+    "osdu:wks:master-data--Reservoir:1.0.0"
+  ],
   "osdu:wks:master-data--ReservoirSegment:1.0.0": [
     "osdu:wks:master-data--ReservoirSegment:0.0.0"
+  ],
+  "osdu:wks:master-data--ReservoirSegment:1.1.0": [
+    "osdu:wks:master-data--ReservoirSegment:0.0.0",
+    "osdu:wks:master-data--ReservoirSegment:1.0.0"
   ],
   "osdu:wks:master-data--Rig:1.1.0": [
     "osdu:wks:master-data--Rig:1.0.0"
@@ -358,6 +366,9 @@
   ],
   "osdu:wks:reference-data--CorePreservationType:1.0.1": [
     "osdu:wks:reference-data--CorePreservationType:1.0.0"
+  ],
+  "osdu:wks:reference-data--FacetRole:1.1.0": [
+    "osdu:wks:reference-data--FacetRole:1.0.0"
   ],
   "osdu:wks:reference-data--FluidRheologicalModelType:1.0.1": [
     "osdu:wks:reference-data--FluidRheologicalModelType:1.0.0"

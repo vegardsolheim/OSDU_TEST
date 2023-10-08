@@ -345,7 +345,7 @@
                 "RelatedObjectID": "data.GeoContexts[].GeoPoliticalEntityID",
                 "RelatedObjectKind": "osdu:wks:master-data--GeoPoliticalEntity:1.",
                 "RelatedConditionMatches": [
-                  "{{data-partition-id}}:reference-data--GeoPoliticalEntityType:Country:"
+                  "^[\\w\\-\\.]+:reference-data--GeoPoliticalEntityType:Country:"
                 ],
                 "RelatedConditionProperty": "data.GeoContexts[].GeoTypeID"
               },
@@ -363,11 +363,11 @@
             {
               "ValueExtraction": {
                 "RelatedConditionMatches": [
-                  "{{data-partition-id}}:reference-data--AliasNameType:UniqueIdentifier:",
-                  "{{data-partition-id}}:reference-data--AliasNameType:RegulatoryName:",
-                  "{{data-partition-id}}:reference-data--AliasNameType:PreferredName:",
-                  "{{data-partition-id}}:reference-data--AliasNameType:CommonName:",
-                  "{{data-partition-id}}:reference-data--AliasNameType:ShortName:"
+                  "^[\\w\\-\\.]+:reference-data--AliasNameType:UniqueIdentifier:$",
+                  "^[\\w\\-\\.]+:reference-data--AliasNameType:RegulatoryName:$",
+                  "^[\\w\\-\\.]+:reference-data--AliasNameType:PreferredName:$",
+                  "^[\\w\\-\\.]+:reference-data--AliasNameType:CommonName:$",
+                  "^[\\w\\-\\.]+:reference-data--AliasNameType:ShortName:$"
                 ],
                 "RelatedConditionProperty": "data.NameAliases[].AliasNameTypeID",
                 "ValuePath": "data.NameAliases[].AliasName"

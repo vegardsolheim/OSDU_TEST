@@ -43,6 +43,9 @@ ReservoirSegment  →  SectorID
 }
 package "master-data Entities" as MasterData <<frame>>
 {
+class "ReservoirSegment" <<master-data>> {
+SectorID
+}
 class "Risk" <<master-data>> {
 RelatedRiskSetID
 }

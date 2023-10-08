@@ -1602,22 +1602,55 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
     2. [`osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0`](./reference-data/ParentMatchingRuleSets.1.2.0.md) is 
        revised/extended in the data.MatchingRules[].Conditions[] with a new ReplaceProperty, 
        [see changes](../Guides/MigrationGuides/M21/reference-data--ParentMatchingRuleSets.1.1.0.md).
-2. **Seismic Domain**<br>
-   Support for seismic 2D line navigation content. Thies is achieved by 
-    1. a specialized [`osdu:wks:dataset--File.SeismicLineGeometry.1.0.0`](./dataset/File.SeismicLineGeometry.1.0.0.md), 
-       and
-    2. a content schema [`osdu:wks:content--SeismicTraceNavigation:1.0.0`](./content/SeismicTraceNavigation.1.0.0.md), 
-       employing AbstractSpatialLocation with a GeoJSON property schema
-    3. [`osdu:wks:AbstractGeoJson.PropertiesSeismic2DLineNavigation:1.0.0`](./abstract/AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0.md) 
-       to carry seismic trace labels.
-3. **Schema Fragments**
-    1. [`osdu:wks:AbstractContactUserProfile:1.0.0`](./abstract/AbstractContactUserProfile.1.0.0.md), a convenience
+    3. [`osdu:wks:reference-data--FacetRole:1.1.0`](./reference-data/FacetRole.1.1.0.md) got extended with a 
+       relationship to FacetType to clearly express the business rule, which FacetType the FacetRole is 
+       qualifying, and which values to be paired in [AbstractFacet](./abstract/AbstractFacet.1.0.0.md). The 
+       [reference values](../ReferenceValues/Published/FacetRole.1.1.0.xlsx) are updated with populated 
+       `FacetTypeID` relationships.
+    4. [`osdu:wks:AbstractContactUserProfile:1.0.0`](./abstract/AbstractContactUserProfile.1.0.0.md), a convenience
        schema fragment combining 'by value' AbstractContact with a 'by reference' relationship to UserProfile.
-4. **Rock Image**<br>
-   Adding a new incremental schema version [`osdu:wks:work-product-component--RockImage:1.3.0`](./work-product-component/RockImage.1.3.0.md)
-   allowing a firm vertical referencing of the image depths as well as the driller's or logger's depth classification.
-5. **Well Domain**
-   1. Extensions to [osdu:wks:master-data--IsolatedInterval:1.2.0](./master-data/IsolatedInterval.1.2.0.md), 
+2. **Geophysics Domain**
+   1. **Gravity and Magnetics**<br>
+      Initial creation of a [`osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0`](./master-data/GravityMagneticAcquisitionSurvey.1.0.0.md)
+      capturing the acquisition of (passive) gravity and or magnetic geophysical measurements. The surveys can be 
+      further classified via the following reference new value lists:
+      1. [`osdu:wks:reference-data--AirborneClearanceMethod:1.0.0`](reference-data/AirborneClearanceMethod.1.0.0.md) &mdash; _The airborne survey ground clearance method, for example, constant or drape._
+      2. [`osdu:wks:reference-data--AirborneInstrumentation:1.0.0`](reference-data/AirborneInstrumentation.1.0.0.md) &mdash; _The instruments or equipment used to measure the specified flying height. This can be one or several different types of equipment, for example, laser scanner, GPS, radar altimeter._
+      3. [`osdu:wks:reference-data--GravityMagneticAcquisitionPlatform:1.0.0`](reference-data/GravityMagneticAcquisitionPlatform.1.0.0.md) &mdash; _The acquisition platform method for this survey, for example, airborne, marine, land, satellite, borehole, ocean bottom, UAV, etc._
+      4. [`osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0`](reference-data/GravityMagneticDataAcquisitionType.1.0.0.md) &mdash; _The type of gravity and magnetics geophysical data acquired in this survey, for example, gravity, magnetic, full tensor gradiometry/airborne gravity gradiometry.This could be one or several acquisition types that were acquired simultaneously in the same survey._
+   2. **Seismic**<br>
+      Support for seismic 2D line navigation content. This is achieved by 
+      1. a specialized [`osdu:wks:dataset--File.SeismicLineGeometry.1.0.0`](./dataset/File.SeismicLineGeometry.1.0.0.md), 
+         and
+      2. a content schema [`osdu:wks:content--SeismicTraceNavigation:1.0.0`](./content/SeismicTraceNavigation.1.0.0.md), 
+         employing AbstractSpatialLocation with a GeoJSON property schema
+      3. [`osdu:wks:AbstractGeoJson.PropertiesSeismic2DLineNavigation:1.0.0`](./abstract/AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0.md) 
+         to carry seismic trace labels.
+3. **Rock and Fluid Sample Analysis**<br>
+    1. Partial release of sample analysis entities, with a placeholder for a future `master-data--Sample`:
+        1. [`osdu:wks:work-product-component--SamplesAnalysis:1.0.0`](./work-product-component/SamplesAnalysis.1.0.0.md)
+           as the fully digital version of the analysis covering one or many samples. This work-product-component entity
+           provides generic discoverability via Search; content is queryable via
+           the [Rock and Fluids DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/README.md).
+       2. [`osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0`](./work-product-component/SamplesAnalysesReport.1.0.0.md),
+          similar to the above, however, primarily a report containing/referring to multiple sample analyses. When
+          parsed, the report may produce multiple SamplesAnalysis, which are tied back to the original report.
+       3. The analyses refer to samples, however, the
+          current [`osdu:wks:master-data--Sample:1.0.0`](./master-data/Sample.1.0.0.md) is not completed yet and acts as
+          a placeholder, which is extended in a later milestone to cover acquisition and activity details.
+       4. Sample analysis comes with classifications, which are captured by reference-data:
+          1. OPEN [`osdu:wks:reference-data--SampleAnalysisFamily:1.0.0`](./reference-data/SampleAnalysisFamily.1.0.0.md) and
+          2. OPEN [`osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0`](./reference-data/SampleAnalysisSubFamily.1.0.0.md) are combined in
+          3. OPEN [`osdu:wks:reference-data--SampleAnalysisType:1.0.0`](./reference-data/SampleAnalysisType.1.0.0.md) as the ultimate classification of analyses.
+          4. LOCAL [`osdu:wks:reference-data--SamplesAnalysisCategoryTag:1.0.0`](./reference-data/SamplesAnalysisCategoryTag.1.0.0.md) allows operator specific tagging of the analyses.
+    2. RockImage [`osdu:wks:work-product-component--RockImage:1.3.0`](./work-product-component/RockImage.1.3.0.md):
+       Adding a new incremental schema version
+       allowing a firm vertical referencing of the image depths as well as the driller's or logger's depth
+       classification.
+4. **Well Domain**
+   1. [`osdu:wks:master-data--Wellbore:1.5.0`](./master-data/Wellbore.1.5.0.md): Correction of 
+      `data.WellboreCosts[].ActivityTypeID` to refer to [reference-data--WellActivityType](./reference-data/WellActivityType.1.0.0.md).
+   2. Extensions to [osdu:wks:master-data--IsolatedInterval:1.2.0](./master-data/IsolatedInterval.1.2.0.md), 
       [added properties listed here](../Guides/MigrationGuides/M21/master-data--IsolatedInterval.1.1.0.md) with 
       relations to new reference-data types: 
       1. [`osdu:wks:reference-data--IsolatedIntervalCementOption:1.0.0`](./reference-data/IsolatedIntervalCementOption.1.0.0.md)
@@ -1632,4 +1665,21 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
       4. [`osdu:wks:reference-data--IsolatedIntervalZoneAccessMechanism:1.0.0`](./reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.md)
          _Isolated interval zone access mechanism, for example, Abrasive Jet, Casing Deployed Perforations, Pump down,
          Plug & Perf, Tubing Conveyed Perforation, Sliding Sleeves, etc._
-   2. Correction of  
+5. **Reservoir Management**<br>
+   Increased integration with the Earth Modeling domain by allowing references to data records created by the Reservoir
+   DDMS. An interaction scenario is worked out in the 
+   [WorkedExamples](../Examples/WorkedExamples/ReservoirManagement/ModelByCompartments/README.md) section.
+    1. [`osdu:wks:AbstractGenericReservoirUnit:1.1.0`](./abstract/AbstractGenericReservoirUnit.1.1.0.md) has some
+       deprecated properties, which were 'moved' to ReservoirSegment. Changes are
+       [detailed here](../Guides/MigrationGuides/M21/abstract--AbstractGenericReservoirUnit.1.0.0.md).
+    2. [`osdu:wks:master-data--Reservoir:1.1.0`](./master-data/Reservoir.1.1.0.md) is updated to include
+       the `AbstractGenericReservoirUnit:1.1.0`. Changes are
+       [detailed here](../Guides/MigrationGuides/M21/master-data--Reservoir.1.0.0.md).
+    3. [`osdu:wks:master-data--ReservoirSegment:1.1.0`](./master-data/ReservoirSegment.1.1.0.md) is updated to include
+       the `AbstractGenericReservoirUnit:1.1.0` and allows now relationships to ReservoirCompartmentInterpretation via
+       CompartmentInterpretationID and further identifying a CompartmentMemberIdentifier. Changes are
+       [detailed here](../Guides/MigrationGuides/M21/master-data--ReservoirSegment.1.0.0.md).
+
+# Snapshot 2023-10-06 (towards M22)
+
+Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-2023-10-06.md).

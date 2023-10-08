@@ -78,6 +78,8 @@ GeoPoliticalEntity  →  TechnicalAssuranceTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GeometricTargetSet  →  TechnicalAssuranceTypeID
 GeometricTargetSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssuranceTypeID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 HoleSection  →  TechnicalAssuranceTypeID
 HoleSection  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 IsolatedInterval  →  TechnicalAssuranceTypeID
@@ -114,6 +116,8 @@ RockSample  →  TechnicalAssuranceTypeID
 RockSample  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 RockVolumeFeature  →  TechnicalAssuranceTypeID
 RockVolumeFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+Sample  →  TechnicalAssuranceTypeID
+Sample  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 Seismic2DInterpretationSet  →  TechnicalAssuranceTypeID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 Seismic3DInterpretationSet  →  TechnicalAssuranceTypeID
@@ -191,6 +195,8 @@ RockFluidOrganizationInterpretation  →  TechnicalAssurances[].TechnicalAssuran
 RockFluidUnitInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 RockImage  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 RockSampleAnalysis  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+SamplesAnalysesReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+SamplesAnalysis  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SealedSurfaceFramework  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SealedVolumeFramework  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SeismicAcquisitionDocuments  →  TechnicalAssurances[].TechnicalAssuranceTypeID

@@ -150,6 +150,18 @@ class MigrationGuideInventory(object):
             dir_name = os.path.dirname(dir_name)
         return -1
 
+    @staticmethod
+    def get_migration_info(entity_version: str) -> str:
+        if kind := EntityDependencies.ENTITY_DEPENDENCIES.get(entity_version, {}).get(Constants.SYS_KIND):
+            if migration_infos := MigrationGuideInventory.INVENTORY.get(kind):
+                m_info = migration_infos[0]  # only interested in the first one
+                kind_fr = m_info.get(MigrationGuideInventory.FROM_SCHEMA, 'from kind error')
+                kind_to = m_info.get(MigrationGuideInventory.TO_SCHEMA, 'to kind error')
+                return f'Content change in {kind_fr}' \
+                    if kind_fr == kind_to and Constants.REFERENCE_DATA_GROUP_TYPE in kind_fr \
+                    else f'Migration from {kind_fr} &rarr; {kind_to}'
+        return 'Migration kind lookup failed'
+
 
 if __name__ == '__main__':
     MigrationGuideInventory()

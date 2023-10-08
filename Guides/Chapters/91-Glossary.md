@@ -68,6 +68,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Agreement Type**<br>
   (OSDU entity type **AgreementType** in group-type reference-data) Description: _A kind of document, record or other publication containing the terms of an agreed understanding, undertaking, contract or mutual consent between two or more parties._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--AgreementType](../../E-R/reference-data/AgreementType.1.0.0.md)
+<a name="Airborne-Clearance-Method"></a>
+* **Airborne Clearance Method**<br>
+  (OSDU entity type **AirborneClearanceMethod** in group-type reference-data) Description: _The airborne survey ground clearance method, for example, constant or drape._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--AirborneClearanceMethod](../../E-R/reference-data/AirborneClearanceMethod.1.0.0.md)
+<a name="Airborne-Instrumentation"></a>
+* **Airborne Instrumentation**<br>
+  (OSDU entity type **AirborneInstrumentation** in group-type reference-data) Description: _The instruments or equipment used to measure the specified flying height. This can be one or several different types of equipment, for example, laser scanner, GPS, radar altimeter._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--AirborneInstrumentation](../../E-R/reference-data/AirborneInstrumentation.1.0.0.md)
 <a name="Alias-Name-Type"></a>
 * **Alias Name Type**<br>
   (OSDU entity type **AliasNameType** in group-type reference-data) Description: _Used to describe the type of name aliases._<br>
@@ -118,10 +126,6 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Artificial Lift Type**<br>
   (OSDU entity type **ArtificialLiftType** in group-type reference-data) Description: _Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 'Submersible Pump',..._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ArtificialLiftType](../../E-R/reference-data/ArtificialLiftType.1.0.0.md)
-<a name="Assessed-Decision-Quality"></a>
-* **Assessed Decision Quality**<br>
-  (OSDU entity type **AssessedDecisionQuality** in group-type reference-data) Description: _The assessed decision quality (Sufficient, within acceptable range and residual risk, insufficient)._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--AssessedDecisionQuality](../../E-R/reference-data/AssessedDecisionQuality.1.0.0.md)
 <a name="Associated-State"></a>
 * **Associated State**<br>
   (GeoPoliticalEntityType) Area governed by a Associated State-like related system. Associated State is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -601,14 +605,6 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     * Expose setters and getters in standard exchange schema [relate WKS with this point]
     * They can expose additional protocols/schemas for domain objects
     * Example: Wellbore DOMS, Seismic DOMS
-<a name="Decision-Approval-Status"></a>
-* **Decision Approval Status**<br>
-  (OSDU entity type **DecisionApprovalStatus** in group-type reference-data) Description: _The technical approval level for decisions, e.g., Peer Review, Discipline Expert, Holistic Integration._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--DecisionApprovalStatus](../../E-R/reference-data/DecisionApprovalStatus.1.0.0.md)
-<a name="Decision-Level"></a>
-* **Decision Level**<br>
-  (OSDU entity type **DecisionLevel** in group-type reference-data) Description: _The business authority level, e.g., Manager, Portfolio, Strategic._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--DecisionLevel](../../E-R/reference-data/DecisionLevel.1.0.0.md)
 <a name="Delta"></a>
 * **Delta**<br>
   (ProspectType) Reservoir is river deposits at the marine margin. Delta is represented as ProspectType in OSDU.<br>
@@ -769,7 +765,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Facet-Role"></a>
 * **Facet Role**<br>
   (OSDU entity type **FacetRole** in group-type reference-data) Description: _The role of a facet, e.g. maximum threshold, cumulative, surface condition, reservoir condition, oil, water, gas, condensate._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--FacetRole](../../E-R/reference-data/FacetRole.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--FacetRole](../../E-R/reference-data/FacetRole.1.1.0.md)
 <a name="Facet-Type"></a>
 * **Facet Type**<br>
   (OSDU entity type **FacetType** in group-type reference-data) Description: _Enumerations of the type of qualifier that applies to a property type to provide additional context about the nature of the property. For example, may include conditions, direction, qualifiers, or statistics. Facets are used in RESQML to provide qualifiers to existing property types, which minimizes the need to create specialized property types._<br>
@@ -1068,10 +1064,6 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Gas Reading Type**<br>
   (OSDU entity type **GasReadingType** in group-type reference-data) Description: _Type of gas readings associated with an operations report_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--GasReadingType](../../E-R/reference-data/GasReadingType.1.0.0.md)
-<a name="Generic-Decision"></a>
-* **Generic Decision**<br>
-  (OSDU entity type **GenericDecision** in group-type master-data) Description: _The record of a technical or business decision capturing the context of the decision._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--GenericDecision](../../E-R/master-data/GenericDecision.1.0.0.md)
 <a name="Generic-Image"></a>
 * **Generic Image**<br>
   (OSDU entity type **GenericImage** in group-type work-product-component) Description: _A generic image work-product-component, which associates an image dataset, typically a JPEG, PNG or TIFF file to a master-data or work-product-component item. GenericImage should not be used for geo-referenced images or core images, which have their own dedicated types._<br>
@@ -1157,6 +1149,23 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Graph Database**<br>
   A graph database, also called a graph-oriented database, is a type of NoSQL database that uses graph theory to store, map and query relationships. The OSDU schemas identify properties representing relationships so that the relationships can be 'indexed' in a graph database.<br>
     &rarr; _See also_ [Relationship](#Relationship).
+<a name="Gravity-Magnetic-Acquisition-Platform"></a>
+* **Gravity Magnetic Acquisition Platform**<br>
+  (OSDU entity type **GravityMagneticAcquisitionPlatform** in group-type reference-data) Description: _The acquisition platform method for this survey, for example, airborne, marine, land, satellite, borehole, ocean bottom, UAV, etc._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--GravityMagneticAcquisitionPlatform](../../E-R/reference-data/GravityMagneticAcquisitionPlatform.1.0.0.md)
+<a name="Gravity-Magnetic-Acquisition-Survey"></a>
+* **Gravity Magnetic Acquisition Survey**<br>
+  (OSDU entity type **GravityMagneticAcquisitionSurvey** in group-type master-data) Description: _A gravity and magnetics acquisition survey is a type of a geophysical survey acquisition and a business project that deploys resources to the field to record (passive) gravity and or magnetic geophysical measurement data.<br>
+  <br>
+  Several types of gravity and magnetic data can be acquired simultaneously from the same survey, and different acquisition platforms can be used to acquire the data, for example, land, air, marine, satellite and borehole.<br>
+  <br>
+  It may be referred to as a field survey, acquisition survey, or field program._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--GravityMagneticAcquisitionSurvey](../../E-R/master-data/GravityMagneticAcquisitionSurvey.1.0.0.md)
+<a name="Gravity-Magnetic-Data-Acquisition-Type"></a>
+* **Gravity Magnetic Data Acquisition Type**<br>
+  (OSDU entity type **GravityMagneticDataAcquisitionType** in group-type reference-data) Description: _The type of gravity and magnetics geophysical data acquired in this survey, for example, gravity, magnetic, full tensor gradiometry/airborne gravity gradiometry.<br>
+  This could be one or several acquisition types that were acquired simultaneously in the same survey._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--GravityMagneticDataAcquisitionType](../../E-R/reference-data/GravityMagneticDataAcquisitionType.1.0.0.md)
 <a name="Grid-Connection-Set-Representation"></a>
 * **Grid Connection Set Representation**<br>
   (OSDU entity type **GridConnectionSetRepresentation** in group-type work-product-component) Description: _A list of cell (and optionally local face) connections in a grid._<br>
@@ -1981,7 +1990,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Reservoir"></a>
 * **Reservoir**<br>
   (OSDU entity type **Reservoir** in group-type master-data) Description: _A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--Reservoir](../../E-R/master-data/Reservoir.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--Reservoir](../../E-R/master-data/Reservoir.1.1.0.md)
 <a name="Reservoir-Compartment-Interpretation"></a>
 * **Reservoir Compartment Interpretation**<br>
   (OSDU entity type **ReservoirCompartmentInterpretation** in group-type work-product-component) Description: _A portion of a reservoir rock which is differentiated laterally from other portions of the same reservoir stratum. This differentiation could be due to being in a different fault block or a different channel or other stratigraphic or structural aspect. A reservoir compartment may or may not be in contact with other reservoir compartments._<br>
@@ -2006,7 +2015,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Reservoir Segment**<br>
   (OSDU entity type **ReservoirSegment** in group-type master-data) Description: _A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.<br>
   A comprehensive set of Segments can be built with a PersistedCollection._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ReservoirSegment](../../E-R/master-data/ReservoirSegment.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ReservoirSegment](../../E-R/master-data/ReservoirSegment.1.1.0.md)
 <a name="Reservoir-Segment-Type"></a>
 * **Reservoir Segment Type**<br>
   (OSDU entity type **ReservoirSegmentType** in group-type reference-data) Description: _List of brief reservoir segment description such as intent/purpose/use_<br>
@@ -2182,10 +2191,38 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Salt Dome**<br>
   (ProspectType) Porous rocks deformed and sealed by a salt diapir moving upward through the strata. Salt Dome is represented as ProspectType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoProspectContext](../../E-R/abstract/AbstractGeoProspectContext.1.0.0.md), [master-data--Prospect](../../E-R/master-data/Prospect.1.1.0.md)
+<a name="Sample"></a>
+* **Sample**<br>
+  (OSDU entity type **Sample** in group-type master-data) Description: _Enter a meaningful description for Sample._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--Sample](../../E-R/master-data/Sample.1.0.0.md)
+<a name="Sample-Analysis-Family"></a>
+* **Sample Analysis Family**<br>
+  (OSDU entity type **SampleAnalysisFamily** in group-type reference-data) Description: _The higher level of the hierarchy in organising sample analysis data for the purpose of ingestion and discovery. Family sometimes represents the trait measured. In other cases, Family represents a general method or suite of analysis, such as those where there are many traits measured, like "compositional analysis". The key considerations for adding to this list are (a) whether this information is relevant for searching and discovering the data record, and (b) keeping items on this list mutually exclusive._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SampleAnalysisFamily](../../E-R/reference-data/SampleAnalysisFamily.1.0.0.md)
+<a name="Sample-Analysis-Sub-Family"></a>
+* **Sample Analysis Sub Family**<br>
+  (OSDU entity type **SampleAnalysisSubFamily** in group-type reference-data) Description: _The lower level of the hierarchy in organising sample analysis data for the purpose of ingestion and discovery. SubFamily can represent the trait measured, the method by which a trait is measured, and/or highly relevant parameters for the analysis. The key considerations for adding to this list are (a) whether this information is relevant for searching and discovering the data record, and (b) keeping each combination of Family and SubFamily unique._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SampleAnalysisSubFamily](../../E-R/reference-data/SampleAnalysisSubFamily.1.0.0.md)
+<a name="Sample-Analysis-Type"></a>
+* **Sample Analysis Type**<br>
+  (OSDU entity type **SampleAnalysisType** in group-type reference-data) Description: _A two-level, hierarchical sample analysis classification combining a higher level SampleAnalysisFamily with a lower level SampleAnalysisSubFamily. Please see descriptions of those reference lists for detail. The dot-separated code combination, SampleAnalysisFamily.SampleAnalysisSubFamily is designed to ease choices during ingestion and aid the discovery of SamplesAnalysis or SamplesAnalysesReport records holding relevant content._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SampleAnalysisType](../../E-R/reference-data/SampleAnalysisType.1.0.0.md)
 <a name="Sample-Orientation-Type"></a>
 * **Sample Orientation Type**<br>
   (OSDU entity type **SampleOrientationType** in group-type reference-data) Description: _The sample orientation direction, which describes the core sample's relationship to the bedding or drilling direction._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SampleOrientationType](../../E-R/reference-data/SampleOrientationType.1.0.0.md)
+<a name="Samples-Analyses-Report"></a>
+* **Samples Analyses Report**<br>
+  (OSDU entity type **SamplesAnalysesReport** in group-type work-product-component) Description: _Attributes needed to find and retrieve a delivered report containing rock and/or fluid sample analysis data. Often this report contains more than one data frame of analysis data and/or more than one Analysis Family. Examples of this could include end-of-well reports, well completion reports, regional multi-well studies, or SCAL reports. This report can be decomposed into analysis sets via the SamplesAnalysis work-product-component. In other cases, this report contains part of a dataset which could then be aggregated into a SamplesAnalysis work-product-component._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--SamplesAnalysesReport](../../E-R/work-product-component/SamplesAnalysesReport.1.0.0.md)
+<a name="Samples-Analysis"></a>
+* **Samples Analysis**<br>
+  (OSDU entity type **SamplesAnalysis** in group-type work-product-component) Description: _Attributes needed to find and retrieve the analysis of one particular rock or fluid sample analysis dataset, which generally contains one batch of analyses in one Analysis Family or SubFamily. For example, this could represent one table of data from a SamplesAnalysesReport,  or one dataset delivered as a work-product-component from a lab._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--SamplesAnalysis](../../E-R/work-product-component/SamplesAnalysis.1.0.0.md)
+<a name="Samples-Analysis-Category-Tag"></a>
+* **Samples Analysis Category Tag**<br>
+  (OSDU entity type **SamplesAnalysisCategoryTag** in group-type reference-data) Description: _List of higher level grouping terms for rock and fluid sample analyses that are often used within organisations to search for analysis types in addition to the formal SampleAnalysisType, but which are variable across organisations and therefore do not need to be governed strictly by the OSDU Forum. For example: SCAL, Static SCAL, Dynamic SCAL, Source Rock Analysis. We suggest you use a prefix, like the operators name, e.g., Shell.SCAL, BP.SCAL, Equinor.SCAL, Chevron.SCAL, Exxon.SCAL and so on._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SamplesAnalysisCategoryTag](../../E-R/reference-data/SamplesAnalysisCategoryTag.1.0.0.md)
 <a name="Sand-Bar"></a>
 * **Sand Bar**<br>
   (ProspectType) Reservoir is sand bar deposited in a river. Sand Bar is represented as ProspectType in OSDU.<br>

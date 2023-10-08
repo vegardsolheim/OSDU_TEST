@@ -16,6 +16,7 @@ A portion of a reservoir rock which is differentiated laterally from other porti
 * Link to &rarr; [Generated Schema ReservoirCompartmentInterpretation.1.2.0.json](../../Generated/work-product-component/ReservoirCompartmentInterpretation.1.2.0.json)
 * Link to &rarr; [Community Schema Registration Resource ReservoirCompartmentInterpretation.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/ReservoirCompartmentInterpretation.1.2.0.json)
 * Link to &rarr; [Example Record ReservoirCompartmentInterpretation.1.2.0.json](../../Examples/work-product-component/ReservoirCompartmentInterpretation.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Reservoir Management](../../Examples/WorkedExamples/ReservoirManagement/README.md)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--VoidageGroup:1.0.0`](../../Examples/WorkedExamples/Reservoir%20Data/ReservoirCompartments/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -274,6 +275,7 @@ A portion of a reservoir rock which is differentiated laterally from other porti
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.2.0](ProcessedInSAR.1.2.0.md) | RawInSARID | one | Untyped relationship |
+| Referred to by | [ReservoirSegment.1.1.0](../master-data/ReservoirSegment.1.1.0.md) | CompartmentInterpretationID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |

@@ -33,6 +33,7 @@ abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
 CementJob  →  VerticalMeasurement.WellboreTVDTrajectoryID
 Coring  →  VerticalMeasurement.WellboreTVDTrajectoryID
 FormationIntegrityTest  →  VerticalMeasurement.WellboreTVDTrajectoryID
+GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.WellboreTVDTrajectoryID
 HoleSection  →  VerticalMeasurement.WellboreTVDTrajectoryID
 IsolatedInterval  →  VerticalMeasurement.WellboreTVDTrajectoryID
 PPFGDataset  →  VerticalMeasurement.WellboreTVDTrajectoryID

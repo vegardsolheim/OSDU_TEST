@@ -66,6 +66,8 @@ GeoPoliticalEntity  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatu
 GeoPoliticalEntity  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 GeometricTargetSet  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 GeometricTargetSet  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 HoleSection  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 HoleSection  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 IsolatedInterval  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
@@ -102,6 +104,8 @@ RockSample  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 RockSample  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 RockVolumeFeature  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 RockVolumeFeature  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+Sample  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+Sample  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 Seismic3DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
@@ -214,6 +218,10 @@ RockImage  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 RockImage  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 RockSampleAnalysis  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 RockSampleAnalysis  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+SamplesAnalysesReport  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+SamplesAnalysesReport  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+SamplesAnalysis  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+SamplesAnalysis  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 SealedSurfaceFramework  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 SealedSurfaceFramework  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 SealedVolumeFramework  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID

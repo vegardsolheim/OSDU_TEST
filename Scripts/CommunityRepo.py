@@ -159,6 +159,27 @@ class CommunityRepo(object):
         last_upd = self.commit.committed_datetime
         return last_upd.date().isoformat()
 
+    def next_milestone_tag(self, what: str) -> str:
+        tags = self.__milestone_tags()
+        latest = None
+        major = -1
+        minor = -1
+        for tag in tags.values():
+            if tag.major > major:
+                major = tag.major
+                minor = tag.minor
+                latest = tag
+            elif tag.major == major and tag.minor > minor:
+                minor = tag.minor
+                latest = tag
+        if latest:
+            if what == 'Milestone':
+                prefix = 'M' if major == 0 else f'M{major}.'
+                offset = -2 if major == 0 else 1
+                return f'{prefix}{minor + offset}'
+            return f'v{major}.{minor}.0'
+        return ''
+
     def __milestone_tags(self) -> dict[str, TagInfo]:
         prepare = {}
         for tag in self.community_repo.tags:
