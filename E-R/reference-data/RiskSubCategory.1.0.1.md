@@ -266,6 +266,7 @@ The reference values for risk sub-categories following the WITSML standard.
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | RiskSubCategoryID | one |  |
 | Referred to by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | RiskSubCategoryID | one |  |
+| Referred to by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | RiskSubCategoryID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

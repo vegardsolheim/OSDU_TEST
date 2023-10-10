@@ -95,6 +95,10 @@ class MigrationGuideInventory(object):
                 c_kind_wo_version = MigrationGuideInventory.__kind_wo_version(c_kind)
                 if c_kind_wo_version == kind_wo_version:
                     return c_kind
+            # try name/group-type migration
+            key = '.'.join(to_kind.split(':')[2:])
+            if old_kind := EntityDependencies.ENTITY_DEPENDENCIES.get(key, {}).get(Constants.SUPERSEDING):
+                return old_kind
         return None
 
     @staticmethod
@@ -105,7 +109,7 @@ class MigrationGuideInventory(object):
             words = line.split()
             for word in words:
                 if 'osdu:wks:' in word:
-                    fragment = word.replace('`', '') if name_to_search in word else None
+                    fragment = word.replace('`', '')  # if name_to_search in word else None
                     if fragment is not None:
                         links = list(MigrationGuideInventory.INLINE_LINK_RE.findall(fragment))
                         for key, value in links:
@@ -145,6 +149,18 @@ class MigrationGuideInventory(object):
                 return -1
             dir_name = os.path.dirname(dir_name)
         return -1
+
+    @staticmethod
+    def get_migration_info(entity_version: str) -> str:
+        if kind := EntityDependencies.ENTITY_DEPENDENCIES.get(entity_version, {}).get(Constants.SYS_KIND):
+            if migration_infos := MigrationGuideInventory.INVENTORY.get(kind):
+                m_info = migration_infos[0]  # only interested in the first one
+                kind_fr = m_info.get(MigrationGuideInventory.FROM_SCHEMA, 'from kind error')
+                kind_to = m_info.get(MigrationGuideInventory.TO_SCHEMA, 'to kind error')
+                return f'Content change in {kind_fr}' \
+                    if kind_fr == kind_to and Constants.REFERENCE_DATA_GROUP_TYPE in kind_fr \
+                    else f'Migration from {kind_fr} &rarr; {kind_to}'
+        return 'Migration kind lookup failed'
 
 
 if __name__ == '__main__':

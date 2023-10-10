@@ -266,6 +266,7 @@ A portion of a reservoir rock which is differentiated laterally from other porti
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.2.0](ProcessedInSAR.1.2.0.md) | RawInSARID | one | Untyped relationship |
+| Referred to by | [ReservoirSegment.1.1.0](../master-data/ReservoirSegment.1.1.0.md) | CompartmentInterpretationID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |

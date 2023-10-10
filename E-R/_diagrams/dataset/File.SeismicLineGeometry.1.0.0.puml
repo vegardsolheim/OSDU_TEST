@@ -1,0 +1,43 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "File·SeismicLineGeometry Outgoing Relationships View" <<rectangle>>
+{
+class "<size:16>File·SeismicLineGeometry</size>" as File·SeismicLineGeometry <<dataset>>
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.EncodingFormatTypeID" → EncodingFormatType
+==
+"data.FileSourceInfo.EncodingFormatTypeID" → EncodingFormatType
+==
+"data.SchemaFormatTypeID" → SchemaFormatType
+}
+"File·SeismicLineGeometry" .up.> "Reference Data Relationships"
+abstract "AbstractDataset" <<Abstraction>>
+"File·SeismicLineGeometry" -right-|>  "AbstractDataset"
+abstract "AbstractFile" <<Abstraction>>
+"File·SeismicLineGeometry" -right-|>  "AbstractFile"
+}
+@enduml

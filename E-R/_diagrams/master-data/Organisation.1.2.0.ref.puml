@@ -96,6 +96,8 @@ GeoPoliticalEntity  →  NameAliases[].DefinitionOrganisationID
 GeoPoliticalEntity  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GeometricTargetSet  →  NameAliases[].DefinitionOrganisationID
 GeometricTargetSet  →  TechnicalAssurances[].Reviewers[].OrganisationID
+GravityMagneticAcquisitionSurvey  →  NameAliases[].DefinitionOrganisationID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].Reviewers[].OrganisationID
 HoleSection  →  NameAliases[].DefinitionOrganisationID
 HoleSection  →  TechnicalAssurances[].Reviewers[].OrganisationID
 IsolatedInterval  →  NameAliases[].DefinitionOrganisationID
@@ -132,6 +134,8 @@ RockSample  →  NameAliases[].DefinitionOrganisationID
 RockSample  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RockVolumeFeature  →  NameAliases[].DefinitionOrganisationID
 RockVolumeFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
+Sample  →  NameAliases[].DefinitionOrganisationID
+Sample  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Seismic2DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Seismic3DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
@@ -181,6 +185,9 @@ ConnectedSourceRegistryEntry  →  Personnel[].CompanyOrganisationID
 EvaluationPlan  →  Contractors[].ContractorOrganisationID
 EvaluationPlan  →  Operator
 EvaluationPlan  →  Personnel[].CompanyOrganisationID
+GravityMagneticAcquisitionSurvey  →  Contractors[].ContractorOrganisationID
+GravityMagneticAcquisitionSurvey  →  Operator
+GravityMagneticAcquisitionSurvey  →  Personnel[].CompanyOrganisationID
 RigUtilization  →  Contractors[].ContractorOrganisationID
 RigUtilization  →  Operator
 RigUtilization  →  Personnel[].CompanyOrganisationID
@@ -219,6 +226,8 @@ ActivityType  →  NameAlias[].DefinitionOrganisationID
 AdditiveRole  →  NameAlias[].DefinitionOrganisationID
 AdditiveType  →  NameAlias[].DefinitionOrganisationID
 AgreementType  →  NameAlias[].DefinitionOrganisationID
+AirborneClearanceMethod  →  NameAlias[].DefinitionOrganisationID
+AirborneInstrumentation  →  NameAlias[].DefinitionOrganisationID
 AliasNameType  →  NameAlias[].DefinitionOrganisationID
 AliasNameTypeClass  →  NameAlias[].DefinitionOrganisationID
 AnisotropyType  →  NameAlias[].DefinitionOrganisationID
@@ -340,6 +349,8 @@ GrainDensityMeasurementType  →  NameAlias[].DefinitionOrganisationID
 GrainSizeAnalysisMethod  →  NameAlias[].DefinitionOrganisationID
 GrainSizeClassification  →  NameAlias[].DefinitionOrganisationID
 GrainSizeClassificationScheme  →  NameAlias[].DefinitionOrganisationID
+GravityMagneticAcquisitionPlatform  →  NameAlias[].DefinitionOrganisationID
+GravityMagneticDataAcquisitionType  →  NameAlias[].DefinitionOrganisationID
 HeaderKeyName  →  NameAlias[].DefinitionOrganisationID
 IjkCellFace  →  NameAlias[].DefinitionOrganisationID
 ImageLightingCondition  →  NameAlias[].DefinitionOrganisationID
@@ -351,7 +362,11 @@ InSARProcessingType  →  NameAlias[].DefinitionOrganisationID
 IndexPropertyPathConfiguration  →  NameAlias[].DefinitionOrganisationID
 IndexableElement  →  NameAlias[].DefinitionOrganisationID
 InterpolationMethod  →  NameAlias[].DefinitionOrganisationID
+IsolatedIntervalCementOption  →  NameAlias[].DefinitionOrganisationID
+IsolatedIntervalClassification  →  NameAlias[].DefinitionOrganisationID
+IsolatedIntervalIsolationMechanism  →  NameAlias[].DefinitionOrganisationID
 IsolatedIntervalType  →  NameAlias[].DefinitionOrganisationID
+IsolatedIntervalZoneAccessMechanism  →  NameAlias[].DefinitionOrganisationID
 KDirectionType  →  NameAlias[].DefinitionOrganisationID
 LaheeClass  →  NameAlias[].DefinitionOrganisationID
 LegalStatus  →  NameAlias[].DefinitionOrganisationID
@@ -454,7 +469,11 @@ RockImageType  →  NameAlias[].DefinitionOrganisationID
 RockSampleAnalysisType  →  NameAlias[].DefinitionOrganisationID
 RockSampleType  →  NameAlias[].DefinitionOrganisationID
 SEGY-HeaderMappingTemplate  →  NameAlias[].DefinitionOrganisationID
+SampleAnalysisFamily  →  NameAlias[].DefinitionOrganisationID
+SampleAnalysisSubFamily  →  NameAlias[].DefinitionOrganisationID
+SampleAnalysisType  →  NameAlias[].DefinitionOrganisationID
 SampleOrientationType  →  NameAlias[].DefinitionOrganisationID
+SamplesAnalysisCategoryTag  →  NameAlias[].DefinitionOrganisationID
 SatelliteGeometry  →  NameAlias[].DefinitionOrganisationID
 SatelliteMission  →  NameAlias[].DefinitionOrganisationID
 SaturationMethodType  →  NameAlias[].DefinitionOrganisationID
@@ -641,6 +660,10 @@ RockImage  →  NameAliases[].DefinitionOrganisationID
 RockImage  →  TechnicalAssurances[].Reviewers[].OrganisationID
 RockSampleAnalysis  →  NameAliases[].DefinitionOrganisationID
 RockSampleAnalysis  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SamplesAnalysesReport  →  NameAliases[].DefinitionOrganisationID
+SamplesAnalysesReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SamplesAnalysis  →  NameAliases[].DefinitionOrganisationID
+SamplesAnalysis  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SealedSurfaceFramework  →  NameAliases[].DefinitionOrganisationID
 SealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SealedVolumeFramework  →  NameAliases[].DefinitionOrganisationID
@@ -718,6 +741,9 @@ FluidsSupplierID
 class "FluidsReport" <<master-data>> {
 Fluid[].CompanyID
 }
+class "GravityMagneticAcquisitionSurvey" <<master-data>> {
+ServiceCompanyID
+}
 class "OperationsReport" <<master-data>> {
 CustomerId
 DrillActivity[].OperatorID
@@ -777,6 +803,12 @@ ServiceCompanyID
 }
 class "RockSampleAnalysis" <<work-product-component>> {
 AnalysisOrganisationID
+}
+class "SamplesAnalysesReport" <<work-product-component>> {
+LaboratoryIDs[]
+}
+class "SamplesAnalysis" <<work-product-component>> {
+LaboratoryIDs[]
 }
 class "TubularComponent" <<work-product-component>> {
 ManufacturerID

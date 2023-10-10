@@ -131,7 +131,7 @@ class ProposalSheet(object):
 
     def __all_required_headers_present(self) -> bool:
         ok = True
-        required = ProposalConstants.HDR_OBJ[:-1]
+        required = ProposalConstants.HDR_OBJ[:ProposalConstants.HDR_OBJ_REQUIRED]
         headers = self.headers_obj.keys()
         for r in required:
             ok = ok and r in headers

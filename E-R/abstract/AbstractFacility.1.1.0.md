@@ -97,6 +97,7 @@ The schema fragment included by facilities. A facility is a grouping of equipmen
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [IsolatedInterval.1.1.0](../master-data/IsolatedInterval.1.1.0.md) | allOf | one |  |
+| Included by | [IsolatedInterval.1.2.0](../master-data/IsolatedInterval.1.2.0.md) | allOf | one |  |
 | Included by | [Rig.1.1.0](../master-data/Rig.1.1.0.md) | allOf | one |  |
 | Included by | [Rig.1.2.0](../master-data/Rig.1.2.0.md) | allOf | one |  |
 | Included by | [StorageFacility.1.1.0](../master-data/StorageFacility.1.1.0.md) | allOf | one |  |
@@ -106,6 +107,7 @@ The schema fragment included by facilities. A facility is a grouping of equipmen
 | Included by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | allOf | one |  |
+| Included by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

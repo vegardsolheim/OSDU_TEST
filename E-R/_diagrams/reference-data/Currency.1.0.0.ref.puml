@@ -35,6 +35,7 @@ BHARun  →  FundsAuthorizations[].CurrencyID
 ConnectedSourceDataJob  →  FundsAuthorizations[].CurrencyID
 ConnectedSourceRegistryEntry  →  FundsAuthorizations[].CurrencyID
 EvaluationPlan  →  FundsAuthorizations[].CurrencyID
+GravityMagneticAcquisitionSurvey  →  FundsAuthorizations[].CurrencyID
 RigUtilization  →  FundsAuthorizations[].CurrencyID
 Seismic2DInterpretationSet  →  FundsAuthorizations[].CurrencyID
 Seismic3DInterpretationSet  →  FundsAuthorizations[].CurrencyID

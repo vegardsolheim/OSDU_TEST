@@ -1,0 +1,262 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/GravityMagneticAcquisitionSurvey.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GravityMagneticAcquisitionSurvey",
+  "description": "A gravity and magnetics acquisition survey is a type of a geophysical survey acquisition and a business project that deploys resources to the field to record (passive) gravity and or magnetic geophysical measurement data.\n\nSeveral types of gravity and magnetic data can be acquired simultaneously from the same survey, and different acquisition platforms can be used to acquire the data, for example, land, air, marine, satellite and borehole.\n\nIt may be referred to as a field survey, acquisition survey, or field program.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.2.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractProject.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractProjectActivity.1.2.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "DataAcquisitionTypeIDs": {
+          "type": "array",
+          "title": "Data Acquisition Type IDs",
+          "description": "The type of gravity and magnetics geophysical data acquired in this survey, for example, gravity, magnetic, full tensor gradiometry/airborne gravity gradiometry.\nThis could be one or several acquisition types that were acquired simultaneously in the same survey.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-GravityMagneticDataAcquisitionType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "AcquisitionPlatformMethodID": {
+          "type": "string",
+          "title": "Acquisition Platform Method",
+          "description": "The acquisition platform method for this survey, for example, airborne, marine, land, satellite, borehole, ocean bottom, UAV, etc.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-GravityMagneticAcquisitionPlatform:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "OperatingEnvironmentIDs": {
+          "type": "array",
+          "title": "Operating EnvironmentIDs",
+          "description": "Identifies the environmental settings of the survey acquisition, for example, land, marine or transition zone. A survey can be conducted over one or more environments.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-OperatingEnvironment:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "AreaCalculated": {
+          "type": "number",
+          "title": "Area Calculated",
+          "description": "The calculated area covered by the survey. This value is often calculated during the loading of the survey",
+          "x-osdu-frame-of-reference": "UOM:area"
+        },
+        "AreaNominal": {
+          "type": "number",
+          "title": "Area Nominal",
+          "description": "The nominal area covered by the survey. This value is usually entered by the end user",
+          "x-osdu-frame-of-reference": "UOM:area"
+        },
+        "AverageStationDistance": {
+          "type": "number",
+          "title": "Average Station Distance",
+          "description": "The average horizontal, or vertical for wellbore/borehole, distance or spacing between sampling stations in length, or a depth for a wellbore/borehole. This value can be calculated for moving platform survey from the time based sampling intervals.",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "EquipmentDetails": {
+          "type": "array",
+          "title": "Equipment Details",
+          "description": "An array that describes the equipment sensors, meters or tools used to acquire the geophysical data. One or more items of equipment may be used in a survey acquisition.",
+          "items": {
+            "type": "object",
+            "title": "Equipment",
+            "description": "The sensor, meter or tool equipment used to acquire the gravity and magnetic geophysical measurements",
+            "properties": {
+              "Name": {
+                "type": "string",
+                "title": "Name",
+                "description": "A name given to a sensor, meter or tool used to acquire gravity or magnetics geophysical data. This could be a common or colloquial name. \nWhere possible, for better search results, the manufacturer, model and serial number should be completed also."
+              },
+              "Manufacturer": {
+                "type": "string",
+                "title": "Manufacturer",
+                "description": "The manufacturer of a sensor, meter or tool used to acquire gravity or magnetics geophysical data."
+              },
+              "Model": {
+                "type": "string",
+                "title": "Model",
+                "description": "The model name or number, typically given by the manufacturer of a sensor, meter or tool used to acquire gravity or magnetics geophysical data."
+              },
+              "SerialNumber": {
+                "type": "string",
+                "title": "SerialNumber",
+                "description": "The serial number, typically given by the manufacturer, of a sensor, meter or tool used to acquire gravity or magnetics geophysical data."
+              },
+              "Remarks": {
+                "type": "array",
+                "title": "Remarks",
+                "description": "An array of remarks about the equipment used to acquire the measurements, for example, the orientation of equipment. This utilises the AbstractRemark fragment.",
+                "items": {
+                  "$ref": "../abstract/AbstractRemark.1.0.0.json"
+                }
+              }
+            }
+          }
+        },
+        "AcquisitionDateRange": {
+          "type": "object",
+          "title": "Acquisition Date Range",
+          "description": "Describes the start and end date range of the survey acquisition",
+          "properties": {
+            "StartDate": {
+              "type": "string",
+              "title": "StartDate",
+              "description": "The start date of the acquisition survey",
+              "format": "date"
+            },
+            "EndDate": {
+              "type": "string",
+              "title": "EndDate",
+              "description": "The end date of the acquisition survey",
+              "format": "date"
+            }
+          }
+        },
+        "ServiceCompanyID": {
+          "type": "string",
+          "title": "Service CompanyID",
+          "description": "The company or organisation that acquired the survey",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "Remarks": {
+          "type": "array",
+          "title": "Remarks",
+          "description": "General remarks regarding the survey acquisition. An array utilising the AbstractRemark fragment",
+          "items": {
+            "$ref": "../abstract/AbstractRemark.1.0.0.json"
+          }
+        },
+        "VerticalMeasurement": {
+          "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+          "title": "Vertical Measurement",
+          "description": "The vertical measurement reference for a wellbore or borehole acquisition platform, defining the vertical reference datum, elevation and relevant depths."
+        },
+        "MovingPlatform": {
+          "type": "object",
+          "title": "Moving Platform",
+          "description": "An array that describes the survey acquisition properties relevant to a moving platform survey, for example, airborne, marine vessel or other moving vehicle",
+          "properties": {
+            "IsMovingPlatformSurvey": {
+              "type": "boolean",
+              "title": "Is Moving Platform Survey Flag",
+              "description": "A boolean flag indicating if the survey was acquired from a moving platform, for example, airborne, marine vessel or other moving vehicle. \nThis boolean flag also permits a moving platform survey to be identified prior to the loading of the moving platform related properties. \nThis should be true if any of the below moving platform properties could be populated now or in the future."
+            },
+            "SamplingIntervalTime": {
+              "type": "number",
+              "title": "Sampling Interval Time",
+              "description": "The sampling station intervals recorded in time. Sampling intervals are often received in 1 second intervals or similar and/or p190 for marine data",
+              "x-osdu-frame-of-reference": "UOM:time"
+            },
+            "CalculatedLineLength": {
+              "type": "number",
+              "title": "Calculated Line Length",
+              "description": "The total length of the line distance calculated from the line data.",
+              "x-osdu-frame-of-reference": "UOM:length"
+            },
+            "NominalLineLength": {
+              "type": "number",
+              "title": "Nominal Line Length",
+              "description": "The nominal line length covered by the survey. This value is usually entered by the end user. Equivalent to the two boxes for an area.",
+              "x-osdu-frame-of-reference": "UOM:length"
+            },
+            "PrimaryLineSpacing": {
+              "type": "number",
+              "title": "Primary Line Spacing",
+              "description": "The distance between primary lines. If acquired with seismic data this will be the inline.",
+              "x-osdu-frame-of-reference": "UOM:length"
+            },
+            "TieLineSpacing": {
+              "type": "number",
+              "title": "Tie Line Spacing",
+              "description": "The distance between lines that intersect the primary lines. These lines are at a different azimuth to the primary lines. Typically perpendicular to the primary line.",
+              "x-osdu-frame-of-reference": "UOM:length"
+            },
+            "FlyingHeightParameters": {
+              "type": "object",
+              "title": "FlyingHeightParameters",
+              "description": "Captures the average flying height and the flying height parameters such as the instrumentation, datum and the clearance method.",
+              "properties": {
+                "ClearanceMethodID": {
+                  "type": "string",
+                  "title": "Clearance Method ID",
+                  "description": "The airborne survey ground clearance method, for example, constant or drape.",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AirborneClearanceMethod:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                },
+                "MeasurementInstrumentationIDs": {
+                  "type": "array",
+                  "title": "Measurement Instrumentation IDs",
+                  "description": "The instruments or equipment used to measure the specified flying height. See AverageFlyingHeight. This can be one or several different types of equipment, for example, laser scanner, GPS, radar altimeter.",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AirborneInstrumentation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                  }
+                },
+                "VerticalCoordinateReferenceSystemID": {
+                  "type": "string",
+                  "title": "Vertical Coordinate Reference System ID",
+                  "description": "The relationship to the vertical CRS defining the absolute reference surface. If both the vertical and horizontal CRS are the same, then the vertical CRS should instead be captured only in the AbstractSpatialLocation.",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                },
+                "ExternalTopographicalInformation": {
+                  "type": "string",
+                  "title": "External Topographical Information",
+                  "description": "The topographic information utilised in this survey, for example, Shuttle Radar Topography Mission (SRTM) v3.",
+                  "example": "SRTM  v3"
+                },
+                "AverageFlyingHeight": {
+                  "type": "number",
+                  "title": "Average Flying Height",
+                  "description": "The average flying height for this airborne platform survey.",
+                  "example": 200,
+                  "x-osdu-frame-of-reference": "UOM:length"
+                }
+              }
+            },
+            "SeismicAcquisitionSurveyID": {
+              "type": "string",
+              "title": "Seismic Acquisition Survey ID",
+              "description": "An association to a seismic acquisition survey when seismic and gravity and magnetic data are acquired simultaneously, typically in the marine environment.\nThe seismic acquisition survey object contains data relevant to the acquisition such as the survey geometry.",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-SeismicAcquisitionSurvey:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            },
+            "PlatformName": {
+              "type": "string",
+              "title": "Platform Name",
+              "description": "The free text name of the platform or the vessel that acquired the survey"
+            }
+          }
+        },
+        "PrecedingTimeLapseSurveyID": {
+          "type": "string",
+          "title": "Preceding Time Lapse Survey ID",
+          "description": "If populated, this survey is part of a time-lapse survey sequence. It identifies the preceding Gravity Magnetic Acquisition Survey. The first survey in the sequence has an empty or absent PrecedingTimeLapseSurveyID.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-GravityMagneticAcquisitionSurvey:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
+      }
+    }
+  ]
+}

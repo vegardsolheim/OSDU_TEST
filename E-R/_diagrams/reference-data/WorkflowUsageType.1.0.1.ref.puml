@@ -98,6 +98,10 @@ GeometricTargetSet  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 GeometricTargetSet  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 GeometricTargetSet  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 GeometricTargetSet  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 HoleSection  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 HoleSection  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 HoleSection  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
@@ -170,6 +174,10 @@ RockVolumeFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 RockVolumeFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 RockVolumeFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 RockVolumeFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+Sample  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+Sample  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+Sample  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+Sample  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 Seismic2DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
@@ -398,6 +406,14 @@ RockSampleAnalysis  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 RockSampleAnalysis  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 RockSampleAnalysis  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 RockSampleAnalysis  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+SamplesAnalysesReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+SamplesAnalysesReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+SamplesAnalysesReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+SamplesAnalysesReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+SamplesAnalysis  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+SamplesAnalysis  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+SamplesAnalysis  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+SamplesAnalysis  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 SealedSurfaceFramework  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 SealedSurfaceFramework  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 SealedSurfaceFramework  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage

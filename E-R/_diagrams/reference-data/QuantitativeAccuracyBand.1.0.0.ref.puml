@@ -51,6 +51,7 @@ FluidsProgram  →  SpatialLocation.QuantitativeAccuracyBandID
 FluidsReport  →  SpatialLocation.QuantitativeAccuracyBandID
 GeoPoliticalEntity  →  SpatialLocation.QuantitativeAccuracyBandID
 GeometricTargetSet  →  SpatialLocation.QuantitativeAccuracyBandID
+GravityMagneticAcquisitionSurvey  →  SpatialLocation.QuantitativeAccuracyBandID
 HoleSection  →  SpatialLocation.QuantitativeAccuracyBandID
 IsolatedInterval  →  SpatialLocation.QuantitativeAccuracyBandID
 ModelFeature  →  SpatialLocation.QuantitativeAccuracyBandID
@@ -69,6 +70,7 @@ RigUtilization  →  SpatialLocation.QuantitativeAccuracyBandID
 Risk  →  SpatialLocation.QuantitativeAccuracyBandID
 RockSample  →  SpatialLocation.QuantitativeAccuracyBandID
 RockVolumeFeature  →  SpatialLocation.QuantitativeAccuracyBandID
+Sample  →  SpatialLocation.QuantitativeAccuracyBandID
 Seismic2DInterpretationSet  →  SpatialLocation.QuantitativeAccuracyBandID
 Seismic3DInterpretationSet  →  SpatialLocation.QuantitativeAccuracyBandID
 SeismicAcquisitionSurvey  →  SpatialLocation.QuantitativeAccuracyBandID
@@ -97,6 +99,7 @@ SeismicFieldTraceData  →  LiveTraceOutline.QuantitativeAccuracyBandID
 SeismicLineGeometry  →  FirstLocation.QuantitativeAccuracyBandID
 SeismicLineGeometry  →  LastLocation.QuantitativeAccuracyBandID
 SeismicTraceData  →  LiveTraceOutline.QuantitativeAccuracyBandID
+SeismicTraceNavigation  →  SpatialLocation.QuantitativeAccuracyBandID
 Wellbore  →  GeographicBottomHoleLocation.QuantitativeAccuracyBandID
 Wellbore  →  ProjectedBottomHoleLocation.QuantitativeAccuracyBandID
 WorkProduct  →  SpatialArea.QuantitativeAccuracyBandID
@@ -181,6 +184,10 @@ RockImage  →  SpatialArea.QuantitativeAccuracyBandID
 RockImage  →  SpatialPoint.QuantitativeAccuracyBandID
 RockSampleAnalysis  →  SpatialArea.QuantitativeAccuracyBandID
 RockSampleAnalysis  →  SpatialPoint.QuantitativeAccuracyBandID
+SamplesAnalysesReport  →  SpatialArea.QuantitativeAccuracyBandID
+SamplesAnalysesReport  →  SpatialPoint.QuantitativeAccuracyBandID
+SamplesAnalysis  →  SpatialArea.QuantitativeAccuracyBandID
+SamplesAnalysis  →  SpatialPoint.QuantitativeAccuracyBandID
 SealedSurfaceFramework  →  SpatialArea.QuantitativeAccuracyBandID
 SealedSurfaceFramework  →  SpatialPoint.QuantitativeAccuracyBandID
 SealedVolumeFramework  →  SpatialArea.QuantitativeAccuracyBandID

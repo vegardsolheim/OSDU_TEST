@@ -1473,7 +1473,7 @@ Wellbore Openings in examples:
 
 ## IsolatedInterval
 
-For convenience, the conceptual model is repeated here. An [IsolatedInterval](../../../E-R/master-data/IsolatedInterval.1.1.0.md)
+For convenience, the conceptual model is repeated here. An [IsolatedInterval](../../../E-R/master-data/IsolatedInterval.1.2.0.md)
 is related to the main wellbore by `data.MeasuredDepthTop` and most commonly by a single element in
 `data.IsolatedIntervalBases[].MeasuredDepthBase` in the **_same_** wellbore. In exceptional cases, it is, however,
 possible define multiple `data.IsolatedIntervalBases[].MeasuredDepthBase` in different lateral wellbore (indicated by
@@ -1539,6 +1539,26 @@ the gray relationship to Wellbore).
       "partition-id:master-data--WellboreOpening:11000091175501.A.3:",
       "partition-id:master-data--WellboreOpening:11000091175501.A.4:"
     ]
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">IsolatedInterval:11000091175501.1 with IsolatedInterval classifications.</summary>
+
+<OsduImportJSON>[IsolatedInterval 11000091175501.1, full record](master-data/IsolatedInterval-MSR.1.0.0.json#only.data.ClassificationID|TubularAssemblyTypeID|CementOptionID|ZoneAccessMechanismID|IsolationMechanismID|IsCommingled)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ClassificationID": "namespace:reference-data--IsolatedIntervalClassification:SweetOilProduction:",
+    "TubularAssemblyTypeID": "namespace:reference-data--TubularAssemblyType:CompletionStringLong:",
+    "CementOptionID": "namespace:reference-data--IsolatedIntervalCementOption:Cemented:",
+    "ZoneAccessMechanismID": "namespace:reference-data--IsolatedIntervalZoneAccessMechanism:TubingConveyedPerforation:",
+    "IsolationMechanismID": "namespace:reference-data--IsolatedIntervalIsolationMechanism:InflatablePackers:",
+    "IsCommingled": false
   }
 }
 ```

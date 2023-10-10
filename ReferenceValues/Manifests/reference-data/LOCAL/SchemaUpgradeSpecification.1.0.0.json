@@ -1600,6 +1600,53 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--IsolatedInterval:1.2.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--IsolatedInterval:1.2.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:master-data--IsolatedInterval:1.1.0 to osdu:wks:master-data--IsolatedInterval:1.2.0",
+        "Code": "osdu:wks:master-data--IsolatedInterval:1.2.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--IsolatedInterval:1.2.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--IsolatedInterval:1\\.2\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:master-data--IsolatedInterval:1.1.0",
+        "TargetKind": "osdu:wks:master-data--IsolatedInterval:1.2.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 5053d359.",
+        "CommitDate": "2023-08-12T10:17:01+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ModelFeature:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
@@ -2305,6 +2352,53 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--Reservoir:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--Reservoir:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:master-data--Reservoir:1.0.0 to osdu:wks:master-data--Reservoir:1.1.0",
+        "Code": "osdu:wks:master-data--Reservoir:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--Reservoir:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--Reservoir:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:master-data--Reservoir:1.0.0",
+        "TargetKind": "osdu:wks:master-data--Reservoir:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 2f3c9f31.",
+        "CommitDate": "2023-09-06T16:26:40+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ReservoirSegment:1.0.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
@@ -2349,6 +2443,53 @@
         "TargetKind": "osdu:wks:master-data--ReservoirSegment:1.0.0",
         "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA e919ab4b.",
         "CommitDate": "2023-06-16T10:32:42+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ReservoirSegment:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--ReservoirSegment:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:master-data--ReservoirSegment:1.0.0 to osdu:wks:master-data--ReservoirSegment:1.1.0",
+        "Code": "osdu:wks:master-data--ReservoirSegment:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--ReservoirSegment:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--ReservoirSegment:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:master-data--ReservoirSegment:1.0.0",
+        "TargetKind": "osdu:wks:master-data--ReservoirSegment:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 2f3c9f31.",
+        "CommitDate": "2023-09-06T16:26:40+00:00"
       }
     },
     {
@@ -2537,6 +2678,53 @@
         "TargetKind": "osdu:wks:master-data--Risk:1.1.0",
         "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA bf357b15.",
         "CommitDate": "2023-05-15T06:45:30+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--Risk:1.2.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--Risk:1.2.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:master-data--Risk:1.1.0 to osdu:wks:master-data--Risk:1.2.0",
+        "Code": "osdu:wks:master-data--Risk:1.2.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--Risk:1.2.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--Risk:1\\.2\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:master-data--Risk:1.1.0",
+        "TargetKind": "osdu:wks:master-data--Risk:1.2.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 9711a679.",
+        "CommitDate": "2023-09-11T16:22:50+00:00"
       }
     },
     {
@@ -4058,6 +4246,53 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--Wellbore:1.5.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--Wellbore:1.5.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:master-data--Wellbore:1.4.0 to osdu:wks:master-data--Wellbore:1.5.0",
+        "Code": "osdu:wks:master-data--Wellbore:1.5.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--Wellbore:1.5.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--Wellbore:1\\.5\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:master-data--Wellbore:1.4.0",
+        "TargetKind": "osdu:wks:master-data--Wellbore:1.5.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 993306e4.",
+        "CommitDate": "2023-09-17T10:31:52+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--WellboreArchitecture:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
@@ -4622,6 +4857,53 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--FacetRole:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--FacetRole:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--FacetRole:1.0.0 to osdu:wks:reference-data--FacetRole:1.1.0",
+        "Code": "osdu:wks:reference-data--FacetRole:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:reference-data--FacetRole:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:reference-data--FacetRole:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:reference-data--FacetRole:1.0.0",
+        "TargetKind": "osdu:wks:reference-data--FacetRole:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA bb4e7590.",
+        "CommitDate": "2023-10-02T16:53:32+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--FluidRheologicalModelType:1.0.1",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
@@ -4995,6 +5277,53 @@
         "TargetKind": "osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0",
         "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 81b96b11.",
         "CommitDate": "2023-07-13T10:18:30+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0 to osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0",
+        "Code": "osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:reference-data--ParentMatchingRuleSets:1\\.2\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0",
+        "TargetKind": "osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 6b052f73.",
+        "CommitDate": "2023-09-26T11:03:48+00:00"
       }
     },
     {
@@ -10223,6 +10552,53 @@
         "TargetKind": "osdu:wks:work-product-component--RockImage:1.2.0",
         "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA faa1058d.",
         "CommitDate": "2023-05-31T14:58:37+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--RockImage:1.3.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--RockImage:1.3.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:work-product-component--RockImage:1.2.0 to osdu:wks:work-product-component--RockImage:1.3.0",
+        "Code": "osdu:wks:work-product-component--RockImage:1.3.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:work-product-component--RockImage:1.3.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:work-product-component--RockImage:1\\.3\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:work-product-component--RockImage:1.2.0",
+        "TargetKind": "osdu:wks:work-product-component--RockImage:1.3.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 54be0461.",
+        "CommitDate": "2023-09-22T12:21:06+00:00"
       }
     },
     {

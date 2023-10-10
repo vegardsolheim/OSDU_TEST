@@ -66,6 +66,18 @@
     "LastCommitDate": "2023-02-05T17:48:53+00:00"
   },
   {
+    "kind": "reference-data--AirborneClearanceMethod:1.0.0",
+    "Key": "AirborneClearanceMethod.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AirborneClearanceMethod.1.0.0.json",
+    "LastCommitDate": "2023-10-06T10:04:13+00:00"
+  },
+  {
+    "kind": "reference-data--AirborneInstrumentation:1.0.0",
+    "Key": "AirborneInstrumentation.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AirborneInstrumentation.1.0.0.json",
+    "LastCommitDate": "2023-10-06T10:04:13+00:00"
+  },
+  {
     "kind": "reference-data--AnisotropyType:1.0.0",
     "Key": "AnisotropyType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AnisotropyType.1.0.0.json",
@@ -378,16 +390,16 @@
     "LastCommitDate": "2021-07-06T16:02:04+00:00"
   },
   {
-    "kind": "reference-data--FacetRole:1.0.0",
-    "Key": "FacetRole.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FacetRole.1.0.0.json",
-    "LastCommitDate": "2022-01-07T07:57:11+00:00"
-  },
-  {
     "kind": "reference-data--FacetType:1.0.0",
     "Key": "FacetType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/FacetType.1.0.0.json",
     "LastCommitDate": "2022-01-14T08:01:38+01:00"
+  },
+  {
+    "kind": "reference-data--FacetRole:1.1.0",
+    "Key": "FacetRole.1.1.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FacetRole.1.1.0.json",
+    "LastCommitDate": "2023-10-03T05:18:01+00:00"
   },
   {
     "kind": "reference-data--UnitQuantity:1.0.0",
@@ -816,6 +828,18 @@
     "LastCommitDate": "2022-08-18T10:39:13+02:00"
   },
   {
+    "kind": "reference-data--GravityMagneticAcquisitionPlatform:1.0.0",
+    "Key": "GravityMagneticAcquisitionPlatform.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GravityMagneticAcquisitionPlatform.1.0.0.json",
+    "LastCommitDate": "2023-10-06T10:04:13+00:00"
+  },
+  {
+    "kind": "reference-data--GravityMagneticDataAcquisitionType:1.0.0",
+    "Key": "GravityMagneticDataAcquisitionType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GravityMagneticDataAcquisitionType.1.0.0.json",
+    "LastCommitDate": "2023-10-06T10:04:13+00:00"
+  },
+  {
     "kind": "reference-data--HeaderKeyName:1.0.0",
     "Key": "HeaderKeyName.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/HeaderKeyName.1.0.0.json",
@@ -876,10 +900,34 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
+    "kind": "reference-data--IsolatedIntervalCementOption:1.0.0",
+    "Key": "IsolatedIntervalCementOption.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/IsolatedIntervalCementOption.1.0.0.json",
+    "LastCommitDate": "2023-09-27T08:31:01+00:00"
+  },
+  {
+    "kind": "reference-data--IsolatedIntervalClassification:1.0.0",
+    "Key": "IsolatedIntervalClassification.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/IsolatedIntervalClassification.1.0.0.json",
+    "LastCommitDate": "2023-09-27T08:31:01+00:00"
+  },
+  {
+    "kind": "reference-data--IsolatedIntervalIsolationMechanism:1.0.0",
+    "Key": "IsolatedIntervalIsolationMechanism.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/IsolatedIntervalIsolationMechanism.1.0.0.json",
+    "LastCommitDate": "2023-09-27T08:31:01+00:00"
+  },
+  {
     "kind": "reference-data--IsolatedIntervalType:1.0.0",
     "Key": "IsolatedIntervalType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/IsolatedIntervalType.1.0.0.json",
     "LastCommitDate": "2022-09-14T11:28:34+02:00"
+  },
+  {
+    "kind": "reference-data--IsolatedIntervalZoneAccessMechanism:1.0.0",
+    "Key": "IsolatedIntervalZoneAccessMechanism.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/IsolatedIntervalZoneAccessMechanism.1.0.0.json",
+    "LastCommitDate": "2023-09-27T08:31:01+00:00"
   },
   {
     "kind": "reference-data--KDirectionType:1.0.0",
@@ -1041,7 +1089,7 @@
     "kind": "reference-data--OsduDomain:1.0.0",
     "Key": "OsduDomain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/OsduDomain.1.0.0.json",
-    "LastCommitDate": "2023-08-17T16:32:20+00:00"
+    "LastCommitDate": "2023-10-03T17:01:52+00:00"
   },
   {
     "kind": "reference-data--PPFGContextType:1.0.0",
@@ -1110,10 +1158,10 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
-    "kind": "reference-data--ParentMatchingRuleSets:1.1.0",
-    "Key": "ParentMatchingRuleSets.1.1.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.1.0.json",
-    "LastCommitDate": "2023-07-13T10:28:43+00:00"
+    "kind": "reference-data--ParentMatchingRuleSets:1.2.0",
+    "Key": "ParentMatchingRuleSets.1.2.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.2.0.json",
+    "LastCommitDate": "2023-09-26T15:29:18+00:00"
   },
   {
     "kind": "reference-data--PerforationCentralizationMethodType:1.0.0",
@@ -1257,7 +1305,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.0.0.json",
-    "LastCommitDate": "2023-07-04T16:14:36+00:00"
+    "LastCommitDate": "2023-10-06T10:43:53+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.0",
@@ -1488,10 +1536,34 @@
     "LastCommitDate": "2022-10-26T12:27:17+02:00"
   },
   {
+    "kind": "reference-data--SampleAnalysisFamily:1.0.0",
+    "Key": "SampleAnalysisFamily.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisFamily.1.0.0.json",
+    "LastCommitDate": "2023-10-06T07:08:51+00:00"
+  },
+  {
+    "kind": "reference-data--SampleAnalysisSubFamily:1.0.0",
+    "Key": "SampleAnalysisSubFamily.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisSubFamily.1.0.0.json",
+    "LastCommitDate": "2023-10-06T07:08:51+00:00"
+  },
+  {
+    "kind": "reference-data--SampleAnalysisType:1.0.0",
+    "Key": "SampleAnalysisType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisType.1.0.0.json",
+    "LastCommitDate": "2023-10-06T07:32:17+00:00"
+  },
+  {
     "kind": "reference-data--SampleOrientationType:1.0.0",
     "Key": "SampleOrientationType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/SampleOrientationType.1.0.0.json",
     "LastCommitDate": "2022-05-19T15:16:22+02:00"
+  },
+  {
+    "kind": "reference-data--SamplesAnalysisCategoryTag:1.0.0",
+    "Key": "SamplesAnalysisCategoryTag.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SamplesAnalysisCategoryTag.1.0.0.json",
+    "LastCommitDate": "2023-10-06T07:56:05+00:00"
   },
   {
     "kind": "reference-data--SatelliteGeometry:1.0.0",
@@ -1521,13 +1593,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2023-08-21T11:31:56+00:00"
+    "LastCommitDate": "2023-10-02T16:53:32+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2023-08-21T11:31:56+00:00"
+    "LastCommitDate": "2023-10-02T16:53:32+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2049,6 +2121,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-08-21T11:31:56+00:00"
+    "LastCommitDate": "2023-10-04T09:13:19+00:00"
   }
 ]

@@ -222,6 +222,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GravityMagneticAcquisitionSurvey.1.0.0](GravityMagneticAcquisitionSurvey.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | DrillActivity[].OperatorID | many (as array) |  |
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | DrillActivity[].ServiceProviderID | many (as array) |  |
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | CustomerId | one |  |
@@ -290,15 +291,19 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [Rig.1.2.0](Rig.1.2.0.md) | OwnerID | one |  |
 | Referred to by | [Risk.1.0.0](Risk.1.0.0.md) | AffectedPersonnel | one |  |
 | Referred to by | [Risk.1.1.0](Risk.1.1.0.md) | AffectedPersonnel | one |  |
+| Referred to by | [Risk.1.2.0](Risk.1.2.0.md) | AffectedPersonnel | one |  |
 | Referred to by | [RockImage.1.0.0](../work-product-component/RockImage.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [RockImage.1.1.0](../work-product-component/RockImage.1.1.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [RockImage.1.2.0](../work-product-component/RockImage.1.2.0.md) | ServiceCompanyID | one |  |
+| Referred to by | [RockImage.1.3.0](../work-product-component/RockImage.1.3.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [RockSample.1.0.0](RockSample.1.0.0.md) | SampleOwnerID | one |  |
 | Referred to by | [RockSample.1.1.0](RockSample.1.1.0.md) | SampleOwnerID | one |  |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | AnalysisOrganisationID | one |  |
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | AnalysisOrganisationID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | AnalysisOrganisationID | one |  |
 | Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | AnalysisOrganisationID | one |  |
+| Referred to by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | LaboratoryIDs[] | many (as array) |  |
+| Referred to by | [SamplesAnalysis.1.0.0](../work-product-component/SamplesAnalysis.1.0.0.md) | LaboratoryIDs[] | many (as array) |  |
 | Referred to by | [SurveyProgram.1.0.0](SurveyProgram.1.0.0.md) | SurveySections[].SurveyCompanyID | many (as array) |  |
 | Referred to by | [SurveyProgram.1.1.0](SurveyProgram.1.1.0.md) | SurveySections[].SurveyCompanyID | many (as array) |  |
 | Referred to by | [SurveyProgram.1.2.0](SurveyProgram.1.2.0.md) | SurveySections[].SurveyCompanyID | many (as array) |  |

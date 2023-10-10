@@ -13,10 +13,11 @@ class SemanticVersionComparison(object):
         self.young_entity, self.young_versions, self.young_versions_s = self.__splitter(os.path.basename(young_file))
 
     def is_versioned(self):
-        return self.older_entity == self.young_entity
+        return self.older_entity != '' and self.young_entity != ''
 
     def report_context(self) -> str:
-        return f"{self.older_entity}.{'.'.join(self.older_versions_s)} -> {'.'.join(self.young_versions_s)}"
+        return (f"{self.older_entity}.{'.'.join(self.older_versions_s)} -> "
+                f"{self.young_entity}.{'.'.join(self.young_versions_s)}")
 
     @staticmethod
     def compare(item1, item2) -> int:

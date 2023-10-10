@@ -67,6 +67,8 @@ GeoPoliticalEntity  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRule
 GeoPoliticalEntity  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 GeometricTargetSet  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 GeometricTargetSet  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 HoleSection  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 HoleSection  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 IsolatedInterval  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
@@ -103,6 +105,8 @@ RockSample  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 RockSample  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 RockVolumeFeature  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 RockVolumeFeature  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+Sample  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+Sample  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 Seismic3DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
@@ -215,6 +219,10 @@ RockImage  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 RockImage  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 RockSampleAnalysis  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 RockSampleAnalysis  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+SamplesAnalysesReport  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+SamplesAnalysesReport  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+SamplesAnalysis  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+SamplesAnalysis  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 SealedSurfaceFramework  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 SealedSurfaceFramework  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 SealedVolumeFramework  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID

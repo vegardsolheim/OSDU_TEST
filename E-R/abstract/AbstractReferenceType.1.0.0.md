@@ -87,6 +87,8 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [AdditiveType.1.0.0](../reference-data/AdditiveType.1.0.0.md) | allOf | one |  |
 | Included by | [AdditiveType.1.0.1](../reference-data/AdditiveType.1.0.1.md) | allOf | one |  |
 | Included by | [AgreementType.1.0.0](../reference-data/AgreementType.1.0.0.md) | allOf | one |  |
+| Included by | [AirborneClearanceMethod.1.0.0](../reference-data/AirborneClearanceMethod.1.0.0.md) | allOf | one |  |
+| Included by | [AirborneInstrumentation.1.0.0](../reference-data/AirborneInstrumentation.1.0.0.md) | allOf | one |  |
 | Included by | [AliasNameType.1.0.0](../reference-data/AliasNameType.1.0.0.md) | allOf | one |  |
 | Included by | [AliasNameTypeClass.1.0.0](../reference-data/AliasNameTypeClass.1.0.0.md) | allOf | one |  |
 | Included by | [AnisotropyType.1.0.0](../reference-data/AnisotropyType.1.0.0.md) | allOf | one |  |
@@ -179,6 +181,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ExternalUnitOfMeasure.1.0.0](../reference-data/ExternalUnitOfMeasure.1.0.0.md) | allOf | one |  |
 | Included by | [ExternalUnitQuantity.1.0.0](../reference-data/ExternalUnitQuantity.1.0.0.md) | allOf | one |  |
 | Included by | [FacetRole.1.0.0](../reference-data/FacetRole.1.0.0.md) | allOf | one |  |
+| Included by | [FacetRole.1.1.0](../reference-data/FacetRole.1.1.0.md) | allOf | one |  |
 | Included by | [FacetType.1.0.0](../reference-data/FacetType.1.0.0.md) | allOf | one |  |
 | Included by | [FacilityEventType.1.0.0](../reference-data/FacilityEventType.1.0.0.md) | allOf | one |  |
 | Included by | [FacilityStateType.1.0.0](../reference-data/FacilityStateType.1.0.0.md) | allOf | one |  |
@@ -218,6 +221,8 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [GrainSizeAnalysisMethod.1.0.0](../reference-data/GrainSizeAnalysisMethod.1.0.0.md) | allOf | one |  |
 | Included by | [GrainSizeClassification.1.0.0](../reference-data/GrainSizeClassification.1.0.0.md) | allOf | one |  |
 | Included by | [GrainSizeClassificationScheme.1.0.0](../reference-data/GrainSizeClassificationScheme.1.0.0.md) | allOf | one |  |
+| Included by | [GravityMagneticAcquisitionPlatform.1.0.0](../reference-data/GravityMagneticAcquisitionPlatform.1.0.0.md) | allOf | one |  |
+| Included by | [GravityMagneticDataAcquisitionType.1.0.0](../reference-data/GravityMagneticDataAcquisitionType.1.0.0.md) | allOf | one |  |
 | Included by | [HeaderKeyName.1.0.0](../reference-data/HeaderKeyName.1.0.0.md) | allOf | one |  |
 | Included by | [IjkCellFace.1.0.0](../reference-data/IjkCellFace.1.0.0.md) | allOf | one |  |
 | Included by | [ImageLightingCondition.1.0.0](../reference-data/ImageLightingCondition.1.0.0.md) | allOf | one |  |
@@ -230,7 +235,11 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [InSARPolarisation.1.0.0](../reference-data/InSARPolarisation.1.0.0.md) | allOf | one |  |
 | Included by | [InSARProcessingType.1.0.0](../reference-data/InSARProcessingType.1.0.0.md) | allOf | one |  |
 | Included by | [InterpolationMethod.1.0.0](../reference-data/InterpolationMethod.1.0.0.md) | allOf | one |  |
+| Included by | [IsolatedIntervalCementOption.1.0.0](../reference-data/IsolatedIntervalCementOption.1.0.0.md) | allOf | one |  |
+| Included by | [IsolatedIntervalClassification.1.0.0](../reference-data/IsolatedIntervalClassification.1.0.0.md) | allOf | one |  |
+| Included by | [IsolatedIntervalIsolationMechanism.1.0.0](../reference-data/IsolatedIntervalIsolationMechanism.1.0.0.md) | allOf | one |  |
 | Included by | [IsolatedIntervalType.1.0.0](../reference-data/IsolatedIntervalType.1.0.0.md) | allOf | one |  |
+| Included by | [IsolatedIntervalZoneAccessMechanism.1.0.0](../reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.md) | allOf | one |  |
 | Included by | [KDirectionType.1.0.0](../reference-data/KDirectionType.1.0.0.md) | allOf | one |  |
 | Included by | [LaheeClass.1.0.0](../reference-data/LaheeClass.1.0.0.md) | allOf | one |  |
 | Included by | [LegalStatus.1.0.0](../reference-data/LegalStatus.1.0.0.md) | allOf | one |  |
@@ -266,6 +275,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ParameterType.1.0.0](../reference-data/ParameterType.1.0.0.md) | allOf | one |  |
 | Included by | [ParentMatchingRuleSets.1.0.0](../reference-data/ParentMatchingRuleSets.1.0.0.md) | allOf | one |  |
 | Included by | [ParentMatchingRuleSets.1.1.0](../reference-data/ParentMatchingRuleSets.1.1.0.md) | allOf | one |  |
+| Included by | [ParentMatchingRuleSets.1.2.0](../reference-data/ParentMatchingRuleSets.1.2.0.md) | allOf | one |  |
 | Included by | [PerforationCentralizationMethodType.1.0.0](../reference-data/PerforationCentralizationMethodType.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationConveyedMethod.1.0.0](../reference-data/PerforationConveyedMethod.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationGunCarrierCategory.1.0.0](../reference-data/PerforationGunCarrierCategory.1.0.0.md) | allOf | one |  |
@@ -347,7 +357,11 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [RockImageType.1.0.0](../reference-data/RockImageType.1.0.0.md) | allOf | one |  |
 | Included by | [RockSampleAnalysisType.1.0.0](../reference-data/RockSampleAnalysisType.1.0.0.md) | allOf | one |  |
 | Included by | [RockSampleType.1.0.0](../reference-data/RockSampleType.1.0.0.md) | allOf | one |  |
+| Included by | [SampleAnalysisFamily.1.0.0](../reference-data/SampleAnalysisFamily.1.0.0.md) | allOf | one |  |
+| Included by | [SampleAnalysisSubFamily.1.0.0](../reference-data/SampleAnalysisSubFamily.1.0.0.md) | allOf | one |  |
+| Included by | [SampleAnalysisType.1.0.0](../reference-data/SampleAnalysisType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleOrientationType.1.0.0](../reference-data/SampleOrientationType.1.0.0.md) | allOf | one |  |
+| Included by | [SamplesAnalysisCategoryTag.1.0.0](../reference-data/SamplesAnalysisCategoryTag.1.0.0.md) | allOf | one |  |
 | Included by | [SatelliteGeometry.1.0.0](../reference-data/SatelliteGeometry.1.0.0.md) | allOf | one |  |
 | Included by | [SatelliteMission.1.0.0](../reference-data/SatelliteMission.1.0.0.md) | allOf | one |  |
 | Included by | [SaturationMethodType.1.0.0](../reference-data/SaturationMethodType.1.0.0.md) | allOf | one |  |

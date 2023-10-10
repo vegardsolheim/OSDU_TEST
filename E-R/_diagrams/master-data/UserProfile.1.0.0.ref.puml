@@ -29,6 +29,11 @@ left to right direction
 class "UserProfile" <<master-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
+class "Risk" <<master-data>> {
+Mitigations[].ResponsiblesByReferenceIDs[]
+Preventions[].ResponsiblesByReferenceIDs[]
+RiskResponsiblesByReferenceIDs[]
+}
 class "UserProfile" <<master-data>> {
 UserProfilePredecessorID
 }

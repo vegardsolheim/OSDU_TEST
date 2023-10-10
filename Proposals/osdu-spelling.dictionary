@@ -49,6 +49,7 @@ bluware
 bomford
 boolean
 bottomhole
+bp
 bsee
 bulkley
 bushing
@@ -127,6 +128,7 @@ disambiguates
 discoverability
 discretisation
 discretised
+divisor
 dlis
 dms
 dotnet
@@ -159,6 +161,7 @@ env
 envisat
 epc
 epsg
+equinor
 erathem
 erosional
 esd
@@ -194,7 +197,9 @@ geomorphology
 geosteering
 goc
 gp
+gps
 gr
+gradiometry
 grav
 greencyn
 grouptype
@@ -221,6 +226,7 @@ html
 http
 https
 hv
+hyphens
 iadc
 iana
 iaxis
@@ -394,6 +400,7 @@ proj
 projjson
 prototyped
 pswc
+pt
 pv
 pvt
 pwd
@@ -430,6 +437,7 @@ rulebase
 ruleset
 s
 sarid
+scal
 scalability
 schemas
 schlumberger
@@ -462,6 +470,7 @@ sq
 sqrt
 srd
 srn
+srtm
 ss
 ssl
 st
@@ -483,6 +492,7 @@ subsamples
 subsea
 superclass
 sv
+swellable
 t
 tabular
 taxa
@@ -524,6 +534,7 @@ tvdss
 twt
 uad
 uint
+uncemented
 uncompressed
 unconformable
 unconformity

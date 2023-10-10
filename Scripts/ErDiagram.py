@@ -237,7 +237,7 @@ class PumlHelper(object):
         process = subprocess.Popen(command, cwd=Constants.SCHEMA_ROOT, shell=True,
                                    stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
         response, errors = process.communicate()
-        if errors:
+        if process.returncode and errors:  # we can ignore warnings
             path = PumlHelper.__puml_to_png_path(path)
             os.remove(path)
             raise FatalOsduComposerException(f'E-R image creation failed, image removed.\n{errors}')

@@ -174,6 +174,7 @@ The type of well activity being conducted.
 | Referred to by | [WellActivity.1.0.0](../master-data/WellActivity.1.0.0.md) | WellActivityType | one |  |
 | Referred to by | [WellActivity.1.1.0](../master-data/WellActivity.1.1.0.md) | WellActivityType | one |  |
 | Referred to by | [WellActivity.1.2.0](../master-data/WellActivity.1.2.0.md) | WellActivityType | one |  |
+| Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | WellboreCosts[].ActivityTypeID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
