@@ -4,6 +4,14 @@
 
 # Milestone 22 Migration
 
+## reference-data Group Type
+
+* [Content change in osdu:wks:reference-data--SampleAnalysisType:1.0.0](reference-data--SampleAnalysisType.1.0.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
 ---
 
 # Links

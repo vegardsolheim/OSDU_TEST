@@ -1551,7 +1551,7 @@
     "kind": "reference-data--SampleAnalysisType:1.0.0",
     "Key": "SampleAnalysisType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisType.1.0.0.json",
-    "LastCommitDate": "2023-10-06T07:32:17+00:00"
+    "LastCommitDate": "2023-10-10T12:03:36+00:00"
   },
   {
     "kind": "reference-data--SampleOrientationType:1.0.0",
