@@ -39,11 +39,13 @@ abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
 CementJob  →  VerticalMeasurement.VerticalCRSID
 Coring  →  VerticalMeasurement.VerticalCRSID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalCRSID
+GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.VerticalCRSID
 HoleSection  →  VerticalMeasurement.VerticalCRSID
 IsolatedInterval  →  VerticalMeasurement.VerticalCRSID
 PPFGDataset  →  VerticalMeasurement.VerticalCRSID
 PerforationInterval  →  VerticalMeasurement.VerticalCRSID
 PerforationJob  →  VerticalMeasurement.VerticalCRSID
+RockImage  →  VerticalMeasurement.VerticalCRSID
 RockSample  →  VerticalMeasurement.VerticalCRSID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalCRSID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalCRSID
@@ -94,6 +96,8 @@ GeoPoliticalEntity  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferen
 GeoPoliticalEntity  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 GeometricTargetSet  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 GeometricTargetSet  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GravityMagneticAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+GravityMagneticAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 HoleSection  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 HoleSection  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 IsolatedInterval  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
@@ -130,6 +134,8 @@ RockSample  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystem
 RockSample  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 RockVolumeFeature  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 RockVolumeFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Sample  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Sample  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Seismic2DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 Seismic2DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Seismic3DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
@@ -200,6 +206,8 @@ SeismicLineGeometry  →  LastLocation.AsIngestedCoordinates.CoordinateReference
 SeismicLineGeometry  →  LastLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.CoordinateReferenceSystemID
 SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicTraceNavigation  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicTraceNavigation  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Wellbore  →  GeographicBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 Wellbore  →  GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
@@ -372,6 +380,14 @@ RockSampleAnalysis  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSy
 RockSampleAnalysis  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 RockSampleAnalysis  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 RockSampleAnalysis  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SamplesAnalysesReport  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+SamplesAnalysesReport  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SamplesAnalysesReport  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+SamplesAnalysesReport  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SamplesAnalysis  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+SamplesAnalysis  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SamplesAnalysis  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+SamplesAnalysis  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SealedSurfaceFramework  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 SealedSurfaceFramework  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SealedSurfaceFramework  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
@@ -499,6 +515,9 @@ VerticalCoordinateReferenceSystemID
 }
 package "master-data Entities" as MasterData <<frame>>
 {
+class "GravityMagneticAcquisitionSurvey" <<master-data>> {
+VerticalCoordinateReferenceSystemID
+}
 class "Well" <<master-data>> {
 DefaultVerticalCRSID
 }

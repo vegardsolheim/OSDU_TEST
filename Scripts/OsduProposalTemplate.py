@@ -395,7 +395,7 @@ class OsduProposalTemplate(object):
             },
             "I": {
                 "no": 8,
-                self.T_HDR_NAM: "",
+                self.T_HDR_NAM: Pc.HDR_OBJ[Pc.HDR_SUPERSEDING_KIND],
                 self.T_HDR_FMT: self.ty_hdr_fmt,
                 self.R_HDR_NAM: "Example",
                 self.R_HDR_FMT: self.r_hdr_blu,

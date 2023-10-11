@@ -795,21 +795,22 @@ class Report(object):
 
     @staticmethod
     def __add_superseded_note(entity, md_path, lines):
-        superseded = EntityDependencies.ENTITY_DEPENDENCIES[entity].get(Constants.SUPERSEDED_BY)
-        latest_superseded = EntityDependencies.ENTITY_DEPENDENCIES[entity].get(Constants.SUPERSEDED_BY_LATEST)
+        superseded = EntityDependencies.ENTITY_DEPENDENCIES.get(entity, {}).get(Constants.SUPERSEDED_BY)
+        latest_superseded = EntityDependencies.ENTITY_DEPENDENCIES.get(entity, {}).get(Constants.SUPERSEDED_BY_LATEST)
         if superseded and superseded != entity and superseded in EntityDependencies.ENTITY_DEPENDENCIES:
-            f_entity = entity.split(Constants.SEPARATOR_UNESCAPED)[-1]
-            rel_s_md, s_kd = Report.__get_superseded_md_and_kind(f_entity, superseded, md_path)
+            rel_s_md, s_kd = Report.__get_superseded_md_and_kind(superseded, md_path)
             line = f'* **Superseded by** &rarr; [`{s_kd}`]({rel_s_md})'
             if latest_superseded and latest_superseded != superseded:
-                rel_s_md, s_kd = Report.__get_superseded_md_and_kind(f_entity, latest_superseded, md_path)
+                rel_s_md, s_kd = Report.__get_superseded_md_and_kind(latest_superseded, md_path)
                 line = f'{line}; **latest version**  &rarr; [`{s_kd}`]({rel_s_md})'
             lines.append(line)
 
     @staticmethod
-    def __get_superseded_md_and_kind(f_entity, superseded, md_path):
-        f_superseded = superseded.split(Constants.SEPARATOR_UNESCAPED)[-1]
-        s_md = md_path.replace(f_entity, f_superseded)
+    def __get_superseded_md_and_kind(superseded, md_path):
+        superseded_gt = superseded.split(Constants.SEPARATOR_UNESCAPED)[0]
+        superseded_en = superseded.split(Constants.SEPARATOR_UNESCAPED)[-1]
+        root = os.path.dirname(os.path.dirname(md_path))
+        s_md = os.path.join(root, superseded_gt, superseded_en + '.md')
         rel_s_md = pathlib.Path(os.path.relpath(s_md, os.path.dirname(md_path))).as_posix()
         s_kd = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND, 'Error')
         return rel_s_md, s_kd

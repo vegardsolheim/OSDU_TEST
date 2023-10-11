@@ -163,6 +163,7 @@ class Constants(object):
                         DESCRIPTION: "The data block containing the kind-specific payload. The actual schema "
                                      "is defined by the 'kind', resolvable via the Schema Service."}
     DEPRECATED = 'DEPRECATED'
+    SUPERSEDING = 'SupersedingKind'
     # Manifest constants
     LEGAL_TAGS = ['{{LEGAL_TAG}}']
     OTHER_RELEVANT_COUNTRIES = [
@@ -197,6 +198,7 @@ class Constants(object):
     X_SCHEMA_SOURCE = 'x-osdu-schema-source'
     X_INHERITING_FROM = 'x-osdu-inheriting-from-kind'
     X_SUPPORTED_FORMATS = 'x-osdu-supported-file-formats'
+    X_OSDU_SUPERSEDING_KIND = 'x-osdu-superseding-kind'
     X_SIDE_CAR = 'x-osdu-side-car-type-to'
     ABSTRACT_SPATIAL_LOCATION = 'AbstractSpatialLocation'
     # ABSTRACTIONS is for schema generation; only add new abstractions (not existing ones)
@@ -383,6 +385,8 @@ class Constants(object):
                     element[Constants.GROUP_TYPE_LABEL] = group_type
                     if entity != Constants.ANY_OBJECT:
                         element[Constants.ENTITY_TYPE_LABEL] = entity
+                elif entity != Constants.ANY_OBJECT:
+                    element[Constants.ENTITY_TYPE_LABEL] = entity
                 if element:
                     decoration.append(copy.deepcopy(element))
         return decoration

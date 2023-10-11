@@ -51,6 +51,7 @@ FluidsProgram  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 FluidsReport  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 GeoPoliticalEntity  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 GeometricTargetSet  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+GravityMagneticAcquisitionSurvey  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 HoleSection  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 IsolatedInterval  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 ModelFeature  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
@@ -69,6 +70,7 @@ RigUtilization  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Risk  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 RockSample  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 RockVolumeFeature  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+Sample  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Seismic2DInterpretationSet  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Seismic3DInterpretationSet  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 SeismicAcquisitionSurvey  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
@@ -97,6 +99,7 @@ SeismicFieldTraceData  →  LiveTraceOutline.QualitativeSpatialAccuracyTypeID
 SeismicLineGeometry  →  FirstLocation.QualitativeSpatialAccuracyTypeID
 SeismicLineGeometry  →  LastLocation.QualitativeSpatialAccuracyTypeID
 SeismicTraceData  →  LiveTraceOutline.QualitativeSpatialAccuracyTypeID
+SeismicTraceNavigation  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Wellbore  →  GeographicBottomHoleLocation.QualitativeSpatialAccuracyTypeID
 Wellbore  →  ProjectedBottomHoleLocation.QualitativeSpatialAccuracyTypeID
 WorkProduct  →  SpatialArea.QualitativeSpatialAccuracyTypeID
@@ -181,6 +184,10 @@ RockImage  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 RockImage  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 RockSampleAnalysis  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 RockSampleAnalysis  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+SamplesAnalysesReport  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+SamplesAnalysesReport  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+SamplesAnalysis  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+SamplesAnalysis  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 SealedSurfaceFramework  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 SealedSurfaceFramework  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 SealedVolumeFramework  →  SpatialArea.QualitativeSpatialAccuracyTypeID

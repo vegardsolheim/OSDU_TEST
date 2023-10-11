@@ -19,6 +19,7 @@ from Scripts.SchemaInfo import SchemaInfo
 from Scripts.ProposalSheet import ProposalSheet
 from Scripts.EntityInfo import EntityInfo
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
+from Scripts.MigrationGuideInventory import MigrationGuideInventory
 
 
 class MigrationGuide(object):
@@ -34,8 +35,10 @@ class MigrationGuide(object):
     NO_REFERENCE_VALUE_CHANGES = '**_No Reference Value Changes._**'
     MANIFEST_SPREADSHEET = '# Value Spreadsheet and Manifest'
     GOVERNANCE_KEY = '* Reference value type, governance model: '
-    AUTO_UPDATE_SETTING = '[//]: # "The Schema property change table contains manual comments, which must be protected? (Yes/No):'
-    END_MANUAL_EDIT = '[//]: # "Please do not add any comments below this line. The following lines are auto-generated."'
+    AUTO_UPDATE_SETTING = \
+        '[//]: # "The Schema property change table contains manual comments, which must be protected? (Yes/No):'
+    END_MANUAL_EDIT = \
+        '[//]: # "Please do not add any comments below this line. The following lines are auto-generated."'
     END_SCHEMA_CHANGES = '[//]: # "End of section Schema Changes"'
     END_VALUE_CHANGES = '[//]: # "End of section Reference Data Changes"'
     BACK_TO_TOC = ['', '[Back to TOC](#TOC)', '', '---', '']
@@ -83,10 +86,11 @@ class MigrationGuide(object):
 
     def __create_template(self, old_md: str, new_md: str) -> str:
         path = os.path.join(self.milestone_folder, old_md)
+        new_group_type = new_md.split(Constants.SEPARATOR_UNESCAPED)[0]
         old_md = old_md.split(Constants.SEPARATOR_UNESCAPED)[-1]  # incoming value has embedded group-type, strip
         new_md = new_md.split(Constants.SEPARATOR_UNESCAPED)[-1]  # incoming value has embedded group-type, strip
         old_er_md = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, self.__group_type, old_md)
-        new_er_md = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, self.__group_type, new_md)
+        new_er_md = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, new_group_type, new_md)
         old_er_md = pathlib.Path(os.path.relpath(old_er_md, self.milestone_folder)).as_posix()
         new_er_md = pathlib.Path(os.path.relpath(new_er_md, self.milestone_folder)).as_posix()
         old_link = f'[{self.__old_kind}]({old_er_md})'
@@ -160,7 +164,8 @@ class MigrationGuide(object):
         if superseded not in EntityDependencies.ENTITY_DEPENDENCIES:  # happens for merged reference value lists
             return
         if superseded and (superseded != entity or force):
-            folder = os.path.dirname(md_path)
+            folder = os.path.join(os.path.dirname(os.path.dirname(md_path)),
+                                  superseded.split(Constants.SEPARATOR_UNESCAPED)[0])
             ev = os.path.basename(md_path)
             gt = os.path.basename(os.path.dirname(md_path))
             migration_guide = MigrationGuide.__find_migration_guide(f'{gt}{Constants.SEPARATOR_UNESCAPED}{ev}', force)
@@ -177,9 +182,11 @@ class MigrationGuide(object):
             superseded_md_path = os.path.join(folder, f'{entity}.{version}.md')
             if os.path.isfile(superseded_md_path):
                 old_property_doc, old_info = MigrationGuide.__read_property_doc(md_path,
-                                                                                Constants.REPORT_COLUMNS, md_path)
+                                                                                Constants.REPORT_COLUMNS,
+                                                                                md_path)
                 new_property_doc, new_info = MigrationGuide.__read_property_doc(superseded_md_path,
-                                                                                Constants.REPORT_COLUMNS, md_path)
+                                                                                Constants.REPORT_COLUMNS,
+                                                                                superseded_md_path)
                 breaking_changes, \
                     changed_properties, \
                     changed_info = MigrationGuide.__changed_properties(old_property_doc, old_info,
@@ -203,8 +210,10 @@ class MigrationGuide(object):
         return False
 
     @staticmethod
-    def __changed_properties(old_property_doc: dict[str, str], old_info: dict[str, str],
-                             new_property_doc: dict[str, str], new_info: dict[str, str]) -> Tuple[list[str], list[str], list[str]]:
+    def __changed_properties(old_property_doc: dict[str, str],
+                             old_info: dict[str, str],
+                             new_property_doc: dict[str, str],
+                             new_info: dict[str, str]) -> Tuple[list[str], list[str], list[str]]:
         breaking = []
         lines = []
         info_lines = []
@@ -277,8 +286,8 @@ class MigrationGuide(object):
             for i, label in enumerate(Constants.REPORT_COLUMNS)
             if old_cells[i + 1] != new_cells[i + 1]
         ]
-        if Constants.REPORT_COLUMNS[1] in changes :
-            if  len(changes) == 1:
+        if Constants.REPORT_COLUMNS[1] in changes:
+            if len(changes) == 1:
                 return ''  # the only change is in the included fragment version, skip
             for i, change in enumerate(changes):
                 if change == Constants.REPORT_COLUMNS[1]:
@@ -428,6 +437,58 @@ class MigrationGuide(object):
                 table.append(old_changes[key])
             else:
                 table.append(new_line)
+
+    @staticmethod
+    def prepare_milestone_folder(next_milestone: str):
+        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.MIGRATION_FOLDER, next_milestone, 'README.md')
+        if not os.path.isfile(path):
+            lines = MigrationGuide.__milestone_readme_header(next_milestone)
+            lines.extend(MigrationGuide.__milestone_readme_footer())
+            Utility.save_md(lines, path)
+
+    @staticmethod
+    def __milestone_readme_header(milestone: str) -> list[str]:
+        return ['<a name="TOC"></a>', '', '[[_TOC_]]', '', f'# Milestone {milestone[1:]} Migration']
+
+    @staticmethod
+    def __milestone_readme_footer() -> list[str]:
+        return ['', '---', '', '# Links', '',
+                '* [Back to TOC](#TOC)', '* [Back to Migration Guides](../README.md)',
+                '* [Back to Guides](../../README.md)']
+
+    @staticmethod
+    def milestone_readme():
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
+        if not MigrationGuideInventory.INVENTORY:
+            MigrationGuideInventory()
+        MigrationGuide.get_milestone_folder()
+        ms = os.path.basename(MigrationGuide.CURRENT_MILESTONE)
+        lines = MigrationGuide.__milestone_readme_header(ms)
+        files = Utility.find_files([*Constants.MIGRATION_FOLDER, ms], Constants.SCHEMA_ROOT, '*.md')
+        type_dict = {}
+        for file in sorted(files):
+            bn = os.path.basename(file)
+            if Constants.SEPARATOR_UNESCAPED in bn:
+                parts = bn.split(Constants.SEPARATOR_UNESCAPED)
+                gt_members = type_dict.get(parts[0], [])
+                gt_members.append(bn)
+                type_dict[parts[0]] = gt_members
+        for key, entities in type_dict.items():
+            lines.extend(['', f'## {key} Group Type', ''])
+            for entity in entities:
+                text = MigrationGuide.__migration_info(entity)
+                lines.append(f'* [{text}]({entity})')
+            lines.extend(['', '---', '', '[Back to TOC](#TOC)'])
+        lines.extend(MigrationGuide.__milestone_readme_footer())
+        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.MIGRATION_FOLDER, MigrationGuide.CURRENT_MILESTONE,
+                            'README.md')
+        Utility.save_md(lines, path)
+
+    @staticmethod
+    def __migration_info(entity: str) -> str:
+        key = entity.replace(".md", "")
+        return MigrationGuideInventory.get_migration_info(key)
 
 
 class ReferenceValueChanges(object):
@@ -610,6 +671,7 @@ class ChangeReport(object):
             if community_repo.ok:
                 self.lines.extend(community_repo.report())
                 self.last_upd = community_repo.last_update_date()
+                self.next_milestone = community_repo.next_milestone_tag('Milestone')
                 self.report_dir_w_date = os.path.dirname(self.__get_change_report_path_with_date(self.last_upd))
             self.__load_reference_schema_paths()
             self.__load_local_schema_paths()
@@ -631,7 +693,6 @@ class ChangeReport(object):
         all_files = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT)
         e_to_md = EntityTypeToMarkdown()
         last_gty = ''
-        older = ''
         summary_new = []
         summary_chg = []
         for file in sorted(all_files):
@@ -649,8 +710,8 @@ class ChangeReport(object):
                 SchemaInfo.set_schema_status(kind, review_status)
                 self.local_schemas[kind] = file
             status_loc = SchemaInfo.get_schema_status(kind)
+            older = self.__get_older_sem_version_file(kind)
             sem_version_report = self.__check_semantic_version(older, file)
-            older = file
             gty = os.path.basename(os.path.dirname(file))
             if gty != last_gty:
                 self.lines.extend(['', f'# `{gty}` Schemas', '', self.TBL_FMT.format(*self.TBL_HEADERS),
@@ -712,7 +773,8 @@ class ChangeReport(object):
         comparer = SemanticVersionComparison(older, younger)
         if older != '' and comparer.is_versioned():
             kind = Constants.kind_from_file_path(younger)
-            skip = SchemaInfo.is_in_remote(kind)
+            skip = SchemaInfo.is_in_remote(kind) or os.path.dirname(older) != os.path.dirname(younger)
+            msg = '; group-type migration' if os.path.dirname(older) != os.path.dirname(younger) else ''
             action = 'Skipping' if skip else 'Checking'
             print(f'{action} {comparer.report_context()}')
             Logger.stage_info_push(f'{action} {comparer.report_context()}')
@@ -726,7 +788,7 @@ class ChangeReport(object):
                 ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, file_path)
                 result = '; {}<br />{}'.format(result.replace('->', '&rarr;'), all_errors.replace('\n', '<br />'))
             else:
-                result = '; Conformal with semantic versioning'
+                result = msg or '; Conformal with semantic versioning'
             MigrationGuide(older, younger)
             Logger.stage_info_pop()
         return result
@@ -734,7 +796,7 @@ class ChangeReport(object):
     @staticmethod
     def __trace_to_source_schema(generated_path: str) -> str:
         gt = os.path.basename(os.path.dirname(generated_path))
-        xls  = os.path.splitext(os.path.basename(generated_path))[0] + Constants.EXCEL_EXTENSION
+        xls = os.path.splitext(os.path.basename(generated_path))[0] + Constants.EXCEL_EXTENSION
         if gt == Constants.REFERENCE_DATA_GROUP_TYPE:
             xls = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{xls}'
         xls = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, gt, xls)
@@ -762,9 +824,11 @@ class ChangeReport(object):
                      (i + 2 < len(content) and (content[i + 2].startswith(search_lnk)))):
                 return  # we found a header already
         content.extend(
-            ['\n', '\n', search_hdr + '\n', '\n', search_lnk + '\n'])  # add a header and link to the new change report
+            ['\n', '\n', f'{search_hdr} (towards {self.next_milestone})' + '\n',
+             '\n', search_lnk + '\n'])  # add a header and link to the new change report
         with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines(''.join(content))
+        MigrationGuide.prepare_milestone_folder(self.next_milestone)
 
     def __analyse(self, kind: str, schema: dict) -> str:
         self.home_group_type = EntityInfo.from_kind(kind).group_type
@@ -889,11 +953,26 @@ class ChangeReport(object):
         if write_md:
             Utility.save_md(lines, path)
 
+    def __get_older_sem_version_file(self, kind: str) -> str:
+        kind_key = '.'.join(kind.split(':')[2:])
+        if Constants.SEPARATOR_UNESCAPED not in kind_key:
+            kind_key = f'{Constants.ABSTRACT}{Constants.SEPARATOR_UNESCAPED}{kind_key}'
+        for key, dep in self.dependencies.items():
+            if dep.get(Constants.SUPERSEDED_BY, '') == kind_key:
+                gt = key.split(Constants.SEPARATOR_UNESCAPED)[0]
+                en = f'{key.split(Constants.SEPARATOR_UNESCAPED)[-1]}{Constants.JSON_EXTENSION}'
+                file = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, gt, en)
+                if os.path.isfile(file):
+                    return file
+                else:
+                    return ''
+        return ''
+
 
 if __name__ == '__main__':
     # MigrationGuide('osdu:wks:work-product-component--FormationIntegrityTest:1.1.0', 'osdu:wks:work-product-component--FormationIntegrityTest:1.2.0')
     # MigrationGuide.update_guide('work-product-component--FormationIntegrityTest.1.1.0',
     #                             'C:\\Users\\gehrmann\\git_repos\\PyCharm\\osdu-schema\\E-R\\work-product-component\\FormationIntegrityTest.1.1.0.md', True)
-    MigrationGuide.update_guide('work-product-component--DataQuality.1.3.0',
-                                'C:\\Users\\gehrmann\\git_repos\\PyCharm\\osdu-schema\\E-R\\work-product-component\\DataQuality.1.3.0.md')
+    MigrationGuide.update_guide('work-product-component--TubularAssembly.1.3.0',
+                                '/Users/tomg/PycharmProjects/schema/E-R/work-product-component/TubularAssembly.1.3.0.md')
     # ChangeReport.update_change_report_links()

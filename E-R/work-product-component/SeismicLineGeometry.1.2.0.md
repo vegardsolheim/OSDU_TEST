@@ -16,6 +16,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 * Link to &rarr; [Generated Schema SeismicLineGeometry.1.2.0.json](../../Generated/work-product-component/SeismicLineGeometry.1.2.0.json)
 * Link to &rarr; [Community Schema Registration Resource SeismicLineGeometry.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/SeismicLineGeometry.1.2.0.json)
 * Link to &rarr; [Example Record SeismicLineGeometry.1.2.0.json](../../Examples/work-product-component/SeismicLineGeometry.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Seismic Line Geometry 'Content'](../../Examples/WorkedExamples/Seismic2DLineNavigation/README.md)
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -300,6 +301,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 | Referred to by | [SeismicTraceData.1.4.0](SeismicTraceData.1.4.0.md) | SeismicLineGeometryID | one |  |
 | Referred to by | [SeismicTraceData.1.5.0](SeismicTraceData.1.5.0.md) | SeismicLineGeometryID | one |  |
 | Referred to by | [SeismicTraceData.1.5.1](SeismicTraceData.1.5.1.md) | SeismicLineGeometryID | one |  |
+| Referred to by | [SeismicTraceNavigation.1.0.0](../content/SeismicTraceNavigation.1.0.0.md) | OriginalSeismicLineGeometryID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |

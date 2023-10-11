@@ -180,10 +180,35 @@ It is important to understand the relationships between
 seismic SEG-Y files are represented by a
 dataset, [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.2.0.md).
 
+
+#### 9.7.1.1 Recommended FileSource Specifications
+
+The dataset candidates for SeismicTraceData content are 
+* [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.2.0.md)
+* [dataset--FileCollection.Bluware.OpenVDS](../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.1.0.md)
+* [dataset--FileCollection.Slb.OpenZGY](../../E-R/dataset/FileCollection.Slb.OpenZGY.1.1.0.md)
+
+and
+* [dataset--FileCollection.SEGD](../../E-R/dataset/FileCollection.SEGD.1.1.0.md)
+* [dataset--FileCollection.SEGA](../../E-R/dataset/FileCollection.SEGA.1.0.0.md)
+* [dataset--FileCollection.SEGB](../../E-R/dataset/FileCollection.SEGB.1.0.0.md)
+
+All include the [AbstractFileCollection](../../E-R/abstract/AbstractFileCollection.1.0.0.md) schema fragment with
+`data.DatasetProperties.FileSourceInfos[]` - although most of the time there will only be one, single 'file'. The file
+collection opens for more than one 'file' reference; cases like that may have been caused by file size limitations or
+multipart 2D seismic files.
+
+**Recommendation:**
+> * Each element in `data.DatasetProperties.FileSourceInfos[]` should have a `FileSource` that is a full path 
+> (`startswith("sd://"`).
+> * Alternatively, `data.DatasetProperties.FileSourceInfos[]` can have a `FileSource` that is relative 
+> (`startswith("./")`). In that case, it should be prefixed/joined with `data.DatasetProperties.FileCollectionPath` to 
+> construct the full path.
+
+#### 9.7.1.2 Textual Header Recommendation
+
 Standard SEG-Y comes with a textual header, which often contains important contextual information. This text should be
 made available to Search.
-
-#### 9.7.1.1 Textual Header Recommendation
 
 > * The conventional EBCDIC header (3200 bytes) should be extracted into **_one single string_** into
 the `data.TextualFileHeader[]` string array. The EBCDIC header should be the first element in that array.
@@ -195,7 +220,7 @@ stanzas **shall be concatenated into a single string**. Formatting of the string
 > * Due to the limited size of records in Storage service, SEG-Y parsers should **truncate** the `data.TextualFileHeader[]`
     to a maximum of 100 stanzas à 3200 bytes.
 
-#### 9.7.1.2 SEG-Y Parsing Challenges
+#### 9.7.1.3 SEG-Y Parsing Challenges
 
 OSDU's goal is to keep content in their original state, if possible. For SEG-Y data, especially when using revision 0, a
 number of challenges arise. Sometimes the trace header values required for correct consumption of the SeismicTraceData
@@ -280,6 +305,38 @@ has `data.PrecedingTimeLapseSurveyID` referring to the preceding survey.
 
 Please refer to the WorkedExamples section for further details:
 * [Seismic 4D](../../Examples/WorkedExamples/Seismic4D/README.md)
+
+## 9.10 Non-Seismic Geophysics 
+
+Non-seismic geophysical methods and schemas are gradually being introduced into the OSDU Data Platform, beginning with
+the [Gravity Magnetic Acquisition Survey](../../E-R/master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) master-data
+schema.
+
+A Gravity Magnetic Acquisition Survey record captures the information related to a particular gravity, including gravity
+gradiometry, and magnetic geophysical acquisition survey. Information captured includes properties related to the
+overall acquisition project activity, such as financial and human resources information, location, spatial and technical
+assurance information, and gravity and magnetic survey acquisition specific properties such as:
+* an array of data acquisition types, for example gravity, gradiometry, and magnetic, 
+* the platform method, such as land, airborne, marine, satellite and wellbore, 
+* the details of all the equipment used to acquire the geophysical data and 
+* the flying parameters for airborne surveys.
+
+Relationships to other objects can be seen in the figure below and
+include; [SeismicAcquisitionSurvey](../../E-R/master-data/SeismicAcquisitionSurvey.1.4.0.md) record, applicable when
+gravity and magnetic surveys are carried out at the same time as a seismic survey, typically through a marine platform,
+and a [Wellbore](../../E-R/master-data/Wellbore.1.5.0.md) record, applicable when gravity and magnetic surveys are
+acquired from a borehole or wellbore platform. When a wellbore survey is acquired the included
+wellbore [VerticalMeasurement](../../E-R/abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) properties may also be
+required to be captured to identify the zero datum for that survey.
+
+Time-lapse or 4D acquisition surveys are accommodated by populating the `PrecedingTimeLapseSurveyID` property. This
+property identifies the preceding Gravity Magnetic Acquisition Survey by the `GravityMagneticAcquisitionSurveyID`. The
+first survey record in the sequence has an empty or absent `PrecedingTimeLapseSurveyID` property.
+
+![GravityMagnetic](../../Examples/WorkedExamples/GravityMagnetic/AcquisitionSurvey/illustrations/GravMag_Overview_WorkedExample.png)
+
+Please refer to the WorkedExamples section for further details:
+* [GravityMagneticAcquisitionSurvey](../../Examples/WorkedExamples/GravityMagnetic/AcquisitionSurvey/README.md)
 
 ---
 

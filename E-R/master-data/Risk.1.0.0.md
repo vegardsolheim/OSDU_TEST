@@ -9,7 +9,7 @@ Possible risk potentially encountered during the run of a drilling program or a 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Risk:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:master-data--Risk:1.1.0`](Risk.1.1.0.md)
+* **Superseded by** &rarr; [`osdu:wks:master-data--Risk:1.1.0`](Risk.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--Risk:1.2.0`](Risk.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--Risk:1.0.0` &rarr; `osdu:wks:master-data--Risk:1.1.0`](../../Guides/MigrationGuides/M19/master-data--Risk.1.0.0.md)
 * Link to &rarr; Proposal workbook [Risk.1.0.0.xlsx](../../Proposals/master-data/Risk.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Risk.1.0.0.json](../../Authoring/master-data/Risk.1.0.0.json)
@@ -220,7 +220,7 @@ Possible risk potentially encountered during the run of a drilling program or a 
 |data.NetProbability| |number|optional|Net Probability|Assumes PREVENTION AND MITIGATION barriers are in place to manage the risk event|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NetRiskScore| |number|optional|Net Score|Assumes PREVENTION AND MITIGATION barriers are in place to manage the risk event  which is the combination of :  Net Severity * Net Probability|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RelatedRiskSetID &rarr; [PersistedCollection](../work-product-component/PersistedCollection.1.2.0.md)| |string|optional|Related RiskSet ID|Identifier of the Related Risks collection|<code>^[\w\-\.]+:work-product-component\-\-PersistedCollection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PersistedCollection](../work-product-component/PersistedCollection.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellboreID &rarr; [Wellbore](Wellbore.1.4.0.md)| |string|required|Wellbore ID|Identifier of the planned Wellbore|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.4.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellboreID &rarr; [Wellbore](Wellbore.1.5.0.md)| |string|required|Wellbore ID|Identifier of the planned Wellbore|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.5.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RiskStartDepth| |number|optional|Risk Start Depth|start depth of the risk interval. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RiskEndDepth| |number|optional|Risk End Depth|end depth of the risk interval. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 

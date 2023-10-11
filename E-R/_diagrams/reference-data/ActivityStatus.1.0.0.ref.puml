@@ -34,6 +34,8 @@ ConnectedSourceDataJob  →  ActivityStates[].ActivityStatusID
 ConnectedSourceDataJob  →  LastActivityState.ActivityStatusID
 ConnectedSourceRegistryEntry  →  ActivityStates[].ActivityStatusID
 ConnectedSourceRegistryEntry  →  LastActivityState.ActivityStatusID
+GravityMagneticAcquisitionSurvey  →  ActivityStates[].ActivityStatusID
+GravityMagneticAcquisitionSurvey  →  LastActivityState.ActivityStatusID
 Seismic2DInterpretationSet  →  ActivityStates[].ActivityStatusID
 Seismic2DInterpretationSet  →  LastActivityState.ActivityStatusID
 Seismic3DInterpretationSet  →  ActivityStates[].ActivityStatusID
@@ -50,6 +52,8 @@ Activity  →  ActivityStates[].ActivityStatusID
 Activity  →  LastActivityState.ActivityStatusID
 RockSampleAnalysis  →  ActivityStates[].ActivityStatusID
 RockSampleAnalysis  →  LastActivityState.ActivityStatusID
+SamplesAnalysis  →  ActivityStates[].ActivityStatusID
+SamplesAnalysis  →  LastActivityState.ActivityStatusID
 }
 }
 "Abstract" -->  "ActivityStatus"

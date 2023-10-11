@@ -23,6 +23,28 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for reference-data--CoordinateTransformation
+
+* Governing Domain: &rarr; [Generic Catalogs](../_SubDomains/Domain-Generic.Catalogs.md)
+* Consuming Domains:
+  * &rarr; [Generic DataQuality](../_SubDomains/Domain-Generic.DataQuality.md)
+  * &rarr; [Generic Location](../_SubDomains/Domain-Generic.Location.md)
+  * &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
+  * &rarr; [Subsurface Geophysics](../_SubDomains/Domain-Subsurface.Geophysics.md)
+  * &rarr; [Subsurface Reservoir](../_SubDomains/Domain-Subsurface.Reservoir.md)
+  * &rarr; [Well](../_SubDomains/Domain-Well.md)
+  * &rarr; [Well Well](../_SubDomains/Domain-Well.Well.md)
+  * &rarr; [Well WellPlan](../_SubDomains/Domain-Well.WellPlan.md)
+  * &rarr; [SurfaceFacilities](../_SubDomains/Domain-SurfaceFacilities.md)
+  * &rarr; [SurfaceFacilities Facility](../_SubDomains/Domain-SurfaceFacilities.Facility.md)
+  * &rarr; [Production](../_SubDomains/Domain-Production.md)
+  * &rarr; [Production ProductionAccounting](../_SubDomains/Domain-Production.ProductionAccounting.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams CoordinateTransformation
 
 

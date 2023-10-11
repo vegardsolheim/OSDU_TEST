@@ -53,13 +53,22 @@ and thus the authoritative source.
 Each time new entities are added to the OSDU schema repository new master-data and/or work-product-components must be
 added to the list. The same procedure should be executed for selected other entities, e.g. catalog or content schemas.
 
+Typically, reference-data group-type entities are not assigned to specific domains. Some fundamental lists are however
+highlighted and added to the [Generic.Catalogs](../../E-R/_SubDomains/Domain-Generic.Catalogs.md) domain. The selection
+of these highlighted entities is defined in
+the [reference-data--Catalogs-Selection.json](reference-data--Catalogs-Selection.json). If any changes are required,
+this file has to be updated before running the update sequence.
+
+Also note that the script is only **_extending_** the entity domain association list. Deletions, e.g., is an entity is
+deprecated, need to be carried out manually with great care.
+
 ### Step 1: Launch `python OsduSchemaComposer.py -app`
 
 Keep the app open for the following steps.
 
-### Step 2: Function menu "Augment Entity - Domain Association CSV"
+### Step 2: Function menu "Domain Update: augment Entity - Domain Association CSV and update Domain pages"
 
-This step updates the scratch file `_doc/_Domain/Domains-and-datatypes-Registry.csv.csv`, which is **not** committed. 
+This step updates the scratch file `_doc/_Domain/Domains-and-datatypes-Registry.csv.csv`, which is **not** committed (it is included in `.gitignore`). 
 
 Now compare the scratch file with the official CSV:
 * `_doc/_Domain/Domains-and-datatypes-Registry.csv.csv`

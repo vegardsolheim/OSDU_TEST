@@ -51,6 +51,7 @@ FluidsProgram  →  SpatialLocation.SpatialParameterTypeID
 FluidsReport  →  SpatialLocation.SpatialParameterTypeID
 GeoPoliticalEntity  →  SpatialLocation.SpatialParameterTypeID
 GeometricTargetSet  →  SpatialLocation.SpatialParameterTypeID
+GravityMagneticAcquisitionSurvey  →  SpatialLocation.SpatialParameterTypeID
 HoleSection  →  SpatialLocation.SpatialParameterTypeID
 IsolatedInterval  →  SpatialLocation.SpatialParameterTypeID
 ModelFeature  →  SpatialLocation.SpatialParameterTypeID
@@ -69,6 +70,7 @@ RigUtilization  →  SpatialLocation.SpatialParameterTypeID
 Risk  →  SpatialLocation.SpatialParameterTypeID
 RockSample  →  SpatialLocation.SpatialParameterTypeID
 RockVolumeFeature  →  SpatialLocation.SpatialParameterTypeID
+Sample  →  SpatialLocation.SpatialParameterTypeID
 Seismic2DInterpretationSet  →  SpatialLocation.SpatialParameterTypeID
 Seismic3DInterpretationSet  →  SpatialLocation.SpatialParameterTypeID
 SeismicAcquisitionSurvey  →  SpatialLocation.SpatialParameterTypeID
@@ -97,6 +99,7 @@ SeismicFieldTraceData  →  LiveTraceOutline.SpatialParameterTypeID
 SeismicLineGeometry  →  FirstLocation.SpatialParameterTypeID
 SeismicLineGeometry  →  LastLocation.SpatialParameterTypeID
 SeismicTraceData  →  LiveTraceOutline.SpatialParameterTypeID
+SeismicTraceNavigation  →  SpatialLocation.SpatialParameterTypeID
 Wellbore  →  GeographicBottomHoleLocation.SpatialParameterTypeID
 Wellbore  →  ProjectedBottomHoleLocation.SpatialParameterTypeID
 WorkProduct  →  SpatialArea.SpatialParameterTypeID
@@ -181,6 +184,10 @@ RockImage  →  SpatialArea.SpatialParameterTypeID
 RockImage  →  SpatialPoint.SpatialParameterTypeID
 RockSampleAnalysis  →  SpatialArea.SpatialParameterTypeID
 RockSampleAnalysis  →  SpatialPoint.SpatialParameterTypeID
+SamplesAnalysesReport  →  SpatialArea.SpatialParameterTypeID
+SamplesAnalysesReport  →  SpatialPoint.SpatialParameterTypeID
+SamplesAnalysis  →  SpatialArea.SpatialParameterTypeID
+SamplesAnalysis  →  SpatialPoint.SpatialParameterTypeID
 SealedSurfaceFramework  →  SpatialArea.SpatialParameterTypeID
 SealedSurfaceFramework  →  SpatialPoint.SpatialParameterTypeID
 SealedVolumeFramework  →  SpatialArea.SpatialParameterTypeID

@@ -47,6 +47,7 @@ FluidsProgram  →  GeoContexts[].PlayID
 FluidsReport  →  GeoContexts[].PlayID
 GeoPoliticalEntity  →  GeoContexts[].PlayID
 GeometricTargetSet  →  GeoContexts[].PlayID
+GravityMagneticAcquisitionSurvey  →  GeoContexts[].PlayID
 HoleSection  →  GeoContexts[].PlayID
 IsolatedInterval  →  GeoContexts[].PlayID
 ModelFeature  →  GeoContexts[].PlayID
@@ -65,6 +66,7 @@ RigUtilization  →  GeoContexts[].PlayID
 Risk  →  GeoContexts[].PlayID
 RockSample  →  GeoContexts[].PlayID
 RockVolumeFeature  →  GeoContexts[].PlayID
+Sample  →  GeoContexts[].PlayID
 Seismic2DInterpretationSet  →  GeoContexts[].PlayID
 Seismic3DInterpretationSet  →  GeoContexts[].PlayID
 SeismicAcquisitionSurvey  →  GeoContexts[].PlayID
@@ -122,6 +124,8 @@ RockFluidOrganizationInterpretation  →  GeoContexts[].PlayID
 RockFluidUnitInterpretation  →  GeoContexts[].PlayID
 RockImage  →  GeoContexts[].PlayID
 RockSampleAnalysis  →  GeoContexts[].PlayID
+SamplesAnalysesReport  →  GeoContexts[].PlayID
+SamplesAnalysis  →  GeoContexts[].PlayID
 SealedSurfaceFramework  →  GeoContexts[].PlayID
 SealedVolumeFramework  →  GeoContexts[].PlayID
 SeismicAcquisitionDocuments  →  GeoContexts[].PlayID

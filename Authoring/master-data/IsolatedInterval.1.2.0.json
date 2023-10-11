@@ -1,0 +1,183 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/IsolatedInterval.1.2.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "IsolatedInterval",
+  "description": "A hydraulic/pressure isolated interval in one or more Wellbores that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.FacilityName"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.2.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractFacility.1.1.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellboreID": {
+          "type": "string",
+          "title": "WellboreID",
+          "description": "The record id  of the upper most isolation point within the wellbore object, to which this record belongs",
+          "example": "namespace:master-data--Wellbore:11000091175501:",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "Description": {
+          "type": "string",
+          "title": "Description",
+          "description": "A remark, comment or generic description.",
+          "example": "Original Completion"
+        },
+        "VerticalMeasurement": {
+          "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+          "title": "VerticalMeasurement",
+          "description": "The vertical measurement reference for the interval tops and bases. Either VerticalMeasurement with supplementing type properties or VerticalMeasurementID (an external vertical reference defined in the object VerticalReferenceEntityID) are populated."
+        },
+        "IsolatedIntervalID": {
+          "type": "string",
+          "title": "IsolatedIntervalID",
+          "description": "The 'parent' Isolated Interval ID, if there is a hierarchy of IsolatedIntervals.",
+          "example": "namespace:master-data--IsolatedInterval:11000091175501.1:",
+          "x-osdu-existing-standard": "Y",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-IsolatedInterval:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "SequenceNumber": {
+          "type": "integer",
+          "title": "SequenceNumber",
+          "description": "The sequential number assigned to a Isolated Interval in the order it is created in the Wellbore."
+        },
+        "IsolatedIntervalTypeID": {
+          "type": "string",
+          "title": "IsolatedIntervalTypeID",
+          "description": "Denotes the category or type of the Isolated Interval. Reference Values: \"Open hole\"  or \"Cased Hole\"",
+          "example": "namespace:reference-data--IsolatedIntervalType:CasedHole.FullString:",
+          "x-osdu-existing-standard": "Y",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-IsolatedIntervalType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "MeasuredDepthTop": {
+          "type": "number",
+          "title": "Measured Depth Top",
+          "description": "Top measured depth of the interval relative to the VerticalMeasurement vertical reference.",
+          "example": "5515 m",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "TrueVerticalDepthTop": {
+          "type": "number",
+          "title": "True Vertical Depth Top",
+          "description": "Top true vertical depth of the interval relative to the VerticalMeasurement vertical reference.",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "IsolatedIntervalBases": {
+          "type": "array",
+          "title": "Isolated Interval Bases",
+          "description": "An array of one or more Wellbore(s) that complete the base of the interval. Can be used for Isolated Intervals that span multiple Wellbores within the same Well.",
+          "x-osdu-indexing": {
+            "type": "nested"
+          },
+          "items": {
+            "type": "object",
+            "title": "IsolatedIntervalBase",
+            "description": "The base of the IsolatedInterval.",
+            "properties": {
+              "WellboreID": {
+                "type": "string",
+                "title": "WellboreID",
+                "description": "The record id  of the wellbore object, to which this IsolatedIntervalBase element belongs",
+                "example": "partition-id:master-data--Wellbore:11000091175501:",
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "MeasuredDepthBase": {
+                "type": "number",
+                "title": "Measured Depth Base",
+                "description": "Bottom Measured depth of the interval",
+                "example": "5545 m",
+                "x-osdu-frame-of-reference": "UOM:length"
+              },
+              "TrueVerticalDepthBase": {
+                "type": "number",
+                "title": "True Vertical Depth Base",
+                "description": "Bottom true vertical depth of the interval",
+                "x-osdu-frame-of-reference": "UOM:length"
+              }
+            }
+          }
+        },
+        "WellboreOpeningIDs": {
+          "type": "array",
+          "title": "WellboreOpeningIDs",
+          "description": "A list of associated Wellbore Opening IDs.",
+          "x-osdu-existing-standard": "Y",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreOpening:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "IsCommingled": {
+          "type": "boolean",
+          "title": "Is Commingled",
+          "description": "Does the Isolated Interval include commingled production?",
+          "example": false,
+          "x-osdu-existing-standard": "N"
+        },
+        "ClassificationID": {
+          "type": "string",
+          "title": "Classification",
+          "description": "Isolated Interval Classification",
+          "example": "namespace:reference-data--IsolatedIntervalClassification:SweetOilProduction:",
+          "x-osdu-existing-standard": "N",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-IsolatedIntervalClassification:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "TubularAssemblyTypeID": {
+          "type": "string",
+          "title": "Tubular String Type",
+          "description": "What type of completion assembly is used for the mechanical completion.",
+          "example": "namespace:reference-data--TubularAssemblyType:CompletionStringLong:",
+          "x-osdu-existing-standard": "Y",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularAssemblyType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "CementOptionID": {
+          "type": "string",
+          "title": "Cement Option",
+          "description": "What type of cement option used for the isolated interval",
+          "example": "namespace:reference-data--IsolatedIntervalCementOption:Cemented:",
+          "x-osdu-existing-standard": "N",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-IsolatedIntervalCementOption:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ZoneAccessMechanismID": {
+          "type": "string",
+          "title": "Zone Access Mechanism",
+          "description": "Zone access mechanism used to create a flow path between the formation/reservoir and the production annulus",
+          "example": "namespace:reference-data--IsolatedIntervalZoneAccessMechanism:TubingConveyedPerforation:",
+          "x-osdu-existing-standard": "N",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-IsolatedIntervalZoneAccessMechanism:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "IsolationMechanismID": {
+          "type": "string",
+          "title": "Isolation Mechanism",
+          "description": "Mechanism used to achieve pressure/hydraulic isolation within the interval",
+          "example": "namespace:reference-data--IsolatedIntervalIsolationMechanism:InflatablePackers:",
+          "x-osdu-existing-standard": "N",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-IsolatedIntervalIsolationMechanism:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
+      }
+    }
+  ]
+}

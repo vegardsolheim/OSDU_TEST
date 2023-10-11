@@ -35,6 +35,7 @@ BHARun  →  ProjectNames[].AliasNameTypeID
 ConnectedSourceDataJob  →  ProjectNames[].AliasNameTypeID
 ConnectedSourceRegistryEntry  →  ProjectNames[].AliasNameTypeID
 EvaluationPlan  →  ProjectNames[].AliasNameTypeID
+GravityMagneticAcquisitionSurvey  →  ProjectNames[].AliasNameTypeID
 IsolatedInterval  →  FacilityNameAliases[].AliasNameTypeID
 PhysicalMedia  →  NameAliases[].AliasNameTypeID
 Rig  →  FacilityNameAliases[].AliasNameTypeID
@@ -69,6 +70,7 @@ FluidsProgram  →  NameAliases[].AliasNameTypeID
 FluidsReport  →  NameAliases[].AliasNameTypeID
 GeoPoliticalEntity  →  NameAliases[].AliasNameTypeID
 GeometricTargetSet  →  NameAliases[].AliasNameTypeID
+GravityMagneticAcquisitionSurvey  →  NameAliases[].AliasNameTypeID
 HoleSection  →  NameAliases[].AliasNameTypeID
 IsolatedInterval  →  NameAliases[].AliasNameTypeID
 ModelFeature  →  NameAliases[].AliasNameTypeID
@@ -87,6 +89,7 @@ RigUtilization  →  NameAliases[].AliasNameTypeID
 Risk  →  NameAliases[].AliasNameTypeID
 RockSample  →  NameAliases[].AliasNameTypeID
 RockVolumeFeature  →  NameAliases[].AliasNameTypeID
+Sample  →  NameAliases[].AliasNameTypeID
 Seismic2DInterpretationSet  →  NameAliases[].AliasNameTypeID
 Seismic3DInterpretationSet  →  NameAliases[].AliasNameTypeID
 SeismicAcquisitionSurvey  →  NameAliases[].AliasNameTypeID
@@ -114,6 +117,8 @@ ActivityType  →  NameAlias[].AliasNameTypeID
 AdditiveRole  →  NameAlias[].AliasNameTypeID
 AdditiveType  →  NameAlias[].AliasNameTypeID
 AgreementType  →  NameAlias[].AliasNameTypeID
+AirborneClearanceMethod  →  NameAlias[].AliasNameTypeID
+AirborneInstrumentation  →  NameAlias[].AliasNameTypeID
 AliasNameType  →  NameAlias[].AliasNameTypeID
 AliasNameTypeClass  →  NameAlias[].AliasNameTypeID
 AnisotropyType  →  NameAlias[].AliasNameTypeID
@@ -235,6 +240,8 @@ GrainDensityMeasurementType  →  NameAlias[].AliasNameTypeID
 GrainSizeAnalysisMethod  →  NameAlias[].AliasNameTypeID
 GrainSizeClassification  →  NameAlias[].AliasNameTypeID
 GrainSizeClassificationScheme  →  NameAlias[].AliasNameTypeID
+GravityMagneticAcquisitionPlatform  →  NameAlias[].AliasNameTypeID
+GravityMagneticDataAcquisitionType  →  NameAlias[].AliasNameTypeID
 HeaderKeyName  →  NameAlias[].AliasNameTypeID
 IjkCellFace  →  NameAlias[].AliasNameTypeID
 ImageLightingCondition  →  NameAlias[].AliasNameTypeID
@@ -246,7 +253,11 @@ InSARProcessingType  →  NameAlias[].AliasNameTypeID
 IndexPropertyPathConfiguration  →  NameAlias[].AliasNameTypeID
 IndexableElement  →  NameAlias[].AliasNameTypeID
 InterpolationMethod  →  NameAlias[].AliasNameTypeID
+IsolatedIntervalCementOption  →  NameAlias[].AliasNameTypeID
+IsolatedIntervalClassification  →  NameAlias[].AliasNameTypeID
+IsolatedIntervalIsolationMechanism  →  NameAlias[].AliasNameTypeID
 IsolatedIntervalType  →  NameAlias[].AliasNameTypeID
+IsolatedIntervalZoneAccessMechanism  →  NameAlias[].AliasNameTypeID
 KDirectionType  →  NameAlias[].AliasNameTypeID
 LaheeClass  →  NameAlias[].AliasNameTypeID
 LegalStatus  →  NameAlias[].AliasNameTypeID
@@ -349,7 +360,11 @@ RockImageType  →  NameAlias[].AliasNameTypeID
 RockSampleAnalysisType  →  NameAlias[].AliasNameTypeID
 RockSampleType  →  NameAlias[].AliasNameTypeID
 SEGY-HeaderMappingTemplate  →  NameAlias[].AliasNameTypeID
+SampleAnalysisFamily  →  NameAlias[].AliasNameTypeID
+SampleAnalysisSubFamily  →  NameAlias[].AliasNameTypeID
+SampleAnalysisType  →  NameAlias[].AliasNameTypeID
 SampleOrientationType  →  NameAlias[].AliasNameTypeID
+SamplesAnalysisCategoryTag  →  NameAlias[].AliasNameTypeID
 SatelliteGeometry  →  NameAlias[].AliasNameTypeID
 SatelliteMission  →  NameAlias[].AliasNameTypeID
 SaturationMethodType  →  NameAlias[].AliasNameTypeID
@@ -488,6 +503,8 @@ RockFluidOrganizationInterpretation  →  NameAliases[].AliasNameTypeID
 RockFluidUnitInterpretation  →  NameAliases[].AliasNameTypeID
 RockImage  →  NameAliases[].AliasNameTypeID
 RockSampleAnalysis  →  NameAliases[].AliasNameTypeID
+SamplesAnalysesReport  →  NameAliases[].AliasNameTypeID
+SamplesAnalysis  →  NameAliases[].AliasNameTypeID
 SealedSurfaceFramework  →  NameAliases[].AliasNameTypeID
 SealedVolumeFramework  →  NameAliases[].AliasNameTypeID
 SeismicAcquisitionDocuments  →  NameAliases[].AliasNameTypeID

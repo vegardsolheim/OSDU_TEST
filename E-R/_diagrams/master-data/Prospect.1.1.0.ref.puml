@@ -47,6 +47,7 @@ FluidsProgram  →  GeoContexts[].ProspectID
 FluidsReport  →  GeoContexts[].ProspectID
 GeoPoliticalEntity  →  GeoContexts[].ProspectID
 GeometricTargetSet  →  GeoContexts[].ProspectID
+GravityMagneticAcquisitionSurvey  →  GeoContexts[].ProspectID
 HoleSection  →  GeoContexts[].ProspectID
 IsolatedInterval  →  GeoContexts[].ProspectID
 ModelFeature  →  GeoContexts[].ProspectID
@@ -65,6 +66,7 @@ RigUtilization  →  GeoContexts[].ProspectID
 Risk  →  GeoContexts[].ProspectID
 RockSample  →  GeoContexts[].ProspectID
 RockVolumeFeature  →  GeoContexts[].ProspectID
+Sample  →  GeoContexts[].ProspectID
 Seismic2DInterpretationSet  →  GeoContexts[].ProspectID
 Seismic3DInterpretationSet  →  GeoContexts[].ProspectID
 SeismicAcquisitionSurvey  →  GeoContexts[].ProspectID
@@ -122,6 +124,8 @@ RockFluidOrganizationInterpretation  →  GeoContexts[].ProspectID
 RockFluidUnitInterpretation  →  GeoContexts[].ProspectID
 RockImage  →  GeoContexts[].ProspectID
 RockSampleAnalysis  →  GeoContexts[].ProspectID
+SamplesAnalysesReport  →  GeoContexts[].ProspectID
+SamplesAnalysis  →  GeoContexts[].ProspectID
 SealedSurfaceFramework  →  GeoContexts[].ProspectID
 SealedVolumeFramework  →  GeoContexts[].ProspectID
 SeismicAcquisitionDocuments  →  GeoContexts[].ProspectID
