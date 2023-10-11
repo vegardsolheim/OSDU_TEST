@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2023-10-10T12:03:36+00:00 UTC**
+**Youngest commit date for all manifests: 2023-10-11T13:33:25+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -263,9 +263,9 @@ There are some interdependencies between different reference value types, which 
 |RockSampleAnalysisType:1.0.0|FIXED|Published|2|`ad1bf0bf`|Committed|&rarr; [RockSampleAnalysisType.1.0.0.xlsx](../Published/RockSampleAnalysisType.1.0.0.xlsx)|&rarr; [RockSampleAnalysisType.1.0.0.json](reference-data/FIXED/RockSampleAnalysisType.1.0.0.json) [252]|<tt>2022&#8209;08&#8209;18T10:29:57</tt>|
 |RockSampleType:1.0.0|OPEN|Published|25|`ad1bf0bf`|Committed|&rarr; [RockSampleType.1.0.0.xlsx](../Published/RockSampleType.1.0.0.xlsx)|&rarr; [RockSampleType.1.0.0.json](reference-data/OPEN/RockSampleType.1.0.0.json) [253]|<tt>2022&#8209;05&#8209;19T15:22:09</tt>|
 |SEGY-HeaderMappingTemplate:1.0.0|LOCAL|Published|8|`ad1bf0bf`|Committed|&rarr; [SEGY-HeaderMappingTemplate.1.0.0.xlsx](../Published/SEGY-HeaderMappingTemplate.1.0.0.xlsx)|&rarr; [SEGY-HeaderMappingTemplate.1.0.0.json](reference-data/LOCAL/SEGY-HeaderMappingTemplate.1.0.0.json) [255]|<tt>2022&#8209;10&#8209;26T10:27:17</tt>|
-|SampleAnalysisFamily:1.0.0|OPEN|Authoring|11|`91dcba4b`|Committed|&rarr; [SampleAnalysisFamily.1.0.0.xlsx](../Authoring/SampleAnalysisFamily.1.0.0.xlsx)|&rarr; [SampleAnalysisFamily.1.0.0.json](reference-data/OPEN/SampleAnalysisFamily.1.0.0.json) [256]|<tt>2023&#8209;10&#8209;06T07:08:51</tt>|
+|SampleAnalysisFamily:1.0.0|OPEN|Authoring|11|`ab27b1ec`|Committed|&rarr; [SampleAnalysisFamily.1.0.0.xlsx](../Authoring/SampleAnalysisFamily.1.0.0.xlsx)|&rarr; [SampleAnalysisFamily.1.0.0.json](reference-data/OPEN/SampleAnalysisFamily.1.0.0.json) [256]|<tt>2023&#8209;10&#8209;11T13:33:25</tt>|
 |SampleAnalysisSubFamily:1.0.0|OPEN|Authoring|40|`8921324a`|Committed|&rarr; [SampleAnalysisSubFamily.1.0.0.xlsx](../Authoring/SampleAnalysisSubFamily.1.0.0.xlsx)|&rarr; [SampleAnalysisSubFamily.1.0.0.json](reference-data/OPEN/SampleAnalysisSubFamily.1.0.0.json) [257]|<tt>2023&#8209;10&#8209;06T07:08:51</tt>|
-|SampleAnalysisType:1.0.0|OPEN|Authoring|49|`26d68ad2`|Committed|&rarr; [SampleAnalysisType.1.0.0.xlsx](../Authoring/SampleAnalysisType.1.0.0.xlsx)|&rarr; [SampleAnalysisType.1.0.0.json](reference-data/OPEN/SampleAnalysisType.1.0.0.json) [258]|<tt>2023&#8209;10&#8209;10T12:03:36</tt>|
+|SampleAnalysisType:1.0.0|OPEN|Authoring|49|`ab27b1ec`|Committed|&rarr; [SampleAnalysisType.1.0.0.xlsx](../Authoring/SampleAnalysisType.1.0.0.xlsx)|&rarr; [SampleAnalysisType.1.0.0.json](reference-data/OPEN/SampleAnalysisType.1.0.0.json) [258]|<tt>2023&#8209;10&#8209;11T13:33:25</tt>|
 |SampleOrientationType:1.0.0|FIXED|Published|4|`ad1bf0bf`|Committed|&rarr; [SampleOrientationType.1.0.0.xlsx](../Published/SampleOrientationType.1.0.0.xlsx)|&rarr; [SampleOrientationType.1.0.0.json](reference-data/FIXED/SampleOrientationType.1.0.0.json) [259]|<tt>2022&#8209;05&#8209;19T13:16:22</tt>|
 |SamplesAnalysisCategoryTag:1.0.0|LOCAL|Authoring|1|`ac2511a8`|Committed|&rarr; [SamplesAnalysisCategoryTag.1.0.0.xlsx](../Authoring/SamplesAnalysisCategoryTag.1.0.0.xlsx)|&rarr; [SamplesAnalysisCategoryTag.1.0.0.json](reference-data/LOCAL/SamplesAnalysisCategoryTag.1.0.0.json) [260]|<tt>2023&#8209;10&#8209;06T07:56:05</tt>|
 |SatelliteGeometry:1.0.0|OPEN|Published|3|`ad1bf0bf`|Committed|&rarr; [SatelliteGeometry.1.0.0.xlsx](../Published/SatelliteGeometry.1.0.0.xlsx)|&rarr; [SatelliteGeometry.1.0.0.json](reference-data/OPEN/SatelliteGeometry.1.0.0.json) [261]|<tt>2022&#8209;05&#8209;17T07:02:28</tt>|

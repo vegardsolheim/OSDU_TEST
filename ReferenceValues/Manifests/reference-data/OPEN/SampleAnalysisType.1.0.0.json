@@ -549,7 +549,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:FlowAssuranceProperties.Asphaltene",
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:FlowAssurance.Asphaltene",
       "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
       "acl": {
         "owners": [
@@ -570,15 +570,15 @@
       "data": {
         "Name": "Flow Assurance Properties, Asphaltene",
         "Description": "Asphaltene related Flow Assurance Properties such as Asphaltene Onset Pressure, Asphaltene Content, Asphaltene Deposition Rates, etc. Measured from Live Oil. This is for properties measured with methods other than Crude Assay (see Stock Tank Oil Characterization for Crude Assay).",
-        "Code": "FlowAssuranceProperties.Asphaltene",
-        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssuranceProperties:",
+        "Code": "FlowAssurance.Asphaltene",
+        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Asphaltene:",
-        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisType.1.0.0.xlsx; commit SHA ff3d3f68.",
-        "CommitDate": "2023-10-06T07:32:17+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisType.1.0.0.xlsx; commit SHA ab27b1ec.",
+        "CommitDate": "2023-10-11T13:33:25+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:FlowAssuranceProperties.ChemicalScreening",
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:FlowAssurance.ChemicalScreening",
       "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
       "acl": {
         "owners": [
@@ -599,15 +599,15 @@
       "data": {
         "Name": "Flow Assurance Properties, Chemical Screening",
         "Description": "Chemical-screening measurements for stability and inhibition. Measured from Dead Oil or Live Oil. ",
-        "Code": "FlowAssuranceProperties.ChemicalScreening",
-        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssuranceProperties:",
+        "Code": "FlowAssurance.ChemicalScreening",
+        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ChemicalScreening:",
-        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisType.1.0.0.xlsx; commit SHA ff3d3f68.",
-        "CommitDate": "2023-10-06T07:32:17+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisType.1.0.0.xlsx; commit SHA ab27b1ec.",
+        "CommitDate": "2023-10-11T13:33:25+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:FlowAssuranceProperties.Emulsion",
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:FlowAssurance.Emulsion",
       "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
       "acl": {
         "owners": [
@@ -628,15 +628,15 @@
       "data": {
         "Name": "Flow Assurance Properties, Emulsion",
         "Description": "Emulsion-related Flow Assurance Properties. Measured from Dead Oil or Live Oil. ",
-        "Code": "FlowAssuranceProperties.Emulsion",
-        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssuranceProperties:",
+        "Code": "FlowAssurance.Emulsion",
+        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Emulsion:",
-        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisType.1.0.0.xlsx; commit SHA ff3d3f68.",
-        "CommitDate": "2023-10-06T07:32:17+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisType.1.0.0.xlsx; commit SHA ab27b1ec.",
+        "CommitDate": "2023-10-11T13:33:25+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:FlowAssuranceProperties.Hydrate",
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:FlowAssurance.Hydrate",
       "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
       "acl": {
         "owners": [
@@ -657,15 +657,15 @@
       "data": {
         "Name": "Flow Assurance Properties, Hydrate",
         "Description": "Hydrate-related Flow Assurance Properties. Measured from Live Oil. ",
-        "Code": "FlowAssuranceProperties.Hydrate",
-        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssuranceProperties:",
+        "Code": "FlowAssurance.Hydrate",
+        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Hydrate:",
-        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisType.1.0.0.xlsx; commit SHA ff3d3f68.",
-        "CommitDate": "2023-10-06T07:32:17+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisType.1.0.0.xlsx; commit SHA ab27b1ec.",
+        "CommitDate": "2023-10-11T13:33:25+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:FlowAssuranceProperties.InorganicScale",
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:FlowAssurance.InorganicScale",
       "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
       "acl": {
         "owners": [
@@ -686,15 +686,15 @@
       "data": {
         "Name": "Flow Assurance Properties, Inorganic Scale",
         "Description": "Inorganic Scale-related Flow Assurance Properties. Measured from Dead Oil or Live Oil. ",
-        "Code": "FlowAssuranceProperties.InorganicScale",
-        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssuranceProperties:",
+        "Code": "FlowAssurance.InorganicScale",
+        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:InorganicScale:",
-        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisType.1.0.0.xlsx; commit SHA ff3d3f68.",
-        "CommitDate": "2023-10-06T07:32:17+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisType.1.0.0.xlsx; commit SHA ab27b1ec.",
+        "CommitDate": "2023-10-11T13:33:25+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:FlowAssuranceProperties.Naphthenate",
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:FlowAssurance.Naphthenate",
       "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
       "acl": {
         "owners": [
@@ -715,15 +715,15 @@
       "data": {
         "Name": "Flow Assurance Properties, Naphthenate",
         "Description": "Naphthenate-related Flow Assurance Properties. Measured from Dead Oil or Live Oil. ",
-        "Code": "FlowAssuranceProperties.Naphthenate",
-        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssuranceProperties:",
+        "Code": "FlowAssurance.Naphthenate",
+        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Naphthenate:",
-        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisType.1.0.0.xlsx; commit SHA ff3d3f68.",
-        "CommitDate": "2023-10-06T07:32:17+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisType.1.0.0.xlsx; commit SHA ab27b1ec.",
+        "CommitDate": "2023-10-11T13:33:25+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:FlowAssuranceProperties.Rheology",
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:FlowAssurance.Rheology",
       "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
       "acl": {
         "owners": [
@@ -744,15 +744,15 @@
       "data": {
         "Name": "Flow Assurance Properties, Rheology",
         "Description": "Measurement of Rheological properties of liquids, solids, and slurries. Measured from Dead Oil or Live Oil. ",
-        "Code": "FlowAssuranceProperties.Rheology",
-        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssuranceProperties:",
+        "Code": "FlowAssurance.Rheology",
+        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Rheology:",
-        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisType.1.0.0.xlsx; commit SHA ff3d3f68.",
-        "CommitDate": "2023-10-06T07:32:17+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisType.1.0.0.xlsx; commit SHA ab27b1ec.",
+        "CommitDate": "2023-10-11T13:33:25+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:FlowAssuranceProperties.Wax",
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:FlowAssurance.Wax",
       "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
       "acl": {
         "owners": [
@@ -773,11 +773,11 @@
       "data": {
         "Name": "Flow Assurance Properties, Wax",
         "Description": "Wax related Flow Assurance Properties such as WAT, Wax Content (different methods), Wax Deposition, Gel Strength, etc. Measured from Dead Oil or Live Oil.  This is for properties measured with methods other than Crude Assay (see Stock Tank Oil Characterization for Crude Assay). ",
-        "Code": "FlowAssuranceProperties.Wax",
-        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssuranceProperties:",
+        "Code": "FlowAssurance.Wax",
+        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Wax:",
-        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisType.1.0.0.xlsx; commit SHA ff3d3f68.",
-        "CommitDate": "2023-10-06T07:32:17+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisType.1.0.0.xlsx; commit SHA ab27b1ec.",
+        "CommitDate": "2023-10-11T13:33:25+00:00"
       }
     },
     {
