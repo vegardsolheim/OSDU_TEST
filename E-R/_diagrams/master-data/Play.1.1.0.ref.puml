@@ -50,6 +50,7 @@ GeometricTargetSet  →  GeoContexts[].PlayID
 GravityMagneticAcquisitionSurvey  →  GeoContexts[].PlayID
 HoleSection  →  GeoContexts[].PlayID
 IsolatedInterval  →  GeoContexts[].PlayID
+MicroseismicAcquisitionProject  →  GeoContexts[].PlayID
 ModelFeature  →  GeoContexts[].PlayID
 OperationsReport  →  GeoContexts[].PlayID
 Organisation  →  GeoContexts[].PlayID

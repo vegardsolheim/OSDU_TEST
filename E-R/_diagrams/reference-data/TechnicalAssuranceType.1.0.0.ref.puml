@@ -82,6 +82,8 @@ HoleSection  →  TechnicalAssuranceTypeID
 HoleSection  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 IsolatedInterval  →  TechnicalAssuranceTypeID
 IsolatedInterval  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+MicroseismicAcquisitionProject  →  TechnicalAssuranceTypeID
+MicroseismicAcquisitionProject  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ModelFeature  →  TechnicalAssuranceTypeID
 ModelFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 OperationsReport  →  TechnicalAssuranceTypeID

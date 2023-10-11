@@ -37,6 +37,7 @@ ConnectedSourceRegistryEntry  →  ProjectNames[].AliasNameTypeID
 EvaluationPlan  →  ProjectNames[].AliasNameTypeID
 GravityMagneticAcquisitionSurvey  →  ProjectNames[].AliasNameTypeID
 IsolatedInterval  →  FacilityNameAliases[].AliasNameTypeID
+MicroseismicAcquisitionProject  →  ProjectNames[].AliasNameTypeID
 PhysicalMedia  →  NameAliases[].AliasNameTypeID
 Rig  →  FacilityNameAliases[].AliasNameTypeID
 RigUtilization  →  ProjectNames[].AliasNameTypeID
@@ -73,6 +74,7 @@ GeometricTargetSet  →  NameAliases[].AliasNameTypeID
 GravityMagneticAcquisitionSurvey  →  NameAliases[].AliasNameTypeID
 HoleSection  →  NameAliases[].AliasNameTypeID
 IsolatedInterval  →  NameAliases[].AliasNameTypeID
+MicroseismicAcquisitionProject  →  NameAliases[].AliasNameTypeID
 ModelFeature  →  NameAliases[].AliasNameTypeID
 OperationsReport  →  NameAliases[].AliasNameTypeID
 Organisation  →  NameAliases[].AliasNameTypeID
@@ -273,6 +275,9 @@ LogCurveType  →  NameAlias[].AliasNameTypeID
 LogType  →  NameAlias[].AliasNameTypeID
 MarkerPropertyType  →  NameAlias[].AliasNameTypeID
 MarkerType  →  NameAlias[].AliasNameTypeID
+MicroseismicInstrumentDeploymentMethod  →  NameAlias[].AliasNameTypeID
+MicroseismicInstrumentOrientation  →  NameAlias[].AliasNameTypeID
+MicroseismicInstrumentType  →  NameAlias[].AliasNameTypeID
 MudBaseType  →  NameAlias[].AliasNameTypeID
 MudClass  →  NameAlias[].AliasNameTypeID
 OAuth2FlowType  →  NameAlias[].AliasNameTypeID

@@ -36,6 +36,7 @@ ConnectedSourceDataJob  →  Personnel[].ProjectRoleID
 ConnectedSourceRegistryEntry  →  Personnel[].ProjectRoleID
 EvaluationPlan  →  Personnel[].ProjectRoleID
 GravityMagneticAcquisitionSurvey  →  Personnel[].ProjectRoleID
+MicroseismicAcquisitionProject  →  Personnel[].ProjectRoleID
 RigUtilization  →  Personnel[].ProjectRoleID
 Seismic2DInterpretationSet  →  Personnel[].ProjectRoleID
 Seismic3DInterpretationSet  →  Personnel[].ProjectRoleID

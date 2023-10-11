@@ -73,6 +73,8 @@ HoleSection  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 HoleSection  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 IsolatedInterval  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 IsolatedInterval  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+MicroseismicAcquisitionProject  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+MicroseismicAcquisitionProject  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 ModelFeature  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 ModelFeature  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 OperationsReport  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID

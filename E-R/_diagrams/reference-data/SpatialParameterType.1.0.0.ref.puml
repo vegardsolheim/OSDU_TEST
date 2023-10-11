@@ -54,6 +54,7 @@ GeometricTargetSet  →  SpatialLocation.SpatialParameterTypeID
 GravityMagneticAcquisitionSurvey  →  SpatialLocation.SpatialParameterTypeID
 HoleSection  →  SpatialLocation.SpatialParameterTypeID
 IsolatedInterval  →  SpatialLocation.SpatialParameterTypeID
+MicroseismicAcquisitionProject  →  SpatialLocation.SpatialParameterTypeID
 ModelFeature  →  SpatialLocation.SpatialParameterTypeID
 OperationsReport  →  SpatialLocation.SpatialParameterTypeID
 Organisation  →  SpatialLocation.SpatialParameterTypeID

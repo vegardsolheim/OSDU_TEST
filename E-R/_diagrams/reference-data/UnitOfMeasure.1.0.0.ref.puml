@@ -96,6 +96,7 @@ GeometricTargetSet  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 GravityMagneticAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 HoleSection  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 IsolatedInterval  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+MicroseismicAcquisitionProject  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 ModelFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 OperationsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Organisation  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -149,6 +150,7 @@ ConnectedSourceDataJob  →  ProjectSpecifications[].UnitOfMeasureID
 ConnectedSourceRegistryEntry  →  ProjectSpecifications[].UnitOfMeasureID
 EvaluationPlan  →  ProjectSpecifications[].UnitOfMeasureID
 GravityMagneticAcquisitionSurvey  →  ProjectSpecifications[].UnitOfMeasureID
+MicroseismicAcquisitionProject  →  ProjectSpecifications[].UnitOfMeasureID
 RigUtilization  →  ProjectSpecifications[].UnitOfMeasureID
 Seismic2DInterpretationSet  →  ProjectSpecifications[].UnitOfMeasureID
 Seismic3DInterpretationSet  →  ProjectSpecifications[].UnitOfMeasureID
@@ -164,6 +166,7 @@ ConnectedSourceDataJob  →  Parameters[].DataQuantityParameterUOMID
 ConnectedSourceRegistryEntry  →  Parameters[].DataQuantityParameterUOMID
 Coring  →  Parameters[].DataQuantityParameterUOMID
 GravityMagneticAcquisitionSurvey  →  Parameters[].DataQuantityParameterUOMID
+MicroseismicAcquisitionProject  →  Parameters[].DataQuantityParameterUOMID
 Seismic2DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID
 Seismic3DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID
 SeismicAcquisitionSurvey  →  Parameters[].DataQuantityParameterUOMID

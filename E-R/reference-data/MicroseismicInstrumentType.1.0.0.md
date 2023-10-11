@@ -20,6 +20,33 @@ Enter a meaningful description for MicroseismicInstrumentType.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# E-R Diagrams MicroseismicInstrumentType
+
+
+## Outgoing Relationships for MicroseismicInstrumentType
+
+![MicroseismicInstrumentType](../_diagrams/reference-data/MicroseismicInstrumentType.1.0.0.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## MicroseismicInstrumentType Referenced by other Entities
+
+![MicroseismicInstrumentType](../_diagrams/reference-data/MicroseismicInstrumentType.1.0.0.ref.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # MicroseismicInstrumentType Properties
 
 ## 1. Table of MicroseismicInstrumentType System Properties (Version 1.0.0)
