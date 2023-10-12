@@ -11,6 +11,7 @@ The general type of drilling bit used to create a wellbore interval.
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [BitType.1.0.2.xlsx](../../ReferenceValues/Published/BitType.1.0.2.xlsx)
+* **Migration Guide (M22)** [`osdu:wks:reference-data--BitType:1.0.1` &rarr; `osdu:wks:reference-data--BitType:1.0.2`](../../Guides/MigrationGuides/M22/reference-data--BitType.1.0.1.md)
 * Link to &rarr; Proposal workbook [schema-BitType.1.0.2.xlsx](../../Proposals/reference-data/schema-BitType.1.0.2.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BitType.1.0.2.json](../../Authoring/reference-data/BitType.1.0.2.json)
 * Link to &rarr; [Generated Schema BitType.1.0.2.json](../../Generated/reference-data/BitType.1.0.2.json)
