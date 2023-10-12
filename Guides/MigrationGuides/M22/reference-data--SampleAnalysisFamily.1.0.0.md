@@ -6,6 +6,8 @@
 
 Changes between [osdu:wks:reference-data--SampleAnalysisFamily:1.0.0](../../../E-R/reference-data/SampleAnalysisFamily.1.0.0.md) and [osdu:wks:reference-data--SampleAnalysisFamily:1.0.0](../../../E-R/reference-data/SampleAnalysisFamily.1.0.0.md) are listed below.
 
+The published M21 catalog was patched for the change FlowAssuranceProperties &rarr; FlowAssurance.
+
 [//]: # "The Schema property change table contains manual comments, which must be protected? (Yes/No): No"
 [//]: # "Please do not add any comments below this line. The following lines are auto-generated."
 
