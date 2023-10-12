@@ -110,7 +110,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssuranceProperties",
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance",
       "kind": "osdu:wks:reference-data--SampleAnalysisFamily:1.0.0",
       "acl": {
         "owners": [
@@ -129,11 +129,11 @@
         ]
       },
       "data": {
-        "Name": "Flow Assurance Properties",
+        "Name": "Flow Assurance",
         "Description": "Properties related to the prevention of scales, hydrates, asphaltene and paraffin deposits and other problems that could stop flow of fluid from the subsurface, wellhead or pipeline.",
-        "Code": "FlowAssuranceProperties",
-        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 91dcba4b.",
-        "CommitDate": "2023-10-06T07:08:51+00:00"
+        "Code": "FlowAssurance",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisFamily.1.0.0.xlsx; commit SHA ab27b1ec.",
+        "CommitDate": "2023-10-11T13:33:25+00:00"
       }
     },
     {
