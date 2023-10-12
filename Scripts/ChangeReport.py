@@ -175,7 +175,7 @@ class MigrationGuide(object):
                 base_name = os.path.basename(md_path)
                 mg = MigrationGuide(md_path, md_path)
                 mg.__create_template(f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{base_name}',
-                                     base_name)
+                                     f'{entity}.md')
             version = '.'.join(superseded.split(Constants.SEPARATOR_UNESCAPED)[-1].split('.')[-3:])
             entity = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(EntityDependencies.ENTITY_NAME)
             MigrationGuide.CURRENT_ENTITY = entity

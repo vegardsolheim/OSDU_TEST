@@ -6,6 +6,10 @@
 
 Changes between [osdu:wks:reference-data--SampleAnalysisType:1.0.0](../../../E-R/reference-data/SampleAnalysisType.1.0.0.md) and [osdu:wks:reference-data--SampleAnalysisType:1.0.0](../../../E-R/reference-data/SampleAnalysisType.1.0.0.md) are listed below.
 
+The published M21 catalog was patched for the changes
+1. FlowAssuranceProperties &rarr; FlowAssurance
+2. Removal of blanks in the Code values causing `%20` to appear in the ids.
+
 [//]: # "The Schema property change table contains manual comments, which must be protected? (Yes/No): No"
 [//]: # "Please do not add any comments below this line. The following lines are auto-generated."
 
