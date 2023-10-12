@@ -202,7 +202,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Bit-Type"></a>
 * **Bit Type**<br>
   (OSDU entity type **BitType** in group-type reference-data) Description: _The general type of drilling bit used to create a wellbore interval._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--BitType](../../E-R/reference-data/BitType.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--BitType](../../E-R/reference-data/BitType.1.0.2.md)
 <a name="Borehole"></a>
 * **Borehole**<br>
   (Wellbore) Borehole is a subset of Wellbore. Borehole is represented as Wellbore in OSDU.
