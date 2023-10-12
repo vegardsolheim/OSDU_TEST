@@ -155,35 +155,38 @@ class MigrationGuide(object):
         return path_or_kind
 
     @staticmethod
-    def update_guide(entity: str, md_path: str, force=False):
+    def update_guide(new_entity: str, old_md_path: str, force=False):
         if not EntityDependencies.ENTITY_DEPENDENCIES:
             EntityDependencies()
-        superseded = EntityDependencies.ENTITY_DEPENDENCIES.get(entity, {}).get(Constants.SUPERSEDED_BY)
+        superseded = EntityDependencies.ENTITY_DEPENDENCIES.get(new_entity, {}).get(Constants.SUPERSEDED_BY)
         if not superseded and force:
-            superseded = entity
+            superseded = new_entity
         if superseded not in EntityDependencies.ENTITY_DEPENDENCIES:  # happens for merged reference value lists
             return
-        if superseded and (superseded != entity or force):
-            folder = os.path.join(os.path.dirname(os.path.dirname(md_path)),
+        if superseded and (superseded != new_entity or force):
+            folder = os.path.join(os.path.dirname(os.path.dirname(old_md_path)),
                                   superseded.split(Constants.SEPARATOR_UNESCAPED)[0])
-            ev = os.path.basename(md_path)
-            gt = os.path.basename(os.path.dirname(md_path))
+            ev = os.path.basename(old_md_path)
+            gt = os.path.basename(os.path.dirname(old_md_path))
             migration_guide = MigrationGuide.__find_migration_guide(f'{gt}{Constants.SEPARATOR_UNESCAPED}{ev}', force)
             if not MigrationGuide.__is_in_current_milestone(migration_guide) and not force:
                 return  # we keep old migration guides untouched
             if not os.path.isfile(migration_guide):  # changes to reference values,
-                base_name = os.path.basename(md_path)
-                mg = MigrationGuide(md_path, md_path)
+                base_name = os.path.basename(old_md_path)
+                new_md_path = os.path.dirname(os.path.dirname(old_md_path))
+                new_md_path = os.path.join(new_md_path, new_entity.split(Constants.SEPARATOR_UNESCAPED)[0],
+                                           f'{new_entity.split(Constants.SEPARATOR_UNESCAPED)[-1]}.md')
+                mg = MigrationGuide(old_md_path, new_md_path)
                 mg.__create_template(f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{base_name}',
-                                     f'{entity}.md')
+                                     f'{new_entity}.md')
             version = '.'.join(superseded.split(Constants.SEPARATOR_UNESCAPED)[-1].split('.')[-3:])
-            entity = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(EntityDependencies.ENTITY_NAME)
-            MigrationGuide.CURRENT_ENTITY = entity
-            superseded_md_path = os.path.join(folder, f'{entity}.{version}.md')
+            new_entity = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(EntityDependencies.ENTITY_NAME)
+            MigrationGuide.CURRENT_ENTITY = new_entity
+            superseded_md_path = os.path.join(folder, f'{new_entity}.{version}.md')
             if os.path.isfile(superseded_md_path):
-                old_property_doc, old_info = MigrationGuide.__read_property_doc(md_path,
+                old_property_doc, old_info = MigrationGuide.__read_property_doc(old_md_path,
                                                                                 Constants.REPORT_COLUMNS,
-                                                                                md_path)
+                                                                                old_md_path)
                 new_property_doc, new_info = MigrationGuide.__read_property_doc(superseded_md_path,
                                                                                 Constants.REPORT_COLUMNS,
                                                                                 superseded_md_path)
