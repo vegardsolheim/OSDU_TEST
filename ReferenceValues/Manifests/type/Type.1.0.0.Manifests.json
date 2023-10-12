@@ -1338,6 +1338,41 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:BusinessDecision",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BusinessDecision",
+        "Description": "The record of a technical or business decision capturing the context of the decision.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/BusinessDecision.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--BusinessDecision:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.ProjectName"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:CasingDesign",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -1599,41 +1634,6 @@
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
           "OSDU"
-        ]
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:type--Type:GenericDecision",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "GenericDecision",
-        "Description": "The record of a technical or business decision capturing the context of the decision.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GenericDecision.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--GenericDecision:1.0.0",
-        "GroupType": "master-data",
-        "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ],
-        "NaturalKeys": [
-          "data.ProjectName"
         ]
       }
     },

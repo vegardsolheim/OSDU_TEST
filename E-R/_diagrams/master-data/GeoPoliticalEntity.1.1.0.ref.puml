@@ -37,6 +37,7 @@ Agreement  →  GeoContexts[].GeoPoliticalEntityID
 BHARun  →  GeoContexts[].GeoPoliticalEntityID
 Basin  →  GeoContexts[].GeoPoliticalEntityID
 BoundaryFeature  →  GeoContexts[].GeoPoliticalEntityID
+BusinessDecision  →  GeoContexts[].GeoPoliticalEntityID
 CasingDesign  →  GeoContexts[].GeoPoliticalEntityID
 ConnectedSourceDataJob  →  GeoContexts[].GeoPoliticalEntityID
 ConnectedSourceRegistryEntry  →  GeoContexts[].GeoPoliticalEntityID

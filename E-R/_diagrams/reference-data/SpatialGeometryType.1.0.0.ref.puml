@@ -41,6 +41,7 @@ Agreement  →  SpatialLocation.SpatialGeometryTypeID
 BHARun  →  SpatialLocation.SpatialGeometryTypeID
 Basin  →  SpatialLocation.SpatialGeometryTypeID
 BoundaryFeature  →  SpatialLocation.SpatialGeometryTypeID
+BusinessDecision  →  SpatialLocation.SpatialGeometryTypeID
 CasingDesign  →  SpatialLocation.SpatialGeometryTypeID
 ConnectedSourceDataJob  →  SpatialLocation.SpatialGeometryTypeID
 ConnectedSourceRegistryEntry  →  SpatialLocation.SpatialGeometryTypeID

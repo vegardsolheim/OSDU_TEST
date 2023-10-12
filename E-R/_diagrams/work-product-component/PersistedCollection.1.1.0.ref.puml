@@ -30,6 +30,12 @@ class "PersistedCollection" <<work-product-component>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractDecisionQualityElement" <<abstract>> {
+BusinessDecision  →  AppropriateFrame.EvidenceDataCollectionID
+BusinessDecision  →  CommitmentToAction.EvidenceDataCollectionID
+BusinessDecision  →  DoableAlternatives[].EvidenceDataCollectionID
+BusinessDecision  →  InformationReliability.EvidenceDataCollectionID
+BusinessDecision  →  ReasoningCorrectness.EvidenceDataCollectionID
+BusinessDecision  →  TradeOffAnalysis.EvidenceDataCollectionID
 GenericDecision  →  AppropriateFrame.EvidenceDataCollectionID
 GenericDecision  →  CommitmentToAction.EvidenceDataCollectionID
 GenericDecision  →  InformationReliability.EvidenceDataCollectionID

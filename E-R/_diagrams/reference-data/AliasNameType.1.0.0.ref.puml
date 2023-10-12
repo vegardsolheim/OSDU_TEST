@@ -32,6 +32,7 @@ package "abstract Entities" as Abstract <<frame>>
 abstract "AbstractAliasNames" <<abstract>> {
 ActivityPlan  →  ProjectNames[].AliasNameTypeID
 BHARun  →  ProjectNames[].AliasNameTypeID
+BusinessDecision  →  ProjectNames[].AliasNameTypeID
 ConnectedSourceDataJob  →  ProjectNames[].AliasNameTypeID
 ConnectedSourceRegistryEntry  →  ProjectNames[].AliasNameTypeID
 EvaluationPlan  →  ProjectNames[].AliasNameTypeID
@@ -61,6 +62,7 @@ Agreement  →  NameAliases[].AliasNameTypeID
 BHARun  →  NameAliases[].AliasNameTypeID
 Basin  →  NameAliases[].AliasNameTypeID
 BoundaryFeature  →  NameAliases[].AliasNameTypeID
+BusinessDecision  →  NameAliases[].AliasNameTypeID
 CasingDesign  →  NameAliases[].AliasNameTypeID
 ConnectedSourceDataJob  →  NameAliases[].AliasNameTypeID
 ConnectedSourceRegistryEntry  →  NameAliases[].AliasNameTypeID

@@ -74,9 +74,9 @@ A schema fragment, which can hold explicit contact information (contact by value
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Included by | [GenericDecision.1.0.0](../master-data/GenericDecision.1.0.0.md) | Contributors[] | many (as array) |  |
-| Included by | [GenericDecision.1.0.0](../master-data/GenericDecision.1.0.0.md) | DecisionOwners[] | many (as array) |  |
-| Included by | [GenericDecision.1.0.0](../master-data/GenericDecision.1.0.0.md) | DecisionMakers[] | many (as array) |  |
+| Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | Contributors[] | many (as array) |  |
+| Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | DecisionOwners[] | many (as array) |  |
+| Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | DecisionMakers[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

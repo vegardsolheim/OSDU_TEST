@@ -400,6 +400,36 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--BoundaryFeature:1.1.0](master-data/BoundaryFeature.1.1.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
 |&rarr; [osdu:wks:master-data--BoundaryFeature:1.1.0](master-data/BoundaryFeature.1.1.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--BoundaryFeature:1.1.0](master-data/BoundaryFeature.1.1.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.ProjectNames[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.FundsAuthorizations[]|nested|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.Contractors[]|nested|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.Personnel[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.ProjectSpecifications[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.ProjectStates[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.Parameters[]|nested|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.Parameters[].Keys[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.ActivityStates[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.Contributors[]|nested|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.DecisionOwners[]|nested|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.DecisionMakers[]|nested|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.DecisionQualities.AppropriateFrame.Remarks[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.DecisionQualities.DoableAlternatives[]|nested|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.DecisionQualities.DoableAlternatives[].Triggers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.DecisionQualities.DoableAlternatives[].Triggers[].Remarks[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.DecisionQualities.DoableAlternatives[].Remarks[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.DecisionQualities.InformationReliability.Remarks[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.DecisionQualities.TradeOffAnalysis.Remarks[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.DecisionQualities.ReasoningCorrectness.Remarks[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.DecisionQualities.CommitmentToAction.Remarks[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.Remarks[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.Triggers[]|nested|-|
+|&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md)|data.Triggers[].Remarks[]|flattened|-|
 |&rarr; [osdu:wks:master-data--CasingDesign:1.0.0](master-data/CasingDesign.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--CasingDesign:1.0.0](master-data/CasingDesign.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--CasingDesign:1.1.0](master-data/CasingDesign.1.1.0.md)|data.NameAliases[]|nested|-|
@@ -564,36 +594,6 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--FluidsReport:1.2.0](master-data/FluidsReport.1.2.0.md)|data.Fluid[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--FluidsReport:1.2.0](master-data/FluidsReport.1.2.0.md)|data.Fluid[].Rheometer[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--FluidsReport:1.2.0](master-data/FluidsReport.1.2.0.md)|data.Fluid[].Rheometer[].RheometerViscosities[]|object (default)|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.NameAliases[]|nested|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.GeoContexts[]|nested|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.ProjectNames[]|object (default)|Deprecated|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.FundsAuthorizations[]|nested|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.Contractors[]|nested|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.Personnel[]|flattened|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.ProjectSpecifications[]|flattened|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.ProjectStates[]|flattened|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.Parameters[]|nested|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.Parameters[].Keys[]|object (default)|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.ActivityStates[]|flattened|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.Contributors[]|nested|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionOwners[]|nested|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionMakers[]|nested|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionQualities.AppropriateFrame.Remarks[]|flattened|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionQualities.DoableAlternatives[]|nested|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionQualities.DoableAlternatives[].Remarks[]|flattened|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionQualities.DoableAlternatives[].Triggers[]|flattened|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionQualities.DoableAlternatives[].Triggers[].Remarks[]|flattened|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionQualities.InformationReliability.Remarks[]|flattened|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionQualities.TradeOffAnalysis.Remarks[]|flattened|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionQualities.ReasoningCorrectness.Remarks[]|flattened|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.DecisionQualities.CommitmentToAction.Remarks[]|flattened|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.Remarks[]|flattened|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.Triggers[]|nested|-|
-|&rarr; [osdu:wks:master-data--GenericDecision:1.0.0](master-data/GenericDecision.1.0.0.md)|data.Triggers[].Remarks[]|flattened|-|
 |&rarr; [osdu:wks:master-data--GeometricTargetSet:1.0.0](master-data/GeometricTargetSet.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--GeometricTargetSet:1.0.0](master-data/GeometricTargetSet.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--GeometricTargetSet:1.0.0](master-data/GeometricTargetSet.1.0.0.md)|data.Targets[]|object (default)|-|

@@ -47,6 +47,8 @@ Basin  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 Basin  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 BoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 BoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+BusinessDecision  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+BusinessDecision  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 CasingDesign  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 ConnectedSourceDataJob  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID

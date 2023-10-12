@@ -29,6 +29,9 @@ left to right direction
 class "DecisionApprovalStatus" <<reference-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
+class "BusinessDecision" <<master-data>> {
+ApprovalStatusID
+}
 class "GenericDecision" <<master-data>> {
 ApprovalStatusID
 }

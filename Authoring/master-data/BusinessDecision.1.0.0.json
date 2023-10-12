@@ -1,8 +1,8 @@
 {
   "x-osdu-review-status": "Pending",
-  "$id": "https://schema.osdu.opengroup.org/json/master-data/GenericDecision.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/BusinessDecision.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "GenericDecision",
+  "title": "BusinessDecision",
   "description": "The record of a technical or business decision capturing the context of the decision.",
   "type": "object",
   "x-osdu-virtual-properties": {
@@ -123,46 +123,43 @@
             "DoableAlternatives": {
               "type": "array",
               "title": "Doable Alternatives",
-              "description": "Context about the decision quality 'creative, doable alternatives' element.",
+              "description": "Context about the decision quality 'creative, doable alternatives' elements.",
               "x-osdu-indexing": {
                 "type": "nested"
               },
               "items": {
-                "type": "object",
-                "title": "OneAlternative",
-                "description": "A condition, which causes a re-evaluation of the decision and optionally the re-execution of a workflow.",
-                "properties": {
-                  "SequenceNumber": {
-                    "type": "integer",
-                    "title": "Sequence Number",
-                    "description": "The sequence number as key into the array of  DoableAlternatives. The sequence number stays invariant in the life of the record. The SequenceNumber is mandatory."
-                  },
-                  "Remarks": {
-                    "type": "array",
-                    "title": "Remarks",
-                    "description": "An array of free remarks or annotations.",
-                    "x-osdu-indexing": {
-                      "type": "flattened"
+                "allOf": [
+                  {
+                    "type": "object",
+                    "title": "OneAlternative",
+                    "properties": {
+                      "SequenceNumber": {
+                        "type": "integer",
+                        "title": "Sequence Number",
+                        "description": "The sequence number as key into the array of  DoableAlternatives. The sequence number stays invariant in the life of the record. The SequenceNumber is mandatory."
+                      },
+                      "Triggers": {
+                        "type": "array",
+                        "title": "Triggers",
+                        "description": "The optional list of ActivityTemplates to trigger activities if the DoableAlternatives element is selected.",
+                        "x-osdu-indexing": {
+                          "type": "flattened"
+                        },
+                        "items": {
+                          "$ref": "../abstract/AbstractTrigger.1.0.0.json"
+                        }
+                      }
                     },
-                    "items": {
-                      "$ref": "../abstract/AbstractRemark.1.0.0.json"
-                    }
+                    "required": [
+                      "SequenceNumber"
+                    ]
                   },
-                  "Triggers": {
-                    "type": "array",
-                    "title": "Triggers",
-                    "description": "The optional list of ActivityTemplates to trigger activities if the DoableAlternatives element is selected.",
-                    "x-osdu-indexing": {
-                      "type": "flattened"
-                    },
-                    "items": {
-                      "$ref": "../abstract/AbstractTrigger.1.0.0.json"
-                    }
+                  {
+                    "$ref": "../abstract/AbstractDecisionQualityElement.1.0.0.json"
                   }
-                },
-                "required": [
-                  "SequenceNumber"
-                ]
+                ],
+                "title": "OneAlternative",
+                "description": "A condition, which causes a re-evaluation of the decision and optionally the re-execution of a workflow."
               }
             },
             "InformationReliability": {
@@ -211,10 +208,12 @@
         },
         "SelectedAlternativeSequenceNumber": {
           "type": "integer",
+          "title": "Selected Alternative Sequence Number",
           "description": "If multiple DecisionQualities.DoableAlternatives[] are recorded, this property holds the SequenceNumber decided as the selected alternative."
         },
         "PriorActivityIDs": {
           "type": "array",
+          "title": "Prior Activity IDs",
           "description": "The relationships to potential multiple preceding activity or projects.",
           "items": {
             "type": "string",

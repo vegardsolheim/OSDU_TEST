@@ -22,16 +22,16 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "GenericDecision Referenced-by View" <<rectangle>>
+package "BusinessDecision Referenced-by View" <<rectangle>>
 {
-class "<size:16>GenericDecision</size>" as GenericDecision <<master-data>>
+class "<size:16>BusinessDecision</size>" as BusinessDecision <<master-data>>
 left to right direction
-class "GenericDecision" <<master-data>>
+class "BusinessDecision" <<master-data>>
 abstract "AbstractMaster" <<Abstraction>>
-"GenericDecision" -right-|>  "AbstractMaster"
+"BusinessDecision" -right-|>  "AbstractMaster"
 abstract "AbstractProject" <<Abstraction>>
-"GenericDecision" -right-|>  "AbstractProject"
+"BusinessDecision" -right-|>  "AbstractProject"
 abstract "AbstractProjectActivity" <<Abstraction>>
-"GenericDecision" -right-|>  "AbstractProjectActivity"
+"BusinessDecision" -right-|>  "AbstractProjectActivity"
 }
 @enduml

@@ -76,6 +76,8 @@ Basin  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 Basin  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 BoundaryFeature  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 BoundaryFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+BusinessDecision  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+BusinessDecision  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 CasingDesign  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 CasingDesign  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 ConnectedSourceDataJob  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID

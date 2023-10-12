@@ -41,6 +41,7 @@ Agreement  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 BHARun  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Basin  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 BoundaryFeature  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+BusinessDecision  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 CasingDesign  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 ConnectedSourceDataJob  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 ConnectedSourceRegistryEntry  →  SpatialLocation.QualitativeSpatialAccuracyTypeID

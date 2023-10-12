@@ -1,9 +1,9 @@
 {
   "x-osdu-license": "Copyright 2023, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
-  "$id": "https://schema.osdu.opengroup.org/json/master-data/GenericDecision.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/BusinessDecision.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "x-osdu-schema-source": "osdu:wks:master-data--GenericDecision:1.0.0",
-  "title": "GenericDecision",
+  "x-osdu-schema-source": "osdu:wks:master-data--BusinessDecision:1.0.0",
+  "title": "BusinessDecision",
   "description": "The record of a technical or business decision capturing the context of the decision.",
   "type": "object",
   "properties": {
@@ -11,15 +11,15 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-GenericDecision:[\\w\\-\\.\\:\\%]+$",
-      "example": "namespace:master-data--GenericDecision:0680c6d4-ee04-5358-a35a-5d971fafbd8a"
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-BusinessDecision:[\\w\\-\\.\\:\\%]+$",
+      "example": "namespace:master-data--BusinessDecision:333f3bc7-0b23-58f1-8a6b-c26f28a5e3d3"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
       "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
-      "example": "osdu:wks:master-data--GenericDecision:1.0.0"
+      "example": "osdu:wks:master-data--BusinessDecision:1.0.0"
     },
     "version": {
       "description": "The version number of this OSDU resource; set by the framework.",
@@ -216,46 +216,43 @@
                 "DoableAlternatives": {
                   "type": "array",
                   "title": "Doable Alternatives",
-                  "description": "Context about the decision quality 'creative, doable alternatives' element.",
+                  "description": "Context about the decision quality 'creative, doable alternatives' elements.",
                   "x-osdu-indexing": {
                     "type": "nested"
                   },
                   "items": {
-                    "type": "object",
-                    "title": "OneAlternative",
-                    "description": "A condition, which causes a re-evaluation of the decision and optionally the re-execution of a workflow.",
-                    "properties": {
-                      "SequenceNumber": {
-                        "type": "integer",
-                        "title": "Sequence Number",
-                        "description": "The sequence number as key into the array of  DoableAlternatives. The sequence number stays invariant in the life of the record. The SequenceNumber is mandatory."
-                      },
-                      "Remarks": {
-                        "type": "array",
-                        "title": "Remarks",
-                        "description": "An array of free remarks or annotations.",
-                        "x-osdu-indexing": {
-                          "type": "flattened"
+                    "allOf": [
+                      {
+                        "type": "object",
+                        "title": "OneAlternative",
+                        "properties": {
+                          "SequenceNumber": {
+                            "type": "integer",
+                            "title": "Sequence Number",
+                            "description": "The sequence number as key into the array of  DoableAlternatives. The sequence number stays invariant in the life of the record. The SequenceNumber is mandatory."
+                          },
+                          "Triggers": {
+                            "type": "array",
+                            "title": "Triggers",
+                            "description": "The optional list of ActivityTemplates to trigger activities if the DoableAlternatives element is selected.",
+                            "x-osdu-indexing": {
+                              "type": "flattened"
+                            },
+                            "items": {
+                              "$ref": "../abstract/AbstractTrigger.1.0.0.json"
+                            }
+                          }
                         },
-                        "items": {
-                          "$ref": "../abstract/AbstractRemark.1.0.0.json"
-                        }
+                        "required": [
+                          "SequenceNumber"
+                        ]
                       },
-                      "Triggers": {
-                        "type": "array",
-                        "title": "Triggers",
-                        "description": "The optional list of ActivityTemplates to trigger activities if the DoableAlternatives element is selected.",
-                        "x-osdu-indexing": {
-                          "type": "flattened"
-                        },
-                        "items": {
-                          "$ref": "../abstract/AbstractTrigger.1.0.0.json"
-                        }
+                      {
+                        "$ref": "../abstract/AbstractDecisionQualityElement.1.0.0.json"
                       }
-                    },
-                    "required": [
-                      "SequenceNumber"
-                    ]
+                    ],
+                    "title": "OneAlternative",
+                    "description": "A condition, which causes a re-evaluation of the decision and optionally the re-execution of a workflow."
                   }
                 },
                 "InformationReliability": {
@@ -304,10 +301,12 @@
             },
             "SelectedAlternativeSequenceNumber": {
               "type": "integer",
+              "title": "Selected Alternative Sequence Number",
               "description": "If multiple DecisionQualities.DoableAlternatives[] are recorded, this property holds the SequenceNumber decided as the selected alternative."
             },
             "PriorActivityIDs": {
               "type": "array",
+              "title": "Prior Activity IDs",
               "description": "The relationships to potential multiple preceding activity or projects.",
               "items": {
                 "type": "string",

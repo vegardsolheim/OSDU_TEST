@@ -58,6 +58,10 @@ BoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 BoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 BoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 BoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+BusinessDecision  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+BusinessDecision  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+BusinessDecision  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+BusinessDecision  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 CasingDesign  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
