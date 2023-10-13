@@ -70,6 +70,8 @@ HoleSection  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 HoleSection  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 IsolatedInterval  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 IsolatedInterval  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+MicroseismicAcquisitionProject  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+MicroseismicAcquisitionProject  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 ModelFeature  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 ModelFeature  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 OperationsReport  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID

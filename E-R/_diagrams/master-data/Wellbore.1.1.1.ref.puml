@@ -89,6 +89,10 @@ class "IsolatedInterval" <<master-data>> {
 IsolatedIntervalBases[].WellboreID
 WellboreID
 }
+class "MicroseismicAcquisitionProject" <<master-data>> {
+ActiveWellboreIDs[]
+MonitoringWellboreIDs[]
+}
 class "OperationsReport" <<master-data>> {
 OperationsActivity[].WellboreID
 WellboreID

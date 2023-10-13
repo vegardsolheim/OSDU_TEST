@@ -102,6 +102,8 @@ HoleSection  →  NameAliases[].DefinitionOrganisationID
 HoleSection  →  TechnicalAssurances[].Reviewers[].OrganisationID
 IsolatedInterval  →  NameAliases[].DefinitionOrganisationID
 IsolatedInterval  →  TechnicalAssurances[].Reviewers[].OrganisationID
+MicroseismicAcquisitionProject  →  NameAliases[].DefinitionOrganisationID
+MicroseismicAcquisitionProject  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ModelFeature  →  NameAliases[].DefinitionOrganisationID
 ModelFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
 OperationsReport  →  NameAliases[].DefinitionOrganisationID
@@ -188,6 +190,9 @@ EvaluationPlan  →  Personnel[].CompanyOrganisationID
 GravityMagneticAcquisitionSurvey  →  Contractors[].ContractorOrganisationID
 GravityMagneticAcquisitionSurvey  →  Operator
 GravityMagneticAcquisitionSurvey  →  Personnel[].CompanyOrganisationID
+MicroseismicAcquisitionProject  →  Contractors[].ContractorOrganisationID
+MicroseismicAcquisitionProject  →  Operator
+MicroseismicAcquisitionProject  →  Personnel[].CompanyOrganisationID
 RigUtilization  →  Contractors[].ContractorOrganisationID
 RigUtilization  →  Operator
 RigUtilization  →  Personnel[].CompanyOrganisationID
@@ -382,6 +387,9 @@ LogCurveType  →  NameAlias[].DefinitionOrganisationID
 LogType  →  NameAlias[].DefinitionOrganisationID
 MarkerPropertyType  →  NameAlias[].DefinitionOrganisationID
 MarkerType  →  NameAlias[].DefinitionOrganisationID
+MicroseismicInstrumentDeploymentMethod  →  NameAlias[].DefinitionOrganisationID
+MicroseismicInstrumentOrientation  →  NameAlias[].DefinitionOrganisationID
+MicroseismicInstrumentType  →  NameAlias[].DefinitionOrganisationID
 MudBaseType  →  NameAlias[].DefinitionOrganisationID
 MudClass  →  NameAlias[].DefinitionOrganisationID
 OAuth2FlowType  →  NameAlias[].DefinitionOrganisationID

@@ -100,6 +100,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--IsolatedInterval:1.0.0](master-data/IsolatedInterval.1.0.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--IsolatedInterval:1.1.0](master-data/IsolatedInterval.1.1.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--IsolatedInterval:1.2.0](master-data/IsolatedInterval.1.2.0.md) |  data.SpatialLocation | data.FacilityName | |
+|&rarr; [osdu:wks:master-data--MicroseismicAcquisitionProject:1.0.0](master-data/MicroseismicAcquisitionProject.1.0.0.md) |  data.SpatialLocation |  | No name found|
 |&rarr; [osdu:wks:master-data--ModelFeature:1.0.0](master-data/ModelFeature.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--ModelFeature:1.1.0](master-data/ModelFeature.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--OperationsReport:1.0.0](master-data/OperationsReport.1.0.0.md) |  data.SpatialLocation | data.Name | |
@@ -382,6 +383,9 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--MarkerType:1.0.0](reference-data/MarkerType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--MarkerType:1.0.1](reference-data/MarkerType.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--MaterialType:1.0.0](reference-data/MaterialType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--MicroseismicInstrumentDeploymentMethod:1.0.0](reference-data/MicroseismicInstrumentDeploymentMethod.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--MicroseismicInstrumentOrientation:1.0.0](reference-data/MicroseismicInstrumentOrientation.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--MicroseismicInstrumentType:1.0.0](reference-data/MicroseismicInstrumentType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--MudBaseType:1.0.0](reference-data/MudBaseType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--MudClass:1.0.0](reference-data/MudClass.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--OAuth2FlowType:1.0.0](reference-data/OAuth2FlowType.1.0.0.md) |  - | data.Name | No location defined in schema|

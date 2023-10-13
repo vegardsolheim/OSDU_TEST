@@ -345,6 +345,8 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [IsolatedInterval.1.1.0](IsolatedInterval.1.1.0.md) | IsolatedIntervalBases[].WellboreID | many (as array) |  |
 | Referred to by | [IsolatedInterval.1.2.0](IsolatedInterval.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [IsolatedInterval.1.2.0](IsolatedInterval.1.2.0.md) | IsolatedIntervalBases[].WellboreID | many (as array) |  |
+| Referred to by | [MicroseismicAcquisitionProject.1.0.0](MicroseismicAcquisitionProject.1.0.0.md) | ActiveWellboreIDs[] | many (as array) |  |
+| Referred to by | [MicroseismicAcquisitionProject.1.0.0](MicroseismicAcquisitionProject.1.0.0.md) | MonitoringWellboreIDs[] | many (as array) |  |
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | OperationsActivity[].WellboreID | many (as array) |  |
 | Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | WellboreID | one |  |

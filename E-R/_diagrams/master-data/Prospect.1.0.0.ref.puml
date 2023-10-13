@@ -50,6 +50,7 @@ GeometricTargetSet  →  GeoContexts[].ProspectID
 GravityMagneticAcquisitionSurvey  →  GeoContexts[].ProspectID
 HoleSection  →  GeoContexts[].ProspectID
 IsolatedInterval  →  GeoContexts[].ProspectID
+MicroseismicAcquisitionProject  →  GeoContexts[].ProspectID
 ModelFeature  →  GeoContexts[].ProspectID
 OperationsReport  →  GeoContexts[].ProspectID
 Organisation  →  GeoContexts[].ProspectID

@@ -34,6 +34,7 @@ ConnectedSourceDataJob  →  ActivityTemplateID
 ConnectedSourceRegistryEntry  →  ActivityTemplateID
 Coring  →  ActivityTemplateID
 GravityMagneticAcquisitionSurvey  →  ActivityTemplateID
+MicroseismicAcquisitionProject  →  ActivityTemplateID
 Seismic2DInterpretationSet  →  ActivityTemplateID
 Seismic3DInterpretationSet  →  ActivityTemplateID
 SeismicAcquisitionSurvey  →  ActivityTemplateID

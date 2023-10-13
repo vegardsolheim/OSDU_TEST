@@ -50,6 +50,7 @@ GeometricTargetSet  →  GeoContexts[].BasinID
 GravityMagneticAcquisitionSurvey  →  GeoContexts[].BasinID
 HoleSection  →  GeoContexts[].BasinID
 IsolatedInterval  →  GeoContexts[].BasinID
+MicroseismicAcquisitionProject  →  GeoContexts[].BasinID
 ModelFeature  →  GeoContexts[].BasinID
 OperationsReport  →  GeoContexts[].BasinID
 Organisation  →  GeoContexts[].BasinID

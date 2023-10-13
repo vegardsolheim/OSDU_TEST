@@ -50,6 +50,7 @@ GeometricTargetSet  →  GeoContexts[].GeoPoliticalEntityID
 GravityMagneticAcquisitionSurvey  →  GeoContexts[].GeoPoliticalEntityID
 HoleSection  →  GeoContexts[].GeoPoliticalEntityID
 IsolatedInterval  →  GeoContexts[].GeoPoliticalEntityID
+MicroseismicAcquisitionProject  →  GeoContexts[].GeoPoliticalEntityID
 ModelFeature  →  GeoContexts[].GeoPoliticalEntityID
 OperationsReport  →  GeoContexts[].GeoPoliticalEntityID
 Organisation  →  GeoContexts[].GeoPoliticalEntityID

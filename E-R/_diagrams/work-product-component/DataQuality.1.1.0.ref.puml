@@ -70,6 +70,8 @@ HoleSection  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 HoleSection  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 IsolatedInterval  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 IsolatedInterval  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+MicroseismicAcquisitionProject  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+MicroseismicAcquisitionProject  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 ModelFeature  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 ModelFeature  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 OperationsReport  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID

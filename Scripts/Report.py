@@ -795,8 +795,8 @@ class Report(object):
 
     @staticmethod
     def __add_superseded_note(entity, md_path, lines):
-        superseded = EntityDependencies.ENTITY_DEPENDENCIES[entity].get(Constants.SUPERSEDED_BY)
-        latest_superseded = EntityDependencies.ENTITY_DEPENDENCIES[entity].get(Constants.SUPERSEDED_BY_LATEST)
+        superseded = EntityDependencies.ENTITY_DEPENDENCIES.get(entity, {}).get(Constants.SUPERSEDED_BY)
+        latest_superseded = EntityDependencies.ENTITY_DEPENDENCIES.get(entity, {}).get(Constants.SUPERSEDED_BY_LATEST)
         if superseded and superseded != entity and superseded in EntityDependencies.ENTITY_DEPENDENCIES:
             rel_s_md, s_kd = Report.__get_superseded_md_and_kind(superseded, md_path)
             line = f'* **Superseded by** &rarr; [`{s_kd}`]({rel_s_md})'

@@ -834,6 +834,24 @@
     "data.FacilitySpecifications[]": "flattened",
     "data.IsolatedIntervalBases[]": "nested"
   },
+  "osdu:wks:master-data--MicroseismicAcquisitionProject:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.ProjectNames[]": "object",
+    "data.FundsAuthorizations[]": "nested",
+    "data.Contractors[]": "nested",
+    "data.Personnel[]": "flattened",
+    "data.ProjectSpecifications[]": "flattened",
+    "data.ProjectStates[]": "flattened",
+    "data.Parameters[]": "nested",
+    "data.Parameters[].Keys[]": "object",
+    "data.ActivityStates[]": "flattened",
+    "data.Instrumentation[]": "object"
+  },
   "osdu:wks:master-data--ModelFeature:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested"
@@ -2395,6 +2413,15 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--MaterialType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--MicroseismicInstrumentDeploymentMethod:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--MicroseismicInstrumentOrientation:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--MicroseismicInstrumentType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--MudBaseType:1.0.0": {

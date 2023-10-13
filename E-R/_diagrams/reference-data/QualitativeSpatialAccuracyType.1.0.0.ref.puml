@@ -54,6 +54,7 @@ GeometricTargetSet  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 GravityMagneticAcquisitionSurvey  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 HoleSection  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 IsolatedInterval  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+MicroseismicAcquisitionProject  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 ModelFeature  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 OperationsReport  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Organisation  →  SpatialLocation.QualitativeSpatialAccuracyTypeID

@@ -110,6 +110,10 @@ IsolatedInterval  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 IsolatedInterval  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 IsolatedInterval  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 IsolatedInterval  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+MicroseismicAcquisitionProject  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+MicroseismicAcquisitionProject  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+MicroseismicAcquisitionProject  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+MicroseismicAcquisitionProject  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 ModelFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 ModelFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 ModelFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage

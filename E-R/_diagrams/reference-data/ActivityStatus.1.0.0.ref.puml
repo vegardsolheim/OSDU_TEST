@@ -36,6 +36,8 @@ ConnectedSourceRegistryEntry  →  ActivityStates[].ActivityStatusID
 ConnectedSourceRegistryEntry  →  LastActivityState.ActivityStatusID
 GravityMagneticAcquisitionSurvey  →  ActivityStates[].ActivityStatusID
 GravityMagneticAcquisitionSurvey  →  LastActivityState.ActivityStatusID
+MicroseismicAcquisitionProject  →  ActivityStates[].ActivityStatusID
+MicroseismicAcquisitionProject  →  LastActivityState.ActivityStatusID
 Seismic2DInterpretationSet  →  ActivityStates[].ActivityStatusID
 Seismic2DInterpretationSet  →  LastActivityState.ActivityStatusID
 Seismic3DInterpretationSet  →  ActivityStates[].ActivityStatusID

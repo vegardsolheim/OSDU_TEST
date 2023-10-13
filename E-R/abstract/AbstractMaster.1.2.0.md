@@ -146,6 +146,7 @@ Properties shared with all master-data schema instances.
 | Included by | [HoleSection.1.3.0](../master-data/HoleSection.1.3.0.md) | allOf | one |  |
 | Included by | [IsolatedInterval.1.1.0](../master-data/IsolatedInterval.1.1.0.md) | allOf | one |  |
 | Included by | [IsolatedInterval.1.2.0](../master-data/IsolatedInterval.1.2.0.md) | allOf | one |  |
+| Included by | [MicroseismicAcquisitionProject.1.0.0](../master-data/MicroseismicAcquisitionProject.1.0.0.md) | allOf | one |  |
 | Included by | [ModelFeature.1.1.0](../master-data/ModelFeature.1.1.0.md) | allOf | one |  |
 | Included by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | allOf | one |  |
 | Included by | [Organisation.1.2.0](../master-data/Organisation.1.2.0.md) | allOf | one |  |

@@ -57,6 +57,7 @@ GeometricTargetSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 HoleSection  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 IsolatedInterval  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+MicroseismicAcquisitionProject  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ModelFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 OperationsReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Organisation  →  TechnicalAssurances[].Reviewers[].RoleTypeID

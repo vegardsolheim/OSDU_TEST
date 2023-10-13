@@ -102,6 +102,8 @@ HoleSection  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSyste
 HoleSection  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 IsolatedInterval  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 IsolatedInterval  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+MicroseismicAcquisitionProject  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+MicroseismicAcquisitionProject  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 ModelFeature  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 ModelFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 OperationsReport  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID

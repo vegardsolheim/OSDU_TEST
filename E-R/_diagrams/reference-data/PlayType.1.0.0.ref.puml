@@ -50,6 +50,7 @@ GeometricTargetSet  →  GeoContexts[].GeoTypeID
 GravityMagneticAcquisitionSurvey  →  GeoContexts[].GeoTypeID
 HoleSection  →  GeoContexts[].GeoTypeID
 IsolatedInterval  →  GeoContexts[].GeoTypeID
+MicroseismicAcquisitionProject  →  GeoContexts[].GeoTypeID
 ModelFeature  →  GeoContexts[].GeoTypeID
 OperationsReport  →  GeoContexts[].GeoTypeID
 Organisation  →  GeoContexts[].GeoTypeID
