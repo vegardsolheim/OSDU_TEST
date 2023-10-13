@@ -187,9 +187,14 @@ class RootConfiguration(object):
         self.publication = pathlib.Path(os.path.join(*RootConfiguration.REL_PATH, fn)).as_posix()
         sha = GitRepo.NO_SHA
         self.commit = datetime.datetime.now(datetime.timezone.utc)
+        src = 'Not found in GitLab'
         if self.repo:
-            sha, self.commit = self.repo.last_commit(self.publication)
-        self.source = self.DATA_SOURCE_FMT.format(self.publication, sha)
+            try:
+                sha, self.commit = self.repo.last_commit(self.publication)
+                src = self.DATA_SOURCE_FMT.format(self.publication, sha)
+            except TypeError:
+                pass
+        self.source = src
 
     def _augment_property_type(self, name: str, cfg: Configuration) -> bool:
         pty = self.uom.property_type.get(name)
