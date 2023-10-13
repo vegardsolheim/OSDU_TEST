@@ -2552,6 +2552,8 @@ class GitScanner(object):
                     lud = record.get(Constants.SYS_DATA, {}).get(RvConstants.COMMIT_DATE)
                     if src and lud:
                         match = ReferenceCatalogs.SOURCE_RE.findall(src)
+                        if not match:
+                            continue  # give up
                         _, sha = match[0]
                         sha = sha.strip()
                         dt = datetime.datetime.fromisoformat(lud)
