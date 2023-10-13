@@ -41,6 +41,7 @@ CasingDesign  →  GeoContexts[].ProspectID
 ConnectedSourceDataJob  →  GeoContexts[].ProspectID
 ConnectedSourceRegistryEntry  →  GeoContexts[].ProspectID
 Coring  →  GeoContexts[].ProspectID
+DowntimeEvent  →  GeoContexts[].ProspectID
 EvaluationPlan  →  GeoContexts[].ProspectID
 Field  →  GeoContexts[].ProspectID
 FluidsProgram  →  GeoContexts[].ProspectID
@@ -94,6 +95,7 @@ Document  →  GeoContexts[].ProspectID
 EarthModelInterpretation  →  GeoContexts[].ProspectID
 FaultInterpretation  →  GeoContexts[].ProspectID
 FaultSystem  →  GeoContexts[].ProspectID
+FlowTest  →  GeoContexts[].ProspectID
 FluidBoundaryInterpretation  →  GeoContexts[].ProspectID
 FormationIntegrityTest  →  GeoContexts[].ProspectID
 GenericImage  →  GeoContexts[].ProspectID
@@ -117,6 +119,7 @@ PPFGDataset  →  GeoContexts[].ProspectID
 PersistedCollection  →  GeoContexts[].ProspectID
 PlannedLithology  →  GeoContexts[].ProspectID
 ProcessedInSAR  →  GeoContexts[].ProspectID
+ProductionValues  →  GeoContexts[].ProspectID
 ReservoirCompartmentInterpretation  →  GeoContexts[].ProspectID
 ReservoirEstimatedVolumes  →  GeoContexts[].ProspectID
 ReservoirModelScenario  →  GeoContexts[].ProspectID

@@ -24,7 +24,7 @@ skinparam class {
 }
 package "Field Referenced-by View" <<rectangle>>
 {
-class "<size:16>Field</size>" as Field <<master-data>>
+class "<size:24>Field</size>" as Field <<master-data>>
 left to right direction
 class "Field" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
@@ -41,6 +41,7 @@ CasingDesign  →  GeoContexts[].FieldID
 ConnectedSourceDataJob  →  GeoContexts[].FieldID
 ConnectedSourceRegistryEntry  →  GeoContexts[].FieldID
 Coring  →  GeoContexts[].FieldID
+DowntimeEvent  →  GeoContexts[].FieldID
 EvaluationPlan  →  GeoContexts[].FieldID
 Field  →  GeoContexts[].FieldID
 FluidsProgram  →  GeoContexts[].FieldID
@@ -94,6 +95,7 @@ Document  →  GeoContexts[].FieldID
 EarthModelInterpretation  →  GeoContexts[].FieldID
 FaultInterpretation  →  GeoContexts[].FieldID
 FaultSystem  →  GeoContexts[].FieldID
+FlowTest  →  GeoContexts[].FieldID
 FluidBoundaryInterpretation  →  GeoContexts[].FieldID
 FormationIntegrityTest  →  GeoContexts[].FieldID
 GenericImage  →  GeoContexts[].FieldID
@@ -117,6 +119,7 @@ PPFGDataset  →  GeoContexts[].FieldID
 PersistedCollection  →  GeoContexts[].FieldID
 PlannedLithology  →  GeoContexts[].FieldID
 ProcessedInSAR  →  GeoContexts[].FieldID
+ProductionValues  →  GeoContexts[].FieldID
 ReservoirCompartmentInterpretation  →  GeoContexts[].FieldID
 ReservoirEstimatedVolumes  →  GeoContexts[].FieldID
 ReservoirModelScenario  →  GeoContexts[].FieldID
@@ -157,13 +160,26 @@ WellboreMarkerSet  →  GeoContexts[].FieldID
 WellboreTrajectory  →  GeoContexts[].FieldID
 }
 }
+package "master-data Entities" as MasterData <<frame>>
+{
+class "DowntimeEvent" <<master-data>> {
+ReportingEntityID
+}
+}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "FlowTest" <<work-product-component>> {
+ReportingEntityID
+}
+class "ProductionValues" <<work-product-component>> {
+ReportingEntityID
+}
 class "ReservoirEstimatedVolumes" <<work-product-component>> {
 ParentObjectID
 }
 }
 "Abstract" -->  "Field"
+"MasterData" -->  "Field"
 "WorkProductComponent" -->  "Field"
 abstract "AbstractMaster" <<Abstraction>>
 "Field" -right-|>  "AbstractMaster"

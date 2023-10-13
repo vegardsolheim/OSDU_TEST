@@ -45,6 +45,7 @@ CasingDesign  →  SpatialLocation.QuantitativeAccuracyBandID
 ConnectedSourceDataJob  →  SpatialLocation.QuantitativeAccuracyBandID
 ConnectedSourceRegistryEntry  →  SpatialLocation.QuantitativeAccuracyBandID
 Coring  →  SpatialLocation.QuantitativeAccuracyBandID
+DowntimeEvent  →  SpatialLocation.QuantitativeAccuracyBandID
 EvaluationPlan  →  SpatialLocation.QuantitativeAccuracyBandID
 Field  →  SpatialLocation.QuantitativeAccuracyBandID
 FluidsProgram  →  SpatialLocation.QuantitativeAccuracyBandID
@@ -124,6 +125,8 @@ FaultInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
 FaultInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
 FaultSystem  →  SpatialArea.QuantitativeAccuracyBandID
 FaultSystem  →  SpatialPoint.QuantitativeAccuracyBandID
+FlowTest  →  SpatialArea.QuantitativeAccuracyBandID
+FlowTest  →  SpatialPoint.QuantitativeAccuracyBandID
 FluidBoundaryInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
 FluidBoundaryInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
 FormationIntegrityTest  →  SpatialArea.QuantitativeAccuracyBandID
@@ -170,6 +173,8 @@ PlannedLithology  →  SpatialArea.QuantitativeAccuracyBandID
 PlannedLithology  →  SpatialPoint.QuantitativeAccuracyBandID
 ProcessedInSAR  →  SpatialArea.QuantitativeAccuracyBandID
 ProcessedInSAR  →  SpatialPoint.QuantitativeAccuracyBandID
+ProductionValues  →  SpatialArea.QuantitativeAccuracyBandID
+ProductionValues  →  SpatialPoint.QuantitativeAccuracyBandID
 ReservoirCompartmentInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
 ReservoirCompartmentInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
 ReservoirEstimatedVolumes  →  SpatialArea.QuantitativeAccuracyBandID

@@ -30,6 +30,8 @@ class "FacetType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractColumnBasedTable" <<abstract>> {
+ProductionValues  →  ProductionValuesObservationDescription.Columns[].FacetIDs[].FacetTypeID
+ProductionValues  →  ProductionValuesObservationDescription.KeyColumns[].FacetIDs[].FacetTypeID
 ReservoirEstimatedVolumes  →  Volumes.Columns[].FacetIDs[].FacetTypeID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].FacetIDs[].FacetTypeID
 WellboreIntervalSet  →  IntervalProperties.Columns[].FacetIDs[].FacetTypeID

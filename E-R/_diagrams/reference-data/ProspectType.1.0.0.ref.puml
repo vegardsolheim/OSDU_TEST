@@ -41,6 +41,7 @@ CasingDesign  →  GeoContexts[].GeoTypeID
 ConnectedSourceDataJob  →  GeoContexts[].GeoTypeID
 ConnectedSourceRegistryEntry  →  GeoContexts[].GeoTypeID
 Coring  →  GeoContexts[].GeoTypeID
+DowntimeEvent  →  GeoContexts[].GeoTypeID
 EvaluationPlan  →  GeoContexts[].GeoTypeID
 Field  →  GeoContexts[].GeoTypeID
 FluidsProgram  →  GeoContexts[].GeoTypeID
@@ -94,6 +95,7 @@ Document  →  GeoContexts[].GeoTypeID
 EarthModelInterpretation  →  GeoContexts[].GeoTypeID
 FaultInterpretation  →  GeoContexts[].GeoTypeID
 FaultSystem  →  GeoContexts[].GeoTypeID
+FlowTest  →  GeoContexts[].GeoTypeID
 FluidBoundaryInterpretation  →  GeoContexts[].GeoTypeID
 FormationIntegrityTest  →  GeoContexts[].GeoTypeID
 GenericImage  →  GeoContexts[].GeoTypeID
@@ -117,6 +119,7 @@ PPFGDataset  →  GeoContexts[].GeoTypeID
 PersistedCollection  →  GeoContexts[].GeoTypeID
 PlannedLithology  →  GeoContexts[].GeoTypeID
 ProcessedInSAR  →  GeoContexts[].GeoTypeID
+ProductionValues  →  GeoContexts[].GeoTypeID
 ReservoirCompartmentInterpretation  →  GeoContexts[].GeoTypeID
 ReservoirEstimatedVolumes  →  GeoContexts[].GeoTypeID
 ReservoirModelScenario  →  GeoContexts[].GeoTypeID

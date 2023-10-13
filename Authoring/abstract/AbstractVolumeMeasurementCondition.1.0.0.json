@@ -1,0 +1,46 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-governance-model": "OPEN",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractVolumeMeasurementCondition.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Abstract Volume Measurement Condition",
+  "description": "The pressure and temperature conditions of the measurement have a profound impact on the underlying \u201cvalue\u201d of the measurement. This table is used to store the reference conditions for pressure and temperature. The conditions is extensible, allowing for local measurement condition standards to be used.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "properties": {
+    "Temperature": {
+      "type": "number",
+      "title": "Temperature",
+      "description": "Specified the value for standard Temperature for Volumes.",
+      "x-osdu-frame-of-reference": "UOM:Temperature"
+    },
+    "Pressure": {
+      "type": "number",
+      "title": "Pressure",
+      "description": "Specified the value for standard Pressure for Volumes",
+      "x-osdu-frame-of-reference": "UOM:Pressure"
+    },
+    "IsStandardConditions": {
+      "type": "boolean",
+      "title": "Is Standard Conditions",
+      "description": "To capture when Measurement have been made at Standard Conditions (25\u00b0C / 100 kPa)\nMutually Exclusive with Pressure/Temperature.\nCapture"
+    }
+  }
+}

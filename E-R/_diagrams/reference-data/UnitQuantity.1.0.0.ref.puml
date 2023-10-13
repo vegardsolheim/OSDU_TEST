@@ -30,6 +30,8 @@ class "UnitQuantity" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractColumnBasedTable" <<abstract>> {
+ProductionValues  →  ProductionValuesObservationDescription.Columns[].UnitQuantityID
+ProductionValues  →  ProductionValuesObservationDescription.KeyColumns[].UnitQuantityID
 ReservoirEstimatedVolumes  →  Volumes.Columns[].UnitQuantityID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].UnitQuantityID
 WellboreIntervalSet  →  IntervalProperties.Columns[].UnitQuantityID

@@ -24,11 +24,14 @@ skinparam class {
 }
 package "IsolatedInterval Referenced-by View" <<rectangle>>
 {
-class "<size:16>IsolatedInterval</size>" as IsolatedInterval <<master-data>>
+class "<size:24>IsolatedInterval</size>" as IsolatedInterval <<master-data>>
 left to right direction
 class "IsolatedInterval" <<master-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
+class "DowntimeEvent" <<master-data>> {
+ReportingEntityID
+}
 class "IsolatedInterval" <<master-data>> {
 IsolatedIntervalID
 }
@@ -36,7 +39,17 @@ class "WellboreOpening" <<master-data>> {
 IsolatedIntervalIDs[]
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "FlowTest" <<work-product-component>> {
+ReportingEntityID
+}
+class "ProductionValues" <<work-product-component>> {
+ReportingEntityID
+}
+}
 "MasterData" -->  "IsolatedInterval"
+"WorkProductComponent" -->  "IsolatedInterval"
 abstract "AbstractMaster" <<Abstraction>>
 "IsolatedInterval" -right-|>  "AbstractMaster"
 }

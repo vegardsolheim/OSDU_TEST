@@ -1,0 +1,91 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "DowntimeEvent Outgoing Relationships View" <<rectangle>>
+{
+class "<size:36>DowntimeEvent</size>" as DowntimeEvent <<master-data>>
+class "Basin" <<master-data>>
+abstract "GeoContexts[]" <<nested array>>
+"DowntimeEvent" *-- "*" "GeoContexts[]"
+"GeoContexts[]" --> "1" "Basin" : "BasinID"
+class "DowntimeEvent" <<master-data>>
+"DowntimeEvent" --> "1" "DowntimeEvent" : "ParentDowntimeEventID"
+class "Field" <<master-data>>
+"GeoContexts[]" --> "1" "Field" : "FieldID"
+"DowntimeEvent" --> "1" "Field" : "ReportingEntityID"
+class "GeoPoliticalEntity" <<master-data>>
+"GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "IsolatedInterval" <<master-data>>
+"DowntimeEvent" --> "1" "IsolatedInterval" : "ReportingEntityID"
+class "Organisation" <<master-data>>
+abstract "NameAliases[]" <<nested array>>
+"DowntimeEvent" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+class "Play" <<master-data>>
+"GeoContexts[]" --> "1" "Play" : "PlayID"
+class "Prospect" <<master-data>>
+"GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "Reservoir" <<master-data>>
+"DowntimeEvent" --> "1" "Reservoir" : "ReportingEntityID"
+class "ReservoirSegment" <<master-data>>
+"DowntimeEvent" --> "1" "ReservoirSegment" : "ReportingEntityID"
+class "Well" <<master-data>>
+"DowntimeEvent" --> "1" "Well" : "ReportingEntityID"
+class "Wellbore" <<master-data>>
+"DowntimeEvent" --> "1" "Wellbore" : "ReportingEntityID"
+class "WellboreOpening" <<master-data>>
+"DowntimeEvent" --> "1" "WellboreOpening" : "ReportingEntityID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.DownTimeTypeID" → DownTimeType
+"data.DowntimeComponentID" → DowntimeComponent
+"data.DowntimeReasonDetailID" → DowntimeReasonDetail
+"data.DowntimeReasonID" → DowntimeReason
+"data.EventStatusID" → EventStatus
+==
+"data.GeoContexts[].GeoTypeID" → BasinType
+"data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
+"data.GeoContexts[].GeoTypeID" → PlayType
+"data.GeoContexts[].GeoTypeID" → ProspectType
+==
+"data.NameAliases[].AliasNameTypeID" → AliasNameType
+"data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
+==
+"data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
+==
+"data.SpatialLocation.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
+"data.SpatialLocation.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
+"data.SpatialLocation.SpatialGeometryTypeID" → SpatialGeometryType
+"data.SpatialLocation.SpatialParameterTypeID" → SpatialParameterType
+==
+"data.TechnicalAssuranceTypeID" → TechnicalAssuranceType
+}
+"DowntimeEvent" .up.> "Reference Data Relationships"
+abstract "AbstractMaster" <<Abstraction>>
+"DowntimeEvent" -right-|>  "AbstractMaster"
+}
+@enduml

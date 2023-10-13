@@ -70,6 +70,9 @@ WellboreID
 class "Coring" <<master-data>> {
 WellboreID
 }
+class "DowntimeEvent" <<master-data>> {
+ReportingEntityID
+}
 class "EvaluationPlan" <<master-data>> {
 WellboreID
 }
@@ -134,12 +137,18 @@ package "work-product-component Entities" as WorkProductComponent <<frame>>
 class "CementJob" <<work-product-component>> {
 WellboreID
 }
+class "FlowTest" <<work-product-component>> {
+ReportingEntityID
+}
 class "FormationIntegrityTest" <<work-product-component>> {
 WellboreID
 }
 class "PPFGDataset" <<work-product-component>> {
 OffsetWellboreIDs[]
 WellboreID
+}
+class "ProductionValues" <<work-product-component>> {
+ReportingEntityID
 }
 class "RockImage" <<work-product-component>> {
 WellboreID

@@ -58,6 +58,9 @@ WellboreTrajectory  →  VerticalMeasurement.VerticalReferenceEntityID
 }
 package "master-data Entities" as MasterData <<frame>>
 {
+class "DowntimeEvent" <<master-data>> {
+ReportingEntityID
+}
 class "WellActivity" <<master-data>> {
 WellID
 }
@@ -70,8 +73,14 @@ WellID
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "FlowTest" <<work-product-component>> {
+ReportingEntityID
+}
 class "PPFGDataset" <<work-product-component>> {
 WellID
+}
+class "ProductionValues" <<work-product-component>> {
+ReportingEntityID
 }
 }
 "Abstract" -->  "Well"

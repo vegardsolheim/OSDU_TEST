@@ -4,6 +4,14 @@
 
 # Milestone 22 Migration
 
+## reference-data Group Type
+
+* [Content change in osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](reference-data--ReferenceValueUpgradeLookUp.1.0.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
 ---
 
 # Links

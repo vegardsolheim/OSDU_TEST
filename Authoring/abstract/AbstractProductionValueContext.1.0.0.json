@@ -1,0 +1,31 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractProductionValueContext.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Abstract Production Value Context",
+  "description": "An event, or activity based context to an entity, which describe the details of the occurences which resulted in the recorded production values.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "properties": {
+    "oneOf": {
+      "$ref": "../abstract/AbstractDowntimeContext.1.0.0.json"
+    }
+  }
+}
