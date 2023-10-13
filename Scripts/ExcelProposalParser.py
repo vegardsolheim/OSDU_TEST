@@ -233,6 +233,9 @@ class ExcelProposalParser(object):
             if proposal.is_valid() and p.get('State', 'n/a') != ProposalSheet.REJECTED:
                 schema = {}
                 required.extend(proposal.set_record(self, schema))
+                if proposal.name == Constants.ONE_OF:
+                    Logger.log_error_or_warning(f'Error: using reserved keyword oneOf as property name in '
+                                                f'{self.context}')
                 prp[proposal.name] = schema
         return required
 
