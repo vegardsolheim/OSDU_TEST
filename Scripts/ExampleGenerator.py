@@ -20,6 +20,7 @@ class ExampleGenerator(object):
                          'AbstractGeoContext', 'AbstractPersistableReference']
 
     def __init__(self, schema, schema_id, all_properties=None, sub_schema_stack=None):
+        self.__schema_kind = schema.get(Constants.X_SCHEMA_SOURCE, '')
         self.__report_warnings = True
         self.one_ofs = []
         self.__get_all_one_ofs(schema, '')
@@ -710,15 +711,18 @@ class ExampleGenerator(object):
                 return
             for key, value in schema_fragment.items():
                 if key == Constants.ONE_OF:
-                    for one in value:
-                        if fragment_title := one.get(Constants.TITLE, ''):
-                            if fragment_title.startswith('GeoJSON ') or fragment_title.startswith('AnyCrsGeoJSON '):
-                                return
-                            levels = level.split('.') if level else []
-                            levels.append(fragment_title)
-                            this_level = '.'.join(levels)
-                            self.one_ofs.append(this_level)
-                            self.__get_all_one_ofs(one, this_level)
+                    if isinstance(value, list):
+                        for one in value:
+                            if fragment_title := one.get(Constants.TITLE, ''):
+                                if fragment_title.startswith('GeoJSON ') or fragment_title.startswith('AnyCrsGeoJSON '):
+                                    return
+                                levels = level.split('.') if level else []
+                                levels.append(fragment_title)
+                                this_level = '.'.join(levels)
+                                self.one_ofs.append(this_level)
+                                self.__get_all_one_ofs(one, this_level)
+                    else:
+                        Logger.log_error_or_warning(f'Error: oneOf keyword used as property name {self.__schema_kind}')
                 else:
                     self.__get_all_one_ofs(value, level)
         elif isinstance(schema_fragment, list):
