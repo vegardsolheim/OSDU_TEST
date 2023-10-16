@@ -1,0 +1,57 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Thickness.Average.Gross.TrueStratigraphic.NonReservoir",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Thickness.Average.Gross.TrueStratigraphic.NonReservoir",
+        "Description": "GeoLabel for Thickness.Average.Gross.TrueStratigraphic.NonReservoir.",
+        "Code": "Thickness.Average.Gross.TrueStratigraphic.NonReservoir",
+        "ValueType": "string",
+        "FacetIDs": [
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:statistics:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:average:"
+          },
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:netgross:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:gross:"
+          },
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:TrueStratigraphic:"
+          },
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:NonReservoir:"
+          }
+        ],
+        "PropertyType": {
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:11b0dec4-d659-4444-9cd8-22ad103ebd30:",
+          "Name": "thickness"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
+        "ValueCount": 1,
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d431ec72.",
+        "CommitDate": "2023-10-15T18:22:50+00:00"
+      }
+    }
+  ]
+}

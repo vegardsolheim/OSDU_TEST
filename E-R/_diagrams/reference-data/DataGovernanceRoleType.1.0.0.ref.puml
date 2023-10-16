@@ -106,6 +106,7 @@ FormationIntegrityTest  →  TechnicalAssurances[].Reviewers[].DataGovernanceRol
 GenericImage  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GenericProperty  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GenericRepresentation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+GeoLabelSet  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GeoReferencedImage  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GeobodyBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GeobodyInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

@@ -212,6 +212,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [FossilPreservation.1.0.0](../reference-data/FossilPreservation.1.0.0.md) | allOf | one |  |
 | Included by | [FossilRecovery.1.0.0](../reference-data/FossilRecovery.1.0.0.md) | allOf | one |  |
 | Included by | [GasReadingType.1.0.0](../reference-data/GasReadingType.1.0.0.md) | allOf | one |  |
+| Included by | [GeoLabelType.1.0.0](../reference-data/GeoLabelType.1.0.0.md) | allOf | one |  |
 | Included by | [GeologicalFormation.1.0.0](../reference-data/GeologicalFormation.1.0.0.md) | allOf | one |  |
 | Included by | [GeologicUnitShapeType.1.0.0](../reference-data/GeologicUnitShapeType.1.0.0.md) | allOf | one |  |
 | Included by | [GeoPoliticalEntityType.1.0.0](../reference-data/GeoPoliticalEntityType.1.0.0.md) | allOf | one |  |

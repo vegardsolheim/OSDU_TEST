@@ -337,6 +337,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GeoLabelSet.1.0.0](../work-product-component/GeoLabelSet.1.0.0.md) | LabelledEntityID | one |  |
 | Referred to by | [GeometricTargetSet.1.0.0](GeometricTargetSet.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [GeometricTargetSet.1.1.0](GeometricTargetSet.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

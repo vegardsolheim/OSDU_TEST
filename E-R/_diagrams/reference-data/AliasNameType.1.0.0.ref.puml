@@ -232,6 +232,7 @@ FormationPressureTestType  →  NameAlias[].AliasNameTypeID
 FossilPreservation  →  NameAlias[].AliasNameTypeID
 FossilRecovery  →  NameAlias[].AliasNameTypeID
 GasReadingType  →  NameAlias[].AliasNameTypeID
+GeoLabelType  →  NameAlias[].AliasNameTypeID
 GeoPoliticalEntityType  →  NameAlias[].AliasNameTypeID
 GeoReferencedImageType  →  NameAlias[].AliasNameTypeID
 GeologicUnitShapeType  →  NameAlias[].AliasNameTypeID
@@ -478,6 +479,7 @@ FormationIntegrityTest  →  NameAliases[].AliasNameTypeID
 GenericImage  →  NameAliases[].AliasNameTypeID
 GenericProperty  →  NameAliases[].AliasNameTypeID
 GenericRepresentation  →  NameAliases[].AliasNameTypeID
+GeoLabelSet  →  NameAliases[].AliasNameTypeID
 GeoReferencedImage  →  NameAliases[].AliasNameTypeID
 GeobodyBoundaryInterpretation  →  NameAliases[].AliasNameTypeID
 GeobodyInterpretation  →  NameAliases[].AliasNameTypeID

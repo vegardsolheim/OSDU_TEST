@@ -335,6 +335,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--FossilPreservation:1.0.0](reference-data/FossilPreservation.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--FossilRecovery:1.0.0](reference-data/FossilRecovery.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--GasReadingType:1.0.0](reference-data/GasReadingType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--GeoLabelType:1.0.0](reference-data/GeoLabelType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0](reference-data/GeoPoliticalEntityType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--GeoReferencedImageType:1.0.0](reference-data/GeoReferencedImageType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--GeologicUnitShapeType:1.0.0](reference-data/GeologicUnitShapeType.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -666,6 +667,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:work-product-component--GenericRepresentation:1.0.0](work-product-component/GenericRepresentation.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--GenericRepresentation:1.1.0](work-product-component/GenericRepresentation.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--GenericRepresentation:1.2.0](work-product-component/GenericRepresentation.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
+|&rarr; [osdu:wks:work-product-component--GeoLabelSet:1.0.0](work-product-component/GeoLabelSet.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--GeoReferencedImage:1.0.0](work-product-component/GeoReferencedImage.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint<br>3: data.EmbeddedBinGrid.ABCDBinGridSpatialLocation | data.Name | Spatial priority as per schema<br>Spatial priority as per schema<br>Not in list|
 |&rarr; [osdu:wks:work-product-component--GeoReferencedImage:1.1.0](work-product-component/GeoReferencedImage.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint<br>3: data.EmbeddedBinGrid.ABCDBinGridSpatialLocation | data.Name | Spatial priority as per schema<br>Spatial priority as per schema<br>Not in list|
 |&rarr; [osdu:wks:work-product-component--GeoReferencedImage:1.2.0](work-product-component/GeoReferencedImage.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint<br>3: data.EmbeddedBinGrid.ABCDBinGridSpatialLocation | data.Name | Spatial priority as per schema<br>Spatial priority as per schema<br>Not in list|

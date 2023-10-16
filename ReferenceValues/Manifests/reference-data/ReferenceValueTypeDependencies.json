@@ -169,6 +169,7 @@
     "FossilPreservation.1.0.0",
     "FossilRecovery.1.0.0",
     "GasReadingType.1.0.0",
+    "GeoLabelType.1.0.0",
     "GeoPoliticalEntityType.1.0.0",
     "GeoReferencedImageType.1.0.0",
     "GeologicUnitShapeType.1.0.0",

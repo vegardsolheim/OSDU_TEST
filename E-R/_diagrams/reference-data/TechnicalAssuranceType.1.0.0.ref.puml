@@ -168,6 +168,7 @@ FormationIntegrityTest  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GenericImage  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GenericProperty  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GenericRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+GeoLabelSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GeoReferencedImage  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GeobodyBoundaryInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GeobodyInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID

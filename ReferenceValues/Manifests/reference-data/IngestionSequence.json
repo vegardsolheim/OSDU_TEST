@@ -780,6 +780,12 @@
     "LastCommitDate": "2022-01-10T17:09:39+01:00"
   },
   {
+    "kind": "reference-data--GeoLabelType:1.0.0",
+    "Key": "GeoLabelType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.0.0.json",
+    "LastCommitDate": "2023-10-15T18:22:50+00:00"
+  },
+  {
     "kind": "reference-data--GeoPoliticalEntityType:1.0.0",
     "Key": "GeoPoliticalEntityType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GeoPoliticalEntityType.1.0.0.json",
@@ -2121,6 +2127,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-10-04T09:13:19+00:00"
+    "LastCommitDate": "2023-10-15T20:05:34+00:00"
   }
 ]

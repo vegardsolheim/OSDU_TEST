@@ -2254,6 +2254,10 @@
   "osdu:wks:reference-data--GasReadingType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--GeoLabelType:1.0.0": {
+    "data.NameAlias[]": "nested",
+    "data.FacetIDs[]": "object"
+  },
   "osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -3604,6 +3608,17 @@
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened",
     "data.IndexableElementCount[]": "object"
+  },
+  "osdu:wks:work-product-component--GeoLabelSet:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.LabelAndValues[]": "flattened"
   },
   "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": {
     "data.Artefacts[]": "flattened",

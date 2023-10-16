@@ -341,6 +341,7 @@ FormationPressureTestType  →  NameAlias[].DefinitionOrganisationID
 FossilPreservation  →  NameAlias[].DefinitionOrganisationID
 FossilRecovery  →  NameAlias[].DefinitionOrganisationID
 GasReadingType  →  NameAlias[].DefinitionOrganisationID
+GeoLabelType  →  NameAlias[].DefinitionOrganisationID
 GeoPoliticalEntityType  →  NameAlias[].DefinitionOrganisationID
 GeoReferencedImageType  →  NameAlias[].DefinitionOrganisationID
 GeologicUnitShapeType  →  NameAlias[].DefinitionOrganisationID
@@ -610,6 +611,8 @@ GenericProperty  →  NameAliases[].DefinitionOrganisationID
 GenericProperty  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GenericRepresentation  →  NameAliases[].DefinitionOrganisationID
 GenericRepresentation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+GeoLabelSet  →  NameAliases[].DefinitionOrganisationID
+GeoLabelSet  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GeoReferencedImage  →  NameAliases[].DefinitionOrganisationID
 GeoReferencedImage  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GeobodyBoundaryInterpretation  →  NameAliases[].DefinitionOrganisationID

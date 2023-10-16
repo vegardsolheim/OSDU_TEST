@@ -99,6 +99,7 @@ FormationIntegrityTest  →  GeoContexts[].GeoPoliticalEntityID
 GenericImage  →  GeoContexts[].GeoPoliticalEntityID
 GenericProperty  →  GeoContexts[].GeoPoliticalEntityID
 GenericRepresentation  →  GeoContexts[].GeoPoliticalEntityID
+GeoLabelSet  →  GeoContexts[].GeoPoliticalEntityID
 GeoReferencedImage  →  GeoContexts[].GeoPoliticalEntityID
 GeobodyBoundaryInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 GeobodyInterpretation  →  GeoContexts[].GeoPoliticalEntityID

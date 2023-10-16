@@ -99,6 +99,7 @@ FormationIntegrityTest  →  GeoContexts[].FieldID
 GenericImage  →  GeoContexts[].FieldID
 GenericProperty  →  GeoContexts[].FieldID
 GenericRepresentation  →  GeoContexts[].FieldID
+GeoLabelSet  →  GeoContexts[].FieldID
 GeoReferencedImage  →  GeoContexts[].FieldID
 GeobodyBoundaryInterpretation  →  GeoContexts[].FieldID
 GeobodyInterpretation  →  GeoContexts[].FieldID
@@ -159,6 +160,9 @@ WellboreTrajectory  →  GeoContexts[].FieldID
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "GeoLabelSet" <<work-product-component>> {
+LabelledEntityID
+}
 class "ReservoirEstimatedVolumes" <<work-product-component>> {
 ParentObjectID
 }
