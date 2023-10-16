@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 614-prepare-m22-2</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 498-well-license</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2023-10-06 16:03:57+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [slb]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|e1a5d426611295e3af4d9b7bdf5a56bbb7ca2cc2|_To be updated manually when publishing to the community repository._|
@@ -197,6 +197,7 @@
 |&rarr; [`osdu:wks:master-data--Basin:1.2.0`](../master-data/Basin.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--BoundaryFeature:1.0.0`](../master-data/BoundaryFeature.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--BoundaryFeature:1.1.0`](../master-data/BoundaryFeature.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--BusinessAssociate:1.0.0`](../master-data/BusinessAssociate.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--CasingDesign:1.0.0`](../master-data/CasingDesign.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--CasingDesign:1.1.0`](../master-data/CasingDesign.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.0.0`](../master-data/ConnectedSourceDataJob.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -339,6 +340,7 @@
 |&rarr; [`osdu:wks:reference-data--AdditiveRole:1.0.0`](../reference-data/AdditiveRole.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--AdditiveType:1.0.0`](../reference-data/AdditiveType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--AdditiveType:1.0.1`](../reference-data/AdditiveType.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--AddressType:1.0.0`](../reference-data/AddressType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--AgreementType:1.0.0`](../reference-data/AgreementType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--AirborneClearanceMethod:1.0.0`](../reference-data/AirborneClearanceMethod.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--AirborneInstrumentation:1.0.0`](../reference-data/AirborneInstrumentation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -348,6 +350,7 @@
 |&rarr; [`osdu:wks:reference-data--AnnularFluidType:1.0.0`](../reference-data/AnnularFluidType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ArtefactRole:1.0.0`](../reference-data/ArtefactRole.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ArtificialLiftType:1.0.0`](../reference-data/ArtificialLiftType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--AuthorityType:1.0.0`](../reference-data/AuthorityType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--AzimuthReferenceType:1.0.0`](../reference-data/AzimuthReferenceType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--BasinType:1.0.0`](../reference-data/BasinType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--BhaStatus:1.0.0`](../reference-data/BhaStatus.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -362,6 +365,8 @@
 |&rarr; [`osdu:wks:reference-data--BitType:1.0.1`](../reference-data/BitType.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--BottomHolePressureType:1.0.0`](../reference-data/BottomHolePressureType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--BoundaryRelationType:1.0.0`](../reference-data/BoundaryRelationType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--BusinessAssociateServiceType:1.0.0`](../reference-data/BusinessAssociateServiceType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--BusinessAssociateStatusType:1.0.0`](../reference-data/BusinessAssociateStatusType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--CalculationMethodType:1.0.0`](../reference-data/CalculationMethodType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--CatalogMapStateType:1.0.0`](../reference-data/CatalogMapStateType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--CellShapeType:1.0.0`](../reference-data/CellShapeType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -519,6 +524,7 @@
 |&rarr; [`osdu:wks:reference-data--OSDURegion:1.0.0`](../reference-data/OSDURegion.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ObjectiveType:1.0.0`](../reference-data/ObjectiveType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ObligationType:1.0.0`](../reference-data/ObligationType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--OfficeType:1.0.0`](../reference-data/OfficeType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--OperatingEnvironment:1.0.0`](../reference-data/OperatingEnvironment.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--OrderingCriteriaType:1.0.0`](../reference-data/OrderingCriteriaType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--OrganisationType:1.0.0`](../reference-data/OrganisationType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -658,6 +664,7 @@
 |&rarr; [`osdu:wks:reference-data--SeismicWaveType:1.0.1`](../reference-data/SeismicWaveType.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SequenceStratigraphicSchemaType:1.0.0`](../reference-data/SequenceStratigraphicSchemaType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SequenceStratigraphySurfaceType:1.0.0`](../reference-data/SequenceStratigraphySurfaceType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--ServiceQualityType:1.0.0`](../reference-data/ServiceQualityType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--SidewallCoreType:1.0.0`](../reference-data/SidewallCoreType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SidewallCoreType:1.0.1`](../reference-data/SidewallCoreType.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SoilGasAnalysisType:1.0.0`](../reference-data/SoilGasAnalysisType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -976,3 +983,16 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+ 
+# Summary of New Schemas
+**Number of new Schemas: 7**
+ 
+|Kind|Status|Status Local|Status Community|
+|----|----|----|----|
+|&rarr; [`osdu:wks:master-data--BusinessAssociate:1.0.0`](../master-data/BusinessAssociate.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--AddressType:1.0.0`](../reference-data/AddressType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--AuthorityType:1.0.0`](../reference-data/AuthorityType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--BusinessAssociateServiceType:1.0.0`](../reference-data/BusinessAssociateServiceType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--BusinessAssociateStatusType:1.0.0`](../reference-data/BusinessAssociateStatusType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--OfficeType:1.0.0`](../reference-data/OfficeType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ServiceQualityType:1.0.0`](../reference-data/ServiceQualityType.1.0.0.md)|**New schema**|DEVELOPMENT|-|

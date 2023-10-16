@@ -83,6 +83,7 @@ Agreement  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 BHARun  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Basin  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 BoundaryFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+BusinessAssociate  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 CasingDesign  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 ConnectedSourceDataJob  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 ConnectedSourceRegistryEntry  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID

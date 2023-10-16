@@ -29,6 +29,11 @@ left to right direction
 class "GeoPoliticalEntityType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
+abstract "AbstractGeoPoliticalContext" <<abstract>> {
+BusinessAssociate  →  Addresses[].City.GeoTypeID
+BusinessAssociate  →  Addresses[].Country.GeoTypeID
+BusinessAssociate  →  Addresses[].ProvinceState.GeoTypeID
+}
 abstract "AbstractMaster" <<Abstraction>> {
 ActivityPlan  →  GeoContexts[].GeoTypeID
 ActivityTemplate  →  GeoContexts[].GeoTypeID
@@ -37,6 +42,7 @@ Agreement  →  GeoContexts[].GeoTypeID
 BHARun  →  GeoContexts[].GeoTypeID
 Basin  →  GeoContexts[].GeoTypeID
 BoundaryFeature  →  GeoContexts[].GeoTypeID
+BusinessAssociate  →  GeoContexts[].GeoTypeID
 CasingDesign  →  GeoContexts[].GeoTypeID
 ConnectedSourceDataJob  →  GeoContexts[].GeoTypeID
 ConnectedSourceRegistryEntry  →  GeoContexts[].GeoTypeID

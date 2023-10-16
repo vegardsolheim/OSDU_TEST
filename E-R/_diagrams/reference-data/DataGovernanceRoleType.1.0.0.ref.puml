@@ -30,6 +30,9 @@ class "DataGovernanceRoleType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractContact" <<abstract>> {
+BusinessAssociate  →  Addresses[].PrimaryContact.ByValue.DataGovernanceRoleTypeID
+BusinessAssociate  →  ByValue.DataGovernanceRoleTypeID
+BusinessAssociate  →  Contacts[].ByValue.DataGovernanceRoleTypeID
 OperationsReport  →  JobContact[].DataGovernanceRoleTypeID
 Reservoir  →  BusinessAssociate.DataGovernanceRoleTypeID
 Risk  →  Mitigations[].Responsibles[].DataGovernanceRoleTypeID
@@ -44,6 +47,7 @@ Agreement  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 BHARun  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Basin  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 BoundaryFeature  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+BusinessAssociate  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 CasingDesign  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ConnectedSourceDataJob  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ConnectedSourceRegistryEntry  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

@@ -56,6 +56,8 @@ Basin  →  TechnicalAssuranceTypeID
 Basin  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 BoundaryFeature  →  TechnicalAssuranceTypeID
 BoundaryFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+BusinessAssociate  →  TechnicalAssuranceTypeID
+BusinessAssociate  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 CasingDesign  →  TechnicalAssuranceTypeID
 CasingDesign  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ConnectedSourceDataJob  →  TechnicalAssuranceTypeID

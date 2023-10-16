@@ -69,6 +69,9 @@ An object with properties that describe a specific person or other point-of-cont
 | Included by | [AbstractContactUserProfile.1.0.0](AbstractContactUserProfile.1.0.0.md) | allOf | one |  |
 | Included by | [AbstractTechnicalAssurance.1.1.0](AbstractTechnicalAssurance.1.1.0.md) | Reviewers[] | many (as array) |  |
 | Included by | [AbstractTechnicalAssurance.1.2.0](AbstractTechnicalAssurance.1.2.0.md) | Reviewers[] | many (as array) |  |
+| Included by | [BusinessAssociate.1.0.0](../master-data/BusinessAssociate.1.0.0.md) | Addresses[].PrimaryContact.ByValue | many (as array) |  |
+| Included by | [BusinessAssociate.1.0.0](../master-data/BusinessAssociate.1.0.0.md) | Contacts[].ByValue | many (as array) |  |
+| Included by | [BusinessAssociate.1.0.0](../master-data/BusinessAssociate.1.0.0.md) | ByValue | one |  |
 | Included by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | JobContact[] | many (as array) |  |
 | Included by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | JobContact[] | many (as array) |  |
 | Included by | [Reservoir.1.1.0](../master-data/Reservoir.1.1.0.md) | BusinessAssociate | one |  |

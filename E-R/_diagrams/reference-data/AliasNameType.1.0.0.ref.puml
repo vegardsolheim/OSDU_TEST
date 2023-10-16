@@ -60,6 +60,7 @@ Agreement  →  NameAliases[].AliasNameTypeID
 BHARun  →  NameAliases[].AliasNameTypeID
 Basin  →  NameAliases[].AliasNameTypeID
 BoundaryFeature  →  NameAliases[].AliasNameTypeID
+BusinessAssociate  →  NameAliases[].AliasNameTypeID
 CasingDesign  →  NameAliases[].AliasNameTypeID
 ConnectedSourceDataJob  →  NameAliases[].AliasNameTypeID
 ConnectedSourceRegistryEntry  →  NameAliases[].AliasNameTypeID
@@ -116,6 +117,7 @@ ActivityStatus  →  NameAlias[].AliasNameTypeID
 ActivityType  →  NameAlias[].AliasNameTypeID
 AdditiveRole  →  NameAlias[].AliasNameTypeID
 AdditiveType  →  NameAlias[].AliasNameTypeID
+AddressType  →  NameAlias[].AliasNameTypeID
 AgreementType  →  NameAlias[].AliasNameTypeID
 AirborneClearanceMethod  →  NameAlias[].AliasNameTypeID
 AirborneInstrumentation  →  NameAlias[].AliasNameTypeID
@@ -125,6 +127,7 @@ AnisotropyType  →  NameAlias[].AliasNameTypeID
 AnnularFluidType  →  NameAlias[].AliasNameTypeID
 ArtefactRole  →  NameAlias[].AliasNameTypeID
 ArtificialLiftType  →  NameAlias[].AliasNameTypeID
+AuthorityType  →  NameAlias[].AliasNameTypeID
 AzimuthReferenceType  →  NameAlias[].AliasNameTypeID
 BasinType  →  NameAlias[].AliasNameTypeID
 BhaStatus  →  NameAlias[].AliasNameTypeID
@@ -138,6 +141,8 @@ BitReasonPulled  →  NameAlias[].AliasNameTypeID
 BitType  →  NameAlias[].AliasNameTypeID
 BottomHolePressureType  →  NameAlias[].AliasNameTypeID
 BoundaryRelationType  →  NameAlias[].AliasNameTypeID
+BusinessAssociateServiceType  →  NameAlias[].AliasNameTypeID
+BusinessAssociateStatusType  →  NameAlias[].AliasNameTypeID
 CalculationMethodType  →  NameAlias[].AliasNameTypeID
 CatalogMapStateType  →  NameAlias[].AliasNameTypeID
 CellShapeType  →  NameAlias[].AliasNameTypeID
@@ -280,6 +285,7 @@ OSDUJsonExtensions  →  NameAlias[].AliasNameTypeID
 OSDURegion  →  NameAlias[].AliasNameTypeID
 ObjectiveType  →  NameAlias[].AliasNameTypeID
 ObligationType  →  NameAlias[].AliasNameTypeID
+OfficeType  →  NameAlias[].AliasNameTypeID
 OperatingEnvironment  →  NameAlias[].AliasNameTypeID
 OrderingCriteriaType  →  NameAlias[].AliasNameTypeID
 OrganisationType  →  NameAlias[].AliasNameTypeID
@@ -395,6 +401,7 @@ SeismicTraceSortOrder  →  NameAlias[].AliasNameTypeID
 SeismicWaveType  →  NameAlias[].AliasNameTypeID
 SequenceStratigraphicSchemaType  →  NameAlias[].AliasNameTypeID
 SequenceStratigraphySurfaceType  →  NameAlias[].AliasNameTypeID
+ServiceQualityType  →  NameAlias[].AliasNameTypeID
 SidewallCoreType  →  NameAlias[].AliasNameTypeID
 SoilGasAnalysisType  →  NameAlias[].AliasNameTypeID
 SoilGasApplication  →  NameAlias[].AliasNameTypeID

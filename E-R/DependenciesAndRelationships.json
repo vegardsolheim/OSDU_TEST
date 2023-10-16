@@ -6717,6 +6717,180 @@
     ],
     "superseded_by_latest": "master-data--BoundaryFeature.1.1.0"
   },
+  "master-data--BusinessAssociate.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0",
+      "AbstractGeoPoliticalContext.1.0.0",
+      "AbstractContact.1.1.0"
+    ],
+    "entity_name": "BusinessAssociate",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--BusinessAssociate:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "OrganisationTypeID",
+        "targetEntity": "OrganisationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentBusinessAssociateID",
+        "targetEntity": "BusinessAssociate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StatusTypeID",
+        "targetEntity": "BusinessAssociateStatusType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "PreviousStates[].StatusTypeID",
+        "targetEntity": "BusinessAssociateStatusType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "OrganisationID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Addresses[].AddressTypeID",
+        "targetEntity": "AddressType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Addresses[].City",
+        "targetEntity": "AbstractGeoPoliticalContext.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Addresses[].ProvinceState",
+        "targetEntity": "AbstractGeoPoliticalContext.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Addresses[].Country",
+        "targetEntity": "AbstractGeoPoliticalContext.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Addresses[].OfficeTypeID",
+        "targetEntity": "OfficeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Addresses[].PrimaryContact.ByValue",
+        "targetEntity": "AbstractContact.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Addresses[].PrimaryContact.UserProfileID",
+        "targetEntity": "UserProfile",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Authorities[].AuthorityTypeID",
+        "targetEntity": "AuthorityType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Authorities[].AuthorisedByID",
+        "targetEntity": "BusinessAssociate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Authorities[].RepresentedByID",
+        "targetEntity": "BusinessAssociate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Contacts[].ByValue",
+        "targetEntity": "AbstractContact.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Contacts[].UserProfileID",
+        "targetEntity": "UserProfile",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Services[].ServiceTypeID",
+        "targetEntity": "BusinessAssociateServiceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Services[].ServiceQualityTypeID",
+        "targetEntity": "ServiceQualityType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ByValue",
+        "targetEntity": "AbstractContact.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "UserProfileID",
+        "targetEntity": "UserProfile",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SuccessorID",
+        "targetEntity": "BusinessAssociate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
   "master-data--CasingDesign.1.0.0": {
     "dependencies": [
       "AbstractMaster.1.0.0"
@@ -16825,6 +16999,29 @@
     ],
     "superseded_by_latest": "reference-data--AdditiveType.1.0.1"
   },
+  "reference-data--AddressType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "AddressType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--AddressType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--AgreementType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -17029,6 +17226,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--ArtificialLiftType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--AuthorityType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "AuthorityType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--AuthorityType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -17368,6 +17588,52 @@
       }
     ],
     "kind": "osdu:wks:reference-data--BoundaryRelationType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--BusinessAssociateServiceType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "BusinessAssociateServiceType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--BusinessAssociateServiceType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--BusinessAssociateStatusType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "BusinessAssociateStatusType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--BusinessAssociateStatusType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -21458,6 +21724,29 @@
       }
     ]
   },
+  "reference-data--OfficeType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "OfficeType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--OfficeType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--OperatingEnvironment.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -24898,6 +25187,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--SequenceStratigraphySurfaceType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--ServiceQualityType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ServiceQualityType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ServiceQualityType:1.0.0",
     "relations": [
       {
         "cardinality": "1",

@@ -60,6 +60,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Additive Type**<br>
   (OSDU entity type **AdditiveType** in group-type reference-data) Description: _A liquid, solid or gaseous substance used to manipulate the function or properties of a fluid._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--AdditiveType](../../E-R/reference-data/AdditiveType.1.0.1.md)
+<a name="Address-Type"></a>
+* **Address Type**<br>
+  (OSDU entity type **AddressType** in group-type reference-data) Description: _Descriptive phrase that classifies the address type (HomeAddress, BusinessAddress, BillingAddress, ShippingAddress)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--AddressType](../../E-R/reference-data/AddressType.1.0.0.md)
 <a name="Agreement"></a>
 * **Agreement**<br>
   (OSDU entity type **Agreement** in group-type master-data) Description: _A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data._<br>
@@ -130,6 +134,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Associated State**<br>
   (GeoPoliticalEntityType) Area governed by a Associated State-like related system. Associated State is represented as GeoPoliticalEntityType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.1.0.md)
+<a name="Authority-Type"></a>
+* **Authority Type**<br>
+  (OSDU entity type **AuthorityType** in group-type reference-data) Description: _The type of authority given to a business associate, often an employee of a company. Authority may be extended for purchase authorizations, to sign contracts or to enter into negotiations etc._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--AuthorityType](../../E-R/reference-data/AuthorityType.1.0.0.md)
 <a name="Autonomous-Community"></a>
 * **Autonomous Community**<br>
   (GeoPoliticalEntityType) Area governed by a Autonomous Community-like related system. Autonomous Community is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -218,6 +226,18 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Boundary Relation Type**<br>
   (OSDU entity type **BoundaryRelationType** in group-type reference-data) Description: _Describes the boundary relation of a body with surrounding stratigraphic units: unconformable, conformable_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--BoundaryRelationType](../../E-R/reference-data/BoundaryRelationType.1.0.0.md)
+<a name="Business-Associate"></a>
+* **Business Associate**<br>
+  (OSDU entity type **BusinessAssociate** in group-type master-data) Description: _A legal or administrative body, person, institution, or company, or any of its divisions._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--BusinessAssociate](../../E-R/master-data/BusinessAssociate.1.0.0.md)
+<a name="Business-Associate-Service-Type"></a>
+* **Business Associate Service Type**<br>
+  (OSDU entity type **BusinessAssociateServiceType** in group-type reference-data) Description: _The service that a business associate provides. For example well logging, drilling, application development._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BusinessAssociateServiceType](../../E-R/reference-data/BusinessAssociateServiceType.1.0.0.md)
+<a name="Business-Associate-Status-Type"></a>
+* **Business Associate Status Type**<br>
+  (OSDU entity type **BusinessAssociateStatusType** in group-type reference-data) Description: _The current status of the Business Associate, such as Active, In Receivership, Sold, Merged._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BusinessAssociateStatusType](../../E-R/reference-data/BusinessAssociateStatusType.1.0.0.md)
 
 Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
@@ -1565,6 +1585,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Obligation Type**<br>
   (OSDU entity type **ObligationType** in group-type reference-data) Description: _An article or clause [OSDU calls this Obligation Type] that introduces a condition or term which the fulfillment of an agreement depends (provides operational and/or earning requirements) A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ObligationType](../../E-R/reference-data/ObligationType.1.0.0.md)
+<a name="Office-Type"></a>
+* **Office Type**<br>
+  (OSDU entity type **OfficeType** in group-type reference-data) Description: _A list specifying the kind of office such as  branch office, head office, laboratory, etc._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--OfficeType](../../E-R/reference-data/OfficeType.1.0.0.md)
 <a name="Oil-Sands"></a>
 * **Oil Sands**<br>
   (PlayType) An intention or development to produce bitumen or very heavy oil from a sand reservoir. Oil Sands is represented as PlayType in OSDU.<br>
@@ -2413,6 +2437,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Sequence Stratigraphy Surface Type**<br>
   (OSDU entity type **SequenceStratigraphySurfaceType** in group-type reference-data) Description: _Describes the horizon sequence stratigraphic information (flooding, ravinement, maximum flooding, transgressive)._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SequenceStratigraphySurfaceType](../../E-R/reference-data/SequenceStratigraphySurfaceType.1.0.0.md)
+<a name="Service-Quality-Type"></a>
+* **Service Quality Type**<br>
+  (OSDU entity type **ServiceQualityType** in group-type reference-data) Description: _A code indicating the quality of service received from this service, for example, Excellent, Fair, Good, Poor._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ServiceQualityType](../../E-R/reference-data/ServiceQualityType.1.0.0.md)
 <a name="Set"></a>
 * **Set**<br>
   (PPDM) A Set is a logical collection of things or concepts that are grouped for a described purpose. For each reference list, the purpose that binds them into a set should be described.A set of characteristics that describe roads. Components may comprise a set.

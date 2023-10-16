@@ -30,6 +30,9 @@ class "WorkflowPersonaType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractContact" <<abstract>> {
+BusinessAssociate  →  Addresses[].PrimaryContact.ByValue.WorkflowPersonaTypeID
+BusinessAssociate  →  ByValue.WorkflowPersonaTypeID
+BusinessAssociate  →  Contacts[].ByValue.WorkflowPersonaTypeID
 OperationsReport  →  JobContact[].WorkflowPersonaTypeID
 Reservoir  →  BusinessAssociate.WorkflowPersonaTypeID
 Risk  →  Mitigations[].Responsibles[].WorkflowPersonaTypeID
@@ -72,6 +75,11 @@ BoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTyp
 BoundaryFeature  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 BoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 BoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+BusinessAssociate  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+BusinessAssociate  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+BusinessAssociate  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+BusinessAssociate  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+BusinessAssociate  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 CasingDesign  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID

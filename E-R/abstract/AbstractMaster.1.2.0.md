@@ -132,6 +132,7 @@ Properties shared with all master-data schema instances.
 | Included by | [Basin.1.2.0](../master-data/Basin.1.2.0.md) | allOf | one |  |
 | Included by | [BHARun.1.1.0](../master-data/BHARun.1.1.0.md) | allOf | one |  |
 | Included by | [BoundaryFeature.1.1.0](../master-data/BoundaryFeature.1.1.0.md) | allOf | one |  |
+| Included by | [BusinessAssociate.1.0.0](../master-data/BusinessAssociate.1.0.0.md) | allOf | one |  |
 | Included by | [CasingDesign.1.1.0](../master-data/CasingDesign.1.1.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceDataJob.1.4.0](../master-data/ConnectedSourceDataJob.1.4.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceRegistryEntry.1.3.0](../master-data/ConnectedSourceRegistryEntry.1.3.0.md) | allOf | one |  |
