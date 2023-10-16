@@ -1625,7 +1625,7 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
         }
       ],
-      "osdu:wks:master-data--TubularAssembly:1.0.0": [
+      "osdu:wks:master-data--TubularAssembly:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -4032,7 +4032,7 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
         }
       ],
-      "osdu:wks:master-data--TubularAssembly:1.0.0": [
+      "osdu:wks:master-data--TubularAssembly:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -6494,7 +6494,7 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         }
       ],
-      "osdu:wks:master-data--TubularAssembly:1.0.0": [
+      "osdu:wks:master-data--TubularAssembly:2.0.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -9722,7 +9722,7 @@
     "IsComplexUpgrade": false,
     "Name": "TubularAssemblyActivityType",
     "UsingKinds": {
-      "osdu:wks:master-data--TubularAssembly:1.0.0": [
+      "osdu:wks:master-data--TubularAssembly:2.0.0": [
         {
           "Path": "data.ActivityTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -9922,7 +9922,7 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         }
       ],
-      "osdu:wks:master-data--TubularAssembly:1.0.0": [
+      "osdu:wks:master-data--TubularAssembly:2.0.0": [
         {
           "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -10485,7 +10485,7 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         }
       ],
-      "osdu:wks:master-data--TubularAssembly:1.0.0": [
+      "osdu:wks:master-data--TubularAssembly:2.0.0": [
         {
           "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
