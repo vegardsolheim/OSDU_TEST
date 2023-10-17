@@ -299,7 +299,7 @@
 |&rarr; [`osdu:wks:master-data--SurveyProgram:1.0.0`](../master-data/SurveyProgram.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--SurveyProgram:1.1.0`](../master-data/SurveyProgram.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--SurveyProgram:1.2.0`](../master-data/SurveyProgram.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:master-data--TubularAssembly:1.0.0`](../master-data/TubularAssembly.1.0.0.md)|**New schema**; group-type migration|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--TubularAssembly:2.0.0`](../master-data/TubularAssembly.2.0.0.md)|**New schema**; group-type migration|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--TubularComponent:1.0.0`](../master-data/TubularComponent.1.0.0.md)|**New schema**; group-type migration|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--TubularExternalComponent:1.0.0`](../master-data/TubularExternalComponent.1.0.0.md)|**New schema**; group-type migration|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--TubularUmbilical:1.0.0`](../master-data/TubularUmbilical.1.0.0.md)|**New schema**; group-type migration|DEVELOPMENT|-|
@@ -1006,7 +1006,7 @@
 |&rarr; [`osdu:wks:master-data--FluidsProgram:1.2.0`](../master-data/FluidsProgram.1.2.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--PerforationJob:1.2.0`](../master-data/PerforationJob.1.2.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--PlannedCementJob:1.3.0`](../master-data/PlannedCementJob.1.3.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:master-data--TubularAssembly:1.0.0`](../master-data/TubularAssembly.1.0.0.md)|**New schema**; group-type migration|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--TubularAssembly:2.0.0`](../master-data/TubularAssembly.2.0.0.md)|**New schema**; group-type migration|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--TubularComponent:1.0.0`](../master-data/TubularComponent.1.0.0.md)|**New schema**; group-type migration|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--TubularExternalComponent:1.0.0`](../master-data/TubularExternalComponent.1.0.0.md)|**New schema**; group-type migration|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--TubularUmbilical:1.0.0`](../master-data/TubularUmbilical.1.0.0.md)|**New schema**; group-type migration|DEVELOPMENT|-|

@@ -153,14 +153,14 @@ Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [TubularAssembly.1.0.0](../master-data/TubularAssembly.1.0.0.md) | StatusTypeID | one |  |
-| Referred to by | [TubularAssembly.1.0.0](../master-data/TubularAssembly.1.0.0.md) | TubularAssemblyStates[].StatusTypeID | many (as array) |  |
 | Referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | StatusTypeID | one |  |
 | Referred to by | [TubularAssembly.1.1.0](../work-product-component/TubularAssembly.1.1.0.md) | StatusTypeID | one |  |
 | Referred to by | [TubularAssembly.1.2.0](../work-product-component/TubularAssembly.1.2.0.md) | StatusTypeID | one |  |
 | Referred to by | [TubularAssembly.1.2.0](../work-product-component/TubularAssembly.1.2.0.md) | TubularAssemblyStates[].StatusTypeID | many (as array) |  |
 | Referred to by | [TubularAssembly.1.3.0](../work-product-component/TubularAssembly.1.3.0.md) | StatusTypeID | one |  |
 | Referred to by | [TubularAssembly.1.3.0](../work-product-component/TubularAssembly.1.3.0.md) | TubularAssemblyStates[].StatusTypeID | many (as array) |  |
+| Referred to by | [TubularAssembly.2.0.0](../master-data/TubularAssembly.2.0.0.md) | StatusTypeID | one |  |
+| Referred to by | [TubularAssembly.2.0.0](../master-data/TubularAssembly.2.0.0.md) | TubularAssemblyStates[].StatusTypeID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

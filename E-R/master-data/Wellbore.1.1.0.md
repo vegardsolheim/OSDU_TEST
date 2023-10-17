@@ -392,11 +392,11 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [SurveyProgram.1.1.0](SurveyProgram.1.1.0.md) | SurveySections[].WellboreID | many (as array) |  |
 | Referred to by | [SurveyProgram.1.2.0](SurveyProgram.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [SurveyProgram.1.2.0](SurveyProgram.1.2.0.md) | SurveySections[].WellboreID | many (as array) |  |
-| Referred to by | [TubularAssembly.1.0.0](TubularAssembly.1.0.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularAssembly.1.1.0](../work-product-component/TubularAssembly.1.1.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularAssembly.1.2.0](../work-product-component/TubularAssembly.1.2.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularAssembly.1.3.0](../work-product-component/TubularAssembly.1.3.0.md) | ParentWellboreID | one |  |
+| Referred to by | [TubularAssembly.2.0.0](TubularAssembly.2.0.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularComponent.1.0.0](TubularComponent.1.0.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularComponent.1.1.0](../work-product-component/TubularComponent.1.1.0.md) | ParentWellboreID | one |  |

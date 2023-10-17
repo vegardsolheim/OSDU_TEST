@@ -87,7 +87,7 @@ There are 314 configurations defined.
 |[osdu:wks:master-data--StorageFacility:1.2.0](master-data/StorageFacility.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--SurveyProgram:1.1.0](master-data/SurveyProgram.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--SurveyProgram:1.2.0](master-data/SurveyProgram.1.2.0.json)|_Default_|
-|[osdu:wks:master-data--TubularAssembly:1.0.0](master-data/TubularAssembly.1.0.0.json)|_Default_|
+|[osdu:wks:master-data--TubularAssembly:2.0.0](master-data/TubularAssembly.2.0.0.json)|**Customized**|
 |[osdu:wks:master-data--TubularComponent:1.0.0](master-data/TubularComponent.1.0.0.json)|_Default_|
 |[osdu:wks:master-data--TubularExternalComponent:1.0.0](master-data/TubularExternalComponent.1.0.0.json)|_Default_|
 |[osdu:wks:master-data--TubularUmbilical:1.0.0](master-data/TubularUmbilical.1.0.0.json)|_Default_|

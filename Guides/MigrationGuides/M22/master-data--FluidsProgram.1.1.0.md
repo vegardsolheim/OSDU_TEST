@@ -13,7 +13,7 @@ Changes between [osdu:wks:master-data--FluidsProgram:1.1.0](../../../E-R/master-
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
-|data.FluidIntervals[].InstalledTubularAssemblyID &rarr; [TubularAssembly](../../../E-R/master-data/TubularAssembly.1.0.0.md) &rarr; [TubularAssembly](../../../E-R/work-product-component/TubularAssembly.1.3.0.md)|string|Installed Tubular Assembly ID|The identifier of the tubular to be installed.|Changes in: Relationship Targets, Pattern, Example|
+|data.FluidIntervals[].InstalledTubularAssemblyID &rarr; [TubularAssembly](../../../E-R/master-data/TubularAssembly.2.0.0.md) &rarr; [TubularAssembly](../../../E-R/work-product-component/TubularAssembly.1.3.0.md)|string|Installed Tubular Assembly ID|The identifier of the tubular to be installed.|Changes in: Relationship Targets, Pattern, Example|
 |data.FluidIntervals[].FluidTypeID &rarr; [WellFluidType](../../../E-R/reference-data/WellFluidType.1.0.0.md) &rarr; [FluidType](../../../E-R/reference-data/FluidType.1.0.2.md)|string|Fluid Type ID|A fixed list of reference values describing the high level type of the drilling fluid|Changes in: Relationship Targets, Pattern|
 |data.FluidIntervals[].FluidsSystem.FluidPurposeID &rarr; [WellFluidRole](../../../E-R/reference-data/WellFluidRole.1.0.0.md) &rarr; [FluidRole](../../../E-R/reference-data/FluidRole.1.0.1.md)|string|Fluid Purpose ID|The purpose the mud will play in this hole section (can be Sweep, Displacement Mud).|Changes in: Relationship Targets, Pattern|
 

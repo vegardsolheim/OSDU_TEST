@@ -2621,7 +2621,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:master-data--TubularAssembly:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:master-data--TubularAssembly:2.0.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
       "acl": {
         "owners": [
@@ -2640,9 +2640,9 @@
         ]
       },
       "data": {
-        "Name": "osdu:wks:master-data--TubularAssembly:1.0.0",
-        "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:master-data--TubularAssembly:1.0.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
-        "Code": "osdu:wks:master-data--TubularAssembly:1.0.0",
+        "Name": "osdu:wks:master-data--TubularAssembly:2.0.0",
+        "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:master-data--TubularAssembly:2.0.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
+        "Code": "osdu:wks:master-data--TubularAssembly:2.0.0",
         "SchemaUpgradeSpecificationIDs": [],
         "SourceKinds": [
           "osdu:wks:work-product-component--TubularAssembly:1.0.0",
@@ -2650,8 +2650,8 @@
           "osdu:wks:work-product-component--TubularAssembly:1.2.0",
           "osdu:wks:work-product-component--TubularAssembly:1.3.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 44a95089.",
-        "CommitDate": "2023-09-14T17:38:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 279867fc.",
+        "CommitDate": "2023-10-16T16:55:33+00:00"
       }
     },
     {
@@ -9078,15 +9078,15 @@
         "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:work-product-component--TubularAssembly:1.1.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
         "Code": "osdu:wks:work-product-component--TubularAssembly:1.1.0",
         "SchemaUpgradeSpecificationIDs": [
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--TubularAssembly:1.0.0:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--TubularAssembly:2.0.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--TubularAssembly:1.2.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--TubularAssembly:1.3.0:"
         ],
         "SourceKinds": [
           "osdu:wks:work-product-component--TubularAssembly:1.0.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 44a95089.",
-        "CommitDate": "2023-09-14T17:38:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 279867fc.",
+        "CommitDate": "2023-10-16T16:55:33+00:00"
       }
     },
     {
@@ -9113,15 +9113,15 @@
         "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:work-product-component--TubularAssembly:1.2.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
         "Code": "osdu:wks:work-product-component--TubularAssembly:1.2.0",
         "SchemaUpgradeSpecificationIDs": [
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--TubularAssembly:1.0.0:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--TubularAssembly:2.0.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--TubularAssembly:1.3.0:"
         ],
         "SourceKinds": [
           "osdu:wks:work-product-component--TubularAssembly:1.0.0",
           "osdu:wks:work-product-component--TubularAssembly:1.1.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 44a95089.",
-        "CommitDate": "2023-09-14T17:38:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 279867fc.",
+        "CommitDate": "2023-10-16T16:55:33+00:00"
       }
     },
     {
@@ -9148,15 +9148,15 @@
         "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:work-product-component--TubularAssembly:1.3.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
         "Code": "osdu:wks:work-product-component--TubularAssembly:1.3.0",
         "SchemaUpgradeSpecificationIDs": [
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--TubularAssembly:1.0.0:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--TubularAssembly:2.0.0:"
         ],
         "SourceKinds": [
           "osdu:wks:work-product-component--TubularAssembly:1.0.0",
           "osdu:wks:work-product-component--TubularAssembly:1.1.0",
           "osdu:wks:work-product-component--TubularAssembly:1.2.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 44a95089.",
-        "CommitDate": "2023-09-14T17:38:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 279867fc.",
+        "CommitDate": "2023-10-16T16:55:33+00:00"
       }
     },
     {
@@ -11725,13 +11725,13 @@
         "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:work-product-component--TubularAssembly:1.0.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
         "Code": "osdu:wks:work-product-component--TubularAssembly:1.0.0",
         "SchemaUpgradeSpecificationIDs": [
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--TubularAssembly:1.0.0:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--TubularAssembly:2.0.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--TubularAssembly:1.1.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--TubularAssembly:1.2.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--TubularAssembly:1.3.0:"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 44a95089.",
-        "CommitDate": "2023-09-14T17:38:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 279867fc.",
+        "CommitDate": "2023-10-16T16:55:33+00:00"
       }
     },
     {

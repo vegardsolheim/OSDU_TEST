@@ -1608,7 +1608,7 @@
     "data.ProjectStates[]": "flattened",
     "data.SurveySections[]": "object"
   },
-  "osdu:wks:master-data--TubularAssembly:1.0.0": {
+  "osdu:wks:master-data--TubularAssembly:2.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.TechnicalAssurances[]": "nested",

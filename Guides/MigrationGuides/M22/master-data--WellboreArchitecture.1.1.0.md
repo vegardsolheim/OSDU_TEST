@@ -13,7 +13,7 @@ Changes between [osdu:wks:master-data--WellboreArchitecture:1.1.0](../../../E-R/
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
-|data.InstalledTubulars[].TubularAssemblyID &rarr; [TubularAssembly](../../../E-R/master-data/TubularAssembly.1.0.0.md) &rarr; [TubularAssembly](../../../E-R/work-product-component/TubularAssembly.1.3.0.md)|string|Tubular Assembly Identifier|Identifier of the tubular assembly actually installed or to be installed|Changes in: Relationship Targets, Pattern, Example|
+|data.InstalledTubulars[].TubularAssemblyID &rarr; [TubularAssembly](../../../E-R/master-data/TubularAssembly.2.0.0.md) &rarr; [TubularAssembly](../../../E-R/work-product-component/TubularAssembly.1.3.0.md)|string|Tubular Assembly Identifier|Identifier of the tubular assembly actually installed or to be installed|Changes in: Relationship Targets, Pattern, Example|
 
 [Back to TOC](#TOC)
 

@@ -287,7 +287,7 @@
     "osdu:wks:master-data--SurveyProgram:1.0.0",
     "osdu:wks:master-data--SurveyProgram:1.1.0"
   ],
-  "osdu:wks:master-data--TubularAssembly:1.0.0": [
+  "osdu:wks:master-data--TubularAssembly:2.0.0": [
     "osdu:wks:work-product-component--TubularAssembly:1.0.0",
     "osdu:wks:work-product-component--TubularAssembly:1.1.0",
     "osdu:wks:work-product-component--TubularAssembly:1.2.0",

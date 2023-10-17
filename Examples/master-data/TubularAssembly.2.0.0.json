@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data--TubularAssembly:6494d378-e4df-5ca2-a913-a061a085aada",
-  "kind": "osdu:wks:master-data--TubularAssembly:1.0.0",
+  "kind": "osdu:wks:master-data--TubularAssembly:2.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -264,7 +264,7 @@
     "ArtificialLiftTypeID": "namespace:reference-data--ArtificialLiftType:NoArtificialLift:",
     "LinerTypeID": "namespace:reference-data--LinerType:Slotted:",
     "IsMixedString": true,
-    "IsActive": true,
+    "IsInstalled": true,
     "TubularDirectionID": "namespace:reference-data--TubularDirection:TopDown:",
     "TubularAssemblyNominalSize": 12.25,
     "TubularAssemblyTotalLength": 12345.6,

@@ -6,15 +6,14 @@
 
 # TubularAssembly [Status: Pending]
 Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--TubularAssembly:1.0.0`
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--TubularAssembly:2.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
-* **Migration Guide (M22)** [`osdu:wks:work-product-component--TubularAssembly:1.3.0` &rarr; `osdu:wks:master-data--TubularAssembly:1.0.0`](../../Guides/MigrationGuides/M22/work-product-component--TubularAssembly.1.3.0.md)
-* Link to &rarr; Proposal workbook [TubularAssembly.1.0.0.xlsx](../../Proposals/master-data/TubularAssembly.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema TubularAssembly.1.0.0.json](../../Authoring/master-data/TubularAssembly.1.0.0.json)
-* Link to &rarr; [Generated Schema TubularAssembly.1.0.0.json](../../Generated/master-data/TubularAssembly.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource TubularAssembly.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/TubularAssembly.1.0.0.json)
-* Link to &rarr; [Example Record TubularAssembly.1.0.0.json](../../Examples/master-data/TubularAssembly.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; Proposal workbook [TubularAssembly.2.0.0.xlsx](../../Proposals/master-data/TubularAssembly.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema TubularAssembly.2.0.0.json](../../Authoring/master-data/TubularAssembly.2.0.0.json)
+* Link to &rarr; [Generated Schema TubularAssembly.2.0.0.json](../../Generated/master-data/TubularAssembly.2.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource TubularAssembly.2.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/TubularAssembly.2.0.0.json)
+* Link to &rarr; [Example Record TubularAssembly.2.0.0.json](../../Examples/master-data/TubularAssembly.2.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -24,7 +23,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 
 ## Outgoing Relationships for TubularAssembly
 
-![TubularAssembly](../_diagrams/master-data/TubularAssembly.1.0.0.png)
+![TubularAssembly](../_diagrams/master-data/TubularAssembly.2.0.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -32,7 +31,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 
 ## TubularAssembly Referenced by other Entities
 
-![TubularAssembly](../_diagrams/master-data/TubularAssembly.1.0.0.ref.png)
+![TubularAssembly](../_diagrams/master-data/TubularAssembly.2.0.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -48,12 +47,12 @@ Well Tubular data contains information on the tubular assemblies and their compo
 
 # TubularAssembly Properties
 
-## 1. Table of TubularAssembly System Properties (Version 1.0.0)
+## 1. Table of TubularAssembly System Properties (Version 2.0.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:master-data\-\-TubularAssembly:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--TubularAssembly:6494d378-e4df-5ca2-a913-a061a085aada|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:master-data--TubularAssembly:1.0.0|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:master-data--TubularAssembly:2.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -166,7 +165,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name| |string|optional|Name|The name of the Tubular Assembly.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ParentWellboreID &rarr; [Wellbore](Wellbore.1.5.0.md)| |string|optional|Parent Wellbore ID|Identifier of the wellbore the Component is standing in.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.5.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ParentAssemblyID &rarr; [TubularAssembly](TubularAssembly.1.0.0.md)| |string|optional|Parent Assembly ID|Optional - Identifier of the parent assembly (in case of side-track, multi-nesting,…) - The Concentric Tubular model is used to identify the Assembly that an Assembly sits inside e.g. Surface Casing set inside Conductor, Tubing set inside Production Casing, a Bumper Spring set inside a Production Tubing Profile Nipple, Liner set inside Casing, etc. This is needed to enable a Digital Well Sketch application to understand relationships between Assemblies and their parent Wellbores.|<code>^[\w\-\.]+:master-data\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](TubularAssembly.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ParentAssemblyID &rarr; [TubularAssembly](TubularAssembly.2.0.0.md)| |string|optional|Parent Assembly ID|Optional - Identifier of the parent assembly (in case of side-track, multi-nesting,…) - The Concentric Tubular model is used to identify the Assembly that an Assembly sits inside e.g. Surface Casing set inside Conductor, Tubing set inside Production Casing, a Bumper Spring set inside a Production Tubing Profile Nipple, Liner set inside Casing, etc. This is needed to enable a Digital Well Sketch application to understand relationships between Assemblies and their parent Wellbores.|<code>^[\w\-\.]+:master-data\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](TubularAssembly.2.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.TubularAssemblyStatus_| |_object_|_optional_|_TubularAssemblyStatus_|_Reflects the current status of the Assembly - as 'installed', 'pulled', 'planned',... - Applicable to tubing/completions as opposed to drillstrings. Historical states are recorded in TubularAssemblyStates._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.TubularAssemblyStatus.StatusTypeID &rarr; [TubularAssemblyStatusType](../reference-data/TubularAssemblyStatusType.1.0.0.md)| |string|optional|Status Type ID|The relationship to the  reference value status type.|<code>^[\w\-\.]+:reference-data\-\-TubularAssemblyStatusType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssemblyStatusType](../reference-data/TubularAssemblyStatusType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TubularAssemblyStatus.Description| |string|optional|Description|Used to describe the reason of Activity - such as cut/pull, pulling.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -197,7 +196,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 |data.ArtificialLiftTypeID &rarr; [ArtificialLiftType](../reference-data/ArtificialLiftType.1.0.0.md)| |string|optional|Artificial Lift Type ID|Type of Artificial Lift used (could be "Surface Pump" / "Submersible Pump" / "Gas Lift"….)|<code>^[\w\-\.]+:reference-data\-\-ArtificialLiftType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ArtificialLiftType](../reference-data/ArtificialLiftType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.LinerTypeID &rarr; [LinerType](../reference-data/LinerType.1.0.0.md)| |string|optional|Liner Type ID|This reference table describes the type of liner used in the borehole. For example, slotted, gravel packed or pre-perforated etc.|<code>^[\w\-\.]+:reference-data\-\-LinerType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LinerType](../reference-data/LinerType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.IsMixedString| |boolean|optional|Is Mixed String|True if the assembly is a mixed string. The length of the assembly may be made up of joints with different tensile strengths, or collapse resistance and yield strengths.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.IsActive| |boolean|optional|Is Active|Indicates if the Assembly is activated or not|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.IsInstalled| |boolean|optional|Is Installed|Indicates if the Assembly is currently downhole.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TubularDirectionID &rarr; [TubularDirection](../reference-data/TubularDirection.1.0.0.md)| |string|optional|Tubular Direction ID|Defines whether the sequence of child tubular components runs either top to bottom, or bottom to top.|<code>^[\w\-\.]+:reference-data\-\-TubularDirection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularDirection](../reference-data/TubularDirection.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TubularAssemblyNominalSize| |number|optional|Tubular Assembly Nominal Size|Nominal size (diameter) describing the whole assembly, e.g. 9.625", 12.25|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|12.25 in|
 |data.TubularAssemblyTotalLength| |number|optional|Tubular Assembly Total Length|Total Length of the whole assembly.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -222,7 +221,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# TubularAssembly.1.0.0 Usage
+# TubularAssembly.2.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

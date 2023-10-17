@@ -25,6 +25,7 @@
 * [Content change in osdu:wks:reference-data--ActivityType:1.0.1](reference-data--ActivityType.1.0.1.md)
 * [Content change in osdu:wks:reference-data--FluidRole:1.0.0](reference-data--FluidRole.1.0.0.md)
 * [Content change in osdu:wks:reference-data--FluidType:1.0.1](reference-data--FluidType.1.0.1.md)
+* [Content change in osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](reference-data--ReferenceValueUpgradeLookUp.1.0.0.md)
 * [Content change in osdu:wks:reference-data--SchemaUpgradeChain:1.0.0](reference-data--SchemaUpgradeChain.1.0.0.md)
 * [Content change in osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0](reference-data--SchemaUpgradeSpecification.1.0.0.md)
 
@@ -35,7 +36,7 @@
 ## work-product-component Group Type
 
 * [Migration from osdu:wks:work-product-component--CementJob:1.0.0 &rarr; osdu:wks:work-product-component--CementJob:1.1.0](work-product-component--CementJob.1.0.0.md)
-* [Migration from osdu:wks:work-product-component--TubularAssembly:1.3.0 &rarr; osdu:wks:master-data--TubularAssembly:1.0.0](work-product-component--TubularAssembly.1.3.0.md)
+* [Migration from osdu:wks:work-product-component--TubularAssembly:1.2.0 &rarr; osdu:wks:work-product-component--TubularAssembly:1.3.0](work-product-component--TubularAssembly.1.3.0.md)
 * [Migration from osdu:wks:work-product-component--TubularComponent:1.3.0 &rarr; osdu:wks:master-data--TubularComponent:1.0.0](work-product-component--TubularComponent.1.3.0.md)
 * [Migration from osdu:wks:work-product-component--TubularExternalComponent:1.1.0 &rarr; osdu:wks:master-data--TubularExternalComponent:1.0.0](work-product-component--TubularExternalComponent.1.1.0.md)
 * [Migration from osdu:wks:work-product-component--TubularUmbilical:1.2.0 &rarr; osdu:wks:master-data--TubularUmbilical:1.0.0](work-product-component--TubularUmbilical.1.2.0.md)
