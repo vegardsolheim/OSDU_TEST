@@ -99,7 +99,8 @@ class RvConstants(object):
                         META_KEY, 'Comment']
     EXCEPTION_WORKBOOKS = ['UnitOfMeasureConfiguration.1.0.0.xlsx']
     UOM_CONFIG = EXCEPTION_WORKBOOKS[0]
-    EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx', 'Issues-' + Constants.OSDU_CRS_CT_CATALOG_XLS, *EXCEPTION_WORKBOOKS]
+    EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx', Constants.ALL_REFERENCE_VALUES_WB,
+                          'Issues-' + Constants.OSDU_CRS_CT_CATALOG_XLS, *EXCEPTION_WORKBOOKS]
     ACTION = EXCLUDED_COLUMNS[0]
     STATE = EXCLUDED_COLUMNS[2]
     DO_NOT_ADD = ['Rejected', 'Deferred', 'Skip', 'Remove']

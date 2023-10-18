@@ -1,8 +1,11 @@
 import os
 from time import sleep
 from typing import Union
+import openpyxl
 from Scripts.Constants import Constants
+from Scripts.ManifestGenerator import RvConstants
 from Scripts.Utility import Utility
+from Scripts.Logger import Logger
 
 
 class ReferenceValueExamples(object):
@@ -11,6 +14,7 @@ class ReferenceValueExamples(object):
     UOM = {}
     UQ = {}
     UNITS = {}
+    __DEFAULT_HDR = ['List kind', 'Value id', 'Value Name', 'Value Code']
 
     def __init__(self):
         pass  # static
@@ -35,6 +39,58 @@ class ReferenceValueExamples(object):
             if not item.get(Constants.SYS_DATA, {}).get(Constants.INACTIVE_INDICATOR, False):
                 return ReferenceValueExamples.__treat_id(values[i])
         return ReferenceValueExamples.__treat_id(values[0])  # take the first
+
+    @staticmethod
+    def reference_value_inventory():
+        all_records = []
+        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                            *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE)
+        files = ReferenceValueExamples.__find_manifest_files(path)
+        for file in files:
+            if records := ReferenceValueExamples.__scan_one_file(file):
+                all_records.extend(records)
+        ReferenceValueExamples.__save_workbook(all_records)
+
+    @staticmethod
+    def __scan_one_file(file: str) -> list[list[str]]:
+        if not file:  # if the expected UnitQuantity.i.j.k.json or UnitOfMeasure.i.j.k.json are not found
+            return []  # give up
+        records = []
+        manifest = Utility.load_json(file)
+        if manifest and Constants.MANIFEST_REF_DATA in manifest:
+            items = manifest.get(Constants.MANIFEST_REF_DATA)
+            for item in items:
+                parts = item.get(Constants.SYS_ID).split(':')
+                if len(parts) < 3:
+                    continue
+                rid = ':'.join(parts[2:])
+                kind = item.get(Constants.SYS_KIND).split(Constants.SEPARATOR_UNESCAPED)[-1]
+                name = item.get(Constants.SYS_DATA, {}).get('Name', '')
+                code = item.get(Constants.SYS_DATA, {}).get('Code', '')
+                records.append([kind, rid, name, code])
+        return records
+
+    @staticmethod
+    def __save_workbook(records: list[list[str]]):
+        xls_path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, *Constants.MANIFESTS_FOLDER,
+                                RvConstants.ALL_REFERENCE_VALUES_WB)
+        wb = openpyxl.Workbook()
+        active = wb.sheetnames[0]
+        ws = wb.create_sheet('OSDU-ReferenceValues', 0)
+        wb.remove(wb[active])
+        ws.freeze_panes = 'B2'
+        row = 1
+        for i, hdr in enumerate(ReferenceValueExamples.__DEFAULT_HDR):
+            ws.cell(row, i + 1, ReferenceValueExamples.__DEFAULT_HDR[i])
+        for record in records:
+            row += 1
+            for i, cell_value in enumerate(record):
+                ws.cell(row, i + 1, cell_value)
+        try:
+            wb.save(xls_path)
+        except PermissionError:
+            Logger.log_error_or_warning(
+                f'Error: no permission to write {xls_path} - file opened in Excel?')
 
     @staticmethod
     def initialize():
@@ -141,3 +197,7 @@ class ReferenceValueExamples(object):
                         ReferenceValueExamples.UOM[uq] = meta
                         if 'default' not in ReferenceValueExamples.EXAMPLE[et] and uq == 'length':
                             ReferenceValueExamples.EXAMPLE[et]['default'] = iid
+
+
+if __name__ == '__main__':
+    ReferenceValueExamples.reference_value_inventory()
