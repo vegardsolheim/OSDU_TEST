@@ -1,11 +1,12 @@
 import os
-from time import sleep
 from typing import Union
-import openpyxl
+from openpyxl.workbook import Workbook
+from openpyxl.worksheet.table import Table, TableStyleInfo
+from openpyxl.utils import get_column_letter
 from Scripts.Constants import Constants
-from Scripts.ManifestGenerator import RvConstants
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
+from Scripts.EntityDependencies import EntityDependencies
 
 
 class ReferenceValueExamples(object):
@@ -14,7 +15,8 @@ class ReferenceValueExamples(object):
     UOM = {}
     UQ = {}
     UNITS = {}
-    __DEFAULT_HDR = ['List kind', 'Value id', 'Value Name', 'Value Code']
+    __DEFAULT_HDR = ['List-kind', 'Value-id', 'Value-Name', 'Value-Code']
+    __COL_WIDTH = [40, 80, 50, 50]
 
     def __init__(self):
         pass  # static
@@ -42,6 +44,8 @@ class ReferenceValueExamples(object):
 
     @staticmethod
     def reference_value_inventory():
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
         all_records = []
         path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
                             *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE)
@@ -57,6 +61,7 @@ class ReferenceValueExamples(object):
             return []  # give up
         records = []
         manifest = Utility.load_json(file)
+        kind_cached = ''
         if manifest and Constants.MANIFEST_REF_DATA in manifest:
             items = manifest.get(Constants.MANIFEST_REF_DATA)
             for item in items:
@@ -64,7 +69,14 @@ class ReferenceValueExamples(object):
                 if len(parts) < 3:
                     continue
                 rid = ':'.join(parts[2:])
-                kind = item.get(Constants.SYS_KIND).split(Constants.SEPARATOR_UNESCAPED)[-1]
+                kind = item.get(Constants.SYS_KIND)
+                if kind != kind_cached:
+                    dep = EntityDependencies.dependency_by_kind(kind)
+                    deprecated = dep.get(Constants.DEPRECATED, False) if dep else True
+                    if deprecated:
+                        continue
+                    kind_cached = kind
+                kind = kind.split(Constants.SEPARATOR_UNESCAPED)[-1]
                 name = item.get(Constants.SYS_DATA, {}).get('Name', '')
                 code = item.get(Constants.SYS_DATA, {}).get('Code', '')
                 records.append([kind, rid, name, code])
@@ -73,8 +85,8 @@ class ReferenceValueExamples(object):
     @staticmethod
     def __save_workbook(records: list[list[str]]):
         xls_path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, *Constants.MANIFESTS_FOLDER,
-                                RvConstants.ALL_REFERENCE_VALUES_WB)
-        wb = openpyxl.Workbook()
+                                Constants.ALL_REFERENCE_VALUES_WB)
+        wb = Workbook()
         active = wb.sheetnames[0]
         ws = wb.create_sheet('OSDU-ReferenceValues', 0)
         wb.remove(wb[active])
@@ -84,8 +96,16 @@ class ReferenceValueExamples(object):
             ws.cell(row, i + 1, ReferenceValueExamples.__DEFAULT_HDR[i])
         for record in records:
             row += 1
-            for i, cell_value in enumerate(record):
-                ws.cell(row, i + 1, cell_value)
+            for i, cell_value in enumerate(record, 1):  # ,1 to start at 1
+                ws.cell(row, i, cell_value)
+        rng = f'A1:{get_column_letter(ws.max_column)}{str(ws.max_row)}'
+        table = Table(displayName='OSDU_ReferenceValues', ref=rng)
+        style = TableStyleInfo(name="TableStyleMedium16", showFirstColumn=False,
+                               showLastColumn=False, showRowStripes=True, showColumnStripes=False)
+        table.tableStyleInfo = style
+        for i, column_width in enumerate(ReferenceValueExamples.__COL_WIDTH, 1):  # ,1 to start at 1
+            ws.column_dimensions[get_column_letter(i)].width = column_width
+        ws.add_table(table)
         try:
             wb.save(xls_path)
         except PermissionError:
