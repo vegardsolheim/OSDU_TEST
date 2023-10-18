@@ -22,7 +22,7 @@
   "tags": {
     "NameOfKey": "String value"
   },
-  "createTime": "2020-12-16T11:46:20.163Z",
+  "createTime": "2023-10-18T11:46:20.163Z",
   "createUser": "some-user@some-company-cloud.com",
   "modifyTime": "2020-12-16T11:52:24.477Z",
   "modifyUser": "some-user@some-company-cloud.com",
@@ -51,6 +51,7 @@
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "Name": "DHICOV_NorthAmericaGOM",
     "NameAliases": [
       {
         "AliasName": "Example AliasName",
@@ -305,50 +306,43 @@
     ],
     "ApprovalStatusID": "namespace:reference-data--DecisionApprovalStatus:TechnicalAuthority3:",
     "DecisionLevelID": "namespace:reference-data--DecisionLevel:ManagementAuthority3:",
-    "DecisionDueDate": "2020-02-13",
-    "DecisionDate": "2020-02-13",
+    "DecisionDueDate": "2023-12-13",
+    "DecisionDate": "2023-12-13",
     "Contributors": [
       {
-        "EmailAddress": "support@company.com",
-        "PhoneNumber": "1-555-281-5555",
-        "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
-        "DataGovernanceRoleTypeID": "namespace:reference-data--DataGovernanceRoleType:ExecutiveSponsor:",
-        "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:All:",
-        "Comment": "Example Comment",
-        "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-        "Name": "Example Name",
-        "UserProfileID": "namespace:master-data--UserProfile:JohnSmith:"
+        "UserProfileID": "namespace:master-data--UserProfile:JohnyPrincipal:"
+      },
+      {
+        "UserProfileID": "namespace:master-data--UserProfile:PattyChief:"
+      },
+      {
+        "UserProfileID": "namespace:master-data--UserProfile:LindaSeniorPrincipal:"
+      },
+      {
+        "UserProfileID": "namespace:master-data--UserProfile:GaryGeophysicsSME:"
       }
     ],
     "DecisionOwners": [
       {
-        "EmailAddress": "support@company.com",
-        "PhoneNumber": "1-555-281-5555",
-        "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
-        "DataGovernanceRoleTypeID": "namespace:reference-data--DataGovernanceRoleType:ExecutiveSponsor:",
-        "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:All:",
-        "Comment": "Example Comment",
-        "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-        "Name": "Example Name",
-        "UserProfileID": "namespace:master-data--UserProfile:JohnSmith:"
+        "UserProfileID": "namespace:master-data--UserProfile:MikeTheManager:"
       }
     ],
     "DecisionMakers": [
       {
-        "EmailAddress": "support@company.com",
+        "EmailAddress": "decisionmaker@company.com",
         "PhoneNumber": "1-555-281-5555",
         "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
         "DataGovernanceRoleTypeID": "namespace:reference-data--DataGovernanceRoleType:ExecutiveSponsor:",
         "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:All:",
-        "Comment": "Example Comment",
-        "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+        "Comment": "I make the best decisions because they are data driven!",
+        "OrganisationID": "namespace:master-data--Organisation:SomeAmazingOrganisationID:",
         "Name": "Example Name",
-        "UserProfileID": "namespace:master-data--UserProfile:JohnSmith:"
+        "UserProfileID": "namespace:master-data--UserProfile:EricaExecutiveSponsor:"
       }
     ],
     "DecisionQualities": {
       "AppropriateFrame": {
-        "EvidenceAsText": "Example Evidence as Text",
+        "EvidenceAsText": "The most up to date trusted Seismic Volumes for Country X that should be used for DHI Analysis",
         "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
         "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
         "Remarks": [
@@ -423,7 +417,7 @@
         "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
       },
       "ReasoningCorrectness": {
-        "EvidenceAsText": "Example Evidence as Text",
+        "EvidenceAsText": "Criteria as TEXT (FILL ME OUT)",
         "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
         "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
         "Remarks": [
