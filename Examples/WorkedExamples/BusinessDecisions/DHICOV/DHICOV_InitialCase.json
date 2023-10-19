@@ -263,8 +263,24 @@
     "ParentProjectID": "namespace:master-data--AnyMasterData:SomeUniqueAnyMasterDataID:",
     "Parameters": [
       {
-        "Title": "Example Title",
+        "Title": "Seismic Interpreter",
+        "Index": 1,
+        "Selection": "Required Project Activity Element for DHICOV",
+        "DataObjectParameter": "namespace:master-data--UserProfile:SusanInterpreterSME",
+        "ParameterKindID": "namespace:reference-data--UserProfile:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
+      },
+      {
+        "Title": "Expected AVO Class",
         "Index": 2,
+        "Selection": "Required Project Activity Element for DHICOV",
+        "DataObjectParameter": "namespace:master-data--UserProfile:SusanInterpreterSME",
+        "ParameterKindID": "namespace:reference-data--UserProfile:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
+      },
+      {
+        "Title": "Example Title",
+        "Index": 3,
         "Selection": "Example Selection",
         "Keys": [
           {
