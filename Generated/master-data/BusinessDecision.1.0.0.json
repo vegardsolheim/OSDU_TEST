@@ -105,6 +105,11 @@
         {
           "type": "object",
           "properties": {
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "The project name this decision is associated with to be used for discovery."
+            },
             "RiskAssessmentDocument": {
               "type": "string",
               "title": "Risk Assessment Document",
