@@ -30,6 +30,9 @@ class "UserProfile" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractContactUserProfile" <<abstract>> {
+BusinessDecision  →  Contributors[].UserProfileID
+BusinessDecision  →  DecisionMakers[].UserProfileID
+BusinessDecision  →  DecisionOwners[].UserProfileID
 GenericDecision  →  Contributors[].UserProfileID
 GenericDecision  →  DecisionMakers[].UserProfileID
 GenericDecision  →  DecisionOwners[].UserProfileID

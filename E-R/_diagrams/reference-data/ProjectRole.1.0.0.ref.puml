@@ -32,6 +32,7 @@ package "abstract Entities" as Abstract <<frame>>
 abstract "AbstractProject" <<Abstraction>> {
 ActivityPlan  →  Personnel[].ProjectRoleID
 BHARun  →  Personnel[].ProjectRoleID
+BusinessDecision  →  Personnel[].ProjectRoleID
 ConnectedSourceDataJob  →  Personnel[].ProjectRoleID
 ConnectedSourceRegistryEntry  →  Personnel[].ProjectRoleID
 EvaluationPlan  →  Personnel[].ProjectRoleID

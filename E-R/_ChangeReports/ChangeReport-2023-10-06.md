@@ -199,6 +199,7 @@
 |&rarr; [`osdu:wks:master-data--Basin:1.2.0`](../master-data/Basin.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--BoundaryFeature:1.0.0`](../master-data/BoundaryFeature.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--BoundaryFeature:1.1.0`](../master-data/BoundaryFeature.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--BusinessDecision:1.0.0`](../master-data/BusinessDecision.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--CasingDesign:1.0.0`](../master-data/CasingDesign.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--CasingDesign:1.1.0`](../master-data/CasingDesign.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.0.0`](../master-data/ConnectedSourceDataJob.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -221,7 +222,6 @@
 |&rarr; [`osdu:wks:master-data--FluidsReport:1.0.0`](../master-data/FluidsReport.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--FluidsReport:1.1.0`](../master-data/FluidsReport.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--FluidsReport:1.2.0`](../master-data/FluidsReport.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:master-data--GenericDecision:1.0.0`](../master-data/GenericDecision.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--GeoPoliticalEntity:1.0.0`](../master-data/GeoPoliticalEntity.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--GeoPoliticalEntity:1.1.0`](../master-data/GeoPoliticalEntity.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--GeometricTargetSet:1.0.0`](../master-data/GeometricTargetSet.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -990,7 +990,7 @@
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractDecisionQualityElement:1.0.0`](../abstract/AbstractDecisionQualityElement.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractTrigger:1.0.0`](../abstract/AbstractTrigger.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:master-data--GenericDecision:1.0.0`](../master-data/GenericDecision.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--BusinessDecision:1.0.0`](../master-data/BusinessDecision.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--AssessedDecisionQuality:1.0.0`](../reference-data/AssessedDecisionQuality.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--DecisionApprovalStatus:1.0.0`](../reference-data/DecisionApprovalStatus.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--DecisionLevel:1.0.0`](../reference-data/DecisionLevel.1.0.0.md)|**New schema**|DEVELOPMENT|-|

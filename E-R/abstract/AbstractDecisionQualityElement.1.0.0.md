@@ -66,11 +66,12 @@ The context for a decision quality element according to https://www.decisionprof
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Included by | [GenericDecision.1.0.0](../master-data/GenericDecision.1.0.0.md) | AppropriateFrame | one |  |
-| Included by | [GenericDecision.1.0.0](../master-data/GenericDecision.1.0.0.md) | InformationReliability | one |  |
-| Included by | [GenericDecision.1.0.0](../master-data/GenericDecision.1.0.0.md) | TradeOffAnalysis | one |  |
-| Included by | [GenericDecision.1.0.0](../master-data/GenericDecision.1.0.0.md) | ReasoningCorrectness | one |  |
-| Included by | [GenericDecision.1.0.0](../master-data/GenericDecision.1.0.0.md) | CommitmentToAction | one |  |
+| Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | AppropriateFrame | one |  |
+| Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | DoableAlternatives[].allOf | one |  |
+| Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | InformationReliability | one |  |
+| Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | TradeOffAnalysis | one |  |
+| Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | ReasoningCorrectness | one |  |
+| Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | CommitmentToAction | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

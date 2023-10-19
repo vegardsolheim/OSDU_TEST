@@ -4,34 +4,34 @@
 
 [[_TOC_]]
 
-# GenericDecision [Status: Pending]
+# BusinessDecision [Status: Pending]
 The record of a technical or business decision capturing the context of the decision.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--GenericDecision:1.0.0`
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--BusinessDecision:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
-* Link to &rarr; Proposal workbook [GenericDecision.1.0.0.xlsx](../../Proposals/master-data/GenericDecision.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema GenericDecision.1.0.0.json](../../Authoring/master-data/GenericDecision.1.0.0.json)
-* Link to &rarr; [Generated Schema GenericDecision.1.0.0.json](../../Generated/master-data/GenericDecision.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource GenericDecision.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/GenericDecision.1.0.0.json)
-* Link to &rarr; [Example Record GenericDecision.1.0.0.json](../../Examples/master-data/GenericDecision.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; Proposal workbook [BusinessDecision.1.0.0.xlsx](../../Proposals/master-data/BusinessDecision.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema BusinessDecision.1.0.0.json](../../Authoring/master-data/BusinessDecision.1.0.0.json)
+* Link to &rarr; [Generated Schema BusinessDecision.1.0.0.json](../../Generated/master-data/BusinessDecision.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource BusinessDecision.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/BusinessDecision.1.0.0.json)
+* Link to &rarr; [Example Record BusinessDecision.1.0.0.json](../../Examples/master-data/BusinessDecision.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# E-R Diagrams GenericDecision
+# E-R Diagrams BusinessDecision
 
 
-## Outgoing Relationships for GenericDecision
+## Outgoing Relationships for BusinessDecision
 
-![GenericDecision](../_diagrams/master-data/GenericDecision.1.0.0.png)
+![BusinessDecision](../_diagrams/master-data/BusinessDecision.1.0.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## GenericDecision Referenced by other Entities
+## BusinessDecision Referenced by other Entities
 
-![GenericDecision](../_diagrams/master-data/GenericDecision.1.0.0.ref.png)
+![BusinessDecision](../_diagrams/master-data/BusinessDecision.1.0.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -45,14 +45,14 @@ The record of a technical or business decision capturing the context of the deci
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# GenericDecision Properties
+# BusinessDecision Properties
 
-## 1. Table of GenericDecision System Properties (Version 1.0.0)
+## 1. Table of BusinessDecision System Properties (Version 1.0.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:master-data\-\-GenericDecision:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--GenericDecision:0680c6d4-ee04-5358-a35a-5d971fafbd8a|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:master-data--GenericDecision:1.0.0|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:master-data\-\-BusinessDecision:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--BusinessDecision:333f3bc7-0b23-58f1-8a6b-c26f28a5e3d3|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:master-data--BusinessDecision:1.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -74,7 +74,7 @@ The record of a technical or business decision capturing the context of the deci
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of GenericDecision Data Properties, Section AbstractCommonResources
+## 2. Table of BusinessDecision Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -83,7 +83,7 @@ The record of a technical or business decision capturing the context of the deci
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 3. Table of GenericDecision Data Properties, Section AbstractMaster
+## 3. Table of BusinessDecision Data Properties, Section AbstractMaster
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -158,7 +158,7 @@ The record of a technical or business decision capturing the context of the deci
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 4. Table of GenericDecision Data Properties, Section AbstractProject
+## 4. Table of BusinessDecision Data Properties, Section AbstractProject
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -206,7 +206,7 @@ The record of a technical or business decision capturing the context of the deci
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of GenericDecision Data Properties, Section AbstractProjectActivity
+## 5. Table of BusinessDecision Data Properties, Section AbstractProjectActivity
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -246,7 +246,7 @@ The record of a technical or business decision capturing the context of the deci
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 6. Table of GenericDecision Data Properties, Section IndividualProperties
+## 6. Table of BusinessDecision Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -271,7 +271,7 @@ The record of a technical or business decision capturing the context of the deci
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 7. Table of GenericDecision Data Properties, Section AbstractContactUserProfile
+## 7. Table of BusinessDecision Data Properties, Section AbstractContactUserProfile
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -291,7 +291,7 @@ The record of a technical or business decision capturing the context of the deci
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 8. Table of GenericDecision Data Properties, Section AbstractContactUserProfile
+## 8. Table of BusinessDecision Data Properties, Section AbstractContactUserProfile
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -311,7 +311,7 @@ The record of a technical or business decision capturing the context of the deci
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 9. Table of GenericDecision Data Properties, Section AbstractContactUserProfile
+## 9. Table of BusinessDecision Data Properties, Section AbstractContactUserProfile
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -328,13 +328,16 @@ The record of a technical or business decision capturing the context of the deci
 |data.DecisionQualities.AppropriateFrame.Remarks[].RemarkSource|[AbstractDecisionQualityElement.1.0.0](../abstract/AbstractDecisionQualityElement.1.0.0.md) [AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Source|The person, vendor, interpreter or other provider of information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DecisionQualities.AppropriateFrame.Remarks[].RemarkDate|[AbstractDecisionQualityElement.1.0.0](../abstract/AbstractDecisionQualityElement.1.0.0.md) [AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Date|The date the remark was issued.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DecisionQualities.AppropriateFrame.AssessmentID &rarr; [AssessedDecisionQuality](../reference-data/AssessedDecisionQuality.1.0.0.md)|[AbstractDecisionQualityElement.1.0.0](../abstract/AbstractDecisionQualityElement.1.0.0.md)|string|optional|Assessment ID|The assessed decision quality (Sufficient, within acceptable range and residual risk, insufficient)|<code>^[\w\-\.]+:reference-data\-\-AssessedDecisionQuality:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AssessedDecisionQuality](../reference-data/AssessedDecisionQuality.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|_data.DecisionQualities.DoableAlternatives[]_| |_object_|_optional_|_OneAlternative_|_Context about the decision quality 'creative, doable alternatives' element. Fragment Description: A condition, which causes a re-evaluation of the decision and optionally the re-execution of a workflow._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## 10. Table of BusinessDecision Data Properties, Section OneAlternative
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data.DecisionQualities.DoableAlternatives[]_| |_object_|_optional_|_OneAlternative_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.DecisionQualities.DoableAlternatives[].SequenceNumber| |integer|required|Sequence Number|The sequence number as key into the array of  DoableAlternatives. The sequence number stays invariant in the life of the record. The SequenceNumber is mandatory.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|_data.DecisionQualities.DoableAlternatives[].Remarks[]_|_[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)_|_object_|_optional_|_AbstractRemark_|_An array of free remarks or annotations. Fragment Description: A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.DecisionQualities.DoableAlternatives[].Remarks[].RemarkSequenceNumber|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|integer|optional|Remark Sequence Number|A unique identifier for each remark record. This identifier is used to uniquely identify a member in an array of remarks.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
-|data.DecisionQualities.DoableAlternatives[].Remarks[].Remark|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark|A descriptive comment for this remark.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.DecisionQualities.DoableAlternatives[].Remarks[].RemarkSource|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Source|The person, vendor, interpreter or other provider of information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.DecisionQualities.DoableAlternatives[].Remarks[].RemarkDate|[AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Date|The date the remark was issued.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.DecisionQualities.DoableAlternatives[].Triggers[]_|_[AbstractTrigger.1.0.0](../abstract/AbstractTrigger.1.0.0.md)_|_object_|_optional_|_AbstractTrigger_|_The optional list of ActivityTemplates to trigger activities if the DoableAlternatives element is selected. Fragment Description: A condition, which causes a re-evaluation of the decision and optionally the re-execution of a workflow._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.DecisionQualities.DoableAlternatives[].Triggers[].Condition|[AbstractTrigger.1.0.0](../abstract/AbstractTrigger.1.0.0.md)|string|optional|Condition|The condition expressed as human readable text, which triggers the re-evaluation of the decision.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.DecisionQualities.DoableAlternatives[].Triggers[].Remarks[]_|_[AbstractTrigger.1.0.0](../abstract/AbstractTrigger.1.0.0.md) [AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)_|_object_|_optional_|_AbstractRemark_|_An array of free remarks or annotations. Fragment Description: A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
@@ -343,6 +346,16 @@ The record of a technical or business decision capturing the context of the deci
 |data.DecisionQualities.DoableAlternatives[].Triggers[].Remarks[].RemarkSource|[AbstractTrigger.1.0.0](../abstract/AbstractTrigger.1.0.0.md) [AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Source|The person, vendor, interpreter or other provider of information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DecisionQualities.DoableAlternatives[].Triggers[].Remarks[].RemarkDate|[AbstractTrigger.1.0.0](../abstract/AbstractTrigger.1.0.0.md) [AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Date|The date the remark was issued.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DecisionQualities.DoableAlternatives[].Triggers[].WorkflowIDs[] &rarr; [ActivityTemplate](ActivityTemplate.1.1.0.md)|[AbstractTrigger.1.0.0](../abstract/AbstractTrigger.1.0.0.md)|string|optional|Workflow IDs|Relationships to zero or more activity templates representing workflows, which need to be executed when the condition is met.|<code>^[\w\-\.]+:master-data\-\-ActivityTemplate:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ActivityTemplate](ActivityTemplate.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|_data.DecisionQualities.DoableAlternatives[]_|_[AbstractDecisionQualityElement.1.0.0](../abstract/AbstractDecisionQualityElement.1.0.0.md)_|_object_|_optional_|_AbstractDecisionQualityElement_|_The context for a decision quality element according to https://www.decisionprofessionals.com, i.e., one of AppropriateFrame, DoableAlternatives, InformationReliability, TradeOffAnalysis, ReasoningCorrectness, CommitmentToAction._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.DecisionQualities.DoableAlternatives[].EvidenceAsText|[AbstractDecisionQualityElement.1.0.0](../abstract/AbstractDecisionQualityElement.1.0.0.md)|string|optional|Evidence as Text|A simple text providing the necessary evidence for this aspect of decision quality.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DecisionQualities.DoableAlternatives[].EvidenceDocumentID &rarr; [Document](../work-product-component/Document.1.2.0.md)|[AbstractDecisionQualityElement.1.0.0](../abstract/AbstractDecisionQualityElement.1.0.0.md)|string|optional|Evidence Document ID|The related Document holding the evidence for this aspect of decision quality.|<code>^[\w\-\.]+:work-product-component\-\-Document:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Document](../work-product-component/Document.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DecisionQualities.DoableAlternatives[].EvidenceDataCollectionID &rarr; [PersistedCollection](../work-product-component/PersistedCollection.1.2.0.md)|[AbstractDecisionQualityElement.1.0.0](../abstract/AbstractDecisionQualityElement.1.0.0.md)|string|optional|Evidence Data Collection ID|The related PersistedCollection, which keeps the data context for this aspect of decision quality.|<code>^[\w\-\.]+:work-product-component\-\-PersistedCollection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PersistedCollection](../work-product-component/PersistedCollection.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|_data.DecisionQualities.DoableAlternatives[].Remarks[]_|_[AbstractDecisionQualityElement.1.0.0](../abstract/AbstractDecisionQualityElement.1.0.0.md) [AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)_|_object_|_optional_|_AbstractRemark_|_The array of remarks. Fragment Description: A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.DecisionQualities.DoableAlternatives[].Remarks[].RemarkSequenceNumber|[AbstractDecisionQualityElement.1.0.0](../abstract/AbstractDecisionQualityElement.1.0.0.md) [AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|integer|optional|Remark Sequence Number|A unique identifier for each remark record. This identifier is used to uniquely identify a member in an array of remarks.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
+|data.DecisionQualities.DoableAlternatives[].Remarks[].Remark|[AbstractDecisionQualityElement.1.0.0](../abstract/AbstractDecisionQualityElement.1.0.0.md) [AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark|A descriptive comment for this remark.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DecisionQualities.DoableAlternatives[].Remarks[].RemarkSource|[AbstractDecisionQualityElement.1.0.0](../abstract/AbstractDecisionQualityElement.1.0.0.md) [AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Source|The person, vendor, interpreter or other provider of information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DecisionQualities.DoableAlternatives[].Remarks[].RemarkDate|[AbstractDecisionQualityElement.1.0.0](../abstract/AbstractDecisionQualityElement.1.0.0.md) [AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Date|The date the remark was issued.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DecisionQualities.DoableAlternatives[].AssessmentID &rarr; [AssessedDecisionQuality](../reference-data/AssessedDecisionQuality.1.0.0.md)|[AbstractDecisionQualityElement.1.0.0](../abstract/AbstractDecisionQualityElement.1.0.0.md)|string|optional|Assessment ID|The assessed decision quality (Sufficient, within acceptable range and residual risk, insufficient)|<code>^[\w\-\.]+:reference-data\-\-AssessedDecisionQuality:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AssessedDecisionQuality](../reference-data/AssessedDecisionQuality.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.DecisionQualities.InformationReliability_|_[AbstractDecisionQualityElement.1.0.0](../abstract/AbstractDecisionQualityElement.1.0.0.md)_|_object_|_optional_|_AbstractDecisionQualityElement_|_Context about the decision quality 'meaningful, reliable information' element. Fragment Description: The context for a decision quality element according to https://www.decisionprofessionals.com, i.e., one of AppropriateFrame, DoableAlternatives, InformationReliability, TradeOffAnalysis, ReasoningCorrectness, CommitmentToAction._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.DecisionQualities.InformationReliability.EvidenceAsText|[AbstractDecisionQualityElement.1.0.0](../abstract/AbstractDecisionQualityElement.1.0.0.md)|string|optional|Evidence as Text|A simple text providing the necessary evidence for this aspect of decision quality.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DecisionQualities.InformationReliability.EvidenceDocumentID &rarr; [Document](../work-product-component/Document.1.2.0.md)|[AbstractDecisionQualityElement.1.0.0](../abstract/AbstractDecisionQualityElement.1.0.0.md)|string|optional|Evidence Document ID|The related Document holding the evidence for this aspect of decision quality.|<code>^[\w\-\.]+:work-product-component\-\-Document:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Document](../work-product-component/Document.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -397,12 +410,12 @@ The record of a technical or business decision capturing the context of the deci
 |data.Triggers[].Remarks[].RemarkDate|[AbstractTrigger.1.0.0](../abstract/AbstractTrigger.1.0.0.md) [AbstractRemark.1.0.0](../abstract/AbstractRemark.1.0.0.md)|string|optional|Remark Date|The date the remark was issued.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Triggers[].WorkflowIDs[] &rarr; [ActivityTemplate](ActivityTemplate.1.1.0.md)|[AbstractTrigger.1.0.0](../abstract/AbstractTrigger.1.0.0.md)|string|optional|Workflow IDs|Relationships to zero or more activity templates representing workflows, which need to be executed when the condition is met.|<code>^[\w\-\.]+:master-data\-\-ActivityTemplate:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ActivityTemplate](ActivityTemplate.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SelectedAlternativeSequenceNumber| |integer|optional|Selected Alternative Sequence Number|If multiple DecisionQualities.DoableAlternatives[] are recorded, this property holds the SequenceNumber decided as the selected alternative.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.PriorActivityIDs[]| |string|optional|Prior Activity I Ds|The relationships to potential multiple preceding activity or projects.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.PriorActivityIDs[]| |string|optional|Prior Activity IDs|The relationships to potential multiple preceding activity or projects.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 10. Table of GenericDecision Data Properties, Section ExtensionProperties
+## 11. Table of BusinessDecision Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -411,7 +424,7 @@ The record of a technical or business decision capturing the context of the deci
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# GenericDecision.1.0.0 Usage
+# BusinessDecision.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

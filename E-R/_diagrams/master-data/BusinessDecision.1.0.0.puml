@@ -22,32 +22,32 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "GenericDecision Outgoing Relationships View" <<rectangle>>
+package "BusinessDecision Outgoing Relationships View" <<rectangle>>
 {
-class "<size:48>GenericDecision</size>" as GenericDecision <<master-data>>
+class "<size:48>BusinessDecision</size>" as BusinessDecision <<master-data>>
 class "AnyGroupTypeObject" <<any-group-type>>
 abstract "Parameters[]" <<nested array>>
-"GenericDecision" *-- "*" "Parameters[]"
+"BusinessDecision" *-- "*" "Parameters[]"
 "Parameters[]" --> "1" "AnyGroupTypeObject" : "DataObjectParameter"
 abstract "Keys[]" <<nested array>>
 "Parameters[]" *-- "*" "Keys[]"
 "Keys[]" --> "1" "AnyGroupTypeObject" : "ObjectParameterKey"
-"GenericDecision" --> "*" "AnyGroupTypeObject" : "PriorActivityIDs[]"
+"BusinessDecision" --> "*" "AnyGroupTypeObject" : "PriorActivityIDs[]"
 class "ActivityTemplate" <<master-data>>
-"GenericDecision" --> "1" "ActivityTemplate" : "ActivityTemplateID"
+"BusinessDecision" --> "1" "ActivityTemplate" : "ActivityTemplateID"
 abstract "DoableAlternatives[]" <<nested array>>
-"GenericDecision" *-- "*" "DoableAlternatives[]"
+"BusinessDecision" *-- "*" "DoableAlternatives[]"
 abstract "Triggers[]" <<nested array>>
 "DoableAlternatives[]" *-- "*" "Triggers[]"
 "Triggers[]" --> "*" "ActivityTemplate" : "WorkflowIDs[]"
-"GenericDecision" *-- "*" "Triggers[]"
+"BusinessDecision" *-- "*" "Triggers[]"
 class "Agreement" <<master-data>>
-"GenericDecision" --> "*" "Agreement" : "ContractIDs[]"
+"BusinessDecision" --> "*" "Agreement" : "ContractIDs[]"
 class "AnyMasterData" <<master-data>>
-"GenericDecision" --> "1" "AnyMasterData" : "ParentProjectID"
+"BusinessDecision" --> "1" "AnyMasterData" : "ParentProjectID"
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
-"GenericDecision" *-- "*" "GeoContexts[]"
+"BusinessDecision" *-- "*" "GeoContexts[]"
 "GeoContexts[]" --> "1" "Basin" : "BasinID"
 class "Field" <<master-data>>
 "GeoContexts[]" --> "1" "Field" : "FieldID"
@@ -55,26 +55,26 @@ class "GeoPoliticalEntity" <<master-data>>
 "GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 class "Organisation" <<master-data>>
 abstract "Contractors[]" <<nested array>>
-"GenericDecision" *-- "*" "Contractors[]"
+"BusinessDecision" *-- "*" "Contractors[]"
 "Contractors[]" --> "1" "Organisation" : "ContractorOrganisationID"
 abstract "Contributors[]" <<nested array>>
-"GenericDecision" *-- "*" "Contributors[]"
+"BusinessDecision" *-- "*" "Contributors[]"
 "Contributors[]" --> "1" "Organisation" : "OrganisationID"
 abstract "DecisionMakers[]" <<nested array>>
-"GenericDecision" *-- "*" "DecisionMakers[]"
+"BusinessDecision" *-- "*" "DecisionMakers[]"
 "DecisionMakers[]" --> "1" "Organisation" : "OrganisationID"
 abstract "DecisionOwners[]" <<nested array>>
-"GenericDecision" *-- "*" "DecisionOwners[]"
+"BusinessDecision" *-- "*" "DecisionOwners[]"
 "DecisionOwners[]" --> "1" "Organisation" : "OrganisationID"
 abstract "NameAliases[]" <<nested array>>
-"GenericDecision" *-- "*" "NameAliases[]"
+"BusinessDecision" *-- "*" "NameAliases[]"
 "NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
-"GenericDecision" --> "1" "Organisation" : "Operator"
+"BusinessDecision" --> "1" "Organisation" : "Operator"
 abstract "Personnel[]" <<nested array>>
-"GenericDecision" *-- "*" "Personnel[]"
+"BusinessDecision" *-- "*" "Personnel[]"
 "Personnel[]" --> "1" "Organisation" : "CompanyOrganisationID"
 abstract "TechnicalAssurances[]" <<nested array>>
-"GenericDecision" *-- "*" "TechnicalAssurances[]"
+"BusinessDecision" *-- "*" "TechnicalAssurances[]"
 abstract "Reviewers[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "Reviewers[]"
 "Reviewers[]" --> "1" "Organisation" : "OrganisationID"
@@ -83,7 +83,7 @@ class "Play" <<master-data>>
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
 class "Risk" <<master-data>>
-"GenericDecision" --> "*" "Risk" : "RiskIDs[]"
+"BusinessDecision" --> "*" "Risk" : "RiskIDs[]"
 class "UserProfile" <<master-data>>
 "Contributors[]" --> "1" "UserProfile" : "UserProfileID"
 "DecisionMakers[]" --> "1" "UserProfile" : "UserProfileID"
@@ -97,24 +97,26 @@ abstract "UnacceptableUsage[]" <<nested array>>
 "UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
 class "Document" <<work-product-component>>
 abstract "AppropriateFrame" <<nested>>
-"GenericDecision" *-- "1" "AppropriateFrame"
+"BusinessDecision" *-- "1" "AppropriateFrame"
 "AppropriateFrame" --> "1" "Document" : "EvidenceDocumentID"
 abstract "CommitmentToAction" <<nested>>
-"GenericDecision" *-- "1" "CommitmentToAction"
+"BusinessDecision" *-- "1" "CommitmentToAction"
 "CommitmentToAction" --> "1" "Document" : "EvidenceDocumentID"
+"DoableAlternatives[]" --> "1" "Document" : "EvidenceDocumentID"
 abstract "InformationReliability" <<nested>>
-"GenericDecision" *-- "1" "InformationReliability"
+"BusinessDecision" *-- "1" "InformationReliability"
 "InformationReliability" --> "1" "Document" : "EvidenceDocumentID"
 abstract "ReasoningCorrectness" <<nested>>
-"GenericDecision" *-- "1" "ReasoningCorrectness"
+"BusinessDecision" *-- "1" "ReasoningCorrectness"
 "ReasoningCorrectness" --> "1" "Document" : "EvidenceDocumentID"
-"GenericDecision" --> "1" "Document" : "RiskAssessmentDocument"
+"BusinessDecision" --> "1" "Document" : "RiskAssessmentDocument"
 abstract "TradeOffAnalysis" <<nested>>
-"GenericDecision" *-- "1" "TradeOffAnalysis"
+"BusinessDecision" *-- "1" "TradeOffAnalysis"
 "TradeOffAnalysis" --> "1" "Document" : "EvidenceDocumentID"
 class "PersistedCollection" <<work-product-component>>
 "AppropriateFrame" --> "1" "PersistedCollection" : "EvidenceDataCollectionID"
 "CommitmentToAction" --> "1" "PersistedCollection" : "EvidenceDataCollectionID"
+"DoableAlternatives[]" --> "1" "PersistedCollection" : "EvidenceDataCollectionID"
 "InformationReliability" --> "1" "PersistedCollection" : "EvidenceDataCollectionID"
 "ReasoningCorrectness" --> "1" "PersistedCollection" : "EvidenceDataCollectionID"
 "TradeOffAnalysis" --> "1" "PersistedCollection" : "EvidenceDataCollectionID"
@@ -144,6 +146,8 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.DecisionOwners[].DataGovernanceRoleTypeID" → DataGovernanceRoleType
 "data.DecisionOwners[].RoleTypeID" → ContactRoleType
 "data.DecisionOwners[].WorkflowPersonaTypeID" → WorkflowPersonaType
+==
+"data.DoableAlternatives[].AssessmentID" → AssessedDecisionQuality
 ==
 "data.FundsAuthorizations[].CurrencyID" → Currency
 ==
@@ -207,12 +211,12 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.TradeOffAnalysis.AssessmentID" → AssessedDecisionQuality
 }
-"GenericDecision" .up.> "Reference Data Relationships"
+"BusinessDecision" .up.> "Reference Data Relationships"
 abstract "AbstractMaster" <<Abstraction>>
-"GenericDecision" -right-|>  "AbstractMaster"
+"BusinessDecision" -right-|>  "AbstractMaster"
 abstract "AbstractProject" <<Abstraction>>
-"GenericDecision" -right-|>  "AbstractProject"
+"BusinessDecision" -right-|>  "AbstractProject"
 abstract "AbstractProjectActivity" <<Abstraction>>
-"GenericDecision" -right-|>  "AbstractProjectActivity"
+"BusinessDecision" -right-|>  "AbstractProjectActivity"
 }
 @enduml

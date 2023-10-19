@@ -40,6 +40,9 @@ Risk  →  Preventions[].Responsibles[].OrganisationID
 Risk  →  RiskResponsibles[].OrganisationID
 }
 abstract "AbstractContactUserProfile" <<abstract>> {
+BusinessDecision  →  Contributors[].OrganisationID
+BusinessDecision  →  DecisionMakers[].OrganisationID
+BusinessDecision  →  DecisionOwners[].OrganisationID
 GenericDecision  →  Contributors[].OrganisationID
 GenericDecision  →  DecisionMakers[].OrganisationID
 GenericDecision  →  DecisionOwners[].OrganisationID
@@ -81,6 +84,8 @@ Basin  →  NameAliases[].DefinitionOrganisationID
 Basin  →  TechnicalAssurances[].Reviewers[].OrganisationID
 BoundaryFeature  →  NameAliases[].DefinitionOrganisationID
 BoundaryFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
+BusinessDecision  →  NameAliases[].DefinitionOrganisationID
+BusinessDecision  →  TechnicalAssurances[].Reviewers[].OrganisationID
 CasingDesign  →  NameAliases[].DefinitionOrganisationID
 CasingDesign  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ConnectedSourceDataJob  →  NameAliases[].DefinitionOrganisationID
@@ -183,6 +188,9 @@ ActivityPlan  →  Personnel[].CompanyOrganisationID
 BHARun  →  Contractors[].ContractorOrganisationID
 BHARun  →  Operator
 BHARun  →  Personnel[].CompanyOrganisationID
+BusinessDecision  →  Contractors[].ContractorOrganisationID
+BusinessDecision  →  Operator
+BusinessDecision  →  Personnel[].CompanyOrganisationID
 ConnectedSourceDataJob  →  Contractors[].ContractorOrganisationID
 ConnectedSourceDataJob  →  Operator
 ConnectedSourceDataJob  →  Personnel[].CompanyOrganisationID

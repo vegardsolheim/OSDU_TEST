@@ -37,6 +37,9 @@ Risk  →  Preventions[].Responsibles[].WorkflowPersonaTypeID
 Risk  →  RiskResponsibles[].WorkflowPersonaTypeID
 }
 abstract "AbstractContactUserProfile" <<abstract>> {
+BusinessDecision  →  Contributors[].WorkflowPersonaTypeID
+BusinessDecision  →  DecisionMakers[].WorkflowPersonaTypeID
+BusinessDecision  →  DecisionOwners[].WorkflowPersonaTypeID
 GenericDecision  →  Contributors[].WorkflowPersonaTypeID
 GenericDecision  →  DecisionMakers[].WorkflowPersonaTypeID
 GenericDecision  →  DecisionOwners[].WorkflowPersonaTypeID
@@ -77,6 +80,11 @@ BoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTyp
 BoundaryFeature  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 BoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 BoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+BusinessDecision  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+BusinessDecision  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+BusinessDecision  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+BusinessDecision  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+BusinessDecision  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 CasingDesign  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID

@@ -1,6 +1,6 @@
 {
-  "id": "namespace:master-data--GenericDecision:0680c6d4-ee04-5358-a35a-5d971fafbd8a",
-  "kind": "osdu:wks:master-data--GenericDecision:1.0.0",
+  "id": "namespace:master-data--BusinessDecision:333f3bc7-0b23-58f1-8a6b-c26f28a5e3d3",
+  "kind": "osdu:wks:master-data--BusinessDecision:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -364,14 +364,6 @@
       "DoableAlternatives": [
         {
           "SequenceNumber": 2,
-          "Remarks": [
-            {
-              "RemarkSequenceNumber": 1,
-              "Remark": "Example Remark",
-              "RemarkSource": "Example Remark Source",
-              "RemarkDate": "2020-02-13"
-            }
-          ],
           "Triggers": [
             {
               "Condition": "Example Condition",
@@ -387,7 +379,19 @@
                 "namespace:master-data--ActivityTemplate:SomeUniqueActivityTemplateID:"
               ]
             }
-          ]
+          ],
+          "EvidenceAsText": "Example Evidence as Text",
+          "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+          "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+          "Remarks": [
+            {
+              "RemarkSequenceNumber": 1,
+              "Remark": "Example Remark",
+              "RemarkSource": "Example Remark Source",
+              "RemarkDate": "2020-02-13"
+            }
+          ],
+          "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
         }
       ],
       "InformationReliability": {
