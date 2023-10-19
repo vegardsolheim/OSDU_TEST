@@ -15,7 +15,7 @@ Changes between [osdu:wks:master-data--PlannedCementJob:1.2.0](../../../E-R/mast
 |-----|-----|-----|-----|-----|
 |data.WorkStringID &rarr; [TubularAssembly](../../../E-R/master-data/TubularAssembly.2.0.0.md) &rarr; [TubularAssembly](../../../E-R/work-product-component/TubularAssembly.1.3.0.md)|string|Work String ID|Identifier of the TubularAssembly that describes the cement work string|Changes in: Relationship Targets, Pattern, Example|
 |data.TubularAssemblyID &rarr; [TubularAssembly](../../../E-R/master-data/TubularAssembly.2.0.0.md) &rarr; [TubularAssembly](../../../E-R/work-product-component/TubularAssembly.1.3.0.md)|string|Tubular Assembly Identifier|Identifier of the tubular assembly actually installed or to be installed|Changes in: Relationship Targets, Pattern, Example|
-|data.CementToolTubularComponentID &rarr; [TubularComponent](../../../E-R/master-data/TubularComponent.1.0.0.md) &rarr; [TubularComponent](../../../E-R/work-product-component/TubularComponent.1.3.0.md)|string|Cement Tool Tubular Component ID|The identifier of the TubularComponent used for Cementing the wellbore|Changes in: Relationship Targets, Required?, Pattern, Example|
+|data.CementToolTubularComponentID &rarr; [TubularComponent](../../../E-R/master-data/TubularComponent.2.0.0.md) &rarr; [TubularComponent](../../../E-R/work-product-component/TubularComponent.1.3.0.md)|string|Cement Tool Tubular Component ID|The identifier of the TubularComponent used for Cementing the wellbore|Changes in: Relationship Targets, Required?, Pattern, Example|
 
 [Back to TOC](#TOC)
 

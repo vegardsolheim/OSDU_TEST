@@ -1599,7 +1599,7 @@
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2023-10-16T16:55:33+00:00"
+    "LastCommitDate": "2023-10-19T09:26:20+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2139,6 +2139,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-10-16T16:55:33+00:00"
+    "LastCommitDate": "2023-10-19T09:26:20+00:00"
   }
 ]

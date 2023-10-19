@@ -1,6 +1,6 @@
 {
-  "id": "namespace:master-data--TubularComponent:6731c77e-e852-59c2-990b-8889431831df",
-  "kind": "osdu:wks:master-data--TubularComponent:1.0.0",
+  "id": "namespace:master-data--TubularExternalComponent:0d315a0d-9d54-544b-b2d4-e72da8fc0927",
+  "kind": "osdu:wks:master-data--TubularExternalComponent:2.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -32,41 +32,32 @@
   "meta": [
     {
       "kind": "Unit",
-      "name": "m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "name": "ft",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.3048,\"c\":1.0,\"d\":0.0},\"symbol\":\"ft\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:ft:",
       "propertyNames": [
-        "TubularComponentNominalSize",
-        "TubularComponentLength",
-        "MaximumOuterDiameter",
-        "DriftDiameter",
-        "InnerDiameter",
-        "PilotHoleSize",
-        "TubularComponentTopMD",
-        "TubularComponentBaseMD",
-        "TubularComponentTopReportedTVD",
-        "TubularComponentBaseReportedTVD",
-        "PackerSetDepthTVD",
-        "ShoeDepthTVD"
+        "TopMeasuredDepth",
+        "BaseMeasuredDepth",
+        "Spacing",
+        "Length"
       ]
     },
     {
       "kind": "Unit",
-      "name": "N",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"N\",\"baseMeasurement\":{\"ancestry\":\"LM/T2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:N:",
+      "name": "lbm",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.45359237,\"c\":1.0,\"d\":0.0},\"symbol\":\"lbm\",\"baseMeasurement\":{\"ancestry\":\"M\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:lbm:",
       "propertyNames": [
-        "TubularComponentNominalWeight"
+        "Weight"
       ]
     },
     {
       "kind": "Unit",
-      "name": "Pa",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Pa\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Pa:",
+      "name": "in",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.0254,\"c\":1.0,\"d\":0.0},\"symbol\":\"in\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:in:",
       "propertyNames": [
-        "TubularComponentTubingGradeStrength",
-        "TubularComponentTubingStrength"
+        "OuterDiameter"
       ]
     }
   ],
@@ -238,35 +229,20 @@
       }
     ],
     "Name": "Example Name",
-    "ParentWellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-    "ParentAssemblyID": "namespace:master-data--TubularAssembly:SomeUniqueTubularAssemblyID:",
-    "TubularComponentSequence": 2,
-    "TubularComponentNominalSize": 12345.6,
-    "TubularComponentNominalWeight": 12345.6,
-    "TubularComponentLength": 12345.6,
-    "MaximumOuterDiameter": 12345.6,
-    "DriftDiameter": 12345.6,
-    "InnerDiameter": 12345.6,
-    "ManufacturerID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-    "SupplierID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-    "Model": "Example Model",
-    "SerialNumber": "Example SerialNumber",
-    "SectionTypeID": "namespace:reference-data--TubularSectionType:Casing:",
-    "TubularComponentTypeID": "namespace:reference-data--TubularComponentType:AdjustableUnion:",
-    "TubularComponentMaterialTypeID": "namespace:reference-data--TubularMaterialType:Steel:",
-    "TubularComponentTubingGradeID": "namespace:reference-data--TubularComponentGrade:CRAC27612515Cr60Ni16Mo:",
-    "TubularComponentTubingGradeStrength": 12345.6,
-    "TubularComponentTubingStrength": 12345.6,
-    "PilotHoleSize": 12345.6,
-    "TubularComponentBoxPinConfigID": "namespace:reference-data--TubularComponentPinBoxType:BoxPin:",
-    "TubularComponentTopConnectionTypeID": "namespace:reference-data--TubularComponentConnectionType:CasingLanded:",
-    "TubularComponentBottomConnectionTypeID": "namespace:reference-data--TubularComponentConnectionType:CasingLanded:",
-    "TubularComponentTopMD": 12345.6,
-    "TubularComponentBaseMD": 12345.6,
-    "TubularComponentTopReportedTVD": 12345.6,
-    "TubularComponentBaseReportedTVD": 12345.6,
-    "PackerSetDepthTVD": 12345.6,
-    "ShoeDepthTVD": 12345.6,
+    "ParentWellboreID": "namespace:master-data--Wellbore:100000040217:",
+    "ParentAssemblyID": "namespace:master-data--TubularAssembly:100000040217.abcde:",
+    "ExternalComponentTypeID": "namespace:reference-data--TubularExtCompType:BowCentralizer:",
+    "Description": "Bow Centralizers",
+    "NumberOfItems": 1767,
+    "TopMeasuredDepth": 5600.0,
+    "BaseMeasuredDepth": 10900.0,
+    "Spacing": 40.0,
+    "AttachMechanismID": "namespace:reference-data--TubularExtCompAttachMechanism:Clamped:",
+    "AttachPatternID": "namespace:reference-data--TubularExtCompAttachPattern:11:",
+    "Weight": 5.0,
+    "Length": 2.0,
+    "Remark": "Attached at connection",
+    "OuterDiameter": 9.625,
     "ExtensionProperties": {}
   }
 }

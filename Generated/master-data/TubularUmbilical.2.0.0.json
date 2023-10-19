@@ -1,8 +1,8 @@
 {
   "x-osdu-license": "Copyright 2023, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
-  "$id": "https://schema.osdu.opengroup.org/json/master-data/TubularUmbilical.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/TubularUmbilical.2.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "x-osdu-schema-source": "osdu:wks:master-data--TubularUmbilical:1.0.0",
+  "x-osdu-schema-source": "osdu:wks:master-data--TubularUmbilical:2.0.0",
   "title": "TubularUmbilical",
   "description": "An umbilical is any control, power or sensor cable or tube run through an outlet on the wellhead down to a particular receptacle on a downhole component (power or hydraulic line) or simply to a specific depth (sensors). Examples include Gas lift injection tube, Subsea valve control line, ESP power cable, iWire for external gauges, external Fiber Optic Sensor cable. Umbilicals are run outside of the casing or completion assembly and are typically attached by clamps. Umbilicals are run in hole same time as the host assembly. Casing Umbilicals may be cemented in place e.g. Fiber Optic.",
   "type": "object",
@@ -19,7 +19,7 @@
       "title": "Entity Kind",
       "type": "string",
       "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
-      "example": "osdu:wks:master-data--TubularUmbilical:1.0.0"
+      "example": "osdu:wks:master-data--TubularUmbilical:2.0.0"
     },
     "version": {
       "description": "The version number of this OSDU resource; set by the framework.",
@@ -101,7 +101,8 @@
           "properties": {
             "Name": {
               "type": "string",
-              "description": "The name of this tubular umbilical."
+              "title": "Name",
+              "description": "The name of the tubular umbilical."
             },
             "ParentWellboreID": {
               "type": "string",
@@ -130,7 +131,7 @@
             "ConnectedTubularComponentID": {
               "type": "string",
               "title": "Parent Tubular Component",
-              "description": "Identifier of the Wellhead Outlet the Umbilical is connected to",
+              "description": "Identifier of the Tubular Component that the Umbilical is connected to.",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-TubularComponent:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {

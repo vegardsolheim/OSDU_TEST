@@ -250,9 +250,9 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedCementJob.1.3.0](PlannedCementJob.1.3.0.md) | WorkStringID | one |  |
 | Referred to by | [PlannedCementJob.1.3.0](PlannedCementJob.1.3.0.md) | TubularAssemblyID | one |  |
-| Referred to by | [TubularComponent.1.0.0](TubularComponent.1.0.0.md) | ParentAssemblyID | one |  |
-| Referred to by | [TubularExternalComponent.1.0.0](TubularExternalComponent.1.0.0.md) | ParentAssemblyID | one |  |
-| Referred to by | [TubularUmbilical.1.0.0](TubularUmbilical.1.0.0.md) | ParentAssemblyID | one |  |
+| Referred to by | [TubularComponent.2.0.0](TubularComponent.2.0.0.md) | ParentAssemblyID | one |  |
+| Referred to by | [TubularExternalComponent.2.0.0](TubularExternalComponent.2.0.0.md) | ParentAssemblyID | one |  |
+| Referred to by | [TubularUmbilical.2.0.0](TubularUmbilical.2.0.0.md) | ParentAssemblyID | one |  |
 | Referred to by | [WellboreArchitecture.1.2.0](WellboreArchitecture.1.2.0.md) | InstalledTubulars[].TubularAssemblyID | many (as array) |  |
 | Referred to by | [WellOperationsReport.1.0.0](../work-product-component/WellOperationsReport.1.0.0.md) | OperationsActivity[].TubularID | many (as array) |  |
 | Referred to by | [WellOperationsReport.1.0.0](../work-product-component/WellOperationsReport.1.0.0.md) | StatusInfo[].TubularID | many (as array) |  |

@@ -1617,7 +1617,7 @@
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
     "data.TubularAssemblyStates[]": "nested"
   },
-  "osdu:wks:master-data--TubularComponent:1.0.0": {
+  "osdu:wks:master-data--TubularComponent:2.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.TechnicalAssurances[]": "nested",
@@ -1625,7 +1625,7 @@
     "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
   },
-  "osdu:wks:master-data--TubularExternalComponent:1.0.0": {
+  "osdu:wks:master-data--TubularExternalComponent:2.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.TechnicalAssurances[]": "nested",
@@ -1633,7 +1633,7 @@
     "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
   },
-  "osdu:wks:master-data--TubularUmbilical:1.0.0": {
+  "osdu:wks:master-data--TubularUmbilical:2.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.TechnicalAssurances[]": "nested",

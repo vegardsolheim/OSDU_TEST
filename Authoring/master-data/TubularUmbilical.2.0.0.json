@@ -1,6 +1,6 @@
 {
   "x-osdu-review-status": "Pending",
-  "$id": "https://schema.osdu.opengroup.org/json/master-data/TubularUmbilical.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/TubularUmbilical.2.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "TubularUmbilical",
   "description": "An umbilical is any control, power or sensor cable or tube run through an outlet on the wellhead down to a particular receptacle on a downhole component (power or hydraulic line) or simply to a specific depth (sensors). Examples include Gas lift injection tube, Subsea valve control line, ESP power cable, iWire for external gauges, external Fiber Optic Sensor cable. Umbilicals are run outside of the casing or completion assembly and are typically attached by clamps. Umbilicals are run in hole same time as the host assembly. Casing Umbilicals may be cemented in place e.g. Fiber Optic.",
@@ -33,7 +33,8 @@
       "properties": {
         "Name": {
           "type": "string",
-          "description": "The name of this tubular umbilical."
+          "title": "Name",
+          "description": "The name of the tubular umbilical."
         },
         "ParentWellboreID": {
           "type": "string",
@@ -50,7 +51,7 @@
         "ConnectedTubularComponentID": {
           "type": "string",
           "title": "Parent Tubular Component",
-          "description": "Identifier of the Wellhead Outlet the Umbilical is connected to",
+          "description": "Identifier of the Tubular Component that the Umbilical is connected to.",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-TubularComponent:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "WellheadOutletKeyID": {

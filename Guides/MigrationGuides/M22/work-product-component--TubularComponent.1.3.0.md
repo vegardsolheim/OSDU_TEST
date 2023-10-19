@@ -4,12 +4,16 @@
 
 # Migration to `osdu:wks:master-data--TubularComponent:1.0.0`
 
-Changes between [osdu:wks:work-product-component--TubularComponent:1.3.0](../../../E-R/work-product-component/TubularComponent.1.3.0.md) and [osdu:wks:master-data--TubularComponent:1.0.0](../../../E-R/master-data/TubularComponent.1.0.0.md) are listed below.
+Changes between [osdu:wks:work-product-component--TubularComponent:1.3.0](../../../E-R/work-product-component/TubularComponent.1.3.0.md) and [osdu:wks:master-data--TubularComponent:2.0.0](../../../E-R/master-data/TubularComponent.2.0.0.md) are listed below.
 
 [//]: # "The Schema property change table contains manual comments, which must be protected? (Yes/No): No"
 [//]: # "Please do not add any comments below this line. The following lines are auto-generated."
 
 # Schema Changes
+
+* Changed Description
+  * Old Description: _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
+  * New Description: **_A TubularComponent is a joint or collection of same joints connected within a TubularAssembly. This could be one or more Casing or Tubing joints, single joints like a Pup Joint or a Connection, or special equipments like a Casing Shoe, Float Collar, Packer, Mandrel, PCP, ESP, drill pipe joints, etc. TubularComponents are ordered within the Assembly either TopDown or BottomUp ordered by sequence number._**
 
 
 **_WARNING: This schema version migration has to deal with breaking changes! Removed properties are listed in table below._**
@@ -82,7 +86,7 @@ Changes between [osdu:wks:work-product-component--TubularComponent:1.3.0](../../
 |~~data.TechnicalAssuranceTypeID &rarr; [TechnicalAssuranceType](../../../E-R/reference-data/TechnicalAssuranceType.1.0.0.md)~~|~~string~~|~~Technical Assurance Type ID~~|~~DEPRECATED: (in favor of more nuanced TechnicalAssurances[] array) Describes a master-data record's overall suitability for general business consumption based on data quality. Clarifications: Since Certified is the highest classification of suitable quality, any further change or versioning of a Certified record should be carefully considered and justified. If a Technical Assurance value is not populated then one can assume the data has not been evaluated or its quality is unknown (=Unevaluated). Technical Assurance values are not intended to be used for the identification of a single "preferred" or "definitive" record by comparison with other records.~~|Added property|
 |_data.TechnicalAssurances[]_|_object_|_AbstractTechnicalAssurance_|_Describes a record's overall suitability for general business consumption in context of one or more workflows/personas based on data quality and reviewer's decisions. Clarifications: Since Certified is the highest classification of suitable quality, any further change or versioning of a Certified record should be carefully considered and justified. If a Technical Assurance value is not populated then one can assume the data has not been evaluated or its quality is unknown (=Unevaluated). Technical Assurance values are not intended to be used for the identification of a single "preferred" or "definitive" record by comparison with other records. Fragment Description: Describes a record's overall suitability for general business consumption based on level of trust._|Changes in: Included Schema Fragment Version, Description|
 |data.Name|string|Name|The name of this tubular component.|Changes in: Included Schema Fragment Version, Description|
-|data.ParentAssemblyID &rarr; [TubularAssembly](../../../E-R/master-data/TubularAssembly.2.0.0.md)|string|Parent Assembly Id|Identifier of the Assembly the component is taking part on.|Changes in: Relationship Targets, Pattern|
+|data.ParentAssemblyID &rarr; [TubularAssembly](../../../E-R/master-data/TubularAssembly.2.0.0.md)|string|Parent Assembly Id|Identifier of the Assembly the component is part of.|Changes in: Relationship Targets, Description, Pattern|
 |data.SectionTypeID &rarr; [TubularSectionType](../../../E-R/reference-data/TubularSectionType.1.0.0.md)|string|Section Type Id|Identifier of the Section Type.|Changes in: Relationship Targets, Pattern|
 
 [Back to TOC](#TOC)

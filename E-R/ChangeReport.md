@@ -1690,9 +1690,9 @@ Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-20
       * [master-data--OperationsReport](./master-data/OperationsReport.1.4.0.md) &rarr; [work-product-component--WellOperationsReport](work-product-component/WellOperationsReport.1.0.0.md)
    2. work-product-component &rarr; master-data
       * [work-product-component--TubularAssembly](work-product-component/TubularAssembly.1.3.0.md) &rarr; [master-data--TubularAssembly](master-data/TubularAssembly.2.0.0.md)
-      * [work-product-component--TubularComponent](work-product-component/TubularComponent.1.3.0.md) &rarr; [master-data--TubularComponent](master-data/TubularComponent.1.0.0.md)
-      * [work-product-component--TubularExternalComponent](work-product-component/TubularExternalComponent.1.1.0.md) &rarr; [master-data--TubularExternalComponent](master-data/TubularExternalComponent.1.0.0.md)
-      * [work-product-component--TubularUmbilical](work-product-component/TubularUmbilical.1.2.0.md) &rarr; [master-data--TubularUmbilical](master-data/TubularUmbilical.1.0.0.md)
+      * [work-product-component--TubularComponent](work-product-component/TubularComponent.1.3.0.md) &rarr; [master-data--TubularComponent](master-data/TubularComponent.2.0.0.md)
+      * [work-product-component--TubularExternalComponent](work-product-component/TubularExternalComponent.1.1.0.md) &rarr; [master-data--TubularExternalComponent](master-data/TubularExternalComponent.2.0.0.md)
+      * [work-product-component--TubularUmbilical](work-product-component/TubularUmbilical.1.2.0.md) &rarr; [master-data--TubularUmbilical](master-data/TubularUmbilical.2.0.0.md)
    3. Reference values
        * Already in M19: [reference-data--ActivityType](reference-data/ActivityType.1.0.1.md)
          &rarr; [reference-data--TubularAssemblyActivityType](reference-data/TubularAssemblyActivityType.1.0.0.md)

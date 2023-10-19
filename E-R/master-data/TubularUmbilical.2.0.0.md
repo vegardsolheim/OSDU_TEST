@@ -6,15 +6,14 @@
 
 # TubularUmbilical [Status: Pending]
 An umbilical is any control, power or sensor cable or tube run through an outlet on the wellhead down to a particular receptacle on a downhole component (power or hydraulic line) or simply to a specific depth (sensors). Examples include Gas lift injection tube, Subsea valve control line, ESP power cable, iWire for external gauges, external Fiber Optic Sensor cable. Umbilicals are run outside of the casing or completion assembly and are typically attached by clamps. Umbilicals are run in hole same time as the host assembly. Casing Umbilicals may be cemented in place e.g. Fiber Optic.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--TubularUmbilical:1.0.0`
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--TubularUmbilical:2.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
-* **Migration Guide (M22)** [`osdu:wks:work-product-component--TubularUmbilical:1.2.0` &rarr; `osdu:wks:master-data--TubularUmbilical:1.0.0`](../../Guides/MigrationGuides/M22/work-product-component--TubularUmbilical.1.2.0.md)
-* Link to &rarr; Proposal workbook [TubularUmbilical.1.0.0.xlsx](../../Proposals/master-data/TubularUmbilical.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema TubularUmbilical.1.0.0.json](../../Authoring/master-data/TubularUmbilical.1.0.0.json)
-* Link to &rarr; [Generated Schema TubularUmbilical.1.0.0.json](../../Generated/master-data/TubularUmbilical.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource TubularUmbilical.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/TubularUmbilical.1.0.0.json)
-* Link to &rarr; [Example Record TubularUmbilical.1.0.0.json](../../Examples/master-data/TubularUmbilical.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; Proposal workbook [TubularUmbilical.2.0.0.xlsx](../../Proposals/master-data/TubularUmbilical.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema TubularUmbilical.2.0.0.json](../../Authoring/master-data/TubularUmbilical.2.0.0.json)
+* Link to &rarr; [Generated Schema TubularUmbilical.2.0.0.json](../../Generated/master-data/TubularUmbilical.2.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource TubularUmbilical.2.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/TubularUmbilical.2.0.0.json)
+* Link to &rarr; [Example Record TubularUmbilical.2.0.0.json](../../Examples/master-data/TubularUmbilical.2.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -24,7 +23,7 @@ An umbilical is any control, power or sensor cable or tube run through an outlet
 
 ## Outgoing Relationships for TubularUmbilical
 
-![TubularUmbilical](../_diagrams/master-data/TubularUmbilical.1.0.0.png)
+![TubularUmbilical](../_diagrams/master-data/TubularUmbilical.2.0.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -32,7 +31,7 @@ An umbilical is any control, power or sensor cable or tube run through an outlet
 
 ## TubularUmbilical Referenced by other Entities
 
-![TubularUmbilical](../_diagrams/master-data/TubularUmbilical.1.0.0.ref.png)
+![TubularUmbilical](../_diagrams/master-data/TubularUmbilical.2.0.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -48,12 +47,12 @@ An umbilical is any control, power or sensor cable or tube run through an outlet
 
 # TubularUmbilical Properties
 
-## 1. Table of TubularUmbilical System Properties (Version 1.0.0)
+## 1. Table of TubularUmbilical System Properties (Version 2.0.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:master-data\-\-TubularUmbilical:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--TubularUmbilical:9f7dc00f-5047-5e1a-866c-08f04d67dc3e|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:master-data--TubularUmbilical:1.0.0|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:master-data--TubularUmbilical:2.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -164,10 +163,10 @@ An umbilical is any control, power or sensor cable or tube run through an outlet
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.Name| |string|optional|Name|The name of this tubular umbilical.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Name| |string|optional|Name|The name of the tubular umbilical.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ParentWellboreID &rarr; [Wellbore](Wellbore.1.5.0.md)| |string|required|Parent Wellbore Identifier|Identifier of the Parent Wellbore|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.5.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ParentAssemblyID &rarr; [TubularAssembly](TubularAssembly.2.0.0.md)| |string|required|Parent Tubular Assembly Identifier|Identifier of the Parent Tubular Assembly|<code>^[\w\-\.]+:master-data\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](TubularAssembly.2.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ConnectedTubularComponentID &rarr; [TubularComponent](TubularComponent.1.0.0.md)| |string|required|Parent Tubular Component|Identifier of the Wellhead Outlet the Umbilical is connected to|<code>^[\w\-\.]+:master-data\-\-TubularComponent:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularComponent](TubularComponent.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ConnectedTubularComponentID &rarr; [TubularComponent](TubularComponent.2.0.0.md)| |string|required|Parent Tubular Component|Identifier of the Tubular Component that the Umbilical is connected to.|<code>^[\w\-\.]+:master-data\-\-TubularComponent:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularComponent](TubularComponent.2.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellheadOutletKeyID| |string|optional|WellHead Outlet Identifier|Identifier of the Wellhead Outlet the Umbilical is connected to|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.UmbilicalTypeID &rarr; [TubularUmbilicalType](../reference-data/TubularUmbilicalType.1.0.0.md)| |string|optional|Umbilical Type Identifier|Identifier of the Umbilical Type|<code>^[\w\-\.]+:reference-data\-\-TubularUmbilicalType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularUmbilicalType](../reference-data/TubularUmbilicalType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Cut| |boolean|optional|Cut|Flag describing the existence of a cut (accidentally or intentionally) in the line|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -187,7 +186,7 @@ An umbilical is any control, power or sensor cable or tube run through an outlet
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# TubularUmbilical.1.0.0 Usage
+# TubularUmbilical.2.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

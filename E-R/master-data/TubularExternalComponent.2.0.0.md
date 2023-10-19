@@ -4,35 +4,34 @@
 
 [[_TOC_]]
 
-# TubularComponent [Status: Pending]
-Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--TubularComponent:1.0.0`
+# TubularExternalComponent [Status: Pending]
+An External Component aka Jewellery is any equipment attached to the outside of a tubular assembly. Examples include Casing Centralizers or Scratchers, Friction Reduction Devices for a Drillstring, Clamps for Umbilical Lines.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--TubularExternalComponent:2.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
-* **Migration Guide (M22)** [`osdu:wks:work-product-component--TubularComponent:1.3.0` &rarr; `osdu:wks:master-data--TubularComponent:1.0.0`](../../Guides/MigrationGuides/M22/work-product-component--TubularComponent.1.3.0.md)
-* Link to &rarr; Proposal workbook [TubularComponent.1.0.0.xlsx](../../Proposals/master-data/TubularComponent.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema TubularComponent.1.0.0.json](../../Authoring/master-data/TubularComponent.1.0.0.json)
-* Link to &rarr; [Generated Schema TubularComponent.1.0.0.json](../../Generated/master-data/TubularComponent.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource TubularComponent.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/TubularComponent.1.0.0.json)
-* Link to &rarr; [Example Record TubularComponent.1.0.0.json](../../Examples/master-data/TubularComponent.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; Proposal workbook [TubularExternalComponent.2.0.0.xlsx](../../Proposals/master-data/TubularExternalComponent.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema TubularExternalComponent.2.0.0.json](../../Authoring/master-data/TubularExternalComponent.2.0.0.json)
+* Link to &rarr; [Generated Schema TubularExternalComponent.2.0.0.json](../../Generated/master-data/TubularExternalComponent.2.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource TubularExternalComponent.2.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/TubularExternalComponent.2.0.0.json)
+* Link to &rarr; [Example Record TubularExternalComponent.2.0.0.json](../../Examples/master-data/TubularExternalComponent.2.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# E-R Diagrams TubularComponent
+# E-R Diagrams TubularExternalComponent
 
 
-## Outgoing Relationships for TubularComponent
+## Outgoing Relationships for TubularExternalComponent
 
-![TubularComponent](../_diagrams/master-data/TubularComponent.1.0.0.png)
+![TubularExternalComponent](../_diagrams/master-data/TubularExternalComponent.2.0.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## TubularComponent Referenced by other Entities
+## TubularExternalComponent Referenced by other Entities
 
-![TubularComponent](../_diagrams/master-data/TubularComponent.1.0.0.ref.png)
+![TubularExternalComponent](../_diagrams/master-data/TubularExternalComponent.2.0.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -46,14 +45,14 @@ Well Tubular data contains information on the tubular assemblies and their compo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# TubularComponent Properties
+# TubularExternalComponent Properties
 
-## 1. Table of TubularComponent System Properties (Version 1.0.0)
+## 1. Table of TubularExternalComponent System Properties (Version 2.0.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:master-data\-\-TubularComponent:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--TubularComponent:6731c77e-e852-59c2-990b-8889431831df|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:master-data--TubularComponent:1.0.0|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:master-data\-\-TubularExternalComponent:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--TubularExternalComponent:0d315a0d-9d54-544b-b2d4-e72da8fc0927|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:master-data--TubularExternalComponent:2.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -75,7 +74,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of TubularComponent Data Properties, Section AbstractCommonResources
+## 2. Table of TubularExternalComponent Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,7 +83,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 3. Table of TubularComponent Data Properties, Section AbstractMaster
+## 3. Table of TubularExternalComponent Data Properties, Section AbstractMaster
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -159,46 +158,31 @@ Well Tubular data contains information on the tubular assemblies and their compo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 4. Table of TubularComponent Data Properties, Section IndividualProperties
+## 4. Table of TubularExternalComponent Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.Name| |string|optional|Name|The name of this tubular component.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ParentWellboreID &rarr; [Wellbore](Wellbore.1.5.0.md)| |string|optional|Parent Wellbore Id|Identifier of the wellbore the Component is standing in.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.5.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ParentAssemblyID &rarr; [TubularAssembly](TubularAssembly.2.0.0.md)| |string|optional|Parent Assembly Id|Identifier of the Assembly the component is taking part on.|<code>^[\w\-\.]+:master-data\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](TubularAssembly.2.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.TubularComponentSequence| |integer|optional|Tubular Component Sequence|The sequence within which the components entered the hole. That is, a sequence number of 1 entered first, 2 entered next, etc.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.TubularComponentNominalSize| |number|optional|Tubular Component Nominal Size|Nominal size (diameter) of the component, e.g. 9.625", 12.25|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.TubularComponentNominalWeight| |number|optional|Tubular Component Nominal Weight|Nominal weight of the component.|(No pattern)|(No format)|UOM:force|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.TubularComponentLength| |number|optional|Tubular Component Length|Total Length of the component|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.MaximumOuterDiameter| |number|optional|Maximum Outer Diameter|This is the maximum outer diameter of the component.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.DriftDiameter| |number|optional|Drift Diameter|The drift diameter is the inside diameter (ID) that the pipe manufacturer guarantees per specifications. Note that the nominal inside diameter is not the same as the drift diameter but is always slightly larger. The drift diameter is used by the well planner to determine what size tools or casing strings can later be run through the casing, whereas the nominal inside diameter is used for fluid volume calculations such as mud circulating times and cement slurry placement calculations.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.InnerDiameter| |number|optional|Inner Diameter|Nominal inner diameter of the component.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ManufacturerID &rarr; [Organisation](Organisation.1.2.0.md)| |string|optional|Manufacturer Id|Unique identifier for the manufacturer of this equipment.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SupplierID &rarr; [Organisation](Organisation.1.2.0.md)| |string|optional|Supplier Id|Unique identifier for the supplier of this equipment.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.Model| |string|optional|Model|Name of the component Model as defined per the operating company|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SerialNumber| |string|optional|Serial Number|Serial Number of the component as provided by the manufacturer and/or the supplier|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SectionTypeID &rarr; [TubularSectionType](../reference-data/TubularSectionType.1.0.0.md)| |string|optional|Section Type Id|Identifier of the Section Type.|<code>^[\w\-\.]+:reference-data\-\-TubularSectionType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularSectionType](../reference-data/TubularSectionType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.TubularComponentTypeID &rarr; [TubularComponentType](../reference-data/TubularComponentType.1.1.0.md)| |string|optional|Tubular Component Type Id|Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular).|<code>^[\w\-\.]+:reference-data\-\-TubularComponentType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularComponentType](../reference-data/TubularComponentType.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.TubularComponentMaterialTypeID &rarr; [TubularMaterialType](../reference-data/TubularMaterialType.1.0.0.md)| |string|optional|Tubular Component Material Type Id|Specifies the material type constituting the component.|<code>^[\w\-\.]+:reference-data\-\-TubularMaterialType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularMaterialType](../reference-data/TubularMaterialType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.TubularComponentTubingGradeID &rarr; [TubularComponentGrade](../reference-data/TubularComponentGrade.1.0.0.md)| |string|optional|Tubular Component Tubing Grade Id|Id of tubing grade - eg. the tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing.|<code>^[\w\-\.]+:reference-data\-\-TubularComponentGrade:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularComponentGrade](../reference-data/TubularComponentGrade.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.TubularComponentTubingGradeStrength| |number|optional|Tubular Component Tubing Grade Strength|The tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing.|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.TubularComponentTubingStrength| |number|optional|Tubular Component Tubing Strength|The axial load required to yield the pipe.|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.PilotHoleSize| |number|optional|Pilot Hole Size|Size of the Pilot Hole|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.TubularComponentBoxPinConfigID &rarr; [TubularComponentPinBoxType](../reference-data/TubularComponentPinBoxType.1.0.0.md)| |string|optional|Tubular Component Box Pin Config Id|ID of Reference Object for type of collar used to couple the tubular with another tubing string.|<code>^[\w\-\.]+:reference-data\-\-TubularComponentPinBoxType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularComponentPinBoxType](../reference-data/TubularComponentPinBoxType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.TubularComponentTopConnectionTypeID &rarr; [TubularComponentConnectionType](../reference-data/TubularComponentConnectionType.1.0.0.md)| |string|optional|Tubular Component Top Connection Type Id|Id of the Top Connection Type|<code>^[\w\-\.]+:reference-data\-\-TubularComponentConnectionType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularComponentConnectionType](../reference-data/TubularComponentConnectionType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.TubularComponentBottomConnectionTypeID &rarr; [TubularComponentConnectionType](../reference-data/TubularComponentConnectionType.1.0.0.md)| |string|optional|Tubular Component Bottom Connection Type Id|Id of the Bottom Connection Type|<code>^[\w\-\.]+:reference-data\-\-TubularComponentConnectionType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularComponentConnectionType](../reference-data/TubularComponentConnectionType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.TubularComponentTopMD| |number|optional|Tubular Component Top Md|The measured depth of the top from the specific component|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.TubularComponentBaseMD| |number|optional|Tubular Component Base Md|The measured depth of the base from the specific component|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.TubularComponentTopReportedTVD| |number|optional|Tubular Component Top Reported Tvd|Depth of the top of the component measured from the Well-Head|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.TubularComponentBaseReportedTVD| |number|optional|Tubular Component Base Reported Tvd|Depth of the base of the component measured from the Well-Head|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.PackerSetDepthTVD| |number|optional|Packer Set Depth Tvd|The depth the packer equipment was set to seal the casing or tubing.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ShoeDepthTVD| |number|optional|Shoe Depth Tvd|Depth of the tubing shoe measured from the surface.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Name| |string|optional|Name|The name of this external tubular component.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ParentWellboreID &rarr; [Wellbore](Wellbore.1.5.0.md)| |string|required|Parent Wellbore Identifier|Identifier of the Parent Wellbore|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.5.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--Wellbore:100000040217:|
+|data.ParentAssemblyID &rarr; [TubularAssembly](TubularAssembly.2.0.0.md)| |string|required|Parent Tubular Assembly Identifier|Identifier of the Parent Tubular Assembly|<code>^[\w\-\.]+:master-data\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](TubularAssembly.2.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--TubularAssembly:100000040217.abcde:|
+|data.ExternalComponentTypeID &rarr; [TubularExtCompType](../reference-data/TubularExtCompType.1.0.0.md)| |string|optional|External Component Type Identifier|Identifier of the External Component Type|<code>^[\w\-\.]+:reference-data\-\-TubularExtCompType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularExtCompType](../reference-data/TubularExtCompType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--TubularExtCompType:BowCentralizer:|
+|data.Description| |string|optional|Description|External Component Description|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Bow Centralizers|
+|data.NumberOfItems| |integer|optional|Number of Items|Number of Items|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1767|
+|data.TopMeasuredDepth| |number|optional|Top Measured Depth|Top of the Measured Depth interval where the External Components are installed|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|5600 ft|
+|data.BaseMeasuredDepth| |number|optional|Base Measured Depth|Base of the Measured Depth interval where the External Components are installed|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|10900 ft|
+|data.Spacing| |number|optional|Spacing|External Components spacing (length)|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|40 ft|
+|data.AttachMechanismID &rarr; [TubularExtCompAttachMechanism](../reference-data/TubularExtCompAttachMechanism.1.0.0.md)| |string|optional|Attach Mechanism ID|Attach Mechanism|<code>^[\w\-\.]+:reference-data\-\-TubularExtCompAttachMechanism:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularExtCompAttachMechanism](../reference-data/TubularExtCompAttachMechanism.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--TubularExtCompAttachMechanism:Clamped:|
+|data.AttachPatternID &rarr; [TubularExtCompAttachPattern](../reference-data/TubularExtCompAttachPattern.1.0.0.md)| |string|optional|Attach Pattern ID|Attach pattern describing placement frequency|<code>^[\w\-\.]+:reference-data\-\-TubularExtCompAttachPattern:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularExtCompAttachPattern](../reference-data/TubularExtCompAttachPattern.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--TubularExtCompAttachPattern:11:|
+|data.Weight| |number|optional|External Component weight per item|External Component weight per item|(No pattern)|(No format)|UOM:mass|(No indexing hint)|(Not derived)|(No natural key)|5 lbm|
+|data.Length| |number|optional|External component length|External component length of each item|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|2 ft|
+|data.Remark| |string|optional|Remarks|Any additional comments/remarks|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Attached at connection|
+|data.OuterDiameter| |number|optional|Outer Diameter|The outer diameter of the external component.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|9.625 in|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of TubularComponent Data Properties, Section ExtensionProperties
+## 5. Table of TubularExternalComponent Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -207,7 +191,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# TubularComponent.1.0.0 Usage
+# TubularExternalComponent.2.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
@@ -216,7 +200,6 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
-| Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | CementToolTubularComponentID | one |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
@@ -229,8 +212,6 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [PlannedCementJob.1.3.0](PlannedCementJob.1.3.0.md) | CementToolTubularComponentID | one |  |
-| Referred to by | [TubularUmbilical.1.0.0](TubularUmbilical.1.0.0.md) | ConnectedTubularComponentID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
