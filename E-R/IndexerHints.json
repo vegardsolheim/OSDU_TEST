@@ -1094,6 +1094,16 @@
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
     "data.Status[]": "object"
   },
+  "osdu:wks:master-data--Reservoir:1.2.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.Status[]": "object",
+    "data.Remarks[]": "flattened"
+  },
   "osdu:wks:master-data--ReservoirSegment:0.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",

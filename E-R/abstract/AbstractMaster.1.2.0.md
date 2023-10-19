@@ -158,6 +158,7 @@ Properties shared with all master-data schema instances.
 | Included by | [Reservoir.0.0.0](../master-data/Reservoir.0.0.0.md) | allOf | one |  |
 | Included by | [Reservoir.1.0.0](../master-data/Reservoir.1.0.0.md) | allOf | one |  |
 | Included by | [Reservoir.1.1.0](../master-data/Reservoir.1.1.0.md) | allOf | one |  |
+| Included by | [Reservoir.1.2.0](../master-data/Reservoir.1.2.0.md) | allOf | one |  |
 | Included by | [ReservoirSegment.0.0.0](../master-data/ReservoirSegment.0.0.0.md) | allOf | one |  |
 | Included by | [ReservoirSegment.1.0.0](../master-data/ReservoirSegment.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirSegment.1.1.0](../master-data/ReservoirSegment.1.1.0.md) | allOf | one |  |
