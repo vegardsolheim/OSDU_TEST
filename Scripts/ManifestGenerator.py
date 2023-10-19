@@ -99,7 +99,8 @@ class RvConstants(object):
                         META_KEY, 'Comment']
     EXCEPTION_WORKBOOKS = ['UnitOfMeasureConfiguration.1.0.0.xlsx']
     UOM_CONFIG = EXCEPTION_WORKBOOKS[0]
-    EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx', 'Issues-' + Constants.OSDU_CRS_CT_CATALOG_XLS, *EXCEPTION_WORKBOOKS]
+    EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx', Constants.ALL_REFERENCE_VALUES_WB,
+                          'Issues-' + Constants.OSDU_CRS_CT_CATALOG_XLS, *EXCEPTION_WORKBOOKS]
     ACTION = EXCLUDED_COLUMNS[0]
     STATE = EXCLUDED_COLUMNS[2]
     DO_NOT_ADD = ['Rejected', 'Deferred', 'Skip', 'Remove']
@@ -2053,7 +2054,11 @@ class ManifestGenerator(object):
         print('Updating the report...')
         lcd = self.last_commit_date.astimezone(pytz.UTC).isoformat()
         r_p = self.__get_relative_path(os.path.abspath(self.ingestion_seq_path))
-        lines = ['# List of Reference Value Workbooks and Manifests', '', '',
+        lines = ['# List of Reference Value Workbooks and Manifests', '',
+                 f'The workbook '
+                 f'{Constants.ARROW_LINK.format(Constants.ALL_REFERENCE_VALUES_WB, Constants.ALL_REFERENCE_VALUES_WB)}'
+                 f' contains all reference values of all reference value lists and enables filtering and search by '
+                 f'name, code or id.', '',
                  'Please use the arrow keys on your keyboard or the scrollbar below the table to scroll horizontally. '
                  'Some columns may not fit on the screen.', '',
                  f'There are some interdependencies between different reference value types, which require a specific '

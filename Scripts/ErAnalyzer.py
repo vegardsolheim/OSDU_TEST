@@ -21,6 +21,7 @@ from Scripts.ErDiagram import SimpleErDiagram, ErDefinition
 from Scripts.EntityInfo import EntityInfo
 from Scripts.LocalRepo import LocalRepo
 from Scripts.ChangeReport import ChangeReport, MigrationGuide
+from Scripts.ReferenceValueExamples import ReferenceValueExamples
 
 
 class ErAnalyzerArguments(argparse.Namespace):
@@ -110,6 +111,8 @@ class ErAnalyzer(object):
         supported_formats.create_report()
         Logger.report(report_spelling=False)
         MigrationGuide.milestone_readme()
+        if Report.COMMUNITY_LINK:
+            ReferenceValueExamples.reference_value_inventory()
 
     def __create_e_r_diagrams(self, entities: list):
         ErDefinition.reset()
