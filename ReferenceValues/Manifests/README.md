@@ -1,5 +1,6 @@
 # List of Reference Value Workbooks and Manifests
 
+The workbook &rarr; [AllReferenceValues.xlsx](AllReferenceValues.xlsx) contains all reference values of all reference value lists and enables filtering and search by name, code or id.
 
 Please use the arrow keys on your keyboard or the scrollbar below the table to scroll horizontally. Some columns may not fit on the screen.
 
