@@ -76,6 +76,8 @@ class ReferenceValueExamples(object):
                     if deprecated:
                         continue
                     kind_cached = kind
+                if item.get(Constants.SYS_DATA, {}).get('InactiveIndicator', False):  # deprecated value
+                    continue
                 kind = kind.split(Constants.SEPARATOR_UNESCAPED)[-1]
                 name = item.get(Constants.SYS_DATA, {}).get('Name', '')
                 code = item.get(Constants.SYS_DATA, {}).get('Code', '')
