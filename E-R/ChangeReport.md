@@ -1683,3 +1683,7 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
 # Snapshot 2023-10-06 (towards M22)
 
 Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-2023-10-06.md).
+
+1. **Reservoir Management**<br>
+   [`osdu:wks:master-data--Reservoir:1.2.0`](./master-data/Reservoir.1.2.0.md) has now `data.Remarks[]` added as a way
+   to capture knowledge. Changes are [recorded here](../Guides/MigrationGuides/M22/master-data--Reservoir.1.1.0.md).
