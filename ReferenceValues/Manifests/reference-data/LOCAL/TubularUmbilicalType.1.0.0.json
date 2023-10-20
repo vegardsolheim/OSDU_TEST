@@ -2,6 +2,118 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
+      "id": "{{NAMESPACE}}:reference-data--TubularUmbilicalType:ControlLine",
+      "kind": "osdu:wks:reference-data--TubularUmbilicalType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Control Line",
+        "Description": "Control line for downhole tool.",
+        "Code": "ControlLine",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA f3dcceca.",
+        "CommitDate": "2023-10-20T07:58:19+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularUmbilicalType:Gauge",
+      "kind": "osdu:wks:reference-data--TubularUmbilicalType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gauge",
+        "Description": "Sensor or gauge cable.",
+        "Code": "Gauge",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA f3dcceca.",
+        "CommitDate": "2023-10-20T07:58:19+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularUmbilicalType:I-Wire",
+      "kind": "osdu:wks:reference-data--TubularUmbilicalType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "I-Wire",
+        "Description": "Intelligent/smart well control/sensor line.",
+        "Code": "I-Wire",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA f3dcceca.",
+        "CommitDate": "2023-10-20T07:58:19+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TubularUmbilicalType:InjectionLine",
+      "kind": "osdu:wks:reference-data--TubularUmbilicalType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Injection Line",
+        "Description": "Hydraulic line to inject liquid or gas.",
+        "Code": "InjectionLine",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA f3dcceca.",
+        "CommitDate": "2023-10-20T07:58:19+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--TubularUmbilicalType:TopToBottom",
       "kind": "osdu:wks:reference-data--TubularUmbilicalType:1.0.0",
       "acl": {
@@ -22,9 +134,11 @@
       },
       "data": {
         "Name": "Top to Bottom",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: This value belongs to TubularDirection and should never have been used.",
         "Code": "TopToBottom",
-        "Source": "Workbook Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA f3dcceca.",
+        "CommitDate": "2023-10-20T07:58:19+00:00"
       }
     },
     {
@@ -48,9 +162,11 @@
       },
       "data": {
         "Name": "Bottom to Top",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: This value belongs to TubularDirection and should never have been used.",
         "Code": "BottomToTop",
-        "Source": "Workbook Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA f3dcceca.",
+        "CommitDate": "2023-10-20T07:58:19+00:00"
       }
     }
   ]
