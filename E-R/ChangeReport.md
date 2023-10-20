@@ -1683,3 +1683,8 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
 # Snapshot 2023-10-06 (towards M22)
 
 Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-2023-10-06.md).
+
+1. **Well Domain**
+    1. **Correction** the `TubularUmbilicalType` contained by mistake tubular direction values. Appropriate values for
+       TubularUmbilical types have been added instead. The incorrect values are deprecated as documented in
+       the [migration instructions](../Guides/MigrationGuides/M22/reference-data--TubularUmbilicalType.1.0.0.md).
