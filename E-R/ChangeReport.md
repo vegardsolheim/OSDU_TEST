@@ -1678,13 +1678,17 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
     3. [`osdu:wks:master-data--ReservoirSegment:1.1.0`](./master-data/ReservoirSegment.1.1.0.md) is updated to include
        the `AbstractGenericReservoirUnit:1.1.0` and allows now relationships to ReservoirCompartmentInterpretation via
        CompartmentInterpretationID and further identifying a CompartmentMemberIdentifier. Changes are
-       [detailed here](../Guides/MigrationGuides/M21/master-data--ReservoirSegment.1.0.0.md). 
+       [detailed here](../Guides/MigrationGuides/M21/master-data--ReservoirSegment.1.0.0.md).
 
 # Snapshot 2023-10-06 (towards M22)
 
 Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-2023-10-06.md).
 
-1**Well Delivery** <br>group-type migrations
+1. **Well Domain**
+    1. **Correction** the `TubularUmbilicalType` contained by mistake tubular direction values. Appropriate values for
+       TubularUmbilical types have been added instead. The incorrect values are deprecated as documented in
+       the [migration instructions](../Guides/MigrationGuides/M22/reference-data--TubularUmbilicalType.1.0.0.md).
+2. **Well Delivery** <br>group-type migrations
    1. master-data &rarr; work-product-component
       * [master-data--FluidsReport](./master-data/FluidsReport.1.2.0.md) &rarr; [work-product-component--WellFluidsReport](./work-product-component/WellFluidsReport.1.0.0.md)
       * [master-data--OperationsReport](./master-data/OperationsReport.1.4.0.md) &rarr; [work-product-component--WellOperationsReport](work-product-component/WellOperationsReport.1.0.0.md)
