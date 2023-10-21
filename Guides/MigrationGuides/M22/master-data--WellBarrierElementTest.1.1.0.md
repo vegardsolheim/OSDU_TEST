@@ -13,7 +13,7 @@ Changes between [osdu:wks:master-data--WellBarrierElementTest:1.1.0](../../../E-
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
-|data.TestSteps[].TestFluids[].TestFluidTypeID &rarr; [WellFluidType](../../../E-R/reference-data/WellFluidType.1.0.0.md) &rarr; [FluidType](../../../E-R/reference-data/FluidType.1.0.2.md)|string|Test Fluid Type ID|Same type reference list as used in Fluids Program|Changes in: Relationship Targets, Pattern|
+|data.TestSteps[].TestFluids[].TestFluidTypeID<br> &rarr; [WellFluidType](../../../E-R/reference-data/WellFluidType.1.0.0.md)<br> &rarr; [FluidType](../../../E-R/reference-data/FluidType.1.0.2.md)|string|Test Fluid Type ID|Same type reference list as used in Fluids Program|Changes in: Relationship Targets, Pattern|
 
 [Back to TOC](#TOC)
 

@@ -13,7 +13,7 @@ Changes between [osdu:wks:master-data--BHARun:1.1.0](../../../E-R/master-data/BH
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
-|data.TubularID &rarr; [TubularAssembly](../../../E-R/master-data/TubularAssembly.2.0.0.md) &rarr; [TubularAssembly](../../../E-R/work-product-component/TubularAssembly.1.3.0.md)|string|Tubular ID|This represents a foreign key to the tubular (assembly)       that was utilized in this run.|Changes in: Relationship Targets, Pattern, Example|
+|data.TubularID<br> &rarr; [master-data--TubularAssembly](../../../E-R/master-data/TubularAssembly.2.0.0.md)<br> &rarr; [work-product-component--TubularAssembly](../../../E-R/work-product-component/TubularAssembly.1.3.0.md)|string|Tubular ID|This represents a foreign key to the tubular (assembly)       that was utilized in this run.|Changes in: Relationship Targets, Pattern, Example|
 
 [Back to TOC](#TOC)
 

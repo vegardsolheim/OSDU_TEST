@@ -13,7 +13,7 @@ Changes between [osdu:wks:master-data--PerforationJob:1.1.0](../../../E-R/master
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
-|data.WellboreTubularID &rarr; [TubularAssembly](../../../E-R/master-data/TubularAssembly.2.0.0.md) &rarr; [TubularAssembly](../../../E-R/work-product-component/TubularAssembly.1.3.0.md)|string|Perforated Tubular Assembly|Casing/Liner/Tubing assembly through which guns are fired.|Changes in: Relationship Targets, Pattern, Example|
+|data.WellboreTubularID<br> &rarr; [master-data--TubularAssembly](../../../E-R/master-data/TubularAssembly.2.0.0.md)<br> &rarr; [work-product-component--TubularAssembly](../../../E-R/work-product-component/TubularAssembly.1.3.0.md)|string|Perforated Tubular Assembly|Casing/Liner/Tubing assembly through which guns are fired.|Changes in: Relationship Targets, Pattern, Example|
 
 [Back to TOC](#TOC)
 
