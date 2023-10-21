@@ -1090,7 +1090,7 @@ Changes to entity schemas:
        governance for this reference value list. The description has been improved and a revised reference value list
        has been published. Deprecation information is available
        in [this migration note](../Guides/MigrationGuides/M16/ConventionalCoreType.1.0.0.md).
-    2. [`osdu:wks:reference-data--MarkerType:1.0.1`](./reference-data/Markertype.1.0.1.md): PPDM has taken over
+    2. [`osdu:wks:reference-data--MarkerType:1.0.1`](./reference-data/MarkerType.1.0.1.md): PPDM has taken over
        governance for this reference value list. The description has been improved and a revised reference value list
        has been published. Deprecation information is available
        in [this migration note](../Guides/MigrationGuides/M16/MarkerType.1.0.0.md).
@@ -1690,8 +1690,8 @@ Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-20
        the [migration instructions](../Guides/MigrationGuides/M22/reference-data--TubularUmbilicalType.1.0.0.md).
 2. **Well Delivery** <br>group-type migrations
    1. master-data &rarr; work-product-component
-      * [master-data--FluidsReport](./master-data/FluidsReport.1.2.0.md) &rarr; [work-product-component--WellFluidsReport](./work-product-component/WellFluidsReport.1.0.0.md)
-      * [master-data--OperationsReport](./master-data/OperationsReport.1.4.0.md) &rarr; [work-product-component--WellOperationsReport](work-product-component/WellOperationsReport.1.0.0.md)
+      * [master-data--FluidsReport](./master-data/FluidsReport.1.2.0.md) &rarr; [work-product-component--WellFluidsReport](./work-product-component/WellFluidsReport.2.0.0.md)
+      * [master-data--OperationsReport](./master-data/OperationsReport.1.4.0.md) &rarr; [work-product-component--WellOperationsReport](work-product-component/WellOperationsReport.2.0.0.md)
    2. work-product-component &rarr; master-data
       * [work-product-component--TubularAssembly](work-product-component/TubularAssembly.1.3.0.md) &rarr; [master-data--TubularAssembly](master-data/TubularAssembly.2.0.0.md)
       * [work-product-component--TubularComponent](work-product-component/TubularComponent.1.3.0.md) &rarr; [master-data--TubularComponent](master-data/TubularComponent.2.0.0.md)

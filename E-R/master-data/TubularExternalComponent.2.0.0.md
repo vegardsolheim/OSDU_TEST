@@ -9,6 +9,7 @@ An External Component aka Jewellery is any equipment attached to the outside of 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--TubularExternalComponent:2.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
+* **Migration Guide (M22)** [`osdu:wks:work-product-component--TubularExternalComponent:1.1.0` &rarr; `osdu:wks:master-data--TubularExternalComponent:2.0.0`](../../Guides/MigrationGuides/M22/work-product-component--TubularExternalComponent.1.1.0.md)
 * Link to &rarr; Proposal workbook [TubularExternalComponent.2.0.0.xlsx](../../Proposals/master-data/TubularExternalComponent.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularExternalComponent.2.0.0.json](../../Authoring/master-data/TubularExternalComponent.2.0.0.json)
 * Link to &rarr; [Generated Schema TubularExternalComponent.2.0.0.json](../../Generated/master-data/TubularExternalComponent.2.0.0.json)

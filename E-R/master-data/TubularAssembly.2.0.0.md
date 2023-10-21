@@ -9,6 +9,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--TubularAssembly:2.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
+* **Migration Guide (M22)** [`osdu:wks:work-product-component--TubularAssembly:1.3.0` &rarr; `osdu:wks:master-data--TubularAssembly:2.0.0`](../../Guides/MigrationGuides/M22/work-product-component--TubularAssembly.1.3.0.md)
 * Link to &rarr; Proposal workbook [TubularAssembly.2.0.0.xlsx](../../Proposals/master-data/TubularAssembly.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularAssembly.2.0.0.json](../../Authoring/master-data/TubularAssembly.2.0.0.json)
 * Link to &rarr; [Generated Schema TubularAssembly.2.0.0.json](../../Generated/master-data/TubularAssembly.2.0.0.json)
@@ -254,8 +255,8 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [TubularExternalComponent.2.0.0](TubularExternalComponent.2.0.0.md) | ParentAssemblyID | one |  |
 | Referred to by | [TubularUmbilical.2.0.0](TubularUmbilical.2.0.0.md) | ParentAssemblyID | one |  |
 | Referred to by | [WellboreArchitecture.1.2.0](WellboreArchitecture.1.2.0.md) | InstalledTubulars[].TubularAssemblyID | many (as array) |  |
-| Referred to by | [WellOperationsReport.1.0.0](../work-product-component/WellOperationsReport.1.0.0.md) | OperationsActivity[].TubularID | many (as array) |  |
-| Referred to by | [WellOperationsReport.1.0.0](../work-product-component/WellOperationsReport.1.0.0.md) | StatusInfo[].TubularID | many (as array) |  |
+| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | OperationsActivity[].TubularID | many (as array) |  |
+| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | StatusInfo[].TubularID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -2911,7 +2911,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Well-Fluids-Report"></a>
 * **Well Fluids Report**<br>
   (OSDU entity type **WellFluidsReport** in group-type work-product-component) Description: _Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured via data.Artefacts[]._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--WellFluidsReport](../../E-R/work-product-component/WellFluidsReport.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellFluidsReport](../../E-R/work-product-component/WellFluidsReport.2.0.0.md)
 <a name="Well-Interest-Type"></a>
 * **Well Interest Type**<br>
   (OSDU entity type **WellInterestType** in group-type reference-data) Description: _Well Business Interest [Well Interest Type] describes whether a company currently considers a well entity or its data to be a real or planned asset, and if so, the nature of and motivation for that company's interest._<br>
@@ -2927,7 +2927,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Well-Operations-Report"></a>
 * **Well Operations Report**<br>
   (OSDU entity type **WellOperationsReport** in group-type work-product-component) Description: _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--WellOperationsReport](../../E-R/work-product-component/WellOperationsReport.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellOperationsReport](../../E-R/work-product-component/WellOperationsReport.2.0.0.md)
 <a name="Well-Planning-Well"></a>
 * **Well Planning Well**<br>
   (OSDU entity type **WellPlanningWell** in group-type master-data) Description: _Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources._<br>

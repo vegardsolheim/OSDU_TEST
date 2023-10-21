@@ -196,8 +196,8 @@ The IADC bit dull codes
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [WellOperationsReport.1.0.0](../work-product-component/WellOperationsReport.1.0.0.md) | BitRecord[].InitialConditionDull | many (as array) |  |
-| Referred to by | [WellOperationsReport.1.0.0](../work-product-component/WellOperationsReport.1.0.0.md) | BitRecord[].FinalConditionDull | many (as array) |  |
+| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | BitRecord[].InitialConditionDull | many (as array) |  |
+| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | BitRecord[].FinalConditionDull | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -2,7 +2,7 @@
 
 [[_TOC_]]
 
-# Migration to `osdu:wks:master-data--TubularUmbilical:1.0.0`
+# Migration to `osdu:wks:master-data--TubularUmbilical:2.0.0`
 
 Changes between [osdu:wks:work-product-component--TubularUmbilical:1.2.0](../../../E-R/work-product-component/TubularUmbilical.1.2.0.md) and [osdu:wks:master-data--TubularUmbilical:2.0.0](../../../E-R/master-data/TubularUmbilical.2.0.0.md) are listed below.
 

@@ -2,7 +2,7 @@
 
 [[_TOC_]]
 
-# Migration to `osdu:wks:master-data--TubularComponent:1.0.0`
+# Migration to `osdu:wks:master-data--TubularComponent:2.0.0`
 
 Changes between [osdu:wks:work-product-component--TubularComponent:1.3.0](../../../E-R/work-product-component/TubularComponent.1.3.0.md) and [osdu:wks:master-data--TubularComponent:2.0.0](../../../E-R/master-data/TubularComponent.2.0.0.md) are listed below.
 

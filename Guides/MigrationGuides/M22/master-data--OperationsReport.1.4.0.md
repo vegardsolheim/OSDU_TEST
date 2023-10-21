@@ -2,9 +2,9 @@
 
 [[_TOC_]]
 
-# Migration to `osdu:wks:work-product-component--WellOperationsReport:1.0.0`
+# Migration to `osdu:wks:work-product-component--WellOperationsReport:2.0.0`
 
-Changes between [osdu:wks:master-data--OperationsReport:1.4.0](../../../E-R/master-data/OperationsReport.1.4.0.md) and [osdu:wks:work-product-component--WellOperationsReport:1.0.0](../../../E-R/work-product-component/WellOperationsReport.1.0.0.md) are listed below.
+Changes between [osdu:wks:master-data--OperationsReport:1.4.0](../../../E-R/master-data/OperationsReport.1.4.0.md) and [osdu:wks:work-product-component--WellOperationsReport:2.0.0](../../../E-R/work-product-component/WellOperationsReport.2.0.0.md) are listed below.
 
 [//]: # "The Schema property change table contains manual comments, which must be protected? (Yes/No): No"
 [//]: # "Please do not add any comments below this line. The following lines are auto-generated."
@@ -12,7 +12,7 @@ Changes between [osdu:wks:master-data--OperationsReport:1.4.0](../../../E-R/mast
 # Schema Changes
 
 * Changed Description
-  * Old Description: _No Description_
+  * Old Description: _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._
   * New Description: **_A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone._**
 
 
@@ -142,7 +142,7 @@ Changes between [osdu:wks:master-data--OperationsReport:1.4.0](../../../E-R/mast
 |data.LineageAssertions[].LineageRelationshipType &rarr; [LineageRelationshipType](../../../E-R/reference-data/LineageRelationshipType.1.0.0.md)|string|Lineage Relationship Type|Used by LineageAssertion to describe the nature of the line of descent of a work product component from a prior Resource, such as DIRECT, INDIRECT, REFERENCE.  It is not for proximity (number of nodes away), it is not to cover all the relationships in a full ontology or graph, and it is not to describe the type of activity that created the asserting WPC.  LineageAssertion does not encompass a full provenance, process history, or activity model.|Added property|
 |data.OperationsActivity[].TubularID &rarr; [TubularAssembly](../../../E-R/master-data/TubularAssembly.2.0.0.md) &rarr; [TubularAssembly](../../../E-R/work-product-component/TubularAssembly.1.3.0.md)|string|Tubular ID|A pointer to the tubular object related to this activity. Not the Hole Section that you are operating within.|Changes in: Relationship Targets, Pattern|
 |data.StatusInfo[].TubularID &rarr; [TubularAssembly](../../../E-R/master-data/TubularAssembly.2.0.0.md) &rarr; [TubularAssembly](../../../E-R/work-product-component/TubularAssembly.1.3.0.md)|string|Tubular ID|A pointer to the tubular (assembly) used in this report period.|Added property|
-|data.FluidsIDs[] &rarr; [WellFluidsReport](../../../E-R/work-product-component/WellFluidsReport.1.0.0.md)|string|Fluid IDs|References to the Fluids Reports generated during this reporting period.|Changes in: Relationship Targets, Pattern|
+|data.FluidsIDs[] &rarr; [WellFluidsReport](../../../E-R/work-product-component/WellFluidsReport.2.0.0.md)|string|Fluid IDs|References to the Fluids Reports generated during this reporting period.|Changes in: Relationship Targets, Pattern|
 |_data.MudLosses[]_|_object_|_Mud Loss_|_Mud that has been lost during drilling / operations_|Changes in: Title|
 |_data.JobContact[]_|_object_|_AbstractContactUserProfile_|_(No description)_|Changes in: Included Schema Fragment Version, Title, Description|
 |data.JobContact[].UserProfileID &rarr; [UserProfile](../../../E-R/master-data/UserProfile.1.0.0.md)|string|User Profile ID|The contact information by reference to a UserProfile record.|Added property|

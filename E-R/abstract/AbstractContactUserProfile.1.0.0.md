@@ -74,7 +74,7 @@ A schema fragment, which can hold explicit contact information (contact by value
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Included by | [WellOperationsReport.1.0.0](../work-product-component/WellOperationsReport.1.0.0.md) | JobContact[] | many (as array) |  |
+| Included by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | JobContact[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

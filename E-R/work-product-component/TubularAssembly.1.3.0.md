@@ -11,6 +11,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`
 * **Superseded by** &rarr; [`osdu:wks:master-data--TubularAssembly:2.0.0`](../master-data/TubularAssembly.2.0.0.md)
+* **Migration Guide (M22)** [`osdu:wks:work-product-component--TubularAssembly:1.3.0` &rarr; `osdu:wks:master-data--TubularAssembly:2.0.0`](../../Guides/MigrationGuides/M22/work-product-component--TubularAssembly.1.3.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--TubularAssembly:1.2.0` &rarr; `osdu:wks:work-product-component--TubularAssembly:1.3.0`](../../Guides/MigrationGuides/M19/work-product-component--TubularAssembly.1.2.0.md)
 * Link to &rarr; Proposal workbook [TubularAssembly.1.3.0.xlsx](../../Proposals/work-product-component/TubularAssembly.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularAssembly.1.3.0.json](../../Authoring/work-product-component/TubularAssembly.1.3.0.json)
@@ -346,8 +347,8 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [WellboreArchitecture.1.0.0](../master-data/WellboreArchitecture.1.0.0.md) | InstalledTubulars[].TubularAssemblyID | many (as array) |  |
 | Referred to by | [WellboreArchitecture.1.1.0](../master-data/WellboreArchitecture.1.1.0.md) | InstalledTubulars[].TubularAssemblyID | many (as array) |  |
 | Referred to by | [WellboreArchitecture.1.2.0](../master-data/WellboreArchitecture.1.2.0.md) | InstalledTubulars[].TubularAssemblyID | many (as array) |  |
-| Referred to by | [WellOperationsReport.1.0.0](WellOperationsReport.1.0.0.md) | OperationsActivity[].TubularID | many (as array) |  |
-| Referred to by | [WellOperationsReport.1.0.0](WellOperationsReport.1.0.0.md) | StatusInfo[].TubularID | many (as array) |  |
+| Referred to by | [WellOperationsReport.2.0.0](WellOperationsReport.2.0.0.md) | OperationsActivity[].TubularID | many (as array) |  |
+| Referred to by | [WellOperationsReport.2.0.0](WellOperationsReport.2.0.0.md) | StatusInfo[].TubularID | many (as array) |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

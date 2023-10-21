@@ -306,8 +306,8 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [WellboreArchitecture.1.0.0](../master-data/WellboreArchitecture.1.0.0.md) | InstalledTubulars[].TubularAssemblyID | many (as array) |  |
 | Referred to by | [WellboreArchitecture.1.1.0](../master-data/WellboreArchitecture.1.1.0.md) | InstalledTubulars[].TubularAssemblyID | many (as array) |  |
 | Referred to by | [WellboreArchitecture.1.2.0](../master-data/WellboreArchitecture.1.2.0.md) | InstalledTubulars[].TubularAssemblyID | many (as array) |  |
-| Referred to by | [WellOperationsReport.1.0.0](WellOperationsReport.1.0.0.md) | OperationsActivity[].TubularID | many (as array) |  |
-| Referred to by | [WellOperationsReport.1.0.0](WellOperationsReport.1.0.0.md) | StatusInfo[].TubularID | many (as array) |  |
+| Referred to by | [WellOperationsReport.2.0.0](WellOperationsReport.2.0.0.md) | OperationsActivity[].TubularID | many (as array) |  |
+| Referred to by | [WellOperationsReport.2.0.0](WellOperationsReport.2.0.0.md) | StatusInfo[].TubularID | many (as array) |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

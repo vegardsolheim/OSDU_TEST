@@ -6,15 +6,15 @@
 
 # WellOperationsReport [Status: Pending]
 A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--WellOperationsReport:1.0.0`
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--WellOperationsReport:2.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
-* **Migration Guide (M22)** [`osdu:wks:master-data--OperationsReport:1.4.0` &rarr; `osdu:wks:work-product-component--WellOperationsReport:1.0.0`](../../Guides/MigrationGuides/M22/master-data--OperationsReport.1.4.0.md)
-* Link to &rarr; Proposal workbook [WellOperationsReport.1.0.0.xlsx](../../Proposals/work-product-component/WellOperationsReport.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema WellOperationsReport.1.0.0.json](../../Authoring/work-product-component/WellOperationsReport.1.0.0.json)
-* Link to &rarr; [Generated Schema WellOperationsReport.1.0.0.json](../../Generated/work-product-component/WellOperationsReport.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource WellOperationsReport.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/WellOperationsReport.1.0.0.json)
-* Link to &rarr; [Example Record WellOperationsReport.1.0.0.json](../../Examples/work-product-component/WellOperationsReport.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* **Migration Guide (M22)** [`osdu:wks:master-data--OperationsReport:1.4.0` &rarr; `osdu:wks:work-product-component--WellOperationsReport:2.0.0`](../../Guides/MigrationGuides/M22/master-data--OperationsReport.1.4.0.md)
+* Link to &rarr; Proposal workbook [WellOperationsReport.2.0.0.xlsx](../../Proposals/work-product-component/WellOperationsReport.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema WellOperationsReport.2.0.0.json](../../Authoring/work-product-component/WellOperationsReport.2.0.0.json)
+* Link to &rarr; [Generated Schema WellOperationsReport.2.0.0.json](../../Generated/work-product-component/WellOperationsReport.2.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellOperationsReport.2.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/WellOperationsReport.2.0.0.json)
+* Link to &rarr; [Example Record WellOperationsReport.2.0.0.json](../../Examples/work-product-component/WellOperationsReport.2.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -24,7 +24,7 @@ A standard report of all drilling, completion or well work events conducted on a
 
 ## Outgoing Relationships for WellOperationsReport
 
-![WellOperationsReport](../_diagrams/work-product-component/WellOperationsReport.1.0.0.png)
+![WellOperationsReport](../_diagrams/work-product-component/WellOperationsReport.2.0.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -32,7 +32,7 @@ A standard report of all drilling, completion or well work events conducted on a
 
 ## WellOperationsReport Referenced by other Entities
 
-![WellOperationsReport](../_diagrams/work-product-component/WellOperationsReport.1.0.0.ref.png)
+![WellOperationsReport](../_diagrams/work-product-component/WellOperationsReport.2.0.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -48,12 +48,12 @@ A standard report of all drilling, completion or well work events conducted on a
 
 # WellOperationsReport Properties
 
-## 1. Table of WellOperationsReport System Properties (Version 1.0.0)
+## 1. Table of WellOperationsReport System Properties (Version 2.0.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:work-product-component\-\-WellOperationsReport:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--WellOperationsReport:57073d16-6bcf-51f0-ba68-86298f92e80e|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:work-product-component--WellOperationsReport:1.0.0|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:work-product-component--WellOperationsReport:2.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -339,7 +339,7 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.StatusInfo[].MAASP| |number|optional|MAASP|Maximum allowable shut-in casing pressure.|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.StatusInfo[].TubularID &rarr; [TubularAssembly](../master-data/TubularAssembly.2.0.0.md) &rarr; [TubularAssembly](TubularAssembly.1.3.0.md)| |string|optional|Tubular ID|A pointer to the tubular (assembly) used in this report period.|<code>^[\w\-\.]+:(master-data\-\-TubularAssembly&#124;work-product-component\-\-TubularAssembly):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](../master-data/TubularAssembly.2.0.0.md) &rarr; [TubularAssembly](TubularAssembly.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--TubularAssembly:9_58ProdCasing:|
 |data.StatusInfo[].CostDayMud| |number|optional|Daily Mud Cost|The cost per day of the mud used|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.FluidsIDs[] &rarr; [WellFluidsReport](WellFluidsReport.1.0.0.md)| |string|optional|Fluid IDs|References to the Fluids Reports generated during this reporting period.|<code>^[\w\-\.]+:work-product-component\-\-WellFluidsReport:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellFluidsReport](WellFluidsReport.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.FluidsIDs[] &rarr; [WellFluidsReport](WellFluidsReport.2.0.0.md)| |string|optional|Fluid IDs|References to the Fluids Reports generated during this reporting period.|<code>^[\w\-\.]+:work-product-component\-\-WellFluidsReport:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellFluidsReport](WellFluidsReport.2.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.PorePressure[] &rarr; [PPFGDataset](PPFGDataset.1.2.0.md)| |string|optional|Pore Pressure|A reference to the PPFG information for this reporting period|<code>^[\w\-\.]+:work-product-component\-\-PPFGDataset:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PPFGDataset](PPFGDataset.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.TimedComments[]_| |_object_|_optional_|_Timed Comment_|_A series of time stamped comments which comprise part of this operations report. Fragment Description: Information about a series of drilling activities._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.TimedComments[].Comment| |string|optional|Comment|A comment that has been recorded at a particular time|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -575,7 +575,7 @@ A standard report of all drilling, completion or well work events conducted on a
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# WellOperationsReport.1.0.0 Usage
+# WellOperationsReport.2.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

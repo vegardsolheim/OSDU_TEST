@@ -9,6 +9,7 @@ A TubularComponent is a joint or collection of same joints connected within a Tu
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--TubularComponent:2.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
+* **Migration Guide (M22)** [`osdu:wks:work-product-component--TubularComponent:1.3.0` &rarr; `osdu:wks:master-data--TubularComponent:2.0.0`](../../Guides/MigrationGuides/M22/work-product-component--TubularComponent.1.3.0.md)
 * Link to &rarr; Proposal workbook [TubularComponent.2.0.0.xlsx](../../Proposals/master-data/TubularComponent.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularComponent.2.0.0.json](../../Authoring/master-data/TubularComponent.2.0.0.json)
 * Link to &rarr; [Generated Schema TubularComponent.2.0.0.json](../../Generated/master-data/TubularComponent.2.0.0.json)

@@ -1,6 +1,6 @@
 {
   "x-osdu-review-status": "Pending",
-  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/WellFluidsReport.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/WellFluidsReport.2.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "WellFluidsReport",
   "description": "Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured via data.Artefacts[].",

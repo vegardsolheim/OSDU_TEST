@@ -2,9 +2,9 @@
 
 [[_TOC_]]
 
-# Migration to `osdu:wks:work-product-component--WellFluidsReport:1.0.0`
+# Migration to `osdu:wks:work-product-component--WellFluidsReport:2.0.0`
 
-Changes between [osdu:wks:master-data--FluidsReport:1.2.0](../../../E-R/master-data/FluidsReport.1.2.0.md) and [osdu:wks:work-product-component--WellFluidsReport:1.0.0](../../../E-R/work-product-component/WellFluidsReport.1.0.0.md) are listed below.
+Changes between [osdu:wks:master-data--FluidsReport:1.2.0](../../../E-R/master-data/FluidsReport.1.2.0.md) and [osdu:wks:work-product-component--WellFluidsReport:2.0.0](../../../E-R/work-product-component/WellFluidsReport.2.0.0.md) are listed below.
 
 [//]: # "The Schema property change table contains manual comments, which must be protected? (Yes/No): No"
 [//]: # "Please do not add any comments below this line. The following lines are auto-generated."
@@ -12,7 +12,7 @@ Changes between [osdu:wks:master-data--FluidsReport:1.2.0](../../../E-R/master-d
 # Schema Changes
 
 * Changed Description
-  * Old Description: _No Description_
+  * Old Description: _Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._
   * New Description: **_Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured via data.Artefacts[]._**
 
 
