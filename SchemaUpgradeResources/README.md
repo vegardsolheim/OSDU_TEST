@@ -305,12 +305,12 @@ There are 314 configurations defined.
 |[osdu:wks:work-product-component--VelocityModeling:1.3.0](work-product-component/VelocityModeling.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--VoidageGroupInterpretation:1.1.0](work-product-component/VoidageGroupInterpretation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--VoidageGroupInterpretation:1.2.0](work-product-component/VoidageGroupInterpretation.1.2.0.json)|_Default_|
-|[osdu:wks:work-product-component--WellFluidsReport:1.0.0](work-product-component/WellFluidsReport.1.0.0.json)|_Default_|
+|[osdu:wks:work-product-component--WellFluidsReport:2.0.0](work-product-component/WellFluidsReport.2.0.0.json)|**Customized**|
 |[osdu:wks:work-product-component--WellLog:1.1.0](work-product-component/WellLog.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellLog:1.2.0](work-product-component/WellLog.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellLog:1.3.0](work-product-component/WellLog.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellLog:1.4.0](work-product-component/WellLog.1.4.0.json)|_Default_|
-|[osdu:wks:work-product-component--WellOperationsReport:1.0.0](work-product-component/WellOperationsReport.1.0.0.json)|_Default_|
+|[osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.json)|**Customized**|
 |[osdu:wks:work-product-component--WellboreIntervalSet:1.1.0](work-product-component/WellboreIntervalSet.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellboreIntervalSet:1.2.0](work-product-component/WellboreIntervalSet.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellboreMarkerSet:1.1.0](work-product-component/WellboreMarkerSet.1.1.0.json)|_Default_|

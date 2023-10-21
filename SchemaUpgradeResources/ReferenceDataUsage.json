@@ -64,7 +64,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.OperationsActivity[].ActivityCodeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -150,7 +150,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.OperationsActivity[].ActivityOutcomeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -204,7 +204,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.OperationsActivity[].ActivityOutcomeDetailID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -5021,7 +5021,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.NameAliases[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -5039,7 +5039,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.NameAliases[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -6373,7 +6373,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.Artefacts[].RoleID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -6409,7 +6409,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.Artefacts[].RoleID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -8713,7 +8713,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -8749,7 +8749,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -8966,7 +8966,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.BitRecord[].InitialConditionDull",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -9028,7 +9028,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.BitRecord[].InitialConditionReason",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -9070,7 +9070,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.BitRecord[].TypeBit",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -11552,7 +11552,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -11588,7 +11588,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -17970,7 +17970,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -18114,7 +18114,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -20021,7 +20021,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -20039,7 +20039,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -21531,7 +21531,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -21551,7 +21551,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -22093,7 +22093,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.OperationsActivity[].TypeActivityClassID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -23480,7 +23480,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.Fluid[].Type",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -23614,7 +23614,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.GasReading[].ReadingType",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -25760,7 +25760,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -25796,7 +25796,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -28039,7 +28039,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.LineageAssertions[].LineageRelationshipType",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -28075,7 +28075,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.LineageAssertions[].LineageRelationshipType",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -28665,7 +28665,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.Fluid[].MudClass",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -30291,7 +30291,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.Personnel[].OrganizationRole",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -30329,7 +30329,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.Personnel[].ServiceType",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -32575,7 +32575,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -32611,7 +32611,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -35642,7 +35642,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -35678,7 +35678,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -35794,7 +35794,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.PumpOp[].OperationType",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -38942,7 +38942,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.SpatialPoint.QualitativeSpatialAccuracyTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -39002,7 +39002,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.SpatialPoint.QualitativeSpatialAccuracyTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -41254,7 +41254,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -41284,7 +41284,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -44496,7 +44496,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -44556,7 +44556,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -50048,7 +50048,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.SpatialPoint.SpatialGeometryTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -50108,7 +50108,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.SpatialPoint.SpatialGeometryTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -53390,7 +53390,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.SpatialPoint.SpatialParameterTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -53450,7 +53450,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.SpatialPoint.SpatialParameterTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -58068,7 +58068,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.NameAliases[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -58086,7 +58086,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.NameAliases[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -60818,7 +60818,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].TechnicalAssuranceTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -60854,7 +60854,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].TechnicalAssuranceTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -65216,7 +65216,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.SpatialPoint.AsIngestedCoordinates.VerticalUnitID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -65328,7 +65328,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.SpatialPoint.AsIngestedCoordinates.VerticalUnitID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -67748,7 +67748,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -67778,7 +67778,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -69548,7 +69548,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.Weather[].WeatherType",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -69616,7 +69616,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.Cost[].ActivityPhaseID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -69908,7 +69908,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.Fluid[].Type",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -70266,7 +70266,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.Cost[].ProductType",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -75410,7 +75410,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -75498,7 +75498,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -79620,7 +79620,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
-    "osdu:wks:work-product-component--WellFluidsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -79696,7 +79696,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
-    "osdu:wks:work-product-component--WellOperationsReport:1.0.0": [
+    "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
