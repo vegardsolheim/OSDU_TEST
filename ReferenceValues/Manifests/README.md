@@ -1,11 +1,12 @@
 # List of Reference Value Workbooks and Manifests
 
+The workbook &rarr; [AllReferenceValues.xlsx](AllReferenceValues.xlsx) contains all reference values of all reference value lists and enables filtering and search by name, code or id.
 
 Please use the arrow keys on your keyboard or the scrollbar below the table to scroll horizontally. Some columns may not fit on the screen.
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2023-10-11T13:33:25+00:00 UTC**
+**Youngest commit date for all manifests: 2023-10-20T07:58:19+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -336,7 +337,7 @@ There are some interdependencies between different reference value types, which 
 |TubularMaterialType:1.0.0|OPEN|Published|42|`ad1bf0bf`|Committed|&rarr; [TubularMaterialType.1.0.0.xlsx](../Published/TubularMaterialType.1.0.0.xlsx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=)|&rarr; [TubularMaterialType.1.0.0.json](reference-data/OPEN/TubularMaterialType.1.0.0.json) [318]|<tt>2022&#8209;12&#8209;21T07:41:03</tt>|
 |TubularSectionType:1.0.0|OPEN|Published|8|`3153e45d`|Committed|&rarr; [TubularSectionType.1.0.0.xlsx](../Published/TubularSectionType.1.0.0.xlsx)|&rarr; [TubularSectionType.1.0.0.json](reference-data/OPEN/TubularSectionType.1.0.0.json) [313]|<tt>2023&#8209;06&#8209;13T10:55:49</tt>|
 |TubularUmbilicalServiceType:1.0.0|LOCAL|Published|10|`ad1bf0bf`|Committed|&rarr; [TubularUmbilicalServiceType.1.0.0.xlsx](../Published/TubularUmbilicalServiceType.1.0.0.xlsx)|&rarr; [TubularUmbilicalServiceType.1.0.0.json](reference-data/LOCAL/TubularUmbilicalServiceType.1.0.0.json) [319]|<tt>2021&#8209;04&#8209;12T18:33:02</tt>|
-|TubularUmbilicalType:1.0.0|LOCAL|Published|2|`ad1bf0bf`|Committed|&rarr; [TubularUmbilicalType.1.0.0.xlsx](../Published/TubularUmbilicalType.1.0.0.xlsx)|&rarr; [TubularUmbilicalType.1.0.0.json](reference-data/LOCAL/TubularUmbilicalType.1.0.0.json) [320]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
+|TubularUmbilicalType:1.0.0|LOCAL|Published|6|`f3dcceca`|Committed|&rarr; [TubularUmbilicalType.1.0.0.xlsx](../Published/TubularUmbilicalType.1.0.0.xlsx)|&rarr; [TubularUmbilicalType.1.0.0.json](reference-data/LOCAL/TubularUmbilicalType.1.0.0.json) [320]|<tt>2023&#8209;10&#8209;20T07:58:19</tt>|
 |UnitOfMeasure:1.0.0|OPEN|Published|460|`ad1bf0bf`|Committed|&rarr; [UnitOfMeasure.1.0.0.CostUnits.xlsx](../Published/UnitOfMeasure.1.0.0.CostUnits.xlsx)|&rarr; [UnitOfMeasure.1.0.0.CostUnits.json](reference-data/OPEN/UnitOfMeasure.1.0.0.CostUnits.json) [78]|<tt>2022&#8209;12&#8209;11T16:35:27</tt>|
 |UnitOfMeasure:1.0.0|OPEN|Published|1442|`ad1bf0bf`|Committed|&rarr; [UnitOfMeasure.1.0.0.xlsx](../Published/UnitOfMeasure.1.0.0.xlsx)|&rarr; [UnitOfMeasure.1.0.0.json](reference-data/OPEN/UnitOfMeasure.1.0.0.json) [77]|<tt>2021&#8209;10&#8209;30T14:40:06</tt>|
 |UnitQuantity:1.0.0|OPEN|Published|98|`ad1bf0bf`|Committed|&rarr; [UnitQuantity.1.0.0.CostUnits.xlsx](../Published/UnitQuantity.1.0.0.CostUnits.xlsx)|&rarr; [UnitQuantity.1.0.0.CostUnits.json](reference-data/OPEN/UnitQuantity.1.0.0.CostUnits.json) [68]|<tt>2022&#8209;12&#8209;12T12:41:19</tt>|
