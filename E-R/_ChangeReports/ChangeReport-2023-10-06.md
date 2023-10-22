@@ -726,6 +726,18 @@
 |&rarr; [`osdu:wks:reference-data--WellCondition:1.0.0`](../reference-data/WellCondition.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellFluidDirection:1.0.0`](../reference-data/WellFluidDirection.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellInterestType:1.0.0`](../reference-data/WellInterestType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--WellLicenseConditionType:1.0.0`](../reference-data/WellLicenseConditionType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseServiceQualityType:1.0.0`](../reference-data/WellLicenseServiceQualityType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseServiceType:1.0.0`](../reference-data/WellLicenseServiceType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseStatusClass:1.0.0`](../reference-data/WellLicenseStatusClass.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseStatusType:1.0.0`](../reference-data/WellLicenseStatusType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseSubstance:1.0.0`](../reference-data/WellLicenseSubstance.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseSubstanceLoss:1.0.0`](../reference-data/WellLicenseSubstanceLoss.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseSubstanceLossType:1.0.0`](../reference-data/WellLicenseSubstanceLossType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseViolationConsequenceType:1.0.0`](../reference-data/WellLicenseViolationConsequenceType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseViolationResolutionMethodClass:1.0.0`](../reference-data/WellLicenseViolationResolutionMethodClass.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseViolationResolutionMethodType:1.0.0`](../reference-data/WellLicenseViolationResolutionMethodType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseViolationType:1.0.0`](../reference-data/WellLicenseViolationType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](../reference-data/WellLogSamplingDomainType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellProductType:1.0.0`](../reference-data/WellProductType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellRole:1.0.0`](../reference-data/WellRole.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -985,7 +997,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
  
 # Summary of New Schemas
-**Number of new Schemas: 7**
+**Number of new Schemas: 19**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -996,3 +1008,15 @@
 |&rarr; [`osdu:wks:reference-data--BusinessAssociateStatusType:1.0.0`](../reference-data/BusinessAssociateStatusType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--OfficeType:1.0.0`](../reference-data/OfficeType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--ServiceQualityType:1.0.0`](../reference-data/ServiceQualityType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseConditionType:1.0.0`](../reference-data/WellLicenseConditionType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseServiceQualityType:1.0.0`](../reference-data/WellLicenseServiceQualityType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseServiceType:1.0.0`](../reference-data/WellLicenseServiceType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseStatusClass:1.0.0`](../reference-data/WellLicenseStatusClass.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseStatusType:1.0.0`](../reference-data/WellLicenseStatusType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseSubstance:1.0.0`](../reference-data/WellLicenseSubstance.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseSubstanceLoss:1.0.0`](../reference-data/WellLicenseSubstanceLoss.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseSubstanceLossType:1.0.0`](../reference-data/WellLicenseSubstanceLossType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseViolationConsequenceType:1.0.0`](../reference-data/WellLicenseViolationConsequenceType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseViolationResolutionMethodClass:1.0.0`](../reference-data/WellLicenseViolationResolutionMethodClass.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseViolationResolutionMethodType:1.0.0`](../reference-data/WellLicenseViolationResolutionMethodType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLicenseViolationType:1.0.0`](../reference-data/WellLicenseViolationType.1.0.0.md)|**New schema**|DEVELOPMENT|-|

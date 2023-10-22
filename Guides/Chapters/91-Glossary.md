@@ -2920,6 +2920,54 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Interest Type**<br>
   (OSDU entity type **WellInterestType** in group-type reference-data) Description: _Well Business Interest [Well Interest Type] describes whether a company currently considers a well entity or its data to be a real or planned asset, and if so, the nature of and motivation for that company's interest._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellInterestType](../../E-R/reference-data/WellInterestType.1.0.0.md)
+<a name="Well-License-Condition-Type"></a>
+* **Well License Condition Type**<br>
+  (OSDU entity type **WellLicenseConditionType** in group-type reference-data) Description: _The type of condition applied to the well license, such as flaring rate, venting rate, production rate, H2S content limit, emissions etc._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseConditionType](../../E-R/reference-data/WellLicenseConditionType.1.0.0.md)
+<a name="Well-License-Service-Quality-Type"></a>
+* **Well License Service Quality Type**<br>
+  (OSDU entity type **WellLicenseServiceQualityType** in group-type reference-data) Description: _Service Quality is the perspective of the customer on the reliability or other factors about the performance of a business associate in the context of a Well License._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseServiceQualityType](../../E-R/reference-data/WellLicenseServiceQualityType.1.0.0.md)
+<a name="Well-License-Service-Type"></a>
+* **Well License Service Type**<br>
+  (OSDU entity type **WellLicenseServiceType** in group-type reference-data) Description: _These services are specific to the license and its management._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseServiceType](../../E-R/reference-data/WellLicenseServiceType.1.0.0.md)
+<a name="Well-License-Status-Class"></a>
+* **Well License Status Class**<br>
+  (OSDU entity type **WellLicenseStatusClass** in group-type reference-data) Description: _Status often serves as a shortcut to summarize information derived from one or more data systems. They may also imply legal or regulatory conditions or stipulations or serve as triggers for certain kinds of obligations._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseStatusClass](../../E-R/reference-data/WellLicenseStatusClass.1.0.0.md)
+<a name="Well-License-Status-Type"></a>
+* **Well License Status Type**<br>
+  (OSDU entity type **WellLicenseStatusType** in group-type reference-data) Description: _Some status information is permanent or semipermanent. Other status information may indicate where a specific data object is on a life cycle, workflow or business process._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseStatusType](../../E-R/reference-data/WellLicenseStatusType.1.0.0.md)
+<a name="Well-License-Substance"></a>
+* **Well License Substance**<br>
+  (OSDU entity type **WellLicenseSubstance** in group-type reference-data) Description: _When a product or other substance is named as an element in a well license condition, use this reference list to select the product or products._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseSubstance](../../E-R/reference-data/WellLicenseSubstance.1.0.0.md)
+<a name="Well-License-Substance-Loss"></a>
+* **Well License Substance Loss**<br>
+  (OSDU entity type **WellLicenseSubstanceLoss** in group-type reference-data) Description: _The identify of any substance that escapes or spills, particularly when unintended._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseSubstanceLoss](../../E-R/reference-data/WellLicenseSubstanceLoss.1.0.0.md)
+<a name="Well-License-Substance-Loss-Type"></a>
+* **Well License Substance Loss Type**<br>
+  (OSDU entity type **WellLicenseSubstanceLossType** in group-type reference-data) Description: _The type of loss experienced. This may include fuel spills from a vehicle, gas emissions from a wellhead or feeder line, or any other substance._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseSubstanceLossType](../../E-R/reference-data/WellLicenseSubstanceLossType.1.0.0.md)
+<a name="Well-License-Violation-Consequence-Type"></a>
+* **Well License Violation Consequence Type**<br>
+  (OSDU entity type **WellLicenseViolationConsequenceType** in group-type reference-data) Description: _The consequence of the violation as assigned by the regulatory or other authority, there may be more than one consequences._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseViolationConsequenceType](../../E-R/reference-data/WellLicenseViolationConsequenceType.1.0.0.md)
+<a name="Well-License-Violation-Resolution-Method-Class"></a>
+* **Well License Violation Resolution Method Class**<br>
+  (OSDU entity type **WellLicenseViolationResolutionMethodClass** in group-type reference-data) Description: _A classification of kinds of violations. This is a broad grouping of violations that can be used for metrics and other analysis._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseViolationResolutionMethodClass](../../E-R/reference-data/WellLicenseViolationResolutionMethodClass.1.0.0.md)
+<a name="Well-License-Violation-Resolution-Method-Type"></a>
+* **Well License Violation Resolution Method Type**<br>
+  (OSDU entity type **WellLicenseViolationResolutionMethodType** in group-type reference-data) Description: _The method by which a license violation has been resolved._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseViolationResolutionMethodType](../../E-R/reference-data/WellLicenseViolationResolutionMethodType.1.0.0.md)
+<a name="Well-License-Violation-Type"></a>
+* **Well License Violation Type**<br>
+  (OSDU entity type **WellLicenseViolationType** in group-type reference-data) Description: _The type of violation of a license that is being recorded. Can be as simple as failure to submit necessary reports or something more difficult such as improper procedures._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseViolationType](../../E-R/reference-data/WellLicenseViolationType.1.0.0.md)
 <a name="Well-Log"></a>
 * **Well Log**<br>
   (OSDU entity type **WellLog** in group-type work-product-component) Description: _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._<br>

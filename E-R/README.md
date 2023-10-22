@@ -240,7 +240,7 @@ Total number of schemas in this group-type: 54
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 363
+Total number of schemas in this group-type: 375
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -598,6 +598,18 @@ Total number of schemas in this group-type: 363
 * [WellFluidDirection.1.0.0](reference-data/WellFluidDirection.1.0.0.md) &mdash; _Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead stream. The facet value can change over the life of the well._
 * [WellheadConnection.1.0.0](reference-data/WellheadConnection.1.0.0.md) &mdash; _Current wellhead connection_
 * [WellInterestType.1.0.0](reference-data/WellInterestType.1.0.0.md) &mdash; _Well Business Interest [Well Interest Type] describes whether a company currently considers a well entity or its data to be a real or planned asset, and if so, the nature of and motivation for that company's interest._
+* [WellLicenseConditionType.1.0.0](reference-data/WellLicenseConditionType.1.0.0.md) &mdash; _The type of condition applied to the well license, such as flaring rate, venting rate, production rate, H2S content limit, emissions etc._
+* [WellLicenseServiceQualityType.1.0.0](reference-data/WellLicenseServiceQualityType.1.0.0.md) &mdash; _Service Quality is the perspective of the customer on the reliability or other factors about the performance of a business associate in the context of a Well License._
+* [WellLicenseServiceType.1.0.0](reference-data/WellLicenseServiceType.1.0.0.md) &mdash; _These services are specific to the license and its management._
+* [WellLicenseStatusClass.1.0.0](reference-data/WellLicenseStatusClass.1.0.0.md) &mdash; _Status often serves as a shortcut to summarize information derived from one or more data systems. They may also imply legal or regulatory conditions or stipulations or serve as triggers for certain kinds of obligations._
+* [WellLicenseStatusType.1.0.0](reference-data/WellLicenseStatusType.1.0.0.md) &mdash; _Some status information is permanent or semipermanent. Other status information may indicate where a specific data object is on a life cycle, workflow or business process._
+* [WellLicenseSubstance.1.0.0](reference-data/WellLicenseSubstance.1.0.0.md) &mdash; _When a product or other substance is named as an element in a well license condition, use this reference list to select the product or products._
+* [WellLicenseSubstanceLoss.1.0.0](reference-data/WellLicenseSubstanceLoss.1.0.0.md) &mdash; _The identify of any substance that escapes or spills, particularly when unintended._
+* [WellLicenseSubstanceLossType.1.0.0](reference-data/WellLicenseSubstanceLossType.1.0.0.md) &mdash; _The type of loss experienced. This may include fuel spills from a vehicle, gas emissions from a wellhead or feeder line, or any other substance._
+* [WellLicenseViolationConsequenceType.1.0.0](reference-data/WellLicenseViolationConsequenceType.1.0.0.md) &mdash; _The consequence of the violation as assigned by the regulatory or other authority, there may be more than one consequences._
+* [WellLicenseViolationResolutionMethodClass.1.0.0](reference-data/WellLicenseViolationResolutionMethodClass.1.0.0.md) &mdash; _A classification of kinds of violations. This is a broad grouping of violations that can be used for metrics and other analysis._
+* [WellLicenseViolationResolutionMethodType.1.0.0](reference-data/WellLicenseViolationResolutionMethodType.1.0.0.md) &mdash; _The method by which a license violation has been resolved._
+* [WellLicenseViolationType.1.0.0](reference-data/WellLicenseViolationType.1.0.0.md) &mdash; _The type of violation of a license that is being recorded. Can be as simple as failure to submit necessary reports or something more difficult such as improper procedures._
 * [WellLogSamplingDomainType.1.0.0](reference-data/WellLogSamplingDomainType.1.0.0.md) &mdash; _The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime._
 * [WellProductType.1.0.0](reference-data/WellProductType.1.0.0.md) &mdash; _Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component._
 * [WellRole.1.0.0](reference-data/WellRole.1.0.0.md) &mdash; _Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a well’s components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle._
