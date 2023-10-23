@@ -27,6 +27,13 @@ package "WellLicenseViolationResolutionMethodType Referenced-by View" <<rectangl
 class "<size:16>WellLicenseViolationResolutionMethodType</size>" as WellLicenseViolationResolutionMethodType <<reference-data>>
 left to right direction
 class "WellLicenseViolationResolutionMethodType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractWellLicenseViolation" <<abstract>> {
+WellLicense  →  LicenseViolations[].ViolationResolutionMethodTypeIDs[]
+}
+}
+"Abstract" -->  "WellLicenseViolationResolutionMethodType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "WellLicenseViolationResolutionMethodType" -right-|>  "AbstractReferenceType"
 }

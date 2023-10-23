@@ -131,6 +131,8 @@ WellActivityProgram  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRul
 WellActivityProgram  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 WellBarrierElementTest  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 WellBarrierElementTest  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+WellLicense  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+WellLicense  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 WellPlanningWell  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 WellPlanningWell  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 WellPlanningWellbore  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID

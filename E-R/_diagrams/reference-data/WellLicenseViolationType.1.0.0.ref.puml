@@ -27,6 +27,13 @@ package "WellLicenseViolationType Referenced-by View" <<rectangle>>
 class "<size:16>WellLicenseViolationType</size>" as WellLicenseViolationType <<reference-data>>
 left to right direction
 class "WellLicenseViolationType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractWellLicenseViolation" <<abstract>> {
+WellLicense  →  LicenseViolations[].ViolationTypeID
+}
+}
+"Abstract" -->  "WellLicenseViolationType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "WellLicenseViolationType" -right-|>  "AbstractReferenceType"
 }

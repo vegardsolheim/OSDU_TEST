@@ -79,6 +79,7 @@ Well  →  GeoContexts[].PlayID
 WellActivity  →  GeoContexts[].PlayID
 WellActivityProgram  →  GeoContexts[].PlayID
 WellBarrierElementTest  →  GeoContexts[].PlayID
+WellLicense  →  GeoContexts[].PlayID
 WellPlanningWell  →  GeoContexts[].PlayID
 WellPlanningWellbore  →  GeoContexts[].PlayID
 Wellbore  →  GeoContexts[].PlayID

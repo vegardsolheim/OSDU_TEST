@@ -102,6 +102,7 @@ Well  →  NameAliases[].AliasNameTypeID
 WellActivity  →  NameAliases[].AliasNameTypeID
 WellActivityProgram  →  NameAliases[].AliasNameTypeID
 WellBarrierElementTest  →  NameAliases[].AliasNameTypeID
+WellLicense  →  NameAliases[].AliasNameTypeID
 WellPlanningWell  →  NameAliases[].AliasNameTypeID
 WellPlanningWellbore  →  NameAliases[].AliasNameTypeID
 Wellbore  →  NameAliases[].AliasNameTypeID

@@ -1,0 +1,41 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "AbstractWellLicenseViolation Outgoing Relationships View" <<rectangle>>
+{
+abstract "<size:16>AbstractWellLicenseViolation</size>" as AbstractWellLicenseViolation <<abstract>>
+class "Well" <<master-data>>
+"AbstractWellLicenseViolation" --> "1" "Well" : "WellID"
+class "Wellbore" <<master-data>>
+"AbstractWellLicenseViolation" --> "1" "Wellbore" : "WellboreID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.ViolationConsequenceTypeID" → WellLicenseViolationConsequenceType
+"data.ViolationResolutionMethodTypeIDs[]" → WellLicenseViolationResolutionMethodType
+"data.ViolationTypeID" → WellLicenseViolationType
+}
+"AbstractWellLicenseViolation" .up.> "Reference Data Relationships"
+}
+@enduml

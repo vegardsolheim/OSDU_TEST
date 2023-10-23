@@ -66,6 +66,7 @@ SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementUnitOfMeas
 SurveyProgram  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 TubularAssembly  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 Well  →  VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID
+WellLicense  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellLog  →  SeismicReferenceElevation.VerticalMeasurementUnitOfMeasureID
 WellLog  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
@@ -125,6 +126,7 @@ Well  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellActivity  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellActivityProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellBarrierElementTest  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+WellLicense  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellPlanningWell  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellPlanningWellbore  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Wellbore  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID

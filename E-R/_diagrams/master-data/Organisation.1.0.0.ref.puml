@@ -163,6 +163,8 @@ WellActivityProgram  →  NameAliases[].DefinitionOrganisationID
 WellActivityProgram  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellBarrierElementTest  →  NameAliases[].DefinitionOrganisationID
 WellBarrierElementTest  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellLicense  →  NameAliases[].DefinitionOrganisationID
+WellLicense  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellPlanningWell  →  NameAliases[].DefinitionOrganisationID
 WellPlanningWell  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellPlanningWellbore  →  NameAliases[].DefinitionOrganisationID

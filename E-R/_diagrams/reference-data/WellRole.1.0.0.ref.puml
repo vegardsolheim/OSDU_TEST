@@ -32,6 +32,9 @@ package "master-data Entities" as MasterData <<frame>>
 class "Well" <<master-data>> {
 RoleID
 }
+class "WellLicense" <<master-data>> {
+AuthorizedStratigraphicUnitUseRoleID
+}
 class "Wellbore" <<master-data>> {
 RoleID
 }
@@ -42,8 +45,8 @@ class "WellStatusSummary" <<reference-data>> {
 RoleID
 }
 }
-"MasterData" -->  "WellRole" 
-"ReferenceData" -->  "WellRole" 
+"MasterData" -->  "WellRole"
+"ReferenceData" -->  "WellRole"
 abstract "AbstractReferenceType" <<Abstraction>>
 "WellRole" -right-|>  "AbstractReferenceType"
 }

@@ -27,6 +27,13 @@ package "WellLicenseServiceQualityType Referenced-by View" <<rectangle>>
 class "<size:16>WellLicenseServiceQualityType</size>" as WellLicenseServiceQualityType <<reference-data>>
 left to right direction
 class "WellLicenseServiceQualityType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractWellLicenseService" <<abstract>> {
+WellLicense  →  LicenseServices[].ServiceQualityTypeID
+}
+}
+"Abstract" -->  "WellLicenseServiceQualityType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "WellLicenseServiceQualityType" -right-|>  "AbstractReferenceType"
 }

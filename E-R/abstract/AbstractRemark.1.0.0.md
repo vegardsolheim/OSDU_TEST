@@ -65,6 +65,7 @@ A remark object, pairing a remark text with a source, e.g. an author, and a date
 | Included by | [GravityMagneticAcquisitionSurvey.1.0.0](../master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [SamplesAnalysis.1.0.0](../work-product-component/SamplesAnalysis.1.0.0.md) | Remarks[] | many (as array) |  |
+| Included by | [WellLicense.1.0.0](../master-data/WellLicense.1.0.0.md) | LicenseRemarks[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

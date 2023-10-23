@@ -202,6 +202,8 @@ Types of Drilling Rigs. Possible reference values: Barge, Coiled Tubing, Floater
 | Referred to by | [Rig.1.0.0](../master-data/Rig.1.0.0.md) | TypeRig | one |  |
 | Referred to by | [Rig.1.1.0](../master-data/Rig.1.1.0.md) | TypeRig | one |  |
 | Referred to by | [Rig.1.2.0](../master-data/Rig.1.2.0.md) | TypeRig | one |  |
+| Referred to by | [WellLicense.1.0.0](../master-data/WellLicense.1.0.0.md) | ApprovedRigTypeID | one |  |
+| Referred to by | [WellLicense.1.0.0](../master-data/WellLicense.1.0.0.md) | RigTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

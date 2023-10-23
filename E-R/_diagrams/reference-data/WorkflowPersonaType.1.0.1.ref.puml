@@ -285,6 +285,11 @@ WellBarrierElementTest  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPer
 WellBarrierElementTest  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 WellBarrierElementTest  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+WellLicense  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+WellLicense  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+WellLicense  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+WellLicense  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+WellLicense  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 WellPlanningWell  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 WellPlanningWell  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 WellPlanningWell  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID

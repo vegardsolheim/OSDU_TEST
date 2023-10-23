@@ -89,6 +89,7 @@ Well  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellActivity  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellActivityProgram  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+WellLicense  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellPlanningWell  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellPlanningWellbore  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Wellbore  →  TechnicalAssurances[].Reviewers[].RoleTypeID

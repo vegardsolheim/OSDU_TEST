@@ -24,7 +24,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 70
+Total number of schemas in this group-type: 74
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
@@ -92,6 +92,10 @@ Total number of schemas in this group-type: 70
 * [AbstractUnstructuredGridPatch.1.0.0](abstract/AbstractUnstructuredGridPatch.1.0.0.md) &mdash; _Definition of a collection of polyhedra which are not organized in any dimension. Only an abstract group type in order to be reused in GPGrid._
 * [AbstractVectorHeaderMapping.1.1.0](abstract/AbstractVectorHeaderMapping.1.1.0.md) &mdash; _Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header._
 * [AbstractWellboreDrillingReason.1.1.0](abstract/AbstractWellboreDrillingReason.1.1.0.md) &mdash; _Purpose for drilling a wellbore, which often is an indication of the level of risk._
+* [AbstractWellLicenseCondition.1.0.0](abstract/AbstractWellLicenseCondition.1.0.0.md) &mdash; _The Well License Condition subset is necessarily abstract, because it is not possible to explicitly capture every kind of condition that may be imposed on a license by an authority, a partner or other stakeholder.  Conditions may be simple or complex, and are usually triggered by date or activity.  They also may specify requirements for how and when they must be completed.  License conditions are increasingly more rigorous,  and data submissions are  considered critical elements by most regulators. Some conditions are one time, and others are repeating.  In general, repeating conditions are tracked as obligations.  Conditions often have to do with regulatory compliance, environmental stewardship, reporting operations, providing technical or business data, paying fees or obtaining additional approvals under specific circumstances. Failure to comply with license conditions can result in fines or other penalties, and license suspension or even revocation._
+* [AbstractWellLicenseService.1.0.0](abstract/AbstractWellLicenseService.1.0.0.md) &mdash; _Services for a well license may involve field work, office work, legal representation and more.  These services are specific to the license and its management.  Avoid using this subset for other services such as logging, coring, testing, drilling and so on._
+* [AbstractWellLicenseStatus.1.0.0](abstract/AbstractWellLicenseStatus.1.0.0.md) &mdash; _A specific well license status value belonging to a well license status class facet, which is assigned by a businessassociate and valid for a time interval. It identifies the facility the license status is valid for._
+* [AbstractWellLicenseViolation.1.0.0](abstract/AbstractWellLicenseViolation.1.0.0.md) &mdash; _Violations of license conditions may have serious consequences, including penalties or suspension or revocation of the license.  Any condition may be violated, and the regulator may provide notice to the address for service that the violation must be remedied. These processes are complex, but this simplified subset of attributes allows basic information to be captured._
 * [AbstractWorkProductComponent.1.1.0](abstract/AbstractWorkProductComponent.1.1.0.md) &mdash; _Generic reference object containing the universal properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
 * [AbstractWPCActivity.1.2.1](abstract/AbstractWPCActivity.1.2.1.md) &mdash; _The activity abstraction included by work-product-component group-type entities, which want to expose generic 'Activity' behaviour._
 * [AbstractWPCGroupType.1.2.0](abstract/AbstractWPCGroupType.1.2.0.md) &mdash; _Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
@@ -175,7 +179,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 54
+Total number of schemas in this group-type: 55
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -231,6 +235,7 @@ Total number of schemas in this group-type: 54
 * [Wellbore.1.5.0](master-data/Wellbore.1.5.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [WellboreArchitecture.1.1.0](master-data/WellboreArchitecture.1.1.0.md) &mdash; _Describes the physical structures for a borehole_
 * [WellboreOpening.1.2.0](master-data/WellboreOpening.1.2.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._
+* [WellLicense.1.0.0](master-data/WellLicense.1.0.0.md) &mdash; _The relationship between a well license and the geographic or geopolitical areas that contain this license provides useful insight into which legislation may be relevant, what environmental controls may be in place, what citizens require notification and more.  This subset primarily provides a place to describe the intersections between the license and areas._
 * [WellPlanningWell.1.1.0](master-data/WellPlanningWell.1.1.0.md) &mdash; _Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources._
 * [WellPlanningWellbore.1.1.0](master-data/WellPlanningWellbore.1.1.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 

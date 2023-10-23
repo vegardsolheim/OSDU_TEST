@@ -24,9 +24,25 @@ skinparam class {
 }
 package "BusinessAssociate Referenced-by View" <<rectangle>>
 {
-class "<size:16>BusinessAssociate</size>" as BusinessAssociate <<master-data>>
+class "<size:24>BusinessAssociate</size>" as BusinessAssociate <<master-data>>
 left to right direction
 class "BusinessAssociate" <<master-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractWellLicenseCondition" <<abstract>> {
+WellLicense  →  LicenseConditions[].ContactBusinessAssociateID
+WellLicense  →  LicenseConditions[].FulfilledBy
+}
+abstract "AbstractWellLicenseService" <<abstract>> {
+WellLicense  →  LicenseServices[].ContactBusinessAssociateID
+WellLicense  →  LicenseServices[].RepresentedBusinessAssociateID
+WellLicense  →  LicenseServices[].ServiceAgentID
+WellLicense  →  LicenseServices[].ServiceByBusinessAssociateID
+}
+abstract "AbstractWellLicenseStatus" <<abstract>> {
+WellLicense  →  LicenseStates[].StatusAssignedByID
+}
+}
 package "master-data Entities" as MasterData <<frame>>
 {
 class "BusinessAssociate" <<master-data>> {
@@ -35,7 +51,15 @@ Authorities[].RepresentedByID
 ParentBusinessAssociateID
 SuccessorID
 }
+class "WellLicense" <<master-data>> {
+ApprovedContractorID
+ApprovedSurveyorID
+GrantedByBusinessAssociateID
+LicenseeContactBusinessAssociateID
+LicenseeID
 }
+}
+"Abstract" -->  "BusinessAssociate"
 "MasterData" -->  "BusinessAssociate"
 abstract "AbstractMaster" <<Abstraction>>
 "BusinessAssociate" -right-|>  "AbstractMaster"

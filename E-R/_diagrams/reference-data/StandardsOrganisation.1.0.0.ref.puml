@@ -102,6 +102,7 @@ Well  →  NameAliases[].DefinitionOrganisationID
 WellActivity  →  NameAliases[].DefinitionOrganisationID
 WellActivityProgram  →  NameAliases[].DefinitionOrganisationID
 WellBarrierElementTest  →  NameAliases[].DefinitionOrganisationID
+WellLicense  →  NameAliases[].DefinitionOrganisationID
 WellPlanningWell  →  NameAliases[].DefinitionOrganisationID
 WellPlanningWellbore  →  NameAliases[].DefinitionOrganisationID
 Wellbore  →  NameAliases[].DefinitionOrganisationID

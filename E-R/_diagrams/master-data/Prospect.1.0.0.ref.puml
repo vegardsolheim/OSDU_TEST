@@ -79,6 +79,7 @@ Well  →  GeoContexts[].ProspectID
 WellActivity  →  GeoContexts[].ProspectID
 WellActivityProgram  →  GeoContexts[].ProspectID
 WellBarrierElementTest  →  GeoContexts[].ProspectID
+WellLicense  →  GeoContexts[].ProspectID
 WellPlanningWell  →  GeoContexts[].ProspectID
 WellPlanningWellbore  →  GeoContexts[].ProspectID
 Wellbore  →  GeoContexts[].ProspectID
