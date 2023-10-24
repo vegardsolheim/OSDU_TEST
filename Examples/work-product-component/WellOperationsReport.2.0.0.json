@@ -627,7 +627,7 @@
         "ActivityOutcomeDetailID": "namespace:reference-data--ActivityOutcomeDetail:injury:",
         "OperatorID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
         "ServiceProviderID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-        "TubularID": "namespace:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "TubularID": "namespace:master-data--TubularAssembly:9_58ProdCasing:",
         "IsOptimum": true,
         "IsProductive": true,
         "IsOffline": true,

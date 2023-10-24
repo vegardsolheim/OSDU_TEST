@@ -474,7 +474,8 @@
               "TubularID": {
                 "type": "string",
                 "title": "Tubular ID",
-                "description": "A pointer to the tubular object related to this activity. Not the Hole Section that you are operating within.",
+                "description": "A pointer to the tubular object related to this activity, i.e. Drill string, workstring, casing, liner. Not the Hole Section that you are operating within.",
+                "example": "namespace:master-data--TubularAssembly:9_58ProdCasing:",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen",
@@ -530,7 +531,7 @@
                 "items": {
                   "type": "object",
                   "title": "Object Alias",
-                  "description": "Definition of an alias",
+                  "description": "Definition of an activity code alias proprietary to a Company",
                   "properties": {
                     "Identifier": {
                       "type": "string",
