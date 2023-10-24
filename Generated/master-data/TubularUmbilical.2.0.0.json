@@ -102,12 +102,14 @@
             "Name": {
               "type": "string",
               "title": "Name",
-              "description": "The name of the tubular umbilical."
+              "description": "The name of the tubular umbilical.",
+              "example": "0.75\" Fiber Optic Line"
             },
             "ParentWellboreID": {
               "type": "string",
               "title": "Parent Wellbore Identifier",
               "description": "Identifier of the Parent Wellbore",
+              "example": "namespace:master-data--Wellbore:11000091175501:",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -120,6 +122,7 @@
               "type": "string",
               "title": "Parent Tubular Assembly Identifier",
               "description": "Identifier of the Parent Tubular Assembly",
+              "example": "namespace:master-data--TubularAssembly:11000091175501.7inProd:",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -132,6 +135,7 @@
               "type": "string",
               "title": "Parent Tubular Component",
               "description": "Identifier of the Tubular Component that the Umbilical is connected to.",
+              "example": "namespace:master-data--TubularComponent:11000091175501.7inProd.7inCsgJt:",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-TubularComponent:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -149,6 +153,7 @@
               "type": "string",
               "title": "Umbilical Type Identifier",
               "description": "Identifier of the Umbilical Type",
+              "example": "namespace:reference-data--TubularUmbilicalType:Gauge:",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularUmbilicalType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -160,7 +165,8 @@
             "Cut": {
               "type": "boolean",
               "title": "Cut",
-              "description": "Flag describing the existence of a cut (accidentally or intentionally) in the line"
+              "description": "Flag describing the existence of a cut (accidentally or intentionally) in the line",
+              "example": false
             },
             "CutDate": {
               "type": "string",
@@ -179,6 +185,7 @@
               "type": "string",
               "title": "Service Type Identifier",
               "description": "Identifier of the Type of Service the umbilical is facilitating",
+              "example": "namespace:reference-data--TubularUmbilicalServiceType:StandardService:",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularUmbilicalServiceType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -186,6 +193,45 @@
                   "EntityType": "TubularUmbilicalServiceType"
                 }
               ]
+            },
+            "Description": {
+              "type": "string",
+              "title": "Description",
+              "description": "Description",
+              "example": "Fiber optic sensor cable cemented behind casing"
+            },
+            "Model": {
+              "type": "string",
+              "title": "Model",
+              "description": "Model Name/Number",
+              "example": "HeatView"
+            },
+            "ManufacturerID": {
+              "type": "string",
+              "title": "Manufacturer Identifier",
+              "description": "Unique identifier for the manufacturer of this umbilical.",
+              "example": "namespace:master-data--Organisation:SLB:",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "Organisation"
+                }
+              ]
+            },
+            "Size": {
+              "type": "number",
+              "title": "Size",
+              "description": "Size (diameter) of the umbilical line",
+              "example": "0.750 in",
+              "x-osdu-frame-of-reference": "UOM:length"
+            },
+            "Length": {
+              "type": "number",
+              "title": "Length",
+              "description": "Length of the umbilical line",
+              "example": "1500 m",
+              "x-osdu-frame-of-reference": "UOM:length"
             }
           },
           "required": [

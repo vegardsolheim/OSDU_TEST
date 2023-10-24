@@ -14587,6 +14587,13 @@
         "targetEntity": "TubularUmbilicalServiceType",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ManufacturerID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
       }
     ]
   },

@@ -36,7 +36,17 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
-        "CutMD"
+        "CutMD",
+        "Length"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "in",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.0254,\"c\":1.0,\"d\":0.0},\"symbol\":\"in\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:in:",
+      "propertyNames": [
+        "Size"
       ]
     }
   ],
@@ -207,16 +217,21 @@
         "Comment": "This is free form text from reviewer, e.g. restrictions on use"
       }
     ],
-    "Name": "Example Name",
-    "ParentWellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-    "ParentAssemblyID": "namespace:master-data--TubularAssembly:SomeUniqueTubularAssemblyID:",
-    "ConnectedTubularComponentID": "namespace:master-data--TubularComponent:SomeUniqueTubularComponentID:",
+    "Name": "0.75\" Fiber Optic Line",
+    "ParentWellboreID": "namespace:master-data--Wellbore:11000091175501:",
+    "ParentAssemblyID": "namespace:master-data--TubularAssembly:11000091175501.7inProd:",
+    "ConnectedTubularComponentID": "namespace:master-data--TubularComponent:11000091175501.7inProd.7inCsgJt:",
     "WellheadOutletKeyID": "Example WellHead Outlet Identifier",
-    "UmbilicalTypeID": "namespace:reference-data--TubularUmbilicalType:ControlLine:",
-    "Cut": true,
+    "UmbilicalTypeID": "namespace:reference-data--TubularUmbilicalType:Gauge:",
+    "Cut": false,
     "CutDate": "2020-02-13T09:13:15.55Z",
     "CutMD": 12345.6,
-    "ServiceTypeID": "namespace:reference-data--TubularUmbilicalServiceType:E1:",
+    "ServiceTypeID": "namespace:reference-data--TubularUmbilicalServiceType:StandardService:",
+    "Description": "Fiber optic sensor cable cemented behind casing",
+    "Model": "HeatView",
+    "ManufacturerID": "namespace:master-data--Organisation:SLB:",
+    "Size": 0.75,
+    "Length": 1500.0,
     "ExtensionProperties": {}
   }
 }

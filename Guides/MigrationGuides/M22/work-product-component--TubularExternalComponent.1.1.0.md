@@ -80,8 +80,16 @@ Changes between [osdu:wks:work-product-component--TubularExternalComponent:1.1.0
 |data.VersionCreationReason|string|Version Creation Reason|This describes the reason that caused the creation of a new version of this master data.|Added property|
 |~~data.TechnicalAssuranceTypeID<br> &rarr; [TechnicalAssuranceType](../../../E-R/reference-data/TechnicalAssuranceType.1.0.0.md)~~|~~string~~|~~Technical Assurance Type ID~~|~~DEPRECATED: (in favor of more nuanced TechnicalAssurances[] array) Describes a master-data record's overall suitability for general business consumption based on data quality. Clarifications: Since Certified is the highest classification of suitable quality, any further change or versioning of a Certified record should be carefully considered and justified. If a Technical Assurance value is not populated then one can assume the data has not been evaluated or its quality is unknown (=Unevaluated). Technical Assurance values are not intended to be used for the identification of a single "preferred" or "definitive" record by comparison with other records.~~|Added property|
 |_data.TechnicalAssurances[]_|_object_|_AbstractTechnicalAssurance_|_Describes a record's overall suitability for general business consumption in context of one or more workflows/personas based on data quality and reviewer's decisions. Clarifications: Since Certified is the highest classification of suitable quality, any further change or versioning of a Certified record should be carefully considered and justified. If a Technical Assurance value is not populated then one can assume the data has not been evaluated or its quality is unknown (=Unevaluated). Technical Assurance values are not intended to be used for the identification of a single "preferred" or "definitive" record by comparison with other records. Fragment Description: Describes a record's overall suitability for general business consumption based on level of trust._|Changes in: Included Schema Fragment Version, Description|
-|data.Name|string|Name|The name of this external tubular component.|Changes in: Included Schema Fragment Version, Description|
+|data.Name|string|Name|The name of this external tubular component.|Changes in: Included Schema Fragment Version, Description, Example|
+|data.ParentWellboreID<br> &rarr; [Wellbore](../../../E-R/master-data/Wellbore.1.5.0.md)|string|Parent Wellbore Identifier|Identifier of the Parent Wellbore|Changes in: Example|
 |data.ParentAssemblyID<br> &rarr; [TubularAssembly](../../../E-R/master-data/TubularAssembly.2.0.0.md)|string|Parent Tubular Assembly Identifier|Identifier of the Parent Tubular Assembly|Changes in: Relationship Targets, Pattern, Example|
+|data.NumberOfItems|integer|Number of Items|Number of Items|Changes in: Example|
+|data.TopMeasuredDepth|number|Top Measured Depth|Top of the Measured Depth interval where the External Components are installed|Changes in: Example|
+|data.BaseMeasuredDepth|number|Base Measured Depth|Base of the Measured Depth interval where the External Components are installed|Changes in: Example|
+|data.Spacing|number|Spacing|External Components spacing (length)|Changes in: Example|
+|data.Weight|number|External Component Weight per item|External Component weight per item|Changes in: Title|
+|data.Length|number|External component length|External component length of each item|Changes in: Example|
+|data.OuterDiameter|number|Outer Diameter|The outer diameter of the external component.|Changes in: Example|
 
 [Back to TOC](#TOC)
 

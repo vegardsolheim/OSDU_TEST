@@ -33,147 +33,203 @@
       "properties": {
         "Name": {
           "type": "string",
-          "description": "The name of this tubular component."
+          "title": "Name",
+          "description": "The name of this tubular component.",
+          "example": "7in Casing Joints"
         },
         "ParentWellboreID": {
           "type": "string",
+          "title": "Parent Wellbore Identifier",
           "description": "Identifier of the wellbore the Component is standing in.",
+          "example": "namespace:master-data--Wellbore:11000091175501:",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ParentAssemblyID": {
           "type": "string",
+          "title": "Parent Assembly Identifier",
           "description": "Identifier of the Assembly the component is part of.",
+          "example": "namespace:master-data--TubularAssembly:11000091175501.7inProd:",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "TubularComponentSequence": {
           "type": "integer",
-          "description": "The sequence within which the components entered the hole. That is, a sequence number of 1 entered first, 2 entered next, etc."
+          "title": "Tubular Component Sequence Number",
+          "description": "The sequence within which the components entered the hole. That is, a sequence number of 1 entered first, 2 entered next, etc.",
+          "example": 1
         },
         "TubularComponentNominalSize": {
           "type": "number",
-          "description": "Nominal size (diameter) of the component, e.g. 9.625\", 12.25",
+          "title": "Tubular Component Nominal Size",
+          "description": "Nominal size (diameter) of the component, e.g. 9.625\", 12.25\", 177.8mm",
+          "example": "7 in",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "TubularComponentNominalWeight": {
           "type": "number",
+          "title": "Tubular Component Nominal Weight",
           "description": "Nominal weight of the component.",
+          "example": "29 lb/ft",
           "x-osdu-frame-of-reference": "UOM:force"
         },
         "TubularComponentLength": {
           "type": "number",
+          "title": "Tubular Component Length",
           "description": "Total Length of the component",
+          "example": "900 m",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "MaximumOuterDiameter": {
           "type": "number",
+          "title": "Maximum Outer Diameter",
           "description": "This is the maximum outer diameter of the component.",
+          "example": "7.125 in",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "DriftDiameter": {
           "type": "number",
-          "description": "The drift diameter is the inside diameter (ID) that the pipe manufacturer guarantees per specifications. Note that the nominal inside diameter is not the same as the drift diameter but is always slightly larger. The drift diameter is used by the well planner to determine what size tools or casing strings can later be run through the casing, whereas the nominal inside diameter is used for fluid volume calculations such as mud circulating times and cement slurry placement calculations.",
+          "title": "Drift Diameter",
+          "description": "The drift diameter is the inside diameter (ID) that the pipe manufacturer guarantees per specifications. The drift diameter is used by the well planner to determine what size tools or casing strings can later be run inside the Tubular Assembly/Component;  whereas the nominal inside diameter is used for fluid volume calculations such as mud circulating times and cement slurry placement calculations. Note that the nominal inside diameter is not the same as the drift diameter but is always slightly larger.",
+          "example": "6.125 in",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "InnerDiameter": {
           "type": "number",
+          "title": "Inner Diameter",
           "description": "Nominal inner diameter of the component.",
+          "example": "6.018 in",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "ManufacturerID": {
           "type": "string",
+          "title": "Manufacturer Identifier",
           "description": "Unique identifier for the manufacturer of this equipment.",
+          "example": "namespace:master-data--Organisation:JFE:",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "SupplierID": {
           "type": "string",
+          "title": "Supplier Identifier",
           "description": "Unique identifier for the supplier of this equipment.",
+          "example": "namespace:master-data--Organisation:SLB:",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "Model": {
           "type": "string",
-          "description": "Name of the component Model as defined per the operating company"
+          "title": "Model",
+          "description": "Name of the component Model as defined per the operating company",
+          "example": "7in 29ppf N80 FOX"
         },
         "SerialNumber": {
           "type": "string",
+          "title": "Serial Number",
           "description": "Serial Number of the component as provided by the manufacturer and/or the supplier"
         },
         "SectionTypeID": {
           "type": "string",
+          "title": "Section Type Identifier",
           "description": "Identifier of the Section Type.",
+          "example": "namespace:reference-data--TubularSectionType:Casing:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularSectionType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "TubularComponentTypeID": {
           "type": "string",
+          "title": "Tubular Component Type Identifier",
           "description": "Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular).",
+          "example": "namespace:reference-data--TubularComponentType:Casing:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularComponentType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "TubularComponentMaterialTypeID": {
           "type": "string",
+          "title": "Tubular Component Material Type Identifier",
           "description": "Specifies the material type constituting the component.",
+          "example": "namespace:reference-data--TubularMaterialType:13Cr:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularMaterialType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "TubularComponentTubingGradeID": {
           "type": "string",
-          "description": "Id of tubing grade - eg. the tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing.",
+          "title": "Tubular Component Tubing Grade Identifier",
+          "description": "ID of pipe Grade - eg. the tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing.",
+          "example": "namespace:reference-data--TubularComponentGrade:N80:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularComponentGrade:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "TubularComponentTubingGradeStrength": {
+        "TubularComponentGradeTensileStrength": {
           "type": "number",
+          "title": "Tubular Component Grade Tensile Strength",
           "description": "The tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing.",
+          "example": "80000 psi",
           "x-osdu-frame-of-reference": "UOM:pressure"
         },
-        "TubularComponentTubingStrength": {
+        "TubularComponentAxialStrength": {
           "type": "number",
+          "title": "Tubular Component Axial Strength",
           "description": "The axial load required to yield the pipe.",
+          "example": "67000 psi",
           "x-osdu-frame-of-reference": "UOM:pressure"
         },
         "PilotHoleSize": {
           "type": "number",
-          "description": "Size of the Pilot Hole",
+          "title": "Pilot Hole Size",
+          "description": "Size (diameter) of the Pilot Hole (drillstring)",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "TubularComponentBoxPinConfigID": {
           "type": "string",
+          "title": "Tubular Component Box/Pin Config Identifier",
           "description": "ID of Reference Object for type of collar used to couple the tubular with another tubing string.",
+          "example": "namespace:reference-data--TubularComponentPinBoxType:BoxPin:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularComponentPinBoxType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "TubularComponentTopConnectionTypeID": {
           "type": "string",
-          "description": "Id of the Top Connection Type",
+          "title": "Tubular Component Top Connection Type Identifier",
+          "description": "ID of the Top Connection Type",
+          "example": "namespace:reference-data--TubularComponentConnectionType:FOX:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularComponentConnectionType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "TubularComponentBottomConnectionTypeID": {
           "type": "string",
-          "description": "Id of the Bottom Connection Type",
+          "title": "Tubular Component Bottom Connection Type Identifier",
+          "description": "ID of the Bottom Connection Type",
+          "example": "namespace:reference-data--TubularComponentConnectionType:FOX:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularComponentConnectionType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "TubularComponentTopMD": {
           "type": "number",
+          "title": "Tubular Component Top Measured Depth",
           "description": "The measured depth of the top from the specific component",
+          "example": "4950 m",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "TubularComponentBaseMD": {
           "type": "number",
+          "title": "Tubular Component Base Measured Depth",
           "description": "The measured depth of the base from the specific component",
+          "example": "5850 m",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "TubularComponentTopReportedTVD": {
           "type": "number",
+          "title": "Tubular Component Top Reported True Vertical Depth",
           "description": "Depth of the top of the component measured from the Well-Head",
+          "example": "4800 m",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "TubularComponentBaseReportedTVD": {
           "type": "number",
+          "title": "Tubular Component Base Reported True Vertical Depth",
           "description": "Depth of the base of the component measured from the Well-Head",
+          "example": "5600 m",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "PackerSetDepthTVD": {
           "type": "number",
+          "title": "Packer Set Depth True Vertical Depth",
           "description": "The depth the packer equipment was set to seal the casing or tubing.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "ShoeDepthTVD": {
           "type": "number",
+          "title": "Shoe Depth True Vertical Depth",
           "description": "Depth of the tubing shoe measured from the surface.",
           "x-osdu-frame-of-reference": "UOM:length"
         }

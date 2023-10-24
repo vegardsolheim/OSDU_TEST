@@ -32,9 +32,9 @@
   "meta": [
     {
       "kind": "Unit",
-      "name": "ft",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.3048,\"c\":1.0,\"d\":0.0},\"symbol\":\"ft\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:ft:",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
         "TopMeasuredDepth",
         "BaseMeasuredDepth",
@@ -228,21 +228,21 @@
         "Comment": "This is free form text from reviewer, e.g. restrictions on use"
       }
     ],
-    "Name": "Example Name",
-    "ParentWellboreID": "namespace:master-data--Wellbore:100000040217:",
-    "ParentAssemblyID": "namespace:master-data--TubularAssembly:100000040217.abcde:",
+    "Name": "Bow Centralizers",
+    "ParentWellboreID": "namespace:master-data--Wellbore:11000091175501:",
+    "ParentAssemblyID": "namespace:master-data--TubularAssembly:11000091175501.7inProd:",
     "ExternalComponentTypeID": "namespace:reference-data--TubularExtCompType:BowCentralizer:",
     "Description": "Bow Centralizers",
-    "NumberOfItems": 1767,
-    "TopMeasuredDepth": 5600.0,
-    "BaseMeasuredDepth": 10900.0,
-    "Spacing": 40.0,
+    "NumberOfItems": 135,
+    "TopMeasuredDepth": 4995.0,
+    "BaseMeasuredDepth": 5500.0,
+    "Spacing": 12.0,
     "AttachMechanismID": "namespace:reference-data--TubularExtCompAttachMechanism:Clamped:",
     "AttachPatternID": "namespace:reference-data--TubularExtCompAttachPattern:11:",
     "Weight": 5.0,
-    "Length": 2.0,
+    "Length": 0.71,
     "Remark": "Attached at connection",
-    "OuterDiameter": 9.625,
+    "OuterDiameter": 7.625,
     "ExtensionProperties": {}
   }
 }
