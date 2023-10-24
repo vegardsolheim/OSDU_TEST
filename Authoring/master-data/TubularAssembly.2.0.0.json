@@ -34,18 +34,21 @@
         "Name": {
           "type": "string",
           "title": "Name",
-          "description": "The name of the Tubular Assembly."
+          "description": "The name of the Tubular Assembly.",
+          "example": "7\" Production Casing"
         },
         "ParentWellboreID": {
           "type": "string",
           "title": "Parent Wellbore ID",
-          "description": "Identifier of the wellbore the Component is standing in.",
+          "description": "Identifier of the Wellbore the Assembly is installed into or run in.",
+          "example": "namespace:master-data--Wellbore:11000091175501:",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ParentAssemblyID": {
           "type": "string",
           "title": "Parent Assembly ID",
           "description": "Optional - Identifier of the parent assembly (in case of side-track, multi-nesting,\u2026) - The Concentric Tubular model is used to identify the Assembly that an Assembly sits inside e.g. Surface Casing set inside Conductor, Tubing set inside Production Casing, a Bumper Spring set inside a Production Tubing Profile Nipple, Liner set inside Casing, etc. This is needed to enable a Digital Well Sketch application to understand relationships between Assemblies and their parent Wellbores.",
+          "example": "namespace:master-data--TubularAssembly:11000091175501.9_58Int:",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "TubularAssemblyStatus": {
@@ -57,18 +60,21 @@
               "type": "string",
               "title": "Status Type ID",
               "description": "The relationship to the  reference value status type.",
+              "example": "namespace:reference-data--TubularAssemblyStatusType:Installed:",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularAssemblyStatusType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
             },
             "Description": {
               "type": "string",
               "title": "Description",
-              "description": "Used to describe the reason of Activity - such as cut/pull, pulling."
+              "description": "Used to describe the reason of Activity - such as installed, cut/pull, pulling.",
+              "example": "7\" RIH to 6450m to isolated Zone A."
             },
             "Date": {
               "type": "string",
               "title": "Date",
               "description": "Date the status has been established.",
               "format": "date-time",
+              "example": "2022-07-29T10:00:00.000Z",
               "x-osdu-frame-of-reference": "DateTime"
             }
           }
@@ -83,24 +89,27 @@
           "items": {
             "type": "object",
             "title": "TubularAssemblyStatus",
-            "description": "Record that reflects the status of the Assembly - as 'installed', 'pulled', 'planned',... - Applicable to tubing/completions as opposed to drillstrings",
+            "description": "Record that reflects the status of the Assembly - as 'installed', 'pulled', 'planned',... - Applicable to casing, tubing/completions as opposed to drillstrings",
             "properties": {
               "StatusTypeID": {
                 "type": "string",
                 "title": "Status Type ID",
                 "description": "The relationship to the  reference value status type.",
+                "example": "namespace:reference-data--TubularAssemblyStatusType:Installed:",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularAssemblyStatusType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "Description": {
                 "type": "string",
                 "title": "Description",
-                "description": "Used to describe the reason of Activity - such as cut/pull, pulling."
+                "description": "Used to describe the reason of Activity - such as installed, cut/pull, pulling.",
+                "example": "7\" RIH to 6450m to isolated Zone A."
               },
               "Date": {
                 "type": "string",
                 "title": "Date",
                 "description": "Date the status has been established.",
                 "format": "date-time",
+                "example": "2022-07-29T10:00:00.000Z",
                 "x-osdu-frame-of-reference": "DateTime"
               }
             }
@@ -109,128 +118,145 @@
         "VerticalMeasurement": {
           "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
           "title": "Vertical Measurement",
-          "description": "Either a self-contained vertical reference for the depths in this TubularAssembly or a reference (VerticalReferenceID) to an element in data.VerticalMeasurements[] in the entity defined by VerticalReferenceEntityID."
+          "description": "Either a self-contained vertical reference for the depths in this TubularAssembly or a reference (VerticalReferenceID) to an element in data.VerticalMeasurements[] in the entity defined by VerticalReferenceEntityID e.g. the parent Well."
         },
         "SuspensionPointMD": {
           "type": "number",
           "title": "Suspension Point MD",
-          "description": "In case of multi-nesting of assemblies, the 'point' is the Measured Depth of the top of the assembly though with PBRs the Suspension Point may not be the top.",
+          "description": "The Measured Depth that the assembly is suspended from. This  'point' is typically the Measured Depth of the top of the assembly e.g. Hanger though with PBRs the Suspension Point may not be the top.",
+          "example": "4950 m",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "TubularAssemblyNumber": {
           "type": "integer",
-          "description": "Sequence of the TubularAssembly (Typically BHA sequence)"
+          "title": "Tubular Assembly Number",
+          "description": "Sequence of the TubularAssembly (Typically BHA sequence)",
+          "example": 3
         },
         "TubularAssemblyTypeID": {
           "type": "string",
           "title": "Tubular Assembly Type ID",
           "description": "Type of tubular assembly.",
+          "example": "namespace:reference-data--TubularAssemblyType:ProductionCasing:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularAssemblyType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "StringClassID": {
           "type": "string",
           "title": "String Class ID",
           "description": "Descriptor for Assembly, e.g. Production, Surface, Conductor, Intermediate, Drilling",
+          "example": "namespace:reference-data--StringClass:Production:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-StringClass:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ActivityTypeID": {
           "type": "string",
           "title": "Activity Type ID",
           "description": "Used to describe if it belongs to a RunActivity or to a PullActivity",
+          "example": "namespace:reference-data--TubularAssemblyActivityType:RunTubular:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularAssemblyActivityType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ActivityTypeReasonDescription": {
           "type": "string",
           "title": "Activity Type Reason Description",
-          "description": "Used to describe the reason of Activity - such as cut/pull, pulling,\u2026"
+          "description": "Used to describe the reason of Activity - such as cut/pull, pulling,\u2026",
+          "example": "Isolate 8-1/2\" Hole Section"
         },
         "ArtificialLiftTypeID": {
           "type": "string",
           "title": "Artificial Lift Type ID",
-          "description": "Type of Artificial Lift used (could be \"Surface Pump\" / \"Submersible Pump\" / \"Gas Lift\"\u2026.)",
+          "description": "Type of Artificial Lift supported by the TubularAssembly where applicable E.g. could be \"Surface Pump\" / \"Submersible Pump\" / \"Gas Lift\", etc",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ArtificialLiftType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "LinerTypeID": {
           "type": "string",
           "title": "Liner Type ID",
-          "description": "This reference table describes the type of liner used in the borehole. For example, slotted, gravel packed or pre-perforated etc.",
+          "description": "This reference table describes the type of liner used in the borehole where applicable. For example, slotted, gravel packed or pre-perforated etc.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LinerType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "IsMixedString": {
           "type": "boolean",
           "title": "Is Mixed String",
-          "description": "True if the assembly is a mixed string. The length of the assembly may be made up of joints with different tensile strengths, or collapse resistance and yield strengths."
+          "description": "True if the assembly is a mixed string, else false. True where the Tubular Assembly is made up of joints with different Diameters, Weights, Grades, Connection, Tensile Strengths, Collapse Resistance or  Yield Strengths.",
+          "example": true
         },
         "IsInstalled": {
           "type": "boolean",
           "title": "Is Installed",
-          "description": "Indicates if the Assembly is currently downhole."
+          "description": "Indicates if the Tubular Assembly is currently downhole.",
+          "example": true
         },
         "TubularDirectionID": {
           "type": "string",
           "title": "Tubular Direction ID",
           "description": "Defines whether the sequence of child tubular components runs either top to bottom, or bottom to top.",
+          "example": "namespace:reference-data--TubularDirection:TopToBottom:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularDirection:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "TubularAssemblyNominalSize": {
           "type": "number",
           "title": "Tubular Assembly Nominal Size",
           "description": "Nominal size (diameter) describing the whole assembly, e.g. 9.625\", 12.25",
-          "example": "12.25 in",
+          "example": "7 in",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "TubularAssemblyTotalLength": {
           "type": "number",
           "title": "Tubular Assembly Total Length",
           "description": "Total Length of the whole assembly.",
+          "example": "1500 m",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "DriftDiameter": {
           "type": "number",
           "title": "DriftDiameter",
-          "description": "The drift diameter is the inside diameter (ID) that the pipe manufacturer guarantees per specifications. Note that the nominal inside diameter is not the same as the drift diameter but is always slightly larger. The drift diameter is used by the well planner to determine what size tools or casing strings can later be run through the casing, whereas the nominal inside diameter is used for fluid volume calculations such as mud circulating times and cement slurry placement calculations.",
+          "description": "The drift diameter is the inside diameter (ID) that the pipe manufacturer guarantees per specifications. The drift diameter is used by the well planner to determine what size tools or casing strings can later be run through the casing, whereas the nominal inside diameter is used for fluid volume calculations such as mud circulating times and cement slurry placement calculations. Note that the nominal inside diameter is not the same as the drift diameter but is always slightly larger.",
+          "example": "6.2 in",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "MinimumInnerDiameter": {
           "type": "number",
           "title": "Minimum Inner Diameter",
-          "description": "This is the minimum inner diameter of the whole assembly.",
+          "description": "This is the minimum inner diameter of the whole Tubular Assembly.",
+          "example": "6.125 in",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "PilotHoleSize": {
           "type": "number",
           "title": "Pilot Hole Size",
-          "description": "Diameter of the Pilot Hole",
+          "description": "Diameter of the Pilot Hole (drillstrings)",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "SeaFloorPenetrationLength": {
           "type": "number",
           "title": "Sea Floor Penetration Length",
-          "description": "the distance that the assembly has penetrated below the surface of the sea floor.",
+          "description": "The distance that the Tubular Assembly has penetrated below the surface of the sea floor.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "AssemblyTopMD": {
           "type": "number",
           "title": "Assembly Top MD",
-          "description": "the distance that the assembly has penetrated below the surface of the sea floor.",
+          "description": "The measured depth at the top of the Tubular Assembly",
+          "example": "4950 m",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "AssemblyBaseMD": {
           "type": "number",
           "title": "Assembly Base MD",
-          "description": "The measured depth of the base from the whole assembly",
+          "description": "The measured depth at the base (bottom) of the Tubular Assembly",
+          "example": "6450 m",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "AssemblyTopReportedTVD": {
           "type": "number",
           "title": "Assembly Top Reported TVD",
-          "description": "Depth of the top of the Assembly measured from the Well-Head",
+          "description": "True Vertical Depth of the top of the Assembly",
+          "example": "4800 m",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "AssemblyBaseReportedTVD": {
           "type": "number",
           "title": "Assembly Base Reported TVD",
-          "description": "Depth of the base of the Assembly measured from the Well-Head",
+          "description": "True Vertical Depth of the base of the Assembly",
+          "example": "6125 m",
           "x-osdu-frame-of-reference": "UOM:length"
         }
       }

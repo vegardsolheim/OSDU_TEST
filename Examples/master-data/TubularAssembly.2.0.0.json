@@ -39,8 +39,6 @@
         "VerticalMeasurement.VerticalMeasurement",
         "SuspensionPointMD",
         "TubularAssemblyTotalLength",
-        "DriftDiameter",
-        "MinimumInnerDiameter",
         "PilotHoleSize",
         "SeaFloorPenetrationLength",
         "AssemblyTopMD",
@@ -55,7 +53,9 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.0254,\"c\":1.0,\"d\":0.0},\"symbol\":\"in\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:in:",
       "propertyNames": [
-        "TubularAssemblyNominalSize"
+        "TubularAssemblyNominalSize",
+        "DriftDiameter",
+        "MinimumInnerDiameter"
       ]
     }
   ],
@@ -226,19 +226,19 @@
         "Comment": "This is free form text from reviewer, e.g. restrictions on use"
       }
     ],
-    "Name": "Example Name",
-    "ParentWellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-    "ParentAssemblyID": "namespace:master-data--TubularAssembly:SomeUniqueTubularAssemblyID:",
+    "Name": "7\" Production Casing",
+    "ParentWellboreID": "namespace:master-data--Wellbore:11000091175501:",
+    "ParentAssemblyID": "namespace:master-data--TubularAssembly:11000091175501.9_58Int:",
     "TubularAssemblyStatus": {
       "StatusTypeID": "namespace:reference-data--TubularAssemblyStatusType:Installed:",
-      "Description": "Example Description",
-      "Date": "2020-02-13T09:13:15.55Z"
+      "Description": "7\" RIH to 6450m to isolated Zone A.",
+      "Date": "2022-07-29T10:00:00.000Z"
     },
     "TubularAssemblyStates": [
       {
         "StatusTypeID": "namespace:reference-data--TubularAssemblyStatusType:Installed:",
-        "Description": "Example Description",
-        "Date": "2020-02-13T09:13:15.55Z"
+        "Description": "7\" RIH to 6450m to isolated Zone A.",
+        "Date": "2022-07-29T10:00:00.000Z"
       }
     ],
     "VerticalMeasurement": {
@@ -255,27 +255,27 @@
       "VerticalReferenceEntityID": "namespace:master-data--Rig:SomeUniqueRigID:",
       "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
     },
-    "SuspensionPointMD": 12345.6,
-    "TubularAssemblyNumber": 2,
-    "TubularAssemblyTypeID": "namespace:reference-data--TubularAssemblyType:CapillaryString:",
-    "StringClassID": "namespace:reference-data--StringClass:Drilling:",
+    "SuspensionPointMD": 4950.0,
+    "TubularAssemblyNumber": 3,
+    "TubularAssemblyTypeID": "namespace:reference-data--TubularAssemblyType:ProductionCasing:",
+    "StringClassID": "namespace:reference-data--StringClass:Production:",
     "ActivityTypeID": "namespace:reference-data--TubularAssemblyActivityType:RunTubular:",
-    "ActivityTypeReasonDescription": "Example Activity Type Reason Description",
+    "ActivityTypeReasonDescription": "Isolate 8-1/2\" Hole Section",
     "ArtificialLiftTypeID": "namespace:reference-data--ArtificialLiftType:NoArtificialLift:",
     "LinerTypeID": "namespace:reference-data--LinerType:Slotted:",
     "IsMixedString": true,
     "IsInstalled": true,
-    "TubularDirectionID": "namespace:reference-data--TubularDirection:TopDown:",
-    "TubularAssemblyNominalSize": 12.25,
-    "TubularAssemblyTotalLength": 12345.6,
-    "DriftDiameter": 12345.6,
-    "MinimumInnerDiameter": 12345.6,
+    "TubularDirectionID": "namespace:reference-data--TubularDirection:TopToBottom:",
+    "TubularAssemblyNominalSize": 7.0,
+    "TubularAssemblyTotalLength": 1500.0,
+    "DriftDiameter": 6.2,
+    "MinimumInnerDiameter": 6.125,
     "PilotHoleSize": 12345.6,
     "SeaFloorPenetrationLength": 12345.6,
-    "AssemblyTopMD": 12345.6,
-    "AssemblyBaseMD": 12345.6,
-    "AssemblyTopReportedTVD": 12345.6,
-    "AssemblyBaseReportedTVD": 12345.6,
+    "AssemblyTopMD": 4950.0,
+    "AssemblyBaseMD": 6450.0,
+    "AssemblyTopReportedTVD": 4800.0,
+    "AssemblyBaseReportedTVD": 6125.0,
     "ExtensionProperties": {}
   }
 }
