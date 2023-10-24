@@ -605,11 +605,11 @@
                     "x-osdu-attribution-authority": "PPDM",
                     "x-osdu-attribution-publication": "SERVICE_QUALITY",
                     "x-osdu-attribution-revision": "3.9",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ServiceQualityType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BusinessAssociateServiceQualityType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
                         "GroupType": "reference-data",
-                        "EntityType": "ServiceQualityType"
+                        "EntityType": "BusinessAssociateServiceQualityType"
                       }
                     ]
                   }

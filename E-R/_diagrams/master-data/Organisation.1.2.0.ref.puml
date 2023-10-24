@@ -256,6 +256,7 @@ BitReasonPulled  →  NameAlias[].DefinitionOrganisationID
 BitType  →  NameAlias[].DefinitionOrganisationID
 BottomHolePressureType  →  NameAlias[].DefinitionOrganisationID
 BoundaryRelationType  →  NameAlias[].DefinitionOrganisationID
+BusinessAssociateServiceQualityType  →  NameAlias[].DefinitionOrganisationID
 BusinessAssociateServiceType  →  NameAlias[].DefinitionOrganisationID
 BusinessAssociateStatusType  →  NameAlias[].DefinitionOrganisationID
 CalculationMethodType  →  NameAlias[].DefinitionOrganisationID
@@ -516,7 +517,6 @@ SeismicTraceSortOrder  →  NameAlias[].DefinitionOrganisationID
 SeismicWaveType  →  NameAlias[].DefinitionOrganisationID
 SequenceStratigraphicSchemaType  →  NameAlias[].DefinitionOrganisationID
 SequenceStratigraphySurfaceType  →  NameAlias[].DefinitionOrganisationID
-ServiceQualityType  →  NameAlias[].DefinitionOrganisationID
 SidewallCoreType  →  NameAlias[].DefinitionOrganisationID
 SoilGasAnalysisType  →  NameAlias[].DefinitionOrganisationID
 SoilGasApplication  →  NameAlias[].DefinitionOrganisationID

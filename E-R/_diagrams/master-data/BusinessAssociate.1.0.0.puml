@@ -122,7 +122,7 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.PreviousStates[].StatusTypeID" → BusinessAssociateStatusType
 ==
-"data.Services[].ServiceQualityTypeID" → ServiceQualityType
+"data.Services[].ServiceQualityTypeID" → BusinessAssociateServiceQualityType
 "data.Services[].ServiceTypeID" → BusinessAssociateServiceType
 ==
 "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem

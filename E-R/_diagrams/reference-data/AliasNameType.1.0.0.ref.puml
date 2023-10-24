@@ -142,6 +142,7 @@ BitReasonPulled  →  NameAlias[].AliasNameTypeID
 BitType  →  NameAlias[].AliasNameTypeID
 BottomHolePressureType  →  NameAlias[].AliasNameTypeID
 BoundaryRelationType  →  NameAlias[].AliasNameTypeID
+BusinessAssociateServiceQualityType  →  NameAlias[].AliasNameTypeID
 BusinessAssociateServiceType  →  NameAlias[].AliasNameTypeID
 BusinessAssociateStatusType  →  NameAlias[].AliasNameTypeID
 CalculationMethodType  →  NameAlias[].AliasNameTypeID
@@ -402,7 +403,6 @@ SeismicTraceSortOrder  →  NameAlias[].AliasNameTypeID
 SeismicWaveType  →  NameAlias[].AliasNameTypeID
 SequenceStratigraphicSchemaType  →  NameAlias[].AliasNameTypeID
 SequenceStratigraphySurfaceType  →  NameAlias[].AliasNameTypeID
-ServiceQualityType  →  NameAlias[].AliasNameTypeID
 SidewallCoreType  →  NameAlias[].AliasNameTypeID
 SoilGasAnalysisType  →  NameAlias[].AliasNameTypeID
 SoilGasApplication  →  NameAlias[].AliasNameTypeID

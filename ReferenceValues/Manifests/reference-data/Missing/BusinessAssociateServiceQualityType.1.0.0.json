@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--ServiceQualityType:Excellent",
-      "kind": "osdu:wks:reference-data--ServiceQualityType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--BusinessAssociateServiceQualityType:Excellent",
+      "kind": "osdu:wks:reference-data--BusinessAssociateServiceQualityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -23,13 +23,13 @@
       "data": {
         "Name": "Excellent",
         "Code": "Excellent",
-        "Source": "Workbook ReferenceValues/Authoring/ServiceQualityType.1.0.0.xlsx; commit SHA 9c68d2b2.",
-        "CommitDate": "2023-10-16T16:01:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.0.0.xlsx; commit SHA 26f8114a.",
+        "CommitDate": "2023-10-24T15:12:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ServiceQualityType:Good",
-      "kind": "osdu:wks:reference-data--ServiceQualityType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--BusinessAssociateServiceQualityType:Good",
+      "kind": "osdu:wks:reference-data--BusinessAssociateServiceQualityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -49,13 +49,13 @@
       "data": {
         "Name": "Good",
         "Code": "Good",
-        "Source": "Workbook ReferenceValues/Authoring/ServiceQualityType.1.0.0.xlsx; commit SHA 9c68d2b2.",
-        "CommitDate": "2023-10-16T16:01:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.0.0.xlsx; commit SHA 26f8114a.",
+        "CommitDate": "2023-10-24T15:12:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ServiceQualityType:Satisfactory",
-      "kind": "osdu:wks:reference-data--ServiceQualityType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--BusinessAssociateServiceQualityType:Satisfactory",
+      "kind": "osdu:wks:reference-data--BusinessAssociateServiceQualityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -75,13 +75,13 @@
       "data": {
         "Name": "Satisfactory",
         "Code": "Satisfactory",
-        "Source": "Workbook ReferenceValues/Authoring/ServiceQualityType.1.0.0.xlsx; commit SHA 9c68d2b2.",
-        "CommitDate": "2023-10-16T16:01:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.0.0.xlsx; commit SHA 26f8114a.",
+        "CommitDate": "2023-10-24T15:12:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ServiceQualityType:Poor",
-      "kind": "osdu:wks:reference-data--ServiceQualityType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--BusinessAssociateServiceQualityType:Poor",
+      "kind": "osdu:wks:reference-data--BusinessAssociateServiceQualityType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -101,8 +101,8 @@
       "data": {
         "Name": "Poor",
         "Code": "Poor",
-        "Source": "Workbook ReferenceValues/Authoring/ServiceQualityType.1.0.0.xlsx; commit SHA 9c68d2b2.",
-        "CommitDate": "2023-10-16T16:01:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.0.0.xlsx; commit SHA 26f8114a.",
+        "CommitDate": "2023-10-24T15:12:49+00:00"
       }
     }
   ]

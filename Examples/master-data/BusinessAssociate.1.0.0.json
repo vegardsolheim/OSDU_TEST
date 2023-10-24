@@ -293,7 +293,7 @@
         "EffectiveDate": "2020-02-13",
         "TerminationDate": "2020-02-13",
         "Remark": "Example Remark",
-        "ServiceQualityTypeID": "namespace:reference-data--ServiceQualityType:Excellent:"
+        "ServiceQualityTypeID": "namespace:reference-data--BusinessAssociateServiceQualityType:Excellent:"
       }
     ],
     "Person": {

@@ -111,6 +111,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [BitType.1.0.1](../reference-data/BitType.1.0.1.md) | allOf | one |  |
 | Included by | [BottomHolePressureType.1.0.0](../reference-data/BottomHolePressureType.1.0.0.md) | allOf | one |  |
 | Included by | [BoundaryRelationType.1.0.0](../reference-data/BoundaryRelationType.1.0.0.md) | allOf | one |  |
+| Included by | [BusinessAssociateServiceQualityType.1.0.0](../reference-data/BusinessAssociateServiceQualityType.1.0.0.md) | allOf | one |  |
 | Included by | [BusinessAssociateServiceType.1.0.0](../reference-data/BusinessAssociateServiceType.1.0.0.md) | allOf | one |  |
 | Included by | [BusinessAssociateStatusType.1.0.0](../reference-data/BusinessAssociateStatusType.1.0.0.md) | allOf | one |  |
 | Included by | [CalculationMethodType.1.0.0](../reference-data/CalculationMethodType.1.0.0.md) | allOf | one |  |
@@ -409,7 +410,6 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SeismicWaveType.1.0.1](../reference-data/SeismicWaveType.1.0.1.md) | allOf | one |  |
 | Included by | [SequenceStratigraphicSchemaType.1.0.0](../reference-data/SequenceStratigraphicSchemaType.1.0.0.md) | allOf | one |  |
 | Included by | [SequenceStratigraphySurfaceType.1.0.0](../reference-data/SequenceStratigraphySurfaceType.1.0.0.md) | allOf | one |  |
-| Included by | [ServiceQualityType.1.0.0](../reference-data/ServiceQualityType.1.0.0.md) | allOf | one |  |
 | Included by | [SidewallCoreType.1.0.0](../reference-data/SidewallCoreType.1.0.0.md) | allOf | one |  |
 | Included by | [SidewallCoreType.1.0.1](../reference-data/SidewallCoreType.1.0.1.md) | allOf | one |  |
 | Included by | [SoilGasAnalysisType.1.0.0](../reference-data/SoilGasAnalysisType.1.0.0.md) | allOf | one |  |

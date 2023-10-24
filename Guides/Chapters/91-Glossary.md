@@ -230,6 +230,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Business Associate**<br>
   (OSDU entity type **BusinessAssociate** in group-type master-data) Description: _A legal or administrative body, person, institution, or company, or any of its divisions._<br>
     &rarr; _OSDU types/schemas:_ [master-data--BusinessAssociate](../../E-R/master-data/BusinessAssociate.1.0.0.md)
+<a name="Business-Associate-Service-Quality-Type"></a>
+* **Business Associate Service Quality Type**<br>
+  (OSDU entity type **BusinessAssociateServiceQualityType** in group-type reference-data) Description: _Service Quality is the perspective of the customer on the reliability or other factors about the performance of a business associate._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BusinessAssociateServiceQualityType](../../E-R/reference-data/BusinessAssociateServiceQualityType.1.0.0.md)
 <a name="Business-Associate-Service-Type"></a>
 * **Business Associate Service Type**<br>
   (OSDU entity type **BusinessAssociateServiceType** in group-type reference-data) Description: _The service that a business associate provides. For example well logging, drilling, application development._<br>
@@ -526,10 +530,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Coordinate-Reference-System-CRS"></a>
 * **Coordinate Reference System (CRS)**
   * **Coordinate Reference System (CRS)**<br>
-    (IOGP/EPSG) Coordinate system that is related to an object by a datum.
-      1. Note: for 'geodetic datum' and 'vertical datum', the object will be the Earth.
-      2. Note: 'coordinate reference system' is normally abbreviated to CRS.
-      3. Note: types of CRS distinguished in ISO 19111 are: 'geodetic CRS', 'projected CRS', 'vertical CRS', and 'engineering CRS'. In the EPSG Dataset 'geodetic CRS' is sub-divided into 'geocentric CRS', 'geographic 3D CRS', and 'geographic 2D CRS'.
+    (IOGP/EPSG) Coordinate system that is related to an object by a datum.      1. Note: for 'geodetic datum' and 'vertical datum', the object will be the Earth.      2. Note: 'coordinate reference system' is normally abbreviated to CRS.      3. Note: types of CRS distinguished in ISO 19111 are: 'geodetic CRS', 'projected CRS', 'vertical CRS', and 'engineering CRS'. In the EPSG Dataset 'geodetic CRS' is sub-divided into 'geocentric CRS', 'geographic 3D CRS', and 'geographic 2D CRS'.
   * **Coordinate Reference System (CRS)**<br>
     (OSDU) Along the IOGP/EPSG definition of Coordinate Reference System, in OSDU represented as a reference-data schema and their values or records.<br>
       &rarr; _Schema Usage Guide:_ [4.3.3 Conventions for CoordinateReferenceSystem and CoordinateTransformation](04-FrameOfReference.md#433-conventions-for-coordinatereferencesystem-and-coordinatetransformation)   <br>&rarr; _OSDU types/schemas:_ [reference-data--CoordinateReferenceSystem](../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md)
@@ -2440,10 +2441,6 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Sequence Stratigraphy Surface Type**<br>
   (OSDU entity type **SequenceStratigraphySurfaceType** in group-type reference-data) Description: _Describes the horizon sequence stratigraphic information (flooding, ravinement, maximum flooding, transgressive)._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SequenceStratigraphySurfaceType](../../E-R/reference-data/SequenceStratigraphySurfaceType.1.0.0.md)
-<a name="Service-Quality-Type"></a>
-* **Service Quality Type**<br>
-  (OSDU entity type **ServiceQualityType** in group-type reference-data) Description: _A code indicating the quality of service received from this service, for example, Excellent, Fair, Good, Poor._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ServiceQualityType](../../E-R/reference-data/ServiceQualityType.1.0.0.md)
 <a name="Set"></a>
 * **Set**<br>
   (PPDM) A Set is a logical collection of things or concepts that are grouped for a described purpose. For each reference list, the purpose that binds them into a set should be described.A set of characteristics that describe roads. Components may comprise a set.

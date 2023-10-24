@@ -22,19 +22,19 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "ServiceQualityType Referenced-by View" <<rectangle>>
+package "BusinessAssociateServiceQualityType Referenced-by View" <<rectangle>>
 {
-class "<size:16>ServiceQualityType</size>" as ServiceQualityType <<reference-data>>
+class "<size:16>BusinessAssociateServiceQualityType</size>" as BusinessAssociateServiceQualityType <<reference-data>>
 left to right direction
-class "ServiceQualityType" <<reference-data>>
+class "BusinessAssociateServiceQualityType" <<reference-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
 class "BusinessAssociate" <<master-data>> {
 Services[].ServiceQualityTypeID
 }
 }
-"MasterData" -->  "ServiceQualityType"
+"MasterData" -->  "BusinessAssociateServiceQualityType"
 abstract "AbstractReferenceType" <<Abstraction>>
-"ServiceQualityType" -right-|>  "AbstractReferenceType"
+"BusinessAssociateServiceQualityType" -right-|>  "AbstractReferenceType"
 }
 @enduml

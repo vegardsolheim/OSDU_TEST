@@ -22,12 +22,12 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "ServiceQualityType Outgoing Relationships View" <<rectangle>>
+package "BusinessAssociateServiceQualityType Outgoing Relationships View" <<rectangle>>
 {
-class "<size:16>ServiceQualityType</size>" as ServiceQualityType <<reference-data>>
+class "<size:16>BusinessAssociateServiceQualityType</size>" as BusinessAssociateServiceQualityType <<reference-data>>
 class "Organisation" <<master-data>>
 abstract "NameAlias[]" <<nested array>>
-"ServiceQualityType" *-- "*" "NameAlias[]"
+"BusinessAssociateServiceQualityType" *-- "*" "NameAlias[]"
 "NameAlias[]" --> "1" "Organisation" : "DefinitionOrganisationID"
 
 class "Reference Data Relationships" <<reference-data>> {
@@ -35,8 +35,8 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.NameAlias[].AliasNameTypeID" → AliasNameType
 "data.NameAlias[].DefinitionOrganisationID" → StandardsOrganisation
 }
-"ServiceQualityType" .up.> "Reference Data Relationships"
+"BusinessAssociateServiceQualityType" .up.> "Reference Data Relationships"
 abstract "AbstractReferenceType" <<Abstraction>>
-"ServiceQualityType" -right-|>  "AbstractReferenceType"
+"BusinessAssociateServiceQualityType" -right-|>  "AbstractReferenceType"
 }
 @enduml

@@ -1965,6 +1965,9 @@
   "osdu:wks:reference-data--BoundaryRelationType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--BusinessAssociateServiceQualityType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--BusinessAssociateServiceType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -2887,9 +2890,6 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--SequenceStratigraphySurfaceType:1.0.0": {
-    "data.NameAlias[]": "nested"
-  },
-  "osdu:wks:reference-data--ServiceQualityType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--SidewallCoreType:1.0.0": {

@@ -282,6 +282,7 @@ Total number of schemas in this group-type: 375
 * [BitType.1.0.1](reference-data/BitType.1.0.1.md) &mdash; _The general type of drilling bit used to create a wellbore interval._
 * [BottomHolePressureType.1.0.0](reference-data/BottomHolePressureType.1.0.0.md) &mdash; _The Method used to calculate or measure bottomhole pressure during perforation job._
 * [BoundaryRelationType.1.0.0](reference-data/BoundaryRelationType.1.0.0.md) &mdash; _Describes the boundary relation of a body with surrounding stratigraphic units: unconformable, conformable_
+* [BusinessAssociateServiceQualityType.1.0.0](reference-data/BusinessAssociateServiceQualityType.1.0.0.md) &mdash; _Service Quality is the perspective of the customer on the reliability or other factors about the performance of a business associate._
 * [BusinessAssociateServiceType.1.0.0](reference-data/BusinessAssociateServiceType.1.0.0.md) &mdash; _The service that a business associate provides. For example well logging, drilling, application development._
 * [BusinessAssociateStatusType.1.0.0](reference-data/BusinessAssociateStatusType.1.0.0.md) &mdash; _The current status of the Business Associate, such as Active, In Receivership, Sold, Merged._
 * [CalculationMethodType.1.0.0](reference-data/CalculationMethodType.1.0.0.md) &mdash; _The method to calculate a wellbore path from the discrete station measurements of a wellbore directional survey._
@@ -544,7 +545,6 @@ Total number of schemas in this group-type: 375
 * [SeismicWaveType.1.0.1](reference-data/SeismicWaveType.1.0.1.md) &mdash; _The kind of elastic wave resulting from a seismic energy impulse._
 * [SequenceStratigraphicSchemaType.1.0.0](reference-data/SequenceStratigraphicSchemaType.1.0.0.md) &mdash; _Sequence Stratigraphic Schema type, valid if Stratigraphic Column role type is set to Chronostratigraphic_
 * [SequenceStratigraphySurfaceType.1.0.0](reference-data/SequenceStratigraphySurfaceType.1.0.0.md) &mdash; _Describes the horizon sequence stratigraphic information (flooding, ravinement, maximum flooding, transgressive)._
-* [ServiceQualityType.1.0.0](reference-data/ServiceQualityType.1.0.0.md) &mdash; _A code indicating the quality of service received from this service, for example, Excellent, Fair, Good, Poor._
 * [SidewallCoreType.1.0.1](reference-data/SidewallCoreType.1.0.1.md) &mdash; _A type of sidewall core based on the method of collection._
 * [SoilGasAnalysisType.1.0.0](reference-data/SoilGasAnalysisType.1.0.0.md) &mdash; _Analytical method used by laboratory to complete soil gas analysis testing_
 * [SoilGasApplication.1.0.0](reference-data/SoilGasApplication.1.0.0.md) &mdash; _The soil gas application or situational setting that the data is being used for or acquired within. Examples include carbon capture & storage, depleted oil or gas field, water reservoir, producing oil or gas, fracking, etc_

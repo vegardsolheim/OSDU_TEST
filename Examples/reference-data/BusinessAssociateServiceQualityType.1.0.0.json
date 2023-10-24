@@ -1,6 +1,6 @@
 {
-  "id": "namespace:reference-data--ServiceQualityType:52fec51c-2315-58ad-814e-78b4a0d911a7",
-  "kind": "osdu:wks:reference-data--ServiceQualityType:1.0.0",
+  "id": "namespace:reference-data--BusinessAssociateServiceQualityType:e9556b3a-4d51-5f23-a2b9-7a34f6e18934",
+  "kind": "osdu:wks:reference-data--BusinessAssociateServiceQualityType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

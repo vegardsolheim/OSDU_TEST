@@ -4,36 +4,36 @@
 
 [[_TOC_]]
 
-# ServiceQualityType [Status: Pending]
-A code indicating the quality of service received from this service, for example, Excellent, Fair, Good, Poor.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ServiceQualityType:1.0.0`
+# BusinessAssociateServiceQualityType [Status: Pending]
+Service Quality is the perspective of the customer on the reliability or other factors about the performance of a business associate.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--BusinessAssociateServiceQualityType:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [ServiceQualityType.1.0.0.xlsx](../../ReferenceValues/Authoring/ServiceQualityType.1.0.0.xlsx)
-* Link to &rarr; Proposal workbook [schema-ServiceQualityType.1.0.0.xlsx](../../Proposals/reference-data/schema-ServiceQualityType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema ServiceQualityType.1.0.0.json](../../Authoring/reference-data/ServiceQualityType.1.0.0.json)
-* Link to &rarr; [Generated Schema ServiceQualityType.1.0.0.json](../../Generated/reference-data/ServiceQualityType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ServiceQualityType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ServiceQualityType.1.0.0.json)
-* Link to &rarr; [Example Record ServiceQualityType.1.0.0.json](../../Examples/reference-data/ServiceQualityType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Reference value workbook [BusinessAssociateServiceQualityType.1.0.0.xlsx](../../ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.0.0.xlsx)
+* Link to &rarr; Proposal workbook [schema-BusinessAssociateServiceQualityType.1.0.0.xlsx](../../Proposals/reference-data/schema-BusinessAssociateServiceQualityType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema BusinessAssociateServiceQualityType.1.0.0.json](../../Authoring/reference-data/BusinessAssociateServiceQualityType.1.0.0.json)
+* Link to &rarr; [Generated Schema BusinessAssociateServiceQualityType.1.0.0.json](../../Generated/reference-data/BusinessAssociateServiceQualityType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource BusinessAssociateServiceQualityType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/BusinessAssociateServiceQualityType.1.0.0.json)
+* Link to &rarr; [Example Record BusinessAssociateServiceQualityType.1.0.0.json](../../Examples/reference-data/BusinessAssociateServiceQualityType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# E-R Diagrams ServiceQualityType
+# E-R Diagrams BusinessAssociateServiceQualityType
 
 
-## Outgoing Relationships for ServiceQualityType
+## Outgoing Relationships for BusinessAssociateServiceQualityType
 
-![ServiceQualityType](../_diagrams/reference-data/ServiceQualityType.1.0.0.png)
+![BusinessAssociateServiceQualityType](../_diagrams/reference-data/BusinessAssociateServiceQualityType.1.0.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## ServiceQualityType Referenced by other Entities
+## BusinessAssociateServiceQualityType Referenced by other Entities
 
-![ServiceQualityType](../_diagrams/reference-data/ServiceQualityType.1.0.0.ref.png)
+![BusinessAssociateServiceQualityType](../_diagrams/reference-data/BusinessAssociateServiceQualityType.1.0.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -47,14 +47,14 @@ A code indicating the quality of service received from this service, for example
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# ServiceQualityType Properties
+# BusinessAssociateServiceQualityType Properties
 
-## 1. Table of ServiceQualityType System Properties (Version 1.0.0)
+## 1. Table of BusinessAssociateServiceQualityType System Properties (Version 1.0.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-ServiceQualityType:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--ServiceQualityType:52fec51c-2315-58ad-814e-78b4a0d911a7|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:reference-data--ServiceQualityType:1.0.0|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-BusinessAssociateServiceQualityType:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--BusinessAssociateServiceQualityType:e9556b3a-4d51-5f23-a2b9-7a34f6e18934|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:reference-data--BusinessAssociateServiceQualityType:1.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -76,7 +76,7 @@ A code indicating the quality of service received from this service, for example
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of ServiceQualityType Data Properties, Section AbstractCommonResources
+## 2. Table of BusinessAssociateServiceQualityType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -85,7 +85,7 @@ A code indicating the quality of service received from this service, for example
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 3. Table of ServiceQualityType Data Properties, Section AbstractReferenceType
+## 3. Table of BusinessAssociateServiceQualityType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -109,7 +109,7 @@ A code indicating the quality of service received from this service, for example
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 4. Table of ServiceQualityType Data Properties, Section IndividualProperties
+## 4. Table of BusinessAssociateServiceQualityType Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -118,7 +118,7 @@ A code indicating the quality of service received from this service, for example
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of ServiceQualityType Data Properties, Section ExtensionProperties
+## 5. Table of BusinessAssociateServiceQualityType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -127,26 +127,26 @@ A code indicating the quality of service received from this service, for example
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ServiceQualityType.1.0.0
+# Reference Values for BusinessAssociateServiceQualityType.1.0.0
 
 * Status: Authoring
-* Governance: LOCAL
+* Governance: Missing
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ServiceQualityType](../../ReferenceValues/Manifests/reference-data/LOCAL/ServiceQualityType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ServiceQualityType.1.0.0.xlsx](../../ReferenceValues/Authoring/ServiceQualityType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [BusinessAssociateServiceQualityType](../../ReferenceValues/Manifests/reference-data/Missing/BusinessAssociateServiceQualityType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [BusinessAssociateServiceQualityType.1.0.0.xlsx](../../ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.0.0.xlsx).
 
-|`id` with prefix `namespace:reference-data--ServiceQualityType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--BusinessAssociateServiceQualityType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Excellent|Excellent|Excellent|-|-|Workbook ReferenceValues/Authoring/ServiceQualityType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
-|Good|Good|Good|-|-|Workbook ReferenceValues/Authoring/ServiceQualityType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
-|Poor|Poor|Poor|-|-|Workbook ReferenceValues/Authoring/ServiceQualityType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
-|Satisfactory|Satisfactory|Satisfactory|-|-|Workbook ReferenceValues/Authoring/ServiceQualityType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
+|Excellent|Excellent|Excellent|-|-|Workbook ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.0.0.xlsx; commit SHA 26f8114a.|2023-10-24T15:12:49+00:00|
+|Good|Good|Good|-|-|Workbook ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.0.0.xlsx; commit SHA 26f8114a.|2023-10-24T15:12:49+00:00|
+|Poor|Poor|Poor|-|-|Workbook ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.0.0.xlsx; commit SHA 26f8114a.|2023-10-24T15:12:49+00:00|
+|Satisfactory|Satisfactory|Satisfactory|-|-|Workbook ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.0.0.xlsx; commit SHA 26f8114a.|2023-10-24T15:12:49+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# ServiceQualityType.1.0.0 Usage
+# BusinessAssociateServiceQualityType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
