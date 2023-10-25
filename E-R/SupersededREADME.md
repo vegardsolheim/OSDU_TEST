@@ -79,7 +79,7 @@ Total number of schemas in this group-type: 5
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 88
+Total number of schemas in this group-type: 89
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -129,6 +129,7 @@ Total number of schemas in this group-type: 88
 * [ReferenceLevel.1.0.0](master-data/ReferenceLevel.1.0.0.md) &mdash; _A reference level or horizontal reference surface, which can be re-used by many other entities. The area of use is indicated by data.SpatialLocation - as a polygon or as a point if used in context of a Well or Wellbore._
 * [Reservoir.0.0.0](master-data/Reservoir.0.0.0.md) &mdash; _Preliminary placeholder for the Reservoir schema._
 * [Reservoir.1.0.0](master-data/Reservoir.1.0.0.md) &mdash; _A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal._
+* [Reservoir.1.1.0](master-data/Reservoir.1.1.0.md) &mdash; _A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal._
 * [ReservoirSegment.0.0.0](master-data/ReservoirSegment.0.0.0.md) &mdash; _Preliminary placeholder for the ReservoirSegment schema._
 * [ReservoirSegment.1.0.0](master-data/ReservoirSegment.1.0.0.md) &mdash; _A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.A comprehensive set of Segments can be built with a PersistedCollection._
 * [Rig.1.0.0](master-data/Rig.1.0.0.md) &mdash; _Definition of a drilling rig._
