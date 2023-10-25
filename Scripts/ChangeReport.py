@@ -155,35 +155,38 @@ class MigrationGuide(object):
         return path_or_kind
 
     @staticmethod
-    def update_guide(entity: str, md_path: str, force=False):
+    def update_guide(new_entity: str, old_md_path: str, force=False):
         if not EntityDependencies.ENTITY_DEPENDENCIES:
             EntityDependencies()
-        superseded = EntityDependencies.ENTITY_DEPENDENCIES.get(entity, {}).get(Constants.SUPERSEDED_BY)
+        superseded = EntityDependencies.ENTITY_DEPENDENCIES.get(new_entity, {}).get(Constants.SUPERSEDED_BY)
         if not superseded and force:
-            superseded = entity
+            superseded = new_entity
         if superseded not in EntityDependencies.ENTITY_DEPENDENCIES:  # happens for merged reference value lists
             return
-        if superseded and (superseded != entity or force):
-            folder = os.path.join(os.path.dirname(os.path.dirname(md_path)),
+        if superseded and (superseded != new_entity or force):
+            folder = os.path.join(os.path.dirname(os.path.dirname(old_md_path)),
                                   superseded.split(Constants.SEPARATOR_UNESCAPED)[0])
-            ev = os.path.basename(md_path)
-            gt = os.path.basename(os.path.dirname(md_path))
+            ev = os.path.basename(old_md_path)
+            gt = os.path.basename(os.path.dirname(old_md_path))
             migration_guide = MigrationGuide.__find_migration_guide(f'{gt}{Constants.SEPARATOR_UNESCAPED}{ev}', force)
             if not MigrationGuide.__is_in_current_milestone(migration_guide) and not force:
                 return  # we keep old migration guides untouched
             if not os.path.isfile(migration_guide):  # changes to reference values,
-                base_name = os.path.basename(md_path)
-                mg = MigrationGuide(md_path, md_path)
+                base_name = os.path.basename(old_md_path)
+                new_md_path = os.path.dirname(os.path.dirname(old_md_path))
+                new_md_path = os.path.join(new_md_path, new_entity.split(Constants.SEPARATOR_UNESCAPED)[0],
+                                           f'{new_entity.split(Constants.SEPARATOR_UNESCAPED)[-1]}.md')
+                mg = MigrationGuide(old_md_path, new_md_path)
                 mg.__create_template(f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{base_name}',
-                                     base_name)
+                                     f'{new_entity}.md')
             version = '.'.join(superseded.split(Constants.SEPARATOR_UNESCAPED)[-1].split('.')[-3:])
-            entity = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(EntityDependencies.ENTITY_NAME)
-            MigrationGuide.CURRENT_ENTITY = entity
-            superseded_md_path = os.path.join(folder, f'{entity}.{version}.md')
+            new_entity = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(EntityDependencies.ENTITY_NAME)
+            MigrationGuide.CURRENT_ENTITY = new_entity
+            superseded_md_path = os.path.join(folder, f'{new_entity}.{version}.md')
             if os.path.isfile(superseded_md_path):
-                old_property_doc, old_info = MigrationGuide.__read_property_doc(md_path,
+                old_property_doc, old_info = MigrationGuide.__read_property_doc(old_md_path,
                                                                                 Constants.REPORT_COLUMNS,
-                                                                                md_path)
+                                                                                old_md_path)
                 new_property_doc, new_info = MigrationGuide.__read_property_doc(superseded_md_path,
                                                                                 Constants.REPORT_COLUMNS,
                                                                                 superseded_md_path)
@@ -308,6 +311,7 @@ class MigrationGuide(object):
             lines = path_or_list
         else:
             lines = Utility.load_md(path_or_list)
+        name = MigrationGuide.__entity_name_from_md(er_path)
         description_found = False
         for i, line in enumerate(lines):
             if line.startswith(MigrationGuide.AUTO_UPDATE_SETTING):
@@ -326,7 +330,7 @@ class MigrationGuide(object):
                     line = MigrationGuide.__adjust_relative_path(line, er_path) if er_path else line
                     key = parts[1].replace(Constants.STRIKE, '').split(' ')[0]
                     result[key] = line
-            elif line.startswith(f'# {MigrationGuide.CURRENT_ENTITY}') and not description_found:
+            elif line.startswith(f'# {name}') and not description_found:
                 info['Description'] = (
                     'No description.'
                     if lines[i + 1].startswith('* Source')
@@ -336,6 +340,10 @@ class MigrationGuide(object):
             elif line.startswith(MigrationGuide.GOVERNANCE_KEY):
                 info['Governance'] = line.replace(MigrationGuide.GOVERNANCE_KEY, '')
         return result, info
+
+    @staticmethod
+    def __entity_name_from_md(md: Union[str, None]) -> str:
+        return '.'.join(os.path.basename(md).split('.')[:-4]) if md else MigrationGuide.CURRENT_ENTITY
 
     @staticmethod
     def __adjust_relative_path(line: str, er_path: str) -> str:
@@ -970,9 +978,4 @@ class ChangeReport(object):
 
 
 if __name__ == '__main__':
-    # MigrationGuide('osdu:wks:work-product-component--FormationIntegrityTest:1.1.0', 'osdu:wks:work-product-component--FormationIntegrityTest:1.2.0')
-    # MigrationGuide.update_guide('work-product-component--FormationIntegrityTest.1.1.0',
-    #                             'C:\\Users\\gehrmann\\git_repos\\PyCharm\\osdu-schema\\E-R\\work-product-component\\FormationIntegrityTest.1.1.0.md', True)
-    MigrationGuide.update_guide('work-product-component--TubularAssembly.1.3.0',
-                                '/Users/tomg/PycharmProjects/schema/E-R/work-product-component/TubularAssembly.1.3.0.md')
-    # ChangeReport.update_change_report_links()
+    MigrationGuide.milestone_readme()

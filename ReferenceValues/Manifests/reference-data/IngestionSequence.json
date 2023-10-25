@@ -1539,7 +1539,7 @@
     "kind": "reference-data--SampleAnalysisFamily:1.0.0",
     "Key": "SampleAnalysisFamily.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisFamily.1.0.0.json",
-    "LastCommitDate": "2023-10-06T07:08:51+00:00"
+    "LastCommitDate": "2023-10-11T13:33:25+00:00"
   },
   {
     "kind": "reference-data--SampleAnalysisSubFamily:1.0.0",
@@ -1551,7 +1551,7 @@
     "kind": "reference-data--SampleAnalysisType:1.0.0",
     "Key": "SampleAnalysisType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisType.1.0.0.json",
-    "LastCommitDate": "2023-10-06T07:32:17+00:00"
+    "LastCommitDate": "2023-10-11T13:33:25+00:00"
   },
   {
     "kind": "reference-data--SampleOrientationType:1.0.0",
@@ -1923,7 +1923,7 @@
     "kind": "reference-data--TubularUmbilicalType:1.0.0",
     "Key": "TubularUmbilicalType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/TubularUmbilicalType.1.0.0.json",
-    "LastCommitDate": "2021-03-16T11:23:02+01:00"
+    "LastCommitDate": "2023-10-20T07:58:19+00:00"
   },
   {
     "kind": "reference-data--UnitOfMeasureConfiguration:1.0.0",

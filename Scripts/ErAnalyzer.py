@@ -5,6 +5,7 @@ from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
 from Scripts.Report import Report
+from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.IndexerHintsReport import IndexerHintsReport
 from Scripts.SupportedFormatsReport import SupportedFormatsReport
@@ -20,6 +21,7 @@ from Scripts.ErDiagram import SimpleErDiagram, ErDefinition
 from Scripts.EntityInfo import EntityInfo
 from Scripts.LocalRepo import LocalRepo
 from Scripts.ChangeReport import ChangeReport, MigrationGuide
+from Scripts.ReferenceValueExamples import ReferenceValueExamples
 
 
 class ErAnalyzerArguments(argparse.Namespace):
@@ -109,15 +111,26 @@ class ErAnalyzer(object):
         supported_formats.create_report()
         Logger.report(report_spelling=False)
         MigrationGuide.milestone_readme()
+        if Report.COMMUNITY_LINK:
+            ReferenceValueExamples.reference_value_inventory()
 
     def __create_e_r_diagrams(self, entities: list):
         ErDefinition.reset()
         for entity in entities:
             print(f'Working on E-R for {entity}')
             self.abstract_type = entity.startswith('Abstract')
-            kind = self.entity_dependencies.get(entity, {}).get(Constants.SYS_KIND)
-            SimpleErDiagram.related_entities(kind).save_puml()
-            SimpleErDiagram.referencing_entities(kind).save_puml()
+            if kind := self.entity_dependencies.get(entity, {}).get(Constants.SYS_KIND):
+                SimpleErDiagram.related_entities(kind).save_puml()
+                SimpleErDiagram.referencing_entities(kind).save_puml()
+            else:
+                gt = entity.split(Constants.SEPARATOR_UNESCAPED)[0]
+                et = f'schema-{entity.split(Constants.SEPARATOR_UNESCAPED)[-1]}' \
+                    if gt == Constants.REFERENCE_DATA_GROUP_TYPE \
+                    else entity.split(Constants.SEPARATOR_UNESCAPED)[-1]
+                path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER,
+                                    gt, f'{et}{Constants.EXCEL_EXTENSION}')
+                ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, path)
+                Logger.log_error_or_warning(f'Error: could not find {entity} in the E-R/DependenciesAndRelationships.json. Did the schema generation fail?')
             Progress.increment_documentations()
 
     def __create_reports(self, entities: list):

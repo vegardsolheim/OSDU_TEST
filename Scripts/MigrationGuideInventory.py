@@ -157,10 +157,17 @@ class MigrationGuideInventory(object):
                 m_info = migration_infos[0]  # only interested in the first one
                 kind_fr = m_info.get(MigrationGuideInventory.FROM_SCHEMA, 'from kind error')
                 kind_to = m_info.get(MigrationGuideInventory.TO_SCHEMA, 'to kind error')
+                msg = MigrationGuideInventory.__check_group_type_migration(kind_fr, kind_to)
                 return f'Content change in {kind_fr}' \
                     if kind_fr == kind_to and Constants.REFERENCE_DATA_GROUP_TYPE in kind_fr \
-                    else f'Migration from {kind_fr} &rarr; {kind_to}'
+                    else f'Migration from {kind_fr} &rarr; {kind_to}{msg}'
         return 'Migration kind lookup failed'
+
+    @staticmethod
+    def __check_group_type_migration(kind_fr: str, kind_to: str) -> str:
+        gt_fr = kind_fr.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
+        gt_to = kind_to.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
+        return ' — **_Note: group-type Migration!_**' if gt_fr != gt_to else ''
 
 
 if __name__ == '__main__':
