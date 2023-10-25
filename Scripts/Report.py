@@ -724,11 +724,7 @@ class Report(object):
 
     def __make_links(self, info, pattern):
         dir_path = os.path.dirname(self.md_path)
-        other_entities, paths = self.__find_relations_by_cumulative(info[self.COLUMNS[self.CUM_NAME]])
-        if other_entities and paths:
-            info[self.COLUMNS[self.CUM_NAME]] = self.__make_links_for_cumulative(info[self.COLUMNS[self.CUM_NAME]],
-                                                                                 other_entities, paths)
-        elif pattern is not None:
+        if pattern:
             other_entities, paths = self.__find_relations_by_pattern(pattern)
             info[self.COLUMNS[self.CUM_NAME]] = self.__make_links_for_cumulative(info[self.COLUMNS[self.CUM_NAME]],
                                                                                  other_entities, paths)
@@ -749,7 +745,7 @@ class Report(object):
         result = cumulative
         if result != Constants.SYS_ID:
             for i in range(len(paths)):
-                result += self.RELATIONSHIP.format('', other_entities[i], paths[i])
+                result += self.RELATIONSHIP.format('<br>', other_entities[i], paths[i])
         return result
 
     def __back_to_overview(self, lines):
@@ -815,32 +811,25 @@ class Report(object):
         s_kd = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND, 'Error')
         return rel_s_md, s_kd
 
-    def __find_relations_by_cumulative(self, cumulative):
-        dependencies = []
-        md_files = []
-        parts = cumulative.split('.')
-        prp = parts[-1].replace('[]', '')  # remove the array marker of the last element of cumulative
-        if self.dependencies is not None and EntityDependencies.RELATIONS in self.dependencies:
-            for dep in self.dependencies[EntityDependencies.RELATIONS]:
-                if dep['name'] == prp and dep[Constants.TYPE] == EntityDependencies.RELATION and dep[
-                    EntityDependencies.TARGET_ENTITY] is not None:
-                    md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(dep[EntityDependencies.TARGET_ENTITY])
-                    if md_file is not None:
-                        dependencies.append(dep[EntityDependencies.TARGET_ENTITY])
-                        md_files.append(pathlib.Path(
-                            Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix())
-        return (dependencies, md_files) if md_files else (None, None)
-
     def __find_relations_by_pattern(self, pattern: str):
         ets = self.__extract_entity_types_from_pattern(pattern)
         md_paths = []
         entity_types = []
-        for entity_type in ets:
+        group_types = []
+        add_gt = False
+        for i, entity_type in enumerate(ets):
             target_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(entity_type)
             if target_file is not None:
                 md_paths.append(pathlib.Path(
                     Utility.get_relative_path(target_file, os.path.dirname(self.md_path))).as_posix())
                 entity_types.append(entity_type.split(Constants.SEPARATOR_UNESCAPED)[-1])
+                gt = entity_type.split(Constants.SEPARATOR_UNESCAPED)[0]
+                group_types.append(gt)
+                previous_gt = gt if i == 0 else previous_gt
+                add_gt = add_gt or previous_gt != gt
+        if add_gt:
+            for i, gt in enumerate(group_types):
+                entity_types[i] = f'{group_types[i]}{Constants.SEPARATOR_UNESCAPED}{entity_types[i]}'
         return entity_types, md_paths
 
     @staticmethod
