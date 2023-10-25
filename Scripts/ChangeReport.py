@@ -311,6 +311,7 @@ class MigrationGuide(object):
             lines = path_or_list
         else:
             lines = Utility.load_md(path_or_list)
+        name = MigrationGuide.__entity_name_from_md(er_path)
         description_found = False
         for i, line in enumerate(lines):
             if line.startswith(MigrationGuide.AUTO_UPDATE_SETTING):
@@ -329,7 +330,7 @@ class MigrationGuide(object):
                     line = MigrationGuide.__adjust_relative_path(line, er_path) if er_path else line
                     key = parts[1].replace(Constants.STRIKE, '').split(' ')[0]
                     result[key] = line
-            elif line.startswith(f'# {MigrationGuide.CURRENT_ENTITY}') and not description_found:
+            elif line.startswith(f'# {name}') and not description_found:
                 info['Description'] = (
                     'No description.'
                     if lines[i + 1].startswith('* Source')
@@ -339,6 +340,10 @@ class MigrationGuide(object):
             elif line.startswith(MigrationGuide.GOVERNANCE_KEY):
                 info['Governance'] = line.replace(MigrationGuide.GOVERNANCE_KEY, '')
         return result, info
+
+    @staticmethod
+    def __entity_name_from_md(md: Union[str, None]) -> str:
+        return '.'.join(os.path.basename(md).split('.')[:-4]) if md else MigrationGuide.CURRENT_ENTITY
 
     @staticmethod
     def __adjust_relative_path(line: str, er_path: str) -> str:
@@ -973,9 +978,4 @@ class ChangeReport(object):
 
 
 if __name__ == '__main__':
-    # MigrationGuide('osdu:wks:work-product-component--FormationIntegrityTest:1.1.0', 'osdu:wks:work-product-component--FormationIntegrityTest:1.2.0')
-    # MigrationGuide.update_guide('work-product-component--FormationIntegrityTest.1.1.0',
-    #                             'C:\\Users\\gehrmann\\git_repos\\PyCharm\\osdu-schema\\E-R\\work-product-component\\FormationIntegrityTest.1.1.0.md', True)
-    MigrationGuide.update_guide('work-product-component--TubularAssembly.1.3.0',
-                                '/Users/tomg/PycharmProjects/schema/E-R/work-product-component/TubularAssembly.1.3.0.md')
-    # ChangeReport.update_change_report_links()
+    MigrationGuide.milestone_readme()
