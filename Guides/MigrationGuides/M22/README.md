@@ -4,6 +4,14 @@
 
 # Milestone 22 Migration
 
+## master-data Group Type
+
+* [Migration from osdu:wks:master-data--Reservoir:1.1.0 &rarr; osdu:wks:master-data--Reservoir:1.2.0](master-data--Reservoir.1.1.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
 ## reference-data Group Type
 
 * [Content change in osdu:wks:reference-data--BitType:1.0.1](reference-data--BitType.1.0.1.md)

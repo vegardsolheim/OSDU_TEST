@@ -58,6 +58,7 @@ There are 299 configurations defined.
 |[osdu:wks:master-data--ReferenceLevel:1.1.0](master-data/ReferenceLevel.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Reservoir:1.0.0](master-data/Reservoir.1.0.0.json)|**Customized**|
 |[osdu:wks:master-data--Reservoir:1.1.0](master-data/Reservoir.1.1.0.json)|_Default_|
+|[osdu:wks:master-data--Reservoir:1.2.0](master-data/Reservoir.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--ReservoirSegment:1.0.0](master-data/ReservoirSegment.1.0.0.json)|**Customized**|
 |[osdu:wks:master-data--ReservoirSegment:1.1.0](master-data/ReservoirSegment.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Rig:1.1.0](master-data/Rig.1.1.0.json)|_Default_|
