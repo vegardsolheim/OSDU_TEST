@@ -10,7 +10,8 @@ Used to describe the type of logs.
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [LogType.1.0.0.xlsx](../../ReferenceValues/Published/LogType.1.0.0.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--LogType:1.0.1`](LogType.1.0.1.md)
+* **Migration Guide (M22)** [`osdu:wks:reference-data--LogType:1.0.0` &rarr; `osdu:wks:reference-data--LogType:1.0.1`](../../Guides/MigrationGuides/M22/reference-data--LogType.1.0.0.md)
 * Link to &rarr; [Authoring Schema LogType.1.0.0.json](../../Authoring/reference-data/LogType.1.0.0.json)
 * Link to &rarr; [Generated Schema LogType.1.0.0.json](../../Generated/reference-data/LogType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource LogType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/LogType.1.0.0.json)
@@ -117,21 +118,24 @@ Used to describe the type of logs.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for LogType.1.0.0
+# Reference Values for LogType.1.0.1
 
+* **Note:** The example records refer to a newer schema version LogType.1.0.1.
 * Status: Published
-* Governance: LOCAL
-* The table below shows all 5 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [LogType](../../ReferenceValues/Manifests/reference-data/LOCAL/LogType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [LogType.1.0.0.xlsx](../../ReferenceValues/Published/LogType.1.0.0.xlsx).
+* Governance: OPEN
+* The table below shows all 7 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [LogType](../../ReferenceValues/Manifests/reference-data/OPEN/LogType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [LogType.1.0.1.xlsx](../../ReferenceValues/Published/LogType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--LogType:`|Code|Name|Alias|Description|Source|CommitDate|(COMPANY: insert comment)|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Composite|Composite|Composite|-|A single log created by splicing together two logs of the same type run at different times in the well; or by splicing two different types of log run at the same time.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|Corrected|Corrected|Corrected|-|A log, which has been environmentally corrected.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|Edited|Edited|Edited|-|Logs, which have undergone depth shift, merge and other operations.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|Interpreted|Interpreted|Interpreted|-|An interpreted log.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|Removed the synonymous &quot;Evaluated&quot;.|
-|Raw|Raw|Raw|-|As acquired from Field.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|Acquired|Acquired|Acquired|-|A  log, sometimes referred to as &#x27;raw&#x27;, which has been acquired and not processed yet. Such WellLogs are typically associated with a WellLogAcquisitionActivity.|Workbook ReferenceValues/Published/LogType.1.0.1.xlsx; commit SHA c01d2dbf.|2023-10-25T09:47:46+00:00|-|
+|Composite|Composite|Composite|-|A single log created by splicing together two logs of the same type run at different times in the well; or by splicing two different types of log run at the same time. This log type is a kind of interpreted log.|Workbook ReferenceValues/Published/LogType.1.0.1.xlsx; commit SHA c01d2dbf.|2023-10-25T09:47:46+00:00|-|
+|Corrected|Corrected|Corrected|-|A log, which has been environmentally corrected.|Workbook ReferenceValues/Published/LogType.1.0.1.xlsx; commit SHA c01d2dbf.|2023-10-25T09:47:46+00:00|-|
+|Edited|Edited|Edited|-|Logs, which have undergone depth shift, merge and other operations, a kind of processed log.|Workbook ReferenceValues/Published/LogType.1.0.1.xlsx; commit SHA c01d2dbf.|2023-10-25T09:47:46+00:00|-|
+|Interpreted|Interpreted|Interpreted|-|An interpreted log. Such WellLogs are typically associated with a WellLogInterpretationActivity|Workbook ReferenceValues/Published/LogType.1.0.1.xlsx; commit SHA c01d2dbf.|2023-10-25T09:47:46+00:00|Removed the synonymous &quot;Evaluated&quot;.|
+|Processed|Processed|Processed|-|A WellLog, which has undergone some sort of editing and/or corrections. Such WellLogs are typically associated with a WellLogProcessingActivity.|Workbook ReferenceValues/Published/LogType.1.0.1.xlsx; commit SHA c01d2dbf.|2023-10-25T09:47:46+00:00|-|
+|Raw|Raw|Raw|-|As acquired from Field.|Workbook ReferenceValues/Published/LogType.1.0.1.xlsx; commit SHA c01d2dbf.|2023-10-25T09:47:46+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

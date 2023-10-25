@@ -240,6 +240,12 @@ VoidageGroupInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
 VoidageGroupInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
 WellLog  →  SpatialArea.QuantitativeAccuracyBandID
 WellLog  →  SpatialPoint.QuantitativeAccuracyBandID
+WellLogAcquisitionActivity  →  SpatialArea.QuantitativeAccuracyBandID
+WellLogAcquisitionActivity  →  SpatialPoint.QuantitativeAccuracyBandID
+WellLogInterpretationActivity  →  SpatialArea.QuantitativeAccuracyBandID
+WellLogInterpretationActivity  →  SpatialPoint.QuantitativeAccuracyBandID
+WellLogProcessingActivity  →  SpatialArea.QuantitativeAccuracyBandID
+WellLogProcessingActivity  →  SpatialPoint.QuantitativeAccuracyBandID
 WellboreIntervalSet  →  SpatialArea.QuantitativeAccuracyBandID
 WellboreIntervalSet  →  SpatialPoint.QuantitativeAccuracyBandID
 WellboreMarkerSet  →  SpatialArea.QuantitativeAccuracyBandID

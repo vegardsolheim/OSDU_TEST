@@ -716,6 +716,12 @@ VoidageGroupInterpretation  →  NameAliases[].DefinitionOrganisationID
 VoidageGroupInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellLog  →  NameAliases[].DefinitionOrganisationID
 WellLog  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellLogAcquisitionActivity  →  NameAliases[].DefinitionOrganisationID
+WellLogAcquisitionActivity  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellLogInterpretationActivity  →  NameAliases[].DefinitionOrganisationID
+WellLogInterpretationActivity  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellLogProcessingActivity  →  NameAliases[].DefinitionOrganisationID
+WellLogProcessingActivity  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellboreIntervalSet  →  NameAliases[].DefinitionOrganisationID
 WellboreIntervalSet  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellboreMarkerSet  →  NameAliases[].DefinitionOrganisationID
@@ -815,6 +821,18 @@ ManufacturerID
 SupplierID
 }
 class "WellLog" <<work-product-component>> {
+CompanyID
+ServiceCompanyID
+}
+class "WellLogAcquisitionActivity" <<work-product-component>> {
+CompanyID
+ServiceCompanyID
+}
+class "WellLogInterpretationActivity" <<work-product-component>> {
+CompanyID
+ServiceCompanyID
+}
+class "WellLogProcessingActivity" <<work-product-component>> {
 CompanyID
 ServiceCompanyID
 }

@@ -531,6 +531,9 @@ UnstructuredGridRepresentation  →  NameAliases[].AliasNameTypeID
 VelocityModeling  →  NameAliases[].AliasNameTypeID
 VoidageGroupInterpretation  →  NameAliases[].AliasNameTypeID
 WellLog  →  NameAliases[].AliasNameTypeID
+WellLogAcquisitionActivity  →  NameAliases[].AliasNameTypeID
+WellLogInterpretationActivity  →  NameAliases[].AliasNameTypeID
+WellLogProcessingActivity  →  NameAliases[].AliasNameTypeID
 WellboreIntervalSet  →  NameAliases[].AliasNameTypeID
 WellboreMarkerSet  →  NameAliases[].AliasNameTypeID
 WellboreTrajectory  →  NameAliases[].AliasNameTypeID

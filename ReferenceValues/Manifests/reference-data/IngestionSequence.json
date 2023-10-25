@@ -1002,10 +1002,10 @@
     "LastCommitDate": "2021-11-22T16:45:54+01:00"
   },
   {
-    "kind": "reference-data--LogType:1.0.0",
-    "Key": "LogType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/LogType.1.0.0.json",
-    "LastCommitDate": "2021-03-16T11:23:02+01:00"
+    "kind": "reference-data--LogType:1.0.1",
+    "Key": "LogType.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/LogType.1.0.1.json",
+    "LastCommitDate": "2023-10-25T09:47:46+00:00"
   },
   {
     "kind": "reference-data--MarkerPropertyType:1.0.0",
@@ -1593,13 +1593,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2023-10-02T16:53:32+00:00"
+    "LastCommitDate": "2023-10-25T09:47:46+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2023-10-02T16:53:32+00:00"
+    "LastCommitDate": "2023-10-25T09:47:46+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2121,6 +2121,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-10-04T09:13:19+00:00"
+    "LastCommitDate": "2023-10-25T10:22:38+00:00"
   }
 ]

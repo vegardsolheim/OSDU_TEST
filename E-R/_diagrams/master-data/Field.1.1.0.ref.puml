@@ -152,6 +152,9 @@ UnstructuredGridRepresentation  →  GeoContexts[].FieldID
 VelocityModeling  →  GeoContexts[].FieldID
 VoidageGroupInterpretation  →  GeoContexts[].FieldID
 WellLog  →  GeoContexts[].FieldID
+WellLogAcquisitionActivity  →  GeoContexts[].FieldID
+WellLogInterpretationActivity  →  GeoContexts[].FieldID
+WellLogProcessingActivity  →  GeoContexts[].FieldID
 WellboreIntervalSet  →  GeoContexts[].FieldID
 WellboreMarkerSet  →  GeoContexts[].FieldID
 WellboreTrajectory  →  GeoContexts[].FieldID

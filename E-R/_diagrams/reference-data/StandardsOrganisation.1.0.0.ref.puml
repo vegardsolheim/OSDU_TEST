@@ -531,6 +531,9 @@ UnstructuredGridRepresentation  →  NameAliases[].DefinitionOrganisationID
 VelocityModeling  →  NameAliases[].DefinitionOrganisationID
 VoidageGroupInterpretation  →  NameAliases[].DefinitionOrganisationID
 WellLog  →  NameAliases[].DefinitionOrganisationID
+WellLogAcquisitionActivity  →  NameAliases[].DefinitionOrganisationID
+WellLogInterpretationActivity  →  NameAliases[].DefinitionOrganisationID
+WellLogProcessingActivity  →  NameAliases[].DefinitionOrganisationID
 WellboreIntervalSet  →  NameAliases[].DefinitionOrganisationID
 WellboreMarkerSet  →  NameAliases[].DefinitionOrganisationID
 WellboreTrajectory  →  NameAliases[].DefinitionOrganisationID

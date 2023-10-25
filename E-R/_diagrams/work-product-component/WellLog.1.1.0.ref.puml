@@ -47,6 +47,15 @@ DepthShiftID
 class "RockSampleAnalysis" <<work-product-component>> {
 DepthShiftsID
 }
+class "WellLogAcquisitionActivity" <<work-product-component>> {
+WellLogID
+}
+class "WellLogInterpretationActivity" <<work-product-component>> {
+WellLogID
+}
+class "WellLogProcessingActivity" <<work-product-component>> {
+WellLogID
+}
 }
 "MasterData" -->  "WellLog"
 "WorkProductComponent" -->  "WellLog"

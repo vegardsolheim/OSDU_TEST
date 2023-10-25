@@ -176,6 +176,9 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [WellboreMarkerSet.1.4.0](../work-product-component/WellboreMarkerSet.1.4.0.md) | allOf | one |  |
 | Included by | [WellboreTrajectory.1.3.0](../work-product-component/WellboreTrajectory.1.3.0.md) | allOf | one |  |
 | Included by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | allOf | one |  |
+| Included by | [WellLogAcquisitionActivity.1.0.0](../work-product-component/WellLogAcquisitionActivity.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogInterpretationActivity.1.0.0](../work-product-component/WellLogInterpretationActivity.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogProcessingActivity.1.0.0](../work-product-component/WellLogProcessingActivity.1.0.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

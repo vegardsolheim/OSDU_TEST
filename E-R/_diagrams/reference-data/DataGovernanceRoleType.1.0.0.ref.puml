@@ -159,6 +159,9 @@ UnstructuredGridRepresentation  →  TechnicalAssurances[].Reviewers[].DataGover
 VelocityModeling  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 VoidageGroupInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellLog  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+WellLogAcquisitionActivity  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+WellLogInterpretationActivity  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+WellLogProcessingActivity  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellboreIntervalSet  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellboreMarkerSet  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellboreTrajectory  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

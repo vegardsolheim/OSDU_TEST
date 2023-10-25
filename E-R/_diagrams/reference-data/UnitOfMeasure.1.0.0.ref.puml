@@ -197,6 +197,9 @@ abstract "AbstractWPCActivity" <<Abstraction>> {
 Activity  →  Parameters[].DataQuantityParameterUOMID
 RockSampleAnalysis  →  Parameters[].DataQuantityParameterUOMID
 SamplesAnalysis  →  Parameters[].DataQuantityParameterUOMID
+WellLogAcquisitionActivity  →  Parameters[].DataQuantityParameterUOMID
+WellLogInterpretationActivity  →  Parameters[].DataQuantityParameterUOMID
+WellLogProcessingActivity  →  Parameters[].DataQuantityParameterUOMID
 }
 abstract "AbstractWorkProductComponent" <<abstract>> {
 Activity  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
@@ -333,6 +336,12 @@ VoidageGroupInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitI
 VoidageGroupInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 WellLog  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 WellLog  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+WellLogAcquisitionActivity  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+WellLogAcquisitionActivity  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+WellLogInterpretationActivity  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+WellLogInterpretationActivity  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+WellLogProcessingActivity  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+WellLogProcessingActivity  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 WellboreIntervalSet  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 WellboreIntervalSet  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 WellboreMarkerSet  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID

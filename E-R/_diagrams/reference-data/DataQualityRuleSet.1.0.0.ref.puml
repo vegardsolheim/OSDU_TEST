@@ -272,6 +272,12 @@ VoidageGroupInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQua
 VoidageGroupInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 WellLog  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 WellLog  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+WellLogAcquisitionActivity  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+WellLogAcquisitionActivity  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+WellLogInterpretationActivity  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+WellLogInterpretationActivity  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+WellLogProcessingActivity  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+WellLogProcessingActivity  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 WellboreIntervalSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 WellboreIntervalSet  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 WellboreMarkerSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID

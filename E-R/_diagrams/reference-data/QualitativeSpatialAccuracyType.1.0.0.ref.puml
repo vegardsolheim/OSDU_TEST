@@ -240,6 +240,12 @@ VoidageGroupInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 VoidageGroupInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 WellLog  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 WellLog  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+WellLogAcquisitionActivity  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+WellLogAcquisitionActivity  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+WellLogInterpretationActivity  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+WellLogInterpretationActivity  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+WellLogProcessingActivity  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+WellLogProcessingActivity  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 WellboreIntervalSet  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 WellboreIntervalSet  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 WellboreMarkerSet  →  SpatialArea.QualitativeSpatialAccuracyTypeID

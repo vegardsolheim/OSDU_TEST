@@ -333,6 +333,12 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | CompanyID | one |  |
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | CompanyID | one |  |
+| Referred to by | [WellLogAcquisitionActivity.1.0.0](../work-product-component/WellLogAcquisitionActivity.1.0.0.md) | ServiceCompanyID | one |  |
+| Referred to by | [WellLogAcquisitionActivity.1.0.0](../work-product-component/WellLogAcquisitionActivity.1.0.0.md) | CompanyID | one |  |
+| Referred to by | [WellLogInterpretationActivity.1.0.0](../work-product-component/WellLogInterpretationActivity.1.0.0.md) | ServiceCompanyID | one |  |
+| Referred to by | [WellLogInterpretationActivity.1.0.0](../work-product-component/WellLogInterpretationActivity.1.0.0.md) | CompanyID | one |  |
+| Referred to by | [WellLogProcessingActivity.1.0.0](../work-product-component/WellLogProcessingActivity.1.0.0.md) | ServiceCompanyID | one |  |
+| Referred to by | [WellLogProcessingActivity.1.0.0](../work-product-component/WellLogProcessingActivity.1.0.0.md) | CompanyID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

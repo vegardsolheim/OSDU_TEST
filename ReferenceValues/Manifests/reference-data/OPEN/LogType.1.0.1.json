@@ -1,0 +1,195 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--LogType:Acquired",
+      "kind": "osdu:wks:reference-data--LogType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Acquired",
+        "Description": "A  log, sometimes referred to as 'raw', which has been acquired and not processed yet. Such WellLogs are typically associated with a WellLogAcquisitionActivity.",
+        "Code": "Acquired",
+        "Source": "Workbook ReferenceValues/Published/LogType.1.0.1.xlsx; commit SHA c01d2dbf.",
+        "CommitDate": "2023-10-25T09:47:46+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LogType:Processed",
+      "kind": "osdu:wks:reference-data--LogType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Processed",
+        "Description": "A WellLog, which has undergone some sort of editing and/or corrections. Such WellLogs are typically associated with a WellLogProcessingActivity.",
+        "Code": "Processed",
+        "Source": "Workbook ReferenceValues/Published/LogType.1.0.1.xlsx; commit SHA c01d2dbf.",
+        "CommitDate": "2023-10-25T09:47:46+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LogType:Interpreted",
+      "kind": "osdu:wks:reference-data--LogType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Interpreted",
+        "Description": "An interpreted log. Such WellLogs are typically associated with a WellLogInterpretationActivity",
+        "Code": "Interpreted",
+        "(COMPANY: insert comment)": "Removed the synonymous \"Evaluated\".",
+        "Source": "Workbook ReferenceValues/Published/LogType.1.0.1.xlsx; commit SHA c01d2dbf.",
+        "CommitDate": "2023-10-25T09:47:46+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LogType:Edited",
+      "kind": "osdu:wks:reference-data--LogType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Edited",
+        "Description": "Logs, which have undergone depth shift, merge and other operations, a kind of processed log.",
+        "Code": "Edited",
+        "Source": "Workbook ReferenceValues/Published/LogType.1.0.1.xlsx; commit SHA c01d2dbf.",
+        "CommitDate": "2023-10-25T09:47:46+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LogType:Composite",
+      "kind": "osdu:wks:reference-data--LogType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Composite",
+        "Description": "A single log created by splicing together two logs of the same type run at different times in the well; or by splicing two different types of log run at the same time. This log type is a kind of interpreted log.",
+        "Code": "Composite",
+        "Source": "Workbook ReferenceValues/Published/LogType.1.0.1.xlsx; commit SHA c01d2dbf.",
+        "CommitDate": "2023-10-25T09:47:46+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LogType:Raw",
+      "kind": "osdu:wks:reference-data--LogType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Raw",
+        "Description": "As acquired from Field.",
+        "Code": "Raw",
+        "Source": "Workbook ReferenceValues/Published/LogType.1.0.1.xlsx; commit SHA c01d2dbf.",
+        "CommitDate": "2023-10-25T09:47:46+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--LogType:Corrected",
+      "kind": "osdu:wks:reference-data--LogType:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Corrected",
+        "Description": "A log, which has been environmentally corrected.",
+        "Code": "Corrected",
+        "Source": "Workbook ReferenceValues/Published/LogType.1.0.1.xlsx; commit SHA c01d2dbf.",
+        "CommitDate": "2023-10-25T09:47:46+00:00"
+      }
+    }
+  ]
+}

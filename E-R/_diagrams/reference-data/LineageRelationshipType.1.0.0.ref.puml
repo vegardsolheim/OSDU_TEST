@@ -97,6 +97,9 @@ UnstructuredGridRepresentation  →  LineageAssertions[].LineageRelationshipType
 VelocityModeling  →  LineageAssertions[].LineageRelationshipType
 VoidageGroupInterpretation  →  LineageAssertions[].LineageRelationshipType
 WellLog  →  LineageAssertions[].LineageRelationshipType
+WellLogAcquisitionActivity  →  LineageAssertions[].LineageRelationshipType
+WellLogInterpretationActivity  →  LineageAssertions[].LineageRelationshipType
+WellLogProcessingActivity  →  LineageAssertions[].LineageRelationshipType
 WellboreIntervalSet  →  LineageAssertions[].LineageRelationshipType
 WellboreMarkerSet  →  LineageAssertions[].LineageRelationshipType
 WellboreTrajectory  →  LineageAssertions[].LineageRelationshipType

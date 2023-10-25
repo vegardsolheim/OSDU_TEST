@@ -32,6 +32,9 @@ package "work-product-component Entities" as WorkProductComponent <<frame>>
 class "WellLog" <<work-product-component>> {
 ConveyanceMethodID
 }
+class "WellLogAcquisitionActivity" <<work-product-component>> {
+ConveyanceMethodID
+}
 }
 "WorkProductComponent" -->  "ConveyanceMethod"
 abstract "AbstractReferenceType" <<Abstraction>>

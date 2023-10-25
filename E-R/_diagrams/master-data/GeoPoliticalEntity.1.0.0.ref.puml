@@ -152,6 +152,9 @@ UnstructuredGridRepresentation  →  GeoContexts[].GeoPoliticalEntityID
 VelocityModeling  →  GeoContexts[].GeoPoliticalEntityID
 VoidageGroupInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 WellLog  →  GeoContexts[].GeoPoliticalEntityID
+WellLogAcquisitionActivity  →  GeoContexts[].GeoPoliticalEntityID
+WellLogInterpretationActivity  →  GeoContexts[].GeoPoliticalEntityID
+WellLogProcessingActivity  →  GeoContexts[].GeoPoliticalEntityID
 WellboreIntervalSet  →  GeoContexts[].GeoPoliticalEntityID
 WellboreMarkerSet  →  GeoContexts[].GeoPoliticalEntityID
 WellboreTrajectory  →  GeoContexts[].GeoPoliticalEntityID

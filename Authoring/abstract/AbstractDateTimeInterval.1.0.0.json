@@ -1,0 +1,22 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractDateTimeInterval.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractDateTimeInterval",
+  "description": "A schema fragment holding the start and end date-time of a time interval.",
+  "type": "object",
+  "properties": {
+    "StartDateTime": {
+      "type": "string",
+      "title": "Start Date-Time",
+      "description": "The date-time at the beginning of the time interval.",
+      "format": "date-time"
+    },
+    "EndDateTime": {
+      "type": "string",
+      "title": "End Date-Time",
+      "description": "The date-time at the end of the time interval. For open intervals, i.e., in case of ongoing activities, the EndDate is kept absent.",
+      "format": "date-time"
+    }
+  }
+}

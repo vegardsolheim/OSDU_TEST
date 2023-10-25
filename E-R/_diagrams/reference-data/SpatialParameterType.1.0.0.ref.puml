@@ -240,6 +240,12 @@ VoidageGroupInterpretation  →  SpatialArea.SpatialParameterTypeID
 VoidageGroupInterpretation  →  SpatialPoint.SpatialParameterTypeID
 WellLog  →  SpatialArea.SpatialParameterTypeID
 WellLog  →  SpatialPoint.SpatialParameterTypeID
+WellLogAcquisitionActivity  →  SpatialArea.SpatialParameterTypeID
+WellLogAcquisitionActivity  →  SpatialPoint.SpatialParameterTypeID
+WellLogInterpretationActivity  →  SpatialArea.SpatialParameterTypeID
+WellLogInterpretationActivity  →  SpatialPoint.SpatialParameterTypeID
+WellLogProcessingActivity  →  SpatialArea.SpatialParameterTypeID
+WellLogProcessingActivity  →  SpatialPoint.SpatialParameterTypeID
 WellboreIntervalSet  →  SpatialArea.SpatialParameterTypeID
 WellboreIntervalSet  →  SpatialPoint.SpatialParameterTypeID
 WellboreMarkerSet  →  SpatialArea.SpatialParameterTypeID
