@@ -2,9 +2,10 @@
 
 [[_TOC_]]
 
-# DHI COV 
+# Direct Hydrocarbon Indicator Chance of Validity (DHI COV) 
 
 ## 1. Initial Case
+
 Some narrative?
 
 <details>
