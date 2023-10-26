@@ -22,7 +22,7 @@ Some narrative?
         "Index": 4,
         "Selection": "Required Project Activity Element for DHICOV",
         "DataObjectParameter": "namespace:reference-data-ChronoStratigraphy:GTS2020.Phanerozoic.Mesozoic.Cretaceous.LateCretaceous:",
-        "ParameterKindID": "namespace:reference-data--ParameterKind:String:"
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:"
       }
     ]
   }
