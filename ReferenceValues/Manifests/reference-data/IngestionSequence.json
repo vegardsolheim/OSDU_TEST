@@ -180,10 +180,10 @@
     "LastCommitDate": "2022-01-10T17:09:39+01:00"
   },
   {
-    "kind": "reference-data--BitType:1.0.1",
-    "Key": "BitType.1.0.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/BitType.1.0.1.json",
-    "LastCommitDate": "2023-02-09T08:31:51+00:00"
+    "kind": "reference-data--BitType:1.0.2",
+    "Key": "BitType.1.0.2",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BitType.1.0.2.json",
+    "LastCommitDate": "2023-10-12T07:21:45+00:00"
   },
   {
     "kind": "reference-data--BottomHolePressureType:1.0.0",
