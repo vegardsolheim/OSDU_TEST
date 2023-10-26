@@ -21,7 +21,7 @@ Some narrative?
         "Title": "Predicted Reservoir Age",
         "Index": 4,
         "Selection": "Required Project Activity Element for DHICOV",
-        "StringParameter": "namespace:reference-data-ChronoStratigraphy:GTS2020.Phanerozoic.Mesozoic.Cretaceous.LateCretaceous:",
+        "DataObjectParameter": "namespace:reference-data-ChronoStratigraphy:GTS2020.Phanerozoic.Mesozoic.Cretaceous.LateCretaceous:",
         "ParameterKindID": "namespace:reference-data--ParameterKind:String:"
       }
     ]
