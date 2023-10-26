@@ -222,6 +222,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Boundary Relation Type**<br>
   (OSDU entity type **BoundaryRelationType** in group-type reference-data) Description: _Describes the boundary relation of a body with surrounding stratigraphic units: unconformable, conformable_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--BoundaryRelationType](../../E-R/reference-data/BoundaryRelationType.1.0.0.md)
+<a name="Business-Decision"></a>
+* **Business Decision**<br>
+  (OSDU entity type **BusinessDecision** in group-type master-data) Description: _The record of a technical or business decision capturing the context of the decision._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--BusinessDecision](../../E-R/master-data/BusinessDecision.1.0.0.md)
 
 Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
@@ -1076,10 +1080,6 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Gas Reading Type**<br>
   (OSDU entity type **GasReadingType** in group-type reference-data) Description: _Type of gas readings associated with an operations report_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--GasReadingType](../../E-R/reference-data/GasReadingType.1.0.0.md)
-<a name="Generic-Decision"></a>
-* **Generic Decision**<br>
-  (OSDU entity type **GenericDecision** in group-type master-data) Description: _The record of a technical or business decision capturing the context of the decision._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--GenericDecision](../../E-R/master-data/GenericDecision.1.0.0.md)
 <a name="Generic-Image"></a>
 * **Generic Image**<br>
   (OSDU entity type **GenericImage** in group-type work-product-component) Description: _A generic image work-product-component, which associates an image dataset, typically a JPEG, PNG or TIFF file to a master-data or work-product-component item. GenericImage should not be used for geo-referenced images or core images, which have their own dedicated types._<br>

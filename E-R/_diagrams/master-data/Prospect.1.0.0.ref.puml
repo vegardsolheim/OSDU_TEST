@@ -46,7 +46,6 @@ EvaluationPlan  →  GeoContexts[].ProspectID
 Field  →  GeoContexts[].ProspectID
 FluidsProgram  →  GeoContexts[].ProspectID
 FluidsReport  →  GeoContexts[].ProspectID
-GenericDecision  →  GeoContexts[].ProspectID
 GeoPoliticalEntity  →  GeoContexts[].ProspectID
 GeometricTargetSet  →  GeoContexts[].ProspectID
 GravityMagneticAcquisitionSurvey  →  GeoContexts[].ProspectID

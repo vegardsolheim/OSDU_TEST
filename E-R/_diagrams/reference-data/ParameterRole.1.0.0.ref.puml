@@ -37,7 +37,6 @@ BusinessDecision  →  Parameters[].ParameterRoleID
 ConnectedSourceDataJob  →  Parameters[].ParameterRoleID
 ConnectedSourceRegistryEntry  →  Parameters[].ParameterRoleID
 Coring  →  Parameters[].ParameterRoleID
-GenericDecision  →  Parameters[].ParameterRoleID
 GravityMagneticAcquisitionSurvey  →  Parameters[].ParameterRoleID
 Seismic2DInterpretationSet  →  Parameters[].ParameterRoleID
 Seismic3DInterpretationSet  →  Parameters[].ParameterRoleID

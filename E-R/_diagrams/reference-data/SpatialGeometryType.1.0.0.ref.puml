@@ -50,7 +50,6 @@ EvaluationPlan  →  SpatialLocation.SpatialGeometryTypeID
 Field  →  SpatialLocation.SpatialGeometryTypeID
 FluidsProgram  →  SpatialLocation.SpatialGeometryTypeID
 FluidsReport  →  SpatialLocation.SpatialGeometryTypeID
-GenericDecision  →  SpatialLocation.SpatialGeometryTypeID
 GeoPoliticalEntity  →  SpatialLocation.SpatialGeometryTypeID
 GeometricTargetSet  →  SpatialLocation.SpatialGeometryTypeID
 GravityMagneticAcquisitionSurvey  →  SpatialLocation.SpatialGeometryTypeID

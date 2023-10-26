@@ -36,7 +36,6 @@ BusinessDecision  →  Contractors[].ContractorTypeID
 ConnectedSourceDataJob  →  Contractors[].ContractorTypeID
 ConnectedSourceRegistryEntry  →  Contractors[].ContractorTypeID
 EvaluationPlan  →  Contractors[].ContractorTypeID
-GenericDecision  →  Contractors[].ContractorTypeID
 GravityMagneticAcquisitionSurvey  →  Contractors[].ContractorTypeID
 RigUtilization  →  Contractors[].ContractorTypeID
 Seismic2DInterpretationSet  →  Contractors[].ContractorTypeID

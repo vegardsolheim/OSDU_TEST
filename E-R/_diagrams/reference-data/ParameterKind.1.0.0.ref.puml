@@ -37,7 +37,6 @@ BusinessDecision  →  Parameters[].ParameterKindID
 ConnectedSourceDataJob  →  Parameters[].ParameterKindID
 ConnectedSourceRegistryEntry  →  Parameters[].ParameterKindID
 Coring  →  Parameters[].ParameterKindID
-GenericDecision  →  Parameters[].ParameterKindID
 GravityMagneticAcquisitionSurvey  →  Parameters[].ParameterKindID
 Seismic2DInterpretationSet  →  Parameters[].ParameterKindID
 Seismic3DInterpretationSet  →  Parameters[].ParameterKindID

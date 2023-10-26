@@ -92,7 +92,6 @@ EvaluationPlan  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Field  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 FluidsProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 FluidsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-GenericDecision  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 GeoPoliticalEntity  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 GeometricTargetSet  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 GravityMagneticAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -151,7 +150,6 @@ BusinessDecision  →  ProjectSpecifications[].UnitOfMeasureID
 ConnectedSourceDataJob  →  ProjectSpecifications[].UnitOfMeasureID
 ConnectedSourceRegistryEntry  →  ProjectSpecifications[].UnitOfMeasureID
 EvaluationPlan  →  ProjectSpecifications[].UnitOfMeasureID
-GenericDecision  →  ProjectSpecifications[].UnitOfMeasureID
 GravityMagneticAcquisitionSurvey  →  ProjectSpecifications[].UnitOfMeasureID
 RigUtilization  →  ProjectSpecifications[].UnitOfMeasureID
 Seismic2DInterpretationSet  →  ProjectSpecifications[].UnitOfMeasureID
@@ -168,7 +166,6 @@ BusinessDecision  →  Parameters[].DataQuantityParameterUOMID
 ConnectedSourceDataJob  →  Parameters[].DataQuantityParameterUOMID
 ConnectedSourceRegistryEntry  →  Parameters[].DataQuantityParameterUOMID
 Coring  →  Parameters[].DataQuantityParameterUOMID
-GenericDecision  →  Parameters[].DataQuantityParameterUOMID
 GravityMagneticAcquisitionSurvey  →  Parameters[].DataQuantityParameterUOMID
 Seismic2DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID
 Seismic3DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID

@@ -43,9 +43,6 @@ abstract "AbstractContactUserProfile" <<abstract>> {
 BusinessDecision  →  Contributors[].OrganisationID
 BusinessDecision  →  DecisionMakers[].OrganisationID
 BusinessDecision  →  DecisionOwners[].OrganisationID
-GenericDecision  →  Contributors[].OrganisationID
-GenericDecision  →  DecisionMakers[].OrganisationID
-GenericDecision  →  DecisionOwners[].OrganisationID
 }
 abstract "AbstractFacility" <<abstract>> {
 IsolatedInterval  →  CurrentOperatorID
@@ -102,8 +99,6 @@ FluidsProgram  →  NameAliases[].DefinitionOrganisationID
 FluidsProgram  →  TechnicalAssurances[].Reviewers[].OrganisationID
 FluidsReport  →  NameAliases[].DefinitionOrganisationID
 FluidsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
-GenericDecision  →  NameAliases[].DefinitionOrganisationID
-GenericDecision  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GeoPoliticalEntity  →  NameAliases[].DefinitionOrganisationID
 GeoPoliticalEntity  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GeometricTargetSet  →  NameAliases[].DefinitionOrganisationID
@@ -200,9 +195,6 @@ ConnectedSourceRegistryEntry  →  Personnel[].CompanyOrganisationID
 EvaluationPlan  →  Contractors[].ContractorOrganisationID
 EvaluationPlan  →  Operator
 EvaluationPlan  →  Personnel[].CompanyOrganisationID
-GenericDecision  →  Contractors[].ContractorOrganisationID
-GenericDecision  →  Operator
-GenericDecision  →  Personnel[].CompanyOrganisationID
 GravityMagneticAcquisitionSurvey  →  Contractors[].ContractorOrganisationID
 GravityMagneticAcquisitionSurvey  →  Operator
 GravityMagneticAcquisitionSurvey  →  Personnel[].CompanyOrganisationID

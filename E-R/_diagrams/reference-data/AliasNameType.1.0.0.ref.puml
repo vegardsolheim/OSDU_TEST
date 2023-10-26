@@ -36,7 +36,6 @@ BusinessDecision  →  ProjectNames[].AliasNameTypeID
 ConnectedSourceDataJob  →  ProjectNames[].AliasNameTypeID
 ConnectedSourceRegistryEntry  →  ProjectNames[].AliasNameTypeID
 EvaluationPlan  →  ProjectNames[].AliasNameTypeID
-GenericDecision  →  ProjectNames[].AliasNameTypeID
 GravityMagneticAcquisitionSurvey  →  ProjectNames[].AliasNameTypeID
 IsolatedInterval  →  FacilityNameAliases[].AliasNameTypeID
 PhysicalMedia  →  NameAliases[].AliasNameTypeID
@@ -71,7 +70,6 @@ EvaluationPlan  →  NameAliases[].AliasNameTypeID
 Field  →  NameAliases[].AliasNameTypeID
 FluidsProgram  →  NameAliases[].AliasNameTypeID
 FluidsReport  →  NameAliases[].AliasNameTypeID
-GenericDecision  →  NameAliases[].AliasNameTypeID
 GeoPoliticalEntity  →  NameAliases[].AliasNameTypeID
 GeometricTargetSet  →  NameAliases[].AliasNameTypeID
 GravityMagneticAcquisitionSurvey  →  NameAliases[].AliasNameTypeID

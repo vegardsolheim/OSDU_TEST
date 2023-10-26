@@ -36,11 +36,6 @@ BusinessDecision  →  DoableAlternatives[].EvidenceDataCollectionID
 BusinessDecision  →  InformationReliability.EvidenceDataCollectionID
 BusinessDecision  →  ReasoningCorrectness.EvidenceDataCollectionID
 BusinessDecision  →  TradeOffAnalysis.EvidenceDataCollectionID
-GenericDecision  →  AppropriateFrame.EvidenceDataCollectionID
-GenericDecision  →  CommitmentToAction.EvidenceDataCollectionID
-GenericDecision  →  InformationReliability.EvidenceDataCollectionID
-GenericDecision  →  ReasoningCorrectness.EvidenceDataCollectionID
-GenericDecision  →  TradeOffAnalysis.EvidenceDataCollectionID
 }
 abstract "AbstractGenericReservoirUnit" <<abstract>> {
 Reservoir  →  SectorID

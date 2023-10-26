@@ -35,9 +35,6 @@ WellPlanningActivities[].RiskIDs[]
 class "BusinessDecision" <<master-data>> {
 RiskIDs[]
 }
-class "GenericDecision" <<master-data>> {
-RiskIDs[]
-}
 class "WellActivityProgram" <<master-data>> {
 Phases[].RiskIDs[]
 RiskIDs[]

@@ -36,7 +36,6 @@ BusinessDecision  →  FundsAuthorizations[].CurrencyID
 ConnectedSourceDataJob  →  FundsAuthorizations[].CurrencyID
 ConnectedSourceRegistryEntry  →  FundsAuthorizations[].CurrencyID
 EvaluationPlan  →  FundsAuthorizations[].CurrencyID
-GenericDecision  →  FundsAuthorizations[].CurrencyID
 GravityMagneticAcquisitionSurvey  →  FundsAuthorizations[].CurrencyID
 RigUtilization  →  FundsAuthorizations[].CurrencyID
 Seismic2DInterpretationSet  →  FundsAuthorizations[].CurrencyID

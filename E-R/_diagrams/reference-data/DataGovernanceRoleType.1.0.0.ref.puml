@@ -40,9 +40,6 @@ abstract "AbstractContactUserProfile" <<abstract>> {
 BusinessDecision  →  Contributors[].DataGovernanceRoleTypeID
 BusinessDecision  →  DecisionMakers[].DataGovernanceRoleTypeID
 BusinessDecision  →  DecisionOwners[].DataGovernanceRoleTypeID
-GenericDecision  →  Contributors[].DataGovernanceRoleTypeID
-GenericDecision  →  DecisionMakers[].DataGovernanceRoleTypeID
-GenericDecision  →  DecisionOwners[].DataGovernanceRoleTypeID
 }
 abstract "AbstractMaster" <<Abstraction>> {
 ActivityPlan  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
@@ -61,7 +58,6 @@ EvaluationPlan  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Field  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 FluidsProgram  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 FluidsReport  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
-GenericDecision  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GeometricTargetSet  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

@@ -34,7 +34,6 @@ BusinessDecision  →  ActivityTemplateID
 ConnectedSourceDataJob  →  ActivityTemplateID
 ConnectedSourceRegistryEntry  →  ActivityTemplateID
 Coring  →  ActivityTemplateID
-GenericDecision  →  ActivityTemplateID
 GravityMagneticAcquisitionSurvey  →  ActivityTemplateID
 Seismic2DInterpretationSet  →  ActivityTemplateID
 Seismic3DInterpretationSet  →  ActivityTemplateID
@@ -43,10 +42,7 @@ SeismicProcessingProject  →  ActivityTemplateID
 WellActivity  →  ActivityTemplateID
 }
 abstract "AbstractTrigger" <<abstract>> {
-BusinessDecision  →  DoableAlternatives[].Triggers[].WorkflowIDs[]
 BusinessDecision  →  Triggers[].WorkflowIDs[]
-GenericDecision  →  DoableAlternatives[].Triggers[].WorkflowIDs[]
-GenericDecision  →  Triggers[].WorkflowIDs[]
 }
 abstract "AbstractWPCActivity" <<Abstraction>> {
 Activity  →  ActivityTemplateID

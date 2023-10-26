@@ -36,8 +36,6 @@ ConnectedSourceDataJob  →  ActivityStates[].ActivityStatusID
 ConnectedSourceDataJob  →  LastActivityState.ActivityStatusID
 ConnectedSourceRegistryEntry  →  ActivityStates[].ActivityStatusID
 ConnectedSourceRegistryEntry  →  LastActivityState.ActivityStatusID
-GenericDecision  →  ActivityStates[].ActivityStatusID
-GenericDecision  →  LastActivityState.ActivityStatusID
 GravityMagneticAcquisitionSurvey  →  ActivityStates[].ActivityStatusID
 GravityMagneticAcquisitionSurvey  →  LastActivityState.ActivityStatusID
 Seismic2DInterpretationSet  →  ActivityStates[].ActivityStatusID

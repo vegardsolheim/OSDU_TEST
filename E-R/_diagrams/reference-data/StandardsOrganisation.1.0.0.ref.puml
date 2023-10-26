@@ -36,7 +36,6 @@ BusinessDecision  →  ProjectNames[].DefinitionOrganisationID
 ConnectedSourceDataJob  →  ProjectNames[].DefinitionOrganisationID
 ConnectedSourceRegistryEntry  →  ProjectNames[].DefinitionOrganisationID
 EvaluationPlan  →  ProjectNames[].DefinitionOrganisationID
-GenericDecision  →  ProjectNames[].DefinitionOrganisationID
 GravityMagneticAcquisitionSurvey  →  ProjectNames[].DefinitionOrganisationID
 IsolatedInterval  →  FacilityNameAliases[].DefinitionOrganisationID
 PhysicalMedia  →  NameAliases[].DefinitionOrganisationID
@@ -71,7 +70,6 @@ EvaluationPlan  →  NameAliases[].DefinitionOrganisationID
 Field  →  NameAliases[].DefinitionOrganisationID
 FluidsProgram  →  NameAliases[].DefinitionOrganisationID
 FluidsReport  →  NameAliases[].DefinitionOrganisationID
-GenericDecision  →  NameAliases[].DefinitionOrganisationID
 GeoPoliticalEntity  →  NameAliases[].DefinitionOrganisationID
 GeometricTargetSet  →  NameAliases[].DefinitionOrganisationID
 GravityMagneticAcquisitionSurvey  →  NameAliases[].DefinitionOrganisationID

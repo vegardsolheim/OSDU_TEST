@@ -94,8 +94,6 @@ FluidsProgram  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSys
 FluidsProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 FluidsReport  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 FluidsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
-GenericDecision  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
-GenericDecision  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 GeoPoliticalEntity  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 GeoPoliticalEntity  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 GeometricTargetSet  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID

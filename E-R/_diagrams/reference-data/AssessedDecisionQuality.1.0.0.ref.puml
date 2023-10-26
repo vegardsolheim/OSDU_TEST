@@ -36,11 +36,6 @@ BusinessDecision  →  DoableAlternatives[].AssessmentID
 BusinessDecision  →  InformationReliability.AssessmentID
 BusinessDecision  →  ReasoningCorrectness.AssessmentID
 BusinessDecision  →  TradeOffAnalysis.AssessmentID
-GenericDecision  →  AppropriateFrame.AssessmentID
-GenericDecision  →  CommitmentToAction.AssessmentID
-GenericDecision  →  InformationReliability.AssessmentID
-GenericDecision  →  ReasoningCorrectness.AssessmentID
-GenericDecision  →  TradeOffAnalysis.AssessmentID
 }
 }
 "Abstract" -->  "AssessedDecisionQuality"

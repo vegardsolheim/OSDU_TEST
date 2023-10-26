@@ -65,8 +65,6 @@ FluidsProgram  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 FluidsProgram  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 FluidsReport  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 FluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
-GenericDecision  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
-GenericDecision  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 GeoPoliticalEntity  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 GeoPoliticalEntity  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 GeometricTargetSet  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID

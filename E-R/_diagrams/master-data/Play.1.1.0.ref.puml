@@ -46,7 +46,6 @@ EvaluationPlan  →  GeoContexts[].PlayID
 Field  →  GeoContexts[].PlayID
 FluidsProgram  →  GeoContexts[].PlayID
 FluidsReport  →  GeoContexts[].PlayID
-GenericDecision  →  GeoContexts[].PlayID
 GeoPoliticalEntity  →  GeoContexts[].PlayID
 GeometricTargetSet  →  GeoContexts[].PlayID
 GravityMagneticAcquisitionSurvey  →  GeoContexts[].PlayID

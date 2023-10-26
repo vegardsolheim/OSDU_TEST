@@ -36,7 +36,6 @@ BusinessDecision  →  ProjectStates[].ProjectStateTypeID
 ConnectedSourceDataJob  →  ProjectStates[].ProjectStateTypeID
 ConnectedSourceRegistryEntry  →  ProjectStates[].ProjectStateTypeID
 EvaluationPlan  →  ProjectStates[].ProjectStateTypeID
-GenericDecision  →  ProjectStates[].ProjectStateTypeID
 GravityMagneticAcquisitionSurvey  →  ProjectStates[].ProjectStateTypeID
 RigUtilization  →  ProjectStates[].ProjectStateTypeID
 Seismic2DInterpretationSet  →  ProjectStates[].ProjectStateTypeID

@@ -32,9 +32,6 @@ package "master-data Entities" as MasterData <<frame>>
 class "BusinessDecision" <<master-data>> {
 ApprovalStatusID
 }
-class "GenericDecision" <<master-data>> {
-ApprovalStatusID
-}
 }
 "MasterData" -->  "DecisionApprovalStatus"
 abstract "AbstractReferenceType" <<Abstraction>>

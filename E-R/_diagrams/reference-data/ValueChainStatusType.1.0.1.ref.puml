@@ -62,8 +62,6 @@ FluidsProgram  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusType
 FluidsProgram  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 FluidsReport  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 FluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
-GenericDecision  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
-GenericDecision  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 GeometricTargetSet  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID

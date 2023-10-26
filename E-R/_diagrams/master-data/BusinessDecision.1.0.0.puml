@@ -35,12 +35,9 @@ abstract "Keys[]" <<nested array>>
 "BusinessDecision" --> "*" "AnyGroupTypeObject" : "PriorActivityIDs[]"
 class "ActivityTemplate" <<master-data>>
 "BusinessDecision" --> "1" "ActivityTemplate" : "ActivityTemplateID"
-abstract "DoableAlternatives[]" <<nested array>>
-"BusinessDecision" *-- "*" "DoableAlternatives[]"
 abstract "Triggers[]" <<nested array>>
-"DoableAlternatives[]" *-- "*" "Triggers[]"
-"Triggers[]" --> "*" "ActivityTemplate" : "WorkflowIDs[]"
 "BusinessDecision" *-- "*" "Triggers[]"
+"Triggers[]" --> "*" "ActivityTemplate" : "WorkflowIDs[]"
 class "Agreement" <<master-data>>
 "BusinessDecision" --> "*" "Agreement" : "ContractIDs[]"
 class "AnyMasterData" <<master-data>>
@@ -102,6 +99,8 @@ abstract "AppropriateFrame" <<nested>>
 abstract "CommitmentToAction" <<nested>>
 "BusinessDecision" *-- "1" "CommitmentToAction"
 "CommitmentToAction" --> "1" "Document" : "EvidenceDocumentID"
+abstract "DoableAlternatives[]" <<nested array>>
+"BusinessDecision" *-- "*" "DoableAlternatives[]"
 "DoableAlternatives[]" --> "1" "Document" : "EvidenceDocumentID"
 abstract "InformationReliability" <<nested>>
 "BusinessDecision" *-- "1" "InformationReliability"
