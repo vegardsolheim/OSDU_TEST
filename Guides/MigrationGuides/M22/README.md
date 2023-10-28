@@ -14,6 +14,7 @@
 
 ## reference-data Group Type
 
+* [Content change in osdu:wks:reference-data--BitType:1.0.1](reference-data--BitType.1.0.1.md)
 * [Content change in osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](reference-data--ReferenceValueUpgradeLookUp.1.0.0.md)
 * [Content change in osdu:wks:reference-data--SampleAnalysisFamily:1.0.0](reference-data--SampleAnalysisFamily.1.0.0.md)
 * [Content change in osdu:wks:reference-data--SampleAnalysisType:1.0.0](reference-data--SampleAnalysisType.1.0.0.md)

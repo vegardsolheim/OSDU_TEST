@@ -4669,6 +4669,53 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--BitType:1.0.2",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--BitType:1.0.2",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--BitType:1.0.1 to osdu:wks:reference-data--BitType:1.0.2",
+        "Code": "osdu:wks:reference-data--BitType:1.0.2",
+        "ExpectedResults": {
+          "kind": "osdu:wks:reference-data--BitType:1.0.2"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:reference-data--BitType:1\\.0\\.2": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:reference-data--BitType:1.0.1",
+        "TargetKind": "osdu:wks:reference-data--BitType:1.0.2",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 34a8bb11.",
+        "CommitDate": "2023-10-12T07:45:39+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--ChronoStratigraphy:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
