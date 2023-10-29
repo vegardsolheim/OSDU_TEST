@@ -15,7 +15,7 @@ class ReferenceValueExamples(object):
     UOM = {}
     UQ = {}
     UNITS = {}
-    __DEFAULT_HDR = ['List-kind', 'Value-id', 'Value-Name', 'Value-Code']
+    __DEFAULT_HDR = ['List_kind', 'Value_id', 'Value_Name', 'Value_Code']
     __COL_WIDTH = [40, 80, 50, 50]
     MERGED_LISTS = []
 
@@ -108,7 +108,7 @@ class ReferenceValueExamples(object):
                                 Constants.ALL_REFERENCE_VALUES_WB)
         wb = Workbook()
         active = wb.sheetnames[0]
-        ws = wb.create_sheet('OSDU-ReferenceValues', 0)
+        ws = wb.create_sheet('OSDU_ReferenceValues', 0)
         wb.remove(wb[active])
         ws.freeze_panes = 'B2'
         row = 1
