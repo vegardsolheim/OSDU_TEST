@@ -51,7 +51,7 @@ Definition of a collection of polyhedra which are not organized in any dimension
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |FaceCount| |integer|optional|Count of faces|The count of faces in this grid|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2000|
 |NodeCount| |integer|optional|Count of nodes|The count of nodes in this grid|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|6500|
-|CellShapeID &rarr; [CellShapeType](../reference-data/CellShapeType.1.0.0.md)| |string|optional|Uniform shape of all cells|Indicates the uniform shape of all cells in this grid : tetrahedral, pyramidal, prism, hexahedral, polyhedral|<code>^[\w\-\.]+:reference-data\-\-CellShapeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CellShapeType](../reference-data/CellShapeType.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CellShapeType:Polyhedral:|
+|CellShapeID<br> &rarr; [CellShapeType](../reference-data/CellShapeType.1.0.0.md)| |string|optional|Uniform shape of all cells|Indicates the uniform shape of all cells in this grid : tetrahedral, pyramidal, prism, hexahedral, polyhedral|<code>^[\w\-\.]+:reference-data\-\-CellShapeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CellShapeType](../reference-data/CellShapeType.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CellShapeType:Polyhedral:|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

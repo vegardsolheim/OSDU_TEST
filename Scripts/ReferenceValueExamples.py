@@ -15,8 +15,9 @@ class ReferenceValueExamples(object):
     UOM = {}
     UQ = {}
     UNITS = {}
-    __DEFAULT_HDR = ['List-kind', 'Value-id', 'Value-Name', 'Value-Code']
+    __DEFAULT_HDR = ['List_kind', 'Value_id', 'Value_Name', 'Value_Code']
     __COL_WIDTH = [40, 80, 50, 50]
+    MERGED_LISTS = []
 
     def __init__(self):
         pass  # static
@@ -43,14 +44,31 @@ class ReferenceValueExamples(object):
         return ReferenceValueExamples.__treat_id(values[0])  # take the first
 
     @staticmethod
+    def __get_merged_lists():
+        if not ReferenceValueExamples.MERGED_LISTS:
+            if dependencies := Utility.load_json(os.path.join(Constants.REFERENCE_VALUES_REPO,
+                                                              *Constants.MANIFESTS_FOLDER,
+                                                              Constants.REFERENCE_DATA_GROUP_TYPE,
+                                                              Constants.REF_VALUE_INGESTION_SEQUENCE)):
+                merged = dependencies.get(Constants.MERGED_MANIFESTS, {})
+                for item in merged.values():
+                    ml = item.get(Constants.MERGED_MANIFEST)
+                    if ml and ml not in ReferenceValueExamples.MERGED_LISTS:
+                        ReferenceValueExamples.MERGED_LISTS.append(ml)
+
+    @staticmethod
     def reference_value_inventory():
         if not EntityDependencies.ENTITY_DEPENDENCIES:
             EntityDependencies()
+        ReferenceValueExamples.__get_merged_lists()
         all_records = []
         path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
                             *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE)
         files = ReferenceValueExamples.__find_manifest_files(path)
         for file in files:
+            list_name = os.path.splitext(os.path.basename(file))[0]
+            if list_name in ReferenceValueExamples.MERGED_LISTS:
+                continue
             if records := ReferenceValueExamples.__scan_one_file(file):
                 all_records.extend(records)
         ReferenceValueExamples.__save_workbook(all_records)
@@ -76,6 +94,8 @@ class ReferenceValueExamples(object):
                     if deprecated:
                         continue
                     kind_cached = kind
+                if item.get(Constants.SYS_DATA, {}).get('InactiveIndicator', False):  # deprecated value
+                    continue
                 kind = kind.split(Constants.SEPARATOR_UNESCAPED)[-1]
                 name = item.get(Constants.SYS_DATA, {}).get('Name', '')
                 code = item.get(Constants.SYS_DATA, {}).get('Code', '')
@@ -88,7 +108,7 @@ class ReferenceValueExamples(object):
                                 Constants.ALL_REFERENCE_VALUES_WB)
         wb = Workbook()
         active = wb.sheetnames[0]
-        ws = wb.create_sheet('OSDU-ReferenceValues', 0)
+        ws = wb.create_sheet('OSDU_ReferenceValues', 0)
         wb.remove(wb[active])
         ws.freeze_panes = 'B2'
         row = 1
