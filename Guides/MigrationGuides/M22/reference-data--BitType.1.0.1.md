@@ -15,7 +15,27 @@ Changes between [osdu:wks:reference-data--BitType:1.0.1](../../../E-R/reference-
   * Old Governance: _FIXED_
   * New Governance: **_OPEN_**
 
-**_No Schema Changes._**
+
+**_WARNING: This schema version migration has to deal with breaking changes! Removed properties are listed in table below._**
+
+|Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
+|-----|-----|-----|-----|-----|
+|data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](../../../E-R/reference-data/AliasNameType.1.0.0.md)|string|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|**_Breaking Change: REMOVED_**|
+|data.NameAlias[].DefinitionOrganisationID &rarr; [StandardsOrganisation](../../../E-R/reference-data/StandardsOrganisation.1.0.0.md) &rarr; [Organisation](../../../E-R/master-data/Organisation.1.2.0.md)|string|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|**_Breaking Change: REMOVED_**|
+
+[Back to TOC](#TOC)
+
+---
+
+|Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
+|-----|-----|-----|-----|-----|
+|data.NameAlias[].AliasNameTypeID<br> &rarr; [AliasNameType](../../../E-R/reference-data/AliasNameType.1.0.0.md)|string|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|Added property|
+|data.NameAlias[].DefinitionOrganisationID<br> &rarr; [reference-data--StandardsOrganisation](../../../E-R/reference-data/StandardsOrganisation.1.0.0.md)<br> &rarr; [master-data--Organisation](../../../E-R/master-data/Organisation.1.2.0.md)|string|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|Added property|
+
+[Back to TOC](#TOC)
+
+---
+
 
 [//]: # "End of section Schema Changes"
 
