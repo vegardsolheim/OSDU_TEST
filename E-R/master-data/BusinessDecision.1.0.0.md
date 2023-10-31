@@ -14,7 +14,7 @@ The record of a technical or business decision capturing the context of the deci
 * Link to &rarr; [Generated Schema BusinessDecision.1.0.0.json](../../Generated/master-data/BusinessDecision.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource BusinessDecision.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/BusinessDecision.1.0.0.json)
 * Link to &rarr; [Example Record BusinessDecision.1.0.0.json](../../Examples/master-data/BusinessDecision.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: DHI COV](../../Examples/WorkedExamples/BusinessDecisions/DHICOV/README.md)
+* Link to worked examples in context &rarr; [Topic: Direct Hydrocarbon Indicator Chance of Validity (DHI COV)](../../Examples/WorkedExamples/BusinessDecisions/DHICOV/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
