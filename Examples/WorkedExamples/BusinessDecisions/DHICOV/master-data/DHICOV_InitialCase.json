@@ -259,7 +259,7 @@
         "ProjectStateTypeID": "namespace:reference-data--ProjectStateType:Prop:"
       }
     ],
-    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:SomeUniqueActivityTemplateID:",
+    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:DHICOV_InitialCase_Template:",
     "ParentProjectID": "namespace:master-data--AnyMasterData:SomeUniqueAnyMasterDataID:",
     "Parameters": [
       {
