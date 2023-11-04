@@ -865,6 +865,14 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--Reservoir:1.1.0](master-data/Reservoir.1.1.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Reservoir:1.1.0](master-data/Reservoir.1.1.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Reservoir:1.1.0](master-data/Reservoir.1.1.0.md)|data.Status[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--Reservoir:1.2.0](master-data/Reservoir.1.2.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--Reservoir:1.2.0](master-data/Reservoir.1.2.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--Reservoir:1.2.0](master-data/Reservoir.1.2.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--Reservoir:1.2.0](master-data/Reservoir.1.2.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--Reservoir:1.2.0](master-data/Reservoir.1.2.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--Reservoir:1.2.0](master-data/Reservoir.1.2.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--Reservoir:1.2.0](master-data/Reservoir.1.2.0.md)|data.Status[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--Reservoir:1.2.0](master-data/Reservoir.1.2.0.md)|data.Remarks[]|flattened|-|
 |&rarr; [osdu:wks:master-data--ReservoirSegment:0.0.0](master-data/ReservoirSegment.0.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--ReservoirSegment:0.0.0](master-data/ReservoirSegment.0.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--ReservoirSegment:0.0.0](master-data/ReservoirSegment.0.0.0.md)|data.TechnicalAssurances[]|nested|-|
@@ -1526,6 +1534,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--BitReasonPulled:1.0.0](reference-data/BitReasonPulled.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--BitType:1.0.0](reference-data/BitType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--BitType:1.0.1](reference-data/BitType.1.0.1.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--BitType:1.0.2](reference-data/BitType.1.0.2.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--BottomHolePressureType:1.0.0](reference-data/BottomHolePressureType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--BoundaryRelationType:1.0.0](reference-data/BoundaryRelationType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--BusinessAssociateServiceQualityType:1.0.0](reference-data/BusinessAssociateServiceQualityType.1.0.0.md)|data.NameAlias[]|nested|-|

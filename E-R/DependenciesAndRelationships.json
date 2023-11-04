@@ -11626,7 +11626,7 @@
       }
     ],
     "superseded_by": "master-data--Reservoir.1.0.0",
-    "superseded_by_latest": "master-data--Reservoir.1.1.0"
+    "superseded_by_latest": "master-data--Reservoir.1.2.0"
   },
   "master-data--Reservoir.1.0.0": {
     "dependencies": [
@@ -11669,7 +11669,7 @@
       }
     ],
     "superseded_by": "master-data--Reservoir.1.1.0",
-    "superseded_by_latest": "master-data--Reservoir.1.1.0"
+    "superseded_by_latest": "master-data--Reservoir.1.2.0"
   },
   "master-data--Reservoir.1.1.0": {
     "dependencies": [
@@ -11711,7 +11711,58 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "master-data--Reservoir.1.1.0"
+    "superseded_by": "master-data--Reservoir.1.2.0",
+    "superseded_by_latest": "master-data--Reservoir.1.2.0"
+  },
+  "master-data--Reservoir.1.2.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0",
+      "AbstractGenericReservoirUnit.1.1.0",
+      "AbstractContact.1.1.0",
+      "AbstractRemark.1.0.0"
+    ],
+    "entity_name": "Reservoir",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--Reservoir:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractGenericReservoirUnit.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "BusinessAssociate",
+        "targetEntity": "AbstractContact.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReservoirTypeID",
+        "targetEntity": "ReservoirType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "master-data--Reservoir.1.2.0"
   },
   "master-data--ReservoirSegment.0.0.0": {
     "dependencies": [
@@ -17901,7 +17952,7 @@
       }
     ],
     "superseded_by": "reference-data--BitType.1.0.1",
-    "superseded_by_latest": "reference-data--BitType.1.0.1"
+    "superseded_by_latest": "reference-data--BitType.1.0.2"
   },
   "reference-data--BitType.1.0.1": {
     "dependencies": [
@@ -17925,7 +17976,32 @@
         "type": "composition"
       }
     ],
-    "superseded_by_latest": "reference-data--BitType.1.0.1"
+    "superseded_by": "reference-data--BitType.1.0.2",
+    "superseded_by_latest": "reference-data--BitType.1.0.2"
+  },
+  "reference-data--BitType.1.0.2": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "BitType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--BitType:1.0.2",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--BitType.1.0.2"
   },
   "reference-data--BottomHolePressureType.1.0.0": {
     "dependencies": [
