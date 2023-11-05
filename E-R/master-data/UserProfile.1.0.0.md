@@ -213,9 +213,6 @@ A user profile for an individual using the OSDU data platform. This profile repr
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
-| Referred to by | [BusinessAssociate.1.0.0](BusinessAssociate.1.0.0.md) | Addresses[].PrimaryContact.UserProfileID | many (as array) |  |
-| Referred to by | [BusinessAssociate.1.0.0](BusinessAssociate.1.0.0.md) | Contacts[].UserProfileID | many (as array) |  |
-| Referred to by | [BusinessAssociate.1.0.0](BusinessAssociate.1.0.0.md) | UserProfileID | one |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

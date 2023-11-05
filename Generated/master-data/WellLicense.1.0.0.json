@@ -259,6 +259,10 @@
                 }
               ]
             },
+            "LicenseClass": {
+              "type": "string",
+              "description": "The license classification allows an overarching hierarchy of license types to support classification and grouping across regulators."
+            },
             "LicenseDate": {
               "type": "string",
               "description": "Date the well license was issued.  This date may not be the same as the date entered into the system.",

@@ -30,14 +30,14 @@ class "WorkflowPersonaType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractContact" <<abstract>> {
-BusinessAssociate  →  Addresses[].PrimaryContact.ByValue.WorkflowPersonaTypeID
-BusinessAssociate  →  ByValue.WorkflowPersonaTypeID
-BusinessAssociate  →  Contacts[].ByValue.WorkflowPersonaTypeID
 OperationsReport  →  JobContact[].WorkflowPersonaTypeID
 Reservoir  →  BusinessAssociate.WorkflowPersonaTypeID
 Risk  →  Mitigations[].Responsibles[].WorkflowPersonaTypeID
 Risk  →  Preventions[].Responsibles[].WorkflowPersonaTypeID
 Risk  →  RiskResponsibles[].WorkflowPersonaTypeID
+}
+abstract "AbstractContactUserProfile" <<abstract>> {
+BusinessAssociate  →  Contacts[].WorkflowPersonaTypeID
 }
 abstract "AbstractMaster" <<Abstraction>> {
 ActivityPlan  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona

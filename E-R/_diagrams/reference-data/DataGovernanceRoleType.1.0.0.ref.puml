@@ -24,20 +24,20 @@ skinparam class {
 }
 package "DataGovernanceRoleType Referenced-by View" <<rectangle>>
 {
-class "<size:16>DataGovernanceRoleType</size>" as DataGovernanceRoleType <<reference-data>>
+class "<size:24>DataGovernanceRoleType</size>" as DataGovernanceRoleType <<reference-data>>
 left to right direction
 class "DataGovernanceRoleType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractContact" <<abstract>> {
-BusinessAssociate  →  Addresses[].PrimaryContact.ByValue.DataGovernanceRoleTypeID
-BusinessAssociate  →  ByValue.DataGovernanceRoleTypeID
-BusinessAssociate  →  Contacts[].ByValue.DataGovernanceRoleTypeID
 OperationsReport  →  JobContact[].DataGovernanceRoleTypeID
 Reservoir  →  BusinessAssociate.DataGovernanceRoleTypeID
 Risk  →  Mitigations[].Responsibles[].DataGovernanceRoleTypeID
 Risk  →  Preventions[].Responsibles[].DataGovernanceRoleTypeID
 Risk  →  RiskResponsibles[].DataGovernanceRoleTypeID
+}
+abstract "AbstractContactUserProfile" <<abstract>> {
+BusinessAssociate  →  Contacts[].DataGovernanceRoleTypeID
 }
 abstract "AbstractMaster" <<Abstraction>> {
 ActivityPlan  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

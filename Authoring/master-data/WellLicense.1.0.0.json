@@ -136,6 +136,10 @@
           "description": "Identify the business associate, most often a regulator or authorized agency, has granted the license.  In some cases, other authorities may grant licenses, attribute is not intended to be proscriptive.",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-BusinessAssociate:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
+        "LicenseClass": {
+          "type": "string",
+          "description": "The license classification allows an overarching hierarchy of license types to support classification and grouping across regulators."
+        },
         "LicenseDate": {
           "type": "string",
           "description": "Date the well license was issued.  This date may not be the same as the date entered into the system.",

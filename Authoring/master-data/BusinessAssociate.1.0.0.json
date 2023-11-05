@@ -264,20 +264,7 @@
               "PrimaryContact": {
                 "type": "object",
                 "title": "Primary Contact",
-                "description": "The primary contact for this address.",
-                "properties": {
-                  "ByValue": {
-                    "$ref": "../abstract/AbstractContact.1.1.0.json",
-                    "title": "Contact by Value",
-                    "description": "The contact specification by value."
-                  },
-                  "UserProfileID": {
-                    "type": "string",
-                    "title": "User Profile ID",
-                    "description": "The contact specification by reference to a UserProfile.",
-                    "pattern": "^[\\w\\-\\.]+:master-data\\-\\-UserProfile:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-                  }
-                }
+                "description": "The primary contact for this address."
               }
             }
           }
@@ -376,22 +363,7 @@
           "x-osdu-attribution-publication": "Derived after BA_CONTACT_INFO",
           "x-osdu-attribution-revision": "3.9",
           "items": {
-            "type": "object",
-            "title": "Contact",
-            "description": "Contact specification by value (AbstractContact) and/or by reference to UserProfile.",
-            "properties": {
-              "ByValue": {
-                "$ref": "../abstract/AbstractContact.1.1.0.json",
-                "title": "Contact by Value",
-                "description": "The contact specification by value."
-              },
-              "UserProfileID": {
-                "type": "string",
-                "title": "User Profile ID",
-                "description": "The contact specification by reference to a UserProfile.",
-                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-UserProfile:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-              }
-            }
+            "$ref": "../abstract/AbstractContactUserProfile.1.0.0.json"
           }
         },
         "Services": {
@@ -468,20 +440,7 @@
           "title": "Person",
           "description": "Where the Business Associate is a person, this holds the contact information.",
           "x-osdu-attribution-authority": "PPDM informed",
-          "x-osdu-attribution-publication": "replacing items 19, 20, 21",
-          "properties": {
-            "ByValue": {
-              "$ref": "../abstract/AbstractContact.1.1.0.json",
-              "title": "Contact by Value",
-              "description": "The contact specification by value."
-            },
-            "UserProfileID": {
-              "type": "string",
-              "title": "User Profile ID",
-              "description": "The contact specification by reference to a UserProfile.",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-UserProfile:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-            }
-          }
+          "x-osdu-attribution-publication": "replacing items 19, 20, 21"
         },
         "SuccessorID": {
           "type": "string",

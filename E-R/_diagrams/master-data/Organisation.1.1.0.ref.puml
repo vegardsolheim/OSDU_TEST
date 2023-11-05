@@ -33,14 +33,14 @@ abstract "AbstractAliasNames" <<abstract>> {
 PhysicalMedia  →  NameAliases[].DefinitionOrganisationID
 }
 abstract "AbstractContact" <<abstract>> {
-BusinessAssociate  →  Addresses[].PrimaryContact.ByValue.OrganisationID
-BusinessAssociate  →  ByValue.OrganisationID
-BusinessAssociate  →  Contacts[].ByValue.OrganisationID
 OperationsReport  →  JobContact[].OrganisationID
 Reservoir  →  BusinessAssociate.OrganisationID
 Risk  →  Mitigations[].Responsibles[].OrganisationID
 Risk  →  Preventions[].Responsibles[].OrganisationID
 Risk  →  RiskResponsibles[].OrganisationID
+}
+abstract "AbstractContactUserProfile" <<abstract>> {
+BusinessAssociate  →  Contacts[].OrganisationID
 }
 abstract "AbstractFacility" <<abstract>> {
 IsolatedInterval  →  CurrentOperatorID

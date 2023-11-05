@@ -6932,7 +6932,7 @@
     "dependencies": [
       "AbstractMaster.1.2.0",
       "AbstractGeoPoliticalContext.1.0.0",
-      "AbstractContact.1.1.0"
+      "AbstractContactUserProfile.1.0.0"
     ],
     "entity_name": "BusinessAssociate",
     "group": "master-data",
@@ -7018,20 +7018,6 @@
       },
       {
         "cardinality": "*",
-        "name": "Addresses[].PrimaryContact.ByValue",
-        "targetEntity": "AbstractContact.1.1.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "*",
-        "name": "Addresses[].PrimaryContact.UserProfileID",
-        "targetEntity": "UserProfile",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
         "name": "Authorities[].AuthorityTypeID",
         "targetEntity": "AuthorityType",
         "targetGroup": "reference-data",
@@ -7053,17 +7039,10 @@
       },
       {
         "cardinality": "*",
-        "name": "Contacts[].ByValue",
-        "targetEntity": "AbstractContact.1.1.0",
+        "name": "Contacts[]",
+        "targetEntity": "AbstractContactUserProfile.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
-      },
-      {
-        "cardinality": "*",
-        "name": "Contacts[].UserProfileID",
-        "targetEntity": "UserProfile",
-        "targetGroup": "master-data",
-        "type": "relation"
       },
       {
         "cardinality": "*",
@@ -7077,20 +7056,6 @@
         "name": "Services[].ServiceQualityTypeID",
         "targetEntity": "BusinessAssociateServiceQualityType",
         "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ByValue",
-        "targetEntity": "AbstractContact.1.1.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "UserProfileID",
-        "targetEntity": "UserProfile",
-        "targetGroup": "master-data",
         "type": "relation"
       },
       {
