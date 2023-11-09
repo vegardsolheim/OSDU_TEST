@@ -175,6 +175,11 @@
           "$ref": "../abstract/AbstractColumnBasedTable.1.0.0.json",
           "title": "Production Values Stream",
           "description": "Table describing the observations (estimations or measurements) captured from this WPC. \nIt can either be restricted to \"Properties Descriptions\" only when we have a separated content storage OR used to capture the stream content itself whenever required"
+        },
+        "ObservationInterval": {
+          "type": "string",
+          "title": "Observation Interval",
+          "description": "Used to capture the interval of observations (forecasted estimations or measurements), such as seconds, minutes, hours as well as day, week, month\u2026."
         }
       },
       "required": [
