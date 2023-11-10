@@ -127,6 +127,30 @@ The time period covered by a production value record. Examples include Day, Mont
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for ReportingPeriod.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 9 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ReportingPeriod](../../ReferenceValues/Manifests/reference-data/OPEN/ReportingPeriod.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ReportingPeriod.1.0.0.xlsx](../../ReferenceValues/Authoring/ReportingPeriod.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--ReportingPeriod:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|(COMPANY: insert comment)|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Cumulative|CU|Cumulative|-|To be used where a production value represents the total to date from the beginning of the reporting context (life to date (LTD)), or absolute total for a reporting context that has end-dated. This could be the life of the associated reporting entity, or for a planned, or unplanned downtime event|Cumulative|The Open Group|OSDU data platform|Evergreen|Workbook ReferenceValues/Authoring/ReportingPeriod.1.0.0.xlsx; commit SHA No SHA yet.|-|
+|Day|DY|Day|-|A period not more than 24 hours. May include total values for a closed day, or day to date (DTD) for the current day in progress.|Day|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/ReportingPeriod.1.0.0.xlsx; commit SHA No SHA yet.|-|
+|Fiscal%20Quarter|FQ|Fiscal Quarter|-|A period of 3 month increments from the designated start of the fiscal year. May include total values for a closed fiscal quarter, or fiscal quarter to date (FQTD) for the current fiscal quarter in progress.|Fiscal Quarter|The Open Group|OSDU data platform|Evergreen|Workbook ReferenceValues/Authoring/ReportingPeriod.1.0.0.xlsx; commit SHA No SHA yet.|-|
+|Fiscal%20Year|FY|Fiscal Year|-|A period not more than 12 months from the designated start of the year for financial reporting purposes. May include total values for a closed fiscal year, or fiscal year to date (FYTD) for the current fiscal year in progress.|Fiscal Year|The Open Group|OSDU data platform|Evergreen|Workbook ReferenceValues/Authoring/ReportingPeriod.1.0.0.xlsx; commit SHA No SHA yet.|Proposed add by Debasis|
+|Hour|HR|Hour|-|A period not more than 60 minutes. May include total values for a closed hour, or hour to date (HTD) for the current hour in progress.|Hour|The Open Group|OSDU data platform|Evergreen|Workbook ReferenceValues/Authoring/ReportingPeriod.1.0.0.xlsx; commit SHA No SHA yet.|-|
+|Month|MO|Month|-|A full, or partial calendar month aligned to the Gregorian Calendar as the internationally accepted civil calendar. May include total values for a closed month, or month to date (MTD) for the current month in progress.|Month|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/ReportingPeriod.1.0.0.xlsx; commit SHA No SHA yet.|-|
+|Quarter|QT|Quarter|-|A full, or partial period of 3 month increments from the start of the (Gregorian) calendar year. May include total values for a closed quarter, or quarter to date (QTD) for the current quarter in progress.|Quarter|The Open Group|OSDU data platform|Evergreen|Workbook ReferenceValues/Authoring/ReportingPeriod.1.0.0.xlsx; commit SHA No SHA yet.|-|
+|Week|WK|Week|-|A period not more than 7 days. May include total values for a closed week, or week to date (WTD) for the current week in progress.|Week|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/ReportingPeriod.1.0.0.xlsx; commit SHA No SHA yet.|-|
+|Year|YR|Year|-|A period not more than 12 months from the start of the (Gregorian) calendar year. May include total values for a closed year, or year to date (YTD) for the current year in progress.|Year|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/ReportingPeriod.1.0.0.xlsx; commit SHA No SHA yet.|-|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # ReportingPeriod.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

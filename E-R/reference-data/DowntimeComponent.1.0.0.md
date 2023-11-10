@@ -128,6 +128,58 @@ Identifies the "Where" condition of the downtime event; i.e. which component of 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for DowntimeComponent.1.0.0
+
+* Status: Authoring
+* Governance: LOCAL
+* The table below shows all 37 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [DowntimeComponent](../../ReferenceValues/Manifests/reference-data/LOCAL/DowntimeComponent.1.0.0.json).
+* Link to the reference value workbook for &rarr; [DowntimeComponent.1.0.0.xlsx](../../ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--DowntimeComponent:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|S_ART_LIFT|S_ART_LIFT|S_ART_LIFT|-|Artificial Lift Equipment - Surface|S_ART_LIFT|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|S_ASSET|S_ASSET|S_ASSET|-|Total Assets|S_ASSET|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|S_COMP_GAS|S_COMP_GAS|S_COMP_GAS|-|Compressors, Gas|S_COMP_GAS|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|S_ELEC|S_ELEC|S_ELEC|-|Electrical Supply|S_ELEC|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|S_HYDRA_LIFT|S_HYDRA_LIFT|S_HYDRA_LIFT|-|Hydraulic Lift|S_HYDRA_LIFT|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|S_INST|S_INST|S_INST|-|Instrumentation, Controls|S_INST|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|S_INTRAFACILITY|S_INTRAFACILITY|S_INTRAFACILITY|-|Intra-Facility Piping &amp; Manifolds|S_INTRAFACILITY|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|S_METERING|S_METERING|S_METERING|-|Metering and Measurement Facilities|S_METERING|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|S_OTHER|S_OTHER|S_OTHER|-|Other Surface Equipment &amp; Utilities|S_OTHER|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|S_PIPE_FLOW_LINE|S_PIPE_FLOW_LINE|S_PIPE_FLOW_LINE|-|Flowlines, Pipelines|S_PIPE_FLOW_LINE|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|S_PLUNG_LIFT|S_PLUNG_LIFT|S_PLUNG_LIFT|-|Plunger Lift|S_PLUNG_LIFT|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|S_PUMPS|S_PUMPS|S_PUMPS|-|Pumps|S_PUMPS|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|S_RISER_PIPE|S_RISER_PIPE|S_RISER_PIPE|-|Risers|S_RISER_PIPE|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|S_SAFETY|S_SAFETY|S_SAFETY|-|Safety Systems|S_SAFETY|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|S_STRUCT_CENTRAL|S_STRUCT_CENTRAL|S_STRUCT_CENTRAL|-|StructureCentral Facility / Platform|S_STRUCT_CENTRAL|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|S_STRUCT_SATELL|S_STRUCT_SATELL|S_STRUCT_SATELL|-|StructureSatellite / Jacket|S_STRUCT_SATELL|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|S_SUBSEA|S_SUBSEA|S_SUBSEA|-|Wellhead / Manifold - Subsea|S_SUBSEA|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|S_TANK_VESSEL|S_TANK_VESSEL|S_TANK_VESSEL|-|Tanks / Vessels|S_TANK_VESSEL|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|S_WELLHEAD|S_WELLHEAD|S_WELLHEAD|-|Wellhead/Tree - Surface|S_WELLHEAD|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|SS_ART_LIFT_OTH|SS_ART_LIFT_OTH|SS_ART_LIFT_OTH|-|Other Artificial Lift System|SS_ART_LIFT_OTH|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|SS_CASING|SS_CASING|SS_CASING|-|Casing / Cement|SS_CASING|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|SS_CTRL_LINES|SS_CTRL_LINES|SS_CTRL_LINES|-|Control Lines and Cables|SS_CTRL_LINES|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|SS_ESP|SS_ESP|SS_ESP|-|ESP Pump System|SS_ESP|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|SS_GAS_LIFT|SS_GAS_LIFT|SS_GAS_LIFT|-|Gas Lift System - Downhole|SS_GAS_LIFT|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|SS_MEASURE|SS_MEASURE|SS_MEASURE|-|Subsurface Measurement Devices|SS_MEASURE|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|SS_OTHER_DN_EQ|SS_OTHER_DN_EQ|SS_OTHER_DN_EQ|-|Other Downhole Equipment|SS_OTHER_DN_EQ|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|SS_OTHER|SS_OTHER|SS_OTHER|-|Other Tubing Jewelry|SS_OTHER|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|SS_PACKER|SS_PACKER|SS_PACKER|-|Packers / Plugs|SS_PACKER|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|SS_PROG_CAVITY|SS_PROG_CAVITY|SS_PROG_CAVITY|-|Progressive Cavity Pump System|SS_PROG_CAVITY|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|SS_RESERVOIR|SS_RESERVOIR|SS_RESERVOIR|-|Reservoir/Completion (Sandface)|SS_RESERVOIR|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|SS_ROD_PUMP|SS_ROD_PUMP|SS_ROD_PUMP|-|Rod Pump System|SS_ROD_PUMP|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|SS_RODS_BEAM|SS_RODS_BEAM|SS_RODS_BEAM|-|Rods - Beam Pumps|SS_RODS_BEAM|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|SS_RODS_PCP|SS_RODS_PCP|SS_RODS_PCP|-|Rods - PCP|SS_RODS_PCP|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|SS_SAND|SS_SAND|SS_SAND|-|Sand Control Screen / Gravel Pack|SS_SAND|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|SS_SSSCV|SS_SSSCV|SS_SSSCV|-|Subsurface Safety Valve / Storm Choke|SS_SSSCV|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|SS_TUBING|SS_TUBING|SS_TUBING|-|Tubing or Production String|SS_TUBING|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+|SS_VALVE_CHOKE|SS_VALVE_CHOKE|SS_VALVE_CHOKE|-|Subsurface Valves / Chokes|SS_VALVE_CHOKE|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx; commit SHA No SHA yet.|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # DowntimeComponent.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

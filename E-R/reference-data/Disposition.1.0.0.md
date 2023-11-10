@@ -127,6 +127,34 @@ Describes the interim or final stages of movement, or use, of product within the
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for Disposition.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 13 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [Disposition](../../ReferenceValues/Manifests/reference-data/OPEN/Disposition.1.0.0.json).
+* Link to the reference value workbook for &rarr; [Disposition.1.0.0.xlsx](../../ReferenceValues/Authoring/Disposition.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--Disposition:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Buyback|Buyback|Buyback|-|Buyback is the purchase/transfer of hydrocarbon from off-lease facilities to the lease for the purpose of using it in the lease for operation purposes.|Buyback|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/Disposition.1.0.0.xlsx; commit SHA No SHA yet.|
+|Deferred|Deferred|Deferred|-|Describes production values associated to a planned, or unplanned downtime event|Deferred|The Open Group|OSDU Data Platform|Evergreen|Workbook ReferenceValues/Authoring/Disposition.1.0.0.xlsx; commit SHA No SHA yet.|
+|Disposal|Disposal|Disposal|-|Disposed of.|Disposal|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/Disposition.1.0.0.xlsx; commit SHA No SHA yet.|
+|Flared|Flared|Flared|-|Burned in a flare.|Flared|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/Disposition.1.0.0.xlsx; commit SHA No SHA yet.|
+|Flowback|Flowback|Flowback|-|Describes product used in hydraulic fracturing subsequently recovered at the surface.|Flowback|The Open Group|OSDU Data Platform|Evergreen|Workbook ReferenceValues/Authoring/Disposition.1.0.0.xlsx; commit SHA No SHA yet.|
+|Fuel|Fuel|Fuel|-|Consumed by processing equipment.|Fuel|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/Disposition.1.0.0.xlsx; commit SHA No SHA yet.|
+|Gas%20Lift|Gas Lift|Gas Lift|-|Injected into a producing well for artificial lift.|Gas Lift|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/Disposition.1.0.0.xlsx; commit SHA No SHA yet.|
+|Lost%20or%20Stolen|Lost or Stolen|Lost or Stolen|-|Lost or stolen.|Lost or Stolen|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/Disposition.1.0.0.xlsx; commit SHA No SHA yet.|
+|Reinjected|Reinjected|Reinjected|-|Describes product subsequently injected into the same or another well for the purpose of storage, or enhanced recovery.|Reinjected|The Open Group|OSDU Data Platform|Evergreen|Workbook ReferenceValues/Authoring/Disposition.1.0.0.xlsx; commit SHA No SHA yet.|
+|Sold|Sold|Sold|-|Sold and transported to a buyer by pipeline.|Sold|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/Disposition.1.0.0.xlsx; commit SHA No SHA yet.|
+|Transferred|Transferred|Transferred|-|Describes product transported from one physical location to another, either by tanker, truck, railroad, or pipeline.|Transferred|The Open Group|OSDU Data Platform|Evergreen|Workbook ReferenceValues/Authoring/Disposition.1.0.0.xlsx; commit SHA No SHA yet.|
+|Used-on-site|Used-on-site|Used-on-site|-|Used for entity operations.|Used-on-site|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/Disposition.1.0.0.xlsx; commit SHA No SHA yet.|
+|Vented|Vented|Vented|-|Released into the atmosphere.|Vented|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/Disposition.1.0.0.xlsx; commit SHA No SHA yet.|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # Disposition.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

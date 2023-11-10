@@ -10,6 +10,7 @@ The kinds of quantities recorded for an instance of a flow test record.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [FlowTestMeasurement.1.0.0.xlsx](../../ReferenceValues/Authoring/FlowTestMeasurement.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-FlowTestMeasurement.1.0.0.xlsx](../../Proposals/reference-data/schema-FlowTestMeasurement.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FlowTestMeasurement.1.0.0.json](../../Authoring/reference-data/FlowTestMeasurement.1.0.0.json)
 * Link to &rarr; [Generated Schema FlowTestMeasurement.1.0.0.json](../../Generated/reference-data/FlowTestMeasurement.1.0.0.json)

@@ -165,7 +165,10 @@
               "type": "array",
               "title": "Nominal Periods",
               "description": "The nominal time periods covered by the records. Examples include Day, Month, Year.",
-              "example": "Month, Day",
+              "example": [
+                "Month",
+                "Day"
+              ],
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "OSDU data platform",
               "x-osdu-attribution-revision": "Evergreen",
@@ -184,7 +187,10 @@
               "type": "array",
               "title": "Quantity Methods",
               "description": "The context as to how the values were captured or created and the appropriateness of their use for analytics and reporting.",
-              "example": "Allocated, Estimated",
+              "example": [
+                "Allocated",
+                "Estimated"
+              ],
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "OSDU data platform",
               "x-osdu-attribution-revision": "Evergreen",
@@ -204,7 +210,10 @@
               "type": "array",
               "title": "Duration Contexts",
               "description": "The explicit duration of activity within the nominal reporting period.",
-              "example": "Uptime Hours, Downtime Days",
+              "example": [
+                "Uptime Hours",
+                "Downtime Days"
+              ],
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "OSDU data platform",
               "x-osdu-attribution-revision": "Evergreen",
@@ -223,7 +232,10 @@
               "type": "array",
               "title": "Properties",
               "description": "The kinds of quantities being recorded for the products.",
-              "example": "Volume, Mass",
+              "example": [
+                "Volume",
+                "Mass"
+              ],
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "OSDU data platform",
               "x-osdu-attribution-revision": "Evergreen",
@@ -242,7 +254,10 @@
               "type": "array",
               "title": "Products",
               "description": "The kinds of fluids or substances values are recorded for.",
-              "example": "Oil, Water",
+              "example": [
+                "Oil",
+                "Water"
+              ],
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "OSDU data platform",
               "x-osdu-attribution-revision": "Evergreen",
@@ -262,7 +277,11 @@
               "type": "array",
               "title": "Dispositions",
               "description": "Describes the interim or final stages of movement, or use, of the products within the value stream.",
-              "example": "Sold, Flared, Transferred",
+              "example": [
+                "Sold",
+                "Flared",
+                "Transferred"
+              ],
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "Evergreen",
@@ -322,6 +341,11 @@
               "$ref": "../abstract/AbstractColumnBasedTable.1.0.0.json",
               "title": "Production Values Stream",
               "description": "Table describing the observations (estimations or measurements) captured from this WPC. \nIt can either be restricted to \"Properties Descriptions\" only when we have a separated content storage OR used to capture the stream content itself whenever required"
+            },
+            "ObservationInterval": {
+              "type": "string",
+              "title": "Observation Interval",
+              "description": "Used to capture the interval of observations (forecasted estimations or measurements), such as seconds, minutes, hours as well as day, week, month\u2026."
             }
           },
           "required": [

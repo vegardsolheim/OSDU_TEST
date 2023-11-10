@@ -1,0 +1,1013 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:AnnulusPressure",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AnnulusPressure",
+        "ID": "AnnulusPressure",
+        "Description": "Annulus (casing) pressure measured during the well test",
+        "Code": "AnnulusPressure",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:BottomHolePressure",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BottomHolePressure",
+        "ID": "BottomHolePressure",
+        "Description": "Bottom Hole pressure measured during the well test",
+        "Code": "BottomHolePressure",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:FlowlinePressure",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FlowlinePressure",
+        "ID": "FlowlinePressure",
+        "Description": "Flowline pressure measured during the well test",
+        "Code": "FlowlinePressure",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:GasLiftPressure",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GasLiftPressure",
+        "ID": "GasLiftPressure",
+        "Description": "Gas Lift pressure measured during the well test",
+        "Code": "GasLiftPressure",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:TestDevicePressure",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TestDevicePressure",
+        "ID": "TestDevicePressure",
+        "Description": "Test Device pressure measured during the well test.",
+        "Code": "TestDevicePressure",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:WaterInjectionPressure",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WaterInjectionPressure",
+        "ID": "WaterInjectionPressure",
+        "Description": "Water injection pressure measured during the well test.",
+        "Code": "WaterInjectionPressure",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:WellheadPressure",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellheadPressure",
+        "ID": "WellheadPressure",
+        "Description": "Wellhead (tubing) pressure measured during the well test",
+        "Code": "WellheadPressure",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:GasLiftRate",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GasLiftRate",
+        "ID": "GasLiftRate",
+        "Description": "Gas Lift rates measured during the well test",
+        "Code": "GasLiftRate",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:NetCondensateRate",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NetCondensateRate",
+        "ID": "NetCondensateRate",
+        "Description": "Net Condensate rate measured during the well test",
+        "Code": "NetCondensateRate",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:NetOilRate",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NetOilRate",
+        "ID": "NetOilRate",
+        "Description": "Net Oil rate measured during the well test",
+        "Code": "NetOilRate",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:TotalGasRate",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TotalGasRate",
+        "ID": "TotalGasRate",
+        "Description": "Total gas rate measured during the well test",
+        "Code": "TotalGasRate",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:TotalWaterRate",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TotalWaterRate",
+        "ID": "TotalWaterRate",
+        "Description": "Total water rates calculated based on water rate measured at test device and water in oil based on BS&W sample.",
+        "Code": "TotalWaterRate",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:WaterInjectionRate",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WaterInjectionRate",
+        "ID": "WaterInjectionRate",
+        "Description": "Water injection rates measured during the well test",
+        "Code": "WaterInjectionRate",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:CondensateGasRatio",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CondensateGasRatio",
+        "ID": "CondensateGasRatio",
+        "Description": "The ratio of produced condensate to produced gas",
+        "Code": "CondensateGasRatio",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:FormationGasLiquidRatio",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FormationGasLiquidRatio",
+        "ID": "FormationGasLiquidRatio",
+        "Description": "The ratio of produced formation gas to total produced liquids (oil and water).",
+        "Code": "FormationGasLiquidRatio",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:GasLiquidRatio",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GasLiquidRatio",
+        "ID": "GasLiquidRatio",
+        "Description": "The ratio of produced gas to total produced liquids (oil and water)",
+        "Code": "GasLiquidRatio",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:GasOilRatio",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GasOilRatio",
+        "ID": "GasOilRatio",
+        "Description": "The ratio of the volume of gas and the volume of oil that was produced",
+        "Code": "GasOilRatio",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:GasLiftChokeSize",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GasLiftChokeSize",
+        "ID": "GasLiftChokeSize",
+        "Description": "Choke size of the Gas Lift Choke installed on the well being tested",
+        "Code": "GasLiftChokeSize",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:ProductionChokeSize",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ProductionChokeSize",
+        "ID": "ProductionChokeSize",
+        "Description": "Size of the production choke on the primary well being tested.",
+        "Code": "ProductionChokeSize",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:AnnulusTemperature",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AnnulusTemperature",
+        "ID": "AnnulusTemperature",
+        "Description": "Annulus (casing) temperature measured during the well test",
+        "Code": "AnnulusTemperature",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:BottomHoleTemperature",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BottomHoleTemperature",
+        "ID": "BottomHoleTemperature",
+        "Description": "Bottom Hole temperature measured during the well test",
+        "Code": "BottomHoleTemperature",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:FlowlineTemperature",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FlowlineTemperature",
+        "ID": "FlowlineTemperature",
+        "Description": "Flowline temperature measured during the well test",
+        "Code": "FlowlineTemperature",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:GasLiftTemperature",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GasLiftTemperature",
+        "ID": "GasLiftTemperature",
+        "Description": "Gas Lift temperature measured during the well test",
+        "Code": "GasLiftTemperature",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:TestDeviceTemperature",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TestDeviceTemperature",
+        "ID": "TestDeviceTemperature",
+        "Description": "Test Device temperature measured during the well test",
+        "Code": "TestDeviceTemperature",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:WellheadTemperature",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellheadTemperature",
+        "ID": "WellheadTemperature",
+        "Description": "Wellhead (tubing) temperature measured during the well test",
+        "Code": "WellheadTemperature",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:CondensateVolume",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CondensateVolume",
+        "ID": "CondensateVolume",
+        "Description": "Condensate volumes measured during the well test",
+        "Code": "CondensateVolume",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:FormationGasVolume",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FormationGasVolume",
+        "ID": "FormationGasVolume",
+        "Description": "Formation gas volume calculated based on total gas volume and gas lift volume (if gas lift well) measured during the well test",
+        "Code": "FormationGasVolume",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:NetCondensateVolume",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NetCondensateVolume",
+        "ID": "NetCondensateVolume",
+        "Description": "Total net condensate volumes measured during the well test",
+        "Code": "NetCondensateVolume",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:NetOilVolume",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NetOilVolume",
+        "ID": "NetOilVolume",
+        "Description": "Total net oil volumes measured during the well test",
+        "Code": "NetOilVolume",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:OilVolume",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "OilVolume",
+        "ID": "OilVolume",
+        "Description": "Oil volumes measured during the well test",
+        "Code": "OilVolume",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:TotalGasVolume",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TotalGasVolume",
+        "ID": "TotalGasVolume",
+        "Description": "Total gas volumes measured during the well test",
+        "Code": "TotalGasVolume",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:TotalLiquidVolume",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TotalLiquidVolume",
+        "ID": "TotalLiquidVolume",
+        "Description": "Total liquid volumes measured during the well test",
+        "Code": "TotalLiquidVolume",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:WaterVolume",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WaterVolume",
+        "ID": "WaterVolume",
+        "Description": "Water volumes measured during the well test",
+        "Code": "WaterVolume",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:WaterCut",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WaterCut",
+        "ID": "WaterCut",
+        "Description": "The ratio of water produced compared to the volume of total liquids produced",
+        "Code": "WaterCut",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:BasicSedimentandWater",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BasicSedimentandWater",
+        "ID": "BasicSedimentandWater",
+        "Description": "This is the measured of impurities present in crude oil as it comes from the well. BS&W content is commonly used as a measure for treating performance of hydrocarbon liquids",
+        "Code": "BasicSedimentandWater",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeTestMeasurement:APIGravity",
+      "kind": "osdu:wks:reference-data--VolumeTestMeasurement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "APIGravity",
+        "ID": "APIGravity",
+        "Description": "A specific gravity scale developed by the American Petroleum Institute (API) for measuring the relative density of various petroleum liquids, expressed in degrees",
+        "Code": "APIGravity",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeTestMeasurement.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    }
+  ]
+}

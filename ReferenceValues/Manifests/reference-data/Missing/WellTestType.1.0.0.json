@@ -1,0 +1,173 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellTestType:Max%20Sandfree%20Rate",
+      "kind": "osdu:wks:reference-data--WellTestType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Max Sandfree Rate",
+        "ID": "Max Sandfree Rate",
+        "Description": "Max Sandfree Rate",
+        "Code": "MSR",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/WellTestType.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellTestType:Multi%20Rate",
+      "kind": "osdu:wks:reference-data--WellTestType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Multi Rate",
+        "ID": "Multi Rate",
+        "Description": "Multi Rate",
+        "Code": "MR",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/WellTestType.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellTestType:Multi%20Well",
+      "kind": "osdu:wks:reference-data--WellTestType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Multi Well",
+        "ID": "Multi Well",
+        "Description": "Multi Well",
+        "Code": "MW",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/WellTestType.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellTestType:Single%20Rate",
+      "kind": "osdu:wks:reference-data--WellTestType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Single Rate",
+        "ID": "Single Rate",
+        "Description": "Single Rate",
+        "Code": "SR",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/WellTestType.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellTestType:Drill%20Stem%20Test",
+      "kind": "osdu:wks:reference-data--WellTestType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Drill Stem Test",
+        "ID": "Drill Stem Test",
+        "Description": "Drill Stem Test",
+        "Code": "DST",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/WellTestType.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellTestType:Swab%20Test",
+      "kind": "osdu:wks:reference-data--WellTestType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Swab Test",
+        "ID": "Swab Test",
+        "Description": "Swab Test",
+        "Code": "ST",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/WellTestType.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    }
+  ]
+}

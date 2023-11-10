@@ -32,11 +32,19 @@
   "meta": [
     {
       "kind": "Unit",
-      "name": "Euc",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Euc:",
+      "name": "K",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"K\",\"baseMeasurement\":{\"ancestry\":\"K\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:K:",
       "propertyNames": [
-        "MeasurementConditions.Temperature",
+        "MeasurementConditions.Temperature"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "Pa",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Pa\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Pa:",
+      "propertyNames": [
         "MeasurementConditions.Pressure"
       ]
     }
@@ -313,12 +321,31 @@
     "ReportingEntityID": "namespace:master-data--WellboreOpening:SomeUniqueWellboreOpeningID:",
     "StartDateTime": "2020-02-13",
     "EndDateTime": "2020-02-13",
-    "NominalPeriodIDs": "Month, Day",
-    "QuantityMethodIDs": "Allocated, Estimated",
-    "DurationContextIDs": "Uptime Hours, Downtime Days",
-    "PropertyIDs": "Volume, Mass",
-    "ProductIDs": "Oil, Water",
-    "DispositionIDs": "Sold, Flared, Transferred",
+    "NominalPeriodIDs": [
+      "Month",
+      "Day"
+    ],
+    "QuantityMethodIDs": [
+      "Allocated",
+      "Estimated"
+    ],
+    "DurationContextIDs": [
+      "Uptime Hours",
+      "Downtime Days"
+    ],
+    "PropertyIDs": [
+      "Volume",
+      "Mass"
+    ],
+    "ProductIDs": [
+      "Oil",
+      "Water"
+    ],
+    "DispositionIDs": [
+      "Sold",
+      "Flared",
+      "Transferred"
+    ],
     "ValueContexts": [
       {
         "DowntimeEventID": "namespace:master-data--DowntimeEvent:SomeUniqueDowntimeEventID:",
@@ -408,6 +435,7 @@
       ],
       "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:Facies:"
     },
+    "ObservationInterval": "Example Observation Interval",
     "ExtensionProperties": {}
   }
 }

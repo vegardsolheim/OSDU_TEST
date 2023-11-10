@@ -49,8 +49,8 @@ The pressure and temperature conditions of the measurement have a profound impac
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Temperature| |number|optional|Temperature|Specified the value for standard Temperature for Volumes.|(No pattern)|(No format)|UOM:Temperature|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|Pressure| |number|optional|Pressure|Specified the value for standard Pressure for Volumes|(No pattern)|(No format)|UOM:Pressure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|Temperature| |number|optional|Temperature|Specified the value for standard Temperature for Volumes.|(No pattern)|(No format)|UOM:thermodynamic temperature|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|Pressure| |number|optional|Pressure|Specified the value for standard Pressure for Volumes|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |IsStandardConditions| |boolean|optional|Is Standard Conditions|To capture when Measurement have been made at Standard Conditions (25°C / 100 kPa) Mutually Exclusive with Pressure/Temperature. Capture|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

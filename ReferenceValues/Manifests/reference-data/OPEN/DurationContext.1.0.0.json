@@ -1,0 +1,155 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--DurationContext:Uptime%20Hours",
+      "kind": "osdu:wks:reference-data--DurationContext:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Uptime Hours",
+        "ID": "Uptime Hours",
+        "Description": "The amount of time in hours that the entity has remained in continuos operation",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "OSDU Data Platform",
+        "(COMPANY: insert comment)": "Description proposed by Chevron",
+        "Code": "Uptime Hours",
+        "Source": "Workbook ReferenceValues/Authoring/DurationContext.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DurationContext:Downtime%20Hours",
+      "kind": "osdu:wks:reference-data--DurationContext:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Downtime Hours",
+        "ID": "Downtime Hours",
+        "Description": "The amount of time in hours that the entity has been unable to perform its intended function due to disruption of operations",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "OSDU Data Platform",
+        "(COMPANY: insert comment)": "Description proposed by Chevron",
+        "Code": "Downtime Hours",
+        "Source": "Workbook ReferenceValues/Authoring/DurationContext.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DurationContext:Uptime%20Days",
+      "kind": "osdu:wks:reference-data--DurationContext:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Uptime Days",
+        "ID": "Uptime Days",
+        "Description": "The amount of time in days that the entity has remained in continuos operation",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "OSDU Data Platform",
+        "(COMPANY: insert comment)": "Description proposed by Chevron",
+        "Code": "Uptime Days",
+        "Source": "Workbook ReferenceValues/Authoring/DurationContext.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DurationContext:Downtime%20Days",
+      "kind": "osdu:wks:reference-data--DurationContext:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Downtime Days",
+        "ID": "Downtime Days",
+        "Description": "The amount of time in days that the entity has been unable to perform its intended function due to disruption of operations",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "OSDU Data Platform",
+        "(COMPANY: insert comment)": "Description proposed by Chevron",
+        "Code": "Downtime Days",
+        "Source": "Workbook ReferenceValues/Authoring/DurationContext.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DurationContext:Calendar%20Days",
+      "kind": "osdu:wks:reference-data--DurationContext:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Calendar Days",
+        "ID": "Calendar Days",
+        "Description": "The number of days within a specified calendar month",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "OSDU Data Platform",
+        "(COMPANY: insert comment)": "Description proposed by Chevron",
+        "Code": "Calendar Days",
+        "Source": "Workbook ReferenceValues/Authoring/DurationContext.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    }
+  ]
+}

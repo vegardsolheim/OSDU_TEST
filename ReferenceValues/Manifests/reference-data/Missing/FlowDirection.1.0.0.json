@@ -1,0 +1,191 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--FlowDirection:Inflow",
+      "kind": "osdu:wks:reference-data--FlowDirection:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Inflow",
+        "ID": "Inflow",
+        "Description": "The Inflow Fluid Direction indicates that fluids from the surface are moved downhole.",
+        "Code": "Inflow",
+        "AttributionAuthority": "PPDM",
+        "AttributionPublication": "Well Status Classification",
+        "AttributionRevision": "v3",
+        "(COMPANY: insert comment)": "Description proposed by Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/FlowDirection.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FlowDirection:Outflow",
+      "kind": "osdu:wks:reference-data--FlowDirection:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Outflow",
+        "ID": "Outflow",
+        "Description": "The Outflow Fluid Direction indicates that fluids from downhole are moved to the surface.",
+        "Code": "Outflow",
+        "AttributionAuthority": "PPDM",
+        "AttributionPublication": "Well Status Classification",
+        "AttributionRevision": "v3",
+        "(COMPANY: insert comment)": "Description proposed by Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/FlowDirection.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FlowDirection:Static",
+      "kind": "osdu:wks:reference-data--FlowDirection:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Static",
+        "ID": "Static",
+        "Description": "A Static Fluid Direction indicates that there is no movement of fluids.",
+        "Code": "Static",
+        "AttributionAuthority": "PPDM",
+        "AttributionPublication": "Well Status Classification",
+        "AttributionRevision": "v3",
+        "(COMPANY: insert comment)": "Description proposed by Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/FlowDirection.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FlowDirection:Dual%20Flow",
+      "kind": "osdu:wks:reference-data--FlowDirection:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dual Flow",
+        "ID": "Dual Flow",
+        "Description": "A Dual Flow Fluid Direction indicates that the well is capable of both inflow and outflow, either simultaneously or cyclically",
+        "Code": "DualFlow",
+        "AttributionAuthority": "PPDM",
+        "AttributionPublication": "Well Status Classification",
+        "AttributionRevision": "v3",
+        "(COMPANY: insert comment)": "Description proposed by Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/FlowDirection.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FlowDirection:Produced",
+      "kind": "osdu:wks:reference-data--FlowDirection:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Produced",
+        "ID": "Produced",
+        "Description": "Describes product extracted from the subsurface via one or more wells.",
+        "Code": "Produced",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "OSDU Data Platform",
+        "AttributionRevision": "Evergreen",
+        "(COMPANY: insert comment)": "Description proposed by Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/FlowDirection.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FlowDirection:Injected",
+      "kind": "osdu:wks:reference-data--FlowDirection:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Injected",
+        "ID": "Injected",
+        "Description": "Describes product directed into the subsurface via one or more wells.",
+        "Code": "Injected",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "OSDU Data Platform",
+        "AttributionRevision": "Evergreen",
+        "(COMPANY: insert comment)": "Description proposed by Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/FlowDirection.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    }
+  ]
+}

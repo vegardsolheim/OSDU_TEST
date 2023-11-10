@@ -1,0 +1,89 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellTestStatus:New",
+      "kind": "osdu:wks:reference-data--WellTestStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "New",
+        "ID": "New",
+        "Description": "A well test dataset that has not yet been reviewed for acceptance.",
+        "Code": "New",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/WellTestStatus.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellTestStatus:Accepted",
+      "kind": "osdu:wks:reference-data--WellTestStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Accepted",
+        "ID": "Accepted",
+        "Description": "A well test dataset that has been reviewed and deemed valid for use in allocation workflows.",
+        "Code": "Accepted",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/WellTestStatus.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellTestStatus:Rejected",
+      "kind": "osdu:wks:reference-data--WellTestStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rejected",
+        "ID": "Rejected",
+        "Description": "A well test dataset that has been reviewed and deemed invalid for use in allocation workflows.",
+        "Code": "Rejected",
+        "(COMPANY: insert comment)": "Proposed description from Chevron",
+        "Source": "Workbook ReferenceValues/Authoring/WellTestStatus.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    }
+  ]
+}

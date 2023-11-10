@@ -123,7 +123,10 @@
           "type": "array",
           "title": "Test Measurements",
           "description": "The kinds of quantities being recorded as a combination of property, product kind, and/or measurement point.",
-          "example": "FlowlinePressure, GasOilRatio",
+          "example": [
+            "FlowlinePressure",
+            "GasOilRatio"
+          ],
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "OSDU data platform",
           "x-osdu-attribution-revision": "Evergreen",
@@ -136,7 +139,7 @@
           "type": "array",
           "title": "Test Variables",
           "description": "A subset of Test Measurements that may be varied for comparison across multiple runs of the same test.",
-          "example": "GasLiftChokeSize",
+          "example": "(\"GasLiftChokeSize\"]",
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "OSDU data platform",
           "x-osdu-attribution-revision": "Evergreen",
@@ -149,7 +152,10 @@
           "type": "array",
           "title": "Volume Flow Mearuement Type IDs",
           "description": "The directions of flow into, or out of the entity to which the values recorded are associated.",
-          "example": "Production, Injection",
+          "example": [
+            "Production",
+            "Injection"
+          ],
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "OSDU data platform",
           "x-osdu-attribution-revision": "Evergreen",
@@ -163,7 +169,7 @@
           "type": "array",
           "title": "Products",
           "description": "The kinds of fluids or substances values are recorded for.",
-          "example": "Oil, Water",
+          "example": "(\"Oil\", \"Water\"]",
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "OSDU data platform",
           "x-osdu-attribution-revision": "Evergreen",
