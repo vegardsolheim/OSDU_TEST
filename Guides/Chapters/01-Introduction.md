@@ -23,8 +23,8 @@ This document is intended for any users in a position to manipulate the design o
 - Data loaders who are populating records and need to understand what kind of data is expected in document properties
 - Application developers who write applications which consume data and need to predict how data will be delivered
 
-It is assumed that the reader is familiar with JSON Schema syntax. Draft-071 is the version currently in use for OSDU
-schema; see [1.4 Available Resources](#14-available-resources).
+It is assumed that the reader is familiar with JSON Schema syntax. Draft-07 is the version currently in use for OSDU
+schema; see [1.5 Available Resources](#15-available-resources).
 
 ## 1.3 Overview
 
@@ -42,8 +42,53 @@ should help to inform users of the platform of those who can provide that protec
 - Options for recording provenance
 - Properties which record a history of values
 - How to use Frames of Reference (FoRs)
+- and many more topics, see the [table of contents](../README.md).
 
-## 1.4 Available Resources
+## 1.4 Trade-offs
+
+* OSDU well-known schemas are designed to make ingestion easy. With few exceptions, incomplete records are supported, in
+  other words, few properties are required to make a record valid.
+  * Properties not available at the time of ingestion should be left absent. Search will return those as `null`.
+  * Data loaders should not be tempted to make guesses and add values just to satisfy schema requirements.
+* Consumers will have to guard themselves against incomplete data. The following mechanisms can be used:
+  * Technical Assurance — this is a sophisticated method to tag data records for usage by specific personas and
+    workflows, for more details, see [6.3 Technical Assurance](06-LifecycleProperties.md#63-technical-assurance).
+  * Data Quality Assessments — [DataQualityRule](../../E-R/reference-data/DataQualityRule.1.0.0.md) aggregated in
+    [DataQualityRuleSet](../../E-R/reference-data/DataQualityRuleSet.1.0.0.md) supply the rules, which can be required
+    for data to become consumable according to company standards and application requirements. Results can bu captured
+    by [DataQuality](../../E-R/work-product-component/DataQuality.2.0.0.md) records associated to the assessed objects.
+
+### 1.4.1 Extensions
+
+JSON schemas may restrict the creation of additional properties in JSON records.
+
+* OSDU does generally permit adding additional properties in the `data` block and nested objects under `data`.
+* OSDU system properties ([AbstractSystemProperties](../../E-R/abstract/AbstractSystemProperties.1.0.0.md)) are not
+  extensible; added properties are rejected by the Storage service. The name-value pair `"additionalProperties": false`
+  is therefore added programmatically in each of the OSDU schema subject to Storage service interaction.
+
+**Recommendation:**
+
+> 1. **_Do not_** add additional properties to records referring to well-known OSDU kinds, which are not defined in the
+     corresponding OSDU schemas. Such additional values are not indexed and therefore not discoverable via Search.
+>    * Exception: If a future OSDU schema version is published but not yet registered on the platform instance, it is
+       acceptable to create records referring to older schema version kind but populate records with content defined by
+       future schema versions.
+> 2. Place additional content in `data.ExtensionProperties`. This is the designated extension point for Storage records.
+     All OSDU schemas subject to Storage service interaction have this property defined as `object` with no further
+     properties. Content under `data.ExtensionProperties` is not discoverable via Search.
+>    * `data.ExtensionProperties` can be used as parking lot for properties, which are, e.g., suggested as extensions
+       to OSDU schemas and submitted as enhancements to OSDU Data
+       Concepts. [JOLT configurations](https://github.com/bazaarvoice/jolt) can later move values
+       from `data.ExtensionProperties` to the designated, new OSDU properties. the configurations are provided
+       via [reference-data--SchemaUpgradeSpecification](../../E-R/reference-data/SchemaUpgradeSpecification.1.0.0.md).
+       Further details in [Appendix D.4.1 Schema Upgrade](93-OSDU-Schemas.md#appendix-d4-schema-upgrade).
+> 3. If discoverability is required for extensions, custom schemas can be employed. Add a relationship to the OSDU
+     well-known kind to the `data` block, e.g., as described
+     in [Appendix C.3 SideCar](92-Proposals.md#appendix-c3-sidecar). Register your custom schema with the Schema
+     service.
+
+## 1.5 Available Resources
 
 For further information and resources, refer to:
 https://community.opengroup.org/osdu/data/data-definitions/-/tree/master.
