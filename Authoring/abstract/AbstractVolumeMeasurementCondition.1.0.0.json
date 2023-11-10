@@ -29,13 +29,13 @@
       "type": "number",
       "title": "Temperature",
       "description": "Specified the value for standard Temperature for Volumes.",
-      "x-osdu-frame-of-reference": "UOM:Temperature"
+      "x-osdu-frame-of-reference": "UOM:thermodynamic temperature"
     },
     "Pressure": {
       "type": "number",
       "title": "Pressure",
       "description": "Specified the value for standard Pressure for Volumes",
-      "x-osdu-frame-of-reference": "UOM:Pressure"
+      "x-osdu-frame-of-reference": "UOM:pressure"
     },
     "IsStandardConditions": {
       "type": "boolean",
