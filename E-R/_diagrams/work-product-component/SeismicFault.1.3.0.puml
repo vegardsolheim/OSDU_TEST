@@ -84,6 +84,8 @@ class "RockFluidOrganizationInterpretation" <<work-product-component>>
 "SeismicFault" --> "1" "RockFluidOrganizationInterpretation" : "InterpretationID"
 class "RockFluidUnitInterpretation" <<work-product-component>>
 "SeismicFault" --> "1" "RockFluidUnitInterpretation" : "InterpretationID"
+class "SeismicBinGrid" <<work-product-component>>
+"SeismicFault" --> "1" "SeismicBinGrid" : "BinGridID"
 class "SeismicTraceData" <<work-product-component>>
 "SeismicFault" --> "*" "SeismicTraceData" : "SeismicTraceDataIDs[]"
 class "StratigraphicUnitInterpretation" <<work-product-component>>

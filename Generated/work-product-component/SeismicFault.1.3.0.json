@@ -149,6 +149,18 @@
                 }
               ]
             },
+            "BinGridID": {
+              "type": "string",
+              "title": "Bin Grid ID",
+              "description": "The Bin Grid of the fault when coordinates are specified in seismic bin inline/crossline.\nWhen populated this bin grid geometry override the geometry defined by the parent Seismic3DInterpretationSet. If empty and Seismic3DInterpretationSetID is populated, the Seismic3DInterpretationSet.SeismicBinGridID applies.",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicBinGrid:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "work-product-component",
+                  "EntityType": "SeismicBinGrid"
+                }
+              ]
+            },
             "SeismicLineGeometryIDs": {
               "type": "array",
               "title": "Seismic Line Geometry IDs",

@@ -37857,6 +37857,13 @@
       },
       {
         "cardinality": "1",
+        "name": "BinGridID",
+        "targetEntity": "SeismicBinGrid",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "VerticalMeasurementTypeID",
         "targetEntity": "VerticalMeasurementType",
         "targetGroup": "reference-data",
