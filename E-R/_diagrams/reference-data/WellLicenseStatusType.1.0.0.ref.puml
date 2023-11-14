@@ -33,7 +33,14 @@ abstract "AbstractWellLicenseStatus" <<abstract>> {
 WellLicense  →  LicenseStates[].LicenseStatusTypeD
 }
 }
+package "master-data Entities" as MasterData <<frame>>
+{
+class "WellLicense" <<master-data>> {
+LicenseStatusTypeID
+}
+}
 "Abstract" -->  "WellLicenseStatusType"
+"MasterData" -->  "WellLicenseStatusType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "WellLicenseStatusType" -right-|>  "AbstractReferenceType"
 }

@@ -312,7 +312,7 @@
 |&rarr; [`osdu:wks:master-data--WellActivityProgram:1.1.0`](../master-data/WellActivityProgram.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--WellBarrierElementTest:1.0.0`](../master-data/WellBarrierElementTest.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--WellBarrierElementTest:1.1.0`](../master-data/WellBarrierElementTest.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:master-data--WellLicense:1.0.0`](../master-data/WellLicense.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--WellLicense:1.0.0`](../master-data/WellLicense.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellPlanningWell:1.0.0`](../master-data/WellPlanningWell.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--WellPlanningWell:1.1.0`](../master-data/WellPlanningWell.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--WellPlanningWellbore:1.0.0`](../master-data/WellPlanningWellbore.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1014,7 +1014,7 @@
 |&rarr; [`osdu:wks:AbstractWellLicenseViolation:1.0.0`](../abstract/AbstractWellLicenseViolation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--BusinessAssociate:1.0.0`](../master-data/BusinessAssociate.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Reservoir:1.2.0`](../master-data/Reservoir.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|&rarr; [`osdu:wks:master-data--WellLicense:1.0.0`](../master-data/WellLicense.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--WellLicense:1.0.0`](../master-data/WellLicense.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--AddressType:1.0.0`](../reference-data/AddressType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--AuthorityType:1.0.0`](../reference-data/AuthorityType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--BitType:1.0.2`](../reference-data/BitType.1.0.2.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

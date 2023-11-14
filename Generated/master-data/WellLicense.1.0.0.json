@@ -259,9 +259,16 @@
                 }
               ]
             },
-            "LicenseClass": {
+            "LicenseStatusTypeID": {
               "type": "string",
-              "description": "The license classification allows an overarching hierarchy of license types to support classification and grouping across regulators."
+              "description": "The license classification allows an overarching hierarchy of license types to support classification and grouping across regulators.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLicenseStatusType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "WellLicenseStatusType"
+                }
+              ]
             },
             "LicenseDate": {
               "type": "string",
@@ -424,7 +431,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Accepted",
+  "x-osdu-review-status": "Pending",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
       "type": "string",

@@ -274,7 +274,7 @@
     "IsExpired": true,
     "ExpiryDueDate": "2020-02-13",
     "GrantedByBusinessAssociateID": "namespace:master-data--BusinessAssociate:SomeUniqueBusinessAssociateID:",
-    "LicenseClass": "Example LicenseClass",
+    "LicenseStatusTypeID": "namespace:reference-data--WellLicenseStatusType:Regulatory.ApplicationSubmitted:",
     "LicenseDate": "2020-02-13",
     "LicenseIssuedDate": "2020-02-13",
     "LicensePrimaryTerm": 12345.6,

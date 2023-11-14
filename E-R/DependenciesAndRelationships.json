@@ -15114,6 +15114,13 @@
       },
       {
         "cardinality": "1",
+        "name": "LicenseStatusTypeID",
+        "targetEntity": "WellLicenseStatusType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "LicenseeID",
         "targetEntity": "BusinessAssociate",
         "targetGroup": "master-data",

@@ -210,6 +210,12 @@
     "LastCommitDate": "2023-08-17T15:06:33+00:00"
   },
   {
+    "kind": "reference-data--BusinessAssociateServiceQualityType:1.0.0",
+    "Key": "BusinessAssociateServiceQualityType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/BusinessAssociateServiceQualityType.1.0.0.json",
+    "LastCommitDate": "2023-10-24T15:12:49+00:00"
+  },
+  {
     "kind": "reference-data--BusinessAssociateServiceType:1.0.0",
     "Key": "BusinessAssociateServiceType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/BusinessAssociateServiceType.1.0.0.json",

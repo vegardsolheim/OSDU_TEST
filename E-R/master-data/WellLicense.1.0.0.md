@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# WellLicense [Status: Accepted]
+# WellLicense [Status: Pending]
 The relationship between a well license and the geographic or geopolitical areas that contain this license provides useful insight into which legislation may be relevant, what environmental controls may be in place, what citizens require notification and more.  This subset primarily provides a place to describe the intersections between the license and areas.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellLicense:1.0.0`
-* Schema status: PUBLISHED
+* Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [WellLicense.1.0.0.xlsx](../../Proposals/master-data/WellLicense.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLicense.1.0.0.json](../../Authoring/master-data/WellLicense.1.0.0.json)
@@ -184,7 +184,7 @@ The relationship between a well license and the geographic or geopolitical areas
 |data.IsExpired| |boolean|optional|Is Expired|When the license expires, set the expiry date to the appropriate date, and set this flag to True.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ExpiryDueDate| |string|optional|Expiry Due Date|The date when the license has or is due to expire.  In many cases, the date when the license term will expire is stated in the license.  This date may therefore be a date in the future. There may be conditions under which the license can be extended.  Where this occurs, the extension should usually be captured as a new version of the license.|(No pattern)|date|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GrantedByBusinessAssociateID<br> &rarr; [BusinessAssociate](BusinessAssociate.1.0.0.md)| |string|optional|Granted By Business Associate Id|Identify the business associate, most often a regulator or authorized agency, has granted the license.  In some cases, other authorities may grant licenses, attribute is not intended to be proscriptive.|<code>^[\w\-\.]+:master-data\-\-BusinessAssociate:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [BusinessAssociate](BusinessAssociate.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.LicenseClass| |string|optional|License Class|The license classification allows an overarching hierarchy of license types to support classification and grouping across regulators.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.LicenseStatusTypeID<br> &rarr; [WellLicenseStatusType](../reference-data/WellLicenseStatusType.1.0.0.md)| |string|optional|License Status Type Id|The license classification allows an overarching hierarchy of license types to support classification and grouping across regulators.|<code>^[\w\-\.]+:reference-data\-\-WellLicenseStatusType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellLicenseStatusType](../reference-data/WellLicenseStatusType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.LicenseDate| |string|optional|License Date|Date the well license was issued.  This date may not be the same as the date entered into the system.|(No pattern)|date|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.LicenseIssuedDate| |string|optional|License Issued Date|The date on which the license has been issued and comes into effect.  Normally, no operations that involve surface or subsurface disturbance may be started before this date.|(No pattern)|date|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.LicensePrimaryTerm| |number|optional|License Primary Term|The primary term of the license as set by the agency granting the license.|(No pattern)|(No format)|UOM:time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

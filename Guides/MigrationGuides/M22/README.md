@@ -6,7 +6,7 @@
 
 ## master-data Group Type
 
-* [Migration from osdu:wks:master-data--Reservoir:1.0.0 &rarr; osdu:wks:master-data--Reservoir:1.1.0](master-data--Reservoir.1.1.0.md)
+* [Migration from osdu:wks:master-data--Reservoir:1.1.0 &rarr; osdu:wks:master-data--Reservoir:1.2.0](master-data--Reservoir.1.1.0.md)
 
 ---
 

@@ -113,6 +113,8 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.LicenseStates[].LicenseStatusTypeD" → WellLicenseStatusType
 ==
+"data.LicenseStatusTypeID" → WellLicenseStatusType
+==
 "data.LicenseViolations[].ViolationConsequenceTypeID" → WellLicenseViolationConsequenceType
 "data.LicenseViolations[].ViolationResolutionMethodTypeIDs[]" → WellLicenseViolationResolutionMethodType
 "data.LicenseViolations[].ViolationTypeID" → WellLicenseViolationType
