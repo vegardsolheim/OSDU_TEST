@@ -3643,15 +3643,8 @@
     "kind": "osdu:wks:AbstractWellLicenseViolation:1.0.0",
     "relations": [
       {
-        "cardinality": "1",
-        "name": "ViolationTypeID",
-        "targetEntity": "WellLicenseViolationType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ViolationConsequenceTypeID",
+        "cardinality": "*",
+        "name": "ViolationConsequenceTypeIDs[]",
         "targetEntity": "WellLicenseViolationConsequenceType",
         "targetGroup": "reference-data",
         "type": "relation"
@@ -3660,6 +3653,13 @@
         "cardinality": "*",
         "name": "ViolationResolutionMethodTypeIDs[]",
         "targetEntity": "WellLicenseViolationResolutionMethodType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ViolationTypeID",
+        "targetEntity": "WellLicenseViolationType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -15110,13 +15110,6 @@
         "name": "GrantedByBusinessAssociateID",
         "targetEntity": "BusinessAssociate",
         "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "LicenseStatusTypeID",
-        "targetEntity": "WellLicenseStatusType",
-        "targetGroup": "reference-data",
         "type": "relation"
       },
       {

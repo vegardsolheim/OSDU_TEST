@@ -274,7 +274,6 @@
     "IsExpired": true,
     "ExpiryDueDate": "2020-02-13",
     "GrantedByBusinessAssociateID": "namespace:master-data--BusinessAssociate:SomeUniqueBusinessAssociateID:",
-    "LicenseStatusTypeID": "namespace:reference-data--WellLicenseStatusType:Regulatory.ApplicationSubmitted:",
     "LicenseDate": "2020-02-13",
     "LicenseIssuedDate": "2020-02-13",
     "LicensePrimaryTerm": 12345.6,
@@ -379,8 +378,9 @@
         "QuantityLostDuration": 10.0,
         "ViolatedCondition": "Example ViolatedCondition",
         "IsActive": true,
-        "ViolationTypeID": "namespace:reference-data--WellLicenseViolationType:FailureToSubmit:",
-        "ViolationConsequenceTypeID": "namespace:reference-data--WellLicenseViolationConsequenceType:Fined:",
+        "ViolationConsequenceTypeIDs": [
+          "namespace:reference-data--WellLicenseViolationConsequenceType:Fined:"
+        ],
         "ViolationDate": "2020-02-13",
         "ViolationDescription": "Example ViolationDescription",
         "ViolationEndDate": "2020-02-13",
@@ -390,6 +390,7 @@
         ],
         "ViolationResolvedDate": "2020-02-13",
         "ViolationStartDate": "2020-02-13",
+        "ViolationTypeID": "namespace:reference-data--WellLicenseViolationType:FailureToSubmit:",
         "WellID": "namespace:master-data--Well:SomeUniqueWellID:",
         "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
         "ElementIdentifier": "Example ElementIdentifier"

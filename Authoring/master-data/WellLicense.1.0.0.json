@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/WellLicense.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "WellLicense",
@@ -135,11 +135,6 @@
           "type": "string",
           "description": "Identify the business associate, most often a regulator or authorized agency, has granted the license.  In some cases, other authorities may grant licenses, attribute is not intended to be proscriptive.",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-BusinessAssociate:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
-        "LicenseStatusTypeID": {
-          "type": "string",
-          "description": "The license classification allows an overarching hierarchy of license types to support classification and grouping across regulators.",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLicenseStatusType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "LicenseDate": {
           "type": "string",

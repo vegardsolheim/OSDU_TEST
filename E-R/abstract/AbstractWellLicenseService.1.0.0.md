@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# WellLicenseArea [Status: Pending]
+# WellLicenseArea [Status: Accepted]
 Services for a well license may involve field work, office work, legal representation and more.  These services are specific to the license and its management.  Avoid using this subset for other services such as logging, coring, testing, drilling and so on.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWellLicenseService:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Link to &rarr; Proposal workbook [AbstractWellLicenseService.1.0.0.xlsx](../../Proposals/abstract/AbstractWellLicenseService.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractWellLicenseService.1.0.0.json](../../Authoring/abstract/AbstractWellLicenseService.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractWellLicenseService.1.0.0.json](../../Generated/abstract/AbstractWellLicenseService.1.0.0.json)

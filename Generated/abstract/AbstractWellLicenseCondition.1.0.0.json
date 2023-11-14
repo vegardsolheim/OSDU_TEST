@@ -186,7 +186,7 @@
     },
     "SubstanceLossID": {
       "type": "string",
-      "description": "The identify of any substance that escapes or spills, particularly when unintended. Intended substances and volumes are recorded as production values.",
+      "description": "The identity of any substance that escapes or spills, particularly when unintended. Intended substances and volumes are recorded as production values.",
       "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLicenseSubstanceLoss:[\\w\\-\\.\\:\\%]+:[0-9]*$",
       "x-osdu-relationship": [
         {

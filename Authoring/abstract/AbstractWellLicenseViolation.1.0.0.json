@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractWellLicenseViolation.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractWellLicenseViolation",
@@ -26,15 +26,13 @@
       "type": "boolean",
       "description": "Indicates whether this violation is still in effect, or has not been fully resolved."
     },
-    "ViolationTypeID": {
-      "type": "string",
-      "description": "The type of violation of a license that is being recorded. Can be as simple as failure to submit necessary reports or something more difficult such as improper procedures. Grouping these violations by class supports reporting, metrics and analysis.",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLicenseViolationType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-    },
-    "ViolationConsequenceTypeID": {
-      "type": "string",
+    "ViolationConsequenceTypeIDs": {
+      "type": "array",
       "description": "The consequence of the violation as assigned by the regulatory or other authority.  Consequence may be financial, work to be done, reports to be submitted. In addition, the authority may suspend, terminate or otherwise revise a license by adding new conditions or obligations.  For each violation, there may be more than one consequences.",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLicenseViolationConsequenceType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+      "items": {
+        "type": "string",
+        "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLicenseViolationConsequenceType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+      }
     },
     "ViolationDate": {
       "type": "string",
@@ -71,6 +69,11 @@
       "type": "string",
       "description": "The date on which this violation was determined to be in effect.  This may not be the same date as the violation actually first began, ViolationDate.",
       "format": "date"
+    },
+    "ViolationTypeID": {
+      "type": "string",
+      "description": "The type of violation of a license that is being recorded. Can be as simple as failure to submit necessary reports or something more difficult such as improper procedures. Grouping these violations by class supports reporting, metrics and analysis.",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLicenseViolationType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     },
     "WellID": {
       "type": "string",
