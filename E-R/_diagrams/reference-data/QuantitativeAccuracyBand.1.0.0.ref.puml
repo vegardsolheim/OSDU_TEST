@@ -49,6 +49,8 @@ EvaluationPlan  →  SpatialLocation.QuantitativeAccuracyBandID
 Field  →  SpatialLocation.QuantitativeAccuracyBandID
 FluidsProgram  →  SpatialLocation.QuantitativeAccuracyBandID
 FluidsReport  →  SpatialLocation.QuantitativeAccuracyBandID
+GenericFacility  →  SpatialLocation.QuantitativeAccuracyBandID
+GenericSite  →  SpatialLocation.QuantitativeAccuracyBandID
 GeoPoliticalEntity  →  SpatialLocation.QuantitativeAccuracyBandID
 GeometricTargetSet  →  SpatialLocation.QuantitativeAccuracyBandID
 GravityMagneticAcquisitionSurvey  →  SpatialLocation.QuantitativeAccuracyBandID

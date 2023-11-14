@@ -52,6 +52,8 @@ EvaluationPlan  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Field  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 FluidsProgram  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 FluidsReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+GenericFacility  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+GenericSite  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GeometricTargetSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].Reviewers[].RoleTypeID

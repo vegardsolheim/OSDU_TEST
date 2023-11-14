@@ -726,6 +726,27 @@
     "data.Fluid[].Rheometer[]": "object",
     "data.Fluid[].Rheometer[].RheometerViscosities[]": "object"
   },
+  "osdu:wks:master-data--GenericFacility:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.FacilityOperators[]": "nested",
+    "data.FacilityNameAliases[]": "object",
+    "data.FacilityStates[]": "nested",
+    "data.FacilityEvents[]": "nested",
+    "data.FacilitySpecifications[]": "flattened"
+  },
+  "osdu:wks:master-data--GenericSite:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
+  },
   "osdu:wks:master-data--GeoPoliticalEntity:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -2865,6 +2886,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--SidewallCoreType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--SiteType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--SoilGasAnalysisType:1.0.0": {

@@ -43,6 +43,7 @@ WellboreIntervalSet  →  IntervalProperties.Columns[].UnitOfMeasureID
 WellboreIntervalSet  →  IntervalProperties.KeyColumns[].UnitOfMeasureID
 }
 abstract "AbstractFacility" <<abstract>> {
+GenericFacility  →  FacilitySpecifications[].UnitOfMeasureID
 IsolatedInterval  →  FacilitySpecifications[].UnitOfMeasureID
 Rig  →  FacilitySpecifications[].UnitOfMeasureID
 StorageFacility  →  FacilitySpecifications[].UnitOfMeasureID
@@ -91,6 +92,8 @@ EvaluationPlan  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Field  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 FluidsProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 FluidsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+GenericFacility  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+GenericSite  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 GeoPoliticalEntity  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 GeometricTargetSet  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 GravityMagneticAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID

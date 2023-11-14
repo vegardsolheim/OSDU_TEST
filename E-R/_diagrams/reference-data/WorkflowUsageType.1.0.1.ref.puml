@@ -90,6 +90,14 @@ FluidsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 FluidsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 FluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 FluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+GenericFacility  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+GenericFacility  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+GenericFacility  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+GenericFacility  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+GenericSite  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+GenericSite  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+GenericSite  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+GenericSite  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 GeoPoliticalEntity  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage

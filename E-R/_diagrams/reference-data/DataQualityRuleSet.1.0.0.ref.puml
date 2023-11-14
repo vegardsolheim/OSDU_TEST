@@ -60,6 +60,10 @@ FluidsProgram  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 FluidsProgram  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 FluidsReport  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 FluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+GenericFacility  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+GenericFacility  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+GenericSite  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+GenericSite  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 GeoPoliticalEntity  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 GeoPoliticalEntity  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 GeometricTargetSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID

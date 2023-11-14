@@ -179,6 +179,8 @@ adico
 adif
 adim
 adip
+adit
+adits
 adj
 adjs
 adns
@@ -2604,6 +2606,7 @@ crsid
 crss
 crsx
 crth
+crudes
 crv
 crvd
 crvi
@@ -3641,6 +3644,7 @@ dril
 drillable
 drillcement
 drilldualstagecementingtool
+drillhole
 drillingmanual
 drillingrunotheractivities
 drillmousehole
@@ -5558,6 +5562,7 @@ gemoco
 genv
 geobiology
 geobody
+geochem
 geochemical
 geochemistry
 geochronologic
@@ -5580,6 +5585,7 @@ geomechanic
 geomechanical
 geomechanics
 geomechnanics
+geomorphological
 geomorphology
 geoscience
 geoscientist
@@ -7871,6 +7877,7 @@ maf
 magb
 magc
 magd
+magmatic
 magnetization
 magnetochron
 magnetostratigraphic
@@ -8670,6 +8677,7 @@ mudline
 mudlogger
 mudlogging
 mudmotor
+mudpot
 mudpump
 mudrock
 mudstone
@@ -9786,6 +9794,7 @@ peah
 peaz
 peb
 peba
+pebbly
 pebh
 pecc
 pef
@@ -9870,6 +9879,7 @@ pesc
 pesd
 pesdh
 pesi
+petcoke
 petcom
 petrographic
 petrography
@@ -12947,6 +12957,7 @@ sembstep
 sembstrt
 sembtr
 semd
+semiarid
 semiexpandable
 semiexpendable
 semisubmersible
@@ -15529,6 +15540,7 @@ vhs
 viax
 vib
 viblat
+vibra
 vibro
 vibroseis
 vibtor

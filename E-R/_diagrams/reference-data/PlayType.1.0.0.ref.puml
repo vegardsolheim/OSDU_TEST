@@ -45,6 +45,8 @@ EvaluationPlan  →  GeoContexts[].GeoTypeID
 Field  →  GeoContexts[].GeoTypeID
 FluidsProgram  →  GeoContexts[].GeoTypeID
 FluidsReport  →  GeoContexts[].GeoTypeID
+GenericFacility  →  GeoContexts[].GeoTypeID
+GenericSite  →  GeoContexts[].GeoTypeID
 GeoPoliticalEntity  →  GeoContexts[].GeoTypeID
 GeometricTargetSet  →  GeoContexts[].GeoTypeID
 GravityMagneticAcquisitionSurvey  →  GeoContexts[].GeoTypeID

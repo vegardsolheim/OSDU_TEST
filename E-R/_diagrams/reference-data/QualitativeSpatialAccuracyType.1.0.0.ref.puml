@@ -49,6 +49,8 @@ EvaluationPlan  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Field  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 FluidsProgram  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 FluidsReport  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+GenericFacility  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+GenericSite  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 GeoPoliticalEntity  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 GeometricTargetSet  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 GravityMagneticAcquisitionSurvey  →  SpatialLocation.QualitativeSpatialAccuracyTypeID

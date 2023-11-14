@@ -49,6 +49,8 @@ EvaluationPlan  →  SpatialLocation.SpatialParameterTypeID
 Field  →  SpatialLocation.SpatialParameterTypeID
 FluidsProgram  →  SpatialLocation.SpatialParameterTypeID
 FluidsReport  →  SpatialLocation.SpatialParameterTypeID
+GenericFacility  →  SpatialLocation.SpatialParameterTypeID
+GenericSite  →  SpatialLocation.SpatialParameterTypeID
 GeoPoliticalEntity  →  SpatialLocation.SpatialParameterTypeID
 GeometricTargetSet  →  SpatialLocation.SpatialParameterTypeID
 GravityMagneticAcquisitionSurvey  →  SpatialLocation.SpatialParameterTypeID

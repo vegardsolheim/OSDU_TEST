@@ -45,6 +45,8 @@ EvaluationPlan  →  GeoContexts[].BasinID
 Field  →  GeoContexts[].BasinID
 FluidsProgram  →  GeoContexts[].BasinID
 FluidsReport  →  GeoContexts[].BasinID
+GenericFacility  →  GeoContexts[].BasinID
+GenericSite  →  GeoContexts[].BasinID
 GeoPoliticalEntity  →  GeoContexts[].BasinID
 GeometricTargetSet  →  GeoContexts[].BasinID
 GravityMagneticAcquisitionSurvey  →  GeoContexts[].BasinID

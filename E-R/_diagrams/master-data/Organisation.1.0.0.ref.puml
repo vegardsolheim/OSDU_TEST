@@ -40,6 +40,10 @@ Risk  →  Preventions[].Responsibles[].OrganisationID
 Risk  →  RiskResponsibles[].OrganisationID
 }
 abstract "AbstractFacility" <<abstract>> {
+GenericFacility  →  CurrentOperatorID
+GenericFacility  →  DataSourceOrganisationID
+GenericFacility  →  FacilityOperators[].FacilityOperatorOrganisationID
+GenericFacility  →  InitialOperatorID
 IsolatedInterval  →  CurrentOperatorID
 IsolatedInterval  →  DataSourceOrganisationID
 IsolatedInterval  →  FacilityOperators[].FacilityOperatorOrganisationID
@@ -92,6 +96,10 @@ FluidsProgram  →  NameAliases[].DefinitionOrganisationID
 FluidsProgram  →  TechnicalAssurances[].Reviewers[].OrganisationID
 FluidsReport  →  NameAliases[].DefinitionOrganisationID
 FluidsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
+GenericFacility  →  NameAliases[].DefinitionOrganisationID
+GenericFacility  →  TechnicalAssurances[].Reviewers[].OrganisationID
+GenericSite  →  NameAliases[].DefinitionOrganisationID
+GenericSite  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GeoPoliticalEntity  →  NameAliases[].DefinitionOrganisationID
 GeoPoliticalEntity  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GeometricTargetSet  →  NameAliases[].DefinitionOrganisationID
@@ -505,6 +513,7 @@ SeismicWaveType  →  NameAlias[].DefinitionOrganisationID
 SequenceStratigraphicSchemaType  →  NameAlias[].DefinitionOrganisationID
 SequenceStratigraphySurfaceType  →  NameAlias[].DefinitionOrganisationID
 SidewallCoreType  →  NameAlias[].DefinitionOrganisationID
+SiteType  →  NameAlias[].DefinitionOrganisationID
 SoilGasAnalysisType  →  NameAlias[].DefinitionOrganisationID
 SoilGasApplication  →  NameAlias[].DefinitionOrganisationID
 SoilGasSamplingMethod  →  NameAlias[].DefinitionOrganisationID
