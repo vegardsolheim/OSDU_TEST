@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# WellboreArchitecture [Status: Pending]
+# WellboreArchitecture [Status: Accepted]
 Describes the physical structures for a borehole
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellboreArchitecture:1.2.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Migration Guide (M22)** [`osdu:wks:master-data--WellboreArchitecture:1.1.0` &rarr; `osdu:wks:master-data--WellboreArchitecture:1.2.0`](../../Guides/MigrationGuides/M22/master-data--WellboreArchitecture.1.1.0.md)
 * Link to &rarr; Proposal workbook [WellboreArchitecture.1.2.0.xlsx](../../Proposals/master-data/WellboreArchitecture.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

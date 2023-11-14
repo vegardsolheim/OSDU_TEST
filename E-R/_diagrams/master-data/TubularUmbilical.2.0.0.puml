@@ -34,6 +34,7 @@ class "Field" <<master-data>>
 class "GeoPoliticalEntity" <<master-data>>
 "GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 class "Organisation" <<master-data>>
+"TubularUmbilical" --> "1" "Organisation" : "ManufacturerID"
 abstract "NameAliases[]" <<nested array>>
 "TubularUmbilical" *-- "*" "NameAliases[]"
 "NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"

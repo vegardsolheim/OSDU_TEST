@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# TubularDirection [Status: Pending]
+# TubularDirection [Status: Accepted]
 The direction of the TubularAssembly/TubularComponent sequence.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularDirection:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [TubularDirection.1.0.0.xlsx](../../ReferenceValues/Published/TubularDirection.1.0.0.xlsx)

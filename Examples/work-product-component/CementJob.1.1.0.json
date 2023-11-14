@@ -85,6 +85,7 @@
         "CementPlugStates[].PlugStatusTopMeasuredDepth",
         "CementPlugStates[].PlugStatusBaseMeasuredDepth",
         "SqueezeTopMeasuredDepth",
+        "PackerStingerMeasureDepth",
         "CementStages[].IntervalTopMeasuredDepth",
         "CementStages[].IntervalBaseMeasuredDepth",
         "CementStages[].IntervalTopTrueVerticalDepth",
@@ -186,6 +187,15 @@
         "CementStages[].SqueezePressureFinal",
         "CementStages[].SqueezeHeldPressure",
         "LogEvaluation[].CBLPressure"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "ft/min",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.3048,\"c\":60.0,\"d\":0.0},\"symbol\":\"ft/min\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:ft%2Fmin:",
+      "propertyNames": [
+        "PipePulledRateAvg"
       ]
     },
     {
@@ -882,9 +892,9 @@
     "EstimatedCementTopMeasuredDepth": 11000.0,
     "CementToolTubularComponentID": "namespace:master-data--TubularComponent:9_58CementTool-Ext56:",
     "IsPipePulledWet": false,
-    "PipePulledRate": "ft/min not std/min",
+    "PipePulledRateAvg": 90.0,
     "IsViscousPillUsed": false,
-    "PackerStingerMeasuredDepth": "?? In SLB PlannedCementJob?",
+    "PackerStingerMeasureDepth": 12345.6,
     "CementToolTypeID": "nmespace:reference-data--CementToolType:Retainer:",
     "CementStages": [
       {

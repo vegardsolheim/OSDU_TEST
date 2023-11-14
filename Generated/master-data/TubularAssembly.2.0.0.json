@@ -408,7 +408,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-superseding-kind": "osdu:wks:work-product-component--TubularAssembly:1.3.0",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

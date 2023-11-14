@@ -788,6 +788,9 @@ class "TubularComponent" <<master-data>> {
 ManufacturerID
 SupplierID
 }
+class "TubularUmbilical" <<master-data>> {
+ManufacturerID
+}
 class "UserProfile" <<master-data>> {
 UserCompanyID
 UserDataGovernanceRoles[].OrganisationID

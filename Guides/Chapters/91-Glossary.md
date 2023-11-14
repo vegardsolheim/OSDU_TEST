@@ -2656,7 +2656,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Tubular-Component"></a>
 * **Tubular Component**
   * **Tubular Component**<br>
-    (OSDU entity type **TubularComponent** in group-type master-data) Description: _A TubularComponent is a joint or collection of same joints connected within a TubularAssembly. This could be one or more Casing or Tubing joints, single joints like a Pup Joint or a Connection, or special equipments like a Casing Shoe, Float Collar, Packer, Mandrel, PCP, ESP, drill pipe joints, etc. TubularComponents are ordered within the Assembly either TopDown or BottomUp ordered by sequence number._<br>
+    (OSDU entity type **TubularComponent** in group-type master-data) Description: _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._<br>
       &rarr; _OSDU types/schemas:_ [master-data--TubularComponent](../../E-R/master-data/TubularComponent.2.0.0.md)
   * **Tubular Component**<br>
     (OSDU entity type **TubularComponent** in group-type work-product-component) Description: _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._<br>

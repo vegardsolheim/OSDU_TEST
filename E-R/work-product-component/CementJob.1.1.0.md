@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# CementJob [Status: Pending]
+# CementJob [Status: Accepted]
 An actual single cement job post-job report/description/summary.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--CementJob:1.1.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`
 * **Migration Guide (M22)** [`osdu:wks:work-product-component--CementJob:1.0.0` &rarr; `osdu:wks:work-product-component--CementJob:1.1.0`](../../Guides/MigrationGuides/M22/work-product-component--CementJob.1.0.0.md)
@@ -281,9 +281,11 @@ An actual single cement job post-job report/description/summary.
 |data.EstimatedCementTopMeasuredDepth| |number|optional|Estimated Cement Top Measured Depth|The estimated Measured depth of the Top of Cement (TOC) based on volume pumped.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|11000 ft|
 |data.CementToolTubularComponentID<br> &rarr; [master-data--TubularComponent](../master-data/TubularComponent.2.0.0.md)<br> &rarr; [work-product-component--TubularComponent](TubularComponent.1.3.0.md)| |string|optional|Cement Tool Tubular Component ID|The identifier of the TubularComponent within the Cemented String TubularAssembly used for Cementing the wellbore|<code>^[\w\-\.]+:(master-data\-\-TubularComponent&#124;work-product-component\-\-TubularComponent):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [master-data--TubularComponent](../master-data/TubularComponent.2.0.0.md) &rarr; [work-product-component--TubularComponent](TubularComponent.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--TubularComponent:9_58CementTool-Ext56:|
 |data.IsPipePulledWet| |boolean|optional|Pipe Pulled Wet|Is the pipe pulled wet (or dry) from cementing operation depth to surface for Plugs|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|No|
-|data.PipePulledRate| |const string|optional|Pipe Pulled Rate|Rate pulled from cementing operation depth to surface|<code>ft/min not std/min</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|ft/min not std/min|
+|data.PipePulledRateAvg| |number|optional|Pipe Pulled Rate|Average rate pulled from cementing operation depth to surface|(No pattern)|(No format)|UOM:length per time|(No indexing hint)|(Not derived)|(No natural key)|90 ft/min|
+|~~data.PipePulledRate~~| |~~const string~~|~~optional~~|~~Pipe Pulled Rate~~|~~DEPRECATED: Use the new PipePulledRateAvg instead as this constant string property is malformed for the purpose.  Rate pulled from cementing operation depth to surface~~|~~<code>ft/min not std/min</code>~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~ft/min not std/min~~|
 |data.IsViscousPillUsed| |boolean|optional|Viscous Pilled Used|Is Viscous Pilled Used|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|No|
-|data.PackerStingerMeasuredDepth| |const string|optional|Packer Stinger Measured Depth|Packer or Stinger Measured Depth|<code>?? In SLB PlannedCementJob?</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|?? In SLB PlannedCementJob?|
+|data.PackerStingerMeasureDepth| |number|optional|Packer Stinger Measured Depth|Packer or Stinger Measured Depth|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|~~data.PackerStingerMeasuredDepth~~| |~~const string~~|~~optional~~|~~Packer Stinger Measured Depth~~|~~DEPRECATED: Please use PackerStingerMeasureDepth instead as this string constant string property is malformed for the purpose. Packer or Stinger Measured Depth.~~|~~<code>?? In SLB PlannedCementJob?</code>~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~?? In SLB PlannedCementJob?~~|
 |data.CementToolTypeID<br> &rarr; [CementToolType](../reference-data/CementToolType.1.0.0.md)| |string|optional|Cement Tool Type|Cement Tool Type|<code>^[\w\-\.]+:reference-data\-\-CementToolType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CementToolType](../reference-data/CementToolType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|nmespace:reference-data--CementToolType:Retainer:|
 |_data.CementStages[]_| |_object_|_optional_|_Cement Stage_|_Set of stages for the job (usually 1 or 2). Fragment Description: A single cement stage performed within a Job._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.CementStages[].StageNumber| |number|required|Stage Number|Stage number.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|

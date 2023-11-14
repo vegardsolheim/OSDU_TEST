@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-supported-file-formats": [
     "WITSML"
   ],
@@ -512,10 +512,18 @@
           "example": false,
           "x-osdu-existing-standard": "N"
         },
+        "PipePulledRateAvg": {
+          "type": "number",
+          "title": "Pipe Pulled Rate",
+          "description": "Average rate pulled from cementing operation depth to surface",
+          "example": "90 ft/min",
+          "x-osdu-frame-of-reference": "UOM:length per time",
+          "x-osdu-existing-standard": "N"
+        },
         "PipePulledRate": {
           "const": "ft/min not std/min",
           "title": "Pipe Pulled Rate",
-          "description": "Rate pulled from cementing operation depth to surface",
+          "description": "DEPRECATED: Use the new PipePulledRateAvg instead as this constant string property is malformed for the purpose.  Rate pulled from cementing operation depth to surface",
           "x-osdu-existing-standard": "N"
         },
         "IsViscousPillUsed": {
@@ -525,10 +533,17 @@
           "example": false,
           "x-osdu-existing-standard": "N"
         },
+        "PackerStingerMeasureDepth": {
+          "type": "number",
+          "title": "Packer Stinger Measured Depth",
+          "description": "Packer or Stinger Measured Depth",
+          "x-osdu-frame-of-reference": "UOM:length",
+          "x-osdu-existing-standard": "N"
+        },
         "PackerStingerMeasuredDepth": {
           "const": "?? In SLB PlannedCementJob?",
           "title": "Packer Stinger Measured Depth",
-          "description": "Packer or Stinger Measured Depth",
+          "description": "DEPRECATED: Please use PackerStingerMeasureDepth instead as this string constant string property is malformed for the purpose. Packer or Stinger Measured Depth.",
           "x-osdu-existing-standard": "N"
         },
         "CementToolTypeID": {

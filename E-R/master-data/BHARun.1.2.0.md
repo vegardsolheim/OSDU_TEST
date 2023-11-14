@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# BHARun [Status: Pending]
+# BHARun [Status: Accepted]
 A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--BHARun:1.2.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Migration Guide (M22)** [`osdu:wks:master-data--BHARun:1.1.0` &rarr; `osdu:wks:master-data--BHARun:1.2.0`](../../Guides/MigrationGuides/M22/master-data--BHARun.1.1.0.md)
 * Link to &rarr; Proposal workbook [BHARun.1.2.0.xlsx](../../Proposals/master-data/BHARun.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

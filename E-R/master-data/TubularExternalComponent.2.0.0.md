@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# TubularExternalComponent [Status: Pending]
+# TubularExternalComponent [Status: Accepted]
 An External Component aka Jewellery is any equipment attached to the outside of a tubular assembly. Examples include Casing Centralizers or Scratchers, Friction Reduction Devices for a Drillstring, Clamps for Umbilical Lines.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--TubularExternalComponent:2.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Migration Guide (M22)** [`osdu:wks:work-product-component--TubularExternalComponent:1.1.0` &rarr; `osdu:wks:master-data--TubularExternalComponent:2.0.0`](../../Guides/MigrationGuides/M22/work-product-component--TubularExternalComponent.1.1.0.md)
 * Link to &rarr; Proposal workbook [TubularExternalComponent.2.0.0.xlsx](../../Proposals/master-data/TubularExternalComponent.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
