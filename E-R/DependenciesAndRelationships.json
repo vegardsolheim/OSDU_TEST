@@ -8021,7 +8021,8 @@
   },
   "master-data--GenericSite.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.2.0"
+      "AbstractMaster.1.2.0",
+      "AbstractRemark.1.0.0"
     ],
     "entity_name": "GenericSite",
     "group": "master-data",
@@ -8041,6 +8042,13 @@
         "targetEntity": "SiteType",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },

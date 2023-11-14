@@ -197,7 +197,16 @@
         "Comment": "This is free form text from reviewer, e.g. restrictions on use"
       }
     ],
+    "Name": "Example Name",
     "SiteTypeID": "namespace:reference-data--SiteType:Adit:",
+    "Remarks": [
+      {
+        "RemarkSequenceNumber": 1,
+        "Remark": "Example Remark",
+        "RemarkSource": "Example Remark Source",
+        "RemarkDate": "2020-02-13"
+      }
+    ],
     "ExtensionProperties": {}
   }
 }

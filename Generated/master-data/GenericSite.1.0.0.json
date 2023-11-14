@@ -99,6 +99,11 @@
         {
           "type": "object",
           "properties": {
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "The name of this generic site."
+            },
             "SiteTypeID": {
               "type": "string",
               "title": "Site Type ID",
@@ -110,6 +115,17 @@
                   "EntityType": "SiteType"
                 }
               ]
+            },
+            "Remarks": {
+              "type": "array",
+              "title": "Remarks",
+              "description": "An array of remarks.",
+              "x-osdu-indexing": {
+                "type": "flattened"
+              },
+              "items": {
+                "$ref": "../abstract/AbstractRemark.1.0.0.json"
+              }
             }
           },
           "title": "IndividualProperties"

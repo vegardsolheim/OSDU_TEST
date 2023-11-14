@@ -745,7 +745,8 @@
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "flattened",
     "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
-    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.Remarks[]": "flattened"
   },
   "osdu:wks:master-data--GeoPoliticalEntity:1.0.0": {
     "data.NameAliases[]": "nested",

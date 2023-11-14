@@ -30,11 +30,27 @@
     {
       "type": "object",
       "properties": {
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "The name of this generic site."
+        },
         "SiteTypeID": {
           "type": "string",
           "title": "Site Type ID",
           "description": "The classification of the site.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SiteType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "Remarks": {
+          "type": "array",
+          "title": "Remarks",
+          "description": "An array of remarks.",
+          "x-osdu-indexing": {
+            "type": "flattened"
+          },
+          "items": {
+            "$ref": "../abstract/AbstractRemark.1.0.0.json"
+          }
         }
       }
     }
