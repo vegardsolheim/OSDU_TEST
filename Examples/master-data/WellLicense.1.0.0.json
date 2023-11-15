@@ -361,7 +361,7 @@
     ],
     "LicenseStates": [
       {
-        "LicenseStatusTypeD": "namespace:reference-data--WellLicenseStatusType:Regulatory.ApplicationSubmitted:",
+        "LicenseStatusTypeID": "namespace:reference-data--WellLicenseStatusType:Regulatory.ApplicationSubmitted:",
         "IsActive": true,
         "StatusAssignedByID": "namespace:master-data--BusinessAssociate:SomeUniqueBusinessAssociateID:",
         "StatusEffectiveDate": "2020-02-13",

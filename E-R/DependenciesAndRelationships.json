@@ -3607,7 +3607,7 @@
     "relations": [
       {
         "cardinality": "1",
-        "name": "LicenseStatusTypeD",
+        "name": "LicenseStatusTypeID",
         "targetEntity": "WellLicenseStatusType",
         "targetGroup": "reference-data",
         "type": "relation"

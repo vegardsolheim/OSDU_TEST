@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# BusinessAssociate [Status: Pending]
+# BusinessAssociate [Status: Accepted]
 A legal or administrative body, person, institution, or company, or any of its divisions.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--BusinessAssociate:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [BusinessAssociate.1.0.0.xlsx](../../Proposals/master-data/BusinessAssociate.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BusinessAssociate.1.0.0.json](../../Authoring/master-data/BusinessAssociate.1.0.0.json)

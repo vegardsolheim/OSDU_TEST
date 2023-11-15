@@ -6,7 +6,7 @@
   "description": "A specific well license status value belonging to a well license status class facet, which is assigned by a business\nassociate and valid for a time interval. It identifies the facility the license status is valid for.",
   "type": "object",
   "properties": {
-    "LicenseStatusTypeD": {
+    "LicenseStatusTypeID": {
       "type": "string",
       "title": "License Status Type ID",
       "description": "The specific status that is applicable, which belongs to a status class.  They are selected from values organized in a faceted taxonomy, where the status class is the name of a facet. Each status class should represent an element in a faceted taxonomy that reflects one perspective of the state or condition of a data object.",
