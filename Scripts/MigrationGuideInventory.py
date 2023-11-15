@@ -154,7 +154,7 @@ class MigrationGuideInventory(object):
     def get_migration_info(entity_version: str) -> str:
         if kind := EntityDependencies.ENTITY_DEPENDENCIES.get(entity_version, {}).get(Constants.SYS_KIND):
             if migration_infos := MigrationGuideInventory.INVENTORY.get(kind):
-                m_info = migration_infos[0]  # only interested in the first one
+                m_info = migration_infos[-1]  # only interested in the last one
                 kind_fr = m_info.get(MigrationGuideInventory.FROM_SCHEMA, 'from kind error')
                 kind_to = m_info.get(MigrationGuideInventory.TO_SCHEMA, 'to kind error')
                 msg = MigrationGuideInventory.__check_group_type_migration(kind_fr, kind_to)

@@ -297,6 +297,7 @@ A seismic 3D interpretation survey is a collection of trace datasets with a comm
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [SeismicFault.1.3.0](../work-product-component/SeismicFault.1.3.0.md) | Seismic3DInterpretationSetID | one |  |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | Seismic3DInterpretationSetID | one |  |
 | Referred to by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | Seismic3DInterpretationSetID | one |  |
 | Referred to by | [SeismicHorizon.1.2.0](../work-product-component/SeismicHorizon.1.2.0.md) | Seismic3DInterpretationSetID | one |  |

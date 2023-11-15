@@ -1687,7 +1687,11 @@ Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-20
 1. **Reservoir Management**<br>
    [`osdu:wks:master-data--Reservoir:1.2.0`](./master-data/Reservoir.1.2.0.md) has now `data.Remarks[]` added as a way
    to capture knowledge. Changes are [recorded here](../Guides/MigrationGuides/M22/master-data--Reservoir.1.1.0.md).
-2. **Well Domain**
+2. **Seismic Domain**<br>
+   [`osdu:wks:work-product-component--SeismicFault:1.3.0`](./work-product-component/SeismicFault.1.3.0.md) now relates
+   to a 2D or 3D seismic interpretation set, just like SeismicHorizon does. This allows grouping a consistent set of
+   fault and horizon interpretations on a 2D or 3D interpretation set.
+3. **Well Domain**
     1. **Correction** the `TubularUmbilicalType` contained by mistake tubular direction values. Appropriate values for
        TubularUmbilical types have been added instead. The incorrect values are deprecated as documented in
        the [migration instructions](../Guides/MigrationGuides/M22/reference-data--TubularUmbilicalType.1.0.0.md).

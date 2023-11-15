@@ -21,7 +21,7 @@ The geographic objects of principal interest are
 
 Basin, field, play, and prospect are used in the traditional way and are not discussed here in detail. The reader is
 referred to the current version of the OSDU schema for definitions and properties;
-see [1.4 Available Resources](01-Introduction.md#14-available-resources). Note, however, that all of these entities are master data,
+see [1.5 Available Resources](01-Introduction.md#15-available-resources). Note, however, that all of these entities are master data,
 and not reference data. Although some of them have properties very similar to reference data, the fact remains that
 these are business objects used in workflows and may have properties affected by business processes.
 

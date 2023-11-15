@@ -218,6 +218,7 @@ The horizontal plane of reference for depth measurement in a well, where the mea
 | Referred to by | [SeismicFault.1.0.0](../work-product-component/SeismicFault.1.0.0.md) | VerticalMeasurementTypeID | one |  |
 | Referred to by | [SeismicFault.1.1.0](../work-product-component/SeismicFault.1.1.0.md) | VerticalMeasurementTypeID | one |  |
 | Referred to by | [SeismicFault.1.2.0](../work-product-component/SeismicFault.1.2.0.md) | VerticalMeasurementTypeID | one |  |
+| Referred to by | [SeismicFault.1.3.0](../work-product-component/SeismicFault.1.3.0.md) | VerticalMeasurementTypeID | one |  |
 | Referred to by | [SeismicFieldTraceData.1.0.0](../work-product-component/SeismicFieldTraceData.1.0.0.md) | VerticalMeasurementTypeID | one |  |
 | Referred to by | [SeismicFieldTraceData.1.1.0](../work-product-component/SeismicFieldTraceData.1.1.0.md) | VerticalMeasurementTypeID | one |  |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | VerticalMeasurementTypeID | one |  |
