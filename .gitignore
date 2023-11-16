@@ -12,8 +12,8 @@ GitChecker.py
 Experiment.py
 
 # PPDM cache area
-/ReferenceValues/PPDM/Cache/
-/ReferenceValues/PPDM/ReferenceValueListURLs/
+/ReferenceValues/Resources/PPDM/Cache/
+/ReferenceValues/Resources/PPDM/ReferenceValueListURLs/
 
 # words, which have not passed spell checking
 /Proposals/osdu-spelling.new.dictionary
