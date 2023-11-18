@@ -9,6 +9,39 @@ from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
 
+import pathlib
+
+class PPDMList(object):
+    def __init__(self, workbook='', path='', last_update='', url=''):
+        self.__workbook = workbook
+        self.__path = path
+        self.__last_update = last_update
+        self.__url = url
+
+    @property
+    def workbook(self) -> str:
+        return self.__workbook
+
+    @property
+    def path(self) -> str:
+        return self.__path
+
+    @property
+    def last_update(self) -> str:
+        return self.__last_update
+
+    @property
+    def last_update_datetime(self) -> datetime.datetime:
+        lup = self.last_update if self.last_update else PPDMLists.VERY_OLD
+        return datetime.datetime.fromisoformat(lup)
+
+    @property
+    def ppdm_url(self):
+        return self.__url
+
+    def __str__(self):
+        return f'{self.workbook}: {self.last_update}'
+
 
 class PPDMLists(object):
     __CACHE = 'Cache'
@@ -25,7 +58,10 @@ class PPDMLists(object):
     __AUTHORITY = __KEY_LUT[__HDR[1]]
     __URL = __KEY_LUT[__HDR[2]]
     __LUP = __KEY_LUT[__HDR[4]]
+    __WORKBOOK = 'Workbook'
+    __PATH = 'Path'
     __OPEN_FILE = '~$'
+    VERY_OLD = '2020-01-01T00:00:00'
 
     def __init__(self, list_dir: str):
         self.__ok = False
@@ -75,9 +111,12 @@ class PPDMLists(object):
             lup = row_dict.get(self.__LUP)
             entity_version = self.__entity_version(name)
             if url and entity_version and lup:
-                path = os.path.join(self.__cache_path, f'{entity_version}{Constants.EXCEL_EXTENSION}')
+                workbook = f'{entity_version}{Constants.EXCEL_EXTENSION}'
+                path = os.path.join(self.__cache_path, workbook)
+                row_dict[PPDMLists.__WORKBOOK] = workbook
+                row_dict[PPDMLists.__PATH] = path
                 file_lup = os.path.getmtime(path) if os.path.isfile(path) \
-                    else datetime.datetime.fromisoformat('2020-01-01T00:00:00').timestamp()
+                    else datetime.datetime.fromisoformat(PPDMLists.VERY_OLD).timestamp()
                 file_dt = datetime.datetime.fromtimestamp(file_lup)
                 ppdm_dt = datetime.datetime.fromisoformat(lup)
                 if not os.path.isfile(path) or ppdm_dt > file_dt:
@@ -99,6 +138,26 @@ class PPDMLists(object):
                 key, row_dict = self.__read_one_row(look_up, row)
                 if key and row_dict:
                     self.__inventory[key] = row_dict
+
+    def ppdm_workbooks(self):
+        workbooks = []
+        for row_dict in self.__inventory.values():
+            workbooks.append(row_dict.get(PPDMLists.__WORKBOOK))
+        return workbooks
+
+    def list_info(self, workbook) -> PPDMList:
+        for row_dict in self.__inventory.values():
+            if row_dict.get(PPDMLists.__WORKBOOK) == workbook:
+                return PPDMList(row_dict.get(PPDMLists.__WORKBOOK), row_dict.get(PPDMLists.__PATH),
+                                row_dict.get(PPDMLists.__LUP), row_dict.get(PPDMLists.__URL))
+        return PPDMList()
+
+    def list_infos(self) -> list[PPDMList]:
+        result = []
+        for row_dict in self.__inventory.values():
+            result.append(PPDMList(row_dict.get(PPDMLists.__WORKBOOK), row_dict.get(PPDMLists.__PATH),
+                                   row_dict.get(PPDMLists.__LUP), row_dict.get(PPDMLists.__URL)))
+        return result
 
     @staticmethod
     def __create_columns_look_up(look_up: dict, row: tuple) -> bool:
@@ -134,7 +193,3 @@ class PPDMLists(object):
             return key, row_dict
         return '', {}
 
-
-if __name__ == '__main__':
-    ppdm_lists = PPDMLists(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                                        Constants.REFERENCE_VALUES_RESOURCES, 'PPDM'))

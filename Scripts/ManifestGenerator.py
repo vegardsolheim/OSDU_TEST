@@ -28,6 +28,7 @@ from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.WorkbookReader import WorkbookReader, PPDMUtility
 from Scripts.ChangeReport import MigrationGuide
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
+from Scripts.PPDMLists import PPDMLists, PPDMList
 
 
 class RvConstants(object):
@@ -1079,10 +1080,12 @@ class ManifestGenerator(object):
             community = ReferenceCatalogs(community_folder)
             community.scan_and_compare()
             return
+        ppdm_lists = PPDMLists(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                                            Constants.REFERENCE_VALUES_RESOURCES, 'PPDM'))
         rng = len(self.dependencies.manifests_to_be_ordered())
         Progress.REF_VALUES_RANGE = rng + self.__compute_amount_of_work(arguments)
         self.entity = None
-        self.scanner = GitScanner()
+        self.scanner = GitScanner(ppdm_lists)  # this deletes remaining PPDM lists from the repo
         self.data = self.__scanner_or_non_git_data(self.scanner)
         self.type_catalog = TypeCatalog()
         self.change_report_dict = ChangesSince()
@@ -2033,7 +2036,7 @@ class GitScanner(object):
     UNCOMMITTED_CHANGES = 'Uncommitted changes'
     NO_SHA = 'No SHA yet'
 
-    def __init__(self):
+    def __init__(self, ppdm_lists: PPDMLists):
         self.untracked_or_uncommitted = False
         self.commit_lut = {}
         self.to_be_committed = []
@@ -2046,6 +2049,7 @@ class GitScanner(object):
         if not self.ok:
             self.json_manifests = JsonManifests(self.repo)
             return
+        ppdm_workbooks = ppdm_lists.ppdm_workbooks()
         self.commit_lut, self.last_modified = self.make_sha_look_up()
         Logger.stage_info_push('Scanning commit state')
         self.last_commit_sha = self.repo.git.rev_parse(self.repo.head.object.hexsha, short=8)
@@ -2055,7 +2059,10 @@ class GitScanner(object):
             folder, workbook = self.__get_folder_and_workbook(_path)
             if folder and workbook:
                 Logger.stage_info_push(workbook)
-                if workbook not in RvConstants.EXCLUDED_WORKBOOKS:
+                if workbook in ppdm_workbooks:
+                    Logger.log_error_or_warning(f'Info: Deleting workbook {workbook} as it is under PPDM governance.')
+                    # self.repo.index.remove([_path], working_tree=True)
+                elif workbook not in RvConstants.EXCLUDED_WORKBOOKS:
                     data = self.data.get(workbook, {})
                     data[folder] = {}
                     status = self.UNCOMMITTED_CHANGES if _path in self.uncommitted else 'Committed'
@@ -2108,9 +2115,25 @@ class GitScanner(object):
                     self.data[workbook] = data
                 RvConstants.prn(f'Repo commit state: {workbook}')
                 Logger.stage_info_pop()
+        self.__add_ppdm_list_cache(ppdm_lists)
         self.json_manifests = JsonManifests(self.repo)
         print('Finished scanning the repository.')
         Logger.stage_info_pop()
+
+    def __add_ppdm_list_cache(self, ppdm_lists: PPDMLists):
+        for ppdm_list in ppdm_lists.list_infos():
+            if path := ppdm_list.path:
+                folder = os.path.basename(os.path.dirname(path))
+                data = self.data.get(ppdm_list.workbook, {})
+                data[folder] = {}
+                data[folder][RvConstants.COMMIT] = 'Committed'
+                data[folder][RvConstants.DATE] = ppdm_list.last_update
+                data[folder][RvConstants.SHA] = ''
+                rel_path = Utility.get_relative_path(ppdm_list.path, Constants.SCHEMA_ROOT)
+                data[folder][RvConstants.PATH] = pathlib.Path(rel_path).as_posix()
+                self.data[ppdm_list.workbook] = data
+            else:
+                Logger.log_error_or_warning(f'Error, PPDM list not found in OSDU: {ppdm_list.ppdm_url}')
 
     @staticmethod
     def make_sha_look_up() -> Tuple[dict, dict]:
