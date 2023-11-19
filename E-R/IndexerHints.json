@@ -2755,6 +2755,9 @@
   "osdu:wks:reference-data--SampleOrientationType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--SampleType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--SamplesAnalysisCategoryTag:1.0.0": {
     "data.NameAlias[]": "nested"
   },
