@@ -8,7 +8,6 @@
 Enter a meaningful description for SampleProperties.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:SampleProperties:1.0.0`
 * Schema status: DEVELOPMENT
-* Link to &rarr; Proposal workbook [SampleProperties.1.0.0.xlsx](../../Proposals/abstract/SampleProperties.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleProperties.1.0.0.json](../../Authoring/abstract/SampleProperties.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleProperties.1.0.0.json](../../Generated/abstract/SampleProperties.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SampleProperties.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/SampleProperties.1.0.0.json)

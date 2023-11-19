@@ -127,6 +127,23 @@ Enter a meaningful description for SamplingPointType.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for SamplingPointType.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SamplingPointType](../../ReferenceValues/Manifests/reference-data/OPEN/SamplingPointType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [SamplingPointType.1.0.0.xlsx](../../ReferenceValues/Authoring/SamplingPointType.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--SamplingPointType:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|FlowPort|FlowPort|Flow Port|-|This defines a conduit from an equipment within a facility from which fluid samples can be acquired.|FlowPort|OpenGroup|PRODML|Evergreen|Workbook ReferenceValues/Authoring/SamplingPointType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|Valve|Valve|Valve|-|This references a device used in controlling the flow of fluid through an equipment.|Valve|OpenGroup|PRODML|Evergreen|Workbook ReferenceValues/Authoring/SamplingPointType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # SamplingPointType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

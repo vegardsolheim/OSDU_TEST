@@ -131,7 +131,7 @@ Enter a meaningful description for SampleType.
 
 * Status: Authoring
 * Governance: OPEN
-* The table below shows all 43 values in the reference-values repository's manifest.
+* The table below shows all 42 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SampleType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [SampleType.1.0.0.xlsx](../../ReferenceValues/Authoring/SampleType.1.0.0.xlsx).
 
@@ -139,8 +139,7 @@ Enter a meaningful description for SampleType.
 |-----|-----|-----|-----|-----|-----|-----|
 |Additive.Liquid|Additive.Liquid|Additive.Liquid|-|An additive material sample in the liquid phase|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
 |Additive.Solid|Additive.Solid|Additive.Solid|-|An additive material sample in the solid phase|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Additive|Additive|Additive|-|An additive is a representative substance or mixture introduced into petroleum products during production, refining, or transportation processes|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Additive|Additive|Additive|-|An additive material sample|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
+|Additive|Additive|Additive|-|An additive is a representative substance or mixture introduced into petroleum products during production, refining, or transportation processes|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
 |Air%20Core|Air Core|Air Core|-|rotary drilling and coring method where circulation is driven by compressed air|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
 |Asphaltene|Asphaltene|Asphaltene|-|Asphaltene sample is a high molecular weight and polar fraction of crude oil that can precipitate under certain conditions|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
 |Auger%20Core|Auger Core|Auger Core|-|Core taken using auger drilling method|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|

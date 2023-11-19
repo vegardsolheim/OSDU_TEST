@@ -127,6 +127,30 @@ Enter a meaningful description for SampleAcquisitionType.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for SampleAcquisitionType.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 9 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SampleAcquisitionType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleAcquisitionType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [SampleAcquisitionType.1.0.0.xlsx](../../ReferenceValues/Authoring/SampleAcquisitionType.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--SampleAcquisitionType:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|ConventionalCoringSampleAcquisition|ConventionalCoringSampleAcquisition|Conventional Coring Sample Acquisition|-|This references the downhole acquisition event type for a  conventional core sample acquired from a coring operation.|ConventionalCoringSampleAcquisition|OpenGroup|OSDU|1.0.0|Workbook ReferenceValues/Authoring/SampleAcquisitionType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|CuttingsSampleAcquisition|CuttingsSampleAcquisition|Cuttings Sample Acquisition|-|This references the downhole acquisition event type for a  cuttings acquired during drilling operations.|CuttingsSampleAcquisition|OpenGroup|OSDU|1.0.0|Workbook ReferenceValues/Authoring/SampleAcquisitionType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|DownholeSampleAcquisition|DownholeSampleAcquisition|Downhole Sample Acquisition|-|This references the acquisition event type for a sample acquired from a downhole location within a completed  (perforated or openhole interval) wellbore.|DownholeSampleAcquisition|OpenGroup|PRODML|2.2|Workbook ReferenceValues/Authoring/SampleAcquisitionType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|FacilitySampleAcquisition|FacilitySampleAcquisition|Facility Sample Acquisition|-|This references the acquisition event type for a sample acquired from a flow port or  Equipment within a Facility.|FacilitySampleAcquisition|OpenGroup|PRODML|2.2|Workbook ReferenceValues/Authoring/SampleAcquisitionType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|FormationSampleAcquisition|FormationSampleAcquisition|Formation Sample Acquisition|-|This references the acquisition event type for a sample acquired from a downhole location within the subsurface during a formation testing event.|FormationSampleAcquisition|OpenGroup|PRODML|2.2|Workbook ReferenceValues/Authoring/SampleAcquisitionType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|OutcropSampleAcquisition|OutcropSampleAcquisition|Outcrop Sample Acquisition|-|This references the surface acquisition event type for a sample acquired from an outcrop|OutcropSampleAcquisition|OpenGroup|OSDU|1.0.0|Workbook ReferenceValues/Authoring/SampleAcquisitionType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|SeparatorSampleAcquisition|SeparatorSampleAcquisition|Separator Sample Acquisition|-|This references the acquisition event type for a sample is acquired from a test Separator.|SeparatorSampleAcquisition|OpenGroup|PRODML|2.2|Workbook ReferenceValues/Authoring/SampleAcquisitionType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|SidewallCoringSampleAcquisition|SidewallCoringSampleAcquisition|Sidewall Coring Sample Acquisition|-|This references the downhole acquisition event type for a  sidewall core sample acquired from a coring operation.|SidewallCoringSampleAcquisition|OpenGroup|OSDU|1.0.0|Workbook ReferenceValues/Authoring/SampleAcquisitionType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|WellheadSampleAcquisition|WellheadSampleAcquisition|Wellhead Sample Acquisition|-|This references the acquisition event type for a sample acquired at the wellhead location of a completed wellbore. The sample sttream could come from a single wellbore opening downhole or could be comingled with contribitions from multiple wellbore openings.|WellheadSampleAcquisition|OpenGroup|PRODML|2.2|Workbook ReferenceValues/Authoring/SampleAcquisitionType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # SampleAcquisitionType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

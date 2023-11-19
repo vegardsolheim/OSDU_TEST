@@ -294,7 +294,8 @@
         "Name": "Additive",
         "Description": "An additive is a representative substance or mixture introduced into petroleum products during production, refining, or transportation processes",
         "Code": "Additive",
-        "Source": "Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 56a60dc6.",
+        "CommitDate": "2023-11-19T17:46:23+00:00"
       }
     },
     {

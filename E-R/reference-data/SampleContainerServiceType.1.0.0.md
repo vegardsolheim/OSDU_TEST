@@ -127,6 +127,27 @@ Enter a meaningful description for SampleContainerServiceType.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for SampleContainerServiceType.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SampleContainerServiceType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleContainerServiceType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [SampleContainerServiceType.1.0.0.xlsx](../../ReferenceValues/Authoring/SampleContainerServiceType.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--SampleContainerServiceType:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Acid|Acid|Acid|-|Supports acidic fluid. &lt;provide a range of values describing this property&gt;|Acid|OpenGroup|OSDU|evergreen|Workbook ReferenceValues/Authoring/SampleContainerServiceType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|Brine|Brine|Brine|-|Supports Brine fluid|Brine|OpenGroup|OSDU|evergreen|Workbook ReferenceValues/Authoring/SampleContainerServiceType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|Hydrocarbon.ExtremeSour|Hydrocarbon.ExtremeSour|Hydrocarbon Extreme Sour (H2S)|-|Supports extremely sour fluid|Hydrocarbon.ExtremeSour|OpenGroup|OSDU|evergreen|Workbook ReferenceValues/Authoring/SampleContainerServiceType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|Hydrocarbon.NotSour|Hydrocarbon.NotSour|Hydrocarbon Not Sour (H2S)|-|Supports non sour fluid|Hydrocarbon.NotSour|OpenGroup|OSDU|evergreen|Workbook ReferenceValues/Authoring/SampleContainerServiceType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|Hydrocarbon.Sour|Hydrocarbon.Sour|Hydrocarbon Sour (H2S)|-|Supports sour fluid|Hydrocarbon.Sour|OpenGroup|OSDU|evergreen|Workbook ReferenceValues/Authoring/SampleContainerServiceType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|NonHydrocarbon|NonHydrocarbon|NonHydrocarbon|-|Supports non hydrocarbon fluids|NonHydrocarbon|OpenGroup|OSDU|evergreen|Workbook ReferenceValues/Authoring/SampleContainerServiceType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # SampleContainerServiceType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

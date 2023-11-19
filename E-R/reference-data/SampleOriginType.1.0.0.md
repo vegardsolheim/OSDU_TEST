@@ -127,6 +127,26 @@ Enter a meaningful description for SampleOriginType.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for SampleOriginType.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SampleOriginType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleOriginType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [SampleOriginType.1.0.0.xlsx](../../ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--SampleOriginType:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Commingled|Commingled|Commingled|-|This describes samples which are obtained from the comingling of production streams from multiple reservoirs|Commingled|OpenGroup|Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|Recombined|Recombined|Recombined|-|This describes samples that are created through a recombination process involving 2 or more samples.|Recombined|OpenGroup|Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|Slick|Slick|Slick|-|This describes hydrocarbon sample that originated as a slick (unintentional spill) on any environmental surface.|Slick|OpenGroup|Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|Subsampled|Subsampled|Subsampled|-|This describes samples which are obtained from subsampling process into child samples.|Subsampled|OpenGroup|Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|Synthetic|Synthetic|Synthetic|-|A synthetic sample is one that is created by a recombination of fluids that are not necessary collected from production stream directly. For example if you replace a separator gas sample with a mixture of pure component gas such as C1, C2, C3 in the lab to mimic the separator gas sample, then you will end up with a synthetic fluid. In other words, if you create mixtures of pure gases and liquids in the lab to either mimic the any production streams for recombination work ,then you will end up with a synthetic sample|Synthetic|OpenGroup|Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # SampleOriginType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

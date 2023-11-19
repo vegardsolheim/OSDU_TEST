@@ -127,6 +127,27 @@ Enter a meaningful description for CustodyEventType.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for CustodyEventType.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [CustodyEventType](../../ReferenceValues/Manifests/reference-data/OPEN/CustodyEventType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [CustodyEventType.1.0.0.xlsx](../../ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--CustodyEventType:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|CustodyTransfer|CustodyTransfer|Custody Transfer|-|The action on the sample for this event was custody transfer to new custodian.|CustodyTransfer|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|Destroyed|Destroyed|Destroyed|-|The action on the sample for this event was destruction.|Destroyed|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|SampleTransfer|SampleTransfer|Sample Transfer|-|The action on the sample for this event was sample transfer.|SampleTransfer|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|Stored|Stored|Stored|-|The action on the sample for this event was movement to storage.|Stored|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|SubsampleDead|SubsampleDead|Subsample Dead|-|The action on the sample for this event was sub-sampling under dead conditions.|SubsampleDead|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|SubSampleLive|SubSampleLive|Subsample Live|-|The action on the sample for this event was sub-sampling under live conditions.|SubSampleLive|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # CustodyEventType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
