@@ -161,6 +161,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [Currency.1.0.0](../reference-data/Currency.1.0.0.md) | allOf | one |  |
 | Included by | [CurveIndexDimensionType.1.0.0](../reference-data/CurveIndexDimensionType.1.0.0.md) | allOf | one | Deprecated |
 | Included by | [CurveSampleType.1.0.0](../reference-data/CurveSampleType.1.0.0.md) | allOf | one |  |
+| Included by | [CustodyEventType.1.0.0](../reference-data/CustodyEventType.1.0.0.md) | allOf | one |  |
 | Included by | [DataGovernanceRoleType.1.0.0](../reference-data/DataGovernanceRoleType.1.0.0.md) | allOf | one |  |
 | Included by | [DataQualityRule.1.0.0](../reference-data/DataQualityRule.1.0.0.md) | allOf | one |  |
 | Included by | [DataQualityRuleSet.1.0.0](../reference-data/DataQualityRuleSet.1.0.0.md) | allOf | one |  |
@@ -358,12 +359,18 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [RockImageType.1.0.0](../reference-data/RockImageType.1.0.0.md) | allOf | one |  |
 | Included by | [RockSampleAnalysisType.1.0.0](../reference-data/RockSampleAnalysisType.1.0.0.md) | allOf | one |  |
 | Included by | [RockSampleType.1.0.0](../reference-data/RockSampleType.1.0.0.md) | allOf | one |  |
+| Included by | [SampleAcquisitionType.1.0.0](../reference-data/SampleAcquisitionType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleAnalysisFamily.1.0.0](../reference-data/SampleAnalysisFamily.1.0.0.md) | allOf | one |  |
 | Included by | [SampleAnalysisSubFamily.1.0.0](../reference-data/SampleAnalysisSubFamily.1.0.0.md) | allOf | one |  |
 | Included by | [SampleAnalysisType.1.0.0](../reference-data/SampleAnalysisType.1.0.0.md) | allOf | one |  |
+| Included by | [SampleContainerServiceType.1.0.0](../reference-data/SampleContainerServiceType.1.0.0.md) | allOf | one |  |
+| Included by | [SampleContainerType.1.0.0](../reference-data/SampleContainerType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleOrientationType.1.0.0](../reference-data/SampleOrientationType.1.0.0.md) | allOf | one |  |
+| Included by | [SampleOriginType.1.0.0](../reference-data/SampleOriginType.1.0.0.md) | allOf | one |  |
+| Included by | [SamplePreparationType.1.0.0](../reference-data/SamplePreparationType.1.0.0.md) | allOf | one |  |
 | Included by | [SamplesAnalysisCategoryTag.1.0.0](../reference-data/SamplesAnalysisCategoryTag.1.0.0.md) | allOf | one |  |
 | Included by | [SampleType.1.0.0](../reference-data/SampleType.1.0.0.md) | allOf | one |  |
+| Included by | [SamplingPointType.1.0.0](../reference-data/SamplingPointType.1.0.0.md) | allOf | one |  |
 | Included by | [SatelliteGeometry.1.0.0](../reference-data/SatelliteGeometry.1.0.0.md) | allOf | one |  |
 | Included by | [SatelliteMission.1.0.0](../reference-data/SatelliteMission.1.0.0.md) | allOf | one |  |
 | Included by | [SaturationMethodType.1.0.0](../reference-data/SaturationMethodType.1.0.0.md) | allOf | one |  |

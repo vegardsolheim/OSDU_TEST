@@ -24,7 +24,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 70
+Total number of schemas in this group-type: 71
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
@@ -95,6 +95,7 @@ Total number of schemas in this group-type: 70
 * [AbstractWorkProductComponent.1.1.0](abstract/AbstractWorkProductComponent.1.1.0.md) &mdash; _Generic reference object containing the universal properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
 * [AbstractWPCActivity.1.2.1](abstract/AbstractWPCActivity.1.2.1.md) &mdash; _The activity abstraction included by work-product-component group-type entities, which want to expose generic 'Activity' behaviour._
 * [AbstractWPCGroupType.1.2.0](abstract/AbstractWPCGroupType.1.2.0.md) &mdash; _Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
+* [SampleProperties.1.0.0](abstract/SampleProperties.1.0.0.md) &mdash; _Enter a meaningful description for SampleProperties._
 
 ---
 
@@ -241,7 +242,7 @@ Total number of schemas in this group-type: 55
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 359
+Total number of schemas in this group-type: 366
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -322,6 +323,7 @@ Total number of schemas in this group-type: 359
 * [Currency.1.0.0](reference-data/Currency.1.0.0.md) &mdash; _Used to describe the type of currencies._
 * [CurveIndexDimensionType.1.0.0](reference-data/CurveIndexDimensionType.1.0.0.md) &mdash; _~~DEPRECATED: (not used anywhere) Describes the physical dimension a curve index is defined from - can be Depth, Time, Counter,...~~_
 * [CurveSampleType.1.0.0](reference-data/CurveSampleType.1.0.0.md) &mdash; _The value type of well log curve samples, e.g. Float, double, string._
+* [CustodyEventType.1.0.0](reference-data/CustodyEventType.1.0.0.md) &mdash; _Enter a meaningful description for CustodyEventType._
 * [DataGovernanceRoleType.1.0.0](reference-data/DataGovernanceRoleType.1.0.0.md) &mdash; _The data governance role a persona in data management can play as defined by the data governance processes._
 * [DataQualityRule.1.0.0](reference-data/DataQualityRule.1.0.0.md) &mdash; _A reference value describing a data quality rule._
 * [DataQualityRuleSet.1.0.0](reference-data/DataQualityRuleSet.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data. It can_
@@ -499,12 +501,18 @@ Total number of schemas in this group-type: 359
 * [RockImageType.1.0.0](reference-data/RockImageType.1.0.0.md) &mdash; _The type of image taken of a rock sample. For example a photograph or CT image_
 * [RockSampleAnalysisType.1.0.0](reference-data/RockSampleAnalysisType.1.0.0.md) &mdash; _A reference value catalog containing the names of the nested analysis objects in the work-product-component--RockSampleAnalysis. Examples are RoutineCoreAnalysis, GrainSizeAnalysis. Using these values it will be possible to query for RockSampleAnalysis records containing a specific kind of analysis. This list is fixed and governed by OSDU._
 * [RockSampleType.1.0.0](reference-data/RockSampleType.1.0.0.md) &mdash; _The classification of rock samples._
+* [SampleAcquisitionType.1.0.0](reference-data/SampleAcquisitionType.1.0.0.md) &mdash; _Enter a meaningful description for SampleAcquisitionType._
 * [SampleAnalysisFamily.1.0.0](reference-data/SampleAnalysisFamily.1.0.0.md) &mdash; _The higher level of the hierarchy in organising sample analysis data for the purpose of ingestion and discovery. Family sometimes represents the trait measured. In other cases, Family represents a general method or suite of analysis, such as those where there are many traits measured, like "compositional analysis". The key considerations for adding to this list are (a) whether this information is relevant for searching and discovering the data record, and (b) keeping items on this list mutually exclusive._
 * [SampleAnalysisSubFamily.1.0.0](reference-data/SampleAnalysisSubFamily.1.0.0.md) &mdash; _The lower level of the hierarchy in organising sample analysis data for the purpose of ingestion and discovery. SubFamily can represent the trait measured, the method by which a trait is measured, and/or highly relevant parameters for the analysis. The key considerations for adding to this list are (a) whether this information is relevant for searching and discovering the data record, and (b) keeping each combination of Family and SubFamily unique._
 * [SampleAnalysisType.1.0.0](reference-data/SampleAnalysisType.1.0.0.md) &mdash; _A two-level, hierarchical sample analysis classification combining a higher level SampleAnalysisFamily with a lower level SampleAnalysisSubFamily. Please see descriptions of those reference lists for detail. The dot-separated code combination, SampleAnalysisFamily.SampleAnalysisSubFamily is designed to ease choices during ingestion and aid the discovery of SamplesAnalysis or SamplesAnalysesReport records holding relevant content._
+* [SampleContainerServiceType.1.0.0](reference-data/SampleContainerServiceType.1.0.0.md) &mdash; _Enter a meaningful description for SampleContainerServiceType._
+* [SampleContainerType.1.0.0](reference-data/SampleContainerType.1.0.0.md) &mdash; _Enter a meaningful description for SampleContainerType._
 * [SampleOrientationType.1.0.0](reference-data/SampleOrientationType.1.0.0.md) &mdash; _The sample orientation direction, which describes the core sample's relationship to the bedding or drilling direction._
+* [SampleOriginType.1.0.0](reference-data/SampleOriginType.1.0.0.md) &mdash; _Enter a meaningful description for SampleOriginType._
+* [SamplePreparationType.1.0.0](reference-data/SamplePreparationType.1.0.0.md) &mdash; _Enter a meaningful description for SamplePreparationType._
 * [SamplesAnalysisCategoryTag.1.0.0](reference-data/SamplesAnalysisCategoryTag.1.0.0.md) &mdash; _List of higher level grouping terms for rock and fluid sample analyses that are often used within organisations to search for analysis types in addition to the formal SampleAnalysisType, but which are variable across organisations and therefore do not need to be governed strictly by the OSDU Forum. For example: SCAL, Static SCAL, Dynamic SCAL, Source Rock Analysis. We suggest you use a prefix, like the operators name, e.g., Shell.SCAL, BP.SCAL, Equinor.SCAL, Chevron.SCAL, Exxon.SCAL and so on._
 * [SampleType.1.0.0](reference-data/SampleType.1.0.0.md) &mdash; _Enter a meaningful description for SampleType._
+* [SamplingPointType.1.0.0](reference-data/SamplingPointType.1.0.0.md) &mdash; _Enter a meaningful description for SamplingPointType._
 * [SatelliteGeometry.1.0.0](reference-data/SatelliteGeometry.1.0.0.md) &mdash; _the reference value type defining the orbit or flight direction of the satellite over the image area_
 * [SatelliteMission.1.0.0](reference-data/SatelliteMission.1.0.0.md) &mdash; _The reference value type defining the satellite mission and the operational period_
 * [SaturationMethodType.1.0.1](reference-data/SaturationMethodType.1.0.1.md) &mdash; _The method used to measure water saturation in routine core analysis._

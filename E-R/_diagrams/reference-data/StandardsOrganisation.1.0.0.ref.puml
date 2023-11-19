@@ -186,6 +186,7 @@ CoordinateTransformation  →  NameAlias[].DefinitionOrganisationID
 CorePreservationType  →  NameAlias[].DefinitionOrganisationID
 Currency  →  NameAlias[].DefinitionOrganisationID
 CurveSampleType  →  NameAlias[].DefinitionOrganisationID
+CustodyEventType  →  NameAlias[].DefinitionOrganisationID
 DataGovernanceRoleType  →  NameAlias[].DefinitionOrganisationID
 DataQualityRule  →  NameAlias[].DefinitionOrganisationID
 DataQualityRuleSet  →  NameAlias[].DefinitionOrganisationID
@@ -363,11 +364,18 @@ RockImageType  →  NameAlias[].DefinitionOrganisationID
 RockSampleAnalysisType  →  NameAlias[].DefinitionOrganisationID
 RockSampleType  →  NameAlias[].DefinitionOrganisationID
 SEGY-HeaderMappingTemplate  →  NameAlias[].DefinitionOrganisationID
+SampleAcquisitionType  →  NameAlias[].DefinitionOrganisationID
 SampleAnalysisFamily  →  NameAlias[].DefinitionOrganisationID
 SampleAnalysisSubFamily  →  NameAlias[].DefinitionOrganisationID
 SampleAnalysisType  →  NameAlias[].DefinitionOrganisationID
+SampleContainerServiceType  →  NameAlias[].DefinitionOrganisationID
+SampleContainerType  →  NameAlias[].DefinitionOrganisationID
 SampleOrientationType  →  NameAlias[].DefinitionOrganisationID
+SampleOriginType  →  NameAlias[].DefinitionOrganisationID
+SamplePreparationType  →  NameAlias[].DefinitionOrganisationID
+SampleType  →  NameAlias[].DefinitionOrganisationID
 SamplesAnalysisCategoryTag  →  NameAlias[].DefinitionOrganisationID
+SamplingPointType  →  NameAlias[].DefinitionOrganisationID
 SatelliteGeometry  →  NameAlias[].DefinitionOrganisationID
 SatelliteMission  →  NameAlias[].DefinitionOrganisationID
 SaturationMethodType  →  NameAlias[].DefinitionOrganisationID
