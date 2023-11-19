@@ -2457,6 +2457,14 @@
       }
     ]
   },
+  "abstract--AbstractSampleProperties.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractSampleProperties",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractSampleProperties:1.0.0",
+    "relations": []
+  },
   "abstract--AbstractSeismicPrecision.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractSeismicPrecision",
@@ -3606,14 +3614,6 @@
       }
     ],
     "superseded_by_latest": "abstract--AbstractWorkProductComponent.1.1.0"
-  },
-  "abstract--SampleProperties.1.0.0": {
-    "dependencies": [],
-    "entity_name": "SampleProperties",
-    "group": "abstract",
-    "inherited_from": [],
-    "kind": "osdu:wks:SampleProperties:1.0.0",
-    "relations": []
   },
   "content--SeismicHistogram.1.0.0": {
     "dependencies": [
