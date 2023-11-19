@@ -2,6 +2,8 @@ import os
 import warnings
 import openpyxl
 import datetime
+import pytz
+from datetime import datetime, timezone
 import urllib.request
 from typing import Tuple
 
@@ -31,9 +33,9 @@ class PPDMList(object):
         return self.__last_update
 
     @property
-    def last_update_datetime(self) -> datetime.datetime:
+    def last_update_datetime(self) -> datetime:
         lup = self.last_update if self.last_update else PPDMLists.VERY_OLD
-        return datetime.datetime.fromisoformat(lup)
+        return datetime.fromisoformat(lup).astimezone(pytz.utc)
 
     @property
     def ppdm_url(self):
@@ -116,9 +118,9 @@ class PPDMLists(object):
                 row_dict[PPDMLists.__WORKBOOK] = workbook
                 row_dict[PPDMLists.__PATH] = path
                 file_lup = os.path.getmtime(path) if os.path.isfile(path) \
-                    else datetime.datetime.fromisoformat(PPDMLists.VERY_OLD).timestamp()
-                file_dt = datetime.datetime.fromtimestamp(file_lup)
-                ppdm_dt = datetime.datetime.fromisoformat(lup)
+                    else datetime.fromisoformat(PPDMLists.VERY_OLD).timestamp().astimezone(pytz.utc)
+                file_dt = datetime.fromtimestamp(file_lup, timezone.utc)
+                ppdm_dt = datetime.fromisoformat(lup).astimezone(pytz.utc)
                 if not os.path.isfile(path) or ppdm_dt > file_dt:
                     print(f'PPDM Downloading {entity_version}')
                     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -179,7 +181,7 @@ class PPDMLists(object):
         row_dict = {}
         for cell in row:
             if cell.value is not None:
-                if isinstance(cell.value, datetime.datetime):
+                if isinstance(cell.value, datetime):
                     value = cell.value.isoformat()
                 else:
                     value = str(cell.value).strip()

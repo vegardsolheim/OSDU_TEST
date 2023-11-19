@@ -46,6 +46,7 @@ class RvConstants(object):
     # relevant folders
     AUTHORING = 'Authoring'
     PUBLISHED = 'Published'
+    CACHE = 'Cache'
     MANIFESTS = 'Manifests'
     RESOURCES = 'Resources'
     IOGP = 'IOGP'
@@ -1235,7 +1236,7 @@ class ManifestGenerator(object):
         date_string = source_info.get(RvConstants.DATE, '-')
         if source_info.get(RvConstants.SHA, GitScanner.NO_SHA) == GitScanner.NO_SHA:
             return datetime.datetime.now(timezone.utc)  # make it always re-generate
-        return datetime.datetime.fromisoformat(source_info[RvConstants.DATE]) \
+        return datetime.datetime.fromisoformat(source_info[RvConstants.DATE]).astimezone(pytz.utc) \
             if date_string != '-' \
             else datetime.datetime.now(timezone.utc)
 
@@ -1777,6 +1778,8 @@ class ManifestGenerator(object):
         if not d:
             folder = RvConstants.AUTHORING
             d = data.get(folder)
+            if not d:
+                d = data.get(RvConstants.CACHE)
         if not d:
             return self.__desired_osdu_crs_catalog_exception(data)
         if 'Coordinate' in d.get(RvConstants.PATH, ''):
