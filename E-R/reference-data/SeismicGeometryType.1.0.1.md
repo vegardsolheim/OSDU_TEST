@@ -134,7 +134,7 @@ Standard values for the general geometrical layout of the seismic acquisition su
 * **Note:** The example records refer to a newer schema version SeismicGeometryType.1.0.2.
 * Status: Published
 * Governance: OPEN
-* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Geometry Type**"
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Geometry Type**", PPDM Table Name "**R_SEIS_DIMENSION**"
   * [PPDM Association "Seismic_Geometry_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Geometry_Type)
 * The table below shows all 8 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicGeometryType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicGeometryType.1.0.2.json).
@@ -142,14 +142,14 @@ Standard values for the general geometrical layout of the seismic acquisition su
 
 |`id` with prefix `namespace:reference-data--SeismicGeometryType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|2D|2D|2D|-|Receivers and energy sources roughly colinear in single line near Earth&#x27;s surface.|PPDM Association|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.|2023-05-17T14:19:19+00:00|-|-|
-|3D.MultiAzimuth|3D.MultiAzimuth|3D.Multi azimuth|-|3D acquisition with a design involving at least 3 narrow azimuth surveys that cover the same survey area. The data is then combined during processing.|PPDM Association|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.|2023-05-17T14:19:19+00:00|https://wiki.seg.org/wiki/Acquisition|-|
-|3D.NarrowAzimuth|3D.NarrowAzimuth|3D.Narrow azimuth|-|3D acquisition where one ship tows streamers and deploys airguns.|PPDM Association|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.|2023-05-17T14:19:19+00:00|https://wiki.seg.org/wiki/Acquisition|-|
-|3D.ParallelGeometry|3D.ParallelGeometry|3D.Parallel geometry|-|3D acquisition where the ship sails a series of parallel lines.|PPDM Association|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.|2023-05-17T14:19:19+00:00|https://wiki.seg.org/wiki/Acquisition|-|
-|3D.WideAzimuth|3D.WideAzimuth|3D.Wide azimuth|-|3D acquisition with at least two source ships and one receiver ship are used, where one will tow streamers and one deploys the airguns. The goal is to increase the range of offsets for each source-receiver pair. This technique is commonly used for sub-salt imaging.|PPDM Association|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.|2023-05-17T14:19:19+00:00|https://wiki.seg.org/wiki/Acquisition|-|
-|3D|3D|3D|-|In three-dimensional (3D) reflection seismic surveying the sound detectors (numbering up to a thousand or more) are spread out over an area and the sound source is moved from location to location through the area. 3D seismic programs are generally a uniform and evenly spaced grid of lines.|PPDM Association|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.|2023-05-17T14:19:19+00:00|-|-|
-|4D|~~4D~~|~~4D~~|~~-~~|~~Recorded intentionally with time lapse.~~|~~PPDM Association~~|~~Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.~~|~~2023-05-17T14:19:19+00:00~~|~~-~~|~~True~~|
-|Borehole|Borehole|Borehole|-|Receivers and/or energy sources in wellbore(s).|PPDM Association|Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.|2023-05-17T14:19:19+00:00|-|-|
+|2D|2D|2D|-|Receivers and energy sources roughly colinear in single line near Earth&#x27;s surface.|PPDM Association|Workbook Resources/PPDM/Cache/SeismicGeometryType.1.0.2.xlsx; commit SHA .|2023-05-17T14:19:19+00:00|-|-|
+|3D.MultiAzimuth|3D.MultiAzimuth|3D.Multi azimuth|-|3D acquisition with a design involving at least 3 narrow azimuth surveys that cover the same survey area. The data is then combined during processing.|PPDM Association|Workbook Resources/PPDM/Cache/SeismicGeometryType.1.0.2.xlsx; commit SHA .|2023-05-17T14:19:19+00:00|https://wiki.seg.org/wiki/Acquisition|-|
+|3D.NarrowAzimuth|3D.NarrowAzimuth|3D.Narrow azimuth|-|3D acquisition where one ship tows streamers and deploys airguns.|PPDM Association|Workbook Resources/PPDM/Cache/SeismicGeometryType.1.0.2.xlsx; commit SHA .|2023-05-17T14:19:19+00:00|https://wiki.seg.org/wiki/Acquisition|-|
+|3D.ParallelGeometry|3D.ParallelGeometry|3D.Parallel geometry|-|3D acquisition where the ship sails a series of parallel lines.|PPDM Association|Workbook Resources/PPDM/Cache/SeismicGeometryType.1.0.2.xlsx; commit SHA .|2023-05-17T14:19:19+00:00|https://wiki.seg.org/wiki/Acquisition|-|
+|3D.WideAzimuth|3D.WideAzimuth|3D.Wide azimuth|-|3D acquisition with at least two source ships and one receiver ship are used, where one will tow streamers and one deploys the airguns. The goal is to increase the range of offsets for each source-receiver pair. This technique is commonly used for sub-salt imaging.|PPDM Association|Workbook Resources/PPDM/Cache/SeismicGeometryType.1.0.2.xlsx; commit SHA .|2023-05-17T14:19:19+00:00|https://wiki.seg.org/wiki/Acquisition|-|
+|3D|3D|3D|-|In three-dimensional (3D) reflection seismic surveying the sound detectors (numbering up to a thousand or more) are spread out over an area and the sound source is moved from location to location through the area. 3D seismic programs are generally a uniform and evenly spaced grid of lines.|PPDM Association|Workbook Resources/PPDM/Cache/SeismicGeometryType.1.0.2.xlsx; commit SHA .|2023-05-17T14:19:19+00:00|-|-|
+|4D|~~4D~~|~~4D~~|~~-~~|~~Recorded intentionally with time lapse.~~|~~PPDM Association~~|~~Workbook Resources/PPDM/Cache/SeismicGeometryType.1.0.2.xlsx; commit SHA .~~|~~2023-05-17T14:19:19+00:00~~|~~-~~|~~True~~|
+|Borehole|Borehole|Borehole|-|Receivers and/or energy sources in wellbore(s).|PPDM Association|Workbook Resources/PPDM/Cache/SeismicGeometryType.1.0.2.xlsx; commit SHA .|2023-05-17T14:19:19+00:00|-|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

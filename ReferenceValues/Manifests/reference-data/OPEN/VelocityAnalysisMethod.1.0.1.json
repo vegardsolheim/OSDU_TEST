@@ -26,7 +26,7 @@
         "Description": "Velocity obtained by calculations assuming least-time travel paths according to Fermat\u2019s principle rather than Snell\u2019s law bending at cell boundaries.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Tomography",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA 5d3daef7.",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
@@ -62,7 +62,7 @@
         "Description": "Method involves iteratively minimising the difference between data that was acquired in a seismic survey and synthetic data that is generated from a wave simulator with an estimated (velocity) model of the subsurface.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Full-waveform_inversion,_Part_1:_Forward_modeling",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA 5d3daef7.",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
@@ -91,7 +91,7 @@
         "Description": "Method divides the earth into layers, allowing for lateral variation of velocity within the layers, instead of subdivision into cells. Tomographic methods include the algebraic reconstruction technique (ART), the simultaneous reconstruction technique (SIRT), and Gauss Seidel methods (q.v.). See Ivansson (1986) and Lo and Inderwiesen (1994).",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Tomography",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA 5d3daef7.",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
@@ -127,7 +127,7 @@
         "Description": "A method to adjust reflection arrival times to correct for the geophone-source distance (offset) using a NMO (Normal Moveout) constant velocity.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Velocity_analysis",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA 5d3daef7.",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
@@ -156,7 +156,7 @@
         "Description": "A method for finding the velocity and/or reflectivity distribution from observations of reflection events at various locations and source-receiver offsets.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Reflection_tomography",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA 5d3daef7.",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
@@ -185,7 +185,7 @@
         "Description": "Method using seismic refraction in order to obtain velocities of layers",
         "AttributionPublication": "https://www.ucl.ac.uk/EarthSci/people/lidunka/GEOL2014/Geophysics4%20-%20Seismic%20waves/Seismology/An%20Introduction%20to%20Seismic%20Refraction%20Theory%20and%20Application.htm",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA 5d3daef7.",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
@@ -213,7 +213,7 @@
         "Code": "Tomography",
         "Description": "The velocity distribution model divides the space into cells and then computes line integrals along ray paths through the cells.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA 5d3daef7.",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
@@ -242,7 +242,7 @@
         "Description": "Velocity obtained via borehole-to-borehole, surface-to-borehole, or surface-to-surface observations",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Tomography",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA 5d3daef7.",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
@@ -271,7 +271,7 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"NormalMoveout\" with Name=\"NormalMoveout\" instead. Indicates that the velocity analysis method uses NMO (Normal Moveout)",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA 5d3daef7.",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityAnalysisMethod.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     }

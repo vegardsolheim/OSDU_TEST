@@ -435,7 +435,7 @@
     "kind": "reference-data--CompressionMethodType:1.0.0",
     "Key": "CompressionMethodType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/CompressionMethodType.1.0.0.json",
-    "LastCommitDate": "2022-12-21T08:41:03+01:00"
+    "LastCommitDate": "2020-09-01T12:00:00+00:00"
   },
   {
     "kind": "reference-data--ContactRoleType:1.0.0",
@@ -1257,7 +1257,7 @@
     "kind": "reference-data--PermeabilityMeasurementType:1.0.0",
     "Key": "PermeabilityMeasurementType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PermeabilityMeasurementType.1.0.0.json",
-    "LastCommitDate": "2022-05-19T15:16:22+02:00"
+    "LastCommitDate": "2020-09-01T12:00:00+00:00"
   },
   {
     "kind": "reference-data--PersonnelOrganisationRole:1.0.0",
@@ -1299,7 +1299,7 @@
     "kind": "reference-data--PorosityMeasurementType:1.0.0",
     "Key": "PorosityMeasurementType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PorosityMeasurementType.1.0.0.json",
-    "LastCommitDate": "2022-05-19T15:16:22+02:00"
+    "LastCommitDate": "2020-09-01T12:00:00+00:00"
   },
   {
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
@@ -1953,7 +1953,7 @@
     "kind": "reference-data--VelocityType:1.0.0",
     "Key": "VelocityType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VelocityType.1.0.0.json",
-    "LastCommitDate": "2021-02-25T09:18:48-05:00"
+    "LastCommitDate": "2020-09-01T12:00:00+00:00"
   },
   {
     "kind": "reference-data--VerticalMeasurementPath:1.0.1",

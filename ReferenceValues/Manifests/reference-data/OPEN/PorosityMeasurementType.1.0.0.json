@@ -21,19 +21,18 @@
         ]
       },
       "data": {
-        "Name": "Brine Saturation",
+        "Name": "Brine saturation",
         "NameAlias": [
           {
-            "AliasName": "BRINE"
+            "AliasName": "Brine",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
-        "Description": "Method for measuring the pore volume directly using brine as the saturating fluid divided by a bulk volume measurement.  Brine will saturate the connected pore volume generally connected for primary depletion, as well as not causing the in situ clays to swell.  ",
         "Code": "BrineSaturation",
-        "AttributionAuthority": "OSDU Petrophysics",
-        "AttributionPublication": "OSDU reference-values repository",
-        "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Published/PorosityMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.",
-        "CommitDate": "2022-05-19T15:16:22+02:00"
+        "Description": "Brine fills the connected pore volume. Porosity is determined as brine volume divided by bulk volume.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/PorosityMeasurementType.1.0.0.xlsx; commit SHA ."
       }
     },
     {
@@ -56,19 +55,72 @@
         ]
       },
       "data": {
-        "Name": "Helium Injection",
+        "Name": "Helium injection",
         "NameAlias": [
           {
-            "AliasName": "HELIUM"
+            "AliasName": "Helium",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
-        "Description": "Method for measuring the pore volume directly using helium as the saturating fluid divided by a bulk volume measurement.  With the smaller molecule, additional isolated pore volumes will be included in the volume.  ",
         "Code": "HeliumInjection",
-        "AttributionAuthority": "OSDU Petrophysics",
-        "AttributionPublication": "OSDU reference-values repository",
-        "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Published/PorosityMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.",
-        "CommitDate": "2022-05-19T15:16:22+02:00"
+        "Description": "Helium fills the connected pore volume. Porosity is determined as helium volume divided by bulk volume.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/PorosityMeasurementType.1.0.0.xlsx; commit SHA ."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PorosityMeasurementType:SummationOfFluids",
+      "kind": "osdu:wks:reference-data--PorosityMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Summation of fluids",
+        "Code": "SummationOfFluids",
+        "Description": "The pore volume is computed by measuring and summing oil, gas, and water volumes present in a freshly recovered core sample. Porosity is determined by dividing pore volume by bulk volume of the rock sample.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/PorosityMeasurementType.1.0.0.xlsx; commit SHA ."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PorosityMeasurementType:Other",
+      "kind": "osdu:wks:reference-data--PorosityMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Other",
+        "Code": "Other",
+        "Description": "Historical or unusual method; details should be captured in remarks",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/PorosityMeasurementType.1.0.0.xlsx; commit SHA ."
       }
     }
   ]

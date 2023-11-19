@@ -1,6 +1,6 @@
 # Reference Value Migration Resources
 
-In total 26 reference-value lists provide migration configurations:
+In total 28 reference-value lists provide migration configurations:
 
 | `kind` with Migration Configurations | Number of Configurations |
 |---|---:|
@@ -13,7 +13,9 @@ In total 26 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--DrillingReasonType](Configurations/DrillingReasonType.json) | 8 |
 | [osdu:wks:reference-data--GeoPoliticalEntityType](Configurations/GeoPoliticalEntityType.json) | 1 |
 | [osdu:wks:reference-data--MarkerType](Configurations/MarkerType.json) | 5 |
+| [osdu:wks:reference-data--OrganisationType](Configurations/OrganisationType.json) | 3 |
 | [osdu:wks:reference-data--PerforationGunPhasingType](Configurations/PerforationGunPhasingType.json) | 6 |
+| [osdu:wks:reference-data--PlayType](Configurations/PlayType.json) | 1 |
 | [osdu:wks:reference-data--ProspectType](Configurations/ProspectType.json) | 2 |
 | [osdu:wks:reference-data--QualityDataRule](Configurations/QualityDataRule.json) | 23 |
 | [osdu:wks:reference-data--QuantitativeAccuracyBand](Configurations/QuantitativeAccuracyBand.json) | 12 |
@@ -26,7 +28,7 @@ In total 26 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--SeismicMigrationType](Configurations/SeismicMigrationType.json) | 8 |
 | [osdu:wks:reference-data--SeismicPickingType](Configurations/SeismicPickingType.json) | 3 |
 | [osdu:wks:reference-data--SeismicWaveType](Configurations/SeismicWaveType.json) | 5 |
-| [osdu:wks:reference-data--SidewallCoreType](Configurations/SidewallCoreType.json) | 2 |
 | [osdu:wks:reference-data--VelocityAnalysisMethod](Configurations/VelocityAnalysisMethod.json) | 1 |
+| [osdu:wks:reference-data--VelocityType](Configurations/VelocityType.json) | 2 |
 | [osdu:wks:reference-data--VerticalMeasurementPath](Configurations/VerticalMeasurementPath.json) | 3 |
 | [osdu:wks:reference-data--VerticalMeasurementType](Configurations/VerticalMeasurementType.json) | 25 |

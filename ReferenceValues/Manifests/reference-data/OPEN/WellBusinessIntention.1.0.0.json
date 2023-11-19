@@ -26,7 +26,7 @@
         "Description": "A Business Intention of Appraise refers to a well drilled into a formation shown to be potentially productive by an earlier well and is used to obtain more information about the reservoir.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellBusinessIntention.1.0.0.xlsx; commit SHA f79b8194.",
+        "Source": "Workbook Resources/PPDM/Cache/WellBusinessIntention.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
@@ -55,7 +55,7 @@
         "Description": "A Business Intention of Develop refers to a well drilled into an area or zone already proven to be productive, in order to assist in the recovery of hydrocarbons. This includes service wells.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellBusinessIntention.1.0.0.xlsx; commit SHA f79b8194.",
+        "Source": "Workbook Resources/PPDM/Cache/WellBusinessIntention.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
@@ -84,7 +84,7 @@
         "Description": "A Business Intention of Explore refers to a well drilled to determine and evaluate the hydrocarbon potential of a previously undeveloped area or zone.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellBusinessIntention.1.0.0.xlsx; commit SHA f79b8194.",
+        "Source": "Workbook Resources/PPDM/Cache/WellBusinessIntention.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
@@ -113,7 +113,7 @@
         "Description": "A Business Intention of Extend refers to a well drilled to determine the continuation of a known pool or to find a nearby pool in the same formation.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellBusinessIntention.1.0.0.xlsx; commit SHA f79b8194.",
+        "Source": "Workbook Resources/PPDM/Cache/WellBusinessIntention.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
@@ -141,7 +141,7 @@
         "Code": "Reacquire",
         "Description": "A well drilled to intersect another well for the purpose of extending the utility of a well whose surface borehole has been lost or damaged.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellBusinessIntention.1.0.0.xlsx; commit SHA f79b8194.",
+        "Source": "Workbook Resources/PPDM/Cache/WellBusinessIntention.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     }

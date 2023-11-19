@@ -131,9 +131,9 @@ Direction or orientation associated with the velocity model such as vertical, di
 
 |`id` with prefix `namespace:reference-data--VelocityDirectionType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|DipAzimuth|DipAzimuth|Dip-Azimuth|-|The velocity follows the Dip-Azimuth direction|PPDM Association|Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 5d3daef7.|2023-02-10T07:08:45+00:00|
-|Horizontal|Horizontal|Horizontal|-|The velocity follows the horizontal direction|PPDM Association|Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 5d3daef7.|2023-02-10T07:08:45+00:00|
-|Vertical|Vertical|Vertical|-|The velocity follows the vertical direction|PPDM Association|Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 5d3daef7.|2023-02-10T07:08:45+00:00|
+|DipAzimuth|DipAzimuth|Dip-Azimuth|-|The velocity follows the Dip-Azimuth direction|PPDM Association|Workbook Resources/PPDM/Cache/VelocityDirectionType.1.0.1.xlsx; commit SHA .|2023-02-10T07:08:45+00:00|
+|Horizontal|Horizontal|Horizontal|-|The velocity follows the horizontal direction|PPDM Association|Workbook Resources/PPDM/Cache/VelocityDirectionType.1.0.1.xlsx; commit SHA .|2023-02-10T07:08:45+00:00|
+|Vertical|Vertical|Vertical|-|The velocity follows the vertical direction|PPDM Association|Workbook Resources/PPDM/Cache/VelocityDirectionType.1.0.1.xlsx; commit SHA .|2023-02-10T07:08:45+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -25,7 +25,7 @@
         "Code": "AccidentalSidetrack",
         "Description": "Wellbore was accidentally drilled from parent wellbore - unintentional sidetrack",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
+        "Source": "Workbook Resources/PPDM/Cache/WellboreReason.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
     },
@@ -53,7 +53,7 @@
         "Code": "Bypass",
         "Description": "Recover the original trajectory",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
+        "Source": "Workbook Resources/PPDM/Cache/WellboreReason.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
     },
@@ -81,7 +81,7 @@
         "Code": "CollisionRisk",
         "Description": "Wellbore drilled to address anti-collision risk of previous wellbore. Redirected to avoid collision with an existing wellbore.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
+        "Source": "Workbook Resources/PPDM/Cache/WellboreReason.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
     },
@@ -109,7 +109,7 @@
         "Code": "DeviationControl",
         "Description": "Wellbore constructed to resolve wellbore trajectory problem e.g. off plan",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
+        "Source": "Workbook Resources/PPDM/Cache/WellboreReason.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
     },
@@ -137,91 +137,7 @@
         "Code": "HoleCondition",
         "Description": "Wellbore constructed due to hole condition issues in previous wellbore",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
-        "CommitDate": "2023-04-22T08:51:00+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--WellboreReason:LocatorHole",
-      "kind": "osdu:wks:reference-data--WellboreReason:1.0.1",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Locator hole",
-        "Code": "LocatorHole",
-        "Description": "Wellbore drilled as subsurface locator",
-        "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
-        "CommitDate": "2023-04-22T08:51:00+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--WellboreReason:MainWellbore",
-      "kind": "osdu:wks:reference-data--WellboreReason:1.0.1",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Main wellbore",
-        "Code": "MainWellbore",
-        "Description": "Initial Wellbore planned for the Well",
-        "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
-        "CommitDate": "2023-04-22T08:51:00+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--WellboreReason:NewTarget",
-      "kind": "osdu:wks:reference-data--WellboreReason:1.0.1",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "New target",
-        "Code": "NewTarget",
-        "Description": "Wellbore constructed to drill to changed/new subsurface target location",
-        "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
+        "Source": "Workbook Resources/PPDM/Cache/WellboreReason.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
     },
@@ -249,7 +165,91 @@
         "Code": "LateralLeg",
         "Description": "Wellbore constructed as a leg in a multi-lateral well",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
+        "Source": "Workbook Resources/PPDM/Cache/WellboreReason.1.0.1.xlsx; commit SHA .",
+        "CommitDate": "2023-04-22T08:51:00+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreReason:LocatorHole",
+      "kind": "osdu:wks:reference-data--WellboreReason:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Locator hole",
+        "Code": "LocatorHole",
+        "Description": "Wellbore drilled as subsurface locator",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/WellboreReason.1.0.1.xlsx; commit SHA .",
+        "CommitDate": "2023-04-22T08:51:00+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreReason:MainWellbore",
+      "kind": "osdu:wks:reference-data--WellboreReason:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Main wellbore",
+        "Code": "MainWellbore",
+        "Description": "Initial Wellbore planned for the Well",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/WellboreReason.1.0.1.xlsx; commit SHA .",
+        "CommitDate": "2023-04-22T08:51:00+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreReason:NewTarget",
+      "kind": "osdu:wks:reference-data--WellboreReason:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "New target",
+        "Code": "NewTarget",
+        "Description": "Wellbore constructed to drill to changed/new subsurface target location",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/WellboreReason.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
     },
@@ -277,7 +277,7 @@
         "Code": "PilotHole",
         "Description": "Wellbore drilled as a small diameter pilot hole",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
+        "Source": "Workbook Resources/PPDM/Cache/WellboreReason.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
     },
@@ -312,7 +312,7 @@
         "Code": "ProgramChange",
         "Description": "Wellbore constructed due to change in well programme",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
+        "Source": "Workbook Resources/PPDM/Cache/WellboreReason.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
     },
@@ -340,7 +340,7 @@
         "Code": "Respud",
         "Description": "Initial wellbore for re-spudded well e.g. previous well lost due to surface hole problem",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
+        "Source": "Workbook Resources/PPDM/Cache/WellboreReason.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
     },
@@ -375,7 +375,7 @@
         "Code": "SidetrackDueToFish",
         "Description": "Wellbore drilled due to previous wellbore being lost due to equipment left in hole.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
+        "Source": "Workbook Resources/PPDM/Cache/WellboreReason.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
     },
@@ -410,7 +410,7 @@
         "Code": "Unspecified",
         "Description": "Reason for Wellbore not known",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.",
+        "Source": "Workbook Resources/PPDM/Cache/WellboreReason.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-04-22T08:51:00+00:00"
       }
     }

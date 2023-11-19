@@ -25,7 +25,7 @@
         "Code": "Onshore.Desert",
         "Description": "A barren landscape of very little precipitation and vegetation.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "Source": "Workbook Resources/PPDM/Cache/OperatingEnvironment.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
@@ -70,7 +70,7 @@
         "Code": "Onshore.FlowingWater",
         "Description": "A natural flowing watercourse.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "Source": "Workbook Resources/PPDM/Cache/OperatingEnvironment.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
@@ -115,7 +115,7 @@
         "Code": "Onshore.Forest",
         "Description": "A land area dominated by trees.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "Source": "Workbook Resources/PPDM/Cache/OperatingEnvironment.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
@@ -159,7 +159,7 @@
         ],
         "Code": "Onshore.Grassland",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "Source": "Workbook Resources/PPDM/Cache/OperatingEnvironment.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
@@ -194,7 +194,7 @@
         "Code": "Onshore.Lake",
         "Description": "A basin of water surrounded by land.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "Source": "Workbook Resources/PPDM/Cache/OperatingEnvironment.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
@@ -244,7 +244,7 @@
         "Code": "Onshore.Marsh",
         "Description": "A wetland dominated by herbaceous plants.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "Source": "Workbook Resources/PPDM/Cache/OperatingEnvironment.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
@@ -271,7 +271,7 @@
         "Name": "Midshore",
         "Code": "Midshore",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "Source": "Workbook Resources/PPDM/Cache/OperatingEnvironment.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
@@ -306,7 +306,7 @@
         "Code": "Offshore",
         "Description": "A marine area beyond the influence of the shore.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "Source": "Workbook Resources/PPDM/Cache/OperatingEnvironment.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
@@ -341,7 +341,7 @@
         "Code": "Onshore",
         "Description": "Any land area",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "Source": "Workbook Resources/PPDM/Cache/OperatingEnvironment.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
@@ -368,7 +368,7 @@
         "Name": "Onshore.Permafrost",
         "Code": "Onshore.Permafrost",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "Source": "Workbook Resources/PPDM/Cache/OperatingEnvironment.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
@@ -417,7 +417,7 @@
         ],
         "Code": "Midshore.Transition",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "Source": "Workbook Resources/PPDM/Cache/OperatingEnvironment.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
@@ -445,7 +445,7 @@
         "Code": "Onshore.Tundra",
         "Description": "A region where tree growth is hindered by cold climate.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 2ead62c2.",
+        "Source": "Workbook Resources/PPDM/Cache/OperatingEnvironment.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     }

@@ -11,6 +11,7 @@ Name describing the statistic represented by the velocity model such as RMS, Ave
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [VelocityType.1.0.0.xlsx](../../ReferenceValues/Published/VelocityType.1.0.0.xlsx)
+* **Migration Guide (M22)** [`osdu:wks:reference-data--VelocityType:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--VelocityType.1.0.0.md)
 * Link to &rarr; [Authoring Schema VelocityType.1.0.0.json](../../Authoring/reference-data/VelocityType.1.0.0.json)
 * Link to &rarr; [Generated Schema VelocityType.1.0.0.json](../../Generated/reference-data/VelocityType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource VelocityType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/VelocityType.1.0.0.json)
@@ -121,21 +122,26 @@ Name describing the statistic represented by the velocity model such as RMS, Ave
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 9 values in the reference-values repository's manifest.
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Velocity Type**", PPDM Table Name "**R_Velocity_Type**"
+  * [PPDM Association "Seismic_Velocity_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Velocity_Type)
+  * [PPDM Association "Dictionary:Velocity" URL _(Requires a PPDM member or guest account)_](https://wiki.seg.org/wiki/Dictionary:Velocity)
+* The table below shows all 11 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [VelocityType](../../ReferenceValues/Manifests/reference-data/OPEN/VelocityType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [VelocityType.1.0.0.xlsx](../../ReferenceValues/Published/VelocityType.1.0.0.xlsx).
 
-|`id` with prefix `namespace:reference-data--VelocityType:`|Code|Name|Alias|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Apparent|Apparent|Apparent|-|Indicates that the Velocity type is an Apparent velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Average|Average|Average|-|Indicates that the Velocity type is an Average velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Dix|Dix|Dix|-|Indicates that the Velocity has been computed using Dix formula|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Instantaneous|Instantaneous|Instantaneous|-|Indicates that the Velocity type is an Instantaneous  velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Interval|Interval|Interval|-|Indicates that the Velocity type is an Interval velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Migration|Migration|Migration|-|Indicates that the Velocity type is a Migration velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|NMO|NMO|NMO|-|Indicates that the Velocity type is a Normal Moveout velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|RMS|RMS|RMS|-|Indicates that the Velocity type is a Root Mean Square velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Stacking|Stacking|Stacking|-|Indicates that the Velocity type is a Stacking velocity|Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--VelocityType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|NameAlias|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Apparent|Apparent|Apparent|-|The phase velocity that a wavefront appears to have along a line of geophones.|https://wiki.seg.org/wiki/Dictionary:Velocity|PPDM Association|Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA .|-|-|
+|Average|Average|Average|-|The distance traversed divided by the time required, both with respect to some particular travel path and with respect to a datum.|https://wiki.seg.org/wiki/Dictionary:Velocity|PPDM Association|Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA .|-|-|
+|Dix|~~Dix~~|~~Dix~~|~~-~~|~~Indicates that the Velocity has been computed using Dix formula~~|~~-~~|~~PPDM Association~~|~~Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA .~~|~~-~~|~~True~~|
+|Instantaneous|Instantaneous|Instantaneous|-|The speed at any given moment of a wavefront in the direction of the energy propagation.|https://wiki.seg.org/wiki/Dictionary:Velocity|PPDM Association|Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA .|-|-|
+|Interval|Interval|Interval|-|The average velocity over some interval of travel path.|https://wiki.seg.org/wiki/Dictionary:Velocity|PPDM Association|Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA .|-|-|
+|Migration|~~Migration~~|~~Migration~~|~~-~~|~~Indicates that the Velocity type is a Migration velocity~~|~~-~~|~~PPDM Association~~|~~Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA .~~|~~-~~|~~True~~|
+|NMO|~~NMO~~|~~NMO~~|~~-~~|~~DEPRECATED: Please use Code=&quot;NormalMoveout&quot; with Name=&quot;NormalMoveout&quot; instead. Indicates that the Velocity type is a Normal Moveout velocity~~|~~-~~|~~PPDM Association~~|~~Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA .~~|~~-~~|~~True~~|
+|NormalMoveout|NormalMoveout|Normal moveout|-|The velocity for the normal-moveout correction in the limit as the source-receiver distance becomes very small.|https://wiki.seg.org/wiki/Dictionary:Velocity|PPDM Association|Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA .|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"NMO",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
+|RMS|~~RMS~~|~~RMS~~|~~-~~|~~DEPRECATED: Please use Code=&quot;RootMeanSquare&quot; with Name=&quot;RootMeanSquare&quot; instead. Indicates that the Velocity type is a Root Mean Square velocity~~|~~-~~|~~PPDM Association~~|~~Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA .~~|~~-~~|~~True~~|
+|RootMeanSquare|RootMeanSquare|Root mean square|-|The square root of the average of the squares of a series of measurements. The autocorrelation value (without normalising) for zero lag is the mean square value.|Encyclopedic Dictionary Of Applied Geophysics, Third Edition|PPDM Association|Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA .|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"RMS",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
+|Stacking|~~Stacking~~|~~Stacking~~|~~-~~|~~Indicates that the Velocity type is a Stacking velocity~~|~~-~~|~~PPDM Association~~|~~Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA .~~|~~-~~|~~True~~|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

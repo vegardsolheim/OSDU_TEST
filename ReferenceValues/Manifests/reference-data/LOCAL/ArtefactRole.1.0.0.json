@@ -25,7 +25,7 @@
         "Code": "AdaptedContent",
         "Description": "Original content modified for a new purpose.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -53,7 +53,7 @@
         "Code": "AlternateFormat",
         "Description": "A full representation of the original content",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -81,7 +81,7 @@
         "Code": "ContentMetadata",
         "Description": "Information about the content, e.g. format, date, storage location.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -116,7 +116,7 @@
         "Code": "ContentOverview",
         "Description": "Used for preview of a map, core photograph, satellite image, etc.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -144,7 +144,7 @@
         "Code": "ContentSummary",
         "Description": "Original content reduced to its essentials.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -172,7 +172,7 @@
         "Code": "ConvertedContent",
         "Description": "A different presentation of the original content, e.g. OVDS or OpenZGY for SEG Y data",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -200,7 +200,7 @@
         "Code": "DigitizedContent",
         "Description": "Original analog record converted to a digital record, e.g. well log",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -228,7 +228,7 @@
         "Code": "EmbeddedCaption",
         "Description": "A description added to a document to explain some content, e.g. chart or photograph.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -256,7 +256,7 @@
         "Code": "EmbeddedImage",
         "Description": "Image from another source placed in a document",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -284,7 +284,7 @@
         "Code": "EmbeddedText",
         "Description": "Text content from another source placed in a document",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -312,7 +312,7 @@
         "Code": "ExtractedContent",
         "Description": "A portion of the original content, e.g. trace header from a large SEG Y file",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -340,7 +340,7 @@
         "Code": "FullIndex",
         "Description": "Index created for or extracted from a document",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -368,7 +368,7 @@
         "Code": "ProjectedImage",
         "Description": "Original image displayed in a different projection.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -396,7 +396,7 @@
         "Code": "ProjectedMap",
         "Description": "Original map content displayed in a different projection.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -424,7 +424,7 @@
         "Code": "ScaledImage",
         "Description": "Original image displayed at a different scale.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -452,7 +452,7 @@
         "Code": "ScaledMap",
         "Description": "Original map content displayed at a different scale.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ArtefactRole.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     }

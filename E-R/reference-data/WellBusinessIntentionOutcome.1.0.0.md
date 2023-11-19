@@ -141,8 +141,8 @@ Outcome [Well Business Intention Outcome] is the result of attempting to accompl
 
 |`id` with prefix `namespace:reference-data--WellBusinessIntentionOutcome:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Achieved|Achieved|Achieved|-|An Outcome of Achieved means that the Business Intention was accomplished.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook ReferenceValues/Published/WellBusinessIntentionOutcome.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
-|Unachieved|Unachieved|Unachieved|-|An Outcome of Unachieved means that the Business Intention was not accomplished.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook ReferenceValues/Published/WellBusinessIntentionOutcome.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
+|Achieved|Achieved|Achieved|-|An Outcome of Achieved means that the Business Intention was accomplished.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook Resources/PPDM/Cache/WellBusinessIntentionOutcome.1.0.0.xlsx; commit SHA .|2023-02-05T17:48:53+00:00|
+|Unachieved|Unachieved|Unachieved|-|An Outcome of Unachieved means that the Business Intention was not accomplished.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook Resources/PPDM/Cache/WellBusinessIntentionOutcome.1.0.0.xlsx; commit SHA .|2023-02-05T17:48:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

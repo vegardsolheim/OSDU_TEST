@@ -11,6 +11,7 @@ The kind of porosity measurement applied in, e.g., routine core analysis.
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [PorosityMeasurementType.1.0.0.xlsx](../../ReferenceValues/Published/PorosityMeasurementType.1.0.0.xlsx)
+* **Migration Guide (M22)** [`osdu:wks:reference-data--PorosityMeasurementType:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--PorosityMeasurementType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-PorosityMeasurementType.1.0.0.xlsx](../../Proposals/reference-data/schema-PorosityMeasurementType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PorosityMeasurementType.1.0.0.json](../../Authoring/reference-data/PorosityMeasurementType.1.0.0.json)
 * Link to &rarr; [Generated Schema PorosityMeasurementType.1.0.0.json](../../Generated/reference-data/PorosityMeasurementType.1.0.0.json)
@@ -131,14 +132,18 @@ The kind of porosity measurement applied in, e.g., routine core analysis.
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 2 values in the reference-values repository's manifest.
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Porosity Measurement Method**"
+  * [PPDM Association " Porosity_Measurement_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname= Porosity_Measurement_Method)
+* The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [PorosityMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/PorosityMeasurementType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [PorosityMeasurementType.1.0.0.xlsx](../../ReferenceValues/Published/PorosityMeasurementType.1.0.0.xlsx).
 
-|`id` with prefix `namespace:reference-data--PorosityMeasurementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|BrineSaturation|BrineSaturation|Brine Saturation|-|Method for measuring the pore volume directly using brine as the saturating fluid divided by a bulk volume measurement.  Brine will saturate the connected pore volume generally connected for primary depletion, as well as not causing the in situ clays to swell.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"BRINE"<br>&nbsp;&nbsp;}<br>]|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/PorosityMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|HeliumInjection|HeliumInjection|Helium Injection|-|Method for measuring the pore volume directly using helium as the saturating fluid divided by a bulk volume measurement.  With the smaller molecule, additional isolated pore volumes will be included in the volume.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"HELIUM"<br>&nbsp;&nbsp;}<br>]|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/PorosityMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|`id` with prefix `namespace:reference-data--PorosityMeasurementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|BrineSaturation|BrineSaturation|Brine saturation|-|Brine fills the connected pore volume. Porosity is determined as brine volume divided by bulk volume.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Brine",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook Resources/PPDM/Cache/PorosityMeasurementType.1.0.0.xlsx; commit SHA .|
+|HeliumInjection|HeliumInjection|Helium injection|-|Helium fills the connected pore volume. Porosity is determined as helium volume divided by bulk volume.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Helium",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook Resources/PPDM/Cache/PorosityMeasurementType.1.0.0.xlsx; commit SHA .|
+|Other|Other|Other|-|Historical or unusual method; details should be captured in remarks|-|PPDM Association|Workbook Resources/PPDM/Cache/PorosityMeasurementType.1.0.0.xlsx; commit SHA .|
+|SummationOfFluids|SummationOfFluids|Summation of fluids|-|The pore volume is computed by measuring and summing oil, gas, and water volumes present in a freshly recovered core sample. Porosity is determined by dividing pore volume by bulk volume of the rock sample.|-|PPDM Association|Workbook Resources/PPDM/Cache/PorosityMeasurementType.1.0.0.xlsx; commit SHA .|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

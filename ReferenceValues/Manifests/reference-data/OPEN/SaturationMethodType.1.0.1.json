@@ -32,7 +32,7 @@
         "Code": "DeanStark",
         "Description": "The sample is weighed before and after distillation extraction of the water.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SaturationMethodType.1.0.1.xlsx; commit SHA 480ab722.",
+        "Source": "Workbook Resources/PPDM/Cache/SaturationMethodType.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-05-07T13:02:18+00:00"
       }
     },
@@ -67,7 +67,7 @@
         "Code": "Retort",
         "Description": "The sample is heated and the volume of evaporated water is measured.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SaturationMethodType.1.0.1.xlsx; commit SHA 480ab722.",
+        "Source": "Workbook Resources/PPDM/Cache/SaturationMethodType.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-05-07T13:02:18+00:00"
       }
     },
@@ -102,7 +102,7 @@
         "Code": "KarlFischer",
         "Description": "Water saturation is determined by titration using solvents.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SaturationMethodType.1.0.1.xlsx; commit SHA 480ab722.",
+        "Source": "Workbook Resources/PPDM/Cache/SaturationMethodType.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-05-07T13:02:18+00:00"
       }
     }

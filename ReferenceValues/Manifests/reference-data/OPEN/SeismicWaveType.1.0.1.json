@@ -32,7 +32,7 @@
         "Code": "HorizontalShearWave",
         "Description": "An S-wave in only the horizontal plane or the horizontal component of any S-wave.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicWaveType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "Source": "Workbook Resources/PPDM/Cache/SeismicWaveType.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
@@ -72,7 +72,7 @@
         "Code": "PressureWave",
         "Description": "The particle motion is in the direction of propagation.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicWaveType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "Source": "Workbook Resources/PPDM/Cache/SeismicWaveType.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
@@ -107,7 +107,7 @@
         "Code": "PressureHorizontalShearWave",
         "Description": "A mix of P-waves and horizontal S-waves",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicWaveType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "Source": "Workbook Resources/PPDM/Cache/SeismicWaveType.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
@@ -142,7 +142,7 @@
         "Code": "PressureVerticalShearWave",
         "Description": "A mix of P-waves and vertical S-waves",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicWaveType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "Source": "Workbook Resources/PPDM/Cache/SeismicWaveType.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
@@ -182,7 +182,7 @@
         "Code": "ShearWave",
         "Description": "The particle motion is perpendicular to the direction of propagation.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicWaveType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "Source": "Workbook Resources/PPDM/Cache/SeismicWaveType.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
@@ -217,7 +217,7 @@
         "Code": "VerticalShearWave",
         "Description": "An S-wave in only the vertical plane or the vertical component of any S-wave.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicWaveType.1.0.1.xlsx; commit SHA 2ead62c2.",
+        "Source": "Workbook Resources/PPDM/Cache/SeismicWaveType.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T08:31:51+00:00"
       }
     },
@@ -244,10 +244,9 @@
         "Name": "P",
         "Code": "P",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"PressureWave\" with Name=\"Pressure wave\" instead. Indicates that the seismic waves correspond to a mix of Pressure and Vertical Shear waves",
+        "Description": "DEPRECATED: Please use Code=\"PressureWave\" with Name=\"PressureWave\" instead. Indicates that the seismic waves correspond to a mix of Pressure and Vertical Shear waves",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicWaveType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook Resources/PPDM/Cache/SeismicWaveType.1.0.1.xlsx; commit SHA ."
       }
     },
     {
@@ -273,10 +272,9 @@
         "Name": "P-Sh",
         "Code": "PSh",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"PressureHorizontalShearWave\" with Name=\"Pressure/horizontal shear wave\" instead. Indicates that the seismic waves correspond to Horizontal Shear waves",
+        "Description": "DEPRECATED: Please use Code=\"PressureHorizontalShearWave\" with Name=\"PressureHorizontalShearWave\" instead. Indicates that the seismic waves correspond to Horizontal Shear waves",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicWaveType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook Resources/PPDM/Cache/SeismicWaveType.1.0.1.xlsx; commit SHA ."
       }
     },
     {
@@ -302,10 +300,9 @@
         "Name": "P-Sv",
         "Code": "PSv",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"PressureVerticalShearWave\" with Name=\"Pressure/vertical shear wave\" instead. Indicates that the seismic waves correspond to Vertical Shear waves",
+        "Description": "DEPRECATED: Please use Code=\"PressureVerticalShearWave\" with Name=\"PressureVerticalShearWave\" instead. Indicates that the seismic waves correspond to Vertical Shear waves",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicWaveType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook Resources/PPDM/Cache/SeismicWaveType.1.0.1.xlsx; commit SHA ."
       }
     },
     {
@@ -331,10 +328,9 @@
         "Name": "Sh",
         "Code": "Sh",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"HorizontalShearWave\" with Name=\"Horizontal shear wave\" instead. Indicates that the seismic waves correspond to Pressure or Primary waves",
+        "Description": "DEPRECATED: Please use Code=\"HorizontalShearWave\" with Name=\"HorizontalShearWave\" instead. Indicates that the seismic waves correspond to Pressure or Primary waves",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicWaveType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook Resources/PPDM/Cache/SeismicWaveType.1.0.1.xlsx; commit SHA ."
       }
     },
     {
@@ -360,10 +356,9 @@
         "Name": "Sv",
         "Code": "Sv",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"VerticalShearWave\" with Name=\"Vertical shear wave\" instead. Indicates that the seismic waves correspond to a mix of Pressure and Horizontal Shear waves",
+        "Description": "DEPRECATED: Please use Code=\"VerticalShearWave\" with Name=\"VerticalShearWave\" instead. Indicates that the seismic waves correspond to a mix of Pressure and Horizontal Shear waves",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicWaveType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook Resources/PPDM/Cache/SeismicWaveType.1.0.1.xlsx; commit SHA ."
       }
     }
   ]

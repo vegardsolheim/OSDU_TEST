@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--VelocityType:RMS",
+      "id": "{{NAMESPACE}}:reference-data--VelocityType:Apparent",
       "kind": "osdu:wks:reference-data--VelocityType:1.0.0",
       "acl": {
         "owners": [
@@ -21,11 +21,12 @@
         ]
       },
       "data": {
-        "Name": "RMS",
-        "Description": "Indicates that the Velocity type is a Root Mean Square velocity",
-        "Code": "RMS",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Name": "Apparent",
+        "Code": "Apparent",
+        "Description": "The phase velocity that a wavefront appears to have along a line of geophones.",
+        "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Velocity",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
       }
     },
     {
@@ -49,37 +50,11 @@
       },
       "data": {
         "Name": "Average",
-        "Description": "Indicates that the Velocity type is an Average velocity",
         "Code": "Average",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--VelocityType:Interval",
-      "kind": "osdu:wks:reference-data--VelocityType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Interval",
-        "Description": "Indicates that the Velocity type is an Interval velocity",
-        "Code": "Interval",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Description": "The distance traversed divided by the time required, both with respect to some particular travel path and with respect to a datum.",
+        "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Velocity",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
       }
     },
     {
@@ -103,14 +78,15 @@
       },
       "data": {
         "Name": "Instantaneous",
-        "Description": "Indicates that the Velocity type is an Instantaneous  velocity",
         "Code": "Instantaneous",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Description": "The speed at any given moment of a wavefront in the direction of the energy propagation.",
+        "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Velocity",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--VelocityType:Stacking",
+      "id": "{{NAMESPACE}}:reference-data--VelocityType:Interval",
       "kind": "osdu:wks:reference-data--VelocityType:1.0.0",
       "acl": {
         "owners": [
@@ -129,15 +105,16 @@
         ]
       },
       "data": {
-        "Name": "Stacking",
-        "Description": "Indicates that the Velocity type is a Stacking velocity",
-        "Code": "Stacking",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Name": "Interval",
+        "Code": "Interval",
+        "Description": "The average velocity over some interval of travel path.",
+        "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Velocity",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--VelocityType:Migration",
+      "id": "{{NAMESPACE}}:reference-data--VelocityType:NormalMoveout",
       "kind": "osdu:wks:reference-data--VelocityType:1.0.0",
       "acl": {
         "owners": [
@@ -156,15 +133,23 @@
         ]
       },
       "data": {
-        "Name": "Migration",
-        "Description": "Indicates that the Velocity type is a Migration velocity",
-        "Code": "Migration",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Name": "Normal moveout",
+        "NameAlias": [
+          {
+            "AliasName": "NMO",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "NormalMoveout",
+        "Description": "The velocity for the normal-moveout correction in the limit as the source-receiver distance becomes very small.",
+        "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Velocity",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--VelocityType:Apparent",
+      "id": "{{NAMESPACE}}:reference-data--VelocityType:RootMeanSquare",
       "kind": "osdu:wks:reference-data--VelocityType:1.0.0",
       "acl": {
         "owners": [
@@ -183,38 +168,19 @@
         ]
       },
       "data": {
-        "Name": "Apparent",
-        "Description": "Indicates that the Velocity type is an Apparent velocity",
-        "Code": "Apparent",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--VelocityType:NMO",
-      "kind": "osdu:wks:reference-data--VelocityType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
+        "Name": "Root mean square",
+        "NameAlias": [
+          {
+            "AliasName": "RMS",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
         ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "NMO",
-        "Description": "Indicates that the Velocity type is a Normal Moveout velocity",
-        "Code": "NMO",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Code": "RootMeanSquare",
+        "Description": "The square root of the average of the squares of a series of measurements. The autocorrelation value (without normalising) for zero lag is the mean square value.",
+        "AttributionPublication": "Encyclopedic Dictionary Of Applied Geophysics, Third Edition",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
       }
     },
     {
@@ -238,10 +204,123 @@
       },
       "data": {
         "Name": "Dix",
-        "Description": "Indicates that the Velocity has been computed using Dix formula",
         "Code": "Dix",
-        "Source": "Workbook Published/VelocityType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "InactiveIndicator": true,
+        "Description": "Indicates that the Velocity has been computed using Dix formula",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VelocityType:Migration",
+      "kind": "osdu:wks:reference-data--VelocityType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Migration",
+        "Code": "Migration",
+        "InactiveIndicator": true,
+        "Description": "Indicates that the Velocity type is a Migration velocity",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VelocityType:NMO",
+      "kind": "osdu:wks:reference-data--VelocityType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NMO",
+        "Code": "NMO",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"NormalMoveout\" with Name=\"NormalMoveout\" instead. Indicates that the Velocity type is a Normal Moveout velocity",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VelocityType:RMS",
+      "kind": "osdu:wks:reference-data--VelocityType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RMS",
+        "Code": "RMS",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"RootMeanSquare\" with Name=\"RootMeanSquare\" instead. Indicates that the Velocity type is a Root Mean Square velocity",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VelocityType:Stacking",
+      "kind": "osdu:wks:reference-data--VelocityType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stacking",
+        "Code": "Stacking",
+        "InactiveIndicator": true,
+        "Description": "Indicates that the Velocity type is a Stacking velocity",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
       }
     }
   ]

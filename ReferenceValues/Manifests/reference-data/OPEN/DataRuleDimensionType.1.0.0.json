@@ -26,7 +26,7 @@
         "Description": "is the data correctly representing the real world entity or event?",
         "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/DataRuleDimensionType.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -55,7 +55,7 @@
         "Description": "Can the data be accessed now and over time?",
         "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/DataRuleDimensionType.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -84,7 +84,7 @@
         "Description": "Does the date include all the data items representing an entity or event?",
         "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/DataRuleDimensionType.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -113,7 +113,7 @@
         "Description": "Is the data following accepted standards?",
         "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/DataRuleDimensionType.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -142,7 +142,7 @@
         "Description": "Is the data not containing contradictions?",
         "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/DataRuleDimensionType.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -171,7 +171,7 @@
         "Description": "Is the data machine readable?",
         "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/DataRuleDimensionType.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -200,7 +200,7 @@
         "Description": "Does the dataset include an appropriate amount of data?",
         "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/DataRuleDimensionType.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -229,7 +229,7 @@
         "Description": "Data assessment is based on a statistical analysis (outliers are identified).",
         "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/DataRuleDimensionType.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     },
@@ -258,7 +258,7 @@
         "Description": "is the data representing the actual situation and is it published soon enough?",
         "AttributionPublication": "https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.",
+        "Source": "Workbook Resources/PPDM/Cache/DataRuleDimensionType.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-09T15:51:32+00:00"
       }
     }

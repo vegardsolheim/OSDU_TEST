@@ -25,7 +25,7 @@
         "Code": "DipAzimuth",
         "Description": "The velocity follows the Dip-Azimuth direction",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 5d3daef7.",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityDirectionType.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
@@ -53,7 +53,7 @@
         "Code": "Vertical",
         "Description": "The velocity follows the vertical direction",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 5d3daef7.",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityDirectionType.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     },
@@ -81,7 +81,7 @@
         "Code": "Horizontal",
         "Description": "The velocity follows the horizontal direction",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 5d3daef7.",
+        "Source": "Workbook Resources/PPDM/Cache/VelocityDirectionType.1.0.1.xlsx; commit SHA .",
         "CommitDate": "2023-02-10T07:08:45+00:00"
       }
     }

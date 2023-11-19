@@ -22,18 +22,10 @@
       },
       "data": {
         "Name": "Gas",
-        "NameAlias": [
-          {
-            "AliasName": "GAS"
-          }
-        ],
-        "Description": "The property of rock samples that allows the passage of a gas (air, nitrogen, or helium) through the body in the presence of a differential pressure and usually should be corrected for non-Darcy effects.",
         "Code": "Gas",
-        "AttributionAuthority": "OSDU Petrophysics",
-        "AttributionPublication": "OSDU reference-values repository",
-        "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Published/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.",
-        "CommitDate": "2022-05-19T15:16:22+02:00"
+        "Description": "The property of rock samples that allows the passage of a gas (air, nitrogen, or helium) through the body in the presence of a differential pressure and usually should be corrected for non-Darcy effects.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA ."
       }
     },
     {
@@ -57,18 +49,10 @@
       },
       "data": {
         "Name": "Klinkenberg",
-        "NameAlias": [
-          {
-            "AliasName": "KLINK"
-          }
-        ],
-        "Description": "Slippage-corrected gas permeability by either several measurements of gas permeability at different mean pressure and extrapolation to infinite pressure or measuring one single gas permeability and using a empirical correlation (e.g., Jones, 1987)",
         "Code": "Klinkenberg",
-        "AttributionAuthority": "OSDU Petrophysics",
-        "AttributionPublication": "OSDU reference-values repository",
-        "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Published/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.",
-        "CommitDate": "2022-05-19T15:16:22+02:00"
+        "Description": "Slippage-corrected gas permeability by either several measurements of gas permeability at different mean pressure and extrapolation to infinite pressure or measuring one single gas permeability and using a empirical correlation (e.g., Jones, 1987)",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA ."
       }
     },
     {
@@ -92,18 +76,118 @@
       },
       "data": {
         "Name": "Probe",
-        "NameAlias": [
-          {
-            "AliasName": "PROBE"
-          }
-        ],
-        "Description": "(Or Profile) Highly resolved measurements of permeability which is performed on slabbed cores especially in formations where conventional plug analysis cannot adequately capture the degree of heterogeneity ",
         "Code": "Probe",
-        "AttributionAuthority": "OSDU Petrophysics",
-        "AttributionPublication": "OSDU reference-values repository",
-        "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Published/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.",
-        "CommitDate": "2022-05-19T15:16:22+02:00"
+        "Description": "(Or Profile) Highly resolved measurements of permeability which is performed on slabbed cores especially in formations where conventional plug analysis cannot adequately capture the degree of heterogeneity",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA ."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PermeabilityMeasurementType:SteadyState",
+      "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Steady state",
+        "Code": "SteadyState",
+        "Description": "A physical condition in permeability measurement in which the flow rate of fluid passing through the core sample is steady (no change with time) for a constant applied \u2206P at the ends of the sample",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA ."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PermeabilityMeasurementType:UnsteadyState",
+      "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unsteady state",
+        "Code": "UnsteadyState",
+        "Description": "A physical condition in permeability measurement in which the flow rate of fluid passing through the core sample is not steady (changes with time)",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA ."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PermeabilityMeasurementType:PulseDecay",
+      "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pulse decay",
+        "Code": "PulseDecay",
+        "Description": "Method designed for low permeability rock samples in an as-received state resulting in a relative permeability",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA ."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PermeabilityMeasurementType:PressureDecay",
+      "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pressure decay",
+        "Code": "PressureDecay",
+        "Description": "A type of unsteady state gas permeability technique resulting in a maximum permeability to gas in crushed rock samples",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA ."
       }
     }
   ]

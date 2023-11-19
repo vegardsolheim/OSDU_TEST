@@ -25,7 +25,7 @@
         "Code": "Assumed",
         "Description": "The location is probably correct but has not been validated by independent data.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA f79b8194.",
+        "Source": "Workbook Resources/PPDM/Cache/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
@@ -53,7 +53,7 @@
         "Code": "Confirmed",
         "Description": "The location is validated directly by a trusted survey.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA f79b8194.",
+        "Source": "Workbook Resources/PPDM/Cache/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
@@ -81,7 +81,7 @@
         "Code": "Doubtful",
         "Description": "The location is probably incorrect but the evidence is incomplete.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA f79b8194.",
+        "Source": "Workbook Resources/PPDM/Cache/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
@@ -109,7 +109,7 @@
         "Code": "Questioned",
         "Description": "The location is challenged by other information or interpretation.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA f79b8194.",
+        "Source": "Workbook Resources/PPDM/Cache/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     },
@@ -137,7 +137,7 @@
         "Code": "Wrong",
         "Description": "The location is known to be incorrect but the record has not been updated.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA f79b8194.",
+        "Source": "Workbook Resources/PPDM/Cache/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA .",
         "CommitDate": "2023-02-05T17:48:53+00:00"
       }
     }
