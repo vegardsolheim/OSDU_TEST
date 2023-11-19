@@ -197,11 +197,11 @@
       "data": {
         "Name": "Extracted",
         "ID": "Extracted",
-        "Description": "The process of selectively isolating and concentrating target analytes from a complex liquid sample, typically using a solvent or other extraction medium",
+        "Description": "The process of selectively isolating and concentrating target components from a complex liquid sample, typically using a solvent or other extraction medium",
         "Code": "Extracted",
         "AttributionAuthority": "OpenGroup",
-        "Source": "Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 56a60dc6.",
-        "CommitDate": "2023-11-19T17:46:23+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 716b16f1.",
+        "CommitDate": "2023-11-19T18:04:37+00:00"
       }
     },
     {

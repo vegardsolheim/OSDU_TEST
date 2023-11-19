@@ -81,11 +81,11 @@
       "data": {
         "Name": "Commingled",
         "ID": "Commingled",
-        "Description": "This describes samples which are obtained from the comingling of production streams from multiple reservoirs",
+        "Description": "This describes samples which are obtained from the commingling of production streams from multiple reservoirs",
         "Code": "Commingled",
         "AttributionAuthority": "OpenGroup",
-        "Source": "Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA 56a60dc6.",
-        "CommitDate": "2023-11-19T17:46:23+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA 716b16f1.",
+        "CommitDate": "2023-11-19T18:04:37+00:00"
       }
     },
     {
@@ -108,13 +108,13 @@
         ]
       },
       "data": {
-        "Name": "Subsampled",
+        "Name": "Sub-sampled",
         "ID": "Subsampled",
-        "Description": "This describes samples which are obtained from subsampling process into child samples.",
+        "Description": "This describes samples which are obtained from sub-sampling process into child samples.",
         "Code": "Subsampled",
         "AttributionAuthority": "OpenGroup",
-        "Source": "Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA 56a60dc6.",
-        "CommitDate": "2023-11-19T17:46:23+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA 716b16f1.",
+        "CommitDate": "2023-11-19T18:04:37+00:00"
       }
     },
     {

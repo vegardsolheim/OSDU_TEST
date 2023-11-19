@@ -504,6 +504,12 @@
     "LastCommitDate": "2022-03-04T06:15:00-06:00"
   },
   {
+    "kind": "reference-data--CustodyEventType:1.0.0",
+    "Key": "CustodyEventType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CustodyEventType.1.0.0.json",
+    "LastCommitDate": "2023-11-19T18:04:37+00:00"
+  },
+  {
     "kind": "reference-data--DataGovernanceRoleType:1.0.0",
     "Key": "DataGovernanceRoleType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/DataGovernanceRoleType.1.0.0.json",
@@ -1536,6 +1542,12 @@
     "LastCommitDate": "2022-10-26T12:27:17+02:00"
   },
   {
+    "kind": "reference-data--SampleAcquisitionType:1.0.0",
+    "Key": "SampleAcquisitionType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAcquisitionType.1.0.0.json",
+    "LastCommitDate": "2023-11-19T18:04:37+00:00"
+  },
+  {
     "kind": "reference-data--SampleAnalysisFamily:1.0.0",
     "Key": "SampleAnalysisFamily.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisFamily.1.0.0.json",
@@ -1554,10 +1566,34 @@
     "LastCommitDate": "2023-10-11T13:33:25+00:00"
   },
   {
+    "kind": "reference-data--SampleContainerServiceType:1.0.0",
+    "Key": "SampleContainerServiceType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleContainerServiceType.1.0.0.json",
+    "LastCommitDate": "2023-11-19T17:46:23+00:00"
+  },
+  {
+    "kind": "reference-data--SampleContainerType:1.0.0",
+    "Key": "SampleContainerType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleContainerType.1.0.0.json",
+    "LastCommitDate": "2023-11-19T17:46:23+00:00"
+  },
+  {
     "kind": "reference-data--SampleOrientationType:1.0.0",
     "Key": "SampleOrientationType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/SampleOrientationType.1.0.0.json",
     "LastCommitDate": "2022-05-19T15:16:22+02:00"
+  },
+  {
+    "kind": "reference-data--SampleOriginType:1.0.0",
+    "Key": "SampleOriginType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleOriginType.1.0.0.json",
+    "LastCommitDate": "2023-11-19T18:04:37+00:00"
+  },
+  {
+    "kind": "reference-data--SamplePreparationType:1.0.0",
+    "Key": "SamplePreparationType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SamplePreparationType.1.0.0.json",
+    "LastCommitDate": "2023-11-19T18:04:37+00:00"
   },
   {
     "kind": "reference-data--SampleType:1.0.0",
@@ -1570,6 +1606,12 @@
     "Key": "SamplesAnalysisCategoryTag.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SamplesAnalysisCategoryTag.1.0.0.json",
     "LastCommitDate": "2023-10-06T07:56:05+00:00"
+  },
+  {
+    "kind": "reference-data--SamplingPointType:1.0.0",
+    "Key": "SamplingPointType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SamplingPointType.1.0.0.json",
+    "LastCommitDate": "2023-11-19T17:46:23+00:00"
   },
   {
     "kind": "reference-data--SatelliteGeometry:1.0.0",

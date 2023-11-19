@@ -85,13 +85,13 @@
       "data": {
         "Name": "Wellhead Sample Acquisition",
         "ID": "WellheadSampleAcquisition",
-        "Description": "This references the acquisition event type for a sample acquired at the wellhead location of a completed wellbore. The sample sttream could come from a single wellbore opening downhole or could be comingled with contribitions from multiple wellbore openings.",
+        "Description": "This references the acquisition event type for a sample acquired at the wellhead location of a completed wellbore. The sample stream could come from a single wellbore opening downhole or could be comingled with contributions from multiple wellbore openings.",
         "Code": "WellheadSampleAcquisition",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.2",
-        "Source": "Workbook ReferenceValues/Authoring/SampleAcquisitionType.1.0.0.xlsx; commit SHA 56a60dc6.",
-        "CommitDate": "2023-11-19T17:46:23+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleAcquisitionType.1.0.0.xlsx; commit SHA 716b16f1.",
+        "CommitDate": "2023-11-19T18:04:37+00:00"
       }
     },
     {
