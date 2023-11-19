@@ -82,6 +82,7 @@ Total number of schemas in this group-type: 71
 * [AbstractReferenceValueUpgrade.1.0.0](abstract/AbstractReferenceValueUpgrade.1.0.0.md) &mdash; _Schema for reference-value upgrade usages and value look-up tables._
 * [AbstractRemark.1.0.0](abstract/AbstractRemark.1.0.0.md) &mdash; _A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case._
 * [AbstractRepresentation.1.0.0](abstract/AbstractRepresentation.1.0.0.md) &mdash; _The group of properties shared by all different kinds of representations._
+* [AbstractSampleProperties.1.0.0](abstract/AbstractSampleProperties.1.0.0.md) &mdash; _Enter a meaningful description for AbstractSampleProperties._
 * [AbstractSeismicPrecision.1.0.0](abstract/AbstractSeismicPrecision.1.0.0.md) &mdash; _A structure describing the numeric precision of a seismic dataset._
 * [AbstractSpatialLocation.1.1.0](abstract/AbstractSpatialLocation.1.1.0.md) &mdash; _A geographic object which can be described by a set of points._
 * [AbstractSpatialReference.1.0.0](abstract/AbstractSpatialReference.1.0.0.md) &mdash; _A schema fragment providing a spatial reference context, i.e. relationship(s) to CoordinateReferenceSystem instances and persistable reference strings (self-contained, engine consumable CRS definitions)._
@@ -95,7 +96,6 @@ Total number of schemas in this group-type: 71
 * [AbstractWorkProductComponent.1.1.0](abstract/AbstractWorkProductComponent.1.1.0.md) &mdash; _Generic reference object containing the universal properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
 * [AbstractWPCActivity.1.2.1](abstract/AbstractWPCActivity.1.2.1.md) &mdash; _The activity abstraction included by work-product-component group-type entities, which want to expose generic 'Activity' behaviour._
 * [AbstractWPCGroupType.1.2.0](abstract/AbstractWPCGroupType.1.2.0.md) &mdash; _Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
-* [SampleProperties.1.0.0](abstract/SampleProperties.1.0.0.md) &mdash; _Enter a meaningful description for SampleProperties._
 
 ---
 
