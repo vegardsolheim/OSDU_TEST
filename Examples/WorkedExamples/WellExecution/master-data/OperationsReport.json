@@ -1,6 +1,6 @@
 {
-  "id": "partition-id:master-data--OperationsReport:292b3eb6-4e71-5b07-939a-fc50bfdabe3a",
-  "kind": "osdu:wks:master-data--OperationsReport:1.4.0",
+  "id": "partition-id:work-product-component--WellOperationsReport:292b3eb6-4e71-5b07-939a-fc50bfdabe3a",
+  "kind": "osdu:wks:work-product-component--WellOperationsReport:2.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -307,7 +307,7 @@
         "GeoTypeID": "partition-id:reference-data--BasinType:ArcWrenchOceanContinent:"
       }
     ],
-    "SpatialLocation": {
+    "SpatialPoint": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
       "QuantitativeAccuracyBandID": "partition-id:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
       "QualitativeSpatialAccuracyTypeID": "partition-id:reference-data--QualitativeSpatialAccuracyType:Assumed:",
@@ -397,8 +397,6 @@
       "SpatialParameterTypeID": "partition-id:reference-data--SpatialParameterType:Outline:",
       "SpatialGeometryTypeID": "partition-id:reference-data--SpatialGeometryType:Point:"
     },
-    "VersionCreationReason": "Example VersionCreationReason",
-    "TechnicalAssuranceTypeID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
     "StartDateTime": "2022-01-22T06:00:00.00Z",
     "EndDateTime": "2022-02-23T00:00:00.00Z",
     "BitRecord": [
@@ -453,7 +451,7 @@
         "ActivityOutcomeDetailID": "partition-id:reference-data--ActivityOutcomeDetail:success:",
         "OperatorID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
         "ServiceProviderID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
-        "TubularID": "partition-id:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "TubularID": "partition-id:master-data--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
         "IsOptimum": true,
         "IsProductive": true,
         "IsOffline": true,
@@ -586,12 +584,11 @@
         "PresKickTol": 12345.6,
         "VolKickTol": 12345.6,
         "MAASP": 12345.6,
-        "Tubular": "Example Tubular",
         "CostDayMud": 12345.6
       }
     ],
     "FluidsIDs": [
-      "partition-id:master-data--FluidsReport:SomeUniqueFluidsReportID:"
+      "partition-id:work-product-component--WellFluidsReport:SomeUniqueFluidsReportID:"
     ],
     "PorePressure": [
       "partition-id:work-product-component--PPFGDataset:PPFGDataset-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
@@ -618,7 +615,6 @@
         "DateTime": "2020-02-13T09:13:15.55Z",
         "WaveHeightAverage": 12345.6,
         "WaveHeightMax": 12345.6,
-        "WavePeriod": "2020-02-13",
         "WavePeriodDuration": 10.0,
         "WaveSignificant": 12345.6,
         "SeaTemp": 12345.6,
@@ -666,7 +662,6 @@
         "MudVolumeMeasureDepthBase": 12345.6,
         "MudVolumeTvdTop": 12345.6,
         "MudVolumeTvdBase": 12345.6,
-        "MudVolumeBuilt": "Example Mud Volume Built",
         "MudVolumeBuild": 12345.6,
         "MudVolumeCasing": 12345.6,
         "MudVolumeDumped": 12345.6,
@@ -682,7 +677,6 @@
     ],
     "Inventory": [
       {
-        "CostItem": "Example Item Cost",
         "CostOfItem": 12345.6,
         "VolumeItem": 12345.6,
         "WeightItem": 12345.6,

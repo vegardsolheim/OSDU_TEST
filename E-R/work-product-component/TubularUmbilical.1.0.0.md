@@ -21,15 +21,6 @@ An umbilical is any control, power or sensor cable or tube run through an outlet
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## Data Domain for work-product-component--TubularUmbilical
-
-* Governing Domain: &rarr; [Well WellEquipment](../_SubDomains/Domain-Well.WellEquipment.md)
-* Back to [Domain overview](../Domains.md).
-* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
-
 # E-R Diagrams TubularUmbilical
 
 

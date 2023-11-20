@@ -21,15 +21,6 @@ A standard report of all drilling, completion or well work events conducted on a
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## Data Domain for master-data--OperationsReport
-
-* Governing Domain: &rarr; [Well WellActivity](../_SubDomains/Domain-Well.WellActivity.md)
-* Back to [Domain overview](../Domains.md).
-* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
-
 # E-R Diagrams OperationsReport
 
 
