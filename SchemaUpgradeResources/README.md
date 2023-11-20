@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 300 configurations defined.
+There are 301 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -246,6 +246,7 @@ There are 300 configurations defined.
 |[osdu:wks:work-product-component--SeismicBinGrid:1.3.0](work-product-component/SeismicBinGrid.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicFault:1.1.0](work-product-component/SeismicFault.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicFault:1.2.0](work-product-component/SeismicFault.1.2.0.json)|_Default_|
+|[osdu:wks:work-product-component--SeismicFault:1.3.0](work-product-component/SeismicFault.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicFieldTraceData:1.1.0](work-product-component/SeismicFieldTraceData.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicHorizon:1.1.0](work-product-component/SeismicHorizon.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicHorizon:1.2.0](work-product-component/SeismicHorizon.1.2.0.json)|_Default_|

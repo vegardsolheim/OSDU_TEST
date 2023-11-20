@@ -183,7 +183,7 @@ dataset, [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.
 
 #### 9.7.1.1 Recommended FileSource Specifications
 
-The dataset candidates for SeismicTraceData content are 
+The dataset candidates for SeismicTraceData content are
 * [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.2.0.md)
 * [dataset--FileCollection.Bluware.OpenVDS](../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.1.0.md)
 * [dataset--FileCollection.Slb.OpenZGY](../../E-R/dataset/FileCollection.Slb.OpenZGY.1.1.0.md)
@@ -199,10 +199,10 @@ collection opens for more than one 'file' reference; cases like that may have be
 multipart 2D seismic files.
 
 **Recommendation:**
-> * Each element in `data.DatasetProperties.FileSourceInfos[]` should have a `FileSource` that is a full path 
+> * Each element in `data.DatasetProperties.FileSourceInfos[]` should have a `FileSource` that is a full path
 > (`startswith("sd://"`).
-> * Alternatively, `data.DatasetProperties.FileSourceInfos[]` can have a `FileSource` that is relative 
-> (`startswith("./")`). In that case, it should be prefixed/joined with `data.DatasetProperties.FileCollectionPath` to 
+> * Alternatively, `data.DatasetProperties.FileSourceInfos[]` can have a `FileSource` that is relative
+> (`startswith("./")`). In that case, it should be prefixed/joined with `data.DatasetProperties.FileCollectionPath` to
 > construct the full path.
 
 #### 9.7.1.2 Textual Header Recommendation
@@ -265,7 +265,7 @@ geometry, [3D Bin Grid](../../E-R/work-product-component/SeismicBinGrid.1.3.0.md
 and [Seismic Line Geometry](../../E-R/work-product-component/SeismicLineGeometry.1.2.0.md) for 2D seismic. This is
 reflected in the interpretation
 representations [SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.1.3.0.md)
-and [SeismicFault](../../E-R/work-product-component/SeismicFault.1.2.0.md).
+and [SeismicFault](../../E-R/work-product-component/SeismicFault.1.3.0.md).
 
 ![SeismicHorizonInterpretations.png](Illustrations/09/SeismicHorizonInterpretations.png)
 
@@ -273,7 +273,7 @@ The figures above and below show the seismic interpretation representations and 
 entities. Please note that the term representation has a specific meaning in the Energistics RESQML Knowledge Hierarchy
 of _Feature_, _Interpretation_, _Representation_ and _Property_. In this
 definition [SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.1.3.0.md)
-and [SeismicFault](../../E-R/work-product-component/SeismicFault.1.2.0.md) are representations. They include the
+and [SeismicFault](../../E-R/work-product-component/SeismicFault.1.3.0.md) are representations. They include the
 properties of [AbstractRepresentation](../../E-R/abstract/AbstractRepresentation.1.0.0.md) The seismic interpretation
 representations can be aggregated in
 an [UnsealedSurfaceFramework](../../E-R/work-product-component/UnsealedSurfaceFramework.1.3.0.md).
@@ -285,7 +285,7 @@ For fault interpretation representations OSDU offers two ways of aggregation int
    a [FaultSystem](../../E-R/work-product-component/FaultSystem.1.4.0.md), which may contain different representations
    of faults in one dataset. Each member of the `data.Faults[]` array is described by representation role and type.
 2. The reference of individual fault interpretation
-   representations [SeismicFault](../../E-R/work-product-component/SeismicFault.1.2.0.md) is the other alternative,
+   representations [SeismicFault](../../E-R/work-product-component/SeismicFault.1.3.0.md) is the other alternative,
    which is symmetric to the way [SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.1.3.0.md) are
    referenced from the framework.
 
@@ -306,7 +306,7 @@ has `data.PrecedingTimeLapseSurveyID` referring to the preceding survey.
 Please refer to the WorkedExamples section for further details:
 * [Seismic 4D](../../Examples/WorkedExamples/Seismic4D/README.md)
 
-## 9.10 Non-Seismic Geophysics 
+## 9.10 Non-Seismic Geophysics
 
 Non-seismic geophysical methods and schemas are gradually being introduced into the OSDU Data Platform, beginning with
 the [Gravity Magnetic Acquisition Survey](../../E-R/master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) master-data
@@ -316,9 +316,9 @@ A Gravity Magnetic Acquisition Survey record captures the information related to
 gradiometry, and magnetic geophysical acquisition survey. Information captured includes properties related to the
 overall acquisition project activity, such as financial and human resources information, location, spatial and technical
 assurance information, and gravity and magnetic survey acquisition specific properties such as:
-* an array of data acquisition types, for example gravity, gradiometry, and magnetic, 
-* the platform method, such as land, airborne, marine, satellite and wellbore, 
-* the details of all the equipment used to acquire the geophysical data and 
+* an array of data acquisition types, for example gravity, gradiometry, and magnetic,
+* the platform method, such as land, airborne, marine, satellite and wellbore,
+* the details of all the equipment used to acquire the geophysical data and
 * the flying parameters for airborne surveys.
 
 Relationships to other objects can be seen in the figure below and
