@@ -39,6 +39,9 @@ Risk  →  Mitigations[].Responsibles[].OrganisationID
 Risk  →  Preventions[].Responsibles[].OrganisationID
 Risk  →  RiskResponsibles[].OrganisationID
 }
+abstract "AbstractContactUserProfile" <<abstract>> {
+BusinessAssociate  →  Contacts[].OrganisationID
+}
 abstract "AbstractFacility" <<abstract>> {
 IsolatedInterval  →  CurrentOperatorID
 IsolatedInterval  →  DataSourceOrganisationID
@@ -76,6 +79,8 @@ Basin  →  NameAliases[].DefinitionOrganisationID
 Basin  →  TechnicalAssurances[].Reviewers[].OrganisationID
 BoundaryFeature  →  NameAliases[].DefinitionOrganisationID
 BoundaryFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
+BusinessAssociate  →  NameAliases[].DefinitionOrganisationID
+BusinessAssociate  →  TechnicalAssurances[].Reviewers[].OrganisationID
 CasingDesign  →  NameAliases[].DefinitionOrganisationID
 CasingDesign  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ConnectedSourceDataJob  →  NameAliases[].DefinitionOrganisationID
@@ -158,6 +163,8 @@ WellActivityProgram  →  NameAliases[].DefinitionOrganisationID
 WellActivityProgram  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellBarrierElementTest  →  NameAliases[].DefinitionOrganisationID
 WellBarrierElementTest  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellLicense  →  NameAliases[].DefinitionOrganisationID
+WellLicense  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellPlanningWell  →  NameAliases[].DefinitionOrganisationID
 WellPlanningWell  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellPlanningWellbore  →  NameAliases[].DefinitionOrganisationID
@@ -225,6 +232,7 @@ ActivityStatus  →  NameAlias[].DefinitionOrganisationID
 ActivityType  →  NameAlias[].DefinitionOrganisationID
 AdditiveRole  →  NameAlias[].DefinitionOrganisationID
 AdditiveType  →  NameAlias[].DefinitionOrganisationID
+AddressType  →  NameAlias[].DefinitionOrganisationID
 AgreementType  →  NameAlias[].DefinitionOrganisationID
 AirborneClearanceMethod  →  NameAlias[].DefinitionOrganisationID
 AirborneInstrumentation  →  NameAlias[].DefinitionOrganisationID
@@ -234,6 +242,7 @@ AnisotropyType  →  NameAlias[].DefinitionOrganisationID
 AnnularFluidType  →  NameAlias[].DefinitionOrganisationID
 ArtefactRole  →  NameAlias[].DefinitionOrganisationID
 ArtificialLiftType  →  NameAlias[].DefinitionOrganisationID
+AuthorityType  →  NameAlias[].DefinitionOrganisationID
 AzimuthReferenceType  →  NameAlias[].DefinitionOrganisationID
 BasinType  →  NameAlias[].DefinitionOrganisationID
 BhaStatus  →  NameAlias[].DefinitionOrganisationID
@@ -247,6 +256,9 @@ BitReasonPulled  →  NameAlias[].DefinitionOrganisationID
 BitType  →  NameAlias[].DefinitionOrganisationID
 BottomHolePressureType  →  NameAlias[].DefinitionOrganisationID
 BoundaryRelationType  →  NameAlias[].DefinitionOrganisationID
+BusinessAssociateServiceQualityType  →  NameAlias[].DefinitionOrganisationID
+BusinessAssociateServiceType  →  NameAlias[].DefinitionOrganisationID
+BusinessAssociateStatusType  →  NameAlias[].DefinitionOrganisationID
 CalculationMethodType  →  NameAlias[].DefinitionOrganisationID
 CatalogMapStateType  →  NameAlias[].DefinitionOrganisationID
 CellShapeType  →  NameAlias[].DefinitionOrganisationID
@@ -389,6 +401,7 @@ OSDUJsonExtensions  →  NameAlias[].DefinitionOrganisationID
 OSDURegion  →  NameAlias[].DefinitionOrganisationID
 ObjectiveType  →  NameAlias[].DefinitionOrganisationID
 ObligationType  →  NameAlias[].DefinitionOrganisationID
+OfficeType  →  NameAlias[].DefinitionOrganisationID
 OperatingEnvironment  →  NameAlias[].DefinitionOrganisationID
 OrderingCriteriaType  →  NameAlias[].DefinitionOrganisationID
 OrganisationType  →  NameAlias[].DefinitionOrganisationID
@@ -556,6 +569,18 @@ WellBusinessIntentionOutcome  →  NameAlias[].DefinitionOrganisationID
 WellCondition  →  NameAlias[].DefinitionOrganisationID
 WellFluidDirection  →  NameAlias[].DefinitionOrganisationID
 WellInterestType  →  NameAlias[].DefinitionOrganisationID
+WellLicenseConditionType  →  NameAlias[].DefinitionOrganisationID
+WellLicenseServiceQualityType  →  NameAlias[].DefinitionOrganisationID
+WellLicenseServiceType  →  NameAlias[].DefinitionOrganisationID
+WellLicenseStatusClass  →  NameAlias[].DefinitionOrganisationID
+WellLicenseStatusType  →  NameAlias[].DefinitionOrganisationID
+WellLicenseSubstance  →  NameAlias[].DefinitionOrganisationID
+WellLicenseSubstanceLoss  →  NameAlias[].DefinitionOrganisationID
+WellLicenseSubstanceLossType  →  NameAlias[].DefinitionOrganisationID
+WellLicenseViolationConsequenceType  →  NameAlias[].DefinitionOrganisationID
+WellLicenseViolationResolutionMethodClass  →  NameAlias[].DefinitionOrganisationID
+WellLicenseViolationResolutionMethodType  →  NameAlias[].DefinitionOrganisationID
+WellLicenseViolationType  →  NameAlias[].DefinitionOrganisationID
 WellLogSamplingDomainType  →  NameAlias[].DefinitionOrganisationID
 WellProductType  →  NameAlias[].DefinitionOrganisationID
 WellRole  →  NameAlias[].DefinitionOrganisationID
@@ -728,6 +753,9 @@ package "master-data Entities" as MasterData <<frame>>
 {
 class "Agreement" <<master-data>> {
 Counterparties[]
+}
+class "BusinessAssociate" <<master-data>> {
+OrganisationID
 }
 class "ConnectedSourceRegistryEntry" <<master-data>> {
 SourceOrganisationID

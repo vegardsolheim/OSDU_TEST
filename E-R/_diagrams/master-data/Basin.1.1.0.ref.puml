@@ -37,6 +37,7 @@ Agreement  →  GeoContexts[].BasinID
 BHARun  →  GeoContexts[].BasinID
 Basin  →  GeoContexts[].BasinID
 BoundaryFeature  →  GeoContexts[].BasinID
+BusinessAssociate  →  GeoContexts[].BasinID
 CasingDesign  →  GeoContexts[].BasinID
 ConnectedSourceDataJob  →  GeoContexts[].BasinID
 ConnectedSourceRegistryEntry  →  GeoContexts[].BasinID
@@ -78,6 +79,7 @@ Well  →  GeoContexts[].BasinID
 WellActivity  →  GeoContexts[].BasinID
 WellActivityProgram  →  GeoContexts[].BasinID
 WellBarrierElementTest  →  GeoContexts[].BasinID
+WellLicense  →  GeoContexts[].BasinID
 WellPlanningWell  →  GeoContexts[].BasinID
 WellPlanningWellbore  →  GeoContexts[].BasinID
 Wellbore  →  GeoContexts[].BasinID

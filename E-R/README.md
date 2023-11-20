@@ -24,7 +24,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 70
+Total number of schemas in this group-type: 74
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
@@ -92,6 +92,10 @@ Total number of schemas in this group-type: 70
 * [AbstractUnstructuredGridPatch.1.0.0](abstract/AbstractUnstructuredGridPatch.1.0.0.md) &mdash; _Definition of a collection of polyhedra which are not organized in any dimension. Only an abstract group type in order to be reused in GPGrid._
 * [AbstractVectorHeaderMapping.1.1.0](abstract/AbstractVectorHeaderMapping.1.1.0.md) &mdash; _Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header._
 * [AbstractWellboreDrillingReason.1.1.0](abstract/AbstractWellboreDrillingReason.1.1.0.md) &mdash; _Purpose for drilling a wellbore, which often is an indication of the level of risk._
+* [AbstractWellLicenseCondition.1.0.0](abstract/AbstractWellLicenseCondition.1.0.0.md) &mdash; _The Well License Condition subset is necessarily abstract, because it is not possible to explicitly capture every kind of condition that may be imposed on a license by an authority, a partner or other stakeholder.  Conditions may be simple or complex, and are usually triggered by date or activity.  They also may specify requirements for how and when they must be completed.  License conditions are increasingly more rigorous,  and data submissions are  considered critical elements by most regulators. Some conditions are one time, and others are repeating.  In general, repeating conditions are tracked as obligations.  Conditions often have to do with regulatory compliance, environmental stewardship, reporting operations, providing technical or business data, paying fees or obtaining additional approvals under specific circumstances. Failure to comply with license conditions can result in fines or other penalties, and license suspension or even revocation._
+* [AbstractWellLicenseService.1.0.0](abstract/AbstractWellLicenseService.1.0.0.md) &mdash; _Services for a well license may involve field work, office work, legal representation and more.  These services are specific to the license and its management.  Avoid using this subset for other services such as logging, coring, testing, drilling and so on._
+* [AbstractWellLicenseStatus.1.0.0](abstract/AbstractWellLicenseStatus.1.0.0.md) &mdash; _A specific well license status value belonging to a well license status class facet, which is assigned by a businessassociate and valid for a time interval. It identifies the facility the license status is valid for._
+* [AbstractWellLicenseViolation.1.0.0](abstract/AbstractWellLicenseViolation.1.0.0.md) &mdash; _Violations of license conditions may have serious consequences, including penalties or suspension or revocation of the license.  Any condition may be violated, and the regulator may provide notice to the address for service that the violation must be remedied. These processes are complex, but this simplified subset of attributes allows basic information to be captured._
 * [AbstractWorkProductComponent.1.1.0](abstract/AbstractWorkProductComponent.1.1.0.md) &mdash; _Generic reference object containing the universal properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
 * [AbstractWPCActivity.1.2.1](abstract/AbstractWPCActivity.1.2.1.md) &mdash; _The activity abstraction included by work-product-component group-type entities, which want to expose generic 'Activity' behaviour._
 * [AbstractWPCGroupType.1.2.0](abstract/AbstractWPCGroupType.1.2.0.md) &mdash; _Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
@@ -175,7 +179,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 53
+Total number of schemas in this group-type: 55
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -186,6 +190,7 @@ Total number of schemas in this group-type: 53
 * [Basin.1.2.0](master-data/Basin.1.2.0.md) &mdash; _A natural geographic area covering a single depositional system._
 * [BHARun.1.1.0](master-data/BHARun.1.1.0.md) &mdash; _A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole._
 * [BoundaryFeature.1.1.0](master-data/BoundaryFeature.1.1.0.md) &mdash; _An interface between two geological objects, such as horizons and faults. It is a surface object._
+* [BusinessAssociate.1.0.0](master-data/BusinessAssociate.1.0.0.md) &mdash; _A legal or administrative body, person, institution, or company, or any of its divisions._
 * [CasingDesign.1.1.0](master-data/CasingDesign.1.1.0.md) &mdash; _The design of the Casing in a wellbore_
 * [ConnectedSourceDataJob.1.4.0](master-data/ConnectedSourceDataJob.1.4.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceRegistryEntry.1.3.0](master-data/ConnectedSourceRegistryEntry.1.3.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
@@ -230,6 +235,7 @@ Total number of schemas in this group-type: 53
 * [Wellbore.1.5.0](master-data/Wellbore.1.5.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [WellboreArchitecture.1.1.0](master-data/WellboreArchitecture.1.1.0.md) &mdash; _Describes the physical structures for a borehole_
 * [WellboreOpening.1.2.0](master-data/WellboreOpening.1.2.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._
+* [WellLicense.1.0.0](master-data/WellLicense.1.0.0.md) &mdash; _The relationship between a well license and the geographic or geopolitical areas that contain this license provides useful insight into which legislation may be relevant, what environmental controls may be in place, what citizens require notification and more.  This subset primarily provides a place to describe the intersections between the license and areas._
 * [WellPlanningWell.1.1.0](master-data/WellPlanningWell.1.1.0.md) &mdash; _Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources._
 * [WellPlanningWellbore.1.1.0](master-data/WellPlanningWellbore.1.1.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 
@@ -239,7 +245,7 @@ Total number of schemas in this group-type: 53
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 357
+Total number of schemas in this group-type: 375
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -252,6 +258,7 @@ Total number of schemas in this group-type: 357
 * [ActualIndicatorType.1.0.0](reference-data/ActualIndicatorType.1.0.0.md) &mdash; _~~DEPRECATED: (not used anywhere) Object that describes the actual planning status of an object - such as Tubular Assembly - to indicate if it is planned, concrete, prototyped or any other relevant status.~~_
 * [AdditiveRole.1.0.0](reference-data/AdditiveRole.1.0.0.md) &mdash; _The chief purpose or reason for adding a substance to a fluid used in a downhole operation._
 * [AdditiveType.1.0.1](reference-data/AdditiveType.1.0.1.md) &mdash; _A liquid, solid or gaseous substance used to manipulate the function or properties of a fluid._
+* [AddressType.1.0.0](reference-data/AddressType.1.0.0.md) &mdash; _Descriptive phrase that classifies the address type (HomeAddress, BusinessAddress, BillingAddress, ShippingAddress)._
 * [AgreementType.1.0.0](reference-data/AgreementType.1.0.0.md) &mdash; _A kind of document, record or other publication containing the terms of an agreed understanding, undertaking, contract or mutual consent between two or more parties._
 * [AirborneClearanceMethod.1.0.0](reference-data/AirborneClearanceMethod.1.0.0.md) &mdash; _The airborne survey ground clearance method, for example, constant or drape._
 * [AirborneInstrumentation.1.0.0](reference-data/AirborneInstrumentation.1.0.0.md) &mdash; _The instruments or equipment used to measure the specified flying height. This can be one or several different types of equipment, for example, laser scanner, GPS, radar altimeter._
@@ -261,6 +268,7 @@ Total number of schemas in this group-type: 357
 * [AnnularFluidType.1.0.0](reference-data/AnnularFluidType.1.0.0.md) &mdash; _Type of fluid in wellbore at time of perforation job._
 * [ArtefactRole.1.0.0](reference-data/ArtefactRole.1.0.0.md) &mdash; _A representation of some or all of an original product adapted to a purpose._
 * [ArtificialLiftType.1.0.0](reference-data/ArtificialLiftType.1.0.0.md) &mdash; _Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 'Submersible Pump',..._
+* [AuthorityType.1.0.0](reference-data/AuthorityType.1.0.0.md) &mdash; _The type of authority given to a business associate, often an employee of a company. Authority may be extended for purchase authorizations, to sign contracts or to enter into negotiations etc._
 * [AzimuthReferenceType.1.0.0](reference-data/AzimuthReferenceType.1.0.0.md) &mdash; _The definition of north in a spatial reference survey. A reference table identifying valid north references used in surveying to define angular measurements_
 * [BasinType.1.0.0](reference-data/BasinType.1.0.0.md) &mdash; _A geologic region where an accumulation of deposited sediments has depressed or is preserved within the crust._
 * [BhaStatus.1.0.0](reference-data/BhaStatus.1.0.0.md) &mdash; _The status of the Bottom Hole Assembly. Proposed reference values: final, progress, plan, unknown_
@@ -274,6 +282,9 @@ Total number of schemas in this group-type: 357
 * [BitType.1.0.2](reference-data/BitType.1.0.2.md) &mdash; _The general type of drilling bit used to create a wellbore interval._
 * [BottomHolePressureType.1.0.0](reference-data/BottomHolePressureType.1.0.0.md) &mdash; _The Method used to calculate or measure bottomhole pressure during perforation job._
 * [BoundaryRelationType.1.0.0](reference-data/BoundaryRelationType.1.0.0.md) &mdash; _Describes the boundary relation of a body with surrounding stratigraphic units: unconformable, conformable_
+* [BusinessAssociateServiceQualityType.1.0.0](reference-data/BusinessAssociateServiceQualityType.1.0.0.md) &mdash; _Service Quality is the perspective of the customer on the reliability or other factors about the performance of a business associate._
+* [BusinessAssociateServiceType.1.0.0](reference-data/BusinessAssociateServiceType.1.0.0.md) &mdash; _The service that a business associate provides. For example well logging, drilling, application development._
+* [BusinessAssociateStatusType.1.0.0](reference-data/BusinessAssociateStatusType.1.0.0.md) &mdash; _The current status of the Business Associate, such as Active, In Receivership, Sold, Merged._
 * [CalculationMethodType.1.0.0](reference-data/CalculationMethodType.1.0.0.md) &mdash; _The method to calculate a wellbore path from the discrete station measurements of a wellbore directional survey._
 * [CatalogMapStateType.1.0.0](reference-data/CatalogMapStateType.1.0.0.md) &mdash; _A qualification of a mapping between catalog items. Mappings can be between 'identical' items, similar but not identical items or not supported._
 * [CellShapeType.1.0.0](reference-data/CellShapeType.1.0.0.md) &mdash; _An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, pyramidal, prism, hexahedral, polyhedral._
@@ -416,6 +427,7 @@ Total number of schemas in this group-type: 357
 * [OAuth2FlowType.1.0.0](reference-data/OAuth2FlowType.1.0.0.md) &mdash; _Flows, or grants, supported within the OAuth 2.0 authorization framework._
 * [ObjectiveType.1.0.0](reference-data/ObjectiveType.1.0.0.md) &mdash; _Purpose or intended use of a work product component, such as Stacking, Depth Migration, Time Migration, Time-depth Conversion._
 * [ObligationType.1.0.0](reference-data/ObligationType.1.0.0.md) &mdash; _An article or clause [OSDU calls this Obligation Type] that introduces a condition or term which the fulfillment of an agreement depends (provides operational and/or earning requirements) A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement._
+* [OfficeType.1.0.0](reference-data/OfficeType.1.0.0.md) &mdash; _A list specifying the kind of office such as  branch office, head office, laboratory, etc._
 * [OperatingEnvironment.1.0.0](reference-data/OperatingEnvironment.1.0.0.md) &mdash; _The geographic environment in which operations occur or data is collected._
 * [OrderingCriteriaType.1.0.0](reference-data/OrderingCriteriaType.1.0.0.md) &mdash; _Enumeration used to specify the order of  GeologicalUnitOccurrenceInterpretation_
 * [OrganisationType.1.0.0](reference-data/OrganisationType.1.0.0.md) &mdash; _A general category of an enterprise,  government or other industrial group._
@@ -591,6 +603,18 @@ Total number of schemas in this group-type: 357
 * [WellFluidDirection.1.0.0](reference-data/WellFluidDirection.1.0.0.md) &mdash; _Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead stream. The facet value can change over the life of the well._
 * [WellheadConnection.1.0.0](reference-data/WellheadConnection.1.0.0.md) &mdash; _Current wellhead connection_
 * [WellInterestType.1.0.0](reference-data/WellInterestType.1.0.0.md) &mdash; _Well Business Interest [Well Interest Type] describes whether a company currently considers a well entity or its data to be a real or planned asset, and if so, the nature of and motivation for that company's interest._
+* [WellLicenseConditionType.1.0.0](reference-data/WellLicenseConditionType.1.0.0.md) &mdash; _The type of condition applied to the well license, such as flaring rate, venting rate, production rate, H2S content limit, emissions etc._
+* [WellLicenseServiceQualityType.1.0.0](reference-data/WellLicenseServiceQualityType.1.0.0.md) &mdash; _Service Quality is the perspective of the customer on the reliability or other factors about the performance of a business associate in the context of a Well License._
+* [WellLicenseServiceType.1.0.0](reference-data/WellLicenseServiceType.1.0.0.md) &mdash; _These services are specific to the license and its management._
+* [WellLicenseStatusClass.1.0.0](reference-data/WellLicenseStatusClass.1.0.0.md) &mdash; _Status often serves as a shortcut to summarize information derived from one or more data systems. They may also imply legal or regulatory conditions or stipulations or serve as triggers for certain kinds of obligations._
+* [WellLicenseStatusType.1.0.0](reference-data/WellLicenseStatusType.1.0.0.md) &mdash; _Some status information is permanent or semipermanent. Other status information may indicate where a specific data object is on a life cycle, workflow or business process._
+* [WellLicenseSubstance.1.0.0](reference-data/WellLicenseSubstance.1.0.0.md) &mdash; _When a product or other substance is named as an element in a well license condition, use this reference list to select the product or products._
+* [WellLicenseSubstanceLoss.1.0.0](reference-data/WellLicenseSubstanceLoss.1.0.0.md) &mdash; _The identify of any substance that escapes or spills, particularly when unintended._
+* [WellLicenseSubstanceLossType.1.0.0](reference-data/WellLicenseSubstanceLossType.1.0.0.md) &mdash; _The type of loss experienced. This may include fuel spills from a vehicle, gas emissions from a wellhead or feeder line, or any other substance._
+* [WellLicenseViolationConsequenceType.1.0.0](reference-data/WellLicenseViolationConsequenceType.1.0.0.md) &mdash; _The consequence of the violation as assigned by the regulatory or other authority, there may be more than one consequences._
+* [WellLicenseViolationResolutionMethodClass.1.0.0](reference-data/WellLicenseViolationResolutionMethodClass.1.0.0.md) &mdash; _A classification of kinds of violations. This is a broad grouping of violations that can be used for metrics and other analysis._
+* [WellLicenseViolationResolutionMethodType.1.0.0](reference-data/WellLicenseViolationResolutionMethodType.1.0.0.md) &mdash; _The method by which a license violation has been resolved._
+* [WellLicenseViolationType.1.0.0](reference-data/WellLicenseViolationType.1.0.0.md) &mdash; _The type of violation of a license that is being recorded. Can be as simple as failure to submit necessary reports or something more difficult such as improper procedures._
 * [WellLogSamplingDomainType.1.0.0](reference-data/WellLogSamplingDomainType.1.0.0.md) &mdash; _The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime._
 * [WellProductType.1.0.0](reference-data/WellProductType.1.0.0.md) &mdash; _Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component._
 * [WellRole.1.0.0](reference-data/WellRole.1.0.0.md) &mdash; _Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a well’s components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle._

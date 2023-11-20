@@ -86,6 +86,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [AdditiveRole.1.0.0](../reference-data/AdditiveRole.1.0.0.md) | allOf | one |  |
 | Included by | [AdditiveType.1.0.0](../reference-data/AdditiveType.1.0.0.md) | allOf | one |  |
 | Included by | [AdditiveType.1.0.1](../reference-data/AdditiveType.1.0.1.md) | allOf | one |  |
+| Included by | [AddressType.1.0.0](../reference-data/AddressType.1.0.0.md) | allOf | one |  |
 | Included by | [AgreementType.1.0.0](../reference-data/AgreementType.1.0.0.md) | allOf | one |  |
 | Included by | [AirborneClearanceMethod.1.0.0](../reference-data/AirborneClearanceMethod.1.0.0.md) | allOf | one |  |
 | Included by | [AirborneInstrumentation.1.0.0](../reference-data/AirborneInstrumentation.1.0.0.md) | allOf | one |  |
@@ -95,6 +96,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [AnnularFluidType.1.0.0](../reference-data/AnnularFluidType.1.0.0.md) | allOf | one |  |
 | Included by | [ArtefactRole.1.0.0](../reference-data/ArtefactRole.1.0.0.md) | allOf | one |  |
 | Included by | [ArtificialLiftType.1.0.0](../reference-data/ArtificialLiftType.1.0.0.md) | allOf | one |  |
+| Included by | [AuthorityType.1.0.0](../reference-data/AuthorityType.1.0.0.md) | allOf | one |  |
 | Included by | [AzimuthReferenceType.1.0.0](../reference-data/AzimuthReferenceType.1.0.0.md) | allOf | one |  |
 | Included by | [BasinType.1.0.0](../reference-data/BasinType.1.0.0.md) | allOf | one |  |
 | Included by | [BhaStatus.1.0.0](../reference-data/BhaStatus.1.0.0.md) | allOf | one |  |
@@ -110,6 +112,9 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [BitType.1.0.2](../reference-data/BitType.1.0.2.md) | allOf | one |  |
 | Included by | [BottomHolePressureType.1.0.0](../reference-data/BottomHolePressureType.1.0.0.md) | allOf | one |  |
 | Included by | [BoundaryRelationType.1.0.0](../reference-data/BoundaryRelationType.1.0.0.md) | allOf | one |  |
+| Included by | [BusinessAssociateServiceQualityType.1.0.0](../reference-data/BusinessAssociateServiceQualityType.1.0.0.md) | allOf | one |  |
+| Included by | [BusinessAssociateServiceType.1.0.0](../reference-data/BusinessAssociateServiceType.1.0.0.md) | allOf | one |  |
+| Included by | [BusinessAssociateStatusType.1.0.0](../reference-data/BusinessAssociateStatusType.1.0.0.md) | allOf | one |  |
 | Included by | [CalculationMethodType.1.0.0](../reference-data/CalculationMethodType.1.0.0.md) | allOf | one |  |
 | Included by | [CatalogMapStateType.1.0.0](../reference-data/CatalogMapStateType.1.0.0.md) | allOf | one |  |
 | Included by | [CellShapeType.1.0.0](../reference-data/CellShapeType.1.0.0.md) | allOf | one |  |
@@ -265,6 +270,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [OAuth2FlowType.1.0.0](../reference-data/OAuth2FlowType.1.0.0.md) | allOf | one |  |
 | Included by | [ObjectiveType.1.0.0](../reference-data/ObjectiveType.1.0.0.md) | allOf | one |  |
 | Included by | [ObligationType.1.0.0](../reference-data/ObligationType.1.0.0.md) | allOf | one |  |
+| Included by | [OfficeType.1.0.0](../reference-data/OfficeType.1.0.0.md) | allOf | one |  |
 | Included by | [OperatingEnvironment.1.0.0](../reference-data/OperatingEnvironment.1.0.0.md) | allOf | one |  |
 | Included by | [OrderingCriteriaType.1.0.0](../reference-data/OrderingCriteriaType.1.0.0.md) | allOf | one |  |
 | Included by | [OrganisationType.1.0.0](../reference-data/OrganisationType.1.0.0.md) | allOf | one |  |
@@ -473,6 +479,18 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [WellFluidDirection.1.0.0](../reference-data/WellFluidDirection.1.0.0.md) | allOf | one |  |
 | Included by | [WellheadConnection.1.0.0](../reference-data/WellheadConnection.1.0.0.md) | allOf | one |  |
 | Included by | [WellInterestType.1.0.0](../reference-data/WellInterestType.1.0.0.md) | allOf | one |  |
+| Included by | [WellLicenseConditionType.1.0.0](../reference-data/WellLicenseConditionType.1.0.0.md) | allOf | one |  |
+| Included by | [WellLicenseServiceQualityType.1.0.0](../reference-data/WellLicenseServiceQualityType.1.0.0.md) | allOf | one |  |
+| Included by | [WellLicenseServiceType.1.0.0](../reference-data/WellLicenseServiceType.1.0.0.md) | allOf | one |  |
+| Included by | [WellLicenseStatusClass.1.0.0](../reference-data/WellLicenseStatusClass.1.0.0.md) | allOf | one |  |
+| Included by | [WellLicenseStatusType.1.0.0](../reference-data/WellLicenseStatusType.1.0.0.md) | allOf | one |  |
+| Included by | [WellLicenseSubstance.1.0.0](../reference-data/WellLicenseSubstance.1.0.0.md) | allOf | one |  |
+| Included by | [WellLicenseSubstanceLoss.1.0.0](../reference-data/WellLicenseSubstanceLoss.1.0.0.md) | allOf | one |  |
+| Included by | [WellLicenseSubstanceLossType.1.0.0](../reference-data/WellLicenseSubstanceLossType.1.0.0.md) | allOf | one |  |
+| Included by | [WellLicenseViolationConsequenceType.1.0.0](../reference-data/WellLicenseViolationConsequenceType.1.0.0.md) | allOf | one |  |
+| Included by | [WellLicenseViolationResolutionMethodClass.1.0.0](../reference-data/WellLicenseViolationResolutionMethodClass.1.0.0.md) | allOf | one |  |
+| Included by | [WellLicenseViolationResolutionMethodType.1.0.0](../reference-data/WellLicenseViolationResolutionMethodType.1.0.0.md) | allOf | one |  |
+| Included by | [WellLicenseViolationType.1.0.0](../reference-data/WellLicenseViolationType.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogSamplingDomainType.1.0.0](../reference-data/WellLogSamplingDomainType.1.0.0.md) | allOf | one |  |
 | Included by | [WellProductType.1.0.0](../reference-data/WellProductType.1.0.0.md) | allOf | one |  |
 | Included by | [WellRole.1.0.0](../reference-data/WellRole.1.0.0.md) | allOf | one |  |

@@ -46,6 +46,7 @@ SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalReferenceEntityID
 SurveyProgram  →  VerticalMeasurement.VerticalReferenceEntityID
 TubularAssembly  →  VerticalMeasurement.VerticalReferenceEntityID
 Well  →  VerticalMeasurements[].VerticalReferenceEntityID
+WellLicense  →  VerticalMeasurement.VerticalReferenceEntityID
 WellLog  →  SeismicReferenceElevation.VerticalReferenceEntityID
 WellLog  →  VerticalMeasurement.VerticalReferenceEntityID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalReferenceEntityID
@@ -55,11 +56,20 @@ WellboreMarkerSet  →  VerticalMeasurement.VerticalReferenceEntityID
 WellboreOpening  →  VerticalMeasurement.VerticalReferenceEntityID
 WellboreTrajectory  →  VerticalMeasurement.VerticalReferenceEntityID
 }
+abstract "AbstractWellLicenseStatus" <<abstract>> {
+WellLicense  →  LicenseStates[].WellID
+}
+abstract "AbstractWellLicenseViolation" <<abstract>> {
+WellLicense  →  LicenseViolations[].WellID
+}
 }
 package "master-data Entities" as MasterData <<frame>>
 {
 class "WellActivity" <<master-data>> {
 WellID
+}
+class "WellLicense" <<master-data>> {
+ApprovedWellIDs[]
 }
 class "WellPlanningWell" <<master-data>> {
 WellID

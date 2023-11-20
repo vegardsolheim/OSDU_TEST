@@ -44,6 +44,8 @@ Basin  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 Basin  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 BoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 BoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+BusinessAssociate  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+BusinessAssociate  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 CasingDesign  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 ConnectedSourceDataJob  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
@@ -126,6 +128,8 @@ WellActivityProgram  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 WellActivityProgram  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 WellBarrierElementTest  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 WellBarrierElementTest  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+WellLicense  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+WellLicense  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 WellPlanningWell  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 WellPlanningWell  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 WellPlanningWellbore  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID

@@ -3468,6 +3468,217 @@
     ],
     "superseded_by_latest": "abstract--AbstractWPCGroupType.1.2.0"
   },
+  "abstract--AbstractWellLicenseCondition.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractWellLicenseCondition",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractWellLicenseCondition:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "ContactBusinessAssociateID",
+        "targetEntity": "BusinessAssociate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FulfilledBy",
+        "targetEntity": "BusinessAssociate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StratigraphicColumnID",
+        "targetEntity": "StratigraphicColumn",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StratigraphicUnitInterpretationID",
+        "targetEntity": "StratigraphicUnitInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StratigraphicRoleTypeID",
+        "targetEntity": "StratigraphicRoleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StratigraphicColumnRankUnitTypeID",
+        "targetEntity": "StratigraphicColumnRankUnitType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ConditionTypeID",
+        "targetEntity": "WellLicenseConditionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SubstanceID",
+        "targetEntity": "WellLicenseSubstance",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SubstanceLossTypeID",
+        "targetEntity": "WellLicenseSubstanceLossType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SubstanceLossID",
+        "targetEntity": "WellLicenseSubstanceLoss",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "abstract--AbstractWellLicenseService.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractWellLicenseService",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractWellLicenseService:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "ContactBusinessAssociateID",
+        "targetEntity": "BusinessAssociate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RepresentedBusinessAssociateID",
+        "targetEntity": "BusinessAssociate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ServiceAgentID",
+        "targetEntity": "BusinessAssociate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ServiceByBusinessAssociateID",
+        "targetEntity": "BusinessAssociate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ServiceQualityTypeID",
+        "targetEntity": "WellLicenseServiceQualityType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ServiceTypeID",
+        "targetEntity": "WellLicenseServiceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "abstract--AbstractWellLicenseStatus.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractWellLicenseStatus",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractWellLicenseStatus:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "LicenseStatusTypeID",
+        "targetEntity": "WellLicenseStatusType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StatusAssignedByID",
+        "targetEntity": "BusinessAssociate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellID",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "abstract--AbstractWellLicenseViolation.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractWellLicenseViolation",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractWellLicenseViolation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "ViolationConsequenceTypeIDs[]",
+        "targetEntity": "WellLicenseViolationConsequenceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ViolationResolutionMethodTypeIDs[]",
+        "targetEntity": "WellLicenseViolationResolutionMethodType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ViolationTypeID",
+        "targetEntity": "WellLicenseViolationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellID",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
   "abstract--AbstractWellboreDrillingReason.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractWellboreDrillingReason",
@@ -6716,6 +6927,145 @@
       }
     ],
     "superseded_by_latest": "master-data--BoundaryFeature.1.1.0"
+  },
+  "master-data--BusinessAssociate.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0",
+      "AbstractGeoPoliticalContext.1.0.0",
+      "AbstractContactUserProfile.1.0.0"
+    ],
+    "entity_name": "BusinessAssociate",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--BusinessAssociate:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "OrganisationTypeID",
+        "targetEntity": "OrganisationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentBusinessAssociateID",
+        "targetEntity": "BusinessAssociate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StatusTypeID",
+        "targetEntity": "BusinessAssociateStatusType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "PreviousStates[].StatusTypeID",
+        "targetEntity": "BusinessAssociateStatusType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "OrganisationID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Addresses[].AddressTypeID",
+        "targetEntity": "AddressType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Addresses[].City",
+        "targetEntity": "AbstractGeoPoliticalContext.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Addresses[].ProvinceState",
+        "targetEntity": "AbstractGeoPoliticalContext.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Addresses[].Country",
+        "targetEntity": "AbstractGeoPoliticalContext.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Addresses[].OfficeTypeID",
+        "targetEntity": "OfficeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Authorities[].AuthorityTypeID",
+        "targetEntity": "AuthorityType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Authorities[].AuthorisedByID",
+        "targetEntity": "BusinessAssociate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Authorities[].RepresentedByID",
+        "targetEntity": "BusinessAssociate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Contacts[]",
+        "targetEntity": "AbstractContactUserProfile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Services[].ServiceTypeID",
+        "targetEntity": "BusinessAssociateServiceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Services[].ServiceQualityTypeID",
+        "targetEntity": "BusinessAssociateServiceQualityType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SuccessorID",
+        "targetEntity": "BusinessAssociate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
   },
   "master-data--CasingDesign.1.0.0": {
     "dependencies": [
@@ -14677,6 +15027,170 @@
     ],
     "superseded_by_latest": "master-data--WellBarrierElementTest.1.1.0"
   },
+  "master-data--WellLicense.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0",
+      "AbstractWellLicenseCondition.1.0.0",
+      "AbstractRemark.1.0.0",
+      "AbstractWellLicenseService.1.0.0",
+      "AbstractWellLicenseStatus.1.0.0",
+      "AbstractWellLicenseViolation.1.0.0"
+    ],
+    "entity_name": "WellLicense",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--WellLicense:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ApprovedContractorID",
+        "targetEntity": "BusinessAssociate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ApprovedRigID",
+        "targetEntity": "Rig",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ApprovedRigTypeID",
+        "targetEntity": "RigType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ApprovedSurveyorID",
+        "targetEntity": "BusinessAssociate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ApprovedTargetObjectiveProductIDs[]",
+        "targetEntity": "WellProductType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ApprovedWellIDs[]",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ApprovedWellboreIDs[]",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AuthorizedStratigraphicUnitUseRoleID",
+        "targetEntity": "WellRole",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "GrantedByBusinessAssociateID",
+        "targetEntity": "BusinessAssociate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "LicenseeID",
+        "targetEntity": "BusinessAssociate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "LicenseeContactBusinessAssociateID",
+        "targetEntity": "BusinessAssociate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ProjectedStratigraphicUnitID",
+        "targetEntity": "StratigraphicUnitInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "RigTypeID",
+        "targetEntity": "RigType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StratigraphicColumnID",
+        "targetEntity": "StratigraphicColumn",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "LicenseConditions[]",
+        "targetEntity": "AbstractWellLicenseCondition.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "LicenseRemarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "LicenseServices[]",
+        "targetEntity": "AbstractWellLicenseService.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "LicenseStates[]",
+        "targetEntity": "AbstractWellLicenseStatus.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "LicenseViolations[]",
+        "targetEntity": "AbstractWellLicenseViolation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "master-data--WellPlanningWell.1.0.0": {
     "dependencies": [],
     "entity_name": "WellPlanningWell",
@@ -16876,6 +17390,29 @@
     ],
     "superseded_by_latest": "reference-data--AdditiveType.1.0.1"
   },
+  "reference-data--AddressType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "AddressType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--AddressType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--AgreementType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -17080,6 +17617,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--ArtificialLiftType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--AuthorityType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "AuthorityType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--AuthorityType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -17444,6 +18004,75 @@
       }
     ],
     "kind": "osdu:wks:reference-data--BoundaryRelationType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--BusinessAssociateServiceQualityType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "BusinessAssociateServiceQualityType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--BusinessAssociateServiceQualityType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--BusinessAssociateServiceType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "BusinessAssociateServiceType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--BusinessAssociateServiceType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--BusinessAssociateStatusType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "BusinessAssociateStatusType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--BusinessAssociateStatusType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -21524,6 +22153,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--OfficeType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "OfficeType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--OfficeType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -26482,6 +27134,296 @@
       }
     ],
     "kind": "osdu:wks:reference-data--WellInterestType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--WellLicenseConditionType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellLicenseConditionType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellLicenseConditionType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--WellLicenseServiceQualityType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellLicenseServiceQualityType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellLicenseServiceQualityType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--WellLicenseServiceType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellLicenseServiceType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellLicenseServiceType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--WellLicenseStatusClass.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellLicenseStatusClass",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellLicenseStatusClass:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--WellLicenseStatusType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellLicenseStatusType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellLicenseStatusType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "StatusClassID",
+        "targetEntity": "WellLicenseStatusClass",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "reference-data--WellLicenseSubstance.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellLicenseSubstance",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellLicenseSubstance:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--WellLicenseSubstanceLoss.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellLicenseSubstanceLoss",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellLicenseSubstanceLoss:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--WellLicenseSubstanceLossType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellLicenseSubstanceLossType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellLicenseSubstanceLossType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--WellLicenseViolationConsequenceType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellLicenseViolationConsequenceType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellLicenseViolationConsequenceType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--WellLicenseViolationResolutionMethodClass.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellLicenseViolationResolutionMethodClass",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellLicenseViolationResolutionMethodClass:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--WellLicenseViolationResolutionMethodType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellLicenseViolationResolutionMethodType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellLicenseViolationResolutionMethodType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "MethodClassID",
+        "targetEntity": "WellLicenseViolationResolutionMethodClass",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "reference-data--WellLicenseViolationType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellLicenseViolationType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellLicenseViolationType:1.0.0",
     "relations": [
       {
         "cardinality": "1",

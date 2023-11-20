@@ -27,6 +27,12 @@ package "StratigraphicColumnRankUnitType Referenced-by View" <<rectangle>>
 class "<size:16>StratigraphicColumnRankUnitType</size>" as StratigraphicColumnRankUnitType <<reference-data>>
 left to right direction
 class "StratigraphicColumnRankUnitType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractWellLicenseCondition" <<abstract>> {
+WellLicense  →  LicenseConditions[].StratigraphicColumnRankUnitTypeID
+}
+}
 package "reference-data Entities" as ReferenceData <<frame>>
 {
 class "Biozone" <<reference-data>> {
@@ -42,6 +48,7 @@ class "StratigraphicColumnRankInterpretation" <<work-product-component>> {
 StratigraphicColumnRankUnitType
 }
 }
+"Abstract" -->  "StratigraphicColumnRankUnitType"
 "ReferenceData" -->  "StratigraphicColumnRankUnitType"
 "WorkProductComponent" -->  "StratigraphicColumnRankUnitType"
 abstract "AbstractReferenceType" <<Abstraction>>

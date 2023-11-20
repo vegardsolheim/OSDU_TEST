@@ -60,6 +60,12 @@
     "LastCommitDate": "2023-02-05T17:48:53+00:00"
   },
   {
+    "kind": "reference-data--AddressType:1.0.0",
+    "Key": "AddressType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AddressType.1.0.0.json",
+    "LastCommitDate": "2023-10-16T16:01:42+00:00"
+  },
+  {
     "kind": "reference-data--AgreementType:1.0.0",
     "Key": "AgreementType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/AgreementType.1.0.0.json",
@@ -100,6 +106,12 @@
     "Key": "ArtificialLiftType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ArtificialLiftType.1.0.0.json",
     "LastCommitDate": "2021-05-21T07:16:42+00:00"
+  },
+  {
+    "kind": "reference-data--AuthorityType:1.0.0",
+    "Key": "AuthorityType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/AuthorityType.1.0.0.json",
+    "LastCommitDate": "2023-10-16T16:01:42+00:00"
   },
   {
     "kind": "reference-data--AzimuthReferenceType:1.0.0",
@@ -196,6 +208,24 @@
     "Key": "BoundaryRelationType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/BoundaryRelationType.1.0.0.json",
     "LastCommitDate": "2023-08-17T15:06:33+00:00"
+  },
+  {
+    "kind": "reference-data--BusinessAssociateServiceQualityType:1.0.0",
+    "Key": "BusinessAssociateServiceQualityType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/BusinessAssociateServiceQualityType.1.0.0.json",
+    "LastCommitDate": "2023-10-24T15:12:49+00:00"
+  },
+  {
+    "kind": "reference-data--BusinessAssociateServiceType:1.0.0",
+    "Key": "BusinessAssociateServiceType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/BusinessAssociateServiceType.1.0.0.json",
+    "LastCommitDate": "2023-10-16T16:01:42+00:00"
+  },
+  {
+    "kind": "reference-data--BusinessAssociateStatusType:1.0.0",
+    "Key": "BusinessAssociateStatusType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/BusinessAssociateStatusType.1.0.0.json",
+    "LastCommitDate": "2023-10-16T16:01:42+00:00"
   },
   {
     "kind": "reference-data--CalculationMethodType:1.0.0",
@@ -1066,6 +1096,12 @@
     "Key": "ObligationType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ObligationType.1.0.0.json",
     "LastCommitDate": "2023-02-05T17:48:53+00:00"
+  },
+  {
+    "kind": "reference-data--OfficeType:1.0.0",
+    "Key": "OfficeType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/OfficeType.1.0.0.json",
+    "LastCommitDate": "2023-10-16T16:01:42+00:00"
   },
   {
     "kind": "reference-data--OperatingEnvironment:1.0.0",
@@ -2026,6 +2062,78 @@
     "Key": "WellInterestType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellInterestType.1.0.0.json",
     "LastCommitDate": "2023-02-05T17:48:53+00:00"
+  },
+  {
+    "kind": "reference-data--WellLicenseConditionType:1.0.0",
+    "Key": "WellLicenseConditionType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLicenseConditionType.1.0.0.json",
+    "LastCommitDate": "2023-10-22T14:10:59+00:00"
+  },
+  {
+    "kind": "reference-data--WellLicenseServiceQualityType:1.0.0",
+    "Key": "WellLicenseServiceQualityType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/WellLicenseServiceQualityType.1.0.0.json",
+    "LastCommitDate": "2023-10-22T14:10:59+00:00"
+  },
+  {
+    "kind": "reference-data--WellLicenseServiceType:1.0.0",
+    "Key": "WellLicenseServiceType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLicenseServiceType.1.0.0.json",
+    "LastCommitDate": "2023-10-22T14:10:59+00:00"
+  },
+  {
+    "kind": "reference-data--WellLicenseStatusClass:1.0.0",
+    "Key": "WellLicenseStatusClass.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLicenseStatusClass.1.0.0.json",
+    "LastCommitDate": "2023-10-22T14:10:59+00:00"
+  },
+  {
+    "kind": "reference-data--WellLicenseStatusType:1.0.0",
+    "Key": "WellLicenseStatusType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLicenseStatusType.1.0.0.json",
+    "LastCommitDate": "2023-10-22T14:10:59+00:00"
+  },
+  {
+    "kind": "reference-data--WellLicenseSubstance:1.0.0",
+    "Key": "WellLicenseSubstance.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLicenseSubstance.1.0.0.json",
+    "LastCommitDate": "2023-10-22T14:10:59+00:00"
+  },
+  {
+    "kind": "reference-data--WellLicenseSubstanceLoss:1.0.0",
+    "Key": "WellLicenseSubstanceLoss.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLicenseSubstanceLoss.1.0.0.json",
+    "LastCommitDate": "2023-10-22T14:10:59+00:00"
+  },
+  {
+    "kind": "reference-data--WellLicenseSubstanceLossType:1.0.0",
+    "Key": "WellLicenseSubstanceLossType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLicenseSubstanceLossType.1.0.0.json",
+    "LastCommitDate": "2023-10-22T14:10:59+00:00"
+  },
+  {
+    "kind": "reference-data--WellLicenseViolationConsequenceType:1.0.0",
+    "Key": "WellLicenseViolationConsequenceType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLicenseViolationConsequenceType.1.0.0.json",
+    "LastCommitDate": "2023-10-22T14:10:59+00:00"
+  },
+  {
+    "kind": "reference-data--WellLicenseViolationResolutionMethodClass:1.0.0",
+    "Key": "WellLicenseViolationResolutionMethodClass.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLicenseViolationResolutionMethodClass.1.0.0.json",
+    "LastCommitDate": "2023-10-22T14:10:59+00:00"
+  },
+  {
+    "kind": "reference-data--WellLicenseViolationResolutionMethodType:1.0.0",
+    "Key": "WellLicenseViolationResolutionMethodType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLicenseViolationResolutionMethodType.1.0.0.json",
+    "LastCommitDate": "2023-10-22T14:10:59+00:00"
+  },
+  {
+    "kind": "reference-data--WellLicenseViolationType:1.0.0",
+    "Key": "WellLicenseViolationType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLicenseViolationType.1.0.0.json",
+    "LastCommitDate": "2023-10-22T14:10:59+00:00"
   },
   {
     "kind": "reference-data--WellLogSamplingDomainType:1.0.0",

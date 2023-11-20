@@ -24,11 +24,16 @@ skinparam class {
 }
 package "GeoPoliticalEntity Referenced-by View" <<rectangle>>
 {
-class "<size:16>GeoPoliticalEntity</size>" as GeoPoliticalEntity <<master-data>>
+class "<size:24>GeoPoliticalEntity</size>" as GeoPoliticalEntity <<master-data>>
 left to right direction
 class "GeoPoliticalEntity" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
+abstract "AbstractGeoPoliticalContext" <<abstract>> {
+BusinessAssociate  →  Addresses[].City.GeoPoliticalEntityID
+BusinessAssociate  →  Addresses[].Country.GeoPoliticalEntityID
+BusinessAssociate  →  Addresses[].ProvinceState.GeoPoliticalEntityID
+}
 abstract "AbstractMaster" <<Abstraction>> {
 ActivityPlan  →  GeoContexts[].GeoPoliticalEntityID
 ActivityTemplate  →  GeoContexts[].GeoPoliticalEntityID
@@ -37,6 +42,7 @@ Agreement  →  GeoContexts[].GeoPoliticalEntityID
 BHARun  →  GeoContexts[].GeoPoliticalEntityID
 Basin  →  GeoContexts[].GeoPoliticalEntityID
 BoundaryFeature  →  GeoContexts[].GeoPoliticalEntityID
+BusinessAssociate  →  GeoContexts[].GeoPoliticalEntityID
 CasingDesign  →  GeoContexts[].GeoPoliticalEntityID
 ConnectedSourceDataJob  →  GeoContexts[].GeoPoliticalEntityID
 ConnectedSourceRegistryEntry  →  GeoContexts[].GeoPoliticalEntityID
@@ -78,6 +84,7 @@ Well  →  GeoContexts[].GeoPoliticalEntityID
 WellActivity  →  GeoContexts[].GeoPoliticalEntityID
 WellActivityProgram  →  GeoContexts[].GeoPoliticalEntityID
 WellBarrierElementTest  →  GeoContexts[].GeoPoliticalEntityID
+WellLicense  →  GeoContexts[].GeoPoliticalEntityID
 WellPlanningWell  →  GeoContexts[].GeoPoliticalEntityID
 WellPlanningWellbore  →  GeoContexts[].GeoPoliticalEntityID
 Wellbore  →  GeoContexts[].GeoPoliticalEntityID

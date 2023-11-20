@@ -52,6 +52,7 @@ SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalCRSID
 SurveyProgram  →  VerticalMeasurement.VerticalCRSID
 TubularAssembly  →  VerticalMeasurement.VerticalCRSID
 Well  →  VerticalMeasurements[].VerticalCRSID
+WellLicense  →  VerticalMeasurement.VerticalCRSID
 WellLog  →  SeismicReferenceElevation.VerticalCRSID
 WellLog  →  VerticalMeasurement.VerticalCRSID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalCRSID
@@ -76,6 +77,8 @@ Basin  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 Basin  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 BoundaryFeature  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 BoundaryFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+BusinessAssociate  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+BusinessAssociate  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 CasingDesign  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 CasingDesign  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 ConnectedSourceDataJob  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
@@ -158,6 +161,8 @@ WellActivityProgram  →  SpatialLocation.AsIngestedCoordinates.CoordinateRefere
 WellActivityProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 WellBarrierElementTest  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 WellBarrierElementTest  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellLicense  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellLicense  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 WellPlanningWell  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 WellPlanningWell  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 WellPlanningWellbore  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID

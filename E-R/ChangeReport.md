@@ -1684,14 +1684,29 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
 
 Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-2023-10-06.md).
 
-1. **Reservoir Management**<br>
+1. **Legal Agreement Domain**<br>
+   New schema to support documenting a well license and its life cycle with relationships to business associates.
+   The data model has been developed in collaboration with PPDM. The two main types added are:
+    1. [`osdu:wks:master-data--WellLicense:1.0.0`](./master-data/WellLicense.1.0.0.md) containing fragments
+        1. [AbstractWellLicenseCondition:1.0.0](./abstract/AbstractWellLicenseCondition.1.0.0.md)
+        2. [AbstractWellLicenseService:1.0.0](./abstract/AbstractWellLicenseService.1.0.0.md)
+        3. [AbstractWellLicenseStatus:1.0.0](./abstract/AbstractWellLicenseStatus.1.0.0.md)
+        4. [AbstractWellLicenseViolation:1.0.0](./abstract/AbstractWellLicenseViolation.1.0.0.md)
+    2. [`osdu:wks:master-data--BusinessAssociate:1.0.0`](./master-data/BusinessAssociate.1.0.0.md), a legal or
+       administrative body, person, institution, or company, or any of its divisions - linking to existing
+       [Organisation](./master-data/Organisation.1.2.0.md) and/or
+       [UserProfile](./master-data/UserProfile.1.0.0.md).
+    3. WellLicense and BusinessAssociate are supported by a number of reference value lists, which have preliminary,
+       incomplete content (value descriptions are often missing). The schemas are kept in DEVELOPMENT state to indicate
+       the state and to allow updates of the schema descriptions without incremental minor/patch versions.
+2. **Reservoir Management**<br>
    [`osdu:wks:master-data--Reservoir:1.2.0`](./master-data/Reservoir.1.2.0.md) has now `data.Remarks[]` added as a way
    to capture knowledge. Changes are [recorded here](../Guides/MigrationGuides/M22/master-data--Reservoir.1.1.0.md).
-2. **Seismic Domain**<br>
+3. **Seismic Domain**<br>
    [`osdu:wks:work-product-component--SeismicFault:1.3.0`](./work-product-component/SeismicFault.1.3.0.md) now relates
    to a 2D or 3D seismic interpretation set, just like SeismicHorizon does. This allows grouping a consistent set of
    fault and horizon interpretations on a 2D or 3D interpretation set.
-3. **Well Domain**
+4. **Well Domain**
     1. **Correction** the `TubularUmbilicalType` contained by mistake tubular direction values. Appropriate values for
        TubularUmbilical types have been added instead. The incorrect values are deprecated as documented in
        the [migration instructions](../Guides/MigrationGuides/M22/reference-data--TubularUmbilicalType.1.0.0.md).

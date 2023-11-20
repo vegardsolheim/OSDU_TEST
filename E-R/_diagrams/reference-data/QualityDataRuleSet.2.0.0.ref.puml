@@ -47,6 +47,8 @@ Basin  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 Basin  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 BoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 BoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+BusinessAssociate  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+BusinessAssociate  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 CasingDesign  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 ConnectedSourceDataJob  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
@@ -129,6 +131,8 @@ WellActivityProgram  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRul
 WellActivityProgram  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 WellBarrierElementTest  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 WellBarrierElementTest  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+WellLicense  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+WellLicense  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 WellPlanningWell  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 WellPlanningWell  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 WellPlanningWellbore  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID

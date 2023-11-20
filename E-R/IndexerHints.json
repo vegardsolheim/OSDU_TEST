@@ -518,6 +518,19 @@
     "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
   },
+  "osdu:wks:master-data--BusinessAssociate:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.PreviousStates[]": "object",
+    "data.Addresses[]": "object",
+    "data.Authorities[]": "object",
+    "data.Contacts[]": "object",
+    "data.Services[]": "object"
+  },
   "osdu:wks:master-data--CasingDesign:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested"
@@ -1695,6 +1708,19 @@
     "data.TestSteps[].ExpectedVolumesBledBack[]": "object",
     "data.TestSteps[].TestFluids[]": "object"
   },
+  "osdu:wks:master-data--WellLicense:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.LicenseConditions[]": "object",
+    "data.LicenseRemarks[]": "object",
+    "data.LicenseServices[]": "object",
+    "data.LicenseStates[]": "object",
+    "data.LicenseViolations[]": "object"
+  },
   "osdu:wks:master-data--WellPlanningWell:1.1.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -1874,6 +1900,9 @@
   "osdu:wks:reference-data--AdditiveType:1.0.1": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--AddressType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--AgreementType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -1899,6 +1928,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ArtificialLiftType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--AuthorityType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--AzimuthReferenceType:1.0.0": {
@@ -1944,6 +1976,15 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--BoundaryRelationType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--BusinessAssociateServiceQualityType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--BusinessAssociateServiceType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--BusinessAssociateStatusType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--CalculationMethodType:1.0.0": {
@@ -2429,6 +2470,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ObligationType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--OfficeType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--OperatingEnvironment:1.0.0": {
@@ -3043,6 +3087,42 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellInterestType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLicenseConditionType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLicenseServiceQualityType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLicenseServiceType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLicenseStatusClass:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLicenseStatusType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLicenseSubstance:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLicenseSubstanceLoss:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLicenseSubstanceLossType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLicenseViolationConsequenceType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLicenseViolationResolutionMethodClass:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLicenseViolationResolutionMethodType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLicenseViolationType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0": {

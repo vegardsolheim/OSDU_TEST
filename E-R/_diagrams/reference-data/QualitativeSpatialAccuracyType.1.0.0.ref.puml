@@ -41,6 +41,7 @@ Agreement  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 BHARun  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Basin  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 BoundaryFeature  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+BusinessAssociate  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 CasingDesign  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 ConnectedSourceDataJob  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 ConnectedSourceRegistryEntry  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
@@ -82,6 +83,7 @@ Well  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellActivity  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellActivityProgram  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellBarrierElementTest  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+WellLicense  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellPlanningWell  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellPlanningWellbore  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Wellbore  →  SpatialLocation.QualitativeSpatialAccuracyTypeID

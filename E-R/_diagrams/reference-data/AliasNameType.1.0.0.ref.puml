@@ -60,6 +60,7 @@ Agreement  →  NameAliases[].AliasNameTypeID
 BHARun  →  NameAliases[].AliasNameTypeID
 Basin  →  NameAliases[].AliasNameTypeID
 BoundaryFeature  →  NameAliases[].AliasNameTypeID
+BusinessAssociate  →  NameAliases[].AliasNameTypeID
 CasingDesign  →  NameAliases[].AliasNameTypeID
 ConnectedSourceDataJob  →  NameAliases[].AliasNameTypeID
 ConnectedSourceRegistryEntry  →  NameAliases[].AliasNameTypeID
@@ -101,6 +102,7 @@ Well  →  NameAliases[].AliasNameTypeID
 WellActivity  →  NameAliases[].AliasNameTypeID
 WellActivityProgram  →  NameAliases[].AliasNameTypeID
 WellBarrierElementTest  →  NameAliases[].AliasNameTypeID
+WellLicense  →  NameAliases[].AliasNameTypeID
 WellPlanningWell  →  NameAliases[].AliasNameTypeID
 WellPlanningWellbore  →  NameAliases[].AliasNameTypeID
 Wellbore  →  NameAliases[].AliasNameTypeID
@@ -116,6 +118,7 @@ ActivityStatus  →  NameAlias[].AliasNameTypeID
 ActivityType  →  NameAlias[].AliasNameTypeID
 AdditiveRole  →  NameAlias[].AliasNameTypeID
 AdditiveType  →  NameAlias[].AliasNameTypeID
+AddressType  →  NameAlias[].AliasNameTypeID
 AgreementType  →  NameAlias[].AliasNameTypeID
 AirborneClearanceMethod  →  NameAlias[].AliasNameTypeID
 AirborneInstrumentation  →  NameAlias[].AliasNameTypeID
@@ -125,6 +128,7 @@ AnisotropyType  →  NameAlias[].AliasNameTypeID
 AnnularFluidType  →  NameAlias[].AliasNameTypeID
 ArtefactRole  →  NameAlias[].AliasNameTypeID
 ArtificialLiftType  →  NameAlias[].AliasNameTypeID
+AuthorityType  →  NameAlias[].AliasNameTypeID
 AzimuthReferenceType  →  NameAlias[].AliasNameTypeID
 BasinType  →  NameAlias[].AliasNameTypeID
 BhaStatus  →  NameAlias[].AliasNameTypeID
@@ -138,6 +142,9 @@ BitReasonPulled  →  NameAlias[].AliasNameTypeID
 BitType  →  NameAlias[].AliasNameTypeID
 BottomHolePressureType  →  NameAlias[].AliasNameTypeID
 BoundaryRelationType  →  NameAlias[].AliasNameTypeID
+BusinessAssociateServiceQualityType  →  NameAlias[].AliasNameTypeID
+BusinessAssociateServiceType  →  NameAlias[].AliasNameTypeID
+BusinessAssociateStatusType  →  NameAlias[].AliasNameTypeID
 CalculationMethodType  →  NameAlias[].AliasNameTypeID
 CatalogMapStateType  →  NameAlias[].AliasNameTypeID
 CellShapeType  →  NameAlias[].AliasNameTypeID
@@ -280,6 +287,7 @@ OSDUJsonExtensions  →  NameAlias[].AliasNameTypeID
 OSDURegion  →  NameAlias[].AliasNameTypeID
 ObjectiveType  →  NameAlias[].AliasNameTypeID
 ObligationType  →  NameAlias[].AliasNameTypeID
+OfficeType  →  NameAlias[].AliasNameTypeID
 OperatingEnvironment  →  NameAlias[].AliasNameTypeID
 OrderingCriteriaType  →  NameAlias[].AliasNameTypeID
 OrganisationType  →  NameAlias[].AliasNameTypeID
@@ -447,6 +455,18 @@ WellBusinessIntentionOutcome  →  NameAlias[].AliasNameTypeID
 WellCondition  →  NameAlias[].AliasNameTypeID
 WellFluidDirection  →  NameAlias[].AliasNameTypeID
 WellInterestType  →  NameAlias[].AliasNameTypeID
+WellLicenseConditionType  →  NameAlias[].AliasNameTypeID
+WellLicenseServiceQualityType  →  NameAlias[].AliasNameTypeID
+WellLicenseServiceType  →  NameAlias[].AliasNameTypeID
+WellLicenseStatusClass  →  NameAlias[].AliasNameTypeID
+WellLicenseStatusType  →  NameAlias[].AliasNameTypeID
+WellLicenseSubstance  →  NameAlias[].AliasNameTypeID
+WellLicenseSubstanceLoss  →  NameAlias[].AliasNameTypeID
+WellLicenseSubstanceLossType  →  NameAlias[].AliasNameTypeID
+WellLicenseViolationConsequenceType  →  NameAlias[].AliasNameTypeID
+WellLicenseViolationResolutionMethodClass  →  NameAlias[].AliasNameTypeID
+WellLicenseViolationResolutionMethodType  →  NameAlias[].AliasNameTypeID
+WellLicenseViolationType  →  NameAlias[].AliasNameTypeID
 WellLogSamplingDomainType  →  NameAlias[].AliasNameTypeID
 WellProductType  →  NameAlias[].AliasNameTypeID
 WellRole  →  NameAlias[].AliasNameTypeID

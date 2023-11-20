@@ -41,6 +41,7 @@ Agreement  →  SpatialLocation.SpatialParameterTypeID
 BHARun  →  SpatialLocation.SpatialParameterTypeID
 Basin  →  SpatialLocation.SpatialParameterTypeID
 BoundaryFeature  →  SpatialLocation.SpatialParameterTypeID
+BusinessAssociate  →  SpatialLocation.SpatialParameterTypeID
 CasingDesign  →  SpatialLocation.SpatialParameterTypeID
 ConnectedSourceDataJob  →  SpatialLocation.SpatialParameterTypeID
 ConnectedSourceRegistryEntry  →  SpatialLocation.SpatialParameterTypeID
@@ -82,6 +83,7 @@ Well  →  SpatialLocation.SpatialParameterTypeID
 WellActivity  →  SpatialLocation.SpatialParameterTypeID
 WellActivityProgram  →  SpatialLocation.SpatialParameterTypeID
 WellBarrierElementTest  →  SpatialLocation.SpatialParameterTypeID
+WellLicense  →  SpatialLocation.SpatialParameterTypeID
 WellPlanningWell  →  SpatialLocation.SpatialParameterTypeID
 WellPlanningWellbore  →  SpatialLocation.SpatialParameterTypeID
 Wellbore  →  SpatialLocation.SpatialParameterTypeID

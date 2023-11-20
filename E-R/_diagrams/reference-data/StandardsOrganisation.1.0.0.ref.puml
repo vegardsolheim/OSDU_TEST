@@ -60,6 +60,7 @@ Agreement  →  NameAliases[].DefinitionOrganisationID
 BHARun  →  NameAliases[].DefinitionOrganisationID
 Basin  →  NameAliases[].DefinitionOrganisationID
 BoundaryFeature  →  NameAliases[].DefinitionOrganisationID
+BusinessAssociate  →  NameAliases[].DefinitionOrganisationID
 CasingDesign  →  NameAliases[].DefinitionOrganisationID
 ConnectedSourceDataJob  →  NameAliases[].DefinitionOrganisationID
 ConnectedSourceRegistryEntry  →  NameAliases[].DefinitionOrganisationID
@@ -101,6 +102,7 @@ Well  →  NameAliases[].DefinitionOrganisationID
 WellActivity  →  NameAliases[].DefinitionOrganisationID
 WellActivityProgram  →  NameAliases[].DefinitionOrganisationID
 WellBarrierElementTest  →  NameAliases[].DefinitionOrganisationID
+WellLicense  →  NameAliases[].DefinitionOrganisationID
 WellPlanningWell  →  NameAliases[].DefinitionOrganisationID
 WellPlanningWellbore  →  NameAliases[].DefinitionOrganisationID
 Wellbore  →  NameAliases[].DefinitionOrganisationID
@@ -116,6 +118,7 @@ ActivityStatus  →  NameAlias[].DefinitionOrganisationID
 ActivityType  →  NameAlias[].DefinitionOrganisationID
 AdditiveRole  →  NameAlias[].DefinitionOrganisationID
 AdditiveType  →  NameAlias[].DefinitionOrganisationID
+AddressType  →  NameAlias[].DefinitionOrganisationID
 AgreementType  →  NameAlias[].DefinitionOrganisationID
 AirborneClearanceMethod  →  NameAlias[].DefinitionOrganisationID
 AirborneInstrumentation  →  NameAlias[].DefinitionOrganisationID
@@ -125,6 +128,7 @@ AnisotropyType  →  NameAlias[].DefinitionOrganisationID
 AnnularFluidType  →  NameAlias[].DefinitionOrganisationID
 ArtefactRole  →  NameAlias[].DefinitionOrganisationID
 ArtificialLiftType  →  NameAlias[].DefinitionOrganisationID
+AuthorityType  →  NameAlias[].DefinitionOrganisationID
 AzimuthReferenceType  →  NameAlias[].DefinitionOrganisationID
 BasinType  →  NameAlias[].DefinitionOrganisationID
 BhaStatus  →  NameAlias[].DefinitionOrganisationID
@@ -138,6 +142,9 @@ BitReasonPulled  →  NameAlias[].DefinitionOrganisationID
 BitType  →  NameAlias[].DefinitionOrganisationID
 BottomHolePressureType  →  NameAlias[].DefinitionOrganisationID
 BoundaryRelationType  →  NameAlias[].DefinitionOrganisationID
+BusinessAssociateServiceQualityType  →  NameAlias[].DefinitionOrganisationID
+BusinessAssociateServiceType  →  NameAlias[].DefinitionOrganisationID
+BusinessAssociateStatusType  →  NameAlias[].DefinitionOrganisationID
 CalculationMethodType  →  NameAlias[].DefinitionOrganisationID
 CatalogMapStateType  →  NameAlias[].DefinitionOrganisationID
 CellShapeType  →  NameAlias[].DefinitionOrganisationID
@@ -280,6 +287,7 @@ OSDUJsonExtensions  →  NameAlias[].DefinitionOrganisationID
 OSDURegion  →  NameAlias[].DefinitionOrganisationID
 ObjectiveType  →  NameAlias[].DefinitionOrganisationID
 ObligationType  →  NameAlias[].DefinitionOrganisationID
+OfficeType  →  NameAlias[].DefinitionOrganisationID
 OperatingEnvironment  →  NameAlias[].DefinitionOrganisationID
 OrderingCriteriaType  →  NameAlias[].DefinitionOrganisationID
 OrganisationType  →  NameAlias[].DefinitionOrganisationID
@@ -447,6 +455,18 @@ WellBusinessIntentionOutcome  →  NameAlias[].DefinitionOrganisationID
 WellCondition  →  NameAlias[].DefinitionOrganisationID
 WellFluidDirection  →  NameAlias[].DefinitionOrganisationID
 WellInterestType  →  NameAlias[].DefinitionOrganisationID
+WellLicenseConditionType  →  NameAlias[].DefinitionOrganisationID
+WellLicenseServiceQualityType  →  NameAlias[].DefinitionOrganisationID
+WellLicenseServiceType  →  NameAlias[].DefinitionOrganisationID
+WellLicenseStatusClass  →  NameAlias[].DefinitionOrganisationID
+WellLicenseStatusType  →  NameAlias[].DefinitionOrganisationID
+WellLicenseSubstance  →  NameAlias[].DefinitionOrganisationID
+WellLicenseSubstanceLoss  →  NameAlias[].DefinitionOrganisationID
+WellLicenseSubstanceLossType  →  NameAlias[].DefinitionOrganisationID
+WellLicenseViolationConsequenceType  →  NameAlias[].DefinitionOrganisationID
+WellLicenseViolationResolutionMethodClass  →  NameAlias[].DefinitionOrganisationID
+WellLicenseViolationResolutionMethodType  →  NameAlias[].DefinitionOrganisationID
+WellLicenseViolationType  →  NameAlias[].DefinitionOrganisationID
 WellLogSamplingDomainType  →  NameAlias[].DefinitionOrganisationID
 WellProductType  →  NameAlias[].DefinitionOrganisationID
 WellRole  →  NameAlias[].DefinitionOrganisationID
