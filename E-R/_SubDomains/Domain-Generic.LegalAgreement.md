@@ -13,6 +13,15 @@
 ## Types Governed by the "Legal Agreement" Data Domain
 
 * **master-data--Agreement** &mdash; [osdu:wks:master-data--Agreement:1.1.0](../master-data/Agreement.1.1.0.md)<br>_A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data._
+* **master-data--WellLicense** &mdash; [osdu:wks:master-data--WellLicense:1.0.0](../master-data/WellLicense.1.0.0.md)<br>_The relationship between a well license and the geographic or geopolitical areas that contain this license provides useful insight into which legislation may be relevant, what environmental controls may be in place, what citizens require notification and more.  This subset primarily provides a place to describe the intersections between the license and areas._
+
+[Back to TOC](#TOC)
+
+---
+
+## Types Consumed by the "Legal Agreement" Data Domain
+
+* **master-data--BusinessAssociate** &mdash; [osdu:wks:master-data--BusinessAssociate:1.0.0](../master-data/BusinessAssociate.1.0.0.md)<br>_A legal or administrative body, person, institution, or company, or any of its divisions._
 
 [Back to TOC](#TOC)
 
