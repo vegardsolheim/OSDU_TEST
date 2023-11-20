@@ -32,7 +32,7 @@ class "Wellbore" <<master-data>>
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
-"data.ViolationConsequenceTypeID" → WellLicenseViolationConsequenceType
+"data.ViolationConsequenceTypeIDs[]" → WellLicenseViolationConsequenceType
 "data.ViolationResolutionMethodTypeIDs[]" → WellLicenseViolationResolutionMethodType
 "data.ViolationTypeID" → WellLicenseViolationType
 }

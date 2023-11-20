@@ -18,6 +18,19 @@ The relationship between a well license and the geographic or geopolitical areas
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for master-data--WellLicense
+
+* Governing Domain: &rarr; [Generic LegalAgreement](../_SubDomains/Domain-Generic.LegalAgreement.md)
+* Consuming Domains:
+  * &rarr; [Well](../_SubDomains/Domain-Well.md)
+  * &rarr; [Well Well](../_SubDomains/Domain-Well.Well.md)
+  * &rarr; [Well Wellbore](../_SubDomains/Domain-Well.Wellbore.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams WellLicense
 
 

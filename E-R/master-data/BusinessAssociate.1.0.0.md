@@ -18,6 +18,16 @@ A legal or administrative body, person, institution, or company, or any of its d
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for master-data--BusinessAssociate
+
+* Governing Domain: &rarr; [Generic Organisation](../_SubDomains/Domain-Generic.Organisation.md)
+* Consuming Domains: &rarr; [Generic LegalAgreement](../_SubDomains/Domain-Generic.LegalAgreement.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams BusinessAssociate
 
 

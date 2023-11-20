@@ -111,11 +111,9 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.LicenseServices[].ServiceQualityTypeID" → WellLicenseServiceQualityType
 "data.LicenseServices[].ServiceTypeID" → WellLicenseServiceType
 ==
-"data.LicenseStates[].LicenseStatusTypeD" → WellLicenseStatusType
+"data.LicenseStates[].LicenseStatusTypeID" → WellLicenseStatusType
 ==
-"data.LicenseStatusTypeID" → WellLicenseStatusType
-==
-"data.LicenseViolations[].ViolationConsequenceTypeID" → WellLicenseViolationConsequenceType
+"data.LicenseViolations[].ViolationConsequenceTypeIDs[]" → WellLicenseViolationConsequenceType
 "data.LicenseViolations[].ViolationResolutionMethodTypeIDs[]" → WellLicenseViolationResolutionMethodType
 "data.LicenseViolations[].ViolationTypeID" → WellLicenseViolationType
 ==

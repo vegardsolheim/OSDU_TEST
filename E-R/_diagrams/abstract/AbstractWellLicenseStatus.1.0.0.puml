@@ -34,7 +34,7 @@ class "Wellbore" <<master-data>>
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
-"data.LicenseStatusTypeD" → WellLicenseStatusType
+"data.LicenseStatusTypeID" → WellLicenseStatusType
 }
 "AbstractWellLicenseStatus" .up.> "Reference Data Relationships"
 }

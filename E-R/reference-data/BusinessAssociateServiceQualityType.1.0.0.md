@@ -130,9 +130,9 @@ Service Quality is the perspective of the customer on the reliability or other f
 # Reference Values for BusinessAssociateServiceQualityType.1.0.0
 
 * Status: Authoring
-* Governance: Missing
+* Governance: LOCAL
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [BusinessAssociateServiceQualityType](../../ReferenceValues/Manifests/reference-data/Missing/BusinessAssociateServiceQualityType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [BusinessAssociateServiceQualityType](../../ReferenceValues/Manifests/reference-data/LOCAL/BusinessAssociateServiceQualityType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [BusinessAssociateServiceQualityType.1.0.0.xlsx](../../ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--BusinessAssociateServiceQualityType:`|Code|Name|Alias|Description|Source|CommitDate|
