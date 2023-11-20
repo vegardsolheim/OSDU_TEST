@@ -63,6 +63,7 @@ There are 314 configurations defined.
 |[osdu:wks:master-data--ReferenceLevel:1.1.0](master-data/ReferenceLevel.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Reservoir:1.0.0](master-data/Reservoir.1.0.0.json)|**Customized**|
 |[osdu:wks:master-data--Reservoir:1.1.0](master-data/Reservoir.1.1.0.json)|_Default_|
+|[osdu:wks:master-data--Reservoir:1.2.0](master-data/Reservoir.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--ReservoirSegment:1.0.0](master-data/ReservoirSegment.1.0.0.json)|**Customized**|
 |[osdu:wks:master-data--ReservoirSegment:1.1.0](master-data/ReservoirSegment.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Rig:1.1.0](master-data/Rig.1.1.0.json)|_Default_|
@@ -115,6 +116,7 @@ There are 314 configurations defined.
 |[osdu:wks:reference-data--ActivityType:1.0.1](reference-data/ActivityType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--AdditiveType:1.0.1](reference-data/AdditiveType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--BitType:1.0.1](reference-data/BitType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--BitType:1.0.2](reference-data/BitType.1.0.2.json)|_Default_|
 |[osdu:wks:reference-data--ChronoStratigraphy:1.1.0](reference-data/ChronoStratigraphy.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--ConventionalCoreType:1.0.1](reference-data/ConventionalCoreType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0](reference-data/CoordinateReferenceSystem.1.1.0.json)|_Default_|
@@ -258,6 +260,7 @@ There are 314 configurations defined.
 |[osdu:wks:work-product-component--SeismicBinGrid:1.3.0](work-product-component/SeismicBinGrid.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicFault:1.1.0](work-product-component/SeismicFault.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicFault:1.2.0](work-product-component/SeismicFault.1.2.0.json)|_Default_|
+|[osdu:wks:work-product-component--SeismicFault:1.3.0](work-product-component/SeismicFault.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicFieldTraceData:1.1.0](work-product-component/SeismicFieldTraceData.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicHorizon:1.1.0](work-product-component/SeismicHorizon.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicHorizon:1.2.0](work-product-component/SeismicHorizon.1.2.0.json)|_Default_|

@@ -44,6 +44,8 @@ Basin  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 Basin  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 BoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 BoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+BusinessAssociate  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+BusinessAssociate  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 CasingDesign  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 ConnectedSourceDataJob  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
@@ -58,6 +60,8 @@ Field  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 Field  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 FluidsProgram  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 FluidsProgram  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+FluidsReport  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+FluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 GeometricTargetSet  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
@@ -70,6 +74,8 @@ IsolatedInterval  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusT
 IsolatedInterval  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 ModelFeature  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 ModelFeature  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+OperationsReport  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+OperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 Organisation  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 Organisation  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 PerforationInterval  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
@@ -112,14 +118,6 @@ StorageFacility  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTy
 StorageFacility  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 SurveyProgram  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 SurveyProgram  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
-TubularAssembly  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
-TubularAssembly  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
-TubularComponent  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
-TubularComponent  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
-TubularExternalComponent  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
-TubularExternalComponent  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
-TubularUmbilical  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
-TubularUmbilical  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 UserProfile  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 UserProfile  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 Well  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
@@ -130,10 +128,8 @@ WellActivityProgram  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStat
 WellActivityProgram  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
-WellFluidsReport  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
-WellFluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
-WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
-WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+WellLicense  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+WellLicense  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 WellPlanningWell  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 WellPlanningWell  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 WellPlanningWellbore  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
@@ -278,12 +274,8 @@ VelocityModeling  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusT
 VelocityModeling  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 VoidageGroupInterpretation  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 VoidageGroupInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
-WellFluidsReport  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
-WellFluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 WellLog  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 WellLog  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
-WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
-WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 WellboreIntervalSet  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 WellboreIntervalSet  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 WellboreMarkerSet  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID

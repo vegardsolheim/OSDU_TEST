@@ -343,6 +343,8 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalReferenceEntityID | one |  |
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWellLicenseStatus.1.0.0](../abstract/AbstractWellLicenseStatus.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [AbstractWellLicenseViolation.1.0.0](../abstract/AbstractWellLicenseViolation.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
@@ -351,12 +353,9 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [ActivityPlan.1.2.0](ActivityPlan.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [BHARun.1.0.0](BHARun.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [BHARun.1.1.0](BHARun.1.1.0.md) | WellboreID | one |  |
-| Referred to by | [BHARun.1.2.0](BHARun.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [CasingDesign.1.0.0](CasingDesign.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [CasingDesign.1.1.0](CasingDesign.1.1.0.md) | WellboreID | one |  |
-| Referred to by | [CasingDesign.1.2.0](CasingDesign.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | WellboreID | one |  |
-| Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [Coring.1.0.0](Coring.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [Coring.1.1.0](Coring.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
@@ -368,7 +367,6 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [EvaluationPlan.1.1.0](EvaluationPlan.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [FluidsProgram.1.1.0](FluidsProgram.1.1.0.md) | WellboreID | one |  |
-| Referred to by | [FluidsProgram.1.2.0](FluidsProgram.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [FluidsReport.1.0.0](FluidsReport.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [FluidsReport.1.1.0](FluidsReport.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [FluidsReport.1.2.0](FluidsReport.1.2.0.md) | WellboreID | one |  |
@@ -404,7 +402,6 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [PerforationInterval.1.1.0](PerforationInterval.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [PerforationJob.1.0.0](PerforationJob.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PerforationJob.1.1.0](PerforationJob.1.1.0.md) | WellboreID | one |  |
-| Referred to by | [PerforationJob.1.2.0](PerforationJob.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -444,19 +441,15 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [TubularAssembly.1.1.0](../work-product-component/TubularAssembly.1.1.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularAssembly.1.2.0](../work-product-component/TubularAssembly.1.2.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularAssembly.1.3.0](../work-product-component/TubularAssembly.1.3.0.md) | ParentWellboreID | one |  |
-| Referred to by | [TubularAssembly.2.0.0](TubularAssembly.2.0.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularComponent.1.1.0](../work-product-component/TubularComponent.1.1.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularComponent.1.2.0](../work-product-component/TubularComponent.1.2.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularComponent.1.3.0](../work-product-component/TubularComponent.1.3.0.md) | ParentWellboreID | one |  |
-| Referred to by | [TubularComponent.2.0.0](TubularComponent.2.0.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularExternalComponent.1.0.0](../work-product-component/TubularExternalComponent.1.0.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularExternalComponent.1.1.0](../work-product-component/TubularExternalComponent.1.1.0.md) | ParentWellboreID | one |  |
-| Referred to by | [TubularExternalComponent.2.0.0](TubularExternalComponent.2.0.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularUmbilical.1.0.0](../work-product-component/TubularUmbilical.1.0.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularUmbilical.1.1.0](../work-product-component/TubularUmbilical.1.1.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularUmbilical.1.2.0](../work-product-component/TubularUmbilical.1.2.0.md) | ParentWellboreID | one |  |
-| Referred to by | [TubularUmbilical.2.0.0](TubularUmbilical.2.0.0.md) | ParentWellboreID | one |  |
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases[].WellboreID | many (as array) |  |
 | Referred to by | [WellActivityProgram.1.1.0](WellActivityProgram.1.1.0.md) | Phases[].WellboreID | many (as array) |  |
 | Referred to by | [Wellbore.1.0.0](Wellbore.1.0.0.md) | KickOffWellbore | one |  |
@@ -467,7 +460,6 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [Wellbore.1.4.0](Wellbore.1.4.0.md) | KickOffWellbore | one |  |
 | Referred to by | [WellboreArchitecture.1.0.0](WellboreArchitecture.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreArchitecture.1.1.0](WellboreArchitecture.1.1.0.md) | WellboreID | one |  |
-| Referred to by | [WellboreArchitecture.1.2.0](WellboreArchitecture.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreIntervalSet.1.0.0](../work-product-component/WellboreIntervalSet.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreIntervalSet.1.1.0](../work-product-component/WellboreIntervalSet.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreIntervalSet.1.2.0](../work-product-component/WellboreIntervalSet.1.2.0.md) | WellboreID | one |  |
@@ -484,14 +476,12 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreTrajectory.1.2.0](../work-product-component/WellboreTrajectory.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreTrajectory.1.3.0](../work-product-component/WellboreTrajectory.1.3.0.md) | WellboreID | one |  |
-| Referred to by | [WellFluidsReport.2.0.0](../work-product-component/WellFluidsReport.2.0.0.md) | WellboreID | one |  |
+| Referred to by | [WellLicense.1.0.0](WellLicense.1.0.0.md) | ApprovedWellboreIDs[] | many (as array) |  |
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | WellboreID | one |  |
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | WellboreID | one |  |
-| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | OperationsActivity[].WellboreID | many (as array) |  |
-| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | WellboreID | one |  |
 | Side-Car extension | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | WellboreID | one |  |
 | Side-Car extension | [WellPlanningWellbore.1.1.0](WellPlanningWellbore.1.1.0.md) | WellboreID | one |  |
 

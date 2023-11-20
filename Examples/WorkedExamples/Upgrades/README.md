@@ -7,7 +7,8 @@
 ## Schema Upgrades
 
 OSDU uses JOLT record transformation operations as upgrade specifications. The specifications are defaulted to updating 
-the kind. Any further specifications must be hand-crafted.
+the kind. Any further specifications must be hand-crafted. The specifications are consumed by the 
+[**Schema Upgrade** helper service](https://community.opengroup.org/osdu/platform/system/reference/schema-upgrade).
 
 ### JOLT Configurations for `WellboreMarkerSet:1.2.0` (Default)
 

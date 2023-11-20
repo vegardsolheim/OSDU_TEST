@@ -24,9 +24,21 @@ skinparam class {
 }
 package "StratigraphicColumn Referenced-by View" <<rectangle>>
 {
-class "<size:16>StratigraphicColumn</size>" as StratigraphicColumn <<work-product-component>>
+class "<size:24>StratigraphicColumn</size>" as StratigraphicColumn <<work-product-component>>
 left to right direction
 class "StratigraphicColumn" <<work-product-component>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractWellLicenseCondition" <<abstract>> {
+WellLicense  →  LicenseConditions[].StratigraphicColumnID
+}
+}
+package "master-data Entities" as MasterData <<frame>>
+{
+class "WellLicense" <<master-data>> {
+StratigraphicColumnID
+}
+}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "EarthModelInterpretation" <<work-product-component>> {
@@ -39,7 +51,9 @@ class "WellboreMarkerSet" <<work-product-component>> {
 StratigraphicColumnID
 }
 }
-"WorkProductComponent" -->  "StratigraphicColumn" 
+"Abstract" -->  "StratigraphicColumn"
+"MasterData" -->  "StratigraphicColumn"
+"WorkProductComponent" -->  "StratigraphicColumn"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "StratigraphicColumn" -right-|>  "AbstractWPCGroupType"
 }

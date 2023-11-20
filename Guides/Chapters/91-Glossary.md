@@ -52,6 +52,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Activity Template Arc**<br>
   (OSDU entity type **ActivityTemplateArc** in group-type master-data) Description: _An 'arc' establishing a link between ActivityTemplate output and input parameters._<br>
     &rarr; _OSDU types/schemas:_ [master-data--ActivityTemplateArc](../../E-R/master-data/ActivityTemplateArc.1.1.0.md)
+<a name="additionalProperties"></a>
+* **additionalProperties**<br>
+  (JSON Schema) OSDU schemas are generally permissive with regards to additional properties in Storage records. Details and recommendations in the Usage Guide Introduction.<br>
+    &rarr; _Schema Usage Guide:_ [1.4 Trade-offs](01-Introduction.md#14-trade-offs)
 <a name="Additive-Role"></a>
 * **Additive Role**<br>
   (OSDU entity type **AdditiveRole** in group-type reference-data) Description: _The chief purpose or reason for adding a substance to a fluid used in a downhole operation._<br>
@@ -60,6 +64,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Additive Type**<br>
   (OSDU entity type **AdditiveType** in group-type reference-data) Description: _A liquid, solid or gaseous substance used to manipulate the function or properties of a fluid._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--AdditiveType](../../E-R/reference-data/AdditiveType.1.0.1.md)
+<a name="Address-Type"></a>
+* **Address Type**<br>
+  (OSDU entity type **AddressType** in group-type reference-data) Description: _Descriptive phrase that classifies the address type (HomeAddress, BusinessAddress, BillingAddress, ShippingAddress)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--AddressType](../../E-R/reference-data/AddressType.1.0.0.md)
 <a name="Agreement"></a>
 * **Agreement**<br>
   (OSDU entity type **Agreement** in group-type master-data) Description: _A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data._<br>
@@ -130,6 +138,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Associated State**<br>
   (GeoPoliticalEntityType) Area governed by a Associated State-like related system. Associated State is represented as GeoPoliticalEntityType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.1.0.md)
+<a name="Authority-Type"></a>
+* **Authority Type**<br>
+  (OSDU entity type **AuthorityType** in group-type reference-data) Description: _The type of authority given to a business associate, often an employee of a company. Authority may be extended for purchase authorizations, to sign contracts or to enter into negotiations etc._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--AuthorityType](../../E-R/reference-data/AuthorityType.1.0.0.md)
 <a name="Autonomous-Community"></a>
 * **Autonomous Community**<br>
   (GeoPoliticalEntityType) Area governed by a Autonomous Community-like related system. Autonomous Community is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -202,7 +214,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Bit-Type"></a>
 * **Bit Type**<br>
   (OSDU entity type **BitType** in group-type reference-data) Description: _The general type of drilling bit used to create a wellbore interval._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--BitType](../../E-R/reference-data/BitType.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--BitType](../../E-R/reference-data/BitType.1.0.2.md)
 <a name="Borehole"></a>
 * **Borehole**<br>
   (Wellbore) Borehole is a subset of Wellbore. Borehole is represented as Wellbore in OSDU.
@@ -218,6 +230,22 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Boundary Relation Type**<br>
   (OSDU entity type **BoundaryRelationType** in group-type reference-data) Description: _Describes the boundary relation of a body with surrounding stratigraphic units: unconformable, conformable_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--BoundaryRelationType](../../E-R/reference-data/BoundaryRelationType.1.0.0.md)
+<a name="Business-Associate"></a>
+* **Business Associate**<br>
+  (OSDU entity type **BusinessAssociate** in group-type master-data) Description: _A legal or administrative body, person, institution, or company, or any of its divisions._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--BusinessAssociate](../../E-R/master-data/BusinessAssociate.1.0.0.md)
+<a name="Business-Associate-Service-Quality-Type"></a>
+* **Business Associate Service Quality Type**<br>
+  (OSDU entity type **BusinessAssociateServiceQualityType** in group-type reference-data) Description: _Service Quality is the perspective of the customer on the reliability or other factors about the performance of a business associate._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BusinessAssociateServiceQualityType](../../E-R/reference-data/BusinessAssociateServiceQualityType.1.0.0.md)
+<a name="Business-Associate-Service-Type"></a>
+* **Business Associate Service Type**<br>
+  (OSDU entity type **BusinessAssociateServiceType** in group-type reference-data) Description: _The service that a business associate provides. For example well logging, drilling, application development._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BusinessAssociateServiceType](../../E-R/reference-data/BusinessAssociateServiceType.1.0.0.md)
+<a name="Business-Associate-Status-Type"></a>
+* **Business Associate Status Type**<br>
+  (OSDU entity type **BusinessAssociateStatusType** in group-type reference-data) Description: _The current status of the Business Associate, such as Active, In Receivership, Sold, Merged._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BusinessAssociateStatusType](../../E-R/reference-data/BusinessAssociateStatusType.1.0.0.md)
 
 Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
@@ -506,7 +534,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Coordinate-Reference-System-CRS"></a>
 * **Coordinate Reference System (CRS)**
   * **Coordinate Reference System (CRS)**<br>
-    (IOGP/EPSG) Coordinate system that is related to an object by a datum.      1. Note: for 'geodetic datum' and 'vertical datum', the object will be the Earth.      2. Note: 'coordinate reference system' is normally abbreviated to CRS.      3. Note: types of CRS distinguished in ISO 19111 are: 'geodetic CRS', 'projected CRS', 'vertical CRS', and 'engineering CRS'. In the EPSG Dataset 'geodetic CRS' is sub-divided into 'geocentric CRS', 'geographic 3D CRS', and 'geographic 2D CRS'.
+    (IOGP/EPSG) Coordinate system that is related to an object by a datum.
+      1. Note: for 'geodetic datum' and 'vertical datum', the object will be the Earth.
+      2. Note: 'coordinate reference system' is normally abbreviated to CRS.
+      3. Note: types of CRS distinguished in ISO 19111 are: 'geodetic CRS', 'projected CRS', 'vertical CRS', and 'engineering CRS'. In the EPSG Dataset 'geodetic CRS' is sub-divided into 'geocentric CRS', 'geographic 3D CRS', and 'geographic 2D CRS'.
   * **Coordinate Reference System (CRS)**<br>
     (OSDU) Along the IOGP/EPSG definition of Coordinate Reference System, in OSDU represented as a reference-data schema and their values or records.<br>
       &rarr; _Schema Usage Guide:_ [4.3.3 Conventions for CoordinateReferenceSystem and CoordinateTransformation](04-FrameOfReference.md#433-conventions-for-coordinatereferencesystem-and-coordinatetransformation)   <br>&rarr; _OSDU types/schemas:_ [reference-data--CoordinateReferenceSystem](../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md)
@@ -737,6 +768,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Experimental Schemas**<br>
   (OSDU Data Definition) In rare cases, OSDU publishes schemas in experimental state. The major semantic version number is in these cases "0". The schema state will remain as `DEVELOPMENT`, allowing in-place updates.<br>
     &rarr; _Schema Usage Guide:_ [6.1.2 Record `kind`](06-LifecycleProperties.md#612-record-kind)
+<a name="Extensibility-of-Schemas"></a>
+* **Extensibility of Schemas**<br>
+  (OSDU) OSDU schemas support extensions, however, without discoverability unless using custom schemas. Recommendations in the Usage Guide Introduction.<br>
+    &rarr; _Schema Usage Guide:_ [1.4.1 Extensions](01-Introduction.md#141-extensions)
 <a name="External-Catalog-Namespace"></a>
 * **External Catalog Namespace**<br>
   (OSDU entity type **ExternalCatalogNamespace** in group-type reference-data) Description: _A namespace for a group of catalog records. This is used in conjunction with external catalogs to group records of a particular kind belonging together to achieve unique code and name look-ups._<br>
@@ -1557,6 +1592,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Obligation Type**<br>
   (OSDU entity type **ObligationType** in group-type reference-data) Description: _An article or clause [OSDU calls this Obligation Type] that introduces a condition or term which the fulfillment of an agreement depends (provides operational and/or earning requirements) A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ObligationType](../../E-R/reference-data/ObligationType.1.0.0.md)
+<a name="Office-Type"></a>
+* **Office Type**<br>
+  (OSDU entity type **OfficeType** in group-type reference-data) Description: _A list specifying the kind of office such as  branch office, head office, laboratory, etc._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--OfficeType](../../E-R/reference-data/OfficeType.1.0.0.md)
 <a name="Oil-Sands"></a>
 * **Oil Sands**<br>
   (PlayType) An intention or development to produce bitumen or very heavy oil from a sand reservoir. Oil Sands is represented as PlayType in OSDU.<br>
@@ -1982,7 +2021,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Reservoir"></a>
 * **Reservoir**<br>
   (OSDU entity type **Reservoir** in group-type master-data) Description: _A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--Reservoir](../../E-R/master-data/Reservoir.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--Reservoir](../../E-R/master-data/Reservoir.1.2.0.md)
 <a name="Reservoir-Compartment-Interpretation"></a>
 * **Reservoir Compartment Interpretation**<br>
   (OSDU entity type **ReservoirCompartmentInterpretation** in group-type work-product-component) Description: _A portion of a reservoir rock which is differentiated laterally from other portions of the same reservoir stratum. This differentiation could be due to being in a different fault block or a different channel or other stratigraphic or structural aspect. A reservoir compartment may or may not be in contact with other reservoir compartments._<br>
@@ -2234,6 +2273,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Schema"></a>
 * **Schema**<br>
   A data/metadata model expressed as JSON schema for a type of data, i.e. a `kind`. The phrase 'standardized schema' is used to emphasize that all instances of a given type of data content associate with (conform with) the same schema. In other words, data content can be read and understood based on the associated schema, including to understand and/or process data for loading, ingestion, indexing, as well as direct search/discovery and delivery/consumption.
+<a name="Schema-Extensibility"></a>
+* **Schema Extensibility**<br>
+  (OSDU) OSDU schemas support extensions, however, without discoverability unless using custom schemas. Recommendations in the Usage Guide Introduction.<br>
+    &rarr; _Schema Usage Guide:_ [1.4.1 Extensions](01-Introduction.md#141-extensions)
 <a name="Schema-Format-Type"></a>
 * **Schema Format Type**<br>
   (OSDU entity type **SchemaFormatType** in group-type reference-data) Description: _Used to describe the type of schema formats._<br>
@@ -2308,7 +2351,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Seismic-Fault"></a>
 * **Seismic Fault**<br>
   (OSDU entity type **SeismicFault** in group-type work-product-component) Description: _A representation of a single fault picked on the basis of seismic data. The record carries information about the seismic geometry context. It can be part of an UnsealedSurfaceFramework._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--SeismicFault](../../E-R/work-product-component/SeismicFault.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--SeismicFault](../../E-R/work-product-component/SeismicFault.1.3.0.md)
 <a name="Seismic-Fault-Type"></a>
 * **Seismic Fault Type**<br>
   (OSDU entity type **SeismicFaultType** in group-type reference-data) Description: _The geological type of fault that creates a seismic reflection._<br>
@@ -2916,6 +2959,58 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Interest Type**<br>
   (OSDU entity type **WellInterestType** in group-type reference-data) Description: _Well Business Interest [Well Interest Type] describes whether a company currently considers a well entity or its data to be a real or planned asset, and if so, the nature of and motivation for that company's interest._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellInterestType](../../E-R/reference-data/WellInterestType.1.0.0.md)
+<a name="Well-License"></a>
+* **Well License**<br>
+  (OSDU entity type **WellLicense** in group-type master-data) Description: _The relationship between a well license and the geographic or geopolitical areas that contain this license provides useful insight into which legislation may be relevant, what environmental controls may be in place, what citizens require notification and more.  This subset primarily provides a place to describe the intersections between the license and areas._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--WellLicense](../../E-R/master-data/WellLicense.1.0.0.md)
+<a name="Well-License-Condition-Type"></a>
+* **Well License Condition Type**<br>
+  (OSDU entity type **WellLicenseConditionType** in group-type reference-data) Description: _The type of condition applied to the well license, such as flaring rate, venting rate, production rate, H2S content limit, emissions etc._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseConditionType](../../E-R/reference-data/WellLicenseConditionType.1.0.0.md)
+<a name="Well-License-Service-Quality-Type"></a>
+* **Well License Service Quality Type**<br>
+  (OSDU entity type **WellLicenseServiceQualityType** in group-type reference-data) Description: _Service Quality is the perspective of the customer on the reliability or other factors about the performance of a business associate in the context of a Well License._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseServiceQualityType](../../E-R/reference-data/WellLicenseServiceQualityType.1.0.0.md)
+<a name="Well-License-Service-Type"></a>
+* **Well License Service Type**<br>
+  (OSDU entity type **WellLicenseServiceType** in group-type reference-data) Description: _These services are specific to the license and its management._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseServiceType](../../E-R/reference-data/WellLicenseServiceType.1.0.0.md)
+<a name="Well-License-Status-Class"></a>
+* **Well License Status Class**<br>
+  (OSDU entity type **WellLicenseStatusClass** in group-type reference-data) Description: _Status often serves as a shortcut to summarize information derived from one or more data systems. They may also imply legal or regulatory conditions or stipulations or serve as triggers for certain kinds of obligations._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseStatusClass](../../E-R/reference-data/WellLicenseStatusClass.1.0.0.md)
+<a name="Well-License-Status-Type"></a>
+* **Well License Status Type**<br>
+  (OSDU entity type **WellLicenseStatusType** in group-type reference-data) Description: _Some status information is permanent or semipermanent. Other status information may indicate where a specific data object is on a life cycle, workflow or business process._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseStatusType](../../E-R/reference-data/WellLicenseStatusType.1.0.0.md)
+<a name="Well-License-Substance"></a>
+* **Well License Substance**<br>
+  (OSDU entity type **WellLicenseSubstance** in group-type reference-data) Description: _When a product or other substance is named as an element in a well license condition, use this reference list to select the product or products._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseSubstance](../../E-R/reference-data/WellLicenseSubstance.1.0.0.md)
+<a name="Well-License-Substance-Loss"></a>
+* **Well License Substance Loss**<br>
+  (OSDU entity type **WellLicenseSubstanceLoss** in group-type reference-data) Description: _The identify of any substance that escapes or spills, particularly when unintended._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseSubstanceLoss](../../E-R/reference-data/WellLicenseSubstanceLoss.1.0.0.md)
+<a name="Well-License-Substance-Loss-Type"></a>
+* **Well License Substance Loss Type**<br>
+  (OSDU entity type **WellLicenseSubstanceLossType** in group-type reference-data) Description: _The type of loss experienced. This may include fuel spills from a vehicle, gas emissions from a wellhead or feeder line, or any other substance._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseSubstanceLossType](../../E-R/reference-data/WellLicenseSubstanceLossType.1.0.0.md)
+<a name="Well-License-Violation-Consequence-Type"></a>
+* **Well License Violation Consequence Type**<br>
+  (OSDU entity type **WellLicenseViolationConsequenceType** in group-type reference-data) Description: _The consequence of the violation as assigned by the regulatory or other authority, there may be more than one consequences._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseViolationConsequenceType](../../E-R/reference-data/WellLicenseViolationConsequenceType.1.0.0.md)
+<a name="Well-License-Violation-Resolution-Method-Class"></a>
+* **Well License Violation Resolution Method Class**<br>
+  (OSDU entity type **WellLicenseViolationResolutionMethodClass** in group-type reference-data) Description: _A classification of kinds of violations. This is a broad grouping of violations that can be used for metrics and other analysis._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseViolationResolutionMethodClass](../../E-R/reference-data/WellLicenseViolationResolutionMethodClass.1.0.0.md)
+<a name="Well-License-Violation-Resolution-Method-Type"></a>
+* **Well License Violation Resolution Method Type**<br>
+  (OSDU entity type **WellLicenseViolationResolutionMethodType** in group-type reference-data) Description: _The method by which a license violation has been resolved._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseViolationResolutionMethodType](../../E-R/reference-data/WellLicenseViolationResolutionMethodType.1.0.0.md)
+<a name="Well-License-Violation-Type"></a>
+* **Well License Violation Type**<br>
+  (OSDU entity type **WellLicenseViolationType** in group-type reference-data) Description: _The type of violation of a license that is being recorded. Can be as simple as failure to submit necessary reports or something more difficult such as improper procedures._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLicenseViolationType](../../E-R/reference-data/WellLicenseViolationType.1.0.0.md)
 <a name="Well-Log"></a>
 * **Well Log**<br>
   (OSDU entity type **WellLog** in group-type work-product-component) Description: _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._<br>

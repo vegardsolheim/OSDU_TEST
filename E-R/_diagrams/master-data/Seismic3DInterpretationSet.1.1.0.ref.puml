@@ -29,6 +29,9 @@ left to right direction
 class "Seismic3DInterpretationSet" <<master-data>>
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "SeismicFault" <<work-product-component>> {
+Seismic3DInterpretationSetID
+}
 class "SeismicHorizon" <<work-product-component>> {
 Seismic3DInterpretationSetID
 }
@@ -36,7 +39,7 @@ class "SeismicTraceData" <<work-product-component>> {
 Preferred3DInterpretationSetID
 }
 }
-"WorkProductComponent" -->  "Seismic3DInterpretationSet" 
+"WorkProductComponent" -->  "Seismic3DInterpretationSet"
 abstract "AbstractMaster" <<Abstraction>>
 "Seismic3DInterpretationSet" -right-|>  "AbstractMaster"
 abstract "AbstractProject" <<Abstraction>>

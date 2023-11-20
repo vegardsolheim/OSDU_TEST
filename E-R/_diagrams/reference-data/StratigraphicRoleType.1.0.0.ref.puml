@@ -24,9 +24,15 @@ skinparam class {
 }
 package "StratigraphicRoleType Referenced-by View" <<rectangle>>
 {
-class "<size:16>StratigraphicRoleType</size>" as StratigraphicRoleType <<reference-data>>
+class "<size:24>StratigraphicRoleType</size>" as StratigraphicRoleType <<reference-data>>
 left to right direction
 class "StratigraphicRoleType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractWellLicenseCondition" <<abstract>> {
+WellLicense  →  LicenseConditions[].StratigraphicRoleTypeID
+}
+}
 package "reference-data Entities" as ReferenceData <<frame>>
 {
 class "StratigraphicColumnRankUnitType" <<reference-data>> {
@@ -45,8 +51,9 @@ class "StratigraphicUnitInterpretation" <<work-product-component>> {
 StratigraphicRoleTypeID
 }
 }
-"ReferenceData" -->  "StratigraphicRoleType" 
-"WorkProductComponent" -->  "StratigraphicRoleType" 
+"Abstract" -->  "StratigraphicRoleType"
+"ReferenceData" -->  "StratigraphicRoleType"
+"WorkProductComponent" -->  "StratigraphicRoleType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "StratigraphicRoleType" -right-|>  "AbstractReferenceType"
 }
