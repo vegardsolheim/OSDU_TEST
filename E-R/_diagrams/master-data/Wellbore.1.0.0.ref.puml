@@ -83,9 +83,6 @@ WellboreID
 class "FluidsProgram" <<master-data>> {
 WellboreID
 }
-class "FluidsReport" <<master-data>> {
-WellboreID
-}
 class "GeometricTargetSet" <<master-data>> {
 WellboreID
 }
@@ -94,10 +91,6 @@ WellboreID
 }
 class "IsolatedInterval" <<master-data>> {
 IsolatedIntervalBases[].WellboreID
-WellboreID
-}
-class "OperationsReport" <<master-data>> {
-OperationsActivity[].WellboreID
 WellboreID
 }
 class "PerforationInterval" <<master-data>> {
@@ -119,6 +112,18 @@ SourceConfigurations[].SourceWellboreID
 class "SurveyProgram" <<master-data>> {
 SurveySections[].WellboreID
 WellboreID
+}
+class "TubularAssembly" <<master-data>> {
+ParentWellboreID
+}
+class "TubularComponent" <<master-data>> {
+ParentWellboreID
+}
+class "TubularExternalComponent" <<master-data>> {
+ParentWellboreID
+}
+class "TubularUmbilical" <<master-data>> {
+ParentWellboreID
 }
 class "WellActivityProgram" <<master-data>> {
 Phases[].WellboreID
@@ -160,19 +165,14 @@ WellboreID
 class "SoilGasMonitoring" <<work-product-component>> {
 WellboreIDs[]
 }
-class "TubularAssembly" <<work-product-component>> {
-ParentWellboreID
-}
-class "TubularComponent" <<work-product-component>> {
-ParentWellboreID
-}
-class "TubularExternalComponent" <<work-product-component>> {
-ParentWellboreID
-}
-class "TubularUmbilical" <<work-product-component>> {
-ParentWellboreID
+class "WellFluidsReport" <<work-product-component>> {
+WellboreID
 }
 class "WellLog" <<work-product-component>> {
+WellboreID
+}
+class "WellOperationsReport" <<work-product-component>> {
+OperationsActivity[].WellboreID
 WellboreID
 }
 class "WellboreIntervalSet" <<work-product-component>> {

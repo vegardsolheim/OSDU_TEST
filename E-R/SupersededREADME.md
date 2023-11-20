@@ -79,7 +79,7 @@ Total number of schemas in this group-type: 5
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 89
+Total number of schemas in this group-type: 98
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -91,8 +91,10 @@ Total number of schemas in this group-type: 89
 * [Basin.1.0.0](master-data/Basin.1.0.0.md) &mdash; _A natural geographic area covering a single depositional system._
 * [Basin.1.1.0](master-data/Basin.1.1.0.md) &mdash; _A natural geographic area covering a single depositional system._
 * [BHARun.1.0.0](master-data/BHARun.1.0.0.md) &mdash; _A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole._
+* [BHARun.1.1.0](master-data/BHARun.1.1.0.md) &mdash; _A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole._
 * [BoundaryFeature.1.0.0](master-data/BoundaryFeature.1.0.0.md) &mdash; _An interface between two geological objects, such as horizons and faults. It is a surface object._
 * [CasingDesign.1.0.0](master-data/CasingDesign.1.0.0.md) &mdash; _The design of the Casing in a wellbore_
+* [CasingDesign.1.1.0](master-data/CasingDesign.1.1.0.md) &mdash; _The design of the Casing in a wellbore_
 * [ConnectedSourceDataJob.1.0.0](master-data/ConnectedSourceDataJob.1.0.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceDataJob.1.1.0](master-data/ConnectedSourceDataJob.1.1.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceDataJob.1.2.0](master-data/ConnectedSourceDataJob.1.2.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
@@ -104,8 +106,10 @@ Total number of schemas in this group-type: 89
 * [EvaluationPlan.1.0.0](master-data/EvaluationPlan.1.0.0.md) &mdash; _A planned evaluation on a drilling operation_
 * [Field.1.0.0](master-data/Field.1.0.0.md) &mdash; _A mineral deposit that has been exploited for commercial purposes._
 * [FluidsProgram.1.0.0](master-data/FluidsProgram.1.0.0.md) &mdash; _Description of the fluids program design_
+* [FluidsProgram.1.1.0](master-data/FluidsProgram.1.1.0.md) &mdash; _The planned or actual drilling fluid program per hole section or depth interval._
 * [FluidsReport.1.0.0](master-data/FluidsReport.1.0.0.md) &mdash; _Used to capture an analysis of the drilling mud._
 * [FluidsReport.1.1.0](master-data/FluidsReport.1.1.0.md) &mdash; _Used to capture an analysis of the drilling mud._
+* [FluidsReport.1.2.0](master-data/FluidsReport.1.2.0.md) &mdash; _Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._
 * [GeometricTargetSet.1.0.0](master-data/GeometricTargetSet.1.0.0.md) &mdash; _Targets (in the geometrical point of view) for a drilling plan_
 * [GeoPoliticalEntity.1.0.0](master-data/GeoPoliticalEntity.1.0.0.md) &mdash; _A named geographical area which is defined and administered by an official entity._
 * [HoleSection.1.0.0](master-data/HoleSection.1.0.0.md) &mdash; _A section of a wellbore of a constant diameter_
@@ -118,12 +122,15 @@ Total number of schemas in this group-type: 89
 * [OperationsReport.1.1.0](master-data/OperationsReport.1.1.0.md) &mdash; _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day._
 * [OperationsReport.1.2.0](master-data/OperationsReport.1.2.0.md) &mdash; _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day._
 * [OperationsReport.1.3.0](master-data/OperationsReport.1.3.0.md) &mdash; _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day._
+* [OperationsReport.1.4.0](master-data/OperationsReport.1.4.0.md) &mdash; _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._
 * [Organisation.1.0.0](master-data/Organisation.1.0.0.md) &mdash; _A legal or administrative body, institution, or company, or any of its divisions._
 * [Organisation.1.1.0](master-data/Organisation.1.1.0.md) &mdash; _A legal or administrative body, institution, or company, or any of its divisions._
 * [PerforationInterval.1.0.0](master-data/PerforationInterval.1.0.0.md) &mdash; _A Perforation Interval is associated to a Perforation Job. An interval is the Top & Base depth range that a specific Perforating Gun suite was fired in unison to produce Openings. An interval should be created for each Gun suite fired. A interval should also be created for a specific Tubing Punch firing also._
 * [PerforationJob.1.0.0](master-data/PerforationJob.1.0.0.md) &mdash; _A Perforation Job describes an activity performed on a well for the purpose of firing perforation guns or puncher inside Casing, Liner or Tubing to create a flow path between the reservoir outside the pipe and the production annulus within the pipe. A Squeeze job is a remedial effort performed to create a temporary flow path to allow cement to be pumped outside the casing to repair the annular seal. Perf Intervals result in the creation of equivalent Wellbore Openings where they are managed as part of the Completion. A Squeeze job would not result in creation of Wellbore Openings as these are temporary to better seal that interval._
+* [PerforationJob.1.1.0](master-data/PerforationJob.1.1.0.md) &mdash; _A Perforation Job describes an activity performed on a well for the purpose of firing perforation guns or puncher inside Casing, Liner or Tubing to create a flow path between the reservoir outside the pipe and the production annulus within the pipe. A Squeeze job is a remedial effort performed to create a temporary flow path to allow cement to be pumped outside the casing to repair the annular seal. Perf Intervals result in the creation of equivalent Wellbore Openings where they are managed as part of the Completion. A Squeeze job would not result in creation of Wellbore Openings as these are temporary to better seal that interval._
 * [PlannedCementJob.1.0.0](master-data/PlannedCementJob.1.0.0.md) &mdash; _A single cement job description for the purpose of planning._
 * [PlannedCementJob.1.1.0](master-data/PlannedCementJob.1.1.0.md) &mdash; _A single cement job description for the purpose of planning._
+* [PlannedCementJob.1.2.0](master-data/PlannedCementJob.1.2.0.md) &mdash; _A single cement job description for the purpose of planning._
 * [Play.1.0.0](master-data/Play.1.0.0.md) &mdash; _A named area that likely contains a combination of certain geological factors making it prospective for mineral exploration. It is often considered to be a set of prospects with a common set of characteristics._
 * [Prospect.1.0.0](master-data/Prospect.1.0.0.md) &mdash; _A named area or location, likely containing commercial deposits of a mineral, that is a candidate for extraction.  This normally means a candidate drilling location.._
 * [ReferenceLevel.1.0.0](master-data/ReferenceLevel.1.0.0.md) &mdash; _A reference level or horizontal reference surface, which can be re-used by many other entities. The area of use is indicated by data.SpatialLocation - as a polygon or as a point if used in context of a Well or Wellbore._
@@ -161,6 +168,7 @@ Total number of schemas in this group-type: 89
 * [WellActivity.1.1.0](master-data/WellActivity.1.1.0.md) &mdash; _A Well Activity is a operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well._
 * [WellActivityProgram.1.0.0](master-data/WellActivityProgram.1.0.0.md) &mdash; _A complete description of an Activity Program for a unique or a set of Well(s) and/or Wellbore(s)_
 * [WellBarrierElementTest.1.0.0](master-data/WellBarrierElementTest.1.0.0.md) &mdash; _Describes a complete sequence to test for the Well Integrity_
+* [WellBarrierElementTest.1.1.0](master-data/WellBarrierElementTest.1.1.0.md) &mdash; _Describes a complete sequence to test for the Well Integrity_
 * [Wellbore.1.0.0](master-data/Wellbore.1.0.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [Wellbore.1.1.0](master-data/Wellbore.1.1.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [Wellbore.1.1.1](master-data/Wellbore.1.1.1.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
@@ -168,6 +176,7 @@ Total number of schemas in this group-type: 89
 * [Wellbore.1.3.0](master-data/Wellbore.1.3.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [Wellbore.1.4.0](master-data/Wellbore.1.4.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [WellboreArchitecture.1.0.0](master-data/WellboreArchitecture.1.0.0.md) &mdash; _Describes the physical structures for a borehole_
+* [WellboreArchitecture.1.1.0](master-data/WellboreArchitecture.1.1.0.md) &mdash; _Describes the physical structures for a borehole_
 * [WellboreOpening.1.0.0](master-data/WellboreOpening.1.0.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._
 * [WellboreOpening.1.1.0](master-data/WellboreOpening.1.1.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._
 * [WellPlanningWell.1.0.0](master-data/WellPlanningWell.1.0.0.md) &mdash; _Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources._
@@ -179,7 +188,7 @@ Total number of schemas in this group-type: 89
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 54
+Total number of schemas in this group-type: 56
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -195,7 +204,9 @@ Total number of schemas in this group-type: 54
 * [CorePreservationType.1.0.0](reference-data/CorePreservationType.1.0.0.md) &mdash; _The core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc._
 * [FacetRole.1.0.0](reference-data/FacetRole.1.0.0.md) &mdash; _The role of a facet, e.g. maximum threshold, cumulative, surface condition, reservoir condition, oil, water, gas, condensate._
 * [FluidRheologicalModelType.1.0.0](reference-data/FluidRheologicalModelType.1.0.0.md) &mdash; _Mathematical model used in cement calculations_
+* [FluidRole.1.0.0](reference-data/FluidRole.1.0.0.md) &mdash; _Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid_
 * [FluidType.1.0.0](reference-data/FluidType.1.0.0.md) &mdash; _Type of drilling or completions fluid_
+* [FluidType.1.0.1](reference-data/FluidType.1.0.1.md) &mdash; _Type of drilling or completions fluid_
 * [GrainDensityMeasurementType.1.0.0](reference-data/GrainDensityMeasurementType.1.0.0.md) &mdash; _The kind of grain density measurement, which is applied in, e.g. routine core analysis._
 * [ImageLightingCondition.1.0.0](reference-data/ImageLightingCondition.1.0.0.md) &mdash; _The type of lighting conditions captured in the image._
 * [LogCurveFamily.1.0.0](reference-data/LogCurveFamily.1.0.0.md) &mdash; _LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity_
@@ -244,7 +255,7 @@ Total number of schemas in this group-type: 54
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 153
+Total number of schemas in this group-type: 158
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -254,6 +265,7 @@ Total number of schemas in this group-type: 153
 * [Activity.1.3.0](work-product-component/Activity.1.3.0.md) &mdash; _Instance of a given activity_
 * [AquiferInterpretation.1.0.0](work-product-component/AquiferInterpretation.1.0.0.md) &mdash; _An interpretation of a RockVolumeFeature as water-bearing rocks_
 * [AquiferInterpretation.1.1.0](work-product-component/AquiferInterpretation.1.1.0.md) &mdash; _An interpretation of a RockVolumeFeature as water-bearing rocks_
+* [CementJob.1.0.0](work-product-component/CementJob.1.0.0.md) &mdash; _An actual single cement job post-job report/description/summary._
 * [ColumnBasedTable.1.0.0](work-product-component/ColumnBasedTable.1.0.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [ColumnBasedTable.1.1.0](work-product-component/ColumnBasedTable.1.1.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [DataQuality.1.0.0](work-product-component/DataQuality.1.0.0.md) &mdash; _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._
@@ -369,12 +381,16 @@ Total number of schemas in this group-type: 153
 * [TubularAssembly.1.0.0](work-product-component/TubularAssembly.1.0.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
 * [TubularAssembly.1.1.0](work-product-component/TubularAssembly.1.1.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
 * [TubularAssembly.1.2.0](work-product-component/TubularAssembly.1.2.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
+* [TubularAssembly.1.3.0](work-product-component/TubularAssembly.1.3.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
 * [TubularComponent.1.0.0](work-product-component/TubularComponent.1.0.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
 * [TubularComponent.1.1.0](work-product-component/TubularComponent.1.1.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
 * [TubularComponent.1.2.0](work-product-component/TubularComponent.1.2.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
+* [TubularComponent.1.3.0](work-product-component/TubularComponent.1.3.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
 * [TubularExternalComponent.1.0.0](work-product-component/TubularExternalComponent.1.0.0.md) &mdash; _An External Component aka Jewellery is any equipment attached to the outside of a tubular assembly. Examples include Casing Centralizers or Scratchers, Friction Reduction Devices for a Drillstring, Clamps for Umbilical Lines._
+* [TubularExternalComponent.1.1.0](work-product-component/TubularExternalComponent.1.1.0.md) &mdash; _An External Component aka Jewellery is any equipment attached to the outside of a tubular assembly. Examples include Casing Centralizers or Scratchers, Friction Reduction Devices for a Drillstring, Clamps for Umbilical Lines._
 * [TubularUmbilical.1.0.0](work-product-component/TubularUmbilical.1.0.0.md) &mdash; _An umbilical is any control, power or sensor cable or tube run through an outlet on the wellhead down to a particular receptacle on a downhole component (power or hydraulic line) or simply to a specific depth (sensors). Examples include Gas lift injection tube, Subsea valve control line, ESP power cable, iWire for external gauges, external Fiber Optic Sensor cable. Umbilicals are run outside of the casing or completion assembly and are typically attached by clamps. Umbilicals are run in hole same time as the host assembly. Casing Umbilicals may be cemented in place e.g. Fiber Optic._
 * [TubularUmbilical.1.1.0](work-product-component/TubularUmbilical.1.1.0.md) &mdash; _An umbilical is any control, power or sensor cable or tube run through an outlet on the wellhead down to a particular receptacle on a downhole component (power or hydraulic line) or simply to a specific depth (sensors). Examples include Gas lift injection tube, Subsea valve control line, ESP power cable, iWire for external gauges, external Fiber Optic Sensor cable. Umbilicals are run outside of the casing or completion assembly and are typically attached by clamps. Umbilicals are run in hole same time as the host assembly. Casing Umbilicals may be cemented in place e.g. Fiber Optic._
+* [TubularUmbilical.1.2.0](work-product-component/TubularUmbilical.1.2.0.md) &mdash; _An umbilical is any control, power or sensor cable or tube run through an outlet on the wellhead down to a particular receptacle on a downhole component (power or hydraulic line) or simply to a specific depth (sensors). Examples include Gas lift injection tube, Subsea valve control line, ESP power cable, iWire for external gauges, external Fiber Optic Sensor cable. Umbilicals are run outside of the casing or completion assembly and are typically attached by clamps. Umbilicals are run in hole same time as the host assembly. Casing Umbilicals may be cemented in place e.g. Fiber Optic._
 * [UnsealedSurfaceFramework.1.0.0](work-product-component/UnsealedSurfaceFramework.1.0.0.md) &mdash; _Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [UnsealedSurfaceFramework.1.1.0](work-product-component/UnsealedSurfaceFramework.1.1.0.md) &mdash; _Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [UnsealedSurfaceFramework.1.2.0](work-product-component/UnsealedSurfaceFramework.1.2.0.md) &mdash; _Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._

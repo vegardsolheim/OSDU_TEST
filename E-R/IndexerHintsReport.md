@@ -390,6 +390,54 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--BHARun:1.1.0](master-data/BHARun.1.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--BHARun:1.1.0](master-data/BHARun.1.1.0.md)|data.RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point[].PointsSources[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--BHARun:1.1.0](master-data/BHARun.1.1.0.md)|data.DrillingParams[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.ProjectNames[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.FundsAuthorizations[]|nested|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.Contractors[]|nested|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.Personnel[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.ProjectSpecifications[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.ProjectStates[]|flattened|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MaximumTorqueOnBottom.Point[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MaximumTorqueOnBottom.Point[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MinimumTorqueOnBottom.Point[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MinimumTorqueOnBottom.Point[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.MaximumRPM.Point[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.MaximumRPM.Point[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.MinimumRPM.Point[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.MinimumRPM.Point[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.RecommendedRPM.Point[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.RecommendedRPM.Point[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleMaximumRPM.Point[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleMaximumRPM.Point[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleMinimumRPM.Point[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleMinimumRPM.Point[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRecommendedRPM.Point[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRecommendedRPM.Point[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.ROPGroup.MaximumROP.Point[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.ROPGroup.MaximumROP.Point[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.ROPGroup.MinimumROP.Point[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.ROPGroup.MinimumROP.Point[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.ROPGroup.RecommendedROP.Point[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.ROPGroup.RecommendedROP.Point[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.WOBGroup.MaximumWOB.Point[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.WOBGroup.MaximumWOB.Point[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.WOBGroup.MinimumWOB.Point[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.WOBGroup.MinimumWOB.Point[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.WOBGroup.RecommendedWOB.Point[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.WOBGroup.RecommendedWOB.Point[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MaximumFlowratePump.Point[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MaximumFlowratePump.Point[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MinimumFlowratePump.Point[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MinimumFlowratePump.Point[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point[].PointsSources[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--BHARun:1.2.0](master-data/BHARun.1.2.0.md)|data.DrillingParams[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--BoundaryFeature:1.0.0](master-data/BoundaryFeature.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--BoundaryFeature:1.0.0](master-data/BoundaryFeature.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--BoundaryFeature:1.1.0](master-data/BoundaryFeature.1.1.0.md)|data.NameAliases[]|nested|-|
@@ -417,6 +465,12 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--CasingDesign:1.1.0](master-data/CasingDesign.1.1.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
 |&rarr; [osdu:wks:master-data--CasingDesign:1.1.0](master-data/CasingDesign.1.1.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--CasingDesign:1.1.0](master-data/CasingDesign.1.1.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--CasingDesign:1.2.0](master-data/CasingDesign.1.2.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--CasingDesign:1.2.0](master-data/CasingDesign.1.2.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--CasingDesign:1.2.0](master-data/CasingDesign.1.2.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--CasingDesign:1.2.0](master-data/CasingDesign.1.2.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--CasingDesign:1.2.0](master-data/CasingDesign.1.2.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--CasingDesign:1.2.0](master-data/CasingDesign.1.2.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:1.0.0](master-data/ConnectedSourceDataJob.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:1.0.0](master-data/ConnectedSourceDataJob.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:1.0.0](master-data/ConnectedSourceDataJob.1.0.0.md)|data.Workflows[]|object (default)|-|
@@ -554,6 +608,16 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--FluidsProgram:1.1.0](master-data/FluidsProgram.1.1.0.md)|data.FluidIntervals[].FluidsSystem.FluidProperties[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--FluidsProgram:1.1.0](master-data/FluidsProgram.1.1.0.md)|data.FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--FluidsProgram:1.1.0](master-data/FluidsProgram.1.1.0.md)|data.FluidIntervals[].FluidsSystem.BarrelFormulation[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.2.0](master-data/FluidsProgram.1.2.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.2.0](master-data/FluidsProgram.1.2.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.2.0](master-data/FluidsProgram.1.2.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.2.0](master-data/FluidsProgram.1.2.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.2.0](master-data/FluidsProgram.1.2.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.2.0](master-data/FluidsProgram.1.2.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.2.0](master-data/FluidsProgram.1.2.0.md)|data.FluidIntervals[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.2.0](master-data/FluidsProgram.1.2.0.md)|data.FluidIntervals[].FluidsSystem.FluidProperties[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.2.0](master-data/FluidsProgram.1.2.0.md)|data.FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--FluidsProgram:1.2.0](master-data/FluidsProgram.1.2.0.md)|data.FluidIntervals[].FluidsSystem.BarrelFormulation[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--FluidsReport:1.0.0](master-data/FluidsReport.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--FluidsReport:1.0.0](master-data/FluidsReport.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--FluidsReport:1.0.0](master-data/FluidsReport.1.0.0.md)|data.Fluid[]|object (default)|-|
@@ -801,6 +865,12 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--PerforationJob:1.1.0](master-data/PerforationJob.1.1.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
 |&rarr; [osdu:wks:master-data--PerforationJob:1.1.0](master-data/PerforationJob.1.1.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--PerforationJob:1.1.0](master-data/PerforationJob.1.1.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--PerforationJob:1.2.0](master-data/PerforationJob.1.2.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--PerforationJob:1.2.0](master-data/PerforationJob.1.2.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--PerforationJob:1.2.0](master-data/PerforationJob.1.2.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--PerforationJob:1.2.0](master-data/PerforationJob.1.2.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--PerforationJob:1.2.0](master-data/PerforationJob.1.2.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--PerforationJob:1.2.0](master-data/PerforationJob.1.2.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--PlannedCementJob:1.0.0](master-data/PlannedCementJob.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--PlannedCementJob:1.0.0](master-data/PlannedCementJob.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--PlannedCementJob:1.0.0](master-data/PlannedCementJob.1.0.0.md)|data.CementStages[]|object (default)|-|
@@ -817,6 +887,14 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--PlannedCementJob:1.2.0](master-data/PlannedCementJob.1.2.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--PlannedCementJob:1.2.0](master-data/PlannedCementJob.1.2.0.md)|data.CementStages[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--PlannedCementJob:1.2.0](master-data/PlannedCementJob.1.2.0.md)|data.CementStages[].CementingFluid.CementAdditives[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--PlannedCementJob:1.3.0](master-data/PlannedCementJob.1.3.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--PlannedCementJob:1.3.0](master-data/PlannedCementJob.1.3.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--PlannedCementJob:1.3.0](master-data/PlannedCementJob.1.3.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--PlannedCementJob:1.3.0](master-data/PlannedCementJob.1.3.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--PlannedCementJob:1.3.0](master-data/PlannedCementJob.1.3.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--PlannedCementJob:1.3.0](master-data/PlannedCementJob.1.3.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--PlannedCementJob:1.3.0](master-data/PlannedCementJob.1.3.0.md)|data.CementStages[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--PlannedCementJob:1.3.0](master-data/PlannedCementJob.1.3.0.md)|data.CementStages[].CementingFluid.CementAdditives[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Play:1.0.0](master-data/Play.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--Play:1.0.0](master-data/Play.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--Play:1.0.0](master-data/Play.1.0.0.md)|data.PlayNameAliases[]|object (default)|Deprecated|
@@ -1225,6 +1303,31 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--SurveyProgram:1.2.0](master-data/SurveyProgram.1.2.0.md)|data.ProjectSpecifications[]|flattened|-|
 |&rarr; [osdu:wks:master-data--SurveyProgram:1.2.0](master-data/SurveyProgram.1.2.0.md)|data.ProjectStates[]|flattened|-|
 |&rarr; [osdu:wks:master-data--SurveyProgram:1.2.0](master-data/SurveyProgram.1.2.0.md)|data.SurveySections[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--TubularAssembly:2.0.0](master-data/TubularAssembly.2.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularAssembly:2.0.0](master-data/TubularAssembly.2.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularAssembly:2.0.0](master-data/TubularAssembly.2.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularAssembly:2.0.0](master-data/TubularAssembly.2.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularAssembly:2.0.0](master-data/TubularAssembly.2.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularAssembly:2.0.0](master-data/TubularAssembly.2.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularAssembly:2.0.0](master-data/TubularAssembly.2.0.0.md)|data.TubularAssemblyStates[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularComponent:2.0.0](master-data/TubularComponent.2.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularComponent:2.0.0](master-data/TubularComponent.2.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularComponent:2.0.0](master-data/TubularComponent.2.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularComponent:2.0.0](master-data/TubularComponent.2.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularComponent:2.0.0](master-data/TubularComponent.2.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularComponent:2.0.0](master-data/TubularComponent.2.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularExternalComponent:2.0.0](master-data/TubularExternalComponent.2.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularExternalComponent:2.0.0](master-data/TubularExternalComponent.2.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularExternalComponent:2.0.0](master-data/TubularExternalComponent.2.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularExternalComponent:2.0.0](master-data/TubularExternalComponent.2.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularExternalComponent:2.0.0](master-data/TubularExternalComponent.2.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularExternalComponent:2.0.0](master-data/TubularExternalComponent.2.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularUmbilical:2.0.0](master-data/TubularUmbilical.2.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularUmbilical:2.0.0](master-data/TubularUmbilical.2.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularUmbilical:2.0.0](master-data/TubularUmbilical.2.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--TubularUmbilical:2.0.0](master-data/TubularUmbilical.2.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularUmbilical:2.0.0](master-data/TubularUmbilical.2.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--TubularUmbilical:2.0.0](master-data/TubularUmbilical.2.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--UserProfile:1.0.0](master-data/UserProfile.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--UserProfile:1.0.0](master-data/UserProfile.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--UserProfile:1.0.0](master-data/UserProfile.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
@@ -1366,6 +1469,25 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.1.0](master-data/WellBarrierElementTest.1.1.0.md)|data.TestSteps[].ExpectedVolumesPumped[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.1.0](master-data/WellBarrierElementTest.1.1.0.md)|data.TestSteps[].ExpectedVolumesBledBack[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.1.0](master-data/WellBarrierElementTest.1.1.0.md)|data.TestSteps[].TestFluids[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.2.0](master-data/WellBarrierElementTest.1.2.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.2.0](master-data/WellBarrierElementTest.1.2.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.2.0](master-data/WellBarrierElementTest.1.2.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.2.0](master-data/WellBarrierElementTest.1.2.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.2.0](master-data/WellBarrierElementTest.1.2.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.2.0](master-data/WellBarrierElementTest.1.2.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.2.0](master-data/WellBarrierElementTest.1.2.0.md)|data.ProjectNames[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.2.0](master-data/WellBarrierElementTest.1.2.0.md)|data.FundsAuthorizations[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.2.0](master-data/WellBarrierElementTest.1.2.0.md)|data.Contractors[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.2.0](master-data/WellBarrierElementTest.1.2.0.md)|data.Personnel[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.2.0](master-data/WellBarrierElementTest.1.2.0.md)|data.ProjectSpecifications[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.2.0](master-data/WellBarrierElementTest.1.2.0.md)|data.ProjectStates[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.2.0](master-data/WellBarrierElementTest.1.2.0.md)|data.TestSteps[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.2.0](master-data/WellBarrierElementTest.1.2.0.md)|data.TestSteps[].HighPressureCriteria[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.2.0](master-data/WellBarrierElementTest.1.2.0.md)|data.TestSteps[].LowPressureCriteria[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.2.0](master-data/WellBarrierElementTest.1.2.0.md)|data.TestSteps[].ComponentVolumesTestSystem[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.2.0](master-data/WellBarrierElementTest.1.2.0.md)|data.TestSteps[].ExpectedVolumesPumped[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.2.0](master-data/WellBarrierElementTest.1.2.0.md)|data.TestSteps[].ExpectedVolumesBledBack[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.2.0](master-data/WellBarrierElementTest.1.2.0.md)|data.TestSteps[].TestFluids[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--Wellbore:1.0.0](master-data/Wellbore.1.0.0.md)|data.FacilityOperators[]|nested|-|
@@ -1456,6 +1578,13 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--WellboreArchitecture:1.1.0](master-data/WellboreArchitecture.1.1.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--WellboreArchitecture:1.1.0](master-data/WellboreArchitecture.1.1.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--WellboreArchitecture:1.1.0](master-data/WellboreArchitecture.1.1.0.md)|data.InstalledTubulars[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--WellboreArchitecture:1.2.0](master-data/WellboreArchitecture.1.2.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellboreArchitecture:1.2.0](master-data/WellboreArchitecture.1.2.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellboreArchitecture:1.2.0](master-data/WellboreArchitecture.1.2.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellboreArchitecture:1.2.0](master-data/WellboreArchitecture.1.2.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellboreArchitecture:1.2.0](master-data/WellboreArchitecture.1.2.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellboreArchitecture:1.2.0](master-data/WellboreArchitecture.1.2.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellboreArchitecture:1.2.0](master-data/WellboreArchitecture.1.2.0.md)|data.InstalledTubulars[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--WellboreOpening:1.0.0](master-data/WellboreOpening.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--WellboreOpening:1.0.0](master-data/WellboreOpening.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--WellboreOpening:1.0.0](master-data/WellboreOpening.1.0.0.md)|data.WellboreOpeningStates[]|nested|-|
@@ -1645,8 +1774,10 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--FluidRheologicalModelType:1.0.1](reference-data/FluidRheologicalModelType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FluidRheometerTempDirection:1.0.0](reference-data/FluidRheometerTempDirection.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FluidRole:1.0.0](reference-data/FluidRole.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--FluidRole:1.0.1](reference-data/FluidRole.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FluidType:1.0.0](reference-data/FluidType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FluidType:1.0.1](reference-data/FluidType.1.0.1.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--FluidType:1.0.2](reference-data/FluidType.1.0.2.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FormationIntegrityPressureDataSource:1.0.0](reference-data/FormationIntegrityPressureDataSource.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FormationIntegritySurfacePressureDataSource:1.0.0](reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FormationIntegrityTestResult:1.0.0](reference-data/FormationIntegrityTestResult.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -1893,6 +2024,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--TubularComponentPinBoxType:1.0.0](reference-data/TubularComponentPinBoxType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularComponentType:1.0.0](reference-data/TubularComponentType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularComponentType:1.1.0](reference-data/TubularComponentType.1.1.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--TubularDirection:1.0.0](reference-data/TubularDirection.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularExtCompAttachMechanism:1.0.0](reference-data/TubularExtCompAttachMechanism.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularExtCompAttachPattern:1.0.0](reference-data/TubularExtCompAttachPattern.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularExtCompType:1.0.0](reference-data/TubularExtCompType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -1931,6 +2063,8 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--WellBusinessIntentionOutcome:1.0.0](reference-data/WellBusinessIntentionOutcome.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--WellCondition:1.0.0](reference-data/WellCondition.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--WellFluidDirection:1.0.0](reference-data/WellFluidDirection.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--WellFluidRole:1.0.0](reference-data/WellFluidRole.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--WellFluidType:1.0.0](reference-data/WellFluidType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--WellheadConnection:1.0.0](reference-data/WellheadConnection.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--WellInterestType:1.0.0](reference-data/WellInterestType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--WellLicenseConditionType:1.0.0](reference-data/WellLicenseConditionType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -2071,6 +2205,25 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--CementJob:1.0.0](work-product-component/CementJob.1.0.0.md)|data.CementStages[].HesitationSqueeze[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--CementJob:1.0.0](work-product-component/CementJob.1.0.0.md)|data.LogEvaluation[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--CementJob:1.0.0](work-product-component/CementJob.1.0.0.md)|data.LogEvaluation[].LogEvaluationDepths[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md)|data.CementPlugStates[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md)|data.CementStages[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md)|data.CementStages[].CementingFluid[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md)|data.CementStages[].CementingFluid[].Rheometer[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md)|data.CementStages[].CementingFluid[].CompressiveStrengthTest[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md)|data.CementStages[].CementingFluid[].ThickeningTimeTest[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md)|data.CementStages[].CementingFluid[].CementAdditives[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md)|data.CementStages[].CementingFluid[].CementPumpSchedules[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md)|data.CementStages[].HesitationSqueeze[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md)|data.LogEvaluation[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md)|data.LogEvaluation[].LogEvaluationDepths[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.0.0](work-product-component/ColumnBasedTable.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.0.0](work-product-component/ColumnBasedTable.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.0.0](work-product-component/ColumnBasedTable.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|
@@ -3895,6 +4048,17 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.3.0](work-product-component/WellboreTrajectory.1.3.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.3.0](work-product-component/WellboreTrajectory.1.3.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--WellboreTrajectory:1.3.0](work-product-component/WellboreTrajectory.1.3.0.md)|data.AvailableTrajectoryStationProperties[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:2.0.0](work-product-component/WellFluidsReport.2.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:2.0.0](work-product-component/WellFluidsReport.2.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:2.0.0](work-product-component/WellFluidsReport.2.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:2.0.0](work-product-component/WellFluidsReport.2.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:2.0.0](work-product-component/WellFluidsReport.2.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:2.0.0](work-product-component/WellFluidsReport.2.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:2.0.0](work-product-component/WellFluidsReport.2.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:2.0.0](work-product-component/WellFluidsReport.2.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:2.0.0](work-product-component/WellFluidsReport.2.0.0.md)|data.Fluid[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:2.0.0](work-product-component/WellFluidsReport.2.0.0.md)|data.Fluid[].Rheometer[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellFluidsReport:2.0.0](work-product-component/WellFluidsReport.2.0.0.md)|data.Fluid[].Rheometer[].RheometerViscosities[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--WellLog:1.0.0](work-product-component/WellLog.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--WellLog:1.0.0](work-product-component/WellLog.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--WellLog:1.0.0](work-product-component/WellLog.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|
@@ -3937,5 +4101,30 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--WellLog:1.4.0](work-product-component/WellLog.1.4.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--WellLog:1.4.0](work-product-component/WellLog.1.4.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--WellLog:1.4.0](work-product-component/WellLog.1.4.0.md)|data.Curves[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.BitRecord[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.OperationsActivity[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.OperationsActivity[].ProprietaryActivityCode[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.WellboreAlias[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.StatusInfo[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.TimedComments[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.Weather[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.Personnel[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.PumpOp[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.MudVolume[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.Inventory[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.Cost[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.HSE[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.Incident[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.MudLosses[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.JobContact[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.md)|data.GasReading[]|object (default)|-|
 
 [Back to TOC](#TOC)

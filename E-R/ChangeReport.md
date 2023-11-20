@@ -1090,7 +1090,7 @@ Changes to entity schemas:
        governance for this reference value list. The description has been improved and a revised reference value list
        has been published. Deprecation information is available
        in [this migration note](../Guides/MigrationGuides/M16/ConventionalCoreType.1.0.0.md).
-    2. [`osdu:wks:reference-data--MarkerType:1.0.1`](./reference-data/Markertype.1.0.1.md): PPDM has taken over
+    2. [`osdu:wks:reference-data--MarkerType:1.0.1`](./reference-data/MarkerType.1.0.1.md): PPDM has taken over
        governance for this reference value list. The description has been improved and a revised reference value list
        has been published. Deprecation information is available
        in [this migration note](../Guides/MigrationGuides/M16/MarkerType.1.0.0.md).
@@ -1711,3 +1711,24 @@ Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-20
        TubularUmbilical types have been added instead. The incorrect values are deprecated as documented in
        the [migration instructions](../Guides/MigrationGuides/M22/reference-data--TubularUmbilicalType.1.0.0.md).
     2. **Change of Governance** for `BitType`, which is changed from FIXED to OPEN. The content is derived from PPDM.
+5. **Well Delivery** <br>group-type migrations
+   1. master-data &rarr; work-product-component
+      * [master-data--FluidsReport](./master-data/FluidsReport.1.2.0.md) &rarr; [work-product-component--WellFluidsReport](./work-product-component/WellFluidsReport.2.0.0.md)
+      * [master-data--OperationsReport](./master-data/OperationsReport.1.4.0.md) &rarr; [work-product-component--WellOperationsReport](work-product-component/WellOperationsReport.2.0.0.md)
+   2. work-product-component &rarr; master-data
+      * [work-product-component--TubularAssembly](work-product-component/TubularAssembly.1.3.0.md) &rarr; [master-data--TubularAssembly](master-data/TubularAssembly.2.0.0.md)
+      * [work-product-component--TubularComponent](work-product-component/TubularComponent.1.3.0.md) &rarr; [master-data--TubularComponent](master-data/TubularComponent.2.0.0.md)
+      * [work-product-component--TubularExternalComponent](work-product-component/TubularExternalComponent.1.1.0.md) &rarr; [master-data--TubularExternalComponent](master-data/TubularExternalComponent.2.0.0.md)
+      * [work-product-component--TubularUmbilical](work-product-component/TubularUmbilical.1.2.0.md) &rarr; [master-data--TubularUmbilical](master-data/TubularUmbilical.2.0.0.md)
+   3. Reference values
+       * Already in M19: [reference-data--ActivityType](reference-data/ActivityType.1.0.1.md)
+         &rarr; [reference-data--TubularAssemblyActivityType](reference-data/TubularAssemblyActivityType.1.0.0.md)
+       * New [reference-data--TubularDirection](reference-data/TubularDirection.1.0.0.md)
+       * Deprecated and
+         renamed [reference-data--FluidType](../Guides/MigrationGuides/M22/reference-data--FluidType.1.0.1.md)
+         &rarr; [reference-data--WellFluidType](./reference-data/WellFluidType.1.0.0.md). Types previously referring to
+         FluidType are updated to also permit relationships to the new WellFluidType.
+       * Deprecated and
+         renamed [reference-data--FluidRole](../Guides/MigrationGuides/M22/reference-data--FluidRole.1.0.0.md)
+         &rarr; [reference-data--WellFluidRole](./reference-data/WellFluidRole.1.0.0.md). Types previously referring to
+         FluidRole are updated to also permit relationships to the new WellFluidRole.

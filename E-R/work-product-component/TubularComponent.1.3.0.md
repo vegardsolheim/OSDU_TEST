@@ -10,21 +10,14 @@ Well Tubular data contains information on the tubular assemblies and their compo
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`
+* **Superseded by** &rarr; [`osdu:wks:master-data--TubularComponent:2.0.0`](../master-data/TubularComponent.2.0.0.md)
+* **Migration Guide (M22)** [`osdu:wks:work-product-component--TubularComponent:1.3.0` &rarr; `osdu:wks:master-data--TubularComponent:2.0.0`](../../Guides/MigrationGuides/M22/work-product-component--TubularComponent.1.3.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--TubularComponent:1.2.0` &rarr; `osdu:wks:work-product-component--TubularComponent:1.3.0`](../../Guides/MigrationGuides/M19/work-product-component--TubularComponent.1.2.0.md)
 * Link to &rarr; Proposal workbook [TubularComponent.1.3.0.xlsx](../../Proposals/work-product-component/TubularComponent.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularComponent.1.3.0.json](../../Authoring/work-product-component/TubularComponent.1.3.0.json)
 * Link to &rarr; [Generated Schema TubularComponent.1.3.0.json](../../Generated/work-product-component/TubularComponent.1.3.0.json)
 * Link to &rarr; [Community Schema Registration Resource TubularComponent.1.3.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/TubularComponent.1.3.0.json)
 * Link to &rarr; [Example Record TubularComponent.1.3.0.json](../../Examples/work-product-component/TubularComponent.1.3.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
-
-## Data Domain for work-product-component--TubularComponent
-
-* Governing Domain: &rarr; [Well WellEquipment](../_SubDomains/Domain-Well.WellEquipment.md)
-* Back to [Domain overview](../Domains.md).
-* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -264,6 +257,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [CementJob.1.0.0](CementJob.1.0.0.md) | CementToolTubularComponentID | one |  |
+| Referred to by | [CementJob.1.1.0](CementJob.1.1.0.md) | CementToolTubularComponentID | one |  |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
@@ -279,6 +273,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | CementToolTubularComponentID | one |  |
 | Referred to by | [PlannedCementJob.1.1.0](../master-data/PlannedCementJob.1.1.0.md) | CementToolTubularComponentID | one |  |
 | Referred to by | [PlannedCementJob.1.2.0](../master-data/PlannedCementJob.1.2.0.md) | CementToolTubularComponentID | one |  |
+| Referred to by | [PlannedCementJob.1.3.0](../master-data/PlannedCementJob.1.3.0.md) | CementToolTubularComponentID | one |  |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.2.0](ProcessedInSAR.1.2.0.md) | RawInSARID | one | Untyped relationship |

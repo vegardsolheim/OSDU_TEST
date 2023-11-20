@@ -29,9 +29,6 @@ left to right direction
 class "WellActivityPhaseType" <<reference-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
-class "OperationsReport" <<master-data>> {
-Cost[].ActivityPhaseID
-}
 class "WellActivityProgram" <<master-data>> {
 Phases[].TypeID
 }
@@ -39,7 +36,14 @@ class "Wellbore" <<master-data>> {
 WellboreCosts[].ActivityTypeID
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "WellOperationsReport" <<work-product-component>> {
+Cost[].ActivityPhaseID
+}
+}
 "MasterData" -->  "WellActivityPhaseType"
+"WorkProductComponent" -->  "WellActivityPhaseType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "WellActivityPhaseType" -right-|>  "AbstractReferenceType"
 }

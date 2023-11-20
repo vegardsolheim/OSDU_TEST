@@ -1,0 +1,46 @@
+{
+  "{{NAMESPACE}}:reference-data--FluidRole:Cement%20Displacement:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:CementDisplacement:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidRole:Chemical%20Wash:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:ChemicalWash:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidRole:Completion%20Fluid:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:CompletionFluid:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidRole:Drilling%20Fluid:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:DrillingFluid:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidRole:Flush:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:Flush:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidRole:Hole%20Cleaning%20Sweep:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:HoleCleaningSweep:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidRole:Packer%20Fluid:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:PackerFluid:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidRole:Pipe%20Release%20Pill:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:PipeReleasePill:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidRole:Plug:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:Plug:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidRole:Spacer:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:Spacer:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidRole:Suspension%20Fluid:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidRole:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:SuspensionFluid:"
+  }
+}

@@ -59,13 +59,13 @@ class "Rig" <<master-data>>
 abstract "VerticalMeasurement" <<nested>>
 "TubularAssembly" *-- "1" "VerticalMeasurement"
 "VerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
+class "TubularAssembly" <<master-data>>
+"TubularAssembly" --> "1" "TubularAssembly" : "ParentAssemblyID"
 class "Well" <<master-data>>
 "VerticalMeasurement" --> "1" "Well" : "VerticalReferenceEntityID"
 class "Wellbore" <<master-data>>
 "TubularAssembly" --> "1" "Wellbore" : "ParentWellboreID"
 "VerticalMeasurement" --> "1" "Wellbore" : "VerticalReferenceEntityID"
-class "TubularAssembly" <<work-product-component>>
-"TubularAssembly" --> "1" "TubularAssembly" : "ParentAssemblyID"
 class "WellboreTrajectory" <<work-product-component>>
 "VerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
 
