@@ -30,14 +30,15 @@ class "DataGovernanceRoleType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractContact" <<abstract>> {
-OperationsReport  →  JobContact[].DataGovernanceRoleTypeID
 Reservoir  →  BusinessAssociate.DataGovernanceRoleTypeID
 Risk  →  Mitigations[].Responsibles[].DataGovernanceRoleTypeID
 Risk  →  Preventions[].Responsibles[].DataGovernanceRoleTypeID
 Risk  →  RiskResponsibles[].DataGovernanceRoleTypeID
+WellOperationsReport  →  JobContact[].DataGovernanceRoleTypeID
 }
 abstract "AbstractContactUserProfile" <<abstract>> {
 BusinessAssociate  →  Contacts[].DataGovernanceRoleTypeID
+WellOperationsReport  →  JobContact[].DataGovernanceRoleTypeID
 }
 abstract "AbstractMaster" <<Abstraction>> {
 ActivityPlan  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
@@ -55,14 +56,12 @@ Coring  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 EvaluationPlan  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Field  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 FluidsProgram  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
-FluidsReport  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GeometricTargetSet  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 HoleSection  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 IsolatedInterval  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ModelFeature  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
-OperationsReport  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Organisation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 PerforationInterval  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 PerforationJob  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
@@ -84,12 +83,18 @@ SeismicAcquisitionSurvey  →  TechnicalAssurances[].Reviewers[].DataGovernanceR
 SeismicProcessingProject  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 StorageFacility  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 SurveyProgram  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+TubularAssembly  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+TubularComponent  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+TubularExternalComponent  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+TubularUmbilical  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 UserProfile  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Well  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellActivity  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellActivityProgram  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+WellFluidsReport  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellLicense  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+WellOperationsReport  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellPlanningWell  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellPlanningWellbore  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Wellbore  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
@@ -163,7 +168,9 @@ UnstructuredColumnLayerGridRepresentation  →  TechnicalAssurances[].Reviewers[
 UnstructuredGridRepresentation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 VelocityModeling  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 VoidageGroupInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+WellFluidsReport  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellLog  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+WellOperationsReport  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellboreIntervalSet  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellboreMarkerSet  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellboreTrajectory  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
