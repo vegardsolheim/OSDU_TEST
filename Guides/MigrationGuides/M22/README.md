@@ -24,6 +24,7 @@
 ## reference-data Group Type
 
 * [Migration from osdu:wks:reference-data--ActivityType:1.0.0 &rarr; osdu:wks:reference-data--ActivityType:1.0.1](reference-data--ActivityType.1.0.1.md)
+* [Content change in osdu:wks:reference-data--AliasNameType:1.0.0](reference-data--AliasNameType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--BitType:1.0.1](reference-data--BitType.1.0.1.md)
 * [Content change in osdu:wks:reference-data--FluidRole:1.0.0](reference-data--FluidRole.1.0.0.md)
 * [Migration from osdu:wks:reference-data--FluidType:1.0.0 &rarr; osdu:wks:reference-data--FluidType:1.0.1](reference-data--FluidType.1.0.1.md)

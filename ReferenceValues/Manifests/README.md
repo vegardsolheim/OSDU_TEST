@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2023-11-20T12:54:17+00:00 UTC**
+**Youngest commit date for all manifests: 2023-11-22T11:20:38+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -23,7 +23,7 @@ There are some interdependencies between different reference value types, which 
 |AgreementType:1.0.0|LOCAL|Published|80|`f79b8194`|Committed|&rarr; [AgreementType.1.0.0.xlsx](../Published/AgreementType.1.0.0.xlsx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract_Type)|&rarr; [AgreementType.1.0.0.json](reference-data/LOCAL/AgreementType.1.0.0.json) [11]|<tt>2023&#8209;02&#8209;05T17:48:53</tt>|
 |AirborneClearanceMethod:1.0.0|OPEN|Published|2|`f20da8d6`|Committed|&rarr; [AirborneClearanceMethod.1.0.0.xlsx](../Published/AirborneClearanceMethod.1.0.0.xlsx)|&rarr; [AirborneClearanceMethod.1.0.0.json](reference-data/OPEN/AirborneClearanceMethod.1.0.0.json) [12]|<tt>2023&#8209;10&#8209;06T10:04:13</tt>|
 |AirborneInstrumentation:1.0.0|OPEN|Published|3|`f20da8d6`|Committed|&rarr; [AirborneInstrumentation.1.0.0.xlsx](../Published/AirborneInstrumentation.1.0.0.xlsx)|&rarr; [AirborneInstrumentation.1.0.0.json](reference-data/OPEN/AirborneInstrumentation.1.0.0.json) [13]|<tt>2023&#8209;10&#8209;06T10:04:13</tt>|
-|AliasNameType:1.0.0|OPEN|Published|17|`f753a472`|Committed|&rarr; [AliasNameType.1.0.0.xlsx](../Published/AliasNameType.1.0.0.xlsx)|&rarr; [AliasNameType.1.0.0.json](reference-data/OPEN/AliasNameType.1.0.0.json)<br>merged into<br>&rarr; [ANT_ANTC_SO.json](reference-data/OPEN/ANT_ANTC_SO.json) [0]|<tt>2023&#8209;07&#8209;21T06:40:05</tt>|
+|AliasNameType:1.0.0|OPEN|Published|18|`68933381`|Committed|&rarr; [AliasNameType.1.0.0.xlsx](../Published/AliasNameType.1.0.0.xlsx)|&rarr; [AliasNameType.1.0.0.json](reference-data/OPEN/AliasNameType.1.0.0.json)<br>merged into<br>&rarr; [ANT_ANTC_SO.json](reference-data/OPEN/ANT_ANTC_SO.json) [0]|<tt>2023&#8209;11&#8209;22T11:20:38</tt>|
 |AliasNameTypeClass:1.0.0|OPEN|Published|5|`ad1bf0bf`|Committed|&rarr; [AliasNameTypeClass.1.0.0.xlsx](../Published/AliasNameTypeClass.1.0.0.xlsx)|&rarr; [AliasNameTypeClass.1.0.0.json](reference-data/OPEN/AliasNameTypeClass.1.0.0.json)<br>merged into<br>&rarr; [ANT_ANTC_SO.json](reference-data/OPEN/ANT_ANTC_SO.json) [0]|<tt>2021&#8209;05&#8209;21T07:16:42</tt>|
 |AnisotropyType:1.0.0|OPEN|Published|5|`ad1bf0bf`|Committed|&rarr; [AnisotropyType.1.0.0.xlsx](../Published/AnisotropyType.1.0.0.xlsx)|&rarr; [AnisotropyType.1.0.0.json](reference-data/OPEN/AnisotropyType.1.0.0.json) [14]|<tt>2021&#8209;02&#8209;09T02:37:48</tt>|
 |AnnularFluidType:1.0.0|OPEN|Published|12|`ad1bf0bf`|Committed|&rarr; [AnnularFluidType.1.0.0.xlsx](../Published/AnnularFluidType.1.0.0.xlsx)|&rarr; [AnnularFluidType.1.0.0.json](reference-data/OPEN/AnnularFluidType.1.0.0.json) [15]|<tt>2022&#8209;08&#8209;04T07:24:50</tt>|
