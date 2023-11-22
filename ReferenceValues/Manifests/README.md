@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2023-11-22T11:20:38+00:00 UTC**
+**Youngest commit date for all manifests: 2023-11-22T12:58:48+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -178,7 +178,7 @@ There are some interdependencies between different reference value types, which 
 |LinerType:1.0.0|LOCAL|Published|3|`ad1bf0bf`|Committed|&rarr; [LinerType.1.0.0.xlsx](../Published/LinerType.1.0.0.xlsx)|&rarr; [LinerType.1.0.0.json](reference-data/LOCAL/LinerType.1.0.0.json) [165]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |LithoStratigraphy:1.0.0|OPEN|Published|5|`ad1bf0bf`|Committed|&rarr; [LithoStratigraphy.1.0.0.xlsx](../Published/LithoStratigraphy.1.0.0.xlsx)|&rarr; [LithoStratigraphy.1.0.0.json](reference-data/OPEN/LithoStratigraphy.1.0.0.json) [166]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |LithologyQualifier:1.0.0|OPEN|Authoring|None|`f586545c`|Committed|&rarr; [LithologyQualifier.1.0.0.xlsx](../Authoring/LithologyQualifier.1.0.0.xlsx)|Empty workbook, no manifest file.|<tt>2023&#8209;11&#8209;22T10:20:41</tt>|
-|LithologyType:1.1.0|OPEN|Authoring|185|`f586545c`|Committed|&rarr; [LithologyType.1.1.0.xlsx](../Authoring/LithologyType.1.1.0.xlsx)|&rarr; [LithologyType.1.1.0.json](reference-data/OPEN/LithologyType.1.1.0.json) [167]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
+|LithologyType:1.1.0|OPEN|Authoring|139|`413b52ec`|Committed|&rarr; [LithologyType.1.1.0.xlsx](../Authoring/LithologyType.1.1.0.xlsx)|&rarr; [LithologyType.1.1.0.json](reference-data/OPEN/LithologyType.1.1.0.json) [167]|<tt>2023&#8209;11&#8209;22T12:58:48</tt>|
 |LogCurveBusinessValue:1.0.0|LOCAL|Published|4|`ad1bf0bf`|Committed|&rarr; [LogCurveBusinessValue.1.0.0.xlsx](../Published/LogCurveBusinessValue.1.0.0.xlsx)|&rarr; [LogCurveBusinessValue.1.0.0.json](reference-data/LOCAL/LogCurveBusinessValue.1.0.0.json) [168]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |LogCurveFamily:1.1.0|LOCAL|Published|2198|`ad1bf0bf`|Committed|&rarr; [LogCurveFamily.1.1.0.xlsx](../Published/LogCurveFamily.1.1.0.xlsx)|&rarr; [LogCurveFamily.1.1.0.json](reference-data/LOCAL/LogCurveFamily.1.1.0.json) [169]|<tt>2022&#8209;03&#8209;20T11:00:00</tt>|
 |LogCurveMainFamily:1.0.0|LOCAL|Published|53|`ad1bf0bf`|Committed|&rarr; [LogCurveMainFamily.1.0.0.xlsx](../Published/LogCurveMainFamily.1.0.0.xlsx)|&rarr; [LogCurveMainFamily.1.0.0.json](reference-data/LOCAL/LogCurveMainFamily.1.0.0.json) [170]|<tt>2021&#8209;11&#8209;22T10:40:59</tt>|
