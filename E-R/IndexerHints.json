@@ -2326,6 +2326,9 @@
   "osdu:wks:reference-data--DepositionalEnvironment:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--DepositionalGrossEnvironment:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--DepositionalSubEnvironment:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -2502,9 +2505,6 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0": {
-    "data.NameAlias[]": "nested"
-  },
-  "osdu:wks:reference-data--GrossDepositionalEnvironment:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--HeaderKeyName:1.0.0": {

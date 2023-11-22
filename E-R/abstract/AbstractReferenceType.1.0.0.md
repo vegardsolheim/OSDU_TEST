@@ -173,6 +173,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [DataRuleDimensionType.1.0.0](../reference-data/DataRuleDimensionType.1.0.0.md) | allOf | one |  |
 | Included by | [DataRulePurposeType.1.0.0](../reference-data/DataRulePurposeType.1.0.0.md) | allOf | one |  |
 | Included by | [DepositionalEnvironment.1.0.0](../reference-data/DepositionalEnvironment.1.0.0.md) | allOf | one |  |
+| Included by | [DepositionalGrossEnvironment.1.0.0](../reference-data/DepositionalGrossEnvironment.1.0.0.md) | allOf | one |  |
 | Included by | [DepositionalSubEnvironment.1.0.0](../reference-data/DepositionalSubEnvironment.1.0.0.md) | allOf | one |  |
 | Included by | [DepositionGeometryType.1.0.0](../reference-data/DepositionGeometryType.1.0.0.md) | allOf | one |  |
 | Included by | [DimensionType.1.0.0](../reference-data/DimensionType.1.0.0.md) | allOf | one |  |
@@ -233,7 +234,6 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [GrainSizeClassificationScheme.1.0.0](../reference-data/GrainSizeClassificationScheme.1.0.0.md) | allOf | one |  |
 | Included by | [GravityMagneticAcquisitionPlatform.1.0.0](../reference-data/GravityMagneticAcquisitionPlatform.1.0.0.md) | allOf | one |  |
 | Included by | [GravityMagneticDataAcquisitionType.1.0.0](../reference-data/GravityMagneticDataAcquisitionType.1.0.0.md) | allOf | one |  |
-| Included by | [GrossDepositionalEnvironment.1.0.0](../reference-data/GrossDepositionalEnvironment.1.0.0.md) | allOf | one |  |
 | Included by | [HeaderKeyName.1.0.0](../reference-data/HeaderKeyName.1.0.0.md) | allOf | one |  |
 | Included by | [IjkCellFace.1.0.0](../reference-data/IjkCellFace.1.0.0.md) | allOf | one |  |
 | Included by | [ImageLightingCondition.1.0.0](../reference-data/ImageLightingCondition.1.0.0.md) | allOf | one |  |

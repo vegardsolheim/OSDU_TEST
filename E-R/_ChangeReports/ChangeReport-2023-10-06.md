@@ -445,7 +445,7 @@
 |&rarr; [`osdu:wks:reference-data--DataRulePurposeType:1.0.0`](../reference-data/DataRulePurposeType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DepositionGeometryType:1.0.0`](../reference-data/DepositionGeometryType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DepositionalEnvironment:1.0.0`](../reference-data/DepositionalEnvironment.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:reference-data--DepositionalGrossEnvironment:1.0.0`|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--DepositionalGrossEnvironment:1.0.0`](../reference-data/DepositionalGrossEnvironment.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DepositionalSubEnvironment:1.0.0`](../reference-data/DepositionalSubEnvironment.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DimensionType:1.0.0`](../reference-data/DimensionType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DiscoverabilityBySearch:1.0.0`](../reference-data/DiscoverabilityBySearch.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1027,10 +1027,10 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
- 
+
 # Summary of New Schemas
 **Number of new Schemas: 51**
- 
+
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractWellLicenseCondition:1.0.0`](../abstract/AbstractWellLicenseCondition.1.0.0.md)|**New schema**|PUBLISHED|-|
@@ -1058,7 +1058,7 @@
 |&rarr; [`osdu:wks:reference-data--BusinessAssociateServiceType:1.0.0`](../reference-data/BusinessAssociateServiceType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--BusinessAssociateStatusType:1.0.0`](../reference-data/BusinessAssociateStatusType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--DepositionalEnvironment:1.0.0`](../reference-data/DepositionalEnvironment.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:reference-data--DepositionalGrossEnvironment:1.0.0`|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--DepositionalGrossEnvironment:1.0.0`](../reference-data/DepositionalGrossEnvironment.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DepositionalSubEnvironment:1.0.0`](../reference-data/DepositionalSubEnvironment.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--FluidRole:1.0.1`](../reference-data/FluidRole.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--FluidType:1.0.2`](../reference-data/FluidType.1.0.2.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

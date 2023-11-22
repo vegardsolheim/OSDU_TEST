@@ -202,6 +202,7 @@ DataRuleDimensionType  →  NameAlias[].AliasNameTypeID
 DataRulePurposeType  →  NameAlias[].AliasNameTypeID
 DepositionGeometryType  →  NameAlias[].AliasNameTypeID
 DepositionalEnvironment  →  NameAlias[].AliasNameTypeID
+DepositionalGrossEnvironment  →  NameAlias[].AliasNameTypeID
 DepositionalSubEnvironment  →  NameAlias[].AliasNameTypeID
 DimensionType  →  NameAlias[].AliasNameTypeID
 DiscoverabilityBySearch  →  NameAlias[].AliasNameTypeID

@@ -114,7 +114,7 @@ DepositionalSubEnvironment describes a DepositionalEnvironment or a subset there
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.GrossDepositionalEnvironmentID<br> &rarr; [GrossDepositionalEnvironment](GrossDepositionalEnvironment.1.0.0.md)| |string|optional|Gross Depositional Environment|The main class of depositional environment.|<code>^[\w\-\.]+:reference-data\-\-GrossDepositionalEnvironment:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GrossDepositionalEnvironment](GrossDepositionalEnvironment.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DepositionalGrossEnvironmentID<br> &rarr; [DepositionalGrossEnvironment](DepositionalGrossEnvironment.1.0.0.md)| |string|optional|Depositional Gross Environment|The main class of depositional environment this DepositionalSubEnvironment is associated with.|<code>^[\w\-\.]+:reference-data\-\-DepositionalGrossEnvironment:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DepositionalGrossEnvironment](DepositionalGrossEnvironment.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

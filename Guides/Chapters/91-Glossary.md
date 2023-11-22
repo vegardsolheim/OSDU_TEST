@@ -649,6 +649,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Depositional Environment**<br>
   (OSDU entity type **DepositionalEnvironment** in group-type reference-data) Description: _DepositionalEnvironment describes the combination of physical, chemical, and biological processes associated with the deposition of a particular type of sediment and, therefore, the rock types that will be formed after lithification, if the sediment is preserved in the rock record. Depositional environments in ancient sediments are recognised using a combination of sedimentary facies, facies associations, sedimentary structures and fossils, particularly trace fossil assemblages._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--DepositionalEnvironment](../../E-R/reference-data/DepositionalEnvironment.1.0.0.md)
+<a name="Depositional-Gross-Environment"></a>
+* **Depositional Gross Environment**<br>
+  (OSDU entity type **DepositionalGrossEnvironment** in group-type reference-data) Description: _The super class of Depositional Environment, referred to by DepositionalEnvironment and DepositionalSubEnvironment, which further detail the environment._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DepositionalGrossEnvironment](../../E-R/reference-data/DepositionalGrossEnvironment.1.0.0.md)
 <a name="Depositional-Sub-Environment"></a>
 * **Depositional Sub Environment**<br>
   (OSDU entity type **DepositionalSubEnvironment** in group-type reference-data) Description: _DepositionalSubEnvironment describes a DepositionalEnvironment or a subset thereof in more detail, such that specific features and related geobodies of relevance can be discriminated._<br>
@@ -1202,10 +1206,6 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Grid Connection Set Representation**<br>
   (OSDU entity type **GridConnectionSetRepresentation** in group-type work-product-component) Description: _A list of cell (and optionally local face) connections in a grid._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--GridConnectionSetRepresentation](../../E-R/work-product-component/GridConnectionSetRepresentation.1.2.0.md)
-<a name="Gross-Depositional-Environment"></a>
-* **Gross Depositional Environment**<br>
-  (OSDU entity type **GrossDepositionalEnvironment** in group-type reference-data) Description: _The super class of Depositional Environment, referred to by DepositionalEnvironment and DepositionalSubEnvironment, which further detail the environment._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--GrossDepositionalEnvironment](../../E-R/reference-data/GrossDepositionalEnvironment.1.0.0.md)
 
 Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
