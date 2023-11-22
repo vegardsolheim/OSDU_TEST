@@ -647,11 +647,11 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--DepositionGeometryType](../../E-R/reference-data/DepositionGeometryType.1.0.0.md)
 <a name="Depositional-Environment"></a>
 * **Depositional Environment**<br>
-  (OSDU entity type **DepositionalEnvironment** in group-type reference-data) Description: _Depositional environment is part of earth surface that has certain chemical, biology, and physics characteristics where sediments are laid on._<br>
+  (OSDU entity type **DepositionalEnvironment** in group-type reference-data) Description: _DepositionalEnvironment describes the combination of physical, chemical, and biological processes associated with the deposition of a particular type of sediment and, therefore, the rock types that will be formed after lithification, if the sediment is preserved in the rock record. Depositional environments in ancient sediments are recognised using a combination of sedimentary facies, facies associations, sedimentary structures and fossils, particularly trace fossil assemblages._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--DepositionalEnvironment](../../E-R/reference-data/DepositionalEnvironment.1.0.0.md)
 <a name="Depositional-Sub-Environment"></a>
 * **Depositional Sub Environment**<br>
-  (OSDU entity type **DepositionalSubEnvironment** in group-type reference-data) Description: _DepositionalSubEnvironment offers a finer sub-division of the DepositionalEnvironment further detailing chemical, biology, and physics characteristics where sediments are laid on._<br>
+  (OSDU entity type **DepositionalSubEnvironment** in group-type reference-data) Description: _DepositionalSubEnvironment describes a DepositionalEnvironment or a subset thereof in more detail, such that specific features and related geobodies of relevance can be discriminated._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--DepositionalSubEnvironment](../../E-R/reference-data/DepositionalSubEnvironment.1.0.0.md)
 <a name="Deprecation"></a>
 * **Deprecation**<br>

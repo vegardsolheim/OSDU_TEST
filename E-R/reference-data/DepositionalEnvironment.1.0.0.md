@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # DepositionalEnvironment [Status: Pending]
-Depositional environment is part of earth surface that has certain chemical, biology, and physics characteristics where sediments are laid on.
+DepositionalEnvironment describes the combination of physical, chemical, and biological processes associated with the deposition of a particular type of sediment and, therefore, the rock types that will be formed after lithification, if the sediment is preserved in the rock record. Depositional environments in ancient sediments are recognised using a combination of sedimentary facies, facies associations, sedimentary structures and fossils, particularly trace fossil assemblages.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DepositionalEnvironment:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU

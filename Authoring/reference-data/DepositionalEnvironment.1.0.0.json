@@ -7,7 +7,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/DepositionalEnvironment.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "DepositionalEnvironment",
-  "description": "Depositional environment is part of earth surface that has certain chemical, biology, and physics characteristics where sediments are laid on.",
+  "description": "DepositionalEnvironment describes the combination of physical, chemical, and biological processes associated with the deposition of a particular type of sediment and, therefore, the rock types that will be formed after lithification, if the sediment is preserved in the rock record. Depositional environments in ancient sediments are recognised using a combination of sedimentary facies, facies associations, sedimentary structures and fossils, particularly trace fossil assemblages.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

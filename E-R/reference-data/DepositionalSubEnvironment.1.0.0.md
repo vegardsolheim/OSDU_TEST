@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # DepositionalSubEnvironment [Status: Accepted]
-DepositionalSubEnvironment offers a finer sub-division of the DepositionalEnvironment further detailing chemical, biology, and physics characteristics where sediments are laid on.
+DepositionalSubEnvironment describes a DepositionalEnvironment or a subset thereof in more detail, such that specific features and related geobodies of relevance can be discriminated.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DepositionalSubEnvironment:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
