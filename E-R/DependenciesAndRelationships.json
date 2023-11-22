@@ -20866,6 +20866,66 @@
       }
     ]
   },
+  "reference-data--DepositionalEnvironment.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DepositionalEnvironment",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DepositionalEnvironment:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "GrossDepositionalEnvironmentID",
+        "targetEntity": "GrossDepositionalEnvironment",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "reference-data--DepositionalSubEnvironment.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DepositionalSubEnvironment",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DepositionalSubEnvironment:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "GrossDepositionalEnvironmentID",
+        "targetEntity": "GrossDepositionalEnvironment",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "reference-data--DimensionType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -22347,6 +22407,29 @@
       }
     ]
   },
+  "reference-data--GrossDepositionalEnvironment.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "GrossDepositionalEnvironment",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--GrossDepositionalEnvironment:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--HeaderKeyName.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -22902,6 +22985,29 @@
       }
     ]
   },
+  "reference-data--LithologyQualifier.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "LithologyQualifier",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--LithologyQualifier:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--LithologyType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -22923,7 +23029,33 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--LithologyType.1.1.0",
+    "superseded_by_latest": "reference-data--LithologyType.1.1.0"
+  },
+  "reference-data--LithologyType.1.1.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "LithologyType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--LithologyType:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--LithologyType.1.1.0"
   },
   "reference-data--LogCurveBusinessValue.1.0.0": {
     "dependencies": [

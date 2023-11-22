@@ -6335,6 +6335,80 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:DepositionalEnvironment",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DepositionalEnvironment",
+        "Description": "Depositional environment is part of earth surface that has certain chemical, biology, and physics characteristics where sediments are laid on.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DepositionalEnvironment.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--DepositionalEnvironment:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:DepositionalSubEnvironment",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DepositionalSubEnvironment",
+        "Description": "DepositionalSubEnvironment offers a finer sub-division of the DepositionalEnvironment further detailing chemical, biology, and physics characteristics where sediments are laid on.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DepositionalSubEnvironment.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--DepositionalSubEnvironment:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:DimensionType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -8263,6 +8337,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:GrossDepositionalEnvironment",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GrossDepositionalEnvironment",
+        "Description": "The super class of Depositional Environment, referred to by DepositionalEnvironment and DepositionalSubEnvironment, which further detail the environment.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/GrossDepositionalEnvironment.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--GrossDepositionalEnvironment:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:HeaderKeyName",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -9115,6 +9226,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:LithologyQualifier",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LithologyQualifier",
+        "Description": "An additional qualifier, further detailing the LithologyType.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LithologyQualifier.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--LithologyQualifier:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:LithologyType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -9135,14 +9283,14 @@
       },
       "data": {
         "Name": "LithologyType",
-        "Description": "Geological description for the type of lithology",
+        "Description": "Geological description for the type of lithology.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LithologyType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--LithologyType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LithologyType.1.1.0.json",
+        "SchemaKind": "osdu:wks:reference-data--LithologyType:1.1.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "osdu"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",

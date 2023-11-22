@@ -188,7 +188,7 @@ Total number of schemas in this group-type: 98
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 56
+Total number of schemas in this group-type: 57
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -209,6 +209,7 @@ Total number of schemas in this group-type: 56
 * [FluidType.1.0.1](reference-data/FluidType.1.0.1.md) &mdash; _Type of drilling or completions fluid_
 * [GrainDensityMeasurementType.1.0.0](reference-data/GrainDensityMeasurementType.1.0.0.md) &mdash; _The kind of grain density measurement, which is applied in, e.g. routine core analysis._
 * [ImageLightingCondition.1.0.0](reference-data/ImageLightingCondition.1.0.0.md) &mdash; _The type of lighting conditions captured in the image._
+* [LithologyType.1.0.0](reference-data/LithologyType.1.0.0.md) &mdash; _Geological description for the type of lithology_
 * [LogCurveFamily.1.0.0](reference-data/LogCurveFamily.1.0.0.md) &mdash; _LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity_
 * [LogCurveType.1.0.0](reference-data/LogCurveType.1.0.0.md) &mdash; _LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list_
 * [MarkerType.1.0.0](reference-data/MarkerType.1.0.0.md) &mdash; _Used to describe the type of markers._

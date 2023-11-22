@@ -645,6 +645,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Deposition Geometry Type**<br>
   (OSDU entity type **DepositionGeometryType** in group-type reference-data) Description: _The Deposition Geometry classification (corresponding to Energistics RESQML DepositionMode). Examples are parallel to top, parallel to bottom, etc._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--DepositionGeometryType](../../E-R/reference-data/DepositionGeometryType.1.0.0.md)
+<a name="Depositional-Environment"></a>
+* **Depositional Environment**<br>
+  (OSDU entity type **DepositionalEnvironment** in group-type reference-data) Description: _Depositional environment is part of earth surface that has certain chemical, biology, and physics characteristics where sediments are laid on._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DepositionalEnvironment](../../E-R/reference-data/DepositionalEnvironment.1.0.0.md)
+<a name="Depositional-Sub-Environment"></a>
+* **Depositional Sub Environment**<br>
+  (OSDU entity type **DepositionalSubEnvironment** in group-type reference-data) Description: _DepositionalSubEnvironment offers a finer sub-division of the DepositionalEnvironment further detailing chemical, biology, and physics characteristics where sediments are laid on._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DepositionalSubEnvironment](../../E-R/reference-data/DepositionalSubEnvironment.1.0.0.md)
 <a name="Deprecation"></a>
 * **Deprecation**<br>
   (OSDU Data Definition) OSDU Data Definitions may discourage usage of properties or entire entity types by declaring them DEPRECATED. The properties are still indexed and the schemas are still including the definitions.<br>
@@ -1194,6 +1202,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Grid Connection Set Representation**<br>
   (OSDU entity type **GridConnectionSetRepresentation** in group-type work-product-component) Description: _A list of cell (and optionally local face) connections in a grid._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--GridConnectionSetRepresentation](../../E-R/work-product-component/GridConnectionSetRepresentation.1.2.0.md)
+<a name="Gross-Depositional-Environment"></a>
+* **Gross Depositional Environment**<br>
+  (OSDU entity type **GrossDepositionalEnvironment** in group-type reference-data) Description: _The super class of Depositional Environment, referred to by DepositionalEnvironment and DepositionalSubEnvironment, which further detail the environment._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--GrossDepositionalEnvironment](../../E-R/reference-data/GrossDepositionalEnvironment.1.0.0.md)
 
 Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
@@ -1403,10 +1415,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Litho Stratigraphy**<br>
   (OSDU entity type **LithoStratigraphy** in group-type reference-data) Description: _Name of lithostratigraphy, regionally dependent_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--LithoStratigraphy](../../E-R/reference-data/LithoStratigraphy.1.0.0.md)
+<a name="Lithology-Qualifier"></a>
+* **Lithology Qualifier**<br>
+  (OSDU entity type **LithologyQualifier** in group-type reference-data) Description: _An additional qualifier, further detailing the LithologyType._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--LithologyQualifier](../../E-R/reference-data/LithologyQualifier.1.0.0.md)
 <a name="Lithology-Type"></a>
 * **Lithology Type**<br>
-  (OSDU entity type **LithologyType** in group-type reference-data) Description: _Geological description for the type of lithology_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--LithologyType](../../E-R/reference-data/LithologyType.1.0.0.md)
+  (OSDU entity type **LithologyType** in group-type reference-data) Description: _Geological description for the type of lithology._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--LithologyType](../../E-R/reference-data/LithologyType.1.1.0.md)
 <a name="LOCAL"></a>
 * **LOCAL**<br>
   (OSDU Reference Value Governance) A reference value governance mode for customer authored content; OSDU provided content can be considered as examples.<br>

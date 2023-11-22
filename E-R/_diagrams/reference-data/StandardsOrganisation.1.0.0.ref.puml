@@ -201,6 +201,8 @@ DataQualityRuleStatus  →  NameAlias[].DefinitionOrganisationID
 DataRuleDimensionType  →  NameAlias[].DefinitionOrganisationID
 DataRulePurposeType  →  NameAlias[].DefinitionOrganisationID
 DepositionGeometryType  →  NameAlias[].DefinitionOrganisationID
+DepositionalEnvironment  →  NameAlias[].DefinitionOrganisationID
+DepositionalSubEnvironment  →  NameAlias[].DefinitionOrganisationID
 DimensionType  →  NameAlias[].DefinitionOrganisationID
 DiscoverabilityBySearch  →  NameAlias[].DefinitionOrganisationID
 DiscretisationSchemeType  →  NameAlias[].DefinitionOrganisationID
@@ -253,6 +255,7 @@ GrainSizeClassification  →  NameAlias[].DefinitionOrganisationID
 GrainSizeClassificationScheme  →  NameAlias[].DefinitionOrganisationID
 GravityMagneticAcquisitionPlatform  →  NameAlias[].DefinitionOrganisationID
 GravityMagneticDataAcquisitionType  →  NameAlias[].DefinitionOrganisationID
+GrossDepositionalEnvironment  →  NameAlias[].DefinitionOrganisationID
 HeaderKeyName  →  NameAlias[].DefinitionOrganisationID
 IjkCellFace  →  NameAlias[].DefinitionOrganisationID
 ImageLightingCondition  →  NameAlias[].DefinitionOrganisationID
@@ -276,6 +279,7 @@ LicenseState  →  NameAlias[].DefinitionOrganisationID
 LineageRelationshipType  →  NameAlias[].DefinitionOrganisationID
 LinerType  →  NameAlias[].DefinitionOrganisationID
 LithoStratigraphy  →  NameAlias[].DefinitionOrganisationID
+LithologyQualifier  →  NameAlias[].DefinitionOrganisationID
 LithologyType  →  NameAlias[].DefinitionOrganisationID
 LogCurveBusinessValue  →  NameAlias[].DefinitionOrganisationID
 LogCurveFamily  →  NameAlias[].DefinitionOrganisationID

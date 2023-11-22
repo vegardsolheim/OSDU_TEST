@@ -247,7 +247,7 @@ Total number of schemas in this group-type: 57
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 378
+Total number of schemas in this group-type: 382
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -339,6 +339,8 @@ Total number of schemas in this group-type: 378
 * [DataQualityRuleStatus.1.0.0](reference-data/DataQualityRuleStatus.1.0.0.md) &mdash; _The status of a DataQualityRule in assessments controlling whether or not the rule is evaluated or under development._
 * [DataRuleDimensionType.1.0.0](reference-data/DataRuleDimensionType.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
 * [DataRulePurposeType.1.0.0](reference-data/DataRulePurposeType.1.0.0.md) &mdash; _Reference value used by QualityDataRule to indicate the purpose and expected reaction on pass or failure._
+* [DepositionalEnvironment.1.0.0](reference-data/DepositionalEnvironment.1.0.0.md) &mdash; _Depositional environment is part of earth surface that has certain chemical, biology, and physics characteristics where sediments are laid on._
+* [DepositionalSubEnvironment.1.0.0](reference-data/DepositionalSubEnvironment.1.0.0.md) &mdash; _DepositionalSubEnvironment offers a finer sub-division of the DepositionalEnvironment further detailing chemical, biology, and physics characteristics where sediments are laid on._
 * [DepositionGeometryType.1.0.0](reference-data/DepositionGeometryType.1.0.0.md) &mdash; _The Deposition Geometry classification (corresponding to Energistics RESQML DepositionMode). Examples are parallel to top, parallel to bottom, etc._
 * [DimensionType.1.0.0](reference-data/DimensionType.1.0.0.md) &mdash; _Geometry along which a velocity model is defined, such as line (could be checkshot), surface, volume, time series (for 4D/time lapse). Ex. 1D, 2D, 3D, 1D_TL, 2D_TL, and 3D_TL._
 * [DiscoverabilityBySearch.1.0.0](reference-data/DiscoverabilityBySearch.1.0.0.md) &mdash; _The enumeration of different levels of query discoverability from simple queries, flattened array queries, nested array queries or no discoverability at all (no-indexed arrays of objects)._
@@ -392,6 +394,7 @@ Total number of schemas in this group-type: 378
 * [GrainSizeClassificationScheme.1.0.0](reference-data/GrainSizeClassificationScheme.1.0.0.md) &mdash; _GrainSizeClassificationScheme contains a table of particle size to GrainSizeClassification associations as well as optionally ASTM sieve numbers._
 * [GravityMagneticAcquisitionPlatform.1.0.0](reference-data/GravityMagneticAcquisitionPlatform.1.0.0.md) &mdash; _The acquisition platform method for this survey, for example, airborne, marine, land, satellite, borehole, ocean bottom, UAV, etc._
 * [GravityMagneticDataAcquisitionType.1.0.0](reference-data/GravityMagneticDataAcquisitionType.1.0.0.md) &mdash; _The type of gravity and magnetics geophysical data acquired in this survey, for example, gravity, magnetic, full tensor gradiometry/airborne gravity gradiometry.This could be one or several acquisition types that were acquired simultaneously in the same survey._
+* [GrossDepositionalEnvironment.1.0.0](reference-data/GrossDepositionalEnvironment.1.0.0.md) &mdash; _The super class of Depositional Environment, referred to by DepositionalEnvironment and DepositionalSubEnvironment, which further detail the environment._
 * [HeaderKeyName.1.0.0](reference-data/HeaderKeyName.1.0.0.md) &mdash; _Reference data for header names of standard fields used in storage file formats, such as CDPX, INLINE in SEGY._
 * [IjkCellFace.1.0.0](reference-data/IjkCellFace.1.0.0.md) &mdash; _An enumeration of the face of a cell in an IJK grid._
 * [ImageLightingCondition.1.0.1](reference-data/ImageLightingCondition.1.0.1.md) &mdash; _The light used to illuminate a rock sample._
@@ -414,7 +417,8 @@ Total number of schemas in this group-type: 378
 * [LicenseState.1.0.0](reference-data/LicenseState.1.0.0.md) &mdash; _The record's license state. Typical values are: "Proprietary", "Licensed", "Unlicensed"._
 * [LineageRelationshipType.1.0.0](reference-data/LineageRelationshipType.1.0.0.md) &mdash; _Used by LineageAssertion to describe the nature of the line of descent of a work product component from a prior Resource, such as DIRECT, INDIRECT, REFERENCE.  It is not for proximity (number of nodes away), it is not to cover all the relationships in a full ontology or graph, and it is not to describe the type of activity that created the asserting Work Product or Work Product Component.  LineageAssertion does not encompass a full provenance, process history, or activity model._
 * [LinerType.1.0.0](reference-data/LinerType.1.0.0.md) &mdash; _This reference table describes the type of liner used in the borehole. For example, slotted, gravel packed or pre-perforated etc._
-* [LithologyType.1.0.0](reference-data/LithologyType.1.0.0.md) &mdash; _Geological description for the type of lithology_
+* [LithologyQualifier.1.0.0](reference-data/LithologyQualifier.1.0.0.md) &mdash; _An additional qualifier, further detailing the LithologyType._
+* [LithologyType.1.1.0](reference-data/LithologyType.1.1.0.md) &mdash; _Geological description for the type of lithology._
 * [LithoStratigraphy.1.0.0](reference-data/LithoStratigraphy.1.0.0.md) &mdash; _Name of lithostratigraphy, regionally dependent_
 * [LogCurveBusinessValue.1.0.0](reference-data/LogCurveBusinessValue.1.0.0.md) &mdash; _Used to describe the log curve business values._
 * [LogCurveFamily.1.1.0](reference-data/LogCurveFamily.1.1.0.md) &mdash; _LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity._
