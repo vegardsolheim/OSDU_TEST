@@ -59,13 +59,13 @@
         "ApprovalStatusID": {
           "type": "string",
           "title": "Approval Status ID",
-          "description": "The relationship to the current DecisionApprovalStatus. (The reference value list is not yet done).",
+          "description": "The relationship to the current DecisionApprovalStatus.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DecisionApprovalStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "DecisionLevelID": {
           "type": "string",
           "title": "Decision Level ID",
-          "description": "The relationship to the current DecisionLevel. (The reference value list is not yet done).",
+          "description": "The relationship to the current DecisionLevel.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DecisionLevel:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "DecisionDueDate": {
