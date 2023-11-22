@@ -15,7 +15,7 @@ class LithologyTypeRecord(object):
             name = ' '.join(name.split('-')).title()
             name = name.replace(' ', '')
             name = ' '.join(name.split('.'))
-            if cat := self.prp.get('LithologyCategory'):
+            if cat := self.__get_category():
                 cat = cat.title().split('.')
                 nmp = name.split(' ')
                 if nmp[0] == cat[-1]:
@@ -26,6 +26,13 @@ class LithologyTypeRecord(object):
                 nmp = name.split(' ')
             self.code = '.'.join(nmp)
             self.ok = True
+
+    def __get_category(self) -> str:
+        try_these = ['LithologyCategory', 'QualifierCategory']
+        for try_one in try_these:
+            if cat := self.prp.get(try_one):
+                return cat
+        return ''
 
     def record_id(self):
         return self.code
@@ -54,8 +61,13 @@ class LithoElement(object):
 
 class Excelreader(object):
     __STD = ['Description', 'Authority', 'Publication', 'Action', 'State']
+    __CAT = {'LithologyType': 'LithologyCategory',
+             'LithologyQualifier': 'QualifierCategory',
+             'DepositionalEnvironment': 'DepositionalGrossEnvironmentID',
+             'DepositionalSubEnvironment': 'DepositionalGrossEnvironmentID'}
 
     def __init__(self, path: str, sheet_name: str):
+        self.__category = self.__CAT[sheet_name]
         warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
         self.__xls_path = path
         self.__header_row = 0
@@ -112,19 +124,19 @@ class Excelreader(object):
         x_row = self.__header_row + 1 + i
         id_col = self.lut.get('Code')
         nm_col = self.lut.get('Name')
-        lc_col = self.lut.get('LithologyCategory')
+        lc_col = self.lut.get(self.__category)
         ds_col = self.lut.get('Description')
         ac_col = self.lut.get('AliasName_1')
         at_col = self.lut.get('AliasNameTypeID_1')
         rid, l_record = row.get_record()
-        alias = row.prp.get('Code')
         if rid:
+            alias = '|'.join([row.prp.get('Code'), row.prp.get('Name')])
             self.sheet.cell(x_row, id_col, rid)
             self.sheet.cell(x_row, nm_col, rid.replace('.', ' '))
-            self.sheet.cell(x_row, lc_col, row.prp['LithologyCategory'].title())
+            self.sheet.cell(x_row, lc_col, row.prp[self.__category].title())
             self.sheet.cell(x_row, ds_col, row.prp['Description'].title())
             self.sheet.cell(x_row, ac_col, alias)
-            self.sheet.cell(x_row, at_col, 'IntegerCode')
+            self.sheet.cell(x_row, at_col, 'IntegerCode|IndustryCode')
             for c_name in self.__STD:
                 col = self.lut.get(c_name)
                 if value := row.prp.get(c_name):
@@ -135,10 +147,15 @@ class Excelreader(object):
 class Litho(object):
     def __init__(self):
         path = '/Users/tomg/Downloads/inLithologyType.1.1.0.xlsx'
-        l110 = Excelreader(path, 'LithologyType')
+        source = Excelreader(path, 'LithologyType')
         n_path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, 'Authoring', 'LithologyType.1.1.0.xlsx')
         new_litho = Excelreader(n_path, 'LithologyType')
-        new_litho.populate(l110)
+        new_litho.populate(source)
+        path = '/Users/tomg/Downloads/inLithologyQualifier.1.0.0.xlsx'
+        source = Excelreader(path, 'LithologyQualifier')
+        n_path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, 'Authoring', 'LithologyQualifier.1.0.0.xlsx')
+        new_litho = Excelreader(n_path, 'LithologyQualifier')
+        new_litho.populate(source)
         pass
 
 

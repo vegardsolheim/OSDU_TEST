@@ -1,12 +1,12 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
     "OSDU"
   ],
-  "$id": "https://schema.osdu.opengroup.org/json/reference-data/GrossDepositionalEnvironment.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/DepositionalGrossEnvironment.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "GrossDepositionalEnvironment",
+  "title": "DepositionalGrossEnvironment",
   "description": "The super class of Depositional Environment, referred to by DepositionalEnvironment and DepositionalSubEnvironment, which further detail the environment.",
   "type": "object",
   "x-osdu-virtual-properties": {

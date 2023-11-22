@@ -99,15 +99,15 @@
         {
           "type": "object",
           "properties": {
-            "GrossDepositionalEnvironmentID": {
+            "DepositionalGrossEnvironmentID": {
               "type": "string",
-              "title": "Gross Depositional Environment",
-              "description": "The main class of depositional environment.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-GrossDepositionalEnvironment:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "title": "Depositional Gross Environment",
+              "description": "The main class of depositional environment this DepositionalEnvironment is associated with.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DepositionalGrossEnvironment:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",
-                  "EntityType": "GrossDepositionalEnvironment"
+                  "EntityType": "DepositionalGrossEnvironment"
                 }
               ]
             }
