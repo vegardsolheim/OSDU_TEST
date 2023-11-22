@@ -26,14 +26,18 @@
           {
             "AliasName": "11001",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "anhydrite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.evaporite, Name: anhydrite",
         "Code": "Sedimentite.Evaporite.Anhydrite",
         "AttributionAuthority": "SLB",
         "LithologyCategory": "Sedimentite.Evaporite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -61,14 +65,18 @@
           {
             "AliasName": "11002",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "carnallite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.evaporite, Name: carnallite",
         "Code": "Sedimentite.Evaporite.Carnallite",
         "AttributionAuthority": "SLB",
         "LithologyCategory": "Sedimentite.Evaporite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -96,6 +104,10 @@
           {
             "AliasName": "11003",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "gypsum",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.evaporite, Name: gypsum",
@@ -103,8 +115,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Evaporite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -132,6 +144,10 @@
           {
             "AliasName": "11004",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "halite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.evaporite, Name: halite",
@@ -139,8 +155,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Evaporite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -168,6 +184,10 @@
           {
             "AliasName": "11005",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "potassium-and-magnesium-salt",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.evaporite, Name: potassium-and-magnesium-salt",
@@ -175,8 +195,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Evaporite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -204,14 +224,18 @@
           {
             "AliasName": "11006",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "salt",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.evaporite, Name: salt",
         "Code": "Sedimentite.Evaporite.Salt",
         "AttributionAuthority": "Shell",
         "LithologyCategory": "Sedimentite.Evaporite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -239,6 +263,10 @@
           {
             "AliasName": "11007",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "sylvite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.evaporite, Name: sylvite",
@@ -246,8 +274,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Evaporite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -275,6 +303,10 @@
           {
             "AliasName": "12001",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "anthracite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.coal, Name: anthracite",
@@ -282,8 +314,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Coal",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -311,6 +343,10 @@
           {
             "AliasName": "12002",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "coal",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.coal, Name: coal",
@@ -318,8 +354,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Coal",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -347,6 +383,10 @@
           {
             "AliasName": "12003",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "lignite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.coal, Name: lignite",
@@ -354,8 +394,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Coal",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -383,6 +423,10 @@
           {
             "AliasName": "12004",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "peat",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.coal, Name: peat",
@@ -390,8 +434,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Coal",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -419,14 +463,18 @@
           {
             "AliasName": "12005",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "plant-remains",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.coal, Name: plant-remains",
         "Code": "Sedimentite.Coal.PlantRemains",
         "AttributionAuthority": "Equinor",
         "LithologyCategory": "Sedimentite.Coal",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -454,6 +502,10 @@
           {
             "AliasName": "13101",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "siltstone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.siltstone, Name: siltstone",
@@ -461,8 +513,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic.Siltstone",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -490,14 +542,18 @@
           {
             "AliasName": "13102",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "siltstone.calcareous",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.siltstone, Name: siltstone.calcareous",
         "Code": "Sedimentite.Clastic.Siltstone.Calcareous",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Siltstone",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -525,14 +581,18 @@
           {
             "AliasName": "13103",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "siltstone.muddy",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.siltstone, Name: siltstone.muddy",
         "Code": "Sedimentite.Clastic.Siltstone.Muddy",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Siltstone",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -560,14 +620,18 @@
           {
             "AliasName": "13104",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "siltstone.sandy",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.siltstone, Name: siltstone.sandy",
         "Code": "Sedimentite.Clastic.Siltstone.Sandy",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Siltstone",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -595,6 +659,10 @@
           {
             "AliasName": "13201",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "arenite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.sandstone, Name: arenite",
@@ -602,8 +670,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic.Sandstone",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -631,6 +699,10 @@
           {
             "AliasName": "13202",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "arkose",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.sandstone, Name: arkose",
@@ -638,8 +710,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic.Sandstone",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -667,6 +739,10 @@
           {
             "AliasName": "13203",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "feldspathic-arenite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.sandstone, Name: feldspathic-arenite",
@@ -674,8 +750,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic.Sandstone",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -703,14 +779,18 @@
           {
             "AliasName": "13204",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "greywacke",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.sandstone, Name: greywacke",
         "Code": "Sedimentite.Clastic.Sandstone.Greywacke",
         "AttributionAuthority": "Shell",
         "LithologyCategory": "Sedimentite.Clastic.Sandstone",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -738,6 +818,10 @@
           {
             "AliasName": "13205",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "quartz-arenite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.sandstone, Name: quartz-arenite",
@@ -745,8 +829,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic.Sandstone",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -774,6 +858,10 @@
           {
             "AliasName": "13206",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "sandstone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.sandstone, Name: sandstone",
@@ -781,8 +869,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic.Sandstone",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -810,14 +898,18 @@
           {
             "AliasName": "13207",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "sandstone.calcareous",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.sandstone, Name: sandstone.calcareous",
         "Code": "Sedimentite.Clastic.Sandstone.Calcareous",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Sandstone",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -845,14 +937,18 @@
           {
             "AliasName": "13208",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "sandstone.clayey",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.sandstone, Name: sandstone.clayey",
         "Code": "Sedimentite.Clastic.Sandstone.Clayey",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Sandstone",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -880,14 +976,18 @@
           {
             "AliasName": "13209",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "sandstone.muddy",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.sandstone, Name: sandstone.muddy",
         "Code": "Sedimentite.Clastic.Sandstone.Muddy",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Sandstone",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -915,14 +1015,18 @@
           {
             "AliasName": "13210",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "sandstone.silty",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.sandstone, Name: sandstone.silty",
         "Code": "Sedimentite.Clastic.Sandstone.Silty",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Sandstone",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -950,6 +1054,10 @@
           {
             "AliasName": "13301",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "conglomerate",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.conglomerate, Name: conglomerate",
@@ -957,8 +1065,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic.Conglomerate",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -986,14 +1094,18 @@
           {
             "AliasName": "13302",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "conglomerate.muddy-matrix.grain-supported",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.conglomerate, Name: conglomerate.muddy-matrix.grain-supported",
         "Code": "Sedimentite.Clastic.Conglomerate.MuddyMatrix.GrainSupported",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Conglomerate",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1021,14 +1133,18 @@
           {
             "AliasName": "13303",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "conglomerate.muddy-matrix.matrix-supported",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.conglomerate, Name: conglomerate.muddy-matrix.matrix-supported",
         "Code": "Sedimentite.Clastic.Conglomerate.MuddyMatrix.MatrixSupported",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Conglomerate",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1056,14 +1172,18 @@
           {
             "AliasName": "13304",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "conglomerate.sandy-matrix.grain-supported",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.conglomerate, Name: conglomerate.sandy-matrix.grain-supported",
         "Code": "Sedimentite.Clastic.Conglomerate.SandyMatrix.GrainSupported",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Conglomerate",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1091,14 +1211,18 @@
           {
             "AliasName": "13305",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "conglomerate.sandy-matrix.matrix-supported",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.conglomerate, Name: conglomerate.sandy-matrix.matrix-supported",
         "Code": "Sedimentite.Clastic.Conglomerate.SandyMatrix.MatrixSupported",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Conglomerate",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1126,14 +1250,18 @@
           {
             "AliasName": "13306",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "conglomerate.silty-matrix-grain-supported",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.conglomerate, Name: conglomerate.silty-matrix-grain-supported",
         "Code": "Sedimentite.Clastic.Conglomerate.SiltyMatrixGrainSupported",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Conglomerate",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1161,14 +1289,18 @@
           {
             "AliasName": "13307",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "conglomerate.silty-matrix.matrix-supported",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.conglomerate, Name: conglomerate.silty-matrix.matrix-supported",
         "Code": "Sedimentite.Clastic.Conglomerate.SiltyMatrix.MatrixSupported",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Conglomerate",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1196,6 +1328,10 @@
           {
             "AliasName": "13401",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "claystone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.claystone, Name: claystone",
@@ -1203,8 +1339,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic.Claystone",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1232,14 +1368,18 @@
           {
             "AliasName": "13402",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "claystone.sandy",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.claystone, Name: claystone.sandy",
         "Code": "Sedimentite.Clastic.Claystone.Sandy",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Claystone",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1267,14 +1407,18 @@
           {
             "AliasName": "13403",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "claystone.silty",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic.claystone, Name: claystone.silty",
         "Code": "Sedimentite.Clastic.Claystone.Silty",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Claystone",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1302,14 +1446,18 @@
           {
             "AliasName": "13001",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "boulder",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic, Name: boulder",
         "Code": "Sedimentite.Clastic.Boulder",
         "AttributionAuthority": "SLB",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1337,6 +1485,10 @@
           {
             "AliasName": "13002",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "clay",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic, Name: clay",
@@ -1344,8 +1496,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1373,14 +1525,18 @@
           {
             "AliasName": "13003",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "cobble",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic, Name: cobble",
         "Code": "Sedimentite.Clastic.Cobble",
         "AttributionAuthority": "SLB",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1408,6 +1564,10 @@
           {
             "AliasName": "13004",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "diamictite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic, Name: diamictite",
@@ -1415,8 +1575,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1444,14 +1604,18 @@
           {
             "AliasName": "13005",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "glacial-till",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic, Name: glacial-till",
         "Code": "Sedimentite.Clastic.GlacialTill",
         "AttributionAuthority": "Shell",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1479,6 +1643,10 @@
           {
             "AliasName": "13006",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "granule",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic, Name: granule",
@@ -1486,8 +1654,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1515,6 +1683,10 @@
           {
             "AliasName": "13007",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "gravel",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic, Name: gravel",
@@ -1522,8 +1694,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1551,6 +1723,10 @@
           {
             "AliasName": "13008",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "mudstone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic, Name: mudstone",
@@ -1558,8 +1734,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1587,14 +1763,18 @@
           {
             "AliasName": "13009",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "mudstone.sandy",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic, Name: mudstone.sandy",
         "Code": "Sedimentite.Clastic.Mudstone.Sandy",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1622,6 +1802,10 @@
           {
             "AliasName": "13010",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "pebble",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic, Name: pebble",
@@ -1629,8 +1813,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1658,6 +1842,10 @@
           {
             "AliasName": "13011",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "sand",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic, Name: sand",
@@ -1665,8 +1853,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1694,6 +1882,10 @@
           {
             "AliasName": "13012",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "shale",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic, Name: shale",
@@ -1701,8 +1893,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1730,14 +1922,18 @@
           {
             "AliasName": "13013",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "shale.sandy",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic, Name: shale.sandy",
         "Code": "Sedimentite.Clastic.Shale.Sandy",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1765,14 +1961,18 @@
           {
             "AliasName": "13014",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "shale.silty",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic, Name: shale.silty",
         "Code": "Sedimentite.Clastic.Shale.Silty",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1800,6 +2000,10 @@
           {
             "AliasName": "13015",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "silt",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic, Name: silt",
@@ -1807,8 +2011,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1836,6 +2040,10 @@
           {
             "AliasName": "13016",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "wacke",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.clastic, Name: wacke",
@@ -1843,8 +2051,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1872,6 +2080,10 @@
           {
             "AliasName": "14001",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "carbonatite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.carbonate, Name: carbonatite",
@@ -1879,8 +2091,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1908,6 +2120,10 @@
           {
             "AliasName": "14002",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "dolostone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.carbonate, Name: dolostone",
@@ -1915,8 +2131,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1944,14 +2160,18 @@
           {
             "AliasName": "14003",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "dolostone.argillaceous",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.carbonate, Name: dolostone.argillaceous",
         "Code": "Sedimentite.Carbonate.Dolostone.Argillaceous",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -1979,14 +2199,18 @@
           {
             "AliasName": "14004",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "dolostone.calcareous",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.carbonate, Name: dolostone.calcareous",
         "Code": "Sedimentite.Carbonate.Dolostone.Calcareous",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2014,14 +2238,18 @@
           {
             "AliasName": "14005",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "dolostone.siliceous",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.carbonate, Name: dolostone.siliceous",
         "Code": "Sedimentite.Carbonate.Dolostone.Siliceous",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2049,6 +2277,10 @@
           {
             "AliasName": "14006",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "limestone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.carbonate, Name: limestone",
@@ -2056,8 +2288,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2085,14 +2317,18 @@
           {
             "AliasName": "14007",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "limestone.argillaceous",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.carbonate, Name: limestone.argillaceous",
         "Code": "Sedimentite.Carbonate.Limestone.Argillaceous",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2120,14 +2356,18 @@
           {
             "AliasName": "14008",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "limestone.dolomitic",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.carbonate, Name: limestone.dolomitic",
         "Code": "Sedimentite.Carbonate.Limestone.Dolomitic",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2155,14 +2395,18 @@
           {
             "AliasName": "14009",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "limestone.siliceous",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.carbonate, Name: limestone.siliceous",
         "Code": "Sedimentite.Carbonate.Limestone.Siliceous",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2190,6 +2434,10 @@
           {
             "AliasName": "14010",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "marl",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.carbonate, Name: marl",
@@ -2197,8 +2445,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2226,14 +2474,18 @@
           {
             "AliasName": "14011",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "marl.calcareous",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.carbonate, Name: marl.calcareous",
         "Code": "Sedimentite.Carbonate.Marl.Calcareous",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2261,14 +2513,18 @@
           {
             "AliasName": "14012",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "marl.dolomitic",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.carbonate, Name: marl.dolomitic",
         "Code": "Sedimentite.Carbonate.Marl.Dolomitic",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2296,14 +2552,18 @@
           {
             "AliasName": "14013",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "marl.siliceous",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.carbonate, Name: marl.siliceous",
         "Code": "Sedimentite.Carbonate.Marl.Siliceous",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2331,6 +2591,10 @@
           {
             "AliasName": "14014",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "travertine",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.carbonate, Name: travertine",
@@ -2338,8 +2602,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2367,14 +2631,18 @@
           {
             "AliasName": "15001",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "diatomite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.biogeneous, Name: diatomite",
         "Code": "Sedimentite.Biogeneous.Diatomite",
         "AttributionAuthority": "SLB",
         "LithologyCategory": "Sedimentite.Biogeneous",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2402,6 +2670,10 @@
           {
             "AliasName": "15002",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "ooze",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.biogeneous, Name: ooze",
@@ -2409,8 +2681,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Biogeneous",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2438,14 +2710,18 @@
           {
             "AliasName": "15003",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "radiolarite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.biogeneous, Name: radiolarite",
         "Code": "Sedimentite.Biogeneous.Radiolarite",
         "AttributionAuthority": "SLB",
         "LithologyCategory": "Sedimentite.Biogeneous",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2473,6 +2749,10 @@
           {
             "AliasName": "15004",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "sapropel",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.biogeneous, Name: sapropel",
@@ -2480,8 +2760,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Biogeneous",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2509,6 +2789,10 @@
           {
             "AliasName": "16001",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "bauxite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.alteration, Name: bauxite",
@@ -2516,8 +2800,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Alteration",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2545,6 +2829,10 @@
           {
             "AliasName": "16002",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "laterite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.alteration, Name: laterite",
@@ -2552,8 +2840,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Alteration",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2581,14 +2869,18 @@
           {
             "AliasName": "16003",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "paleosol",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite.alteration, Name: paleosol",
         "Code": "Sedimentite.Alteration.Paleosol",
         "AttributionAuthority": "Equinor",
         "LithologyCategory": "Sedimentite.Alteration",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2616,14 +2908,18 @@
           {
             "AliasName": "17001",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "fault-breccia",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite, Name: fault-breccia",
         "Code": "Sedimentite.FaultBreccia",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2651,14 +2947,18 @@
           {
             "AliasName": "17002",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "solution-breccia",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:sedimentite, Name: solution-breccia",
         "Code": "Sedimentite.SolutionBreccia",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2686,6 +2986,10 @@
           {
             "AliasName": "20001",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "blueschist",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:metamorphite, Name: blueschist",
@@ -2693,8 +2997,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2722,6 +3026,10 @@
           {
             "AliasName": "20002",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "eclogite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:metamorphite, Name: eclogite",
@@ -2729,8 +3037,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2758,6 +3066,10 @@
           {
             "AliasName": "20003",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "gneiss",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:metamorphite, Name: gneiss",
@@ -2765,8 +3077,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2794,6 +3106,10 @@
           {
             "AliasName": "20004",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "granulite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:metamorphite, Name: granulite",
@@ -2801,8 +3117,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2830,6 +3146,10 @@
           {
             "AliasName": "20005",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "greenstone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:metamorphite, Name: greenstone",
@@ -2837,8 +3157,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2866,6 +3186,10 @@
           {
             "AliasName": "20006",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "hornfels",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:metamorphite, Name: hornfels",
@@ -2873,8 +3197,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2902,6 +3226,10 @@
           {
             "AliasName": "20007",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "marble",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:metamorphite, Name: marble",
@@ -2909,8 +3237,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2938,6 +3266,10 @@
           {
             "AliasName": "20008",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "metamorphic-rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:metamorphite, Name: metamorphic-rock",
@@ -2945,8 +3277,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -2974,6 +3306,10 @@
           {
             "AliasName": "20009",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "mica-schist",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:metamorphite, Name: mica-schist",
@@ -2981,8 +3317,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3010,6 +3346,10 @@
           {
             "AliasName": "20010",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "migmatite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:metamorphite, Name: migmatite",
@@ -3017,8 +3357,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3046,6 +3386,10 @@
           {
             "AliasName": "20011",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "mylonitic-rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:metamorphite, Name: mylonitic-rock",
@@ -3053,8 +3397,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3082,6 +3426,10 @@
           {
             "AliasName": "20012",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "peridotite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:metamorphite, Name: peridotite",
@@ -3089,8 +3437,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3118,6 +3466,10 @@
           {
             "AliasName": "20013",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "phyllite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:metamorphite, Name: phyllite",
@@ -3125,8 +3477,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3154,6 +3506,10 @@
           {
             "AliasName": "20014",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "quartzite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:metamorphite, Name: quartzite",
@@ -3161,8 +3517,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3190,6 +3546,10 @@
           {
             "AliasName": "20015",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "schist",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:metamorphite, Name: schist",
@@ -3197,8 +3557,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3226,6 +3586,10 @@
           {
             "AliasName": "20016",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "serpentinite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:metamorphite, Name: serpentinite",
@@ -3233,8 +3597,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3262,6 +3626,10 @@
           {
             "AliasName": "20017",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "slate",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:metamorphite, Name: slate",
@@ -3269,8 +3637,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3298,6 +3666,10 @@
           {
             "AliasName": "31001",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "amphibolite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: amphibolite",
@@ -3305,8 +3677,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3334,6 +3706,10 @@
           {
             "AliasName": "31002",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "aplite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: aplite",
@@ -3341,8 +3717,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3370,6 +3746,10 @@
           {
             "AliasName": "31003",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "diorite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: diorite",
@@ -3377,8 +3757,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3406,6 +3786,10 @@
           {
             "AliasName": "31004",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "dioritoid",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: dioritoid",
@@ -3413,8 +3797,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3442,6 +3826,10 @@
           {
             "AliasName": "31005",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "dolerite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: dolerite",
@@ -3449,8 +3837,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3478,6 +3866,10 @@
           {
             "AliasName": "31006",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "foid-dioritoid",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: foid-dioritoid",
@@ -3485,8 +3877,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3514,6 +3906,10 @@
           {
             "AliasName": "31007",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "foid-gabbroid",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: foid-gabbroid",
@@ -3521,8 +3917,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3550,6 +3946,10 @@
           {
             "AliasName": "31008",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "foid-syenitoid",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: foid-syenitoid",
@@ -3557,8 +3957,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3586,6 +3986,10 @@
           {
             "AliasName": "31009",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "gabbro",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: gabbro",
@@ -3593,8 +3997,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3622,6 +4026,10 @@
           {
             "AliasName": "31010",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "gabbroic-rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: gabbroic-rock",
@@ -3629,8 +4037,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3658,6 +4066,10 @@
           {
             "AliasName": "31011",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "gabbroid",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: gabbroid",
@@ -3665,8 +4077,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3694,6 +4106,10 @@
           {
             "AliasName": "31012",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "granite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: granite",
@@ -3701,8 +4117,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3730,6 +4146,10 @@
           {
             "AliasName": "31013",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "granodiorite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: granodiorite",
@@ -3737,8 +4157,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3766,6 +4186,10 @@
           {
             "AliasName": "31014",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "granofels",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: granofels",
@@ -3773,8 +4197,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3802,6 +4226,10 @@
           {
             "AliasName": "31015",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "igneous-rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: igneous-rock",
@@ -3809,8 +4237,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3838,14 +4266,18 @@
           {
             "AliasName": "31016",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "intrusive-felsic-rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: intrusive-felsic-rock",
         "Code": "Magmatite.Intrusive.IntrusiveFelsicRock",
         "AttributionAuthority": "Equinor",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3873,14 +4305,18 @@
           {
             "AliasName": "31017",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "intrusive-mafic-rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: intrusive-mafic-rock",
         "Code": "Magmatite.Intrusive.IntrusiveMaficRock",
         "AttributionAuthority": "Equinor",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3908,6 +4344,10 @@
           {
             "AliasName": "31018",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "intrusive-plutonic",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: intrusive-plutonic",
@@ -3915,8 +4355,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3944,6 +4384,10 @@
           {
             "AliasName": "31019",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "monzogabbro",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: monzogabbro",
@@ -3951,8 +4395,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -3980,6 +4424,10 @@
           {
             "AliasName": "31020",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "phaneritic-rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: phaneritic-rock",
@@ -3987,8 +4435,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4016,6 +4464,10 @@
           {
             "AliasName": "31021",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "pyroxenite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: pyroxenite",
@@ -4023,8 +4475,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4052,6 +4504,10 @@
           {
             "AliasName": "31022",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "skarn",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: skarn",
@@ -4059,8 +4515,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4088,6 +4544,10 @@
           {
             "AliasName": "31023",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "syenite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: syenite",
@@ -4095,8 +4555,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4124,6 +4584,10 @@
           {
             "AliasName": "31024",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "tonalite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.intrusive, Name: tonalite",
@@ -4131,8 +4595,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4160,6 +4624,10 @@
           {
             "AliasName": "32001",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "alkali-feldspar-rhyolite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: alkali-feldspar-rhyolite",
@@ -4167,8 +4635,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4196,6 +4664,10 @@
           {
             "AliasName": "32002",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "alkali-olivine-basalt",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: alkali-olivine-basalt",
@@ -4203,8 +4675,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4232,6 +4704,10 @@
           {
             "AliasName": "32003",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "andesite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: andesite",
@@ -4239,8 +4715,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4268,6 +4744,10 @@
           {
             "AliasName": "32004",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "basalt",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: basalt",
@@ -4275,8 +4755,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4304,6 +4784,10 @@
           {
             "AliasName": "32005",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "basanite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: basanite",
@@ -4311,8 +4795,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4340,6 +4824,10 @@
           {
             "AliasName": "32006",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "boninite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: boninite",
@@ -4347,8 +4835,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4376,6 +4864,10 @@
           {
             "AliasName": "32007",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "dacite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: dacite",
@@ -4383,8 +4875,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4412,14 +4904,18 @@
           {
             "AliasName": "32008",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "extrusive-felsic-rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: extrusive-felsic-rock",
         "Code": "Magmatite.Extrusive.ExtrusiveFelsicRock",
         "AttributionAuthority": "Equinor",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4447,14 +4943,18 @@
           {
             "AliasName": "32009",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "extrusive-mafic-rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: extrusive-mafic-rock",
         "Code": "Magmatite.Extrusive.ExtrusiveMaficRock",
         "AttributionAuthority": "Equinor",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4482,6 +4982,10 @@
           {
             "AliasName": "32010",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "foidite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: foidite",
@@ -4489,8 +4993,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4518,6 +5022,10 @@
           {
             "AliasName": "32011",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "foiditoid",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: foiditoid",
@@ -4525,8 +5033,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4554,14 +5062,18 @@
           {
             "AliasName": "32012",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "lava",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: lava",
         "Code": "Magmatite.Extrusive.Lava",
         "AttributionAuthority": "Equinor",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4589,6 +5101,10 @@
           {
             "AliasName": "32013",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "phonolite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: phonolite",
@@ -4596,8 +5112,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4625,6 +5141,10 @@
           {
             "AliasName": "32014",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "porphyry",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: porphyry",
@@ -4632,8 +5152,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4661,6 +5181,10 @@
           {
             "AliasName": "32015",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "rhyolite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: rhyolite",
@@ -4668,8 +5192,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4697,6 +5221,10 @@
           {
             "AliasName": "32016",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "spilite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: spilite",
@@ -4704,8 +5232,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4733,6 +5261,10 @@
           {
             "AliasName": "32017",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "tephrite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: tephrite",
@@ -4740,8 +5272,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4769,6 +5301,10 @@
           {
             "AliasName": "32018",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "trachyte",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: trachyte",
@@ -4776,8 +5312,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4805,6 +5341,10 @@
           {
             "AliasName": "32019",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "tuff",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: tuff",
@@ -4812,8 +5352,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4841,6 +5381,10 @@
           {
             "AliasName": "32020",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "tuffite",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: tuffite",
@@ -4848,8 +5392,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4877,14 +5421,18 @@
           {
             "AliasName": "32021",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "volcanic-clastic-rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: volcanic-clastic-rock",
         "Code": "Magmatite.Extrusive.VolcanicClasticRock",
         "AttributionAuthority": "Equinor",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4912,14 +5460,18 @@
           {
             "AliasName": "32022",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "volcanic-rock",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: volcanic-rock",
         "Code": "Magmatite.Extrusive.VolcanicRock",
         "AttributionAuthority": "SLB",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     },
     {
@@ -4947,14 +5499,18 @@
           {
             "AliasName": "32023",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
+          },
+          {
+            "AliasName": "welded-tuff",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Lithology type category:magmatite.extrusive, Name: welded-tuff",
         "Code": "Magmatite.Extrusive.WeldedTuff",
         "AttributionAuthority": "Shell",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 413b52ec.",
-        "CommitDate": "2023-11-22T12:58:48+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/LithologyType.1.1.0.xlsx; commit SHA 8338d7df.",
+        "CommitDate": "2023-11-22T17:08:53+00:00"
       }
     }
   ]

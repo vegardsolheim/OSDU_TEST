@@ -1005,7 +1005,7 @@
     "kind": "reference-data--LithologyType:1.1.0",
     "Key": "LithologyType.1.1.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/LithologyType.1.1.0.json",
-    "LastCommitDate": "2023-11-22T12:58:48+00:00"
+    "LastCommitDate": "2023-11-22T17:08:53+00:00"
   },
   {
     "kind": "reference-data--LogCurveBusinessValue:1.0.0",

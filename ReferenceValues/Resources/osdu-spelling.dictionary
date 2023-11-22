@@ -400,6 +400,7 @@ alqu
 alrqi
 alrtm
 altb
+alterated
 alu
 alumina
 aluminim
@@ -1032,6 +1033,7 @@ badh
 badhole
 badl
 baf
+bafflestone
 bahraini
 bajocian
 bakcground
@@ -1256,16 +1258,20 @@ bicubic
 bidimensional
 bif
 bimodal
+bindstone
 binning
 binset
 biochronozone
 biocide
+bioclastic
+biogeneous
 biostrat
 biostratigrapher
 biostratigraphic
 biostratigraphy
 biosubzone
 biot
+bioturbated
 bioturbation
 biotx
 bioty
@@ -1546,6 +1552,7 @@ cagr
 caht
 caicos
 calb
+calcaerous
 calcfm
 calcm
 calcx
@@ -1593,10 +1600,12 @@ cappress
 capwell
 caradoc
 carbonates
+carbonatic
 carbonatite
 carbonox
 cardinality
 carixian
+carnallite
 carnian
 casedholewhipstockrunotheractivities
 casedholewindowcuttingrunotheractivities
@@ -1701,6 +1710,7 @@ ccexp
 ccf
 ccfv
 ccfwver
+ccg
 ccgr
 cchi
 cchk
@@ -2011,6 +2021,7 @@ ch
 chadian
 chadw
 chaf
+chamosite
 chamovnicheskian
 chanacol
 chanacust
@@ -2366,6 +2377,7 @@ concatenated
 concentr
 concessionagreement
 concordance
+concretions
 condensates
 conductivities
 configurable
@@ -4587,6 +4599,7 @@ extendospheres
 extensible
 extensional
 extrernal
+extrusive
 exxx
 eyac
 eyb
@@ -4804,6 +4817,7 @@ feedpipe
 fef
 fegf
 feldspathic
+felsic
 feml
 femtoampere
 femtocalorie
@@ -5024,6 +5038,7 @@ fllv
 flm
 flmap
 flmax
+floatstone
 flocculated
 flocele
 floco
@@ -5656,6 +5671,7 @@ gl
 glaso
 glau
 glauconite
+glauconitic
 gleedonian
 glit
 glse
@@ -5755,6 +5771,7 @@ gralx
 granodiorite
 granofels
 grantor
+granule
 granulite
 granulometric
 granulometry
@@ -5951,6 +5968,7 @@ gx
 gxpl
 gyd
 gyps
+gypsic
 gyrocompass
 gyy
 gz
@@ -5974,6 +5992,7 @@ halcem
 halchem
 halechem
 halite
+halitic
 hals
 hangoffconductor
 haq
@@ -6081,6 +6100,7 @@ hectometre
 hectonewton
 hectosecond
 helland
+hematitic
 hend
 henrys
 heptane
@@ -7371,6 +7391,7 @@ laatmnr
 laatmx
 laatmxr
 lacian
+lacustrine
 ladinian
 laf
 lafreq
@@ -7398,6 +7419,7 @@ lapuls
 lari
 larmor
 latchontowhipstock
+laterite
 laterolog
 lati
 latitic
@@ -7868,9 +7890,11 @@ madepth
 maentwrogian
 maer
 maf
+mafic
 magb
 magc
 magd
+magmatite
 magnetization
 magnetochron
 magnetostratigraphic
@@ -8108,7 +8132,9 @@ mesoproterozoic
 mesozoic
 messinian
 mest
+metamorphite
 metasilicate
+metasomatic
 metering
 methar
 metharbsmp
@@ -8188,6 +8214,7 @@ mhz
 miaolingian
 miax
 mibyte
+micaceous
 micp
 micritic
 microampere
@@ -9447,6 +9474,7 @@ onnian
 onv
 onver
 onvo
+ooid
 ooilitic
 ooph
 ooz
@@ -9462,6 +9490,7 @@ opg
 opgi
 opgo
 ophiolite
+ophiolitic
 opmi
 opmo
 opn
@@ -9616,6 +9645,7 @@ paleoarchean
 paleocene
 paleogene
 paleoproterozoic
+paleosol
 paleozoic
 palynological
 palynologist
@@ -9983,6 +10013,8 @@ phonolite
 phonolitoid
 phop
 phor
+phosphatic
+phosphorite
 photoactive
 photoionisation
 photomicrograph
@@ -10782,6 +10814,7 @@ pxx
 pyg
 pyr
 pyri
+pyritic
 pyrolysed
 pyroxenite
 pyw
@@ -12504,6 +12537,7 @@ ruam
 ruat
 ruc
 rudpc
+rudstone
 rufiyaa
 rugose
 rugosity
@@ -12923,6 +12957,7 @@ searchanddiscovery
 securewellothersurfaceactivities
 sedb
 sedco
+sedimentite
 sedimentologist
 sedrt
 sedt
@@ -13297,6 +13332,7 @@ sii
 siir
 silestone
 sili
+silicaceous
 silicious
 siltstone
 silu
@@ -14385,6 +14421,7 @@ terex
 terminatecontrollines
 terrawatt
 terreneuvian
+terrestric
 testability
 testdiverter
 testmechanicalplug
