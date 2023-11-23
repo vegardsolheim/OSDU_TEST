@@ -186,6 +186,10 @@ Sample  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 Sample  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 Sample  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 Sample  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+SampleAcquisitionJob  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+SampleAcquisitionJob  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+SampleAcquisitionJob  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+SampleAcquisitionJob  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 Seismic2DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage

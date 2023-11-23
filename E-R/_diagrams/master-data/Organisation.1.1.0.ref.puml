@@ -145,6 +145,7 @@ RockVolumeFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Sample  →  NameAliases[].DefinitionOrganisationID
 Sample  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SampleAcquisitionJob  →  NameAliases[].DefinitionOrganisationID
+SampleAcquisitionJob  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SampleChainOfCustodyEvent  →  NameAliases[].DefinitionOrganisationID
 SampleContainer  →  NameAliases[].DefinitionOrganisationID
 Seismic2DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
@@ -202,6 +203,9 @@ GravityMagneticAcquisitionSurvey  →  Personnel[].CompanyOrganisationID
 RigUtilization  →  Contractors[].ContractorOrganisationID
 RigUtilization  →  Operator
 RigUtilization  →  Personnel[].CompanyOrganisationID
+SampleAcquisitionJob  →  SampleAcquisitionJobSpecifications.Contractors[].ContractorOrganisationID
+SampleAcquisitionJob  →  SampleAcquisitionJobSpecifications.Operator
+SampleAcquisitionJob  →  SampleAcquisitionJobSpecifications.Personnel[].CompanyOrganisationID
 Seismic2DInterpretationSet  →  Contractors[].ContractorOrganisationID
 Seismic2DInterpretationSet  →  Operator
 Seismic2DInterpretationSet  →  Personnel[].CompanyOrganisationID

@@ -111,6 +111,8 @@ RockVolumeFeature  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleS
 RockVolumeFeature  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 Sample  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 Sample  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+SampleAcquisitionJob  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+SampleAcquisitionJob  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 Seismic3DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID

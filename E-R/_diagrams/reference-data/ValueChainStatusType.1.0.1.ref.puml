@@ -108,6 +108,8 @@ RockVolumeFeature  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatus
 RockVolumeFeature  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 Sample  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 Sample  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+SampleAcquisitionJob  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+SampleAcquisitionJob  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 Seismic3DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID

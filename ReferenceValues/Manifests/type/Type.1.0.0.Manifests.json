@@ -2405,6 +2405,9 @@
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
           "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.SampleAcquisitionJobSpecifications.ProjectName"
         ]
       }
     },

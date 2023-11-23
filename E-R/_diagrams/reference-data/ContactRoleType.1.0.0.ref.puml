@@ -76,6 +76,7 @@ Risk  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockSample  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockVolumeFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Sample  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+SampleAcquisitionJob  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Seismic3DInterpretationSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicAcquisitionSurvey  →  TechnicalAssurances[].Reviewers[].RoleTypeID

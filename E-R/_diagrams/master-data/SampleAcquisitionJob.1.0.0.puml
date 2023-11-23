@@ -25,6 +25,10 @@ skinparam class {
 package "SampleAcquisitionJob Outgoing Relationships View" <<rectangle>>
 {
 class "<size:24>SampleAcquisitionJob</size>" as SampleAcquisitionJob <<master-data>>
+class "Agreement" <<master-data>>
+abstract "SampleAcquisitionJobSpecifications" <<nested>>
+"SampleAcquisitionJob" *-- "1" "SampleAcquisitionJobSpecifications"
+"SampleAcquisitionJobSpecifications" --> "*" "Agreement" : "ContractIDs[]"
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "SampleAcquisitionJob" *-- "*" "GeoContexts[]"
@@ -37,10 +41,29 @@ class "Organisation" <<master-data>>
 abstract "NameAliases[]" <<nested array>>
 "SampleAcquisitionJob" *-- "*" "NameAliases[]"
 "NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+abstract "Contractors[]" <<nested array>>
+"SampleAcquisitionJobSpecifications" *-- "*" "Contractors[]"
+"Contractors[]" --> "1" "Organisation" : "ContractorOrganisationID"
+"SampleAcquisitionJobSpecifications" --> "1" "Organisation" : "Operator"
+abstract "Personnel[]" <<nested array>>
+"SampleAcquisitionJobSpecifications" *-- "*" "Personnel[]"
+"Personnel[]" --> "1" "Organisation" : "CompanyOrganisationID"
+abstract "TechnicalAssurances[]" <<nested array>>
+"SampleAcquisitionJob" *-- "*" "TechnicalAssurances[]"
+abstract "Reviewers[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "Reviewers[]"
+"Reviewers[]" --> "1" "Organisation" : "OrganisationID"
 class "Play" <<master-data>>
 "GeoContexts[]" --> "1" "Play" : "PlayID"
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "DataQuality" <<work-product-component>>
+abstract "AcceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "AcceptableUsage[]"
+"AcceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+abstract "UnacceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
+"UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
@@ -52,6 +75,17 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.NameAliases[].AliasNameTypeID" → AliasNameType
 "data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
 ==
+"data.SampleAcquisitionJobSpecifications.Contractors[].ContractorTypeID" → ContractorType
+==
+"data.SampleAcquisitionJobSpecifications.FundsAuthorizations[].CurrencyID" → Currency
+==
+"data.SampleAcquisitionJobSpecifications.Personnel[].ProjectRoleID" → ProjectRole
+==
+"data.SampleAcquisitionJobSpecifications.ProjectSpecifications[].ParameterTypeID" → ParameterType
+"data.SampleAcquisitionJobSpecifications.ProjectSpecifications[].UnitOfMeasureID" → UnitOfMeasure
+==
+"data.SampleAcquisitionJobSpecifications.ProjectStates[].ProjectStateTypeID" → ProjectStateType
+==
 "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
@@ -62,9 +96,33 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.SpatialLocation.SpatialParameterTypeID" → SpatialParameterType
 ==
 "data.TechnicalAssuranceTypeID" → TechnicalAssuranceType
+==
+"data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
+"data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
+"data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID" → WorkflowPersonaType
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage" → WorkflowUsageType
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID" → WorkflowUsageType
+==
+"data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID" → DataGovernanceRoleType
+"data.TechnicalAssurances[].Reviewers[].RoleTypeID" → ContactRoleType
+"data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID" → WorkflowPersonaType
+==
+"data.TechnicalAssurances[].TechnicalAssuranceTypeID" → TechnicalAssuranceType
+==
+"data.TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
+"data.TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
+"data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID" → WorkflowPersonaType
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID" → WorkflowUsageType
 }
 "SampleAcquisitionJob" .up.> "Reference Data Relationships"
 abstract "AbstractMaster" <<Abstraction>>
 "SampleAcquisitionJob" -right-|>  "AbstractMaster"
+abstract "AbstractProject" <<Abstraction>>
+"SampleAcquisitionJob" -right-|>  "AbstractProject"
 }
 @enduml

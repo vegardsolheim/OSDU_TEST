@@ -121,6 +121,7 @@ RockVolumeFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 Sample  →  TechnicalAssuranceTypeID
 Sample  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SampleAcquisitionJob  →  TechnicalAssuranceTypeID
+SampleAcquisitionJob  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 SampleChainOfCustodyEvent  →  TechnicalAssuranceTypeID
 SampleContainer  →  TechnicalAssuranceTypeID
 Seismic2DInterpretationSet  →  TechnicalAssuranceTypeID

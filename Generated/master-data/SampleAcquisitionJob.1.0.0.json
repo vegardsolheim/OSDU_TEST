@@ -94,29 +94,25 @@
           "$ref": "../abstract/AbstractCommonResources.1.0.0.json"
         },
         {
-          "$ref": "../abstract/AbstractMaster.1.1.0.json"
+          "$ref": "../abstract/AbstractMaster.1.2.0.json"
         },
         {
           "type": "object",
           "properties": {
             "ReferenceJobNumber": {
               "type": "string",
+              "title": "Reference Job Number",
               "description": "Unique identifier for an acquisition job provided by the service company or reporting organisation"
             },
             "JobTypeID": {
               "type": "string",
+              "title": "Job Type ID",
               "description": "Free form text to specify the type of the sample acquisition job"
             },
             "SampleAcquisitionJobSpecifications": {
-              "type": "object",
-              "description": "Contains details inherited from AbstractProject about the sample acquisition job date, service company and location",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AbstractProject:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "reference-data",
-                  "EntityType": "AbstractProject"
-                }
-              ]
+              "$ref": "../abstract/AbstractProject.1.0.0.json",
+              "title": "Sample Acquisition Job Specifications",
+              "description": "Contains details inherited from AbstractProject about the sample acquisition job date, service company and location"
             }
           },
           "title": "IndividualProperties"
@@ -153,13 +149,15 @@
       "type": "object",
       "priority": [
         {
-          "path": "data.SpatialArea"
-        },
-        {
-          "path": "data.SpatialPoint"
+          "path": "data.SpatialLocation"
         }
       ]
     }
   },
-  "x-osdu-inheriting-from-kind": []
+  "x-osdu-inheriting-from-kind": [
+    {
+      "name": "Project",
+      "kind": "osdu:wks:AbstractProject:1.0.0"
+    }
+  ]
 }

@@ -37,6 +37,7 @@ ConnectedSourceRegistryEntry  →  FundsAuthorizations[].CurrencyID
 EvaluationPlan  →  FundsAuthorizations[].CurrencyID
 GravityMagneticAcquisitionSurvey  →  FundsAuthorizations[].CurrencyID
 RigUtilization  →  FundsAuthorizations[].CurrencyID
+SampleAcquisitionJob  →  SampleAcquisitionJobSpecifications.FundsAuthorizations[].CurrencyID
 Seismic2DInterpretationSet  →  FundsAuthorizations[].CurrencyID
 Seismic3DInterpretationSet  →  FundsAuthorizations[].CurrencyID
 SeismicAcquisitionSurvey  →  FundsAuthorizations[].CurrencyID

@@ -1289,7 +1289,17 @@
   },
   "osdu:wks:master-data--SampleAcquisitionJob:1.0.0": {
     "data.NameAliases[]": "nested",
-    "data.GeoContexts[]": "nested"
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.SampleAcquisitionJobSpecifications.ProjectNames[]": "object",
+    "data.SampleAcquisitionJobSpecifications.FundsAuthorizations[]": "nested",
+    "data.SampleAcquisitionJobSpecifications.Contractors[]": "nested",
+    "data.SampleAcquisitionJobSpecifications.Personnel[]": "flattened",
+    "data.SampleAcquisitionJobSpecifications.ProjectSpecifications[]": "flattened",
+    "data.SampleAcquisitionJobSpecifications.ProjectStates[]": "flattened"
   },
   "osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0": {
     "data.NameAliases[]": "nested",

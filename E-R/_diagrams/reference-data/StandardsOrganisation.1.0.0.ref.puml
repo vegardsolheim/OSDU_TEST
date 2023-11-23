@@ -41,6 +41,7 @@ IsolatedInterval  →  FacilityNameAliases[].DefinitionOrganisationID
 PhysicalMedia  →  NameAliases[].DefinitionOrganisationID
 Rig  →  FacilityNameAliases[].DefinitionOrganisationID
 RigUtilization  →  ProjectNames[].DefinitionOrganisationID
+SampleAcquisitionJob  →  SampleAcquisitionJobSpecifications.ProjectNames[].DefinitionOrganisationID
 Seismic2DInterpretationSet  →  ProjectNames[].DefinitionOrganisationID
 Seismic3DInterpretationSet  →  ProjectNames[].DefinitionOrganisationID
 SeismicAcquisitionSurvey  →  ProjectNames[].DefinitionOrganisationID

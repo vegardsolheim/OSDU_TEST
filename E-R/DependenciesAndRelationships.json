@@ -12720,26 +12720,32 @@
   },
   "master-data--SampleAcquisitionJob.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.1.0"
+      "AbstractMaster.1.2.0",
+      "AbstractProject.1.0.0"
     ],
     "entity_name": "SampleAcquisitionJob",
     "group": "master-data",
-    "inherited_from": [],
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
+      }
+    ],
     "kind": "osdu:wks:master-data--SampleAcquisitionJob:1.0.0",
     "relations": [
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractMaster.1.1.0",
+        "targetEntity": "AbstractMaster.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
       {
         "cardinality": "1",
         "name": "SampleAcquisitionJobSpecifications",
-        "targetEntity": "AbstractProject",
-        "targetGroup": "reference-data",
-        "type": "relation"
+        "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },

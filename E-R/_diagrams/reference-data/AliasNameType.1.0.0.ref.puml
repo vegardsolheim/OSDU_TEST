@@ -41,6 +41,7 @@ IsolatedInterval  →  FacilityNameAliases[].AliasNameTypeID
 PhysicalMedia  →  NameAliases[].AliasNameTypeID
 Rig  →  FacilityNameAliases[].AliasNameTypeID
 RigUtilization  →  ProjectNames[].AliasNameTypeID
+SampleAcquisitionJob  →  SampleAcquisitionJobSpecifications.ProjectNames[].AliasNameTypeID
 Seismic2DInterpretationSet  →  ProjectNames[].AliasNameTypeID
 Seismic3DInterpretationSet  →  ProjectNames[].AliasNameTypeID
 SeismicAcquisitionSurvey  →  ProjectNames[].AliasNameTypeID

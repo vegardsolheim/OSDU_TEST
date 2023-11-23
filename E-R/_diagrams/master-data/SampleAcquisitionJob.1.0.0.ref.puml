@@ -36,5 +36,7 @@ SampleAcquisitionJobID
 "MasterData" -->  "SampleAcquisitionJob"
 abstract "AbstractMaster" <<Abstraction>>
 "SampleAcquisitionJob" -right-|>  "AbstractMaster"
+abstract "AbstractProject" <<Abstraction>>
+"SampleAcquisitionJob" -right-|>  "AbstractProject"
 }
 @enduml
