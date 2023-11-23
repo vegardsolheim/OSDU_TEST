@@ -10,7 +10,7 @@ One of potentially many boundary interpretations as a single consistent descript
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.1.0`](StratigraphicUnitInterpretation.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.2.0`](StratigraphicUnitInterpretation.1.2.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.1.0`](StratigraphicUnitInterpretation.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.3.0`](StratigraphicUnitInterpretation.1.3.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.0.0` &rarr; `osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.1.0`](../../Guides/MigrationGuides/M17/StratigraphicUnitInterpretation.1.0.0.md)
 * Link to &rarr; Proposal workbook [StratigraphicUnitInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/StratigraphicUnitInterpretation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema StratigraphicUnitInterpretation.1.0.0.json](../../Authoring/work-product-component/StratigraphicUnitInterpretation.1.0.0.json)

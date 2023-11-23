@@ -4,6 +4,14 @@
 
 # Milestone 22 Migration
 
+## abstract Group Type
+
+* [Migration from osdu:wks:AbstractGeologicUnitInterpretation:1.0.0 &rarr; osdu:wks:AbstractGeologicUnitInterpretation:1.1.0](abstract--AbstractGeologicUnitInterpretation.1.0.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
 ## master-data Group Type
 
 * [Migration from osdu:wks:master-data--BHARun:1.0.0 &rarr; osdu:wks:master-data--BHARun:1.1.0](master-data--BHARun.1.1.0.md)
@@ -43,7 +51,10 @@
 ## work-product-component Group Type
 
 * [Migration from osdu:wks:work-product-component--CementJob:1.0.0 &rarr; osdu:wks:work-product-component--CementJob:1.1.0](work-product-component--CementJob.1.0.0.md)
+* [Migration from osdu:wks:work-product-component--GeobodyInterpretation:1.1.0 &rarr; osdu:wks:work-product-component--GeobodyInterpretation:1.2.0](work-product-component--GeobodyInterpretation.1.2.0.md)
+* [Migration from osdu:wks:work-product-component--RockFluidUnitInterpretation:1.1.0 &rarr; osdu:wks:work-product-component--RockFluidUnitInterpretation:1.2.0](work-product-component--RockFluidUnitInterpretation.1.2.0.md)
 * [Migration from osdu:wks:work-product-component--SeismicFault:1.1.0 &rarr; osdu:wks:work-product-component--SeismicFault:1.2.0](work-product-component--SeismicFault.1.2.0.md)
+* [Migration from osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.1.0 &rarr; osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.2.0](work-product-component--StratigraphicUnitInterpretation.1.2.0.md)
 * [Migration from osdu:wks:work-product-component--TubularAssembly:1.2.0 &rarr; osdu:wks:work-product-component--TubularAssembly:1.3.0](work-product-component--TubularAssembly.1.3.0.md)
 * [Migration from osdu:wks:work-product-component--TubularComponent:1.2.0 &rarr; osdu:wks:work-product-component--TubularComponent:1.3.0](work-product-component--TubularComponent.1.3.0.md)
 * [Migration from osdu:wks:work-product-component--TubularExternalComponent:1.0.0 &rarr; osdu:wks:work-product-component--TubularExternalComponent:1.1.0](work-product-component--TubularExternalComponent.1.1.0.md)

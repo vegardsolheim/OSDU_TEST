@@ -24,7 +24,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 31
+Total number of schemas in this group-type: 32
 * [AbstractActivityParameter.1.0.0](abstract/AbstractActivityParameter.1.0.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractAnyCrsFeatureCollection.1.0.0](abstract/AbstractAnyCrsFeatureCollection.1.0.0.md) &mdash; _A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude/Easting/Westing/X first, followed by Latitude/Northing/Southing/Y, optionally height as third coordinate._
 * [AbstractBinGrid.1.0.0](abstract/AbstractBinGrid.1.0.0.md) &mdash; _The shared properties for a bin grid._
@@ -37,6 +37,7 @@ Total number of schemas in this group-type: 31
 * [AbstractFacilityOperator.1.0.0](abstract/AbstractFacilityOperator.1.0.0.md) &mdash; _The organisation that was responsible for a facility at some point in time._
 * [AbstractFacilityState.1.0.0](abstract/AbstractFacilityState.1.0.0.md) &mdash; _The life cycle status of a facility at some point in time._
 * [AbstractGenericReservoirUnit.1.0.0](abstract/AbstractGenericReservoirUnit.1.0.0.md) &mdash; _This abstract entity gathers all the properties universally required to describe any kind of reservoir - at any level considered (Reservoir, Reservoir Segment,….)_
+* [AbstractGeologicUnitInterpretation.1.0.0](abstract/AbstractGeologicUnitInterpretation.1.0.0.md) &mdash; _Common properties for entities describing an opinion of a volume-based geologic feature or unit._
 * [AbstractInterpretation.1.0.0](abstract/AbstractInterpretation.1.0.0.md) &mdash; _The group of properties shared by different kinds of interpretations_
 * [AbstractMaster.1.0.0](abstract/AbstractMaster.1.0.0.md) &mdash; _Properties shared with all master-data schema instances._
 * [AbstractMaster.1.1.0](abstract/AbstractMaster.1.1.0.md) &mdash; _Properties shared with all master-data schema instances._
@@ -256,7 +257,7 @@ Total number of schemas in this group-type: 57
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 158
+Total number of schemas in this group-type: 161
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -297,6 +298,7 @@ Total number of schemas in this group-type: 158
 * [GeobodyBoundaryInterpretation.1.1.0](work-product-component/GeobodyBoundaryInterpretation.1.1.0.md) &mdash; _Geologic information associated to geobody boundary-related objects  (marker, seismic picks, modeled objects like triangulated surface)_
 * [GeobodyInterpretation.1.0.0](work-product-component/GeobodyInterpretation.1.0.0.md) &mdash; _One of potentially many geobody interpretations as a single consistent description of a local rock volume feature. An interpretation is subjective and very strongly tied to the intellectual activity of the project team members._
 * [GeobodyInterpretation.1.1.0](work-product-component/GeobodyInterpretation.1.1.0.md) &mdash; _One of potentially many geobody interpretations as a single consistent description of a local rock volume feature. An interpretation is subjective and very strongly tied to the intellectual activity of the project team members._
+* [GeobodyInterpretation.1.2.0](work-product-component/GeobodyInterpretation.1.2.0.md) &mdash; _One of potentially many geobody interpretations as a single consistent description of a local rock volume feature. An interpretation is subjective and very strongly tied to the intellectual activity of the project team members._
 * [GeologicUnitOccurrenceInterpretation.1.0.0](work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.md) &mdash; _Interpretation of a sequence of geologic units actually observed (interpreted)  along or inside a representation, the representation can be •	1D such as a well or an arbitrary line•	2D like a cross section•	3D like a entire model or a group of fault blocksIt is typically based on a stratigraphic column rank but can include more units (example intrusive bodies), duplicated units (repeated sequence along a well or lines), or less units (Eroded or non-deposited).An ordering criteria indicates the reason for the order (age, apparent depth or measured depth)._
 * [GeologicUnitOccurrenceInterpretation.1.1.0](work-product-component/GeologicUnitOccurrenceInterpretation.1.1.0.md) &mdash; _Interpretation of a sequence of geologic units actually observed (interpreted)  along or inside a representation, the representation can be •	1D such as a well or an arbitrary line•	2D like a cross section•	3D like a entire model or a group of fault blocksIt is typically based on a stratigraphic column rank but can include more units (example intrusive bodies), duplicated units (repeated sequence along a well or lines), or less units (Eroded or non-deposited).An ordering criteria indicates the reason for the order (age, apparent depth or measured depth)._
 * [GeoReferencedImage.1.0.0](work-product-component/GeoReferencedImage.1.0.0.md) &mdash; _An image representation which contains a coordinate reference system or relates the image map or aerial photo image to a coordinate reference system. With this reference it is possible to compute world coordinates for each image pixel position. The mapping from pixel to world coordinates is often provided by companion file, a so-called world file, see: https://en.wikipedia.org/wiki/World_file._
@@ -336,6 +338,7 @@ Total number of schemas in this group-type: 158
 * [RockFluidOrganizationInterpretation.1.1.0](work-product-component/RockFluidOrganizationInterpretation.1.1.0.md) &mdash; _A collection of RockFluid unit interpretations which are part of a same organization i.e. which are inter related._
 * [RockFluidUnitInterpretation.1.0.0](work-product-component/RockFluidUnitInterpretation.1.0.0.md) &mdash; _A type of rock fluid feature-interpretation , this class identifies a rock fluid feature by its phase._
 * [RockFluidUnitInterpretation.1.1.0](work-product-component/RockFluidUnitInterpretation.1.1.0.md) &mdash; _A type of rock fluid feature-interpretation , this class identifies a rock fluid feature by its phase._
+* [RockFluidUnitInterpretation.1.2.0](work-product-component/RockFluidUnitInterpretation.1.2.0.md) &mdash; _A type of rock fluid feature-interpretation , this class identifies a rock fluid feature by its phase._
 * [RockImage.1.0.0](work-product-component/RockImage.1.0.0.md) &mdash; _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._
 * [RockImage.1.1.0](work-product-component/RockImage.1.1.0.md) &mdash; _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._
 * [RockImage.1.2.0](work-product-component/RockImage.1.2.0.md) &mdash; _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._
@@ -373,6 +376,7 @@ Total number of schemas in this group-type: 158
 * [StratigraphicColumnRankInterpretation.1.2.0](work-product-component/StratigraphicColumnRankInterpretation.1.2.0.md) &mdash; _A global hierarchy containing an ordered list of stratigraphic unit interpretations_
 * [StratigraphicUnitInterpretation.1.0.0](work-product-component/StratigraphicUnitInterpretation.1.0.0.md) &mdash; _One of potentially many boundary interpretations as a single consistent description of a local boundary feature. An interpretation is subjective and very strongly tied to the intellectual activity of the project team members._
 * [StratigraphicUnitInterpretation.1.1.0](work-product-component/StratigraphicUnitInterpretation.1.1.0.md) &mdash; _One of potentially many boundary interpretations as a single consistent description of a local boundary feature. An interpretation is subjective and very strongly tied to the intellectual activity of the project team members._
+* [StratigraphicUnitInterpretation.1.2.0](work-product-component/StratigraphicUnitInterpretation.1.2.0.md) &mdash; _One of potentially many boundary interpretations as a single consistent description of a local boundary feature. An interpretation is subjective and very strongly tied to the intellectual activity of the project team members._
 * [StructuralOrganizationInterpretation.1.0.0](work-product-component/StructuralOrganizationInterpretation.1.0.0.md) &mdash; _Structural Model Interpretations related to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [StructuralOrganizationInterpretation.1.1.0](work-product-component/StructuralOrganizationInterpretation.1.1.0.md) &mdash; _Structural Model Interpretations related to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [SubRepresentation.1.0.0](work-product-component/SubRepresentation.1.0.0.md) &mdash; _An ordered list of indexable elements and/or indexable element pairs of existing representations_

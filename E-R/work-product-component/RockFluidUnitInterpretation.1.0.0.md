@@ -10,7 +10,7 @@ A type of rock fluid feature-interpretation , this class identifies a rock fluid
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU, Energistics
 * Supported formats: `RESQML`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--RockFluidUnitInterpretation:1.1.0`](RockFluidUnitInterpretation.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--RockFluidUnitInterpretation:1.2.0`](RockFluidUnitInterpretation.1.2.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--RockFluidUnitInterpretation:1.1.0`](RockFluidUnitInterpretation.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--RockFluidUnitInterpretation:1.3.0`](RockFluidUnitInterpretation.1.3.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--RockFluidUnitInterpretation:1.0.0` &rarr; `osdu:wks:work-product-component--RockFluidUnitInterpretation:1.1.0`](../../Guides/MigrationGuides/M17/RockFluidUnitInterpretation.1.0.0.md)
 * Link to &rarr; Proposal workbook [RockFluidUnitInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/RockFluidUnitInterpretation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RockFluidUnitInterpretation.1.0.0.json](../../Authoring/work-product-component/RockFluidUnitInterpretation.1.0.0.json)

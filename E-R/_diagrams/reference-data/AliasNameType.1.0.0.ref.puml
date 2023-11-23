@@ -256,7 +256,6 @@ GrainSizeClassification  →  NameAlias[].AliasNameTypeID
 GrainSizeClassificationScheme  →  NameAlias[].AliasNameTypeID
 GravityMagneticAcquisitionPlatform  →  NameAlias[].AliasNameTypeID
 GravityMagneticDataAcquisitionType  →  NameAlias[].AliasNameTypeID
-GrossDepositionalEnvironment  →  NameAlias[].AliasNameTypeID
 HeaderKeyName  →  NameAlias[].AliasNameTypeID
 IjkCellFace  →  NameAlias[].AliasNameTypeID
 ImageLightingCondition  →  NameAlias[].AliasNameTypeID

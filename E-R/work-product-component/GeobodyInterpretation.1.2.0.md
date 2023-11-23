@@ -10,6 +10,8 @@ One of potentially many geobody interpretations as a single consistent descripti
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--GeobodyInterpretation:1.3.0`](GeobodyInterpretation.1.3.0.md)
+* **Migration Guide (M22)** [`osdu:wks:work-product-component--GeobodyInterpretation:1.2.0` &rarr; `osdu:wks:work-product-component--GeobodyInterpretation:1.3.0`](../../Guides/MigrationGuides/M22/work-product-component--GeobodyInterpretation.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--GeobodyInterpretation:1.1.0` &rarr; `osdu:wks:work-product-component--GeobodyInterpretation:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--GeobodyInterpretation.1.1.0.md)
 * Link to &rarr; Proposal workbook [GeobodyInterpretation.1.2.0.xlsx](../../Proposals/work-product-component/GeobodyInterpretation.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GeobodyInterpretation.1.2.0.json](../../Authoring/work-product-component/GeobodyInterpretation.1.2.0.json)

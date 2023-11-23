@@ -1,0 +1,62 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-governance-authorities": [
+    "OSDU",
+    "Energistics"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractGeologicUnitInterpretation.1.1.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractGeologicUnitInterpretation",
+  "description": "Common properties for entities describing an opinion of a volume-based geologic feature or unit.",
+  "type": "object",
+  "properties": {
+    "LithologyTypeID": {
+      "type": "string",
+      "title": "Lithology Type ID",
+      "description": "The relationship to a LithologyType, corresponding to Energistics GeologicUnitComposition.",
+      "example": "namespace:reference-data--LithologyType:Sedimentite.Clastic.Sand:",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LithologyType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    },
+    "LithologyQualifierIDs": {
+      "type": "array",
+      "title": "Lithology Qualifier IDs",
+      "description": "Optionally, one ore more LithologyQualifiers further detailing the LithologyType via LithologyTypeID.",
+      "example": [
+        "namespace:reference-data--LithologyQualifier:Genesis.Terrestric:",
+        "namespace:reference-data--LithologyQualifier:Grain-Size.Fine:",
+        "namespace:reference-data--LithologyQualifier:Texture.Bioturbated:"
+      ],
+      "items": {
+        "type": "string",
+        "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LithologyQualifier:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+      }
+    },
+    "DepositionalEnvironmentID": {
+      "type": "string",
+      "title": "Depositional Environment ID",
+      "description": "The relationship to the DepositionalEnvironment reference-data record.",
+      "example": "namespace:reference-data--DepositionalEnvironment:TideDominatedEstuary:",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DepositionalEnvironment:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    },
+    "DepositionalSubEnvironmentID": {
+      "type": "string",
+      "title": "Depositional Sub Environment ID",
+      "description": "In addition to DepositionalEnvironmentID, this relation to a DepositionalSubEnvironment reference-data record further specifies the overall depositional environment.",
+      "example": "namespace:reference-data--DepositionalSubEnvironment:InterTidal:",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DepositionalSubEnvironment:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    },
+    "IsIntrusive": {
+      "type": "boolean",
+      "title": "Is Intrusive Flag",
+      "description": "Corresponding to Energistics GeologicUnitMaterialEmplacement 'intrusive' and 'non-intrusive'.",
+      "example": false
+    },
+    "GeologicUnitShapeTypeID": {
+      "type": "string",
+      "title": "Geologic Unit Shape Type ID",
+      "description": "The relationship to a GeologicUnitShapeType like sheet, dyke, dome, mushroom, channel and more.",
+      "example": "namespace:reference-data--GeologicUnitShapeType:Delta:",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-GeologicUnitShapeType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    }
+  }
+}

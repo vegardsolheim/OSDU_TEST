@@ -27,6 +27,15 @@ package "DepositionalSubEnvironment Referenced-by View" <<rectangle>>
 class "<size:16>DepositionalSubEnvironment</size>" as DepositionalSubEnvironment <<reference-data>>
 left to right direction
 class "DepositionalSubEnvironment" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractGeologicUnitInterpretation" <<abstract>> {
+GeobodyInterpretation  →  DepositionalSubEnvironmentID
+RockFluidUnitInterpretation  →  DepositionalSubEnvironmentID
+StratigraphicUnitInterpretation  →  DepositionalSubEnvironmentID
+}
+}
+"Abstract" -->  "DepositionalSubEnvironment"
 abstract "AbstractReferenceType" <<Abstraction>>
 "DepositionalSubEnvironment" -right-|>  "AbstractReferenceType"
 }
