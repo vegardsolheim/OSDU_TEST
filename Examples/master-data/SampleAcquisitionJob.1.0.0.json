@@ -163,6 +163,9 @@
     },
     "VersionCreationReason": "Example VersionCreationReason",
     "TechnicalAssuranceTypeID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
+    "ReferenceJobNumber": "Example ReferenceJobNumber",
+    "JobTypeID": "Example JobTypeID",
+    "SampleAcquisitionJobSpecifications": {},
     "ExtensionProperties": {}
   }
 }

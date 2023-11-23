@@ -132,6 +132,10 @@ This provides information about the project / job responsible for managing one o
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.ReferenceJobNumber| |string|optional|Reference Job Number|Unique identifier for an acquisition job provided by the service company or reporting organisation|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.JobTypeID| |string|optional|Job Type Id|Free form text to specify the type of the sample acquisition job|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|_data.SampleAcquisitionJobSpecifications_| |_object_|_optional_|_Sample Acquisition Job Specifications_|_Contains details inherited from AbstractProject about the sample acquisition job date, service company and location_|_<code>^[\w\-\.]+:reference-data\-\-AbstractProject:[\w\-\.\:\%]+:[0-9]*$</code>_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.SampleAcquisitionJobSpecifications| |object|optional|Sample Acquisition Job Specifications|Contains details inherited from AbstractProject about the sample acquisition job date, service company and location|<code>^[\w\-\.]+:reference-data\-\-AbstractProject:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

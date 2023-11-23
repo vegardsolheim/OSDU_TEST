@@ -12733,6 +12733,13 @@
         "targetEntity": "AbstractMaster.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SampleAcquisitionJobSpecifications",
+        "targetEntity": "AbstractProject",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },

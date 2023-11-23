@@ -98,7 +98,27 @@
         },
         {
           "type": "object",
-          "properties": {},
+          "properties": {
+            "ReferenceJobNumber": {
+              "type": "string",
+              "description": "Unique identifier for an acquisition job provided by the service company or reporting organisation"
+            },
+            "JobTypeID": {
+              "type": "string",
+              "description": "Free form text to specify the type of the sample acquisition job"
+            },
+            "SampleAcquisitionJobSpecifications": {
+              "type": "object",
+              "description": "Contains details inherited from AbstractProject about the sample acquisition job date, service company and location",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AbstractProject:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "AbstractProject"
+                }
+              ]
+            }
+          },
           "title": "IndividualProperties"
         },
         {
