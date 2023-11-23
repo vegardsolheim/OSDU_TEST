@@ -1283,7 +1283,6 @@
     "data.Remarks[]": "object",
     "data.RecombinationSpecification.TargetSampleComposition[]": "object",
     "data.RecombinationSpecification.Remarks[]": "object",
-    "data.RecombinationSpecification.RecombinedSampleFraction[]": "object",
     "data.SamplePreparation[]": "object",
     "data.SamplePreparation[].Remarks[]": "object"
   },
@@ -1293,7 +1292,8 @@
   },
   "osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0": {
     "data.NameAliases[]": "nested",
-    "data.GeoContexts[]": "nested"
+    "data.GeoContexts[]": "nested",
+    "data.Remarks[]": "object"
   },
   "osdu:wks:master-data--SampleContainer:1.0.0": {
     "data.NameAliases[]": "nested",

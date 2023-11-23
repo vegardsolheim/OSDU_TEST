@@ -31,13 +31,13 @@
         "AliasName_2": "C9H12",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "1-2-4-TRIMETHYLBENZENE",
-        "Description": "1,2,4-Trimethylbenzene, also known as pseudocumene, is an organic compound with the chemical formula C6H3(CH3)3. Classified as an aromatic hydrocarbon, it is a flammable colorless liquid with a strong odor. . This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "1,2,4-Trimethylbenzene, also known as pseudocumene, is an organic compound with the chemical formula C6H3(CH3)3. Classified as an aromatic hydrocarbon, it is a flammable colorless liquid with a strong odor. . This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "1-2-4-TRIMETHYLBENZENE",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -70,13 +70,13 @@
         "AliasName_2": "C6H14",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "2-DIMETHYLBUTANE",
-        "Description": "2,2-Dimethylbutane, trivially known as neohexane, is an organic compound with formula C\u2086H\u2081\u2084 or (H\u2083C-)\u2083-C-CH\u2082-CH\u2083.. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "2,2-Dimethylbutane, trivially known as neohexane, is an organic compound with formula C\u2086H\u2081\u2084 or (H\u2083C-)\u2083-C-CH\u2082-CH\u2083.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "2-DIMETHYLBUTANE",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -109,13 +109,13 @@
         "AliasName_2": "C6H14",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "3-DIMETHYLBUTANE",
-        "Description": "2,3-Dimethylbutane is an isomer of hexane. It has the chemical formula (CH\u2083)\u2082CHCH(CH\u2083)\u2082.. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "2,3-Dimethylbutane is an isomer of hexane. It has the chemical formula (CH\u2083)\u2082CHCH(CH\u2083)\u2082.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "3-DIMETHYLBUTANE",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -148,13 +148,13 @@
         "AliasName_2": "AR",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "AR",
-        "Description": "This is a noble gas and is the 3rd most abundant gas within the Earth's atmosphere.. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "This is a noble gas and is the 3rd most abundant gas within the Earth's atmosphere.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "AR",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -187,13 +187,13 @@
         "AliasName_2": "CH4",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "C1",
-        "Description": "Methane (CH4) is a hydrocarbon that is a primary component of natural gas. Within PRODML, its classified under the group PureComponents.. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Methane (CH4) is a hydrocarbon that is a primary component of natural gas. Within PRODML, its classified under the group PureComponents.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "C1",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -226,13 +226,13 @@
         "AliasName_2": "C2H6",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "C2",
-        "Description": "Ethane is an alkane comprising of two carbon atoms. Ethane, refrigerated liquid appears as a colorless odorless very cold liquid. Boils at -88.6 \u00b0C. . This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Ethane is an alkane comprising of two carbon atoms. Ethane, refrigerated liquid appears as a colorless odorless very cold liquid. Boils at -88.6 \u00b0C. . This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "C2",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -265,13 +265,13 @@
         "AliasName_2": "C3H8",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "C3",
-        "Description": "Propane is a three-carbon alkane with the molecular formula C\u2083H\u2088. It is a gas at standard temperature and pressure, but compressible to a transportable liquid.. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Propane is a three-carbon alkane with the molecular formula C\u2083H\u2088. It is a gas at standard temperature and pressure, but compressible to a transportable liquid.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "C3",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -304,13 +304,13 @@
         "AliasName_2": "CO\u2082",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "CO2",
-        "Description": "Carbon dioxide is a chemical compound with the chemical formula CO\u2082. It is made up of molecules that each have one carbon atom covalently double bonded to two oxygen. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Carbon dioxide is a chemical compound with the chemical formula CO\u2082. It is made up of molecules that each have one carbon atom covalently double bonded to two oxygen. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "CO2",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -343,13 +343,13 @@
         "AliasName_2": "H2",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "H2",
-        "Description": "Hydrogen is a chemical element; it has symbol H and atomic number 1. It is the lightest element and, at standard conditions, is a gas of diatomic molecules with the formula H\u2082. . This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Hydrogen is a chemical element; it has symbol H and atomic number 1. It is the lightest element and, at standard conditions, is a gas of diatomic molecules with the formula H\u2082. . This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "H2",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -382,13 +382,13 @@
         "AliasName_2": "H\u2082O",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "H2O",
-        "Description": "It is a substance composed of the chemical elements hydrogen and oxygen and existing in gaseous, liquid, and solid states.. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "It is a substance composed of the chemical elements hydrogen and oxygen and existing in gaseous, liquid, and solid states.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "H2O",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -421,13 +421,13 @@
         "AliasName_2": "H\u2082S",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "H2S",
-        "Description": "Hydrogen sulfide is a colorless, flammable, extremely hazardous gas with a \u201crot- ten egg\u201d smell. . This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Hydrogen sulfide is a colorless, flammable, extremely hazardous gas with a \u201crot- ten egg\u201d smell. . This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "H2S",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -460,13 +460,13 @@
         "AliasName_2": "He",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "HE",
-        "Description": "It is a colorless, odorless, tasteless, non-toxic, inert, monatomic gas and the first in the noble gas group in the periodic table. . This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "It is a colorless, odorless, tasteless, non-toxic, inert, monatomic gas and the first in the noble gas group in the periodic table. . This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "HE",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -499,13 +499,13 @@
         "AliasName_2": "Hg",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "HG",
-        "Description": "Mercury is a naturally-occurring chemical element found in rock in the earth's crust, including in deposits of coal. . This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Mercury is a naturally-occurring chemical element found in rock in the earth's crust, including in deposits of coal. . This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "HG",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -538,13 +538,13 @@
         "AliasName_2": "C4H10",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "I-C4",
-        "Description": "Isobutane, also known as i-butane, 2-methylpropane or methylpropane, is a chemical compound with molecular formula HC(CH3)3. It is an isomer of butane.. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Isobutane, also known as i-butane, 2-methylpropane or methylpropane, is a chemical compound with molecular formula HC(CH3)3. It is an isomer of butane.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "I-C4",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -577,13 +577,13 @@
         "AliasName_2": "C5H12",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "I-C5",
-        "Description": "Isopentane, also called methylbutane or 2-methylbutane, is a branched-chain saturated hydrocarbon with five carbon atoms, with formula C \u2085H \u2081\u2082 or CH \u2082. . This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Isopentane, also called methylbutane or 2-methylbutane, is a branched-chain saturated hydrocarbon with five carbon atoms, with formula C \u2085H \u2081\u2082 or CH \u2082. . This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "I-C5",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -616,13 +616,13 @@
         "AliasName_2": "N2",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "N2",
-        "Description": "Nitrogen is a chemical element; it has symbol N and atomic number 7. Nitrogen is a nonmetal and the lightest member of group 15 of the periodic table, often called the pnictogens.. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Nitrogen is a chemical element; it has symbol N and atomic number 7. Nitrogen is a nonmetal and the lightest member of group 15 of the periodic table, often called the pnictogens.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "N2",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -655,13 +655,13 @@
         "AliasName_2": "C10H22",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "N-C10",
-        "Description": "Decane is an alkane hydrocarbon with the chemical formula C10H22. Although 75 structural isomers are possible for decane, the term usually refers to the normal-decane (\"n-decane\"), with the formula CH3(CH2)8CH3. . This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Decane is an alkane hydrocarbon with the chemical formula C10H22. Although 75 structural isomers are possible for decane, the term usually refers to the normal-decane (\"n-decane\"), with the formula CH3(CH2)8CH3. . This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "N-C10",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -694,13 +694,13 @@
         "AliasName_2": "C4H10",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "N-C4",
-        "Description": "Butane or n-butane is an alkane with the formula C\u2084H\u2081\u2080. Butane is a highly flammable, colorless, easily liquefied gas that quickly vaporizes at room temperature and pressure. . This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Butane or n-butane is an alkane with the formula C\u2084H\u2081\u2080. Butane is a highly flammable, colorless, easily liquefied gas that quickly vaporizes at room temperature and pressure. . This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "N-C4",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -733,13 +733,13 @@
         "AliasName_2": "C5H12",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "N-C5",
-        "Description": "Pentane is an organic compound with the formula C\u2085H\u2081\u2082\u2014that is, an alkane with five carbon atoms.. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Pentane is an organic compound with the formula C\u2085H\u2081\u2082\u2014that is, an alkane with five carbon atoms.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "N-C5",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -772,13 +772,13 @@
         "AliasName_2": "C6H14",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "N-C6",
-        "Description": "Hexane or n-hexane is an organic compound, a straight-chain alkane with six carbon atoms and has the molecular formula C\u2086H\u2081\u2084. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Hexane or n-hexane is an organic compound, a straight-chain alkane with six carbon atoms and has the molecular formula C\u2086H\u2081\u2084. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "N-C6",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -811,13 +811,13 @@
         "AliasName_2": "C7H16",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "N-C7",
-        "Description": "Heptane or n-heptane is the straight-chain alkane with the chemical formula H\u2083C(CH\u2082)\u2085CH\u2083 or C\u2087H\u2081\u2086.. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Heptane or n-heptane is the straight-chain alkane with the chemical formula H\u2083C(CH\u2082)\u2085CH\u2083 or C\u2087H\u2081\u2086.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "N-C7",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -850,13 +850,13 @@
         "AliasName_2": "C8H18",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "N-C8",
-        "Description": "Octane is a hydrocarbon and an alkane with the chemical formula C\u2088H\u2081\u2088, and the condensed structural formula CH\u2083(CH\u2082)\u2086CH\u2083. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Octane is a hydrocarbon and an alkane with the chemical formula C\u2088H\u2081\u2088, and the condensed structural formula CH\u2083(CH\u2082)\u2086CH\u2083. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "N-C8",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -889,13 +889,13 @@
         "AliasName_2": "C9H20",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "N-C9",
-        "Description": "Nonane is a linear alkane hydrocarbon with the chemical formula C\u2089H\u2082\u2080. . This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Nonane is a linear alkane hydrocarbon with the chemical formula C\u2089H\u2082\u2080. . This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "N-C9",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -928,13 +928,13 @@
         "AliasName_2": "C5H12",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "NEO-C5",
-        "Description": "Neopentane, also called 2,2-dimethylpropane, is a double-branched-chain alkane with five carbon atoms. Neopentane is a flammable gas at room temperature and pressure which can condense into a highly volatile liquid on a cold day, in an ice bath, or when compressed to a higher pressure. . This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Neopentane, also called 2,2-dimethylpropane, is a double-branched-chain alkane with five carbon atoms. Neopentane is a flammable gas at room temperature and pressure which can condense into a highly volatile liquid on a cold day, in an ice bath, or when compressed to a higher pressure. . This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "NEO-C5",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -967,13 +967,13 @@
         "AliasName_2": "C6H6",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "BENZENE",
-        "Description": "Benzene is an organic chemical compound with the molecular formula C\u2086H\u2086. The benzene molecule is composed of six carbon atoms joined in a planar hexagonal ring with one hydrogen atom attached to each. . This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Benzene is an organic chemical compound with the molecular formula C\u2086H\u2086. The benzene molecule is composed of six carbon atoms joined in a planar hexagonal ring with one hydrogen atom attached to each. . This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "BENZENE",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -1006,13 +1006,13 @@
         "AliasName_2": "C6H14",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "2-METHYLPENTANE",
-        "Description": "2-Methylpentane, trivially known as isohexane, is a branched-chain alkane with the molecular formula C\u2086H\u2081\u2084. It is a structural isomer of hexane composed of a methyl group bonded to the second carbon atom in a pentane chain. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "2-Methylpentane, trivially known as isohexane, is a branched-chain alkane with the molecular formula C\u2086H\u2081\u2084. It is a structural isomer of hexane composed of a methyl group bonded to the second carbon atom in a pentane chain. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "2-METHYLPENTANE",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -1045,13 +1045,13 @@
         "AliasName_2": "C6H14",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "3-METHYLPENTANE",
-        "Description": "3-Methylpentane is a branched alkane with the molecular formula C\u2086H\u2081\u2084. It is a structural isomer of hexane composed of a methyl group bonded to the third carbon atom in a pentane chain. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "3-Methylpentane is a branched alkane with the molecular formula C\u2086H\u2081\u2084. It is a structural isomer of hexane composed of a methyl group bonded to the third carbon atom in a pentane chain. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "3-METHYLPENTANE",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -1084,13 +1084,13 @@
         "AliasName_2": "C7H16",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "2-METHYLHEXANE",
-        "Description": "2-Methylhexane is an isomer of heptane. It is structurally a hexane molecule with a methyl group attached to its second carbon atom.. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "2-Methylhexane is an isomer of heptane. It is structurally a hexane molecule with a methyl group attached to its second carbon atom.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "2-METHYLHEXANE",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -1123,13 +1123,13 @@
         "AliasName_2": "C7H16",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "3-METHYLHEXANE",
-        "Description": "3-Methylhexane is a branched hydrocarbon with two enantiomers. It is one of the isomers of heptane. . This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "3-Methylhexane is a branched hydrocarbon with two enantiomers. It is one of the isomers of heptane. . This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "3-METHYLHEXANE",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -1162,13 +1162,13 @@
         "AliasName_2": "C8H18",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "2-METHYLHEPTANE",
-        "Description": "2-Methylheptane is a branched alkane isomeric to octane. Its structural formula is (CH\u2083)\u2082CH(CH\u2082)\u2084CH\u2083. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "2-Methylheptane is a branched alkane isomeric to octane. Its structural formula is (CH\u2083)\u2082CH(CH\u2082)\u2084CH\u2083. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "2-METHYLHEPTANE",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -1201,13 +1201,13 @@
         "AliasName_2": "C8H18",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "3-METHYLHEPTANE",
-        "Description": "3-Methylheptane is a branched alkane isomeric to octane. Its structural formula is CH\u2083CH\u2082CHCH\u2082CH\u2082CH\u2082CH\u2083. . This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "3-Methylheptane is a branched alkane isomeric to octane. Its structural formula is CH\u2083CH\u2082CHCH\u2082CH\u2082CH\u2082CH\u2083. . This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "3-METHYLHEPTANE",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -1240,13 +1240,13 @@
         "AliasName_2": "C6H12",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "CYCLOHEXANE",
-        "Description": "Cyclohexane is a cycloalkane with the molecular formula C\u2086H\u2081\u2082. Cyclohexane is non-polar.. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Cyclohexane is a cycloalkane with the molecular formula C\u2086H\u2081\u2082. Cyclohexane is non-polar.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "CYCLOHEXANE",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -1279,13 +1279,13 @@
         "AliasName_2": "C8H10",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "ETHYLBENZENE",
-        "Description": "Ethylbenzene is an organic compound with the formula C\u2086H\u2085CH\u2082CH\u2083. It is a highly flammable, colorless liquid with an odor similar to that of gasoline.. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Ethylbenzene is an organic compound with the formula C\u2086H\u2085CH\u2082CH\u2083. It is a highly flammable, colorless liquid with an odor similar to that of gasoline.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "ETHYLBENZENE",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -1318,13 +1318,13 @@
         "AliasName_2": "C8H16",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "ETHYLCYCLOHEXANE",
-        "Description": ". This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": ". This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "ETHYLCYCLOHEXANE",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -1357,13 +1357,13 @@
         "AliasName_2": "C7H14",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "METHYLCYCLOHEXANE",
-        "Description": "Methylcyclohexane is an organic compound with the molecular formula is CH\u2083C\u2086H\u2081\u2081. Classified as saturated hydrocarbon, it is a colourless liquid with a faint odor. Methylcyclohexane is used as a solvent. . This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Methylcyclohexane is an organic compound with the molecular formula is CH\u2083C\u2086H\u2081\u2081. Classified as saturated hydrocarbon, it is a colourless liquid with a faint odor. Methylcyclohexane is used as a solvent. . This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "METHYLCYCLOHEXANE",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -1396,13 +1396,13 @@
         "AliasName_2": "C6H12",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "METHYLCYCLOPENTANE",
-        "Description": "Methylcyclopentane is an organic compound with the chemical formula CH\u2083C\u2085H\u2089. It is a colourless, flammable liquid with a faint odor.. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Methylcyclopentane is an organic compound with the chemical formula CH\u2083C\u2085H\u2089. It is a colourless, flammable liquid with a faint odor.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "METHYLCYCLOPENTANE",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -1435,13 +1435,13 @@
         "AliasName_2": "C7H8",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "TOLUENE",
-        "Description": "Toluene, also known as toluol, is a substituted aromatic hydrocarbon. It is a colorless, water-insoluble liquid with the odor associated with paint thinners. It is a mono-substituted benzene derivative, consisting of a methyl group attached to a phenyl group. . This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "Toluene, also known as toluol, is a substituted aromatic hydrocarbon. It is a colorless, water-insoluble liquid with the odor associated with paint thinners. It is a mono-substituted benzene derivative, consisting of a methyl group attached to a phenyl group. . This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "TOLUENE",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -1474,13 +1474,13 @@
         "AliasName_2": "C8H10",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "M-XYLENE",
-        "Description": "m-Xylene is an aromatic hydrocarbon. It is one of the three isomers of dimethylbenzene known collectively as xylenes. The m- stands for meta-, indicating that the two methyl groups in m-xylene occupy positions 1 and 3 on a benzene ring. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "m-Xylene is an aromatic hydrocarbon. It is one of the three isomers of dimethylbenzene known collectively as xylenes. The m- stands for meta-, indicating that the two methyl groups in m-xylene occupy positions 1 and 3 on a benzene ring. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "M-XYLENE",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -1513,13 +1513,13 @@
         "AliasName_2": "C8H10",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "O-XYLENE",
-        "Description": "o-Xylene is an aromatic hydrocarbon with the formula C\u2086H\u2084(CH\u2083)\u2082, with two methyl substituents bonded to adjacent carbon atoms of a benzene ring.. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "o-Xylene is an aromatic hydrocarbon with the formula C\u2086H\u2084(CH\u2083)\u2082, with two methyl substituents bonded to adjacent carbon atoms of a benzene ring.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "O-XYLENE",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {
@@ -1552,13 +1552,13 @@
         "AliasName_2": "C8H10",
         "AliasNameTypeID_2": "Molecular Formula",
         "ID": "P-XYLENE",
-        "Description": "p-Xylene is an aromatic hydrocarbon. It is one of the three isomers of dimethylbenzene known collectively as xylenes. The p- stands for para-, indicating that the two methyl groups in p-xylene occupy the diametrically opposite substituent positions 1 and 4. This is categorised under the Pure Fluid Components Enumeration / List wtrhin PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
+        "Description": "p-Xylene is an aromatic hydrocarbon. It is one of the three isomers of dimethylbenzene known collectively as xylenes. The p- stands for para-, indicating that the two methyl groups in p-xylene occupy the diametrically opposite substituent positions 1 and 4. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.. This is categorised under the Pure Fluid Components Enumeration / List within PRODML.",
         "Code": "P-XYLENE",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA c674dc2e.",
-        "CommitDate": "2023-11-23T13:42:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleCompositionComponent.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {

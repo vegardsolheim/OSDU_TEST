@@ -516,11 +516,11 @@
       "data": {
         "Name": "Acid Digestion",
         "ID": "AcidDigestion",
-        "Description": "Involves treating a sample with acids to break down organic and inorganic components, facilitating subsequent analysis by removing matrix interferences and making target analytes more accessible for measurement.",
+        "Description": "Involves treating a sample with acids to break down organic and inorganic components, facilitating subsequent analysis by removing matrix interferences and making target analyte more accessible for measurement.",
         "Code": "AcidDigestion",
         "AttributionAuthority": "OpenGroup",
-        "Source": "Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 720d9ab7.",
-        "CommitDate": "2023-11-23T13:21:12+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 22695399.",
+        "CommitDate": "2023-11-23T15:23:18+00:00"
       }
     },
     {

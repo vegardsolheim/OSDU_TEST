@@ -1566,6 +1566,12 @@
     "LastCommitDate": "2023-10-11T13:33:25+00:00"
   },
   {
+    "kind": "reference-data--SampleCompositionComponent:1.0.0",
+    "Key": "SampleCompositionComponent.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleCompositionComponent.1.0.0.json",
+    "LastCommitDate": "2023-11-23T15:23:18+00:00"
+  },
+  {
     "kind": "reference-data--SampleContainerServiceType:1.0.0",
     "Key": "SampleContainerServiceType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleContainerServiceType.1.0.0.json",
@@ -1593,7 +1599,7 @@
     "kind": "reference-data--SamplePreparationType:1.0.0",
     "Key": "SamplePreparationType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SamplePreparationType.1.0.0.json",
-    "LastCommitDate": "2023-11-23T13:21:12+00:00"
+    "LastCommitDate": "2023-11-23T15:23:18+00:00"
   },
   {
     "kind": "reference-data--SampleType:1.0.0",

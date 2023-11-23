@@ -697,35 +697,30 @@
               }
             },
             "RecombinedSampleFraction": {
-              "type": "array",
+              "const": "#REF!",
               "title": "Recombined Sample Fraction",
               "description": "Object capturing the mixture and contributions from multiple samples.",
               "example": [
                 {
-                  "VolumeFraction": 0.2,
-                  "MassFraction": 0.3,
-                  "MoleFraction": 0.3,
-                  "SampleID": "namespace:master-data--Sample:c7d3735f-b720-5db2-88c9-771d396d8a4e:",
-                  "SampleCompositionComponentID": null
+                  "SampleCompositionComponentID": "namespace:reference-data--SampleCompositionComponent:ETHANE:",
+                  "MassFraction": 0.2,
+                  "MoleFraction": 0.1
                 },
                 {
-                  "VolumeFraction": 0.2,
-                  "MassFraction": 0.3,
-                  "MoleFraction": 0.3,
-                  "SampleID": "namespace:master-data--Sample:d7d3735f-b720-5db2-88c9-771d396d8a4e:",
-                  "SampleCompositionComponentID": null
-                },
-                {
-                  "VolumeFraction": 0.6,
+                  "SampleCompositionComponentID": "namespace:reference-data--SampleCompositionComponent:PENTANE:",
                   "MassFraction": 0.4,
-                  "MoleFraction": 0.4,
-                  "SampleID": "namespace:master-data--Sample:e7d3735f-b720-5db2-88c9-771d396d8a4e:",
-                  "SampleCompositionComponentID": null
+                  "MoleFraction": 0.4
+                },
+                {
+                  "SampleCompositionComponentID": "namespace:reference-data--SampleCompositionComponent:PENTANEPLUS:",
+                  "MassFraction": 0.4,
+                  "MoleFraction": 0.5
                 }
               ],
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "ProdML",
               "x-osdu-attribution-revision": 2.2,
+              "type": "array",
               "items": {
                 "type": "object",
                 "title": "Component Fraction",
