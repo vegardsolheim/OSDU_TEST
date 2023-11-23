@@ -21,19 +21,19 @@
         ]
       },
       "data": {
-        "Name": "Sub-sample Live",
+        "Name": "SubSample Live",
         "ID": "SubSampleLive",
         "Description": "The action on the sample for this event was sub-sampling under live conditions.",
         "Code": "SubSampleLive",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.0",
-        "Source": "Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA 716b16f1.",
-        "CommitDate": "2023-11-19T18:04:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA b5670c58.",
+        "CommitDate": "2023-11-19T19:06:39+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--CustodyEventType:SubsampleDead",
+      "id": "{{NAMESPACE}}:reference-data--CustodyEventType:SubSampleDead",
       "kind": "osdu:wks:reference-data--CustodyEventType:1.0.0",
       "acl": {
         "owners": [
@@ -52,15 +52,15 @@
         ]
       },
       "data": {
-        "Name": "Sub-sample Dead",
-        "ID": "SubsampleDead",
+        "Name": "SubSample Dead",
+        "ID": "SubSampleDead",
         "Description": "The action on the sample for this event was sub-sampling under dead conditions.",
-        "Code": "SubsampleDead",
+        "Code": "SubSampleDead",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.0",
-        "Source": "Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA 716b16f1.",
-        "CommitDate": "2023-11-19T18:04:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA b5670c58.",
+        "CommitDate": "2023-11-19T19:06:39+00:00"
       }
     },
     {

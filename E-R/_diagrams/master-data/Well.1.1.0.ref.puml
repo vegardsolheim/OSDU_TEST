@@ -42,6 +42,7 @@ PerforationJob  →  VerticalMeasurement.VerticalReferenceEntityID
 RockImage  →  VerticalMeasurement.VerticalReferenceEntityID
 RockSample  →  VerticalMeasurement.VerticalReferenceEntityID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalReferenceEntityID
+Sample  →  VerticalMeasurements.VerticalReferenceEntityID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalReferenceEntityID
 SurveyProgram  →  VerticalMeasurement.VerticalReferenceEntityID
 TubularAssembly  →  VerticalMeasurement.VerticalReferenceEntityID

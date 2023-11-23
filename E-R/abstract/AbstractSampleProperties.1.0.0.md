@@ -53,6 +53,15 @@ Enter a meaningful description for AbstractSampleProperties.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# AbstractSampleProperties.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleProperties | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # About the Report
 
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:

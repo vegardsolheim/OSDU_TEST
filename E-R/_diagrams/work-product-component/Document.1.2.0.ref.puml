@@ -33,6 +33,12 @@ class "OperationsReport" <<master-data>> {
 DrillActivity[].AttachmentIDs[]
 OperationsActivity[].AttachmentIDs[]
 }
+class "Sample" <<master-data>> {
+SampleDisposalInstructionID
+}
+class "SampleContainer" <<master-data>> {
+ContainerCertifications[].TransportCertificateDocumentID
+}
 class "WellBarrierElementTest" <<master-data>> {
 TestSteps[].SchematicID
 }

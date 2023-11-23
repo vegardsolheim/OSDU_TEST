@@ -27,6 +27,13 @@ package "SampleContainerServiceType Referenced-by View" <<rectangle>>
 class "<size:16>SampleContainerServiceType</size>" as SampleContainerServiceType <<reference-data>>
 left to right direction
 class "SampleContainerServiceType" <<reference-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "SampleContainer" <<master-data>> {
+SampleContainerServiceTypeIDs[]
+}
+}
+"MasterData" -->  "SampleContainerServiceType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "SampleContainerServiceType" -right-|>  "AbstractReferenceType"
 }

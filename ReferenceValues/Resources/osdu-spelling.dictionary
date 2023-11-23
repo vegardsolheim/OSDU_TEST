@@ -1040,6 +1040,7 @@ bakcground
 bakken
 bamler
 bandpass
+bandsaw
 baracarb
 barbuda
 bargefloor
@@ -4582,6 +4583,7 @@ expon
 expvolcust
 expw
 exrb
+exsolved
 exsp
 exten
 extenda
@@ -5250,6 +5252,7 @@ fpxx
 fq
 fr
 frac
+fractionated
 frad
 fragmental
 framestone
@@ -9462,6 +9465,7 @@ opb
 opc
 opendownholeisolationvalve
 opengroup
+openhole
 openholesidetrackrunotheractivities
 openlubricatorvalve
 openorclose
@@ -12927,6 +12931,7 @@ sdtu
 sdu
 sdum
 sdvw
+sealable
 sealbore
 sealevel
 searchanddiscovery
@@ -14050,6 +14055,8 @@ subnodes
 subns
 subperiod
 subsalt
+subsample
+subsampled
 subsea
 subseries
 subsetname
@@ -16529,10 +16536,3 @@ zł
 ∆p
 −oh
 ﷼
-bandsaw
-exsolved
-fractionated
-openhole
-sealable
-subsample
-subsampled

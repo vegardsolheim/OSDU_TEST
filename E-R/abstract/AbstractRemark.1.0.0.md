@@ -65,6 +65,12 @@ A remark object, pairing a remark text with a source, e.g. an author, and a date
 | Included by | [GravityMagneticAcquisitionSurvey.1.0.0](../master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) | EquipmentDetails[].Remarks[] | many (as array) |  |
 | Included by | [GravityMagneticAcquisitionSurvey.1.0.0](../master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [Reservoir.1.2.0](../master-data/Reservoir.1.2.0.md) | Remarks[] | many (as array) |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | CorrectionRemarks | one |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | Remarks[] | many (as array) |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | Remarks[] | many (as array) |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | Remarks[] | many (as array) |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SamplePreparation[].Remarks[] | many (as array) |  |
+| Included by | [SampleContainer.1.0.0](../master-data/SampleContainer.1.0.0.md) | Remarks | one |  |
 | Included by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [SamplesAnalysis.1.0.0](../work-product-component/SamplesAnalysis.1.0.0.md) | Remarks[] | many (as array) |  |
 

@@ -140,7 +140,7 @@ Enter a meaningful description for SampleOriginType.
 |Commingled|Commingled|Commingled|-|This describes samples which are obtained from the commingling of production streams from multiple reservoirs|Commingled|OpenGroup|Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA 716b16f1.|2023-11-19T18:04:37+00:00|
 |Recombined|Recombined|Recombined|-|This describes samples that are created through a recombination process involving 2 or more samples.|Recombined|OpenGroup|Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
 |Slick|Slick|Slick|-|This describes hydrocarbon sample that originated as a slick (unintentional spill) on any environmental surface.|Slick|OpenGroup|Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
-|Subsampled|Subsampled|Sub-sampled|-|This describes samples which are obtained from sub-sampling process into child samples.|Subsampled|OpenGroup|Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA 716b16f1.|2023-11-19T18:04:37+00:00|
+|SubSampled|SubSampled|SubSampled|-|This describes samples which are obtained from sub-sampling process into child samples.|SubSampled|OpenGroup|Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA b5670c58.|2023-11-19T19:06:39+00:00|
 |Synthetic|Synthetic|Synthetic|-|A synthetic sample is one that is created by a recombination of fluids that are not necessary collected from production stream directly. For example if you replace a separator gas sample with a mixture of pure component gas such as C1, C2, C3 in the lab to mimic the separator gas sample, then you will end up with a synthetic fluid. In other words, if you create mixtures of pure gases and liquids in the lab to either mimic the any production streams for recombination work ,then you will end up with a synthetic sample|Synthetic|OpenGroup|Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
 
 
@@ -164,6 +164,7 @@ Enter a meaningful description for SampleOriginType.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleOriginTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

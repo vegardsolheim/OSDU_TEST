@@ -23,13 +23,13 @@
       "data": {
         "Name": "Valve",
         "ID": "Valve",
-        "Description": "This references a device used in controlling the flow of fluid through an equipment.",
+        "Description": "This references a device used in controlling the flow of fluid through an equipment. This is only used in conjunction with WellheadSampleAcquisition, SeparatorSampleAcquisition, FacilitySampleAcquisition.",
         "Code": "Valve",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "Evergreen",
-        "Source": "Workbook ReferenceValues/Authoring/SamplingPointType.1.0.0.xlsx; commit SHA 56a60dc6.",
-        "CommitDate": "2023-11-19T17:46:23+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SamplingPointType.1.0.0.xlsx; commit SHA b5670c58.",
+        "CommitDate": "2023-11-19T19:06:39+00:00"
       }
     },
     {
@@ -54,13 +54,13 @@
       "data": {
         "Name": "Flow Port",
         "ID": "FlowPort",
-        "Description": "This defines a conduit from an equipment within a facility from which fluid samples can be acquired. ",
+        "Description": "This defines a conduit from an equipment within a facility from which fluid samples can be acquired. This is only used in conjunction with WellheadSampleAcquisition, SeparatorSampleAcquisition, FacilitySampleAcquisition",
         "Code": "FlowPort",
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "Evergreen",
-        "Source": "Workbook ReferenceValues/Authoring/SamplingPointType.1.0.0.xlsx; commit SHA 56a60dc6.",
-        "CommitDate": "2023-11-19T17:46:23+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SamplingPointType.1.0.0.xlsx; commit SHA b5670c58.",
+        "CommitDate": "2023-11-19T19:06:39+00:00"
       }
     }
   ]

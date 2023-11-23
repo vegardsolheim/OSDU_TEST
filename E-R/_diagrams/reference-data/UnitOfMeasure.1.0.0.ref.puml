@@ -63,6 +63,7 @@ PerforationJob  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 RockImage  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 RockSample  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+Sample  →  VerticalMeasurements.VerticalMeasurementUnitOfMeasureID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 SurveyProgram  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 TubularAssembly  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
@@ -116,6 +117,8 @@ Risk  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 RockSample  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 RockVolumeFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Sample  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+SampleAcquisitionJob  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+SampleContainer  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Seismic2DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Seismic3DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID

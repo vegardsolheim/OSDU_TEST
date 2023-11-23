@@ -89,7 +89,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleOriginType:Subsampled",
+      "id": "{{NAMESPACE}}:reference-data--SampleOriginType:SubSampled",
       "kind": "osdu:wks:reference-data--SampleOriginType:1.0.0",
       "acl": {
         "owners": [
@@ -108,13 +108,13 @@
         ]
       },
       "data": {
-        "Name": "Sub-sampled",
-        "ID": "Subsampled",
+        "Name": "SubSampled",
+        "ID": "SubSampled",
         "Description": "This describes samples which are obtained from sub-sampling process into child samples.",
-        "Code": "Subsampled",
+        "Code": "SubSampled",
         "AttributionAuthority": "OpenGroup",
-        "Source": "Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA 716b16f1.",
-        "CommitDate": "2023-11-19T18:04:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA b5670c58.",
+        "CommitDate": "2023-11-19T19:06:39+00:00"
       }
     },
     {

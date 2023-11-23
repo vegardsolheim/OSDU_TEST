@@ -69,6 +69,8 @@ Risk  →  GeoContexts[].BasinID
 RockSample  →  GeoContexts[].BasinID
 RockVolumeFeature  →  GeoContexts[].BasinID
 Sample  →  GeoContexts[].BasinID
+SampleAcquisitionJob  →  GeoContexts[].BasinID
+SampleContainer  →  GeoContexts[].BasinID
 Seismic2DInterpretationSet  →  GeoContexts[].BasinID
 Seismic3DInterpretationSet  →  GeoContexts[].BasinID
 SeismicAcquisitionSurvey  →  GeoContexts[].BasinID

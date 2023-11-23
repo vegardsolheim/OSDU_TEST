@@ -42,6 +42,7 @@ PerforationJob  →  VerticalMeasurement.WellboreTVDTrajectoryID
 RockImage  →  VerticalMeasurement.WellboreTVDTrajectoryID
 RockSample  →  VerticalMeasurement.WellboreTVDTrajectoryID
 RockSampleAnalysis  →  VerticalMeasurement.WellboreTVDTrajectoryID
+Sample  →  VerticalMeasurements.WellboreTVDTrajectoryID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.WellboreTVDTrajectoryID
 SurveyProgram  →  VerticalMeasurement.WellboreTVDTrajectoryID
 TubularAssembly  →  VerticalMeasurement.WellboreTVDTrajectoryID

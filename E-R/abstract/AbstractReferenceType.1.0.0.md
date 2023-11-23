@@ -263,6 +263,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [MaterialType.1.0.0](../reference-data/MaterialType.1.0.0.md) | allOf | one | Deprecated |
 | Included by | [MudBaseType.1.0.0](../reference-data/MudBaseType.1.0.0.md) | allOf | one |  |
 | Included by | [MudClass.1.0.0](../reference-data/MudClass.1.0.0.md) | allOf | one |  |
+| Included by | [MudTracerType.1.0.0](../reference-data/MudTracerType.1.0.0.md) | allOf | one |  |
 | Included by | [OAuth2FlowType.1.0.0](../reference-data/OAuth2FlowType.1.0.0.md) | allOf | one |  |
 | Included by | [ObjectiveType.1.0.0](../reference-data/ObjectiveType.1.0.0.md) | allOf | one |  |
 | Included by | [ObligationType.1.0.0](../reference-data/ObligationType.1.0.0.md) | allOf | one |  |
@@ -367,6 +368,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SampleContainerType.1.0.0](../reference-data/SampleContainerType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleOrientationType.1.0.0](../reference-data/SampleOrientationType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleOriginType.1.0.0](../reference-data/SampleOriginType.1.0.0.md) | allOf | one |  |
+| Included by | [SamplePreparationMethod.1.0.0](../reference-data/SamplePreparationMethod.1.0.0.md) | allOf | one |  |
 | Included by | [SamplePreparationType.1.0.0](../reference-data/SamplePreparationType.1.0.0.md) | allOf | one |  |
 | Included by | [SamplesAnalysisCategoryTag.1.0.0](../reference-data/SamplesAnalysisCategoryTag.1.0.0.md) | allOf | one |  |
 | Included by | [SampleType.1.0.0](../reference-data/SampleType.1.0.0.md) | allOf | one |  |

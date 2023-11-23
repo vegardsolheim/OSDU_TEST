@@ -137,8 +137,8 @@ Enter a meaningful description for SamplingPointType.
 
 |`id` with prefix `namespace:reference-data--SamplingPointType:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|FlowPort|FlowPort|Flow Port|-|This defines a conduit from an equipment within a facility from which fluid samples can be acquired.|FlowPort|OpenGroup|PRODML|Evergreen|Workbook ReferenceValues/Authoring/SamplingPointType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
-|Valve|Valve|Valve|-|This references a device used in controlling the flow of fluid through an equipment.|Valve|OpenGroup|PRODML|Evergreen|Workbook ReferenceValues/Authoring/SamplingPointType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|FlowPort|FlowPort|Flow Port|-|This defines a conduit from an equipment within a facility from which fluid samples can be acquired. This is only used in conjunction with WellheadSampleAcquisition, SeparatorSampleAcquisition, FacilitySampleAcquisition|FlowPort|OpenGroup|PRODML|Evergreen|Workbook ReferenceValues/Authoring/SamplingPointType.1.0.0.xlsx; commit SHA b5670c58.|2023-11-19T19:06:39+00:00|
+|Valve|Valve|Valve|-|This references a device used in controlling the flow of fluid through an equipment. This is only used in conjunction with WellheadSampleAcquisition, SeparatorSampleAcquisition, FacilitySampleAcquisition.|Valve|OpenGroup|PRODML|Evergreen|Workbook ReferenceValues/Authoring/SamplingPointType.1.0.0.xlsx; commit SHA b5670c58.|2023-11-19T19:06:39+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -161,6 +161,7 @@ Enter a meaningful description for SamplingPointType.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SamplingPointTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

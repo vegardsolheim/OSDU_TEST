@@ -73,6 +73,8 @@ Risk  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 RockSample  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 RockVolumeFeature  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Sample  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+SampleAcquisitionJob  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+SampleContainer  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Seismic2DInterpretationSet  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Seismic3DInterpretationSet  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 SeismicAcquisitionSurvey  →  SpatialLocation.QualitativeSpatialAccuracyTypeID

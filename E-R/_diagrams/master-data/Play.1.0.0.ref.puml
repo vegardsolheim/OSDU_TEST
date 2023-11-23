@@ -69,6 +69,8 @@ Risk  →  GeoContexts[].PlayID
 RockSample  →  GeoContexts[].PlayID
 RockVolumeFeature  →  GeoContexts[].PlayID
 Sample  →  GeoContexts[].PlayID
+SampleAcquisitionJob  →  GeoContexts[].PlayID
+SampleContainer  →  GeoContexts[].PlayID
 Seismic2DInterpretationSet  →  GeoContexts[].PlayID
 Seismic3DInterpretationSet  →  GeoContexts[].PlayID
 SeismicAcquisitionSurvey  →  GeoContexts[].PlayID

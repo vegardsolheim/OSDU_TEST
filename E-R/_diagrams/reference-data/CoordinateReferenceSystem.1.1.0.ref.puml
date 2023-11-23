@@ -48,6 +48,7 @@ PerforationJob  →  VerticalMeasurement.VerticalCRSID
 RockImage  →  VerticalMeasurement.VerticalCRSID
 RockSample  →  VerticalMeasurement.VerticalCRSID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalCRSID
+Sample  →  VerticalMeasurements.VerticalCRSID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalCRSID
 SurveyProgram  →  VerticalMeasurement.VerticalCRSID
 TubularAssembly  →  VerticalMeasurement.VerticalCRSID
@@ -140,6 +141,10 @@ RockVolumeFeature  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenc
 RockVolumeFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Sample  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 Sample  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SampleAcquisitionJob  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+SampleAcquisitionJob  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SampleContainer  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+SampleContainer  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Seismic2DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 Seismic2DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Seismic3DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID

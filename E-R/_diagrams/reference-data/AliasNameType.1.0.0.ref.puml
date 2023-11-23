@@ -93,6 +93,8 @@ Risk  →  NameAliases[].AliasNameTypeID
 RockSample  →  NameAliases[].AliasNameTypeID
 RockVolumeFeature  →  NameAliases[].AliasNameTypeID
 Sample  →  NameAliases[].AliasNameTypeID
+SampleAcquisitionJob  →  NameAliases[].AliasNameTypeID
+SampleContainer  →  NameAliases[].AliasNameTypeID
 Seismic2DInterpretationSet  →  NameAliases[].AliasNameTypeID
 Seismic3DInterpretationSet  →  NameAliases[].AliasNameTypeID
 SeismicAcquisitionSurvey  →  NameAliases[].AliasNameTypeID
@@ -279,6 +281,7 @@ MarkerPropertyType  →  NameAlias[].AliasNameTypeID
 MarkerType  →  NameAlias[].AliasNameTypeID
 MudBaseType  →  NameAlias[].AliasNameTypeID
 MudClass  →  NameAlias[].AliasNameTypeID
+MudTracerType  →  NameAlias[].AliasNameTypeID
 OAuth2FlowType  →  NameAlias[].AliasNameTypeID
 OSDUJsonExtensions  →  NameAlias[].AliasNameTypeID
 OSDURegion  →  NameAlias[].AliasNameTypeID
@@ -372,6 +375,7 @@ SampleContainerServiceType  →  NameAlias[].AliasNameTypeID
 SampleContainerType  →  NameAlias[].AliasNameTypeID
 SampleOrientationType  →  NameAlias[].AliasNameTypeID
 SampleOriginType  →  NameAlias[].AliasNameTypeID
+SamplePreparationMethod  →  NameAlias[].AliasNameTypeID
 SamplePreparationType  →  NameAlias[].AliasNameTypeID
 SampleType  →  NameAlias[].AliasNameTypeID
 SamplesAnalysisCategoryTag  →  NameAlias[].AliasNameTypeID

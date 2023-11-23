@@ -507,7 +507,7 @@
     "kind": "reference-data--CustodyEventType:1.0.0",
     "Key": "CustodyEventType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CustodyEventType.1.0.0.json",
-    "LastCommitDate": "2023-11-19T18:04:37+00:00"
+    "LastCommitDate": "2023-11-19T19:06:39+00:00"
   },
   {
     "kind": "reference-data--DataGovernanceRoleType:1.0.0",
@@ -1587,7 +1587,7 @@
     "kind": "reference-data--SampleOriginType:1.0.0",
     "Key": "SampleOriginType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleOriginType.1.0.0.json",
-    "LastCommitDate": "2023-11-19T18:04:37+00:00"
+    "LastCommitDate": "2023-11-19T19:06:39+00:00"
   },
   {
     "kind": "reference-data--SamplePreparationType:1.0.0",
@@ -1611,7 +1611,7 @@
     "kind": "reference-data--SamplingPointType:1.0.0",
     "Key": "SamplingPointType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SamplingPointType.1.0.0.json",
-    "LastCommitDate": "2023-11-19T17:46:23+00:00"
+    "LastCommitDate": "2023-11-19T19:06:39+00:00"
   },
   {
     "kind": "reference-data--SatelliteGeometry:1.0.0",

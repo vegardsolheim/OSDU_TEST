@@ -69,6 +69,8 @@ Risk  →  GeoContexts[].FieldID
 RockSample  →  GeoContexts[].FieldID
 RockVolumeFeature  →  GeoContexts[].FieldID
 Sample  →  GeoContexts[].FieldID
+SampleAcquisitionJob  →  GeoContexts[].FieldID
+SampleContainer  →  GeoContexts[].FieldID
 Seismic2DInterpretationSet  →  GeoContexts[].FieldID
 Seismic3DInterpretationSet  →  GeoContexts[].FieldID
 SeismicAcquisitionSurvey  →  GeoContexts[].FieldID

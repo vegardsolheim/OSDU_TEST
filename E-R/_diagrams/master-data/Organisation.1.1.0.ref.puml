@@ -144,6 +144,8 @@ RockVolumeFeature  →  NameAliases[].DefinitionOrganisationID
 RockVolumeFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Sample  →  NameAliases[].DefinitionOrganisationID
 Sample  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SampleAcquisitionJob  →  NameAliases[].DefinitionOrganisationID
+SampleContainer  →  NameAliases[].DefinitionOrganisationID
 Seismic2DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Seismic3DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
@@ -393,6 +395,7 @@ MarkerPropertyType  →  NameAlias[].DefinitionOrganisationID
 MarkerType  →  NameAlias[].DefinitionOrganisationID
 MudBaseType  →  NameAlias[].DefinitionOrganisationID
 MudClass  →  NameAlias[].DefinitionOrganisationID
+MudTracerType  →  NameAlias[].DefinitionOrganisationID
 OAuth2FlowType  →  NameAlias[].DefinitionOrganisationID
 OSDUJsonExtensions  →  NameAlias[].DefinitionOrganisationID
 OSDURegion  →  NameAlias[].DefinitionOrganisationID
@@ -486,6 +489,7 @@ SampleContainerServiceType  →  NameAlias[].DefinitionOrganisationID
 SampleContainerType  →  NameAlias[].DefinitionOrganisationID
 SampleOrientationType  →  NameAlias[].DefinitionOrganisationID
 SampleOriginType  →  NameAlias[].DefinitionOrganisationID
+SamplePreparationMethod  →  NameAlias[].DefinitionOrganisationID
 SamplePreparationType  →  NameAlias[].DefinitionOrganisationID
 SampleType  →  NameAlias[].DefinitionOrganisationID
 SamplesAnalysisCategoryTag  →  NameAlias[].DefinitionOrganisationID
@@ -793,6 +797,14 @@ AffectedPersonnel
 }
 class "RockSample" <<master-data>> {
 SampleOwnerID
+}
+class "Sample" <<master-data>> {
+CollectionServiceCompanyID
+HandlingServiceCompanyID
+}
+class "SampleContainer" <<master-data>> {
+ManufacturerID
+OwnerID
 }
 class "SurveyProgram" <<master-data>> {
 SurveySections[].SurveyCompanyID

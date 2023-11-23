@@ -42,6 +42,7 @@ PerforationJob  →  VerticalMeasurement.VerticalReferenceEntityID
 RockImage  →  VerticalMeasurement.VerticalReferenceEntityID
 RockSample  →  VerticalMeasurement.VerticalReferenceEntityID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalReferenceEntityID
+Sample  →  VerticalMeasurements.VerticalReferenceEntityID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalReferenceEntityID
 SurveyProgram  →  VerticalMeasurement.VerticalReferenceEntityID
 TubularAssembly  →  VerticalMeasurement.VerticalReferenceEntityID
@@ -103,6 +104,9 @@ class "Risk" <<master-data>> {
 WellboreID
 }
 class "RockSample" <<master-data>> {
+WellboreID
+}
+class "Sample" <<master-data>> {
 WellboreID
 }
 class "SeismicAcquisitionSurvey" <<master-data>> {

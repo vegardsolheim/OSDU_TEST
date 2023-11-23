@@ -176,7 +176,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 55
+Total number of schemas in this group-type: 57
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -218,7 +218,9 @@ Total number of schemas in this group-type: 55
 * [Risk.1.2.0](master-data/Risk.1.2.0.md) &mdash; _The exposure to the possibility of loss, injury, or other adverse or unwelcome circumstance; a chance or situation involving such a possibility. For example, the possible loss, injury, or other adverse or unwelcome circumstance encountered during the run of a drilling program or a single drilling string run._
 * [RockSample.1.1.0](master-data/RockSample.1.1.0.md) &mdash; _A rock sample retrieved from an outcrop or Well.  It can be core, sample cut from core, cutting, outcrop, slide etc._
 * [RockVolumeFeature.1.1.0](master-data/RockVolumeFeature.1.1.0.md) &mdash; _A volume of rock that is identified based on some specific attribute, like its mineral content or other physical characteristic. It exists typically in the scope of a model._
-* [Sample.1.0.0](master-data/Sample.1.0.0.md) &mdash; _Enter a meaningful description for Sample._
+* [Sample.2.0.0](master-data/Sample.2.0.0.md) &mdash; _This object captures attributes of a sample/ specimen (rock or fluid) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples /specimens or derived through the applicatio of some laboratory process on the parent sample._
+* [SampleAcquisitionJob.1.0.0](master-data/SampleAcquisitionJob.1.0.0.md) &mdash; _This provides information about the project / job responsible for managing one or more sample acquisition events undertaken within a given period._
+* [SampleContainer.1.0.0](master-data/SampleContainer.1.0.0.md) &mdash; _Information on the sample container usedin storing the sample._
 * [Seismic2DInterpretationSet.1.2.0](master-data/Seismic2DInterpretationSet.1.2.0.md) &mdash; _A seismic 2D interpretation set is a collection of logical processed lines and associated trace datasets that represent an important and uniform set for interpretation.  It does not comprise all of the datasets with a common processing geometry, nor all of the lines/datasets from a processing project, nor all of the lines/datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include 2D lines and datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity.  Interpretation objects (horizons) are hung from an interpretation project to give context and to derive spatial location based on the processing geometry of the associated 2D lines. Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property._
 * [Seismic3DInterpretationSet.1.2.0](master-data/Seismic3DInterpretationSet.1.2.0.md) &mdash; _A seismic 3D interpretation survey is a collection of trace datasets with a common bin grid that are important for interpretation.  It does not comprise all of the datasets with a common bin grid, nor all of the datasets from a processing project, nor all of the datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity. Interpretation objects (horizons) are hung from an interpretation survey to give context and to derive spatial location based on the common bin grid.  Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property._
 * [SeismicAcquisitionSurvey.1.4.0](master-data/SeismicAcquisitionSurvey.1.4.0.md) &mdash; _A seismic acquisition project is a type of business project that deploys resources to the field to record seismic data.  It may be referred to as a field survey, acquisition survey, or field program.  It is not the same as the geometry of the deployed equipment (nav), which is a work product component._
@@ -242,7 +244,7 @@ Total number of schemas in this group-type: 55
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 366
+Total number of schemas in this group-type: 368
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -417,6 +419,7 @@ Total number of schemas in this group-type: 366
 * [MaterialType.1.0.0](reference-data/MaterialType.1.0.0.md) &mdash; _~~DEPRECATED: Used to describe the type of materials. This catalog contains a mixture of very different materials and has been replaced by TubularMaterialType and WellProductType.~~_
 * [MudBaseType.1.0.0](reference-data/MudBaseType.1.0.0.md) &mdash; _The base fluid type of the Mud/Drilling Fluid in well at time of the Formation Integrity test._
 * [MudClass.1.0.0](reference-data/MudClass.1.0.0.md) &mdash; _The status of the fluid liquid. Proposed reference values: water based, oil based, other, pneumatic, unknown_
+* [MudTracerType.1.0.0](reference-data/MudTracerType.1.0.0.md) &mdash; _Enter a meaningful description for MudTracerType._
 * [OAuth2FlowType.1.0.0](reference-data/OAuth2FlowType.1.0.0.md) &mdash; _Flows, or grants, supported within the OAuth 2.0 authorization framework._
 * [ObjectiveType.1.0.0](reference-data/ObjectiveType.1.0.0.md) &mdash; _Purpose or intended use of a work product component, such as Stacking, Depth Migration, Time Migration, Time-depth Conversion._
 * [ObligationType.1.0.0](reference-data/ObligationType.1.0.0.md) &mdash; _An article or clause [OSDU calls this Obligation Type] that introduces a condition or term which the fulfillment of an agreement depends (provides operational and/or earning requirements) A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement._
@@ -509,6 +512,7 @@ Total number of schemas in this group-type: 366
 * [SampleContainerType.1.0.0](reference-data/SampleContainerType.1.0.0.md) &mdash; _Enter a meaningful description for SampleContainerType._
 * [SampleOrientationType.1.0.0](reference-data/SampleOrientationType.1.0.0.md) &mdash; _The sample orientation direction, which describes the core sample's relationship to the bedding or drilling direction._
 * [SampleOriginType.1.0.0](reference-data/SampleOriginType.1.0.0.md) &mdash; _Enter a meaningful description for SampleOriginType._
+* [SamplePreparationMethod.1.0.0](reference-data/SamplePreparationMethod.1.0.0.md) &mdash; _Enter a meaningful description for SamplePreparationMethod._
 * [SamplePreparationType.1.0.0](reference-data/SamplePreparationType.1.0.0.md) &mdash; _Enter a meaningful description for SamplePreparationType._
 * [SamplesAnalysisCategoryTag.1.0.0](reference-data/SamplesAnalysisCategoryTag.1.0.0.md) &mdash; _List of higher level grouping terms for rock and fluid sample analyses that are often used within organisations to search for analysis types in addition to the formal SampleAnalysisType, but which are variable across organisations and therefore do not need to be governed strictly by the OSDU Forum. For example: SCAL, Static SCAL, Dynamic SCAL, Source Rock Analysis. We suggest you use a prefix, like the operators name, e.g., Shell.SCAL, BP.SCAL, Equinor.SCAL, Chevron.SCAL, Exxon.SCAL and so on._
 * [SampleType.1.0.0](reference-data/SampleType.1.0.0.md) &mdash; _Enter a meaningful description for SampleType._

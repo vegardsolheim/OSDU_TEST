@@ -1272,13 +1272,29 @@
     "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
   },
-  "osdu:wks:master-data--Sample:1.0.0": {
+  "osdu:wks:master-data--Sample:2.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "flattened",
     "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
-    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.SampleAcquisition.Remarks[]": "object",
+    "data.Remarks[]": "object",
+    "data.RecombinationSpecification.TargetSampleComposition[]": "object",
+    "data.RecombinationSpecification.Remarks[]": "object",
+    "data.RecombinationSpecification.RecombinedSampleFraction[]": "object",
+    "data.SamplePreparation[]": "object",
+    "data.SamplePreparation[].Remarks[]": "object"
+  },
+  "osdu:wks:master-data--SampleAcquisitionJob:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested"
+  },
+  "osdu:wks:master-data--SampleContainer:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.ContainerCertifications[]": "object"
   },
   "osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0": {
     "data.NameAliases[]": "nested",
@@ -2441,6 +2457,9 @@
   "osdu:wks:reference-data--MudClass:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--MudTracerType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--OAuth2FlowType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -2768,6 +2787,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--SampleOriginType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--SamplePreparationMethod:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--SamplePreparationType:1.0.0": {

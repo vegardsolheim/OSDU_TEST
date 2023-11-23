@@ -1,0 +1,253 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/SampleContainer.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Sample Container",
+  "description": "Information on the sample container usedin storing the sample.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialArea"
+        },
+        {
+          "path": "data.SpatialPoint"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.1.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractMaster.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "ManufacturerID": {
+          "type": "string",
+          "title": "Manufacturer ID",
+          "description": "The make or manufacturer of the sample container",
+          "example": "namespace:master-data--Organization:7dd54874-46de-5ec1-a358-5a0d8abf5242",
+          "x-osdu-attribution-authority": "OpenGroup",
+          "x-osdu-attribution-publication": "OSDU",
+          "x-osdu-attribution-revision": "Evergreen",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "Model": {
+          "type": "string",
+          "title": "Model",
+          "description": "The model of the sample container as defined by the manufacturer.",
+          "example": "PS100",
+          "x-osdu-attribution-authority": "OpenGroup",
+          "x-osdu-attribution-publication": "ProdML",
+          "x-osdu-attribution-revision": 2.1
+        },
+        "SerialNumber": {
+          "type": "string",
+          "title": "Serial Number",
+          "description": "Unique identifier given by manufacturer for the sample container.",
+          "example": "SN102334555",
+          "x-osdu-attribution-authority": "OpenGroup",
+          "x-osdu-attribution-publication": "ProdML",
+          "x-osdu-attribution-revision": 2.1
+        },
+        "ContainerIdentifier": {
+          "type": "string",
+          "title": "Container Identifier",
+          "description": "This refers to an alternate identifier for the sample container available in a system of record external to the OSDU platform and managed by the organization.",
+          "example": "BTL-12345",
+          "x-osdu-attribution-authority": "OpenGroup",
+          "x-osdu-attribution-publication": "OSDU",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "Capacity": {
+          "type": "number",
+          "title": "Capacity",
+          "description": "Volume of the sample container.",
+          "example": 200,
+          "x-osdu-frame-of-reference": "UOM:Volume",
+          "x-osdu-attribution-authority": "OpenGroup",
+          "x-osdu-attribution-publication": "ProdML",
+          "x-osdu-attribution-revision": 2.1
+        },
+        "OwnerID": {
+          "type": "string",
+          "title": "Owner ID",
+          "description": "The OSDU Record ID for the organization obtained from a reference list.",
+          "example": "John Doe",
+          "x-osdu-attribution-authority": "OpenGroup",
+          "x-osdu-attribution-publication": "ProdML",
+          "x-osdu-attribution-revision": 2.1,
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "MaterialConstruction": {
+          "type": "string",
+          "title": "Material Construction",
+          "description": "Material used in constructing the sample container.",
+          "example": "Stainless Steel, Aluminium Alloy, Glass.",
+          "x-osdu-attribution-authority": "OpenGroup",
+          "x-osdu-attribution-publication": "ProdML",
+          "x-osdu-attribution-revision": 2.1
+        },
+        "OperatingConditionRating": {
+          "$ref": "../abstract/AbstractPTCondition.1.0.0.json",
+          "title": "Operating Condition Rating",
+          "description": "This provides the recommended operating conditions (Pressure and Temperature) rating for the sample container.",
+          "example": "(\n\"Pressure\": 200,\n\"Termperature\": 100\n}",
+          "x-osdu-attribution-authority": "OpenGroup",
+          "x-osdu-attribution-publication": "OSDU",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "ContainerCertifications": {
+          "type": "array",
+          "title": "Container Certifications",
+          "description": "List of certifications performed on the sample container over time.",
+          "example": [
+            {
+              "InspectionDate": "2020-02-13T09:13:15.55Z",
+              "NextInspectionDate": "2021-02-13T09:13:15.55Z",
+              "ValidityPeriod": 24,
+              "TransportCertificateID": "namespace:work-product-component--Document:0e6a8fdb-0a0a-56db-955a-c62204c42cb0",
+              "IsTransportable": true
+            },
+            {
+              "InspectionDate": "2021-02-13T09:13:15.55Z",
+              "NextInspectionDate": "2022-02-13T09:13:15.55Z",
+              "ValidityPeriod": 24,
+              "TransportCertificateID": "namespace:work-product-component--Document:0e6a8fdb-0a0a-56db-955a-c62204c42cb0",
+              "IsTransportable": true
+            }
+          ],
+          "x-osdu-attribution-authority": "OpenGroup",
+          "x-osdu-attribution-publication": "OSDU",
+          "x-osdu-attribution-revision": "Evergreen",
+          "items": {
+            "type": "object",
+            "title": "Container Certification",
+            "description": "This provides information pertaining to the certification process conducted on a fluid sample container object.",
+            "properties": {
+              "InspectionDate": {
+                "type": "string",
+                "title": "Inspection Date",
+                "description": "This is the date of the last inspection performed on the sample container.\nReference: \nInspectionDate=PRODML:2.1:FluidSampleContainer.Model.LastInspectionDate",
+                "format": "date-time",
+                "x-osdu-frame-of-reference": "DateTime",
+                "x-osdu-attribution-authority": "Open Group",
+                "x-osdu-attribution-publication": "OSDU",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "NextInspectionDate": {
+                "type": "string",
+                "title": "Next Inspection Date",
+                "description": "This is the proposed date for the next inspection to be performed on the sample container.",
+                "format": "date-time",
+                "x-osdu-frame-of-reference": "DateTime",
+                "x-osdu-attribution-authority": "Open Group",
+                "x-osdu-attribution-publication": "OSDU",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "ValidityPeriod": {
+                "type": "number",
+                "title": "Validity Period",
+                "description": "This is the period or amount of time for which the last inspection or certification process is valid.",
+                "example": "3 years",
+                "x-osdu-frame-of-reference": "UOM:TimePeriod",
+                "x-osdu-attribution-authority": "Open Group",
+                "x-osdu-attribution-publication": "OSDU",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "TransportCertificateDocumentID": {
+                "type": "string",
+                "title": "Transport Certificate Document ID",
+                "description": "This is the OSDU object identifier for the file or document containing detailed information on the certification process performed ascertaining its viability for safe transportation of the sample.",
+                "x-osdu-attribution-authority": "OpenGroup",
+                "x-osdu-attribution-publication": "ProdML",
+                "x-osdu-attribution-revision": 2.2,
+                "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Document:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "IsTransportable": {
+                "type": "boolean",
+                "title": "Is Transportable",
+                "description": "Indicator to determine if the sample container can be transported.",
+                "x-osdu-attribution-authority": "Open Group",
+                "x-osdu-attribution-publication": "OSDU",
+                "x-osdu-attribution-revision": "Evergreen"
+              }
+            }
+          }
+        },
+        "SampleContainerTypeID": {
+          "type": "string",
+          "title": "Container Type ID",
+          "description": "The type or kind of the sample container used.",
+          "example": "namespace:reference-data--SampleContainerType:PressurizedPressureCompensatedSample:",
+          "x-osdu-attribution-authority": "OpenGroup",
+          "x-osdu-attribution-publication": "OSDU",
+          "x-osdu-attribution-revision": "Evergreen",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleContainerType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "SampleContainerServiceTypeIDs": {
+          "type": "array",
+          "title": "Sample Container Service Type IDs",
+          "description": "The list of sample types, certified by the manufacturer, that the sample container can hold.",
+          "example": "namespace:reference-data--SampleContainerServiceType:Hydrocarbon.ExtremeSour:",
+          "x-osdu-attribution-authority": "OpenGroup",
+          "x-osdu-attribution-publication": "OSDU",
+          "x-osdu-attribution-revision": "Evergreen",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleContainerServiceType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "StartDate": {
+          "type": "string",
+          "title": "Start Date",
+          "description": "The date the sample container was commisioned and put in service.",
+          "format": "date-time",
+          "example": 44835,
+          "x-osdu-frame-of-reference": "DateTime",
+          "x-osdu-attribution-authority": "OpenGroup",
+          "x-osdu-attribution-publication": "OSDU",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "ExpirationDate": {
+          "type": "string",
+          "title": "Expiration Date",
+          "description": "The date the sample container reached end of life and should be taken out of commission.",
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime",
+          "x-osdu-attribution-authority": "OpenGroup",
+          "x-osdu-attribution-publication": "OSDU",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "Remarks": {
+          "$ref": "../abstract/AbstractRemark.1.0.0.json",
+          "title": "Remarks",
+          "description": "Remarks or comments about this sample container.",
+          "x-osdu-attribution-authority": "OpenGroup",
+          "x-osdu-attribution-publication": "ProdML",
+          "x-osdu-attribution-revision": 2.1
+        }
+      },
+      "required": [
+        "ContainerIdentifier",
+        "Capacity",
+        "OperatingConditionRating",
+        "SampleContainerServiceTypeIDs"
+      ]
+    }
+  ]
+}

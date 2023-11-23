@@ -32,6 +32,10 @@ package "master-data Entities" as MasterData <<frame>>
 class "IsolatedInterval" <<master-data>> {
 WellboreOpeningIDs[]
 }
+class "Sample" <<master-data>> {
+ContributingWellboreOpeningIDs[]
+WellboreOpeningID
+}
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {

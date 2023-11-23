@@ -141,8 +141,8 @@ Enter a meaningful description for CustodyEventType.
 |Destroyed|Destroyed|Destroyed|-|The action on the sample for this event was destruction.|Destroyed|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
 |SampleTransfer|SampleTransfer|Sample Transfer|-|The action on the sample for this event was sample transfer.|SampleTransfer|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
 |Stored|Stored|Stored|-|The action on the sample for this event was movement to storage.|Stored|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
-|SubsampleDead|SubsampleDead|Sub-sample Dead|-|The action on the sample for this event was sub-sampling under dead conditions.|SubsampleDead|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA 716b16f1.|2023-11-19T18:04:37+00:00|
-|SubSampleLive|SubSampleLive|Sub-sample Live|-|The action on the sample for this event was sub-sampling under live conditions.|SubSampleLive|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA 716b16f1.|2023-11-19T18:04:37+00:00|
+|SubSampleDead|SubSampleDead|SubSample Dead|-|The action on the sample for this event was sub-sampling under dead conditions.|SubSampleDead|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA b5670c58.|2023-11-19T19:06:39+00:00|
+|SubSampleLive|SubSampleLive|SubSample Live|-|The action on the sample for this event was sub-sampling under live conditions.|SubSampleLive|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA b5670c58.|2023-11-19T19:06:39+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

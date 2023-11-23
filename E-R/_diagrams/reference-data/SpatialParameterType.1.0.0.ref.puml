@@ -73,6 +73,8 @@ Risk  →  SpatialLocation.SpatialParameterTypeID
 RockSample  →  SpatialLocation.SpatialParameterTypeID
 RockVolumeFeature  →  SpatialLocation.SpatialParameterTypeID
 Sample  →  SpatialLocation.SpatialParameterTypeID
+SampleAcquisitionJob  →  SpatialLocation.SpatialParameterTypeID
+SampleContainer  →  SpatialLocation.SpatialParameterTypeID
 Seismic2DInterpretationSet  →  SpatialLocation.SpatialParameterTypeID
 Seismic3DInterpretationSet  →  SpatialLocation.SpatialParameterTypeID
 SeismicAcquisitionSurvey  →  SpatialLocation.SpatialParameterTypeID

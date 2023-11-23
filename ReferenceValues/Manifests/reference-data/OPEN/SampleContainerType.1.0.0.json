@@ -279,6 +279,96 @@
         "Source": "Workbook ReferenceValues/Authoring/SampleContainerType.1.0.0.xlsx; commit SHA 56a60dc6.",
         "CommitDate": "2023-11-19T17:46:23+00:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleContainerType:Envelope",
+      "kind": "osdu:wks:reference-data--SampleContainerType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Envelope",
+        "ID": "Envelope",
+        "Description": " A flat sealable pouch typically made of paper, designed to hold and transport dry samples (e.g., dry cuttings)",
+        "Code": "Envelope",
+        "AttributionAuthority": "OpenGroup",
+        "AttributionPublication": "OSDU",
+        "AttributionRevision": "Evergreen",
+        "Source": "Workbook ReferenceValues/Authoring/SampleContainerType.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleContainerType:Vial",
+      "kind": "osdu:wks:reference-data--SampleContainerType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Vial",
+        "ID": "Vial",
+        "Description": " A cylindrical vessel typically made of glass or plastic with a sealed lid, designed to securely hold and store samples. Vials are generally smaller in volume (<50 mL) than bottles (50 mL+)",
+        "Code": "Vial",
+        "AttributionAuthority": "OpenGroup",
+        "AttributionPublication": "OSDU",
+        "AttributionRevision": "Evergreen",
+        "Source": "Workbook ReferenceValues/Authoring/SampleContainerType.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleContainerType:Can",
+      "kind": "osdu:wks:reference-data--SampleContainerType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Can",
+        "ID": "Can",
+        "Description": " A cylindrical vessel typically made of metal with a sealed lid, designed to securely hold and store samples.",
+        "Code": "Can",
+        "AttributionAuthority": "OpenGroup",
+        "AttributionPublication": "OSDU",
+        "AttributionRevision": "Evergreen",
+        "Source": "Workbook ReferenceValues/Authoring/SampleContainerType.1.0.0.xlsx; commit SHA No SHA yet."
+      }
     }
   ]
 }

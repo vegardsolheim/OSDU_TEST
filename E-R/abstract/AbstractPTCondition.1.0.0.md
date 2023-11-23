@@ -55,6 +55,24 @@ The pair of absolute pressure and temperature values describing the condition fo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# AbstractPTCondition.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | WellheadOperatingCondition | one |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SeparatorOperatingCondition | one |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | FormationCondition | one |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | FacilityEquipmentOperatingCondition | one |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | AcquisitionCondition | one |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | RecombinationCondition | one |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | VolumeReferenceConditionGas | one |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | VolumeReferenceConditionOil | one |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SamplePreparation[].SamplePreparationCondition | many (as array) |  |
+| Included by | [SampleContainer.1.0.0](../master-data/SampleContainer.1.0.0.md) | OperatingConditionRating | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # About the Report
 
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
