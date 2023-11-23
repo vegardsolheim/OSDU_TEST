@@ -72,13 +72,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "A channel -fill complex is sourced from a carbonate platform bringing sediments into the basin as a stack of genetically related channel-fill bodies bound by regional pelagic sediments and or mass transport complex",
+        "Description": "A channel-fill complex is sourced from a carbonate platform bringing sediments into the basin as a stack of genetically related channel-fill bodies bound by regional pelagic sediments and or mass transport complex.",
         "Code": "ChannelComplex.Carbonate",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:CarbonateDeepMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -112,13 +112,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Mass transport complexes are the deposits of a series of gravity driven processes that result from the failure and collpase of the carbonate shelf margin and slopes. Large carbonate platform shelves shed huge volumes of sediment onto their adjacent slopes. Mass-transport deposits (MTDs) cover a depositional continuum from slides to slumps, creeps and debrites, capturing a broad spectrum of syn-sedimentary deformation processes. MTDs are a common feature on the slopes surrounding large-scale carbonate platforms and hence constitute a significant part of the slope-to-basin depositional record. The reworking of failed strata during along-slope and slope-parallel deformation produces an array of deposits, which occasionally makes it challenging to distinguish the products of different mass-wasting processes.",
+        "Description": "Mass transport complexes are the deposits of a series of gravity driven processes that result from the failure and collapse of the carbonate shelf margin and slopes. Large carbonate platform shelves shed huge volumes of sediment onto their adjacent slopes. Mass-transport deposits (MTDs) cover a depositional continuum from slides to slumps, creeps and debrites, capturing a broad spectrum of syn-sedimentary deformation processes. MTDs are a common feature on the slopes surrounding large-scale carbonate platforms and hence constitute a significant part of the slope-to-basin depositional record. The reworking of failed strata during along-slope and slope-parallel deformation produces an array of deposits, which occasionally makes it challenging to distinguish the products of different mass-wasting processes.",
         "Code": "MassTransportComplex.Carbonate",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:CarbonateDeepMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -152,13 +152,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Contourites is general term for all types of bottom current deposits following bathymetric curves \u2013 i.e. thermohaline, wind, tide, and baroclinic circulatory current deposits. Carbonate environments inhabit the realm of the surface, intermediate and deepcurrents of the ocean circulation where they produce and continuously deliver material which is potentially deposited into contourite drifts.  Contourites commonly form by contour currents eroding, circulating, and depositing material at the base of the continental slope. The currents can flow in all directions and around or above obstacles. The architecture and morphology ofthe resulting contourite and drift deposits iscontrolled by the dominance of one or the inter-action of various currents.  Carbonate contourite drifts are generally smaller and more variable. The diversi\ufb01cation of the morphology is largely caused by isolated platforms and buildups that are obsta-cles for the currents. Common contourite categories are defined by grain sizes. Common obstacles in basins and seaways adjacent to steep-sided carbonate platforms and shelves are blocks and boulders in mass trans-port complexes generated by margin collapse or slope failures. Carbonate drifts not only record changes in the bottom current regime, but also sea-level changes that affect the shallow-water carbonate factory, which produces the majority ofthe components forming the drifts, that have therefore highest sedimentation rates during sea-level highstand.",
+        "Description": "Contourites is general term for all types of bottom current deposits following bathymetric curves \u2013 i.e. thermohaline, wind, tide, and baroclinic circulatory current deposits. Carbonate environments inhabit the realm of the surface, intermediate and deep currents of the ocean circulation where they produce and continuously deliver material which is potentially deposited into contourite drifts.  Contourites commonly form by contour currents eroding, circulating, and depositing material at the base of the continental slope. The currents can flow in all directions and around or above obstacles. The architecture and morphology of the resulting contourite and drift deposits is controlled by the dominance of one or the inter-action of various currents.  Carbonate contourite drifts are generally smaller and more variable. The diversi\ufb01cation of the morphology is largely caused by isolated platforms and build-ups that are obstacles for the currents. Common contourite categories are defined by grain sizes. Common obstacles in basins and seaways adjacent to steep-sided carbonate platforms and shelves are blocks and boulders in mass trans-port complexes generated by margin collapse or slope failures. Carbonate drifts not only record changes in the bottom current regime, but also sea-level changes that affect the shallow-water carbonate factory, which produces the majority of the components forming the drifts, that have therefore highest sedimentation rates during sea-level highstand.",
         "Code": "Contourite.Carbonate",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:CarbonateDeepMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -192,13 +192,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Plastered drift deposits are broad contourite sheets with low-relief features that extend through large areas and are plastered against the platform slope. They can laterally transform into elongated mouned drift deposits.",
+        "Description": "Plastered drift deposits are broad contourite sheets with low-relief features that extend through large areas and are plastered against the platform slope. They can laterally transform into elongated drift deposits.",
         "Code": "ContouriteDriftPlastered.Carbonate",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:CarbonateDeepMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -232,13 +232,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Contourite sheets are broad, low-relief features that extend through very large areas (i.e. over 1000000 km2) and are seen covering the abyssal plains . They are characteristic of very deep water. They have a relatively constant thickness of up to a few hundred meters with a slight thinning towards the continental margin. Internally these drifts with expanses of several tens of kilometres are characterized byweakly mounded parallel to subparallel layerswith local development of low-angle erosionalsurfaces. Drift sediments are calcareous ooze rich in pelagic compo-nents and an admixture of shallow-water derivedmaterial.",
+        "Description": "Contourite sheets are broad, low-relief features that extend through very large areas (i.e. over 1000000 km2) and are seen covering the abyssal plains . They are characteristic of very deep water. They have a relatively constant thickness of up to a few hundred meters with a slight thinning towards the continental margin. Internally these drifts with expanses of several tens of kilometres are characterized by weakly mounded parallel to subparallel layers with local development of low-angle erosional surfaces. Drift sediments are calcareous ooze rich in pelagic components and an admixture of shallow-water derived material.",
         "Code": "ContouriteDriftSheet.Carbonate",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:CarbonateDeepMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -312,13 +312,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Channel-related drifts form when deepwater bottom-currents are confined to a smaller cross sectional area of flow and therefore their velocity increases substantially. This can happen if the deepwater bottom-current is trapped within a deep channel or within a gateway that connects two basins or a narrow passage between two carbonate platforms. Due to the high velocities, it is common to see scours and erosional features as well as different types of deposits at the floor of the channel, the flanks, and the down-current exit of the channel. Delta drift deposits can be created at the mouth of such gateway and are characterized by following architectural elements. The delta drift has: (i)high-amplitude prograding clinoforms; (ii) anoverall mounded geometry with an apex that is shallower than the \ufb02oor of the source channel; (iii) slope channels cutting downslope arrangedin a radial pattern; (iv) an excavation moat atthe transition from the feeder channel to the delta drift; and (v) cyclic steps at the toe of the prograding clinoforms",
+        "Description": "Channel-related drifts form when deepwater bottom-currents are confined to a smaller cross sectional area of flow and therefore their velocity increases substantially. This can happen if the deepwater bottom-current is trapped within a deep channel or within a gateway that connects two basins or a narrow passage between two carbonate platforms. Due to the high velocities, it is common to see scours and erosional features as well as different types of deposits at the floor of the channel, the flanks, and the down-current exit of the channel. Delta drift deposits can be created at the mouth of such gateway and are characterized by following architectural elements. The delta drift has: (i)high-amplitude prograding clinoforms; (ii) an overall mounded geometry with an apex that is shallower than the \ufb02oor of the source channel; (iii) slope channels cutting downslope arranged in a radial pattern; (iv) an excavation moat at the transition from the feeder channel to the delta drift; and (v) cyclic steps at the toe of the prograding clinoforms",
         "Code": "ContouriteDriftChannelDeltaRelated.Carbonate",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:CarbonateDeepMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -392,13 +392,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Deposition on the basin floor across much of the oceans is in the form of pelagic (fine-grained marine sediment derived primarily from biogenic particles) and hemipelagic (both biogenic and terrigenous particles) muds, deposited from suspension. Locally deposition of course material occurs from turbidity flows and to a lesser extent semi-permanent bottom currents. The basin floor is a low relief plain which covers much of the oceans. In passive continental margins, the basin floor occurs at the base of slope at significant water depths (over 2 km) and turbidite systems are typically unconfined (ie smaller than the basin). The deep-water (pelagic) carbonate factory can be present in basinal settings.  Sediments that are dominated by calcareous nanofossils (dominantly coccoliths & foraminifera) are known as calcareous ooze & will lithify to form limestone (commonly chalk)\u200b. Sediments that are dominated by siliceous nanofossils (diatoms and radiolaria) are known as siliceous ooze, & will lithify to form chert",
+        "Description": "Deposition on the basin floor across much of the oceans is in the form of pelagic (fine-grained marine sediment derived primarily from biogenic particles) and hemipelagic (both biogenic and terrigenous particles) muds, deposited from suspension. Locally deposition of course material occurs from turbidity flows and to a lesser extent semi-permanent bottom currents. The basin floor is a low relief plain which covers much of the oceans. In passive continental margins, the basin floor occurs at the base of slope at significant water depths (over 2 km) and turbidite systems are typically unconfined (i.e. smaller than the basin). The deep-water (pelagic) carbonate factory can be present in basinal settings.  Sediments that are dominated by calcareous nannofossils (dominantly coccoliths & foraminifera) are known as calcareous ooze & will lithify to form limestone (commonly chalk). Sediments that are dominated by siliceous nannofossils (diatoms and radiolaria) are known as siliceous ooze, & will lithify to form chert",
         "Code": "Pelagic",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:CarbonateDeepMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -472,13 +472,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "The alluvial plain and overbank environments represent the parts of the alluvial system that are associated with, but outside the channels. The exact nature of the region is highly influenced by the climate but in most cases the alluvial plain will be be at least partly vegetated and will only receive sediment periodically. Palaeosols of different maturities are common.",
+        "Description": "The alluvial plain and overbank environments represent the parts of the alluvial system that are associated with, but outside the channels. The exact nature of the region is highly influenced by the climate but in most cases the alluvial plain will be  at least partly vegetated and will only receive sediment periodically. Palaeosols of different maturities are common.",
         "Code": "AlluvialPlain",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:ClasticContinental:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -952,13 +952,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "A large sediment body deposited by glacial, braided meltwater streams. A braided river plain, also know as outwash plain. 1-10's km wide, 1-100 km long. Thickness highly variable and controlled by topography. Well soreted, rounded and sub-rounded sands and gravels. Proximal parts will holder higher degree of coarser material. Multiple erosional interval contacts.",
+        "Description": "A large sediment body deposited by glacial, braided meltwater streams. A braided river plain, also know as outwash plain. 1-10's km wide, 1-100 km long. Thickness highly variable and controlled by topography. Well sorted, rounded and sub-rounded sands and gravels. Proximal parts will holder higher degree of coarser material. Multiple erosional interval contacts.",
         "Code": "GlacialPlainUndifferentiated",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:ClasticContinental:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -1232,13 +1232,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "A Channel complex consist of muliple channel fills connected spatially.",
+        "Description": "A Channel complex consist of multiple channel fills connected spatially.",
         "Code": "ChannelComplex",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:ClasticDeepMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -1392,13 +1392,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Channel complex confined/bounded by rather subtle elements of seafloor topograpy e.g. pre-existing shallow depositional elements, low-throw faults, insipient anticline hinge.",
+        "Description": "Channel complex confined/bounded by rather subtle elements of seafloor topography e.g. pre-existing shallow depositional elements, low-throw faults, insipient anticline hinge.",
         "Code": "WeaklyConfinedChannelComplex",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:ClasticDeepMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -1512,13 +1512,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Lobe complex confined to structural or depositional boundries on the seafloor. Confinement can be related to ponding or only lateral restriction/bounding by elements of basin floor topography, e.g. rising anticline.",
+        "Description": "Lobe complex confined to structural or depositional boundaries on the seafloor. Confinement can be related to ponding or only lateral restriction/bounding by elements of basin floor topography, e.g. rising anticline.",
         "Code": "ConfinedLobeComplex",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:ClasticDeepMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -1752,13 +1752,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Shelf egde delta is a delta that is located at the transitkely to be able to prograde across the shelf to the shelf egde when the relative sea level is constant or falling. Shelf egde deltas are therfore more common duting falling or lowstand stages of the relative sea level cycles.",
+        "Description": "Shelf edge delta is a delta that is located at the transit likely to be able to prograde across the shelf to the shelf edge when the relative sea level is constant or falling. Shelf edge deltas are therefore more common during falling or lowstand stages of the relative sea level cycles.",
         "Code": "ShelfEdgeDelta",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:ClasticDeepMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -1952,13 +1952,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "A fan delta is a depositional feature that is formed where an alluvial fan develops directly in a body of standing water from an adjacent highland. Consequently, fan delta deposition are often associated with active basin margins. The subaqueous front of the fan-delta has a relatively steep, angle-of-repose slope. Sedimentation along the delta front commonly produces large, basinward-dipping foresets. Fan deltas are very varied in their morphology and three broad types have been recognized on the basis of gradient and water depth of the coastal shelf, namely shelf-type (shallow water) fan deltas, slope-type fan deltas, and Gilbert-type fan deltas.Fan delta deposits are generally coarse-grained. Distributary systems tend to be braided. Sediment is supplied to the delta front from where it avalanches down-slope by gravitational forces (proximal slumps, debris flows and more distal turbidite deposits). The prodelta of the fan is generally dominated by fine-grained distal turbidite sandstone beds interbedded with mudstones. As the fan-delta prograde, a vertical profile will show an upward coarsening trend.",
+        "Description": "A fan delta is a depositional feature that is formed where an alluvial fan develops directly in a body of standing water from an adjacent highland. Consequently, fan delta deposition are often associated with active basin margins. The subaqueous front of the fan-delta has a relatively steep, angle-of-repose slope. Sedimentation along the delta front commonly produces large, basinward-dipping foresets. Fan deltas are very varied in their morphology and three broad types have been recognized on the basis of gradient and water depth of the coastal shelf, namely shelf-type (shallow water) fan deltas, slope-type fan deltas, and Gilbert-type fan deltas. Fan delta deposits are generally coarse-grained. Distributary systems tend to be braided. Sediment is supplied to the delta front from where it avalanches down-slope by gravitational forces (proximal slumps, debris flows and more distal turbidite deposits). The prodelta of the fan is generally dominated by fine-grained distal turbidite sandstone beds interbedded with mudstones. As the fan-delta prograde, a vertical profile will show an upward coarsening trend.",
         "Code": "FanDelta",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:ClasticParalicShallowMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -2272,13 +2272,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Interdistributary bays are typically present in deltas where the dominating process is fluvial, generating deltas with a birdfoot morphology. These deltas may be open to the sea or sheltered behind barrier islands. The interdistributary bays are situated between the distributary channels. Within an interdistributary bay both marine and non-marine processes are co-acting. Non-marine processes are mostly generated by the main distributary channels, smaller short-lived channels and crevasse splays as they enter the marine realm. At this position, sedimentary structures generated by unidirectional currents predominates, resulting in different types of cross-stratification and current ripple cross-lamination. Waves are the importance marine process redistributing the sediment from channel mouths into other areas of the interdistributary bay. The typical sedimentary structures generated are small-scale hummocky cross-stratification and wave ripple cross-lamination. An interdistributary bay is commonly coarsening upwards, reflecting the shallowing of the bay as it fills in. However, there are usually areas of the bay that do not receive sand-sized clastic input, where no trend is apparent.A distributary bay will be filled with the bayhead deltas, wave-dominated bayfills or sub-bay. In many cases, it could be difficult to decide whether a facies association is dominated by marine or non-marine processes, as these often interact. In such a case, a detailed analysis of the vertical succession is needed.",
+        "Description": "Interdistributary bays are typically present in deltas where the dominating process is fluvial, generating deltas with a birdfoot morphology. These deltas may be open to the sea or sheltered behind barrier islands. The interdistributary bays are situated between the distributary channels. Within an interdistributary bay both marine and non-marine processes are co-acting. Non-marine processes are mostly generated by the main distributary channels, smaller short-lived channels and crevasse splays as they enter the marine realm. At this position, sedimentary structures generated by unidirectional currents predominates, resulting in different types of cross-stratification and current ripple cross-lamination. Waves are the importance marine process redistributing the sediment from channel mouths into other areas of the interdistributary bay. The typical sedimentary structures generated are small-scale hummocky cross-stratification and wave ripple cross-lamination. An interdistributary bay is commonly coarsening upwards, reflecting the shallowing of the bay as it fills in. However, there are usually areas of the bay that do not receive sand-sized clastic input, where no trend is apparent. A distributary bay will be filled with the bayhead deltas, wave-dominated bayfills or sub-bay. In many cases, it could be difficult to decide whether a facies association is dominated by marine or non-marine processes, as these often interact. In such a case, a detailed analysis of the vertical succession is needed.",
         "Code": "InterdistributaryBay",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:ClasticParalicShallowMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -2832,13 +2832,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "In perennial saline lakes are subaqueous lacustrine beds. They typically alternate with brine pan and sabkha salt beds in most active continental lakes. Changes from one depositional style to another relate to changes in inflow volume and chamistry and often indicate change in climate, fluvial supply and/or tectonics. Saline perennial lakes and pans typify the topographically lowest part of a endorheic lake basin. Most subaqueous lake sediments are dominated by carbontes and silicilcastics, higher salinity are less common. This reflects the hydrology neeed to form a permanent saline lake.",
+        "Description": "In perennial saline lakes are subaqueous lacustrine beds. They typically alternate with brine pan and sabkha salt beds in most active continental lakes. Changes from one depositional style to another relate to changes in inflow volume and chemistry and often indicate change in climate, fluvial supply and/or tectonics. Saline perennial lakes and pans typify the topographically lowest part of a endorheic lake basin. Most subaqueous lake sediments are dominated by carbonates and silicilcastics, higher salinity are less common. This reflects the hydrology need to form a permanent saline lake.",
         "Code": "LacustrineSaltLakePerennial",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:EvaporiteContinental:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -2872,13 +2872,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "An environment of coastal sedimentation characterized by arid or semiarid conditions above the level of high tide and by the absence of vegetation. Evaporites, eolian deposits and tidal-flood deposits are common in sabkhas.The sabkha landscape includes salt flats, salty soils (halosols), scoured sand plains, and sand dunes. Wind erosion commonly forms a sabkha plain, known as a Stokes surface, where the strength of cohesion from water or crystalline salt is sufficient to bind sand grains in place. Windblown sand deposits may contain significant portions of salt-cemented silt-sand pellets and crystalline salt. Matrix association in eolian sabkhas are nodular anhydrite, gypsum and displacive halite haosted in muddy eolian matrices.",
+        "Description": "An environment of coastal sedimentation characterized by arid or semiarid conditions above the level of high tide and by the absence of vegetation. Evaporites, aeolian deposits and tidal-flood deposits are common in sabkhas. The sabkha landscape includes salt flats, salty soils (halosols), scoured sand plains, and sand dunes. Wind erosion commonly forms a sabkha plain, known as a Stokes surface, where the strength of cohesion from water or crystalline salt is sufficient to bind sand grains in place. Windblown sand deposits may contain significant portions of salt-cemented silt-sand pellets and crystalline salt. Matrix association in aeolian sabkhas are nodular anhydrite, gypsum and displacive halite hosted in muddy aeolian matrices.",
         "Code": "EolianInterdunalSabkha",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:EvaporiteContinental:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -3152,13 +3152,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Most proximal part of a ramp system that comprises 1. supratidal environment (i.e. the zone above the tidal range and are thus wet with seawater only during storm events, which transport carbonate sediment to form intraclast breccias called tempestitesand)  2. sabkha deposits 3. peritidal carbonates.  Within the tidal range and daily exposure to seawater. The areas are subject to storm events Periodic exposure to air often protected by barrier islands, thus tide dominated. Experience extremes of salinity hospitable to calcareous algal mats. Deposits are laterally persistent, evenly bedded limestone and dolostone that often preserves flat laminations and shallowing upward cycles that are often repeated to great thickness.",
+        "Description": "Most proximal part of a ramp system that comprises 1. supratidal environment (i.e. the zone above the tidal range and are thus wet with seawater only during storm events, which transport carbonate sediment to form intraclast breccias called tempestite sand)  2. sabkha deposits 3. peritidal carbonates.  Within the tidal range and daily exposure to seawater. The areas are subject to storm events Periodic exposure to air often protected by barrier islands, thus tide dominated. Experience extremes of salinity hospitable to calcareous algal mats. Deposits are laterally persistent, evenly bedded limestone and dolostone that often preserves flat laminations and shallowing upward cycles that are often repeated to great thickness.",
         "Code": "MarginalPeritidal",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:CarbonateParalicShallowMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -3312,13 +3312,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Inner ramp characterized by high energy environment and and high level of wave agitation and characterized by high energy facies",
+        "Description": "Inner ramp characterized by high energy environment and  high level of wave agitation and characterized by high energy facies",
         "Code": "HighEnergyInnerRamp",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:CarbonateParalicShallowMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -3392,13 +3392,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Platform shelf interior characterized by high energy environment and and high level of wave agitation and characterized by high energy facies",
+        "Description": "Platform shelf interior characterized by high energy environment and  high level of wave agitation and characterized by high energy facies",
         "Code": "LowEnergyPlatformInterior",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:CarbonateParalicShallowMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -3432,13 +3432,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "A zone with pronounced relief (subaquous or subaerial) in the inner ramp characterized by a high energy facies belt protecting the low energy inner ramp setting and peritidal zones from the higher wave energies. Shoreline-detached high energy belts are typically associated with high energy inner ramp setting.",
+        "Description": "A zone with pronounced relief (subaqueous or subaerial) in the inner ramp characterized by a high energy facies belt protecting the low energy inner ramp setting and peritidal zones from the higher wave energies. Shoreline-detached high energy belts are typically associated with high energy inner ramp setting.",
         "Code": "HighEnergyPlatformInterior",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:CarbonateParalicShallowMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -3472,13 +3472,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Platform shelf margin dominated by  with high energy shoals with grainstones of either organic, microbial or anorganic origin",
+        "Description": "Platform shelf margin dominated by  with high energy shoals with grainstones of either organic, microbial or inorganic origin",
         "Code": "ShoalMargin",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:CarbonateParalicShallowMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -3512,13 +3512,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Platform shelf margin dominated by buildup growth or reefal growth by organisms that allow to build autogenic relief by skeletal growth (such as corals) or encrusting/bounding growth (microabial boundstones, algal boundstone). For a marginal reel complex, it would include both the reef crest, reef flat, back reef (transition into platform interior) and reef front (transition into the upper slope)",
+        "Description": "Platform shelf margin dominated by buildup growth or reefal growth by organisms that allow to build autogenic relief by skeletal growth (such as corals) or encrusting/bounding growth (microbial boundstones, algal boundstone). For a marginal reel complex, it would include both the reef crest, reef flat, back reef (transition into platform interior) and reef front (transition into the upper slope)",
         "Code": "BuildupMargin",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:CarbonateParalicShallowMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -3552,13 +3552,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Complex of sill intrusions. A sill is a tabular sheet intrusion that has intruded between older layers of sedimentary rock, beds of volcanic lava or tuff, or along the direction of foliation in metamorphic rock. A sill is a concordant intrusive sheet, meaning that a sill does not cut across preexisting rock beds. Stacking of sills builds a sill complex and a large magma chamber at high magma flux.",
+        "Description": "Complex of sill intrusions. A sill is a tabular sheet intrusion that has intruded between older layers of sedimentary rock, beds of volcanic lava or tuff, or along the direction of foliation in metamorphic rock. A sill is a concordant intrusive sheet, meaning that a sill does not cut across pre-existing rock beds. Stacking of sills builds a sill complex and a large magma chamber at high magma flux.",
         "Code": "SillComplex",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:IgneousIntrusive:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -3592,13 +3592,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Swarm or complex of dykes. A dike is a discordant intrusive sheet, which does cut across older rocks. Sills are fed by dikes, except in unusual locations where they form in nearly vertical beds attached directly to a magma source. The rocks must be brittle and fracture to create the planes along which the magma intrudes the parent rock bodies, whether this occurs along preexisting planes between sedimentary or volcanic beds or weakened planes related to foliation in metamorphic rock. These planes or weakened areas allow the intrusion of a thin sheet-like body of magma paralleling the existing bedding planes, concordant fracture zone, or foliations.",
+        "Description": "Swarm or complex of dykes. A dike is a discordant intrusive sheet, which does cut across older rocks. Sills are fed by dikes, except in unusual locations where they form in nearly vertical beds attached directly to a magma source. The rocks must be brittle and fracture to create the planes along which the magma intrudes the parent rock bodies, whether this occurs along pre-existing planes between sedimentary or volcanic beds or weakened planes related to foliation in metamorphic rock. These planes or weakened areas allow the intrusion of a thin sheet-like body of magma paralleling the existing bedding planes, concordant fracture zone, or foliations.",
         "Code": "DikeSwarmComplex",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:IgneousIntrusive:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -3792,13 +3792,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Lava flow complex composed of tabular-classic lave flows. Laterally extensive thick (over 50m) flows often well developped columnar jointing",
+        "Description": "Lava flow complex composed of tabular-classic lave flows. Laterally extensive thick (over 50m) flows often well developed columnar jointing",
         "Code": "TabularLavaFlowComplex",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:IgneousVolcanic:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -4072,17 +4072,17 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Proximal pyroclastic fall is a uniform deposit of material which has been ejected from a volcanic eruption or plume such as an ash fall or tuff. The deposits of pyroclastic falls follow a well sorted and well bedded trend. They exhibit mantle bedding\u2014the deposits directly overlie pre-existing topography and maintain a uniform thickness over relatively short distances.  Pyroclastic air fall deposits are a result of 1) Ballistic transport of ejecta such as volcanic blocks, volcanic bombs and lapilli from volcanic explosions; 2)Deposition of material from convective clouds associated with pyroclastic flows such as coignimbrite falls; 3)Ejecta carried in gas streaming from a vent. The material under the action of gravity will settle out from an eruption plume or eruption column and 4) Ejecta settling from an eruptive plume or eruption column that is displaced laterally by wind currents and is dispersed over great distances. The deposits of pyroclastic falls follow a well sorted and well bedded trend. They exhibit mantle bedding\u2014the deposits directly overlie pre-existing topography and maintain a uniform thickness over relatively short distances.",
+        "Description": "Proximal pyroclastic fall is a uniform deposit of material which has been ejected from a volcanic eruption or plume such as an ash fall or tuff. The deposits of pyroclastic falls follow a well sorted and well bedded trend. They exhibit mantle bedding - the deposits directly overlie pre-existing topography and maintain a uniform thickness over relatively short distances.  Pyroclastic air fall deposits are a result of 1) Ballistic transport of ejecta such as volcanic blocks, volcanic bombs and lapilli from volcanic explosions; 2)Deposition of material from convective clouds associated with pyroclastic flows such as coignimbrite falls; 3)Ejecta carried in gas streaming from a vent. The material under the action of gravity will settle out from an eruption plume or eruption column and 4) Ejecta settling from an eruptive plume or eruption column that is displaced laterally by wind currents and is dispersed over great distances. The deposits of pyroclastic falls follow a well sorted and well bedded trend. They exhibit mantle bedding - the deposits directly overlie pre-existing topography and maintain a uniform thickness over relatively short distances.",
         "Code": "PyroclasticComplex.Proximal",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:IgneousVolcanic:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--DepositionalSubEnvironment:PyroclasticCompex.DistalAshFallout",
+      "id": "{{NAMESPACE}}:reference-data--DepositionalSubEnvironment:PyroclasticComplex.DistalAshFallout",
       "kind": "osdu:wks:reference-data--DepositionalSubEnvironment:1.0.0",
       "acl": {
         "owners": [
@@ -4101,24 +4101,24 @@
         ]
       },
       "data": {
-        "Name": "PyroclasticCompex (DistalAshFallout)",
+        "Name": "PyroclasticComplex (DistalAshFallout)",
         "NameAlias": [
           {
             "AliasName": "7132",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode:"
           },
           {
-            "AliasName": "Pyroclastic compex (distal ash-fallout)",
+            "AliasName": "Pyroclastic complex (distal ash-fallout)",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
         "Description": "Distal pyroclastic fall is  a distal part of deposit of material which has been ejected from a volcanic eruption or plume such as an ash fall or tuff.",
-        "Code": "PyroclasticCompex.DistalAshFallout",
+        "Code": "PyroclasticComplex.DistalAshFallout",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:IgneousVolcanic:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -4152,13 +4152,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Volcaniclastics are primarely composed of broken fragments (clasts) of volcanic rock. These encompass all clastic volcanic materials, regardless of what process fragmented the rock, how it was subsequently transported, what environment it was deposited in, or whether nonvolcanic material is mingled with the volcanic clasts. over 25 percent of the clasts are of volcanic origin",
+        "Description": "Volcaniclastics are primarily composed of broken fragments (clasts) of volcanic rock. These encompass all clastic volcanic materials, regardless of what process fragmented the rock, how it was subsequently transported, what environment it was deposited in, or whether nonvolcanic material is mingled with the volcanic clasts. over 25 percent of the clasts are of volcanic origin",
         "Code": "Volcaniclastic",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:IgneousVolcanic:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalSubEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {

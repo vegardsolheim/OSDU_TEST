@@ -585,13 +585,13 @@
     "kind": "reference-data--DepositionalEnvironment:1.0.0",
     "Key": "DepositionalEnvironment.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DepositionalEnvironment.1.0.0.json",
-    "LastCommitDate": "2023-11-23T16:03:07+00:00"
+    "LastCommitDate": "2023-11-23T19:02:49+00:00"
   },
   {
     "kind": "reference-data--DepositionalSubEnvironment:1.0.0",
     "Key": "DepositionalSubEnvironment.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DepositionalSubEnvironment.1.0.0.json",
-    "LastCommitDate": "2023-11-23T16:03:07+00:00"
+    "LastCommitDate": "2023-11-23T19:02:49+00:00"
   },
   {
     "kind": "reference-data--DimensionType:1.0.0",

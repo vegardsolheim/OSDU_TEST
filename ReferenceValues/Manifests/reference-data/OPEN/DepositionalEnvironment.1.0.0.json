@@ -152,13 +152,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Land terminating ice sheet landsystem. Undiffereciated related to sub-glacial/pro-glacial",
+        "Description": "Land terminating ice sheet landsystem. Undifferentiated related to sub-glacial/pro-glacial.",
         "Code": "GlacigenicUndiff",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:ClasticContinental:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -512,13 +512,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Estuaries form at the interface between continental and marine environments. It is the seaward portion of a drowned river valley which receives sediment from both fluvial and marine sources. An estuary may be affected by tide, wave and river processes and is defined as extending from the landward limit of tidal influence to the seaward limit of coastal influence. Within the estuary, the seaward portion of the valley is filled with marine sediments. Estuaries are fundamentally transgressive in nature. They are classified with two end members; tide-dominated estuary and storm-dominated estuary. In tide-dominated estuaries, the mouth of the estuary is kept open by strong tidal currents. The center of the estuary are dominated by sand-rich tidal channels and bars, whereas the margins tend to be muddy tidal flats. In wave-dominated estuaries, the mouth of the estuary is partly closed by a wave-generated barrier island. The estuary central basin is situated in area behind the barrier, and is commonly filled with fine-grained mud. At the head of the estuary, a bayhead delta forms. The base of estuaries are commonly marked by en erosional unconformity formed by fluvial erosion. In a complete, transgressive estuarine succession, this surface is overlain by fluvial deposits, which are in turn overlain by tide-dominated sediments.",
+        "Description": "Estuaries form at the interface between continental and marine environments. It is the seaward portion of a drowned river valley which receives sediment from both fluvial and marine sources. An estuary may be affected by tide, wave and river processes and is defined as extending from the landward limit of tidal influence to the seaward limit of coastal influence. Within the estuary, the seaward portion of the valley is filled with marine sediments. Estuaries are fundamentally transgressive in nature. They are classified with two end members; tide-dominated estuary and storm-dominated estuary. In tide-dominated estuaries, the mouth of the estuary is kept open by strong tidal currents. The center of the estuary are dominated by sand-rich tidal channels and bars, whereas the margins tend to be muddy tidal flats. In wave-dominated estuaries, the mouth of the estuary is partly closed by a wave-generated barrier island. The estuary central basin is situated in area behind the barrier, and is commonly filled with fine-grained mud. At the head of the estuary, a bayhead delta forms. The base of estuaries are commonly marked by an erosional unconformity formed by fluvial erosion. In a complete, transgressive estuarine succession, this surface is overlain by fluvial deposits, which are in turn overlain by tide-dominated sediments.",
         "Code": "Estuary",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:ClasticParalicShallowMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -552,13 +552,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Estuaries are coastal embayments, either formed by structurally generated topography or the transgressive flooding of eroded river valleys. Estuaries are zones with a mixed marine and fresh water influence on process and fauna. Tide dominated estuaries occur where the embayment enters a marine system with a moderate to high tidal range. It should be noted that Ainsowrth et al (2010) highlight that all estuaries are dominated, at least in the areal distribution of processes and therefore refer to them as Fw (and Ft in the case of tidal estuaries). For the purpose of this work we have preferred to stick to the more traditional classification which we feel is in more common usage.",
+        "Description": "Estuaries are coastal embayments, either formed by structurally generated topography or the transgressive flooding of eroded river valleys. Estuaries are zones with a mixed marine and fresh water influence on process and fauna. Tide dominated estuaries occur where the embayment enters a marine system with a moderate to high tidal range. It should be noted that Ainsworth et al (2010) highlight that all estuaries are dominated, at least in the areal distribution of processes and therefore refer to them as Fw (and Ft in the case of tidal estuaries). For the purpose of this work we have preferred to stick to the more traditional classification which we feel is in more common usage.",
         "Code": "TideDominatedEstuary",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:ClasticParalicShallowMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -1312,13 +1312,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "The shelf edge, also termed shelf margin, is the roll-over zone between the flat-lying continental shelf and the steeper continental slope. Defining the shelf edge is essential because it separates areas dominated by shallow marine depositional processes from areas dominated by gravity\"driven processes. The shape of the shelf edge varies depending on depositional setting; active or passive margin setting and graded or ungraded basin profile. There is a continuous construction and degradation of the shelf edge zone, primarily driven by sediment transport across and along the shelf, sediment accumulation on the shelf edge and sea-level changes. Shelf\"edge deltas play a critical role in shelf\"margin accretion and deep-water sediment delivery and sea-level fall below the shelf edge is in many cases crucial for basin floor fan development.",
+        "Description": "The shelf edge, also termed shelf margin, is the roll-over zone between the flat-lying continental shelf and the steeper continental slope. Defining the shelf edge is essential because it separates areas dominated by shallow marine depositional processes from areas dominated by gravity driven processes. The shape of the shelf edge varies depending on depositional setting; active or passive margin setting and graded or ungraded basin profile. There is a continuous construction and degradation of the shelf edge zone, primarily driven by sediment transport across and along the shelf, sediment accumulation on the shelf edge and sea-level changes. Shelf edge deltas play a critical role in shelf margin accretion and deep-water sediment delivery and sea-level fall below the shelf edge is in many cases crucial for basin floor fan development.",
         "Code": "ShelfEdge",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:ClasticDeepMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -1352,13 +1352,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Deposition on the basin floor across much of the oceans is in the form of hemipelegic and pelagic muds, deposited from suspension. Locally deposition of course material occurs from turbidity flows and to a lesser extent semi-permanent bottom currents. The basin floor is a low relief plain which covers much of the oceans. In passive continental margins, the basin floor occurs at the base of slope at significant water depths (>2 km) and turbidite systems are typically unconfined (ie smaller than the basin).",
+        "Description": "Deposition on the basin floor across much of the oceans is in the form of hemipelagic and pelagic muds, deposited from suspension. Locally deposition of course material occurs from turbidity flows and to a lesser extent semi-permanent bottom currents. The basin floor is a low relief plain which covers much of the oceans. In passive continental margins, the basin floor occurs at the base of slope at significant water depths (>2 km) and turbidite systems are typically unconfined (i.e. smaller than the basin).",
         "Code": "BasinFloor",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:ClasticDeepMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -1392,13 +1392,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Comprises all carbonate deposits in subaerial settings, such at e.g. travertine and tufa that are originated from mineral springs. These are often locally developped and volumetrically small and this carbonate precipitation is a shared product of physico\"chemical and microbiological biomediation processes.",
+        "Description": "Comprises all carbonate deposits in subaerial settings, such at e.g. travertine and tufa that are originated from mineral springs. These are often locally developed and volumetrically small and this carbonate precipitation is a shared product of physicochemical and microbiological biomediation processes.",
         "Code": "Subaerial",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:CarbonateContinental:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -1752,13 +1752,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "The slope is the outer part of the lacustrine shelf platform with distinct gradient, connecting the platform shelf top with the basin. Shelf slopes can range in morphology from gentle gradients to steep cliffs and is best subdivided into facies tracts according to distinctive deposits, processes, and architecture. These differences in gradient are influenced by the sediment budget. This depositional environment acts as sink for excess carbonate sediment: most of the sediment produced in the lagoon and reef is transported by various processes and accumulates in the slope, with an inclination depending on the grain size of sediments resulting in narrow facies belts. If gradient becomes to steep, slope areas can be bypassed by sediments generated on the platform. To encompass this heterogeneity, carbonateslope deposits are subdivided into three deposit types: 1. Debris deposits; 2. Grain-dominated deposits; and 3. Mud-dominated deposits",
+        "Description": "The slope is the outer part of the lacustrine shelf platform with distinct gradient, connecting the platform shelf top with the basin. Shelf slopes can range in morphology from gentle gradients to steep cliffs and is best subdivided into facies tracts according to distinctive deposits, processes, and architecture. These differences in gradient are influenced by the sediment budget. This depositional environment acts as sink for excess carbonate sediment: most of the sediment produced in the lagoon and reef is transported by various processes and accumulates in the slope, with an inclination depending on the grain size of sediments resulting in narrow facies belts. If gradient becomes to steep, slope areas can be bypassed by sediments generated on the platform. To encompass this heterogeneity, carbonate-slope deposits are subdivided into three deposit types: 1. Debris deposits; 2. Grain-dominated deposits; and 3. Mud-dominated deposits",
         "Code": "LacustrineShelfSlopeUndifferentiated",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:CarbonateContinental:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -2112,13 +2112,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "The zone of marine ramp deposition between fair-weather wave base and storm wave base, in which bottom sediment is frequently reworked by storm waves and swells.\" Dominating facies are bioclastic/pelloidal wackestone to mudstone with grainstone storm deposits and occasionaly algal mud mounds.",
+        "Description": "The zone of marine ramp deposition between fair-weather wave base and storm wave base, in which bottom sediment is frequently reworked by storm waves and swells.\" Dominating facies are bioclastic/pelloidal wackestone to mudstone with grainstone storm deposits and occasionally algal mud mounds.",
         "Code": "RampMidRamp",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:CarbonateParalicShallowMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -2232,13 +2232,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "A high-energy zone of marine shallow water sedimentation indicating the distinct break in slope profile from a flat platform top to a steeper inclined platform slope. The area is often characterised by reef sediments and/or sand shoals. In case the margin has signifcant relief compared to the platform interior, it is called a rimmed platform.",
+        "Description": "A high-energy zone of marine shallow water sedimentation indicating the distinct break in slope profile from a flat platform top to a steeper inclined platform slope. The area is often characterised by reef sediments and/or sand shoals. In case the margin has significant relief compared to the platform interior, it is called a rimmed platform.",
         "Code": "ShelfMargin",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:CarbonateParalicShallowMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -2392,13 +2392,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "The more distal part of the slope (i.e. the outer part of the shelf platform, connecting the platform shelf top with the basin) containing a broad area of finer-grained re-deposited sediments, at times interbedded with in-situ pelagic sedimentation. The lower slopes are often characteried by cut-and-fill channel features.",
+        "Description": "The more distal part of the slope (i.e. the outer part of the shelf platform, connecting the platform shelf top with the basin) containing a broad area of finer-grained re-deposited sediments, at times interbedded with in-situ pelagic sedimentation. The lower slopes are often characterized by cut-and-fill channel features.",
         "Code": "ShelfLowerSlope",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:CarbonateDeepMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -2512,13 +2512,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Deposition on the basin floor across much of the oceans is in the form of hemipelegic and pelagic muds, deposited from suspension. Locally deposition of coarse material occurs from turbidity flows and to a lesser extent semi-permanent bottom currents. The basin floor is a low relief plain which covers much of the oceans. In passive continental margins, the basin floor occurs at the base of slope at significant water depths (>2 km) and turbidite systems are typically unconfined (ie smaller than the basin). The deep-water (pelagic) carbonate factory can be present in basinal settings. Sediments that are dominated by calcareous nanofossils (dominantly coccoliths and foraminifera) are known as calcareous ooze and will lithify to form limestone (commonly chalk)\". Sediments that are dominated by siliceous nanofossils (diatoms and radiolaria) are known as siliceous ooze, and will lithify to form chert",
+        "Description": "Deposition on the basin floor across much of the oceans is in the form of hemipelagic and pelagic muds, deposited from suspension. Locally deposition of coarse material occurs from turbidity flows and to a lesser extent semi-permanent bottom currents. The basin floor is a low relief plain which covers much of the oceans. In passive continental margins, the basin floor occurs at the base of slope at significant water depths (>2 km) and turbidite systems are typically unconfined (i.e. smaller than the basin). The deep-water (pelagic) carbonate factory can be present in basinal settings. Sediments that are dominated by calcareous nannofossils (dominantly coccoliths and foraminifera) are known as calcareous ooze and will lithify to form limestone (commonly chalk)\". Sediments that are dominated by siliceous nannofossils (diatoms and radiolaria) are known as siliceous ooze, and will lithify to form chert",
         "Code": "Basinal",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:CarbonateDeepMarine:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -2832,13 +2832,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Depositional environment composed of undifferentiated volcanic rocks - solidified in subaquous conditions within a transitional marine/shallow marine setting",
+        "Description": "Depositional environment composed of undifferentiated volcanic rocks - solidified in subaqueous conditions within a transitional marine/shallow marine setting",
         "Code": "TransitionalSubaqueousVolcanicSequenceUndifferentiated",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:IgneousVolcanic:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -2872,13 +2872,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Depositional environment composed of volcanic rocks - solidified in subaquous conditions within a transitional marine/shallow marine setting - Lava deltas, similar to river deltas form wherever sufficient sub-aerial flows of lava enter standing bodies of water. The lava cools and breaks up as it encounters the water, with the resulting fragments filling in the adjacent seabed topography such that the flow can move further offshore sub-aerially. Lava deltas are generally associated with large-scale, effusive type basaltic volcanism.",
+        "Description": "Depositional environment composed of volcanic rocks - solidified in subaqueous conditions within a transitional marine/shallow marine setting - Lava deltas, similar to river deltas form wherever sufficient sub-aerial flows of lava enter standing bodies of water. The lava cools and breaks up as it encounters the water, with the resulting fragments filling in the adjacent seabed topography such that the flow can move further offshore sub-aerially. Lava deltas are generally associated with large-scale, effusive type basaltic volcanism.",
         "Code": "TransitionalSubaqueousLavaDelta",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:IgneousVolcanic:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -2912,13 +2912,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Depositional environment composed of volcanic rocks - solidified in subaquous conditions within a transitional marine/shallow marine setting -  in the form of point sourced eruption centres",
+        "Description": "Depositional environment composed of volcanic rocks - solidified in subaqueous conditions within a transitional marine/shallow marine setting -  in the form of point sourced eruption centres",
         "Code": "TransitionalVolcano.PointSourced",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:IgneousVolcanic:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -2952,13 +2952,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Depositional environment composed of pyroclastic  rocks - solidified in subaquous conditions within a transitional marine/shallow marine setting -  A pyroclastic flow is a dense, fast-moving flow of solidified lava pieces, volcanic ash, and hot gases. It occurs as part of certain volcanic eruptions. A pyroclastic flow can interact with a body of water to form a large amount of mud, which can then continue to flow downhill as a lahar.  Pyroclastic fall is a uniform deposit of material which has been ejected from a volcanic eruption or plume such as an ash fall or tuff.",
+        "Description": "Depositional environment composed of pyroclastic  rocks - solidified in subaqueous conditions within a transitional marine/shallow marine setting -  A pyroclastic flow is a dense, fast-moving flow of solidified lava pieces, volcanic ash, and hot gases. It occurs as part of certain volcanic eruptions. A pyroclastic flow can interact with a body of water to form a large amount of mud, which can then continue to flow downhill as a lahar.  Pyroclastic fall is a uniform deposit of material which has been ejected from a volcanic eruption or plume such as an ash fall or tuff.",
         "Code": "TransitionalSubaqueousPyroclastic",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:IgneousVolcanic:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -2992,13 +2992,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Depositional environment composed of reworked volcanic rocks -  in subaquous conditions within a transitional marine/shallow marine setting -Volcaniclastics are materials composed of broken fragments (clasts) of volcanic rock. These encompass all clastic volcanic materials, regardless of what process fragmented the rock, how it was subsequently transported, what environment it was deposited in, or whether nonvolcanic material is mingled with the volcanic clasts.",
+        "Description": "Depositional environment composed of reworked volcanic rocks -  in subaqueous conditions within a transitional marine/shallow marine setting -Volcaniclastics are materials composed of broken fragments (clasts) of volcanic rock. These encompass all clastic volcanic materials, regardless of what process fragmented the rock, how it was subsequently transported, what environment it was deposited in, or whether nonvolcanic material is mingled with the volcanic clasts.",
         "Code": "TransitionalSubaqueousVolcaniclastic.Reworked",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:IgneousVolcanic:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -3032,13 +3032,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Depositional environment composed of undifferentiated volcanic rocks - solidified in subaquous conditions within a marine/deeper marine setting",
+        "Description": "Depositional environment composed of undifferentiated volcanic rocks - solidified in subaqueous conditions within a marine/deeper marine setting",
         "Code": "MarineSubaqueousVolcanicSequenceUndifferentiated",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:IgneousVolcanic:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -3072,13 +3072,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Depositional environment composed of volcanic rocks - solidified in subaquous conditions within a marine/deeper marine setting in the form of point sourced eruption centres",
+        "Description": "Depositional environment composed of volcanic rocks - solidified in subaqueous conditions within a marine/deeper marine setting in the form of point sourced eruption centres",
         "Code": "MarineSubaqueousVolcano.PointSourced",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:IgneousVolcanic:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -3112,13 +3112,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Depositional environment composed of pyroclastic  rocks - solidified in subaquous conditions within a marine/deeper marine setting -  A pyroclastic flow is a dense, fast-moving flow of solidified lava pieces, volcanic ash, and hot gases. It occurs as part of certain volcanic eruptions with hot gas-rich pyroclastic flows, mass-flows which resulted from the transformation of gassupported flows into water-supported ones",
+        "Description": "Depositional environment composed of pyroclastic  rocks - solidified in subaqueous conditions within a marine/deeper marine setting -  A pyroclastic flow is a dense, fast-moving flow of solidified lava pieces, volcanic ash, and hot gases. It occurs as part of certain volcanic eruptions with hot gas-rich pyroclastic flows, mass-flows which resulted from the transformation of gassupported flows into water-supported ones",
         "Code": "MarineSubaqueousPyroclastic",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:IgneousVolcanic:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -3152,13 +3152,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Depositional environment composed of reworked volcanic rocks -  in subaquous conditions within a  a marine/deeper marine setting -Volcaniclastics are materials composed of broken fragments (clasts) of volcanic rock. These encompass all clastic volcanic materials, regardless of what process fragmented the rock, how it was subsequently transported, what environment it was deposited in, or whether nonvolcanic material is mingled with the volcanic clasts. it includes secondary mass-flows carrying redeposited lava fragments and pyroclastic debris",
+        "Description": "Depositional environment composed of reworked volcanic rocks -  in subaqueous conditions within a   marine/deeper marine setting -Volcaniclastics are materials composed of broken fragments (clasts) of volcanic rock. These encompass all clastic volcanic materials, regardless of what process fragmented the rock, how it was subsequently transported, what environment it was deposited in, or whether nonvolcanic material is mingled with the volcanic clasts. it includes secondary mass-flows carrying redeposited lava fragments and pyroclastic debris",
         "Code": "MarineSubaqueousVolcaniclastic.Reworked.",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:IgneousVolcanic:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -3196,9 +3196,9 @@
         "Code": "IntrusiveUndifferentiated",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
-        "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:IgneousIntrusive:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:M%2BX83Reworked.:",
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -3232,13 +3232,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Shallow intrusive depositional environment - a stock is an igneous intrusion that has a surface exposure of less than 100 square kilometres,differing from batholiths only in being smaller. A stock has a discordant relationship with the rocks that it intrudes.",
+        "Description": "Shallow intrusive depositional environment - a stock is an igneous intrusion that has a surface exposure of less than 100 square kilometers, differing from batholiths only in being smaller. A stock has a discordant relationship with the rocks that it intrudes.",
         "Code": "IntrusiveMinorSheetsStocksShallow",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:IgneousIntrusive:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -3352,13 +3352,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "A hydrothermal vent complex is a fissure on the seafloor or at surface from which geothermally heated water discharges. Hydrothermal vents are commonly found near volcanically active places, areas where tectonic plates are moving apart at spreading centers, ocean basins, and hotspots. The upper termination of the inclinded shallow sheets/stocks is often associated with small craters and cones that erupted at the paleosurface, suggesting a relationship between saucer-sills and vent complexes. The vent complexes can be of both hydrothermal (phreatic) and magmatic origin. Hydrothermal deposits are rocks and mineral ore deposits formed by the action of hydrothermal vents.",
+        "Description": "A hydrothermal vent complex is a fissure on the seafloor or at surface from which geothermally heated water discharges. Hydrothermal vents are commonly found near volcanically active places, areas where tectonic plates are moving apart at spreading centers, ocean basins, and hotspots. The upper termination of the inclined shallow sheets/stocks is often associated with small craters and cones that erupted at the paleosurface, suggesting a relationship between saucer-sills and vent complexes. The vent complexes can be of both hydrothermal (phreatic) and magmatic origin. Hydrothermal deposits are rocks and mineral ore deposits formed by the action of hydrothermal vents.",
         "Code": "HydrothermalVentComplex",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:IgneousIntrusive:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -3432,13 +3432,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Shallow, local metapmorphism. Hornfels",
+        "Description": "Shallow, local metamorphism. Hornfels",
         "Code": "ContactMetamorphism",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:Metamorphic:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -3472,13 +3472,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Mid to lower crustal, e.g greenschist, amphibolite, granulite, eclogite",
+        "Description": "Mid to lower crustal, e.g. greenschist, amphibolite, granulite, eclogite",
         "Code": "RegionalMetamorphism",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:Metamorphic:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -3552,13 +3552,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Platform evaporites are made up of stratiform beds, usually<50 m thick and composed of stacked <1\u20135 m thick para-sequences or evaporite cycles, with a variably presentrestricted marine carbonate at its cycle base. The platform model deposits evaporites a few 10s of metres thick, that interfinger with shallow water siliciclastic and carbonate facies and their associated fauna and flora, including shoreface and sabkha facies. The shallow conditions and limited sediment accommodation space means that evaporitic drawdown produces brine levels only marginally below sea level. Therefore, there is minimal hydraulic potential for gravity-driven seepage of new seawater through a permeable seaward barrier.",
+        "Description": "Platform evaporites are made up of stratiform beds, usually<50 m thick and composed of stacked <1\u20135 m thick para-sequences or evaporite cycles, with a variably present restricted marine carbonate at its cycle base. The platform model deposits evaporites a few 10s of metres thick, that interfinger with shallow water siliciclastic and carbonate facies and their associated fauna and flora, including shoreface and sabkha facies. The shallow conditions and limited sediment accommodation space means that evaporitic drawdown produces brine levels only marginally below sea level. Therefore, there is minimal hydraulic potential for gravity-driven seepage of new seawater through a permeable seaward barrier.",
         "Code": "PlatformEvaporitesUndifferentiated",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:EvaporitePlatform:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -3672,13 +3672,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Basinwide evaporites are made up of thick evaporite units>50\u2013100 m thick made up of varying combinations of deep-water and shallow water evaporites. They retain texturalevidence of different but synchronous depositional settings,including mud\ufb02at, saltern, slope, and basin. The basin-wide model has its foundation on subsiding, attenuated crust. The accommodation space incorporated in this model is sufficient to explain many ancient, thick evaporites (500 m and more), in intracratonic basins or basins formed during the early stages of continental rifting. Water-brine depths  may be an order of magnitude greater those across platforms. Therefore, associated sedimentary facies will range from high energy shallow marine clastics, carbonates, and reworked evaporites, to slope and deep-basin mudrocks and redeposited coarse-grained sediments. There are no modern analogues for this type of basin; according to Warren (2016a) the Late Miocene (Messinian) Mediterranean drawdown is the latest example of basin-wide evaporites. Thick basin-wide deposits of gypsum and halite commonly act as detachments in thrust belts, and as halokinetic structures because of buoyancy contrasts with the surrounding strata.",
+        "Description": "Basin wide evaporites are made up of thick evaporite units>50\u2013100 m thick made up of varying combinations of deep-water and shallow water evaporites. They retain textural evidence of different but synchronous depositional settings,including mud\ufb02at, saltern, slope, and basin. The basin-wide model has its foundation on subsiding, attenuated crust. The accommodation space incorporated in this model is sufficient to explain many ancient, thick evaporites (500 m and more), in intracratonic basins or basins formed during the early stages of continental rifting. Water-brine depths  may be an order of magnitude greater those across platforms. Therefore, associated sedimentary facies will range from high energy shallow marine clastics, carbonates, and reworked evaporites, to slope and deep-basin mudrocks and redeposited coarse-grained sediments. There are no modern analogues for this type of basin; according to Warren (2016a) the Late Miocene (Messinian) Mediterranean drawdown is the latest example of basin-wide evaporites. Thick basin-wide deposits of gypsum and halite commonly act as detachments in thrust belts, and as halokinetic structures because of buoyancy contrasts with the surrounding strata.",
         "Code": "SlopeAndBasinEvaporitesUndifferentiated",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:EvaporiteSlopeAndBasin:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     },
     {
@@ -3752,13 +3752,13 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Basin evaporites deposited on the basin floor. Basinwide successions are usuallydominated by thick massive salt beds (generally more than100 m thick), which are made up of stacked thick halite beds,but can also contain substantial volumes of thick-beddedCa-sulfate and evaporitic carbonate, as in the intracratonicbasinwide",
+        "Description": "Basin evaporites deposited on the basin floor. Basinwide successions are usually dominated by thick massive salt beds (generally more than100 m thick), which are made up of stacked thick halite beds, but can also contain substantial volumes of thick-bedded Ca-sulphate and evaporitic carbonate, as in the intracratonic basinwide",
         "Code": "BasinalEvaporite",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:EvaporiteSlopeAndBasin:",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
-        "CommitDate": "2023-11-23T16:03:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalEnvironment.1.0.0.xlsx; commit SHA ca44512f.",
+        "CommitDate": "2023-11-23T19:02:49+00:00"
       }
     }
   ]
