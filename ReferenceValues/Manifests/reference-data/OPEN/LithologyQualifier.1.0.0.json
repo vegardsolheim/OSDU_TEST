@@ -4214,7 +4214,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyQualifier:Texture.Carbonate.Embryklovan.Bafflestone",
+      "id": "{{NAMESPACE}}:reference-data--LithologyQualifier:Texture.Carbonate.EmbryKlovan.Bafflestone",
       "kind": "osdu:wks:reference-data--LithologyQualifier:1.0.0",
       "acl": {
         "owners": [
@@ -4233,7 +4233,7 @@
         ]
       },
       "data": {
-        "Name": "Texture Carbonate Embryklovan Bafflestone",
+        "Name": "Texture Carbonate Embry Klovan Bafflestone",
         "NameAlias": [
           {
             "AliasName": "910",
@@ -4244,16 +4244,16 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Lithology type category:texture.carbonate.embryklovan, Name: bafflestone",
-        "Code": "Texture.Carbonate.Embryklovan.Bafflestone",
+        "Description": "Lithology type category:texture.carbonate.embry-klovan, Name: bafflestone",
+        "Code": "Texture.Carbonate.EmbryKlovan.Bafflestone",
         "AttributionAuthority": "CGG",
-        "QualifierCategory": "Texture.Carbonate.Embryklovan",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyQualifier.1.0.0.xlsx; commit SHA 8338d7df.",
-        "CommitDate": "2023-11-22T17:08:53+00:00"
+        "QualifierCategory": "Texture.Carbonate.EmbryKlovan",
+        "Source": "Workbook ReferenceValues/Authoring/LithologyQualifier.1.0.0.xlsx; commit SHA 0219c4b4.",
+        "CommitDate": "2023-11-23T10:10:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyQualifier:Texture.Carbonate.Embryklovan.Bindstone",
+      "id": "{{NAMESPACE}}:reference-data--LithologyQualifier:Texture.Carbonate.EmbryKlovan.Bindstone",
       "kind": "osdu:wks:reference-data--LithologyQualifier:1.0.0",
       "acl": {
         "owners": [
@@ -4272,7 +4272,7 @@
         ]
       },
       "data": {
-        "Name": "Texture Carbonate Embryklovan Bindstone",
+        "Name": "Texture Carbonate Embry Klovan Bindstone",
         "NameAlias": [
           {
             "AliasName": "911",
@@ -4283,16 +4283,16 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Lithology type category:texture.carbonate.embryklovan, Name: bindstone",
-        "Code": "Texture.Carbonate.Embryklovan.Bindstone",
+        "Description": "Lithology type category:texture.carbonate.embry-klovan, Name: bindstone",
+        "Code": "Texture.Carbonate.EmbryKlovan.Bindstone",
         "AttributionAuthority": "CGG",
-        "QualifierCategory": "Texture.Carbonate.Embryklovan",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyQualifier.1.0.0.xlsx; commit SHA 8338d7df.",
-        "CommitDate": "2023-11-22T17:08:53+00:00"
+        "QualifierCategory": "Texture.Carbonate.EmbryKlovan",
+        "Source": "Workbook ReferenceValues/Authoring/LithologyQualifier.1.0.0.xlsx; commit SHA 0219c4b4.",
+        "CommitDate": "2023-11-23T10:10:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyQualifier:Texture.Carbonate.Embryklovan.Floatstone",
+      "id": "{{NAMESPACE}}:reference-data--LithologyQualifier:Texture.Carbonate.EmbryKlovan.Floatstone",
       "kind": "osdu:wks:reference-data--LithologyQualifier:1.0.0",
       "acl": {
         "owners": [
@@ -4311,7 +4311,7 @@
         ]
       },
       "data": {
-        "Name": "Texture Carbonate Embryklovan Floatstone",
+        "Name": "Texture Carbonate Embry Klovan Floatstone",
         "NameAlias": [
           {
             "AliasName": "912",
@@ -4322,16 +4322,16 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Lithology type category:texture.carbonate.embryklovan, Name: floatstone",
-        "Code": "Texture.Carbonate.Embryklovan.Floatstone",
+        "Description": "Lithology type category:texture.carbonate.embry-klovan, Name: floatstone",
+        "Code": "Texture.Carbonate.EmbryKlovan.Floatstone",
         "AttributionAuthority": "CGG",
-        "QualifierCategory": "Texture.Carbonate.Embryklovan",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyQualifier.1.0.0.xlsx; commit SHA 8338d7df.",
-        "CommitDate": "2023-11-22T17:08:53+00:00"
+        "QualifierCategory": "Texture.Carbonate.EmbryKlovan",
+        "Source": "Workbook ReferenceValues/Authoring/LithologyQualifier.1.0.0.xlsx; commit SHA 0219c4b4.",
+        "CommitDate": "2023-11-23T10:10:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyQualifier:Texture.Carbonate.Embryklovan.Framestone",
+      "id": "{{NAMESPACE}}:reference-data--LithologyQualifier:Texture.Carbonate.EmbryKlovan.Framestone",
       "kind": "osdu:wks:reference-data--LithologyQualifier:1.0.0",
       "acl": {
         "owners": [
@@ -4350,7 +4350,7 @@
         ]
       },
       "data": {
-        "Name": "Texture Carbonate Embryklovan Framestone",
+        "Name": "Texture Carbonate Embry Klovan Framestone",
         "NameAlias": [
           {
             "AliasName": "913",
@@ -4361,16 +4361,16 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Lithology type category:texture.carbonate.embryklovan, Name: framestone",
-        "Code": "Texture.Carbonate.Embryklovan.Framestone",
+        "Description": "Lithology type category:texture.carbonate.embry-klovan, Name: framestone",
+        "Code": "Texture.Carbonate.EmbryKlovan.Framestone",
         "AttributionAuthority": "Energistics",
-        "QualifierCategory": "Texture.Carbonate.Embryklovan",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyQualifier.1.0.0.xlsx; commit SHA 8338d7df.",
-        "CommitDate": "2023-11-22T17:08:53+00:00"
+        "QualifierCategory": "Texture.Carbonate.EmbryKlovan",
+        "Source": "Workbook ReferenceValues/Authoring/LithologyQualifier.1.0.0.xlsx; commit SHA 0219c4b4.",
+        "CommitDate": "2023-11-23T10:10:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LithologyQualifier:Texture.Carbonate.Embryklovan.Rudstone",
+      "id": "{{NAMESPACE}}:reference-data--LithologyQualifier:Texture.Carbonate.EmbryKlovan.Rudstone",
       "kind": "osdu:wks:reference-data--LithologyQualifier:1.0.0",
       "acl": {
         "owners": [
@@ -4389,7 +4389,7 @@
         ]
       },
       "data": {
-        "Name": "Texture Carbonate Embryklovan Rudstone",
+        "Name": "Texture Carbonate Embry Klovan Rudstone",
         "NameAlias": [
           {
             "AliasName": "914",
@@ -4400,12 +4400,12 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
           }
         ],
-        "Description": "Lithology type category:texture.carbonate.embryklovan, Name: rudstone",
-        "Code": "Texture.Carbonate.Embryklovan.Rudstone",
+        "Description": "Lithology type category:texture.carbonate.embry-klovan, Name: rudstone",
+        "Code": "Texture.Carbonate.EmbryKlovan.Rudstone",
         "AttributionAuthority": "CGG",
-        "QualifierCategory": "Texture.Carbonate.Embryklovan",
-        "Source": "Workbook ReferenceValues/Authoring/LithologyQualifier.1.0.0.xlsx; commit SHA 8338d7df.",
-        "CommitDate": "2023-11-22T17:08:53+00:00"
+        "QualifierCategory": "Texture.Carbonate.EmbryKlovan",
+        "Source": "Workbook ReferenceValues/Authoring/LithologyQualifier.1.0.0.xlsx; commit SHA 0219c4b4.",
+        "CommitDate": "2023-11-23T10:10:49+00:00"
       }
     }
   ]

@@ -576,6 +576,12 @@
     "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
+    "kind": "reference-data--DepositionalGrossEnvironment:1.0.0",
+    "Key": "DepositionalGrossEnvironment.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DepositionalGrossEnvironment.1.0.0.json",
+    "LastCommitDate": "2023-11-23T10:10:49+00:00"
+  },
+  {
     "kind": "reference-data--DimensionType:1.0.0",
     "Key": "DimensionType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DimensionType.1.0.0.json",
@@ -1005,7 +1011,7 @@
     "kind": "reference-data--LithologyQualifier:1.0.0",
     "Key": "LithologyQualifier.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/LithologyQualifier.1.0.0.json",
-    "LastCommitDate": "2023-11-22T17:08:53+00:00"
+    "LastCommitDate": "2023-11-23T10:10:49+00:00"
   },
   {
     "kind": "reference-data--LithologyType:1.1.0",
