@@ -416,23 +416,7 @@
           "RemarkSource": "Mud Logger"
         }
       ],
-      "RecombinedSampleFraction": [
-        {
-          "SampleCompositionComponentID": "namespace:reference-data--SampleCompositionComponent:ETHANE:",
-          "MassFraction": 0.2,
-          "MoleFraction": 0.1
-        },
-        {
-          "SampleCompositionComponentID": "namespace:reference-data--SampleCompositionComponent:PENTANE:",
-          "MassFraction": 0.4,
-          "MoleFraction": 0.4
-        },
-        {
-          "SampleCompositionComponentID": "namespace:reference-data--SampleCompositionComponent:PENTANEPLUS:",
-          "MassFraction": 0.4,
-          "MoleFraction": 0.5
-        }
-      ]
+      "RecombinedSampleFraction": "#REF!"
     },
     "ParentSampleIDs": [
       "namespace:master-data--Sample:b7d3735f-b720-5db2-88c9-771d396d8a4e:",
@@ -441,7 +425,7 @@
     "SamplePreparation": [
       {
         "SamplePreparationTypeID": "namespace:reference-data--SamplePreparationType:Crushed:",
-        "SamplePreparationMethodID": "namespace:reference-data--SamplePreparationMethod:SomeUniqueSamplePreparationMethodID:",
+        "SamplePreparationMethodID": "namespace:reference-data--SamplePreparationMethod:WaterWash:",
         "SamplePreparationCondition": {
           "Pressure": 1.0,
           "Temperature": 15.0

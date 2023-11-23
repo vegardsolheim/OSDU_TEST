@@ -700,23 +700,6 @@
               "const": "#REF!",
               "title": "Recombined Sample Fraction",
               "description": "Object capturing the mixture and contributions from multiple samples.",
-              "example": [
-                {
-                  "SampleCompositionComponentID": "namespace:reference-data--SampleCompositionComponent:ETHANE:",
-                  "MassFraction": 0.2,
-                  "MoleFraction": 0.1
-                },
-                {
-                  "SampleCompositionComponentID": "namespace:reference-data--SampleCompositionComponent:PENTANE:",
-                  "MassFraction": 0.4,
-                  "MoleFraction": 0.4
-                },
-                {
-                  "SampleCompositionComponentID": "namespace:reference-data--SampleCompositionComponent:PENTANEPLUS:",
-                  "MassFraction": 0.4,
-                  "MoleFraction": 0.5
-                }
-              ],
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "ProdML",
               "x-osdu-attribution-revision": 2.2,

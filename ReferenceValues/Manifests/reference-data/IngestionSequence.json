@@ -1569,7 +1569,7 @@
     "kind": "reference-data--SampleCompositionComponent:1.0.0",
     "Key": "SampleCompositionComponent.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleCompositionComponent.1.0.0.json",
-    "LastCommitDate": "2023-11-23T15:23:18+00:00"
+    "LastCommitDate": "2023-11-23T19:28:39+00:00"
   },
   {
     "kind": "reference-data--SampleContainerServiceType:1.0.0",

@@ -296,7 +296,6 @@
               "type": "array",
               "title": "Sample Container Service Type IDs",
               "description": "The list of substances, certified by the manufacturer, that the sample container can hold.",
-              "example": "[namespace:reference-data--SampleContainerServiceType:Hydrocarbon.ExtremeSour:]",
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "OSDU",
               "x-osdu-attribution-revision": "Evergreen",

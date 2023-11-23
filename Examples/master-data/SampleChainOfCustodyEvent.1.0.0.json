@@ -178,9 +178,23 @@
     "CustodyDate": "2022-01-01T10:00:00",
     "CustodyEventTypeID": "namespace:reference-data--CustodyEventType:SampleTransfer:",
     "Custodian": "Harris A.",
-    "PreviousStorageLocation": "Warehouse Storage Unit 1",
-    "CurrentStorageLocation": "Warehouse Storage Unit 2",
-    "CustodyEventLocationID": "namespace:master-data--Organisation:Laboratory 1",
+    "PreviousStorageLocation": {
+      "StorageLocationDescription": "Example StorageLocationDescription",
+      "StorageFacilityID": "namespace:master-data--StorageFacility:SomeUniqueStorageFacilityID:",
+      "StorageOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+      "EffectiveDateTime": "2020-02-13",
+      "TerminationDateTime": "2020-02-13",
+      "SampleIdentifier": "Example SampleIdentifier"
+    },
+    "CurrentStorageLocation": {
+      "StorageLocationDescription": "Example StorageLocationDescription",
+      "StorageFacilityID": "namespace:master-data--StorageFacility:SomeUniqueStorageFacilityID:",
+      "StorageOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+      "EffectiveDateTime": "2020-02-13",
+      "TerminationDateTime": "2020-02-13",
+      "SampleIdentifier": "Example SampleIdentifier"
+    },
+    "CustodyEventLocationID": "namespace:master-data--Organisation:Laboratory 1:",
     "PreviousContainerID": "namespace:master-data--SampleContainer:b7d3735f-b720-5db2-88c9-771d396d8a4e:",
     "CurrentContainerID": "namespace:master-data--SampleContainer:b7d3735f-b720-5db2-88c9-771d396d8a4e:",
     "Remarks": [
