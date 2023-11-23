@@ -1008,6 +1008,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--Sample:2.0.0](master-data/Sample.2.0.0.md)|data.Remarks[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Sample:2.0.0](master-data/Sample.2.0.0.md)|data.RecombinationSpecification.TargetSampleComposition[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Sample:2.0.0](master-data/Sample.2.0.0.md)|data.RecombinationSpecification.Remarks[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--Sample:2.0.0](master-data/Sample.2.0.0.md)|data.RecombinationSpecification.RecombinedSampleFraction[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Sample:2.0.0](master-data/Sample.2.0.0.md)|data.SamplePreparation[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Sample:2.0.0](master-data/Sample.2.0.0.md)|data.SamplePreparation[].Remarks[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--SampleAcquisitionJob:1.0.0](master-data/SampleAcquisitionJob.1.0.0.md)|data.NameAliases[]|nested|-|

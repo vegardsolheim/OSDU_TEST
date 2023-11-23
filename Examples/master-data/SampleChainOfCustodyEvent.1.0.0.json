@@ -194,12 +194,11 @@
       "TerminationDateTime": "2020-02-13",
       "SampleIdentifier": "Example SampleIdentifier"
     },
-    "CustodyEventLocationID": "namespace:master-data--Organisation:Laboratory 1:",
+    "CustodyEventLocationID": "namespace:master-data--Organisation:b7d3735f-b720-5db2-88c9-771d396d8a4e:",
     "PreviousContainerID": "namespace:master-data--SampleContainer:b7d3735f-b720-5db2-88c9-771d396d8a4e:",
     "CurrentContainerID": "namespace:master-data--SampleContainer:b7d3735f-b720-5db2-88c9-771d396d8a4e:",
     "Remarks": [
       {
-        "RemarkID": "1",
         "Remark": "Transfer process resulted in lost volume.",
         "RemarkSource": "Lab Analyst 1"
       }

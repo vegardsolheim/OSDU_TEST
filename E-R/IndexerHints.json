@@ -1283,6 +1283,7 @@
     "data.Remarks[]": "object",
     "data.RecombinationSpecification.TargetSampleComposition[]": "object",
     "data.RecombinationSpecification.Remarks[]": "object",
+    "data.RecombinationSpecification.RecombinedSampleFraction[]": "object",
     "data.SamplePreparation[]": "object",
     "data.SamplePreparation[].Remarks[]": "object"
   },

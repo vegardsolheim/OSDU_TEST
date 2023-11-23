@@ -146,7 +146,7 @@
           "type": "string",
           "title": "Custody Event Location ID",
           "description": "The physical location or organisation where this chain of custody event occurred.\nEg. if ingesting from PRODML Sample object, then the mapping can be seen below: \nCustodyEventLocation = PRODML:2.1:FluidSample.FluidSampleChainOfCustodyEvent[].ContainerLocation",
-          "example": "namespace:master-data--Organisation:Laboratory 1:",
+          "example": "namespace:master-data--Organisation:b7d3735f-b720-5db2-88c9-771d396d8a4e:",
           "x-osdu-attribution-authority": "OpenGroup",
           "x-osdu-attribution-publication": "OSDU",
           "x-osdu-attribution-revision": "Evergreen",
@@ -178,7 +178,6 @@
           "description": "Pertinent information about this object stored alongside other attributes of this object.\nEg. if ingesting from PRODML Sample object, then the mapping can be seen below: \nRemarks = PRODML:2.1:FluidSample.FluidSampleChainOfCustodyEvent[].Remark",
           "example": [
             {
-              "RemarkID": "1",
               "Remark": "Transfer process resulted in lost volume.",
               "RemarkSource": "Lab Analyst 1"
             }

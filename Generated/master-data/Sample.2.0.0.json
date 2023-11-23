@@ -682,7 +682,6 @@
               "description": "An array containing operational or quality comments about the sample.",
               "example": [
                 {
-                  "RemarkID": "1",
                   "Remark": "Shaker not functioning properly.",
                   "RemarkSource": "Mud Logger"
                 }
@@ -867,7 +866,6 @@
                   "description": "Pertinent information about the sample recombination specification stored alongside the other attributes.",
                   "example": [
                     {
-                      "RemarkID": "1",
                       "Remark": "Shaker not functioning properly.",
                       "RemarkSource": "Mud Logger"
                     }
@@ -880,13 +878,12 @@
                   }
                 },
                 "RecombinedSampleFraction": {
-                  "const": "#REF!",
+                  "type": "array",
                   "title": "Recombined Sample Fraction",
                   "description": "Object capturing the mixture and contributions from multiple samples.",
                   "x-osdu-attribution-authority": "OpenGroup",
                   "x-osdu-attribution-publication": "ProdML",
                   "x-osdu-attribution-revision": 2.2,
-                  "type": "array",
                   "items": {
                     "type": "object",
                     "title": "Component Fraction",

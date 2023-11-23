@@ -201,14 +201,14 @@
                   "InspectionDate": "2020-02-13T09:13:15.55Z",
                   "NextInspectionDate": "2021-02-13T09:13:15.55Z",
                   "ValidityPeriod": 24,
-                  "TransportCertificateID": "namespace:work-product-component--Document:0e6a8fdb-0a0a-56db-955a-c62204c42cb0",
+                  "TransportCertificateDocumentID": "namespace:work-product-component--Document:0e6a8fdb-0a0a-56db-955a-c62204c42cb0",
                   "IsTransportable": true
                 },
                 {
                   "InspectionDate": "2021-02-13T09:13:15.55Z",
                   "NextInspectionDate": "2022-02-13T09:13:15.55Z",
                   "ValidityPeriod": 24,
-                  "TransportCertificateID": "namespace:work-product-component--Document:0e6a8fdb-0a0a-56db-955a-c62204c42cb0",
+                  "TransportCertificateDocumentID": "namespace:work-product-component--Document:0e6a8fdb-0a0a-56db-955a-c62204c42cb0",
                   "IsTransportable": true
                 }
               ],

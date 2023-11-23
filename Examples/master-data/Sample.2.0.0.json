@@ -104,7 +104,26 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3/m3\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fm3:",
       "propertyNames": [
-        "SampleAcquisition.SampleAcquisitionDetail.AcquisitionGOR"
+        "SampleAcquisition.SampleAcquisitionDetail.AcquisitionGOR",
+        "RecombinationSpecification.RecombinedSampleFraction[].VolumeFraction"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "kg/kg",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg/kg\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fkg:",
+      "propertyNames": [
+        "RecombinationSpecification.RecombinedSampleFraction[].MassFraction"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "mol/mol",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"mol/mol\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:mol%2Fmol:",
+      "propertyNames": [
+        "RecombinationSpecification.RecombinedSampleFraction[].MoleFraction"
       ]
     }
   ],
@@ -370,7 +389,6 @@
     },
     "Remarks": [
       {
-        "RemarkID": "1",
         "Remark": "Shaker not functioning properly.",
         "RemarkSource": "Mud Logger"
       }
@@ -411,12 +429,18 @@
       ],
       "Remarks": [
         {
-          "RemarkID": "1",
           "Remark": "Shaker not functioning properly.",
           "RemarkSource": "Mud Logger"
         }
       ],
-      "RecombinedSampleFraction": "#REF!"
+      "RecombinedSampleFraction": [
+        {
+          "SampleCompositionComponentID": "namespace:reference-data--SampleCompositionComponent:1%25202%25204%2520TRIMETHYLBENZENE:",
+          "VolumeFraction": 0.2,
+          "MassFraction": 0.03,
+          "MoleFraction": 0.5
+        }
+      ]
     },
     "ParentSampleIDs": [
       "namespace:master-data--Sample:b7d3735f-b720-5db2-88c9-771d396d8a4e:",
