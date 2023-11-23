@@ -123,6 +123,7 @@ Properties shared with all master-data schema instances.
 | Included by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | allOf | one |  |
 | Included by | [RockVolumeFeature.1.0.0](../master-data/RockVolumeFeature.1.0.0.md) | allOf | one |  |
 | Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | allOf | one |  |
+| Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | allOf | one |  |
 | Included by | [SampleContainer.1.0.0](../master-data/SampleContainer.1.0.0.md) | allOf | one |  |
 | Included by | [Seismic2DInterpretationSet.1.0.0](../master-data/Seismic2DInterpretationSet.1.0.0.md) | allOf | one |  |
 | Included by | [Seismic2DInterpretationSet.1.1.0](../master-data/Seismic2DInterpretationSet.1.1.0.md) | allOf | one |  |

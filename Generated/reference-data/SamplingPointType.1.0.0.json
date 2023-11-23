@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--SamplingPointType:1.0.0",
   "title": "SamplingPointType",
-  "description": "Enter a meaningful description for SamplingPointType.",
+  "description": "A reference list containing the different types of sampling points. It refers to the information associated with specific locations or points where samples are collected",
   "type": "object",
   "properties": {
     "id": {

@@ -5,11 +5,12 @@
 [[_TOC_]]
 
 # SamplePreparationMethod [Status: Pending]
-Enter a meaningful description for SamplePreparationMethod.
+Provide additional details on which industrial/lab method used to conduct the sample preparation.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SamplePreparationMethod:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [SamplePreparationMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/SamplePreparationMethod.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-SamplePreparationMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-SamplePreparationMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SamplePreparationMethod.1.0.0.json](../../Authoring/reference-data/SamplePreparationMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema SamplePreparationMethod.1.0.0.json](../../Generated/reference-data/SamplePreparationMethod.1.0.0.json)

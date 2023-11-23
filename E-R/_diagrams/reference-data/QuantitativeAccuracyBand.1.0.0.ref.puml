@@ -74,6 +74,7 @@ RockSample  →  SpatialLocation.QuantitativeAccuracyBandID
 RockVolumeFeature  →  SpatialLocation.QuantitativeAccuracyBandID
 Sample  →  SpatialLocation.QuantitativeAccuracyBandID
 SampleAcquisitionJob  →  SpatialLocation.QuantitativeAccuracyBandID
+SampleChainOfCustodyEvent  →  SpatialLocation.QuantitativeAccuracyBandID
 SampleContainer  →  SpatialLocation.QuantitativeAccuracyBandID
 Seismic2DInterpretationSet  →  SpatialLocation.QuantitativeAccuracyBandID
 Seismic3DInterpretationSet  →  SpatialLocation.QuantitativeAccuracyBandID

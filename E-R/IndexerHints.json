@@ -1291,6 +1291,10 @@
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested"
   },
+  "osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested"
+  },
   "osdu:wks:master-data--SampleContainer:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -2775,6 +2779,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--SampleAnalysisType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--SampleCompositionComponent:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--SampleContainerServiceType:1.0.0": {

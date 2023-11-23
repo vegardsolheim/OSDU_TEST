@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:master-data--Sample:2.0.0",
   "title": "Sample",
-  "description": "This object captures attributes of a sample/ specimen (rock or fluid) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples /specimens or derived through the applicatio of some laboratory process on the parent sample.",
+  "description": "This object captures attributes of a sample/ specimen (rock or fluid) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples /specimens or derived through the application of some laboratory process on the parent sample.",
   "type": "object",
   "properties": {
     "id": {
@@ -566,7 +566,7 @@
                 "SampleAcquisitionType": {
                   "type": "string",
                   "title": "Sample Acquisition Type",
-                  "description": "This is a reference list of the different types of sample acquisition events used in acquiring samples. Ie downhole sample acquisition type, outcrop, coring, non-facitlity site, etc",
+                  "description": "This is a reference list of the different types of sample acquisition events used in acquiring samples. Ie downhole sample acquisition type, outcrop, coring, non-facility site, etc",
                   "example": "namespace:reference-data--SampleAcquisitionType:DownholeSampleAcquisition",
                   "x-osdu-attribution-authority": "OpenGroup",
                   "x-osdu-attribution-publication": "OSDU",

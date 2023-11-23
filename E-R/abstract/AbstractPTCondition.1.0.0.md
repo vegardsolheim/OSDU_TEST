@@ -68,6 +68,9 @@ The pair of absolute pressure and temperature values describing the condition fo
 | Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | VolumeReferenceConditionGas | one |  |
 | Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | VolumeReferenceConditionOil | one |  |
 | Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SamplePreparation[].SamplePreparationCondition | many (as array) |  |
+| Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | TransferCondition | one |  |
+| Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | OpeningCondition | one |  |
+| Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | ClosingCondition | one |  |
 | Included by | [SampleContainer.1.0.0](../master-data/SampleContainer.1.0.0.md) | OperatingConditionRating | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

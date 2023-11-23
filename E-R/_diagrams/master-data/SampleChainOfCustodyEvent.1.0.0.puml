@@ -1,0 +1,84 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "SampleChainOfCustodyEvent Outgoing Relationships View" <<rectangle>>
+{
+class "<size:36>SampleChainOfCustodyEvent</size>" as SampleChainOfCustodyEvent <<master-data>>
+class "Basin" <<master-data>>
+abstract "GeoContexts[]" <<nested array>>
+"SampleChainOfCustodyEvent" *-- "*" "GeoContexts[]"
+"GeoContexts[]" --> "1" "Basin" : "BasinID"
+class "Field" <<master-data>>
+"GeoContexts[]" --> "1" "Field" : "FieldID"
+class "GeoPoliticalEntity" <<master-data>>
+"GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "Organisation" <<master-data>>
+abstract "CurrentStorageLocation" <<nested>>
+"SampleChainOfCustodyEvent" *-- "1" "CurrentStorageLocation"
+"CurrentStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
+"SampleChainOfCustodyEvent" --> "1" "Organisation" : "CustodyEventLocationID"
+abstract "NameAliases[]" <<nested array>>
+"SampleChainOfCustodyEvent" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+abstract "PreviousStorageLocation" <<nested>>
+"SampleChainOfCustodyEvent" *-- "1" "PreviousStorageLocation"
+"PreviousStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
+class "Play" <<master-data>>
+"GeoContexts[]" --> "1" "Play" : "PlayID"
+class "Prospect" <<master-data>>
+"GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "Sample" <<master-data>>
+"SampleChainOfCustodyEvent" --> "1" "Sample" : "SampleID"
+class "SampleContainer" <<master-data>>
+"SampleChainOfCustodyEvent" --> "1" "SampleContainer" : "CurrentContainerID\nPreviousContainerID"
+class "StorageFacility" <<master-data>>
+"CurrentStorageLocation" --> "1" "StorageFacility" : "StorageFacilityID"
+"PreviousStorageLocation" --> "1" "StorageFacility" : "StorageFacilityID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.GeoContexts[].GeoTypeID" → BasinType
+"data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
+"data.GeoContexts[].GeoTypeID" → PlayType
+"data.GeoContexts[].GeoTypeID" → ProspectType
+==
+"data.NameAliases[].AliasNameTypeID" → AliasNameType
+"data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
+==
+"data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
+==
+"data.SpatialLocation.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
+"data.SpatialLocation.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
+"data.SpatialLocation.SpatialGeometryTypeID" → SpatialGeometryType
+"data.SpatialLocation.SpatialParameterTypeID" → SpatialParameterType
+==
+"data.TechnicalAssuranceTypeID" → TechnicalAssuranceType
+}
+"SampleChainOfCustodyEvent" .up.> "Reference Data Relationships"
+abstract "AbstractMaster" <<Abstraction>>
+"SampleChainOfCustodyEvent" -right-|>  "AbstractMaster"
+}
+@enduml

@@ -1545,7 +1545,7 @@
     "kind": "reference-data--SampleAcquisitionType:1.0.0",
     "Key": "SampleAcquisitionType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAcquisitionType.1.0.0.json",
-    "LastCommitDate": "2023-11-19T18:04:37+00:00"
+    "LastCommitDate": "2023-11-23T13:21:12+00:00"
   },
   {
     "kind": "reference-data--SampleAnalysisFamily:1.0.0",
@@ -1575,7 +1575,7 @@
     "kind": "reference-data--SampleContainerType:1.0.0",
     "Key": "SampleContainerType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleContainerType.1.0.0.json",
-    "LastCommitDate": "2023-11-19T17:46:23+00:00"
+    "LastCommitDate": "2023-11-23T13:21:12+00:00"
   },
   {
     "kind": "reference-data--SampleOrientationType:1.0.0",
@@ -1593,7 +1593,7 @@
     "kind": "reference-data--SamplePreparationType:1.0.0",
     "Key": "SamplePreparationType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SamplePreparationType.1.0.0.json",
-    "LastCommitDate": "2023-11-19T18:04:37+00:00"
+    "LastCommitDate": "2023-11-23T13:21:12+00:00"
   },
   {
     "kind": "reference-data--SampleType:1.0.0",

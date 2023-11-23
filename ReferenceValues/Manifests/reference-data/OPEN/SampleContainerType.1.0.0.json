@@ -64,37 +64,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleContainerType:NotPressurized",
-      "kind": "osdu:wks:reference-data--SampleContainerType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Not Pressurized",
-        "ID": "NotPressurized",
-        "Description": "Non pressurized sample container.",
-        "Code": "NotPressurized",
-        "AttributionAuthority": "OpenGroup",
-        "AttributionPublication": "OSDU",
-        "AttributionRevision": "Evergreen",
-        "Source": "Workbook ReferenceValues/Authoring/SampleContainerType.1.0.0.xlsx; commit SHA 56a60dc6.",
-        "CommitDate": "2023-11-19T17:46:23+00:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--SampleContainerType:Bottle",
       "kind": "osdu:wks:reference-data--SampleContainerType:1.0.0",
       "acl": {
@@ -281,36 +250,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleContainerType:Envelope",
-      "kind": "osdu:wks:reference-data--SampleContainerType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Envelope",
-        "ID": "Envelope",
-        "Description": " A flat sealable pouch typically made of paper, designed to hold and transport dry samples (e.g., dry cuttings)",
-        "Code": "Envelope",
-        "AttributionAuthority": "OpenGroup",
-        "AttributionPublication": "OSDU",
-        "AttributionRevision": "Evergreen",
-        "Source": "Workbook ReferenceValues/Authoring/SampleContainerType.1.0.0.xlsx; commit SHA No SHA yet."
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--SampleContainerType:Vial",
       "kind": "osdu:wks:reference-data--SampleContainerType:1.0.0",
       "acl": {
@@ -337,7 +276,8 @@
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "OSDU",
         "AttributionRevision": "Evergreen",
-        "Source": "Workbook ReferenceValues/Authoring/SampleContainerType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/SampleContainerType.1.0.0.xlsx; commit SHA 720d9ab7.",
+        "CommitDate": "2023-11-23T13:21:12+00:00"
       }
     },
     {
@@ -367,7 +307,8 @@
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "OSDU",
         "AttributionRevision": "Evergreen",
-        "Source": "Workbook ReferenceValues/Authoring/SampleContainerType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/SampleContainerType.1.0.0.xlsx; commit SHA 720d9ab7.",
+        "CommitDate": "2023-11-23T13:21:12+00:00"
       }
     }
   ]

@@ -1013,6 +1013,10 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--Sample:2.0.0](master-data/Sample.2.0.0.md)|data.SamplePreparation[].Remarks[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--SampleAcquisitionJob:1.0.0](master-data/SampleAcquisitionJob.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--SampleAcquisitionJob:1.0.0](master-data/SampleAcquisitionJob.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0](master-data/SampleChainOfCustodyEvent.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0](master-data/SampleChainOfCustodyEvent.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0](master-data/SampleChainOfCustodyEvent.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0](master-data/SampleChainOfCustodyEvent.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--SampleContainer:1.0.0](master-data/SampleContainer.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--SampleContainer:1.0.0](master-data/SampleContainer.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--SampleContainer:1.0.0](master-data/SampleContainer.1.0.0.md)|data.NameAliases[]|nested|-|
@@ -1826,6 +1830,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--SampleAnalysisFamily:1.0.0](reference-data/SampleAnalysisFamily.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0](reference-data/SampleAnalysisSubFamily.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SampleAnalysisType:1.0.0](reference-data/SampleAnalysisType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--SampleCompositionComponent:1.0.0](reference-data/SampleCompositionComponent.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SampleContainerServiceType:1.0.0](reference-data/SampleContainerServiceType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SampleContainerType:1.0.0](reference-data/SampleContainerType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SampleOrientationType:1.0.0](reference-data/SampleOrientationType.1.0.0.md)|data.NameAlias[]|nested|-|

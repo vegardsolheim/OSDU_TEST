@@ -32,6 +32,10 @@ package "master-data Entities" as MasterData <<frame>>
 class "Sample" <<master-data>> {
 SampleAcquisitionContainerID
 }
+class "SampleChainOfCustodyEvent" <<master-data>> {
+CurrentContainerID
+PreviousContainerID
+}
 }
 "MasterData" -->  "SampleContainer"
 abstract "AbstractMaster" <<Abstraction>>

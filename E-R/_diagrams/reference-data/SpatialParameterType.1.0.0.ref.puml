@@ -74,6 +74,7 @@ RockSample  →  SpatialLocation.SpatialParameterTypeID
 RockVolumeFeature  →  SpatialLocation.SpatialParameterTypeID
 Sample  →  SpatialLocation.SpatialParameterTypeID
 SampleAcquisitionJob  →  SpatialLocation.SpatialParameterTypeID
+SampleChainOfCustodyEvent  →  SpatialLocation.SpatialParameterTypeID
 SampleContainer  →  SpatialLocation.SpatialParameterTypeID
 Seismic2DInterpretationSet  →  SpatialLocation.SpatialParameterTypeID
 Seismic3DInterpretationSet  →  SpatialLocation.SpatialParameterTypeID

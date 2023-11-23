@@ -279,6 +279,37 @@
         "Source": "Workbook ReferenceValues/Authoring/SampleAcquisitionType.1.0.0.xlsx; commit SHA 56a60dc6.",
         "CommitDate": "2023-11-19T17:46:23+00:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAcquisitionType:SurfaceSedimentAcquisition",
+      "kind": "osdu:wks:reference-data--SampleAcquisitionType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Surface Sediment Acquisition",
+        "ID": "SurfaceSedimentAcquisition",
+        "Description": " Involves the collection and analysis of sediment samples from the top layer of the seabed or other water bodies to study the composition, characteristics, and environmental conditions of the sediment",
+        "AttributionAuthority": "OpenGroup",
+        "AttributionPublication": "OSDU",
+        "AttributionRevision": "1.0.0",
+        "Code": "Surface Sediment Acquisition",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAcquisitionType.1.0.0.xlsx; commit SHA 720d9ab7.",
+        "CommitDate": "2023-11-23T13:21:12+00:00"
+      }
     }
   ]
 }

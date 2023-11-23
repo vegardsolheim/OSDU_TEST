@@ -94,6 +94,7 @@ RockSample  →  NameAliases[].AliasNameTypeID
 RockVolumeFeature  →  NameAliases[].AliasNameTypeID
 Sample  →  NameAliases[].AliasNameTypeID
 SampleAcquisitionJob  →  NameAliases[].AliasNameTypeID
+SampleChainOfCustodyEvent  →  NameAliases[].AliasNameTypeID
 SampleContainer  →  NameAliases[].AliasNameTypeID
 Seismic2DInterpretationSet  →  NameAliases[].AliasNameTypeID
 Seismic3DInterpretationSet  →  NameAliases[].AliasNameTypeID
@@ -371,6 +372,7 @@ SampleAcquisitionType  →  NameAlias[].AliasNameTypeID
 SampleAnalysisFamily  →  NameAlias[].AliasNameTypeID
 SampleAnalysisSubFamily  →  NameAlias[].AliasNameTypeID
 SampleAnalysisType  →  NameAlias[].AliasNameTypeID
+SampleCompositionComponent  →  NameAlias[].AliasNameTypeID
 SampleContainerServiceType  →  NameAlias[].AliasNameTypeID
 SampleContainerType  →  NameAlias[].AliasNameTypeID
 SampleOrientationType  →  NameAlias[].AliasNameTypeID

@@ -145,6 +145,7 @@ RockVolumeFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Sample  →  NameAliases[].DefinitionOrganisationID
 Sample  →  TechnicalAssurances[].Reviewers[].OrganisationID
 SampleAcquisitionJob  →  NameAliases[].DefinitionOrganisationID
+SampleChainOfCustodyEvent  →  NameAliases[].DefinitionOrganisationID
 SampleContainer  →  NameAliases[].DefinitionOrganisationID
 Seismic2DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].Reviewers[].OrganisationID
@@ -485,6 +486,7 @@ SampleAcquisitionType  →  NameAlias[].DefinitionOrganisationID
 SampleAnalysisFamily  →  NameAlias[].DefinitionOrganisationID
 SampleAnalysisSubFamily  →  NameAlias[].DefinitionOrganisationID
 SampleAnalysisType  →  NameAlias[].DefinitionOrganisationID
+SampleCompositionComponent  →  NameAlias[].DefinitionOrganisationID
 SampleContainerServiceType  →  NameAlias[].DefinitionOrganisationID
 SampleContainerType  →  NameAlias[].DefinitionOrganisationID
 SampleOrientationType  →  NameAlias[].DefinitionOrganisationID
@@ -597,6 +599,8 @@ abstract "AbstractStorageLocation" <<abstract>> {
 PhysicalMedia  →  CurrentStorageLocation.StorageOrganisationID
 PhysicalMedia  →  PreviousStorageLocations[].StorageOrganisationID
 RockSample  →  SampleStorageLocations[].StorageOrganisationID
+SampleChainOfCustodyEvent  →  CurrentStorageLocation.StorageOrganisationID
+SampleChainOfCustodyEvent  →  PreviousStorageLocation.StorageOrganisationID
 }
 abstract "AbstractTechnicalAssurance" <<abstract>> {
 GenericWorkProductComponent  →  TechnicalAssurances[].Reviewers[].OrganisationID
@@ -801,6 +805,9 @@ SampleOwnerID
 class "Sample" <<master-data>> {
 CollectionServiceCompanyID
 HandlingServiceCompanyID
+}
+class "SampleChainOfCustodyEvent" <<master-data>> {
+CustodyEventLocationID
 }
 class "SampleContainer" <<master-data>> {
 ManufacturerID

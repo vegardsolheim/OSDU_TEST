@@ -94,6 +94,7 @@ RockSample  →  NameAliases[].DefinitionOrganisationID
 RockVolumeFeature  →  NameAliases[].DefinitionOrganisationID
 Sample  →  NameAliases[].DefinitionOrganisationID
 SampleAcquisitionJob  →  NameAliases[].DefinitionOrganisationID
+SampleChainOfCustodyEvent  →  NameAliases[].DefinitionOrganisationID
 SampleContainer  →  NameAliases[].DefinitionOrganisationID
 Seismic2DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
 Seismic3DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
@@ -371,6 +372,7 @@ SampleAcquisitionType  →  NameAlias[].DefinitionOrganisationID
 SampleAnalysisFamily  →  NameAlias[].DefinitionOrganisationID
 SampleAnalysisSubFamily  →  NameAlias[].DefinitionOrganisationID
 SampleAnalysisType  →  NameAlias[].DefinitionOrganisationID
+SampleCompositionComponent  →  NameAlias[].DefinitionOrganisationID
 SampleContainerServiceType  →  NameAlias[].DefinitionOrganisationID
 SampleContainerType  →  NameAlias[].DefinitionOrganisationID
 SampleOrientationType  →  NameAlias[].DefinitionOrganisationID

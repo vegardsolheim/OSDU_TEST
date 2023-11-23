@@ -70,6 +70,7 @@ RockSample  →  GeoContexts[].ProspectID
 RockVolumeFeature  →  GeoContexts[].ProspectID
 Sample  →  GeoContexts[].ProspectID
 SampleAcquisitionJob  →  GeoContexts[].ProspectID
+SampleChainOfCustodyEvent  →  GeoContexts[].ProspectID
 SampleContainer  →  GeoContexts[].ProspectID
 Seismic2DInterpretationSet  →  GeoContexts[].ProspectID
 Seismic3DInterpretationSet  →  GeoContexts[].ProspectID

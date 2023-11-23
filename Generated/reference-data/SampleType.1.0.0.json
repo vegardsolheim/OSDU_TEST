@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--SampleType:1.0.0",
   "title": "SampleType",
-  "description": "Enter a meaningful description for SampleType.",
+  "description": "The reference list of the type of rock or fluid sample e.g. Fluid, Core, Cuttings, Core Slab, Core Plug, Core Chip, Slides.",
   "type": "object",
   "properties": {
     "id": {

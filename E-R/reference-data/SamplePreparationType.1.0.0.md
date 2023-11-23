@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # SamplePreparationType [Status: Pending]
-Enter a meaningful description for SamplePreparationType.
+Provides extra details on any processes applied after the sample has been acquired.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SamplePreparationType:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
@@ -131,29 +131,32 @@ Enter a meaningful description for SamplePreparationType.
 
 * Status: Authoring
 * Governance: OPEN
-* The table below shows all 17 values in the reference-values repository's manifest.
+* The table below shows all 20 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SamplePreparationType](../../ReferenceValues/Manifests/reference-data/OPEN/SamplePreparationType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [SamplePreparationType.1.0.0.xlsx](../../ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--SamplePreparationType:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|AcidDigestion|AcidDigestion|Acid Digestion|-|Involves treating a sample with acids to break down organic and inorganic components, facilitating subsequent analysis by removing matrix interferences and making target analytes more accessible for measurement.|AcidDigestion|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 720d9ab7.|2023-11-23T13:21:12+00:00|
 |Block|Block|Block|-|Involves cutting a representative block or core from the larger rock sample, followed by processes such as surface cleaning, grinding, and polishing to create a smooth and flat surface for further analysis|Block|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
-|Cleaned|Cleaned|Cleaned|-|A rock sample undergone any cleaning process prior to the analysis|Cleaned|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
-|Crushed|Crushed|Crushed|-|A rock sample undergone crushing process prior to the analysis|Crushed|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|Cleaned|Cleaned|Cleaned|-|A sample underwent any cleaning process prior to the analysis|Cleaned|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 720d9ab7.|2023-11-23T13:21:12+00:00|
+|Crushed|Crushed|Crushed|-|A sample underwent a crushing process prior to the analysis|Crushed|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 720d9ab7.|2023-11-23T13:21:12+00:00|
 |Dissolved|Dissolved|Dissolved|-|The process of preparing a sample for analysis or experimentation by dissolving it in a suitable solvent or liquid medium|Dissolved|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
-|Dried|Dried|Dried|-|A rock sample undergone drying process prior to the analysis|Dried|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|Dried|Dried|Dried|-|A sample underwent a drying process prior to the analysis|Dried|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 720d9ab7.|2023-11-23T13:21:12+00:00|
 |EndTrim|EndTrim|End Trim|-|Involves cutting a representative portion of the rock sample to expose a fresh and uncontaminated surface for subsequent analyses|EndTrim|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
 |Exsolved|Exsolved|Exsolved|-|Involves the controlled separation of components within a sample, typically through heat treatment|Exsolved|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
 |Extracted|Extracted|Extracted|-|The process of selectively isolating and concentrating target components from a complex liquid sample, typically using a solvent or other extraction medium|Extracted|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 716b16f1.|2023-11-19T18:04:37+00:00|
 |Fractionated|Fractionated|Fractionated|-|The process of separating and isolating the sample components|Fractionated|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
-|KerogenIsolateSlide|KerogenIsolateSlide|Kerogen Isolate Slide|-|A &quot;kerogen isolated slide&quot; refers to a glass slide containing a thin section of rock material in which kerogen, the organic component of rock samples, has been specifically isolated and prepared for microscopic analysis|KerogenIsolateSlide|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
-|Sieved|Sieved|Sieved|-|A crushed rock sample undergone sieving to obtain the correct grain sizes|Sieved|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
-|Slabbed|Slabbed|Slabbed|-|A core sample is slabbed by advancing the sample against a horizontally oriented bandsaw blade|Slabbed|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|KerogenIsolation|KerogenIsolateSlide|Kerogen Isolation|-|Isolation of the kerogen component of a rock sample by means of acid digestion|KerogenIsolation|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 720d9ab7.|2023-11-23T13:21:12+00:00|
+|Picked|Picked|Picked|-|Samples that have been hand separated based on lithology or color.|Picked|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 720d9ab7.|2023-11-23T13:21:12+00:00|
+|Powdered|Powdered|Powdered|-|This is an end-member of crush (all the way to powder). Also know as micronize.|Powdered|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 720d9ab7.|2023-11-23T13:21:12+00:00|
+|Sieved|Sieved|Sieved|-|A sample sieved to obtain the correct grain sizes|Sieved|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 720d9ab7.|2023-11-23T13:21:12+00:00|
+|Slabbed|Slabbed|Slabbed|-|A sample is slabbed by advancing the sample against a horizontally oriented bandsaw blade|Slabbed|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 720d9ab7.|2023-11-23T13:21:12+00:00|
 |Slide|Slide|Slide|-|Involves cutting, polishing, and mounting a thin section of the rock onto a glass slide to facilitate microscopic examination|Slide|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
-|Stub|Stub|Stub|-|This preparation facilitates the examination of the rock&#x27;s mineral composition and structure by securing a representative piece of the rock onto a stub using an adhesive or epoxy.|Stub|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|Stub|Stub|Stub|-|This preparation facilitates the examination of the rock&#x27;s mineral composition and structure by securing a representative piece of the rock onto a stub using an adhesive or epoxy. e.g. SEM sample|Stub|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 720d9ab7.|2023-11-23T13:21:12+00:00|
 |ThinSection|ThinSection|Thin Section|-|Involves slicing a representative rock sample into thin slices (typically 30 micrometers thick), mounting it on a glass slide, and polishing to create a transparent sample for detailed examination|ThinSection|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
 |Wafer|Wafer|Wafer|-|Involves cutting, polishing, and thinning the rock samples to create a flat, transparent wafer for analysis such as petrography|Wafer|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
-|Washed|Washed|Washed|-|A rock sample undergone washing process prior to the analysis|Washed|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|Washed|Washed|Washed|-|A sample underwent a washing process prior to the analysis. This would be a light washing.|Washed|OpenGroup|Workbook ReferenceValues/Authoring/SamplePreparationType.1.0.0.xlsx; commit SHA 720d9ab7.|2023-11-23T13:21:12+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

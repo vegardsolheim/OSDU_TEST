@@ -70,6 +70,7 @@ RockSample  →  GeoContexts[].GeoPoliticalEntityID
 RockVolumeFeature  →  GeoContexts[].GeoPoliticalEntityID
 Sample  →  GeoContexts[].GeoPoliticalEntityID
 SampleAcquisitionJob  →  GeoContexts[].GeoPoliticalEntityID
+SampleChainOfCustodyEvent  →  GeoContexts[].GeoPoliticalEntityID
 SampleContainer  →  GeoContexts[].GeoPoliticalEntityID
 Seismic2DInterpretationSet  →  GeoContexts[].GeoPoliticalEntityID
 Seismic3DInterpretationSet  →  GeoContexts[].GeoPoliticalEntityID

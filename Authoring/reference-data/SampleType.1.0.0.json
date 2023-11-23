@@ -7,7 +7,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/SampleType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "SampleType",
-  "description": "Enter a meaningful description for SampleType.",
+  "description": "The reference list of the type of rock or fluid sample e.g. Fluid, Core, Cuttings, Core Slab, Core Plug, Core Chip, Slides.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

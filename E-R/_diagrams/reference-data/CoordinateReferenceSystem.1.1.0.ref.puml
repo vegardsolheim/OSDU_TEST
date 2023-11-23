@@ -143,6 +143,8 @@ Sample  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 Sample  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SampleAcquisitionJob  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 SampleAcquisitionJob  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SampleChainOfCustodyEvent  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+SampleChainOfCustodyEvent  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SampleContainer  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 SampleContainer  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Seismic2DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID

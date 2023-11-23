@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--SamplePreparationMethod:1.0.0",
   "title": "SamplePreparationMethod",
-  "description": "Enter a meaningful description for SamplePreparationMethod.",
+  "description": "Provide additional details on which industrial/lab method used to conduct the sample preparation.",
   "type": "object",
   "properties": {
     "id": {

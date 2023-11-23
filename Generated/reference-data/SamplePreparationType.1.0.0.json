@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--SamplePreparationType:1.0.0",
   "title": "SamplePreparationType",
-  "description": "Enter a meaningful description for SamplePreparationType.",
+  "description": "Provides extra details on any processes applied after the sample has been acquired.",
   "type": "object",
   "properties": {
     "id": {

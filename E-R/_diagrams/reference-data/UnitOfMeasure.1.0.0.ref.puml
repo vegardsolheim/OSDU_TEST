@@ -118,6 +118,7 @@ RockSample  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 RockVolumeFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Sample  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 SampleAcquisitionJob  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+SampleChainOfCustodyEvent  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 SampleContainer  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Seismic2DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Seismic3DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID

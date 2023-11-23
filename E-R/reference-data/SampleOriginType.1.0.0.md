@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # SampleOriginType [Status: Pending]
-Enter a meaningful description for SampleOriginType.
+This provides information about the type of the origin of the sample. It can be used to determine if the sample was acquired from an original source location, result of recombination, subsampling or derived from some laboratory process.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleOriginType:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU

@@ -2409,6 +2409,38 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:SampleChainOfCustodyEvent",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SampleChainOfCustodyEvent",
+        "Description": "This provides historical information on the events that affect the physical sample, such as sub-sampling, or changing storage container or storage location.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/SampleChainOfCustodyEvent.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:SampleContainer",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -2429,7 +2461,7 @@
       },
       "data": {
         "Name": "SampleContainer",
-        "Description": "Information on the sample container usedin storing the sample.",
+        "Description": "Information on the sample container used in storing the sample.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/SampleContainer.1.0.0.json",
         "SchemaKind": "osdu:wks:master-data--SampleContainer:1.0.0",
@@ -12512,7 +12544,7 @@
       },
       "data": {
         "Name": "SampleAcquisitionType",
-        "Description": "Enter a meaningful description for SampleAcquisitionType.",
+        "Description": "This is a reference list of the different types of sample acquisition events used in acquiring samples. i.e. downhole sample acquisition type, outcrop, coring, non-facility site, etc",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleAcquisitionType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--SampleAcquisitionType:1.0.0",
@@ -12640,6 +12672,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:SampleCompositionComponent",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SampleCompositionComponent",
+        "Description": "The list of sample components that make up a sample.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleCompositionComponent.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SampleCompositionComponent:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:SampleContainerServiceType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -12660,7 +12729,7 @@
       },
       "data": {
         "Name": "SampleContainerServiceType",
-        "Description": "Enter a meaningful description for SampleContainerServiceType.",
+        "Description": "The list of substances, certified by the manufacturer, that the sample container can hold.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleContainerServiceType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--SampleContainerServiceType:1.0.0",
@@ -12697,7 +12766,7 @@
       },
       "data": {
         "Name": "SampleContainerType",
-        "Description": "Enter a meaningful description for SampleContainerType.",
+        "Description": "The type or kind of the sample container used.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleContainerType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--SampleContainerType:1.0.0",
@@ -12771,7 +12840,7 @@
       },
       "data": {
         "Name": "SampleOriginType",
-        "Description": "Enter a meaningful description for SampleOriginType.",
+        "Description": "This provides information about the type of the origin of the sample. It can be used to determine if the sample was acquired from an original source location, result of recombination, subsampling or derived from some laboratory process.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleOriginType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--SampleOriginType:1.0.0",
@@ -12808,7 +12877,7 @@
       },
       "data": {
         "Name": "SamplePreparationMethod",
-        "Description": "Enter a meaningful description for SamplePreparationMethod.",
+        "Description": "Provide additional details on which industrial/lab method used to conduct the sample preparation.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SamplePreparationMethod.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--SamplePreparationMethod:1.0.0",
@@ -12845,7 +12914,7 @@
       },
       "data": {
         "Name": "SamplePreparationType",
-        "Description": "Enter a meaningful description for SamplePreparationType.",
+        "Description": "Provides extra details on any processes applied after the sample has been acquired.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SamplePreparationType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--SamplePreparationType:1.0.0",
@@ -12882,7 +12951,7 @@
       },
       "data": {
         "Name": "SampleType",
-        "Description": "Enter a meaningful description for SampleType.",
+        "Description": "The reference list of the type of rock or fluid sample e.g. Fluid, Core, Cuttings, Core Slab, Core Plug, Core Chip, Slides.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--SampleType:1.0.0",
@@ -12956,7 +13025,7 @@
       },
       "data": {
         "Name": "SamplingPointType",
-        "Description": "Enter a meaningful description for SamplingPointType.",
+        "Description": "A reference list containing the different types of sampling points. It refers to the information associated with specific locations or points where samples are collected",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SamplingPointType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--SamplingPointType:1.0.0",

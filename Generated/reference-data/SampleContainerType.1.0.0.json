@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--SampleContainerType:1.0.0",
   "title": "SampleContainerType",
-  "description": "Enter a meaningful description for SampleContainerType.",
+  "description": "The type or kind of the sample container used.",
   "type": "object",
   "properties": {
     "id": {

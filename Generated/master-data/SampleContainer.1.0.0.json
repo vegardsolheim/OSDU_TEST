@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:master-data--SampleContainer:1.0.0",
   "title": "SampleContainer",
-  "description": "Information on the sample container usedin storing the sample.",
+  "description": "Information on the sample container used in storing the sample.",
   "type": "object",
   "properties": {
     "id": {
@@ -106,7 +106,7 @@
               "type": "string",
               "title": "Manufacturer ID",
               "description": "The make or manufacturer of the sample container",
-              "example": "namespace:master-data--Organization:7dd54874-46de-5ec1-a358-5a0d8abf5242",
+              "example": "namespace:master-data--Organization:7dd54874-46de-5ec1-a358-5a0d8abf5242:",
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "OSDU",
               "x-osdu-attribution-revision": "Evergreen",
@@ -150,7 +150,7 @@
               "title": "Capacity",
               "description": "Volume of the sample container.",
               "example": 200,
-              "x-osdu-frame-of-reference": "UOM:Volume",
+              "x-osdu-frame-of-reference": "UOM:volume",
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "ProdML",
               "x-osdu-attribution-revision": 2.1
@@ -159,7 +159,7 @@
               "type": "string",
               "title": "Owner ID",
               "description": "The OSDU Record ID for the organization obtained from a reference list.",
-              "example": "John Doe",
+              "example": "namespace:master-data--Organization:7dd54874-46de-5ec1-a358-5a0d8abf5242:",
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "ProdML",
               "x-osdu-attribution-revision": 2.1,
@@ -184,7 +184,10 @@
               "$ref": "../abstract/AbstractPTCondition.1.0.0.json",
               "title": "Operating Condition Rating",
               "description": "This provides the recommended operating conditions (Pressure and Temperature) rating for the sample container.",
-              "example": "(\n\"Pressure\": 200,\n\"Termperature\": 100\n}",
+              "example": {
+                "Pressure": 200,
+                "Termperature": 100
+              },
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "OSDU",
               "x-osdu-attribution-revision": "Evergreen"
@@ -242,7 +245,7 @@
                     "title": "Validity Period",
                     "description": "This is the period or amount of time for which the last inspection or certification process is valid.",
                     "example": "3 years",
-                    "x-osdu-frame-of-reference": "UOM:TimePeriod",
+                    "x-osdu-frame-of-reference": "UOM:time",
                     "x-osdu-attribution-authority": "Open Group",
                     "x-osdu-attribution-publication": "OSDU",
                     "x-osdu-attribution-revision": "Evergreen"
@@ -292,8 +295,8 @@
             "SampleContainerServiceTypeIDs": {
               "type": "array",
               "title": "Sample Container Service Type IDs",
-              "description": "The list of sample types, certified by the manufacturer, that the sample container can hold.",
-              "example": "namespace:reference-data--SampleContainerServiceType:Hydrocarbon.ExtremeSour:",
+              "description": "The list of substances, certified by the manufacturer, that the sample container can hold.",
+              "example": "[namespace:reference-data--SampleContainerServiceType:Hydrocarbon.ExtremeSour]",
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "OSDU",
               "x-osdu-attribution-revision": "Evergreen",
@@ -313,7 +316,7 @@
               "title": "Start Date",
               "description": "The date the sample container was commisioned and put in service.",
               "format": "date-time",
-              "example": 44835,
+              "example": "2023-01-01T12:00:00Z",
               "x-osdu-frame-of-reference": "DateTime",
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "OSDU",

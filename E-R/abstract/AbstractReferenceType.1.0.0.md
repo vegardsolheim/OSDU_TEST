@@ -364,6 +364,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SampleAnalysisFamily.1.0.0](../reference-data/SampleAnalysisFamily.1.0.0.md) | allOf | one |  |
 | Included by | [SampleAnalysisSubFamily.1.0.0](../reference-data/SampleAnalysisSubFamily.1.0.0.md) | allOf | one |  |
 | Included by | [SampleAnalysisType.1.0.0](../reference-data/SampleAnalysisType.1.0.0.md) | allOf | one |  |
+| Included by | [SampleCompositionComponent.1.0.0](../reference-data/SampleCompositionComponent.1.0.0.md) | allOf | one |  |
 | Included by | [SampleContainerServiceType.1.0.0](../reference-data/SampleContainerServiceType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleContainerType.1.0.0](../reference-data/SampleContainerType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleOrientationType.1.0.0](../reference-data/SampleOrientationType.1.0.0.md) | allOf | one |  |

@@ -7,7 +7,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/SamplePreparationMethod.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "SamplePreparationMethod",
-  "description": "Enter a meaningful description for SamplePreparationMethod.",
+  "description": "Provide additional details on which industrial/lab method used to conduct the sample preparation.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

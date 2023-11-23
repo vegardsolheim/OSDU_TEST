@@ -70,6 +70,7 @@ RockSample  →  GeoContexts[].PlayID
 RockVolumeFeature  →  GeoContexts[].PlayID
 Sample  →  GeoContexts[].PlayID
 SampleAcquisitionJob  →  GeoContexts[].PlayID
+SampleChainOfCustodyEvent  →  GeoContexts[].PlayID
 SampleContainer  →  GeoContexts[].PlayID
 Seismic2DInterpretationSet  →  GeoContexts[].PlayID
 Seismic3DInterpretationSet  →  GeoContexts[].PlayID

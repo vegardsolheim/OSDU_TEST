@@ -12736,6 +12736,134 @@
       }
     ]
   },
+  "master-data--SampleChainOfCustodyEvent.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.1.0",
+      "AbstractMaster.1.0.0",
+      "AbstractPTCondition.1.0.0",
+      "AbstractSampleProperties.1.0.0",
+      "AbstractStorageLocation.1.0.0",
+      "AbstractRemark.1.0.0"
+    ],
+    "entity_name": "SampleChainOfCustodyEvent",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "TransferCondition",
+        "targetEntity": "AbstractPTCondition.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "OpeningCondition",
+        "targetEntity": "AbstractPTCondition.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ClosingCondition",
+        "targetEntity": "AbstractPTCondition.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "InitialSampleProperties",
+        "targetEntity": "AbstractSampleProperties.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "RemainingSampleProperties",
+        "targetEntity": "AbstractSampleProperties.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "LostSampleProperties",
+        "targetEntity": "AbstractSampleProperties.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "CustodyEventTypeID",
+        "targetEntity": "ChainOfCustodyActionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PreviousStorageLocation",
+        "targetEntity": "AbstractStorageLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "CurrentStorageLocation",
+        "targetEntity": "AbstractStorageLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "CustodyEventLocationID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PreviousContainerID",
+        "targetEntity": "SampleContainer",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CurrentContainerID",
+        "targetEntity": "SampleContainer",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Remarks",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SampleID",
+        "targetEntity": "Sample",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
   "master-data--SampleContainer.1.0.0": {
     "dependencies": [
       "AbstractMaster.1.1.0",
@@ -24453,6 +24581,29 @@
         "targetEntity": "SampleAnalysisSubFamily",
         "targetGroup": "reference-data",
         "type": "relation"
+      }
+    ]
+  },
+  "reference-data--SampleCompositionComponent.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SampleCompositionComponent",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SampleCompositionComponent:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },

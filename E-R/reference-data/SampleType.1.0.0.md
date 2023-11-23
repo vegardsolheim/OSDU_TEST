@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # SampleType [Status: Pending]
-Enter a meaningful description for SampleType.
+The reference list of the type of rock or fluid sample e.g. Fluid, Core, Cuttings, Core Slab, Core Plug, Core Chip, Slides.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleType:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU

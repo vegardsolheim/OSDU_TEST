@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--SampleAcquisitionType:1.0.0",
   "title": "SampleAcquisitionType",
-  "description": "Enter a meaningful description for SampleAcquisitionType.",
+  "description": "This is a reference list of the different types of sample acquisition events used in acquiring samples. i.e. downhole sample acquisition type, outcrop, coring, non-facility site, etc",
   "type": "object",
   "properties": {
     "id": {

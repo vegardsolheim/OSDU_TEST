@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # SampleContainerServiceType [Status: Pending]
-Enter a meaningful description for SampleContainerServiceType.
+The list of substances, certified by the manufacturer, that the sample container can hold.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleContainerServiceType:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU

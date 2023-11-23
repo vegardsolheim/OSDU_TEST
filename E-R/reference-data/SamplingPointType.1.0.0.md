@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # SamplingPointType [Status: Pending]
-Enter a meaningful description for SamplingPointType.
+A reference list containing the different types of sampling points. It refers to the information associated with specific locations or points where samples are collected
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SamplingPointType:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU

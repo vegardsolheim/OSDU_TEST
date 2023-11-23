@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # SampleContainerType [Status: Pending]
-Enter a meaningful description for SampleContainerType.
+The type or kind of the sample container used.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleContainerType:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
@@ -131,7 +131,7 @@ Enter a meaningful description for SampleContainerType.
 
 * Status: Authoring
 * Governance: OPEN
-* The table below shows all 9 values in the reference-values repository's manifest.
+* The table below shows all 10 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SampleContainerType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleContainerType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [SampleContainerType.1.0.0.xlsx](../../ReferenceValues/Authoring/SampleContainerType.1.0.0.xlsx).
 
@@ -141,11 +141,12 @@ Enter a meaningful description for SampleContainerType.
 |Bottle|Bottle|Bottle|-|A cylindrical vessel typically made of glass or plastic with a sealed lid, designed to securely hold and store samples|Bottle|OpenGroup|OSDU|Evergreen|Workbook ReferenceValues/Authoring/SampleContainerType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
 |Box|Box|Box|-|A rigid, cuboid-shaped receptacle designed to securely enclose and protect various samples during storage, transportation, or analysis|Box|OpenGroup|OSDU|Evergreen|Workbook ReferenceValues/Authoring/SampleContainerType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
 |Bucket|Bucket|Bucket|-|A large, typically cylindrical receptacle with an open top, designed for holding and transporting samples|Bucket|OpenGroup|OSDU|Evergreen|Workbook ReferenceValues/Authoring/SampleContainerType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|Can|Can|Can|-|A cylindrical vessel typically made of metal with a sealed lid, designed to securely hold and store samples.|Can|OpenGroup|OSDU|Evergreen|Workbook ReferenceValues/Authoring/SampleContainerType.1.0.0.xlsx; commit SHA 720d9ab7.|2023-11-23T13:21:12+00:00|
 |Chamber|Chamber|Chamber|-|A sealed compartment designed to enclose and maintain a controlled environment for the contained sample. Usually is part of a downhole fluid analyser or sampling tool|Chamber|OpenGroup|OSDU|Evergreen|Workbook ReferenceValues/Authoring/SampleContainerType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
-|NotPressurized|NotPressurized|Not Pressurized|-|Non pressurized sample container.|NotPressurized|OpenGroup|OSDU|Evergreen|Workbook ReferenceValues/Authoring/SampleContainerType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
 |Other|Other|Other|-|Used of other sample containers types not listed above|Other|OpenGroup|OSDU|Evergreen|Workbook ReferenceValues/Authoring/SampleContainerType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
 |Pressurized.NotPressureCompensated|Pressurized.NotPressureCompensated|Pressurized Not Pressure Compensated|-|Pressurized Sample container type that is not pressure compensated.|Pressurized.NotPressureCompensated|OpenGroup|OSDU|Evergreen|Workbook ReferenceValues/Authoring/SampleContainerType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
 |Pressurized.PressureCompensatedSample|Pressurized.PressureCompensatedSample|Pressurized Pressure Compensated Sample|-|Pressurized Sample container type that is pressure compensated.|Pressurized.PressureCompensatedSample|OpenGroup|OSDU|Evergreen|Workbook ReferenceValues/Authoring/SampleContainerType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|Vial|Vial|Vial|-|A cylindrical vessel typically made of glass or plastic with a sealed lid, designed to securely hold and store samples. Vials are generally smaller in volume (&lt;50 mL) than bottles (50 mL+)|Vial|OpenGroup|OSDU|Evergreen|Workbook ReferenceValues/Authoring/SampleContainerType.1.0.0.xlsx; commit SHA 720d9ab7.|2023-11-23T13:21:12+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

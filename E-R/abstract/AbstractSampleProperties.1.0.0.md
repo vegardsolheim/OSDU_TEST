@@ -58,6 +58,9 @@ Enter a meaningful description for AbstractSampleProperties.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleProperties | one |  |
+| Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | InitialSampleProperties | one |  |
+| Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | RemainingSampleProperties | one |  |
+| Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | LostSampleProperties | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

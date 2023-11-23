@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # SampleAcquisitionType [Status: Pending]
-Enter a meaningful description for SampleAcquisitionType.
+This is a reference list of the different types of sample acquisition events used in acquiring samples. i.e. downhole sample acquisition type, outcrop, coring, non-facility site, etc
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleAcquisitionType:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
@@ -131,7 +131,7 @@ Enter a meaningful description for SampleAcquisitionType.
 
 * Status: Authoring
 * Governance: OPEN
-* The table below shows all 9 values in the reference-values repository's manifest.
+* The table below shows all 10 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SampleAcquisitionType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleAcquisitionType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [SampleAcquisitionType.1.0.0.xlsx](../../ReferenceValues/Authoring/SampleAcquisitionType.1.0.0.xlsx).
 
@@ -145,6 +145,7 @@ Enter a meaningful description for SampleAcquisitionType.
 |OutcropSampleAcquisition|OutcropSampleAcquisition|Outcrop Sample Acquisition|-|This references the surface acquisition event type for a sample acquired from an outcrop|OutcropSampleAcquisition|OpenGroup|OSDU|1.0.0|Workbook ReferenceValues/Authoring/SampleAcquisitionType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
 |SeparatorSampleAcquisition|SeparatorSampleAcquisition|Separator Sample Acquisition|-|This references the acquisition event type for a sample is acquired from a test Separator.|SeparatorSampleAcquisition|OpenGroup|PRODML|2.2|Workbook ReferenceValues/Authoring/SampleAcquisitionType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
 |SidewallCoringSampleAcquisition|SidewallCoringSampleAcquisition|Sidewall Coring Sample Acquisition|-|This references the downhole acquisition event type for a  sidewall core sample acquired from a coring operation.|SidewallCoringSampleAcquisition|OpenGroup|OSDU|1.0.0|Workbook ReferenceValues/Authoring/SampleAcquisitionType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
+|SurfaceSedimentAcquisition|Surface Sediment Acquisition|Surface Sediment Acquisition|-|Involves the collection and analysis of sediment samples from the top layer of the seabed or other water bodies to study the composition, characteristics, and environmental conditions of the sediment|SurfaceSedimentAcquisition|OpenGroup|OSDU|1.0.0|Workbook ReferenceValues/Authoring/SampleAcquisitionType.1.0.0.xlsx; commit SHA 720d9ab7.|2023-11-23T13:21:12+00:00|
 |WellheadSampleAcquisition|WellheadSampleAcquisition|Wellhead Sample Acquisition|-|This references the acquisition event type for a sample acquired at the wellhead location of a completed wellbore. The sample stream could come from a single wellbore opening downhole or could be comingled with contributions from multiple wellbore openings.|WellheadSampleAcquisition|OpenGroup|PRODML|2.2|Workbook ReferenceValues/Authoring/SampleAcquisitionType.1.0.0.xlsx; commit SHA 716b16f1.|2023-11-19T18:04:37+00:00|
 
 

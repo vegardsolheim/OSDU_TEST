@@ -7,7 +7,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/SampleOriginType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "SampleOriginType",
-  "description": "Enter a meaningful description for SampleOriginType.",
+  "description": "This provides information about the type of the origin of the sample. It can be used to determine if the sample was acquired from an original source location, result of recombination, subsampling or derived from some laboratory process.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
