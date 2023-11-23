@@ -277,8 +277,8 @@
     ],
     "SampleIdentifier": "sample1A",
     "SampleName": "sampleA",
-    "SampleOriginTypeID": "namespace:reference-data--SampleOriginType:Synthetic",
-    "SampleTypeID": "namespace:reference-data--SampleType:Fluid",
+    "SampleOriginTypeID": "namespace:reference-data--SampleOriginType:Synthetic:",
+    "SampleTypeID": "namespace:reference-data--SampleType:Fluid:",
     "SampleDisposalInstructionID": "namespace:work-product-component--Document:0e6a8fdb-0a0a-56db-955a-c62204c42cb0:",
     "SampleAcquisition": {
       "SampleAcquisitionJobID": "namespace:master-data--SampleAcquisitionJob:dr23383830303032991154:",
@@ -314,7 +314,7 @@
           "Temperature": 15.0
         },
         "SamplingPoint": {
-          "SamplingPointTypeID": "namespace:reference-data--SamplingPointType:FlowPort",
+          "SamplingPointTypeID": "namespace:reference-data--SamplingPointType:FlowPort:",
           "SamplingPointName": "VALVE:1723RR-01"
         },
         "CorrectedOilRate": 12345.6,
@@ -365,8 +365,8 @@
           "RemarkDate": "2020-02-13"
         }
       ],
-      "CollectionServiceCompanyID": "namespace:master-data--Organization:fg67383830303032991126:",
-      "HandlingServiceCompanyID": "namespace:master-data--Organization:fg67383830303032991126:"
+      "CollectionServiceCompanyID": "namespace:master-data--Organisation:fg67383830303032991126:",
+      "HandlingServiceCompanyID": "namespace:master-data--Organisation:fg67383830303032991126:"
     },
     "Remarks": [
       {
