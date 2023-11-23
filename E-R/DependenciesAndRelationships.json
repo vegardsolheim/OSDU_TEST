@@ -12452,6 +12452,20 @@
       },
       {
         "cardinality": "1",
+        "name": "SampleTypeID",
+        "targetEntity": "ConventionalCoreType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SampleTypeID",
+        "targetEntity": "SidewallCoreType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "SampleDisposalInstructionID",
         "targetEntity": "Document",
         "targetGroup": "work-product-component",
@@ -12466,7 +12480,7 @@
       },
       {
         "cardinality": "1",
-        "name": "VerticalMeasurements",
+        "name": "VerticalMeasurement",
         "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
@@ -12523,7 +12537,7 @@
       {
         "cardinality": "1",
         "name": "GrossFluidKindID",
-        "targetEntity": "FluidKind",
+        "targetEntity": "WellProductType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -12537,14 +12551,14 @@
       {
         "cardinality": "1",
         "name": "SiteID",
-        "targetEntity": "GenericFacility ",
+        "targetEntity": "GenericFacility",
         "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
         "name": "SiteID",
-        "targetEntity": " GenericNonFacility",
+        "targetEntity": "GenericSite",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -12578,7 +12592,7 @@
       },
       {
         "cardinality": "1",
-        "name": "SampleAcquisitionType",
+        "name": "SampleAcquisitionTypeID",
         "targetEntity": "SampleAcquisitionType",
         "targetGroup": "reference-data",
         "type": "relation"
@@ -12648,16 +12662,9 @@
       },
       {
         "cardinality": "*",
-        "name": "TargetSampleComposition[].ComponentID",
-        "targetEntity": "SampleComponent ",
+        "name": "TargetSampleComposition[].SampleCompositionComponentID",
+        "targetEntity": "SampleCompositionComponent",
         "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "TargetSampleComposition[].ComponentID",
-        "targetEntity": " Sample",
-        "targetGroup": "master-data",
         "type": "relation"
       },
       {
@@ -12669,16 +12676,9 @@
       },
       {
         "cardinality": "*",
-        "name": "RecombinedSampleFraction[].ComponentID",
-        "targetEntity": "SampleComponent ",
+        "name": "RecombinedSampleFraction[].SampleCompositionComponentID",
+        "targetEntity": "SampleCompositionComponent",
         "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "RecombinedSampleFraction[].ComponentID",
-        "targetEntity": " Sample",
-        "targetGroup": "master-data",
         "type": "relation"
       },
       {
@@ -12809,7 +12809,7 @@
       {
         "cardinality": "1",
         "name": "CustodyEventTypeID",
-        "targetEntity": "ChainOfCustodyActionType",
+        "targetEntity": "CustodyEventType",
         "targetGroup": "reference-data",
         "type": "relation"
       },

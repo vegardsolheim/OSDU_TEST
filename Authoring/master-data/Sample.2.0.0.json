@@ -3,7 +3,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/master-data/Sample.2.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Sample",
-  "description": "This object captures attributes of a sample/ specimen (rock or fluid) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples /specimens or derived through the applicatio of some laboratory process on the parent sample.",
+  "description": "This object captures attributes of a sample/ specimen (rock or fluid) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples /specimens or derived through the application of some laboratory process on the parent sample.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
@@ -55,7 +55,7 @@
           "type": "string",
           "title": "Sample Origin Type ID",
           "description": "This provides information about the type of the origin of the sample. It can be used to determine if the sample was acquired from an original source location, result of recombination, subsampling or derived from some laboratory process.",
-          "example": "namespace:reference-data--SampleOriginType:SYNTHETIC",
+          "example": "namespace:reference-data--SampleOriginType:Synthetic",
           "x-osdu-attribution-authority": "OpenGroup",
           "x-osdu-attribution-publication": "OSDU",
           "x-osdu-attribution-revision": "Evergreen",
@@ -65,17 +65,17 @@
           "type": "string",
           "title": "Sample Type ID",
           "description": "This is the OSDU record ID from the reference list of the type of rock or fluid sample e.g. Fluid, Core, Cuttings, Core Slab, Core Plug, Core Chip, Slides.",
-          "example": "namespace:reference-data--SampleType:FLUID",
+          "example": "namespace:reference-data--SampleType:Fluid",
           "x-osdu-attribution-authority": "OpenGroup",
           "x-osdu-attribution-publication": "OSDU",
           "x-osdu-attribution-revision": "Evergreen",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:(reference-data\\-\\-SampleType|reference-data\\-\\-ConventionalCoreType|reference-data\\-\\-SidewallCoreType):[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "SampleDisposalInstructionID": {
           "type": "string",
           "title": "Sample Disposition Instruction ID",
           "description": "This is an OSDU Record ID referencing a document that contains instructions on how the sample should be disposed.",
-          "example": "namespace:work-product-component--Document:0e6a8fdb-0a0a-56db-955a-c62204c42cb0",
+          "example": "namespace:work-product-component--Document:0e6a8fdb-0a0a-56db-955a-c62204c42cb0:",
           "x-osdu-attribution-authority": "OpenGroup",
           "x-osdu-attribution-publication": "OSDU",
           "x-osdu-attribution-revision": "Evergreen",
@@ -93,7 +93,7 @@
               "type": "string",
               "title": "Sample Acquisition Job ID",
               "description": "A reference to the parent record, which can group this sample acquisition event record with other sample acquisition event records, collected as part of the same job.",
-              "example": "namespace:master-data--SampleAcquisitionJob:dr23383830303032991154",
+              "example": "namespace:master-data--SampleAcquisitionJob:dr23383830303032991154:",
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "OSDU",
               "x-osdu-attribution-revision": "Evergreen",
@@ -107,26 +107,24 @@
               "x-osdu-attribution-publication": "OSDU",
               "x-osdu-attribution-revision": "Evergreen",
               "properties": {
-                "VerticalMeasurements": {
+                "VerticalMeasurement": {
                   "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
-                  "title": "Vertical Measurements",
+                  "title": "Vertical Measurement",
                   "description": "Information on the list of all depths and elevations pertaining to the target wellbore involved in the Sample Acquisition event, like, plug back measured depth, total measured depth, KB elevation. The property is always used except with WellheadSampleAcquisition, SeparatorSampleAcquisition, FacilitySampleAcquisition",
-                  "example": [
-                    {
-                      "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-                      "VerticalMeasurement": 12345.6,
-                      "TerminationDateTime": "2020-02-13T09:13:15.55Z",
-                      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:ArbitraryPoint:",
-                      "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
-                      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
-                      "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-                      "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-                      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
-                      "VerticalReferenceID": "Example VerticalReferenceID",
-                      "VerticalReferenceEntityID": "namespace:master-data--Rig:SomeUniqueRigID:",
-                      "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
-                    }
-                  ],
+                  "example": {
+                    "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+                    "VerticalMeasurement": 12345.6,
+                    "TerminationDateTime": "2020-02-13T09:13:15.55Z",
+                    "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:ArbitraryPoint:",
+                    "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
+                    "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
+                    "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+                    "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+                    "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
+                    "VerticalReferenceID": "Example VerticalReferenceID",
+                    "VerticalReferenceEntityID": "namespace:master-data--Rig:SomeUniqueRigID:",
+                    "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
+                  },
                   "x-osdu-attribution-authority": "OpenGroup",
                   "x-osdu-attribution-publication": "OSDU",
                   "x-osdu-attribution-revision": "Evergreen"
@@ -135,8 +133,8 @@
                   "type": "number",
                   "title": "Top Depth",
                   "description": "The depth of the top of the target interval from which the sample was acquired. The reference and kind of depth (e.g. driller's depth versus logger's depth) is described in data.VerticalMeasurement. The property is always used except with WellheadSampleAcquisition, SeparatorSampleAcquisition, FacilitySampleAcquisition.\nNote: As an example, if ingesting data formatted using PRODML, this is typically  mapped as seen below:\nTopDepth=PRODML:2.1:FluidSampleAcquisitionJob.FluidSampleAcquisition<DownholeSampleAcquisition | FormationTestSampleAcquisition>[].Item.TopMD",
-                  "example": 10000,
-                  "x-osdu-frame-of-reference": "UOM:Length",
+                  "example": "10000 ft",
+                  "x-osdu-frame-of-reference": "UOM:length",
                   "x-osdu-attribution-authority": "OpenGroup",
                   "x-osdu-attribution-publication": "OSDU",
                   "x-osdu-attribution-revision": "Evergreen"
@@ -146,7 +144,7 @@
                   "title": "Base Depth",
                   "description": "The depth of the base of the target interval from which the sample was acquired. The reference and kind of depth (e.g. driller's depth versus logger's depth) is described in data.VerticalMeasurement.  The property is always used except with WellheadSampleAcquisition, SeparatorSampleAcquisition, FacilitySampleAcquisition.\nNote: As an example, If ingesting data formatted using PRODML, this is typically  mapped as seen below:\nTopDepth=PRODML:2.1:FluidSampleAcquisitionJob.FluidSampleAcquisition<DownholeSampleAcquisition | FormationTestSampleAcquisition>[].Item.BaseMD",
                   "example": 20000,
-                  "x-osdu-frame-of-reference": "UOM:Length",
+                  "x-osdu-frame-of-reference": "UOM:length",
                   "x-osdu-attribution-authority": "OpenGroup",
                   "x-osdu-attribution-publication": "OSDU",
                   "x-osdu-attribution-revision": "Evergreen"
@@ -173,7 +171,7 @@
                   "type": "string",
                   "title": "Wellbore ID",
                   "description": "This refers to the OSDU record ID of the wellbore object from which the sample was acquired. It typically applies in scenarios where the acquisition event only pertains to a single wellbore object. The property is always used except with FacilitySampleAcquisition, Outcrop, SeparatorSampleAcquisition\nNote: If ingesting data formatted using PRODML, this is typically  mapped as seen below:\nWellboreID= PRODML:2.1:FluidSampleAcquisitionJob.FluidSampleAcquisition<DownholeSampleAcquisition | WellheadSampleAcquisition>[].Item.Wellbore",
-                  "example": "namespace:master-data--Wellbore:cz2334t678900d53844-4",
+                  "example": "namespace:master-data--Wellbore:cz2334t678900d53844-4:",
                   "x-osdu-attribution-authority": "OpenGroup",
                   "x-osdu-attribution-publication": "OSDU",
                   "x-osdu-attribution-revision": "Evergreen",
@@ -219,7 +217,7 @@
                       "type": "string",
                       "title": "Sampling Point Type ID",
                       "description": "This is the OSDU record ID from a reference list containing the different types of sampling points.",
-                      "example": "namespace:reference-data--SamplingPointType:FLOWPORT",
+                      "example": "namespace:reference-data--SamplingPointType:FlowPort",
                       "x-osdu-attribution-authority": "OpenGroup",
                       "x-osdu-attribution-publication": "OSDU",
                       "x-osdu-attribution-revision": "Evergreen",
@@ -240,7 +238,7 @@
                   "type": "number",
                   "title": "Corrected Oil Rate",
                   "description": "The value accounts for the application of correction procedures to the oil flow rate observed / measured during the sample acquisition event. The property is typically only used in conjunction with SeparatorSampleAcquisition\nNote:As an example, If ingesting data formatted using PRODML, this is typically  mapped as seen below:\nCorrectedOilRate=PRODML:2.1:FluidSampleAcquisitionJob.FluidSampleAcquisition<SeparatorSampleAcquisition>[].Item.CorrectedOilRate",
-                  "x-osdu-frame-of-reference": "UOM:Volume Per Time",
+                  "x-osdu-frame-of-reference": "UOM:volume per time",
                   "x-osdu-attribution-authority": "OpenGroup",
                   "x-osdu-attribution-publication": "PRODML",
                   "x-osdu-attribution-revision": 2.2
@@ -249,7 +247,7 @@
                   "type": "number",
                   "title": "Corrected Gas Rate",
                   "description": "The value accounts for the application of correction procedures to the gas flow rate observed / measured during the sample acquisition event. The property is typically only used in conjunction with SeparatorSampleAcquisition.\nNote:As an example, If ingesting data formatted using PRODML, this is typically  mapped as seen below:\nCorrectedGasRate=PRODML:2.1:FluidSampleAcquisitionJob.FluidSampleAcquisition<SeparatorSampleAcquisition>[].Item.CorrectedGasRate",
-                  "x-osdu-frame-of-reference": "UOM:Volume Per Time",
+                  "x-osdu-frame-of-reference": "UOM:volume per time",
                   "x-osdu-attribution-authority": "OpenGroup",
                   "x-osdu-attribution-publication": "PRODML",
                   "x-osdu-attribution-revision": 2.2
@@ -258,7 +256,7 @@
                   "type": "number",
                   "title": "Corrected Water Rate",
                   "description": "The value accounts for the application of correction procedures to the water flow rate observed / measured during the sample acquisition event. The property is typically only used in conjunction with SeparatorSampleAcquisition.\nNote:As an example, If ingesting data formatted using PRODML, this is typically  mapped as seen below:\nCorrectedWaterRate=PRODML:2.1:FluidSampleAcquisitionJob.FluidSampleAcquisition<SeparatorSampleAcquisition>[].Item.CorrectedWaterRate",
-                  "x-osdu-frame-of-reference": "UOM:Volume Per Time",
+                  "x-osdu-frame-of-reference": "UOM:volume per time",
                   "x-osdu-attribution-authority": "OpenGroup",
                   "x-osdu-attribution-publication": "PRODML",
                   "x-osdu-attribution-revision": 2.2
@@ -267,7 +265,7 @@
                   "type": "number",
                   "title": "Measured Oil Rate",
                   "description": "This is the  observed/ measured oil rate for this sample acquisition event. The property is only used in conjunction with SeparatorSampleAcquisition\nNote:As an example, If ingesting data formatted using PRODML, this is typically  mapped as seen below:\nMeasuredOilRate=PRODML:2.1:FluidSampleAcquisitionJob.FluidSampleAcquisition<SeparatorSampleAcquisition>[].Item.MeasuredOilRate",
-                  "x-osdu-frame-of-reference": "UOM:Volume Per Time",
+                  "x-osdu-frame-of-reference": "UOM:volume per time",
                   "x-osdu-attribution-authority": "OpenGroup",
                   "x-osdu-attribution-publication": "PRODML",
                   "x-osdu-attribution-revision": 2.2
@@ -276,7 +274,7 @@
                   "type": "number",
                   "title": "Measured Gas Rate",
                   "description": "This is the observed/ measured gas rate for this sample acquisition event. The property is only used in conjunction with SeparatorSampleAcquisition\nNote:As an example, If ingesting data formatted using PRODML, this is typically  mapped as seen below:\nMeasuredGasRate=PRODML:2.1:FluidSampleAcquisitionJob.FluidSampleAcquisition<SeparatorSampleAcquisition>[].Item.MeasuredGasRate",
-                  "x-osdu-frame-of-reference": "UOM:Volume Per Time",
+                  "x-osdu-frame-of-reference": "UOM:volume per time",
                   "x-osdu-attribution-authority": "OpenGroup",
                   "x-osdu-attribution-publication": "PRODML",
                   "x-osdu-attribution-revision": 2.2
@@ -285,7 +283,7 @@
                   "type": "number",
                   "title": "Measured Water Rate",
                   "description": "This is the observed/ measured water rate for this sample acquisition event. The property is only used in conjunction with SeparatorSampleAcquisition\nNote:As an example, If ingesting data formatted using PRODML, this is typically  mapped as seen below:\nMeasuredWaterRate=PRODML:2.1:FluidSampleAcquisitionJob.FluidSampleAcquisition<SeparatorSampleAcquisition>[].Item.MeasuredWaterRate",
-                  "x-osdu-frame-of-reference": "UOM:Volume Per Time",
+                  "x-osdu-frame-of-reference": "UOM:volume per time",
                   "x-osdu-attribution-authority": "OpenGroup",
                   "x-osdu-attribution-publication": "PRODML",
                   "x-osdu-attribution-revision": 2.2
@@ -330,7 +328,7 @@
                   "type": "number",
                   "title": "Cushion Pressure",
                   "description": "The pressure used in charging the sample container. The property is only used in conjunction with FormationTestSampleAcquisition\nNote: As an example, If ingesting data formatted using PRODML, this is typically  mapped as seen below:\nSampleContainerCushionPressure=PRODML:2.1:FluidSampleAcquisitionJob.FluidSampleAcquisition<FormationTestSampleAcquisition>[].Item.CushionPressure",
-                  "x-osdu-frame-of-reference": "UOM:Pressure",
+                  "x-osdu-frame-of-reference": "UOM:pressure",
                   "x-osdu-attribution-authority": "OpenGroup",
                   "x-osdu-attribution-publication": "PRODML",
                   "x-osdu-attribution-revision": 2.2
@@ -342,7 +340,7 @@
                   "x-osdu-attribution-authority": "OpenGroup",
                   "x-osdu-attribution-publication": "OSDU",
                   "x-osdu-attribution-revision": "Evergreen",
-                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidKind:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellProductType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                 },
                 "FacilityEquipmentOperatingCondition": {
                   "$ref": "../abstract/AbstractPTCondition.1.0.0.json",
@@ -359,13 +357,13 @@
                   "x-osdu-attribution-authority": "OpenGroup",
                   "x-osdu-attribution-publication": "OSDU",
                   "x-osdu-attribution-revision": "Evergreen",
-                  "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-GenericFacility |master-data\\-\\- GenericNonFacility):[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                  "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-GenericFacility|master-data\\-\\-GenericSite):[\\w\\-\\.\\:\\%]+:[0-9]*$"
                 },
                 "SampleRecoveredLengthActual": {
                   "type": "number",
                   "title": "Sample Recovered Length Actual",
                   "description": "Actual length of recovered sample, usually a core The property is only used in conjunction with ConventionalCore, Sidewall Core, Outcrop",
-                  "x-osdu-frame-of-reference": "UOM:Length"
+                  "x-osdu-frame-of-reference": "UOM:length"
                 },
                 "PreservationTypeID": {
                   "type": "string",
@@ -377,7 +375,7 @@
                   "type": "number",
                   "title": "Sample Recovered Length Planned",
                   "description": "Planned length of sample to be recovered, usually a core The property is only used in conjunction with ConventionalCore, Sidewall Core, Cuttings, Outcrop",
-                  "x-osdu-frame-of-reference": "UOM:Length"
+                  "x-osdu-frame-of-reference": "UOM:length"
                 },
                 "AcquisitionCondition": {
                   "$ref": "../abstract/AbstractPTCondition.1.0.0.json",
@@ -396,7 +394,7 @@
                   "title": "Acquisition GOR",
                   "description": "This captures the gas oil ratio (GOR) for the sample acquired during the sample acquisition event. The property applies to ALL FLUID sampling acquisition events.\nNote:As an example, If ingesting data formatted using PRODML, this is typically  mapped as seen below:\nAcquisitionGOR=PRODML:2.1:FluidSampleAcquisitionJob.FluidSampleAcquisition<FacilitySampleAcquisition|DownholeSampleAcquisition | FormationSampleAcquisition | SeparatorSampleAcquisition | WellheadSampleAcquisition >[].Item.AcquisitionGOR",
                   "example": 340,
-                  "x-osdu-frame-of-reference": "UOM:VolumePerVolumeMeasure"
+                  "x-osdu-frame-of-reference": "UOM:volume per volume"
                 },
                 "MudBaseTypeID": {
                   "type": "string",
@@ -418,10 +416,10 @@
                 }
               }
             },
-            "SampleAcquisitionType": {
+            "SampleAcquisitionTypeID": {
               "type": "string",
-              "title": "Sample Acquisition Type",
-              "description": "This is a reference list of the different types of sample acquisition events used in acquiring samples. Ie downhole sample acquisition type, outcrop, coring, non-facitlity site, etc",
+              "title": "Sample Acquisition Type ID",
+              "description": "This is a reference list of the different types of sample acquisition events used in acquiring samples. i.e. downhole sample acquisition type, outcrop, coring, non-facility site, etc",
               "example": "namespace:reference-data--SampleAcquisitionType:DownholeSampleAcquisition",
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "OSDU",
@@ -432,7 +430,7 @@
               "type": "string",
               "title": "Sample Acquisition Container ID",
               "description": "This is the OSDU Record ID for the original sample container used in the acquired sample. This is only for the initial sample acquisition. Only populate this for the original sample.",
-              "example": "namespace:master-data--SampleContainer:dr23383830303032991154",
+              "example": "namespace:master-data--SampleContainer:dr23383830303032991154:",
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "OSDU",
               "x-osdu-attribution-revision": "Evergreen",
@@ -475,7 +473,7 @@
               "type": "string",
               "title": "Collection Service Company ID",
               "description": "The company that managed the collection of the sample from its original / source environment.",
-              "example": "namespace:master-data--Organization:fg67383830303032991126",
+              "example": "namespace:master-data--Organization:fg67383830303032991126:",
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "OSDU",
               "x-osdu-attribution-revision": "Evergreen",
@@ -485,7 +483,7 @@
               "type": "string",
               "title": "Handling Service Company ID",
               "description": "The company that handled the sample on site after the it was collected/extracted. For example, the company that applied field preservation methods, and prepared the sample for shipping.",
-              "example": "namespace:master-data--Organization:fg67383830303032991126",
+              "example": "namespace:master-data--Organization:fg67383830303032991126:",
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "OSDU",
               "x-osdu-attribution-revision": "Evergreen",
@@ -562,7 +560,7 @@
                   "type": "number",
                   "description": "The Gas Oil Ratio calculated at the reference conditions specified for each stream (Oil or Gas)",
                   "example": 3456,
-                  "x-osdu-frame-of-reference": "UOM:VolumePerVolumeMeasure",
+                  "x-osdu-frame-of-reference": "UOM:volume per volume",
                   "x-osdu-attribution-authority": "OSDU",
                   "x-osdu-attribution-publication": "Evergreen",
                   "x-osdu-attribution-revision": "1.0.0"
@@ -601,7 +599,7 @@
               "title": "Recombination Saturation Pressure",
               "description": "The observed saturation pressure for this sample recombination process. Mostly applies to fluid samples.",
               "example": 120,
-              "x-osdu-frame-of-reference": "UOM:Pressure",
+              "x-osdu-frame-of-reference": "UOM:pressure",
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "ProdML",
               "x-osdu-attribution-revision": 2.2
@@ -612,17 +610,17 @@
               "description": "This provides an array of components and their fraction contribution to the overall expected composition of the  sample generated by the recombination process. This is typically required for fluid sample types.",
               "example": [
                 {
-                  "ComponentID": "namespace:reference-data--SampleComponent:ETHANE:",
+                  "SampleCompositionComponentID": "namespace:reference-data--SampleCompositionComponent:ETHANE:",
                   "MassFraction": 0.2,
                   "MoleFraction": 0.1
                 },
                 {
-                  "ComponentID": "namespace:reference-data--SampleComponent:PENTANE:",
+                  "SampleCompositionComponentID": "namespace:reference-data--SampleCompositionComponent:PENTANE:",
                   "MassFraction": 0.4,
                   "MoleFraction": 0.4
                 },
                 {
-                  "ComponentID": "namespace:reference-data--SampleComponent:PENTANEPLUS:",
+                  "SampleCompositionComponentID": "namespace:reference-data--SampleCompositionComponent:PENTANEPLUS:",
                   "MassFraction": 0.4,
                   "MoleFraction": 0.5
                 }
@@ -635,21 +633,21 @@
                 "title": "Component Fraction",
                 "description": "This object holds information about a sample or component of a sample and its contribution to a target sample created through the recombination process.",
                 "properties": {
-                  "ComponentID": {
+                  "SampleCompositionComponentID": {
                     "type": "string",
-                    "title": "Component ID",
-                    "description": "This is the OSDU Record ID of an item in the list of  sample components. This attribute could reference the Sample master object itself or it could also reference the components that make up a sample.",
+                    "title": "Sample Composition Component ID",
+                    "description": "This is the OSDU Record ID of an item in the list of  sample components. This attribute references the components that make up a sample.",
                     "x-osdu-attribution-authority": "OpenGroup",
                     "x-osdu-attribution-publication": "ProdML",
                     "x-osdu-attribution-revision": 2.2,
-                    "pattern": "^[\\w\\-\\.]+:(reference-data\\-\\-SampleComponent |master-data\\-\\- Sample):[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleCompositionComponent:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                   },
                   "VolumeFraction": {
                     "type": "number",
                     "title": "Volume Fraction",
                     "description": "The volume fraction contribution of this component to the sample composition.",
                     "example": 0.2,
-                    "x-osdu-frame-of-reference": "UOM:VolumePerVolumeMeasure",
+                    "x-osdu-frame-of-reference": "UOM:volume per volume",
                     "x-osdu-attribution-authority": "OpenGroup",
                     "x-osdu-attribution-publication": "ProdML",
                     "x-osdu-attribution-revision": 2.2
@@ -659,7 +657,7 @@
                     "title": "Mass Fraction",
                     "description": "The mass fraction contribution of this component to the sample composition.",
                     "example": 0.03,
-                    "x-osdu-frame-of-reference": "UOM:MassPerMassMeasure",
+                    "x-osdu-frame-of-reference": "UOM:mass per mass",
                     "x-osdu-attribution-authority": "OpenGroup",
                     "x-osdu-attribution-publication": "ProdML",
                     "x-osdu-attribution-revision": 2.2
@@ -669,14 +667,14 @@
                     "title": "Mole Fraction",
                     "description": "The mole fraction contribution of this component to the sample composition.",
                     "example": 0.5,
-                    "x-osdu-frame-of-reference": "UOM:AmountOfSubstancePerAmountOfSubstanceMeasure",
+                    "x-osdu-frame-of-reference": "UOM:amount of substance per amount of substance",
                     "x-osdu-attribution-authority": "OpenGroup",
                     "x-osdu-attribution-publication": "ProdML",
                     "x-osdu-attribution-revision": 2.2
                   }
                 },
                 "required": [
-                  "ComponentID"
+                  "SampleCompositionComponentID"
                 ]
               }
             },
@@ -702,7 +700,7 @@
               "type": "array",
               "title": "Recombined Sample Fraction",
               "description": "Object capturing the mixture and contributions from multiple samples.",
-              "example": "[\n\t{\n\t\t\"VolumeFraction\": 0.2,\n\t\t\"MassFraction\": 0.3,\n\t\t\"MoleFraction\": 0.3,\n\t\tComponentID: \"namespace:master-data--Sample:c7d3735f-b720-5db2-88c9-771d396d8a4e\"\n\t},\n\t{\n\t\t\"VolumeFraction\": 0.2,\n\t\t\"MassFraction\": 0.3,\n\t\t\"MoleFraction\": 0.3,\n\t\tComponentID: \"namespace:master-data--Sample:d7d3735f-b720-5db2-88c9-771d396d8a4e\"\n\t},\n\t{\n\t\t\"VolumeFraction\": 0.6,\n\t\t\"MassFraction\": 0.4,\n\t\t\"MoleFraction\": 0.4,\n\t\tComponentID: \"namespace:master-data--Sample:e7d3735f-b720-5db2-88c9-771d396d8a4e\"\n\t}\n]",
+              "example": "[\n\t{\n\t\t\"VolumeFraction\": 0.2,\n\t\t\"MassFraction\": 0.3,\n\t\t\"MoleFraction\": 0.3,\n\t\tSampleID: \"namespace:master-data--Sample:c7d3735f-b720-5db2-88c9-771d396d8a4e\"\n\t},\n\t{\n\t\t\"VolumeFraction\": 0.2,\n\t\t\"MassFraction\": 0.3,\n\t\t\"MoleFraction\": 0.3,\n\t\tSampleID: \"namespace:master-data--Sample:d7d3735f-b720-5db2-88c9-771d396d8a4e\"\n\t},\n\t{\n\t\t\"VolumeFraction\": 0.6,\n\t\t\"MassFraction\": 0.4,\n\t\t\"MoleFraction\": 0.4,\n\t\tSampleID: \"namespace:master-data--Sample:e7d3735f-b720-5db2-88c9-771d396d8a4e\"\n\t}\n]",
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "ProdML",
               "x-osdu-attribution-revision": 2.2,
@@ -711,21 +709,21 @@
                 "title": "Component Fraction",
                 "description": "This object holds information about a sample or component of a sample and its contribution to a target sample created through the recombination process.",
                 "properties": {
-                  "ComponentID": {
+                  "SampleCompositionComponentID": {
                     "type": "string",
-                    "title": "Component ID",
-                    "description": "This is the OSDU Record ID of an item in the list of  sample components. This attribute could reference the Sample master object itself or it could also reference the components that make up a sample.",
+                    "title": "Sample Composition Component ID",
+                    "description": "This is the OSDU Record ID of an item in the list of  sample components. This attribute references the components that make up a sample.",
                     "x-osdu-attribution-authority": "OpenGroup",
                     "x-osdu-attribution-publication": "ProdML",
                     "x-osdu-attribution-revision": 2.2,
-                    "pattern": "^[\\w\\-\\.]+:(reference-data\\-\\-SampleComponent |master-data\\-\\- Sample):[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleCompositionComponent:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                   },
                   "VolumeFraction": {
                     "type": "number",
                     "title": "Volume Fraction",
                     "description": "The volume fraction contribution of this component to the sample composition.",
                     "example": 0.2,
-                    "x-osdu-frame-of-reference": "UOM:VolumePerVolumeMeasure",
+                    "x-osdu-frame-of-reference": "UOM:volume per volume",
                     "x-osdu-attribution-authority": "OpenGroup",
                     "x-osdu-attribution-publication": "ProdML",
                     "x-osdu-attribution-revision": 2.2
@@ -735,7 +733,7 @@
                     "title": "Mass Fraction",
                     "description": "The mass fraction contribution of this component to the sample composition.",
                     "example": 0.03,
-                    "x-osdu-frame-of-reference": "UOM:MassPerMassMeasure",
+                    "x-osdu-frame-of-reference": "UOM:mass per mass",
                     "x-osdu-attribution-authority": "OpenGroup",
                     "x-osdu-attribution-publication": "ProdML",
                     "x-osdu-attribution-revision": 2.2
@@ -745,14 +743,14 @@
                     "title": "Mole Fraction",
                     "description": "The mole fraction contribution of this component to the sample composition.",
                     "example": 0.5,
-                    "x-osdu-frame-of-reference": "UOM:AmountOfSubstancePerAmountOfSubstanceMeasure",
+                    "x-osdu-frame-of-reference": "UOM:amount of substance per amount of substance",
                     "x-osdu-attribution-authority": "OpenGroup",
                     "x-osdu-attribution-publication": "ProdML",
                     "x-osdu-attribution-revision": 2.2
                   }
                 },
                 "required": [
-                  "ComponentID"
+                  "SampleCompositionComponentID"
                 ]
               }
             }

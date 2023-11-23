@@ -63,7 +63,7 @@ PerforationJob  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 RockImage  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 RockSample  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
-Sample  →  VerticalMeasurements.VerticalMeasurementUnitOfMeasureID
+Sample  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 SurveyProgram  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 TubularAssembly  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID

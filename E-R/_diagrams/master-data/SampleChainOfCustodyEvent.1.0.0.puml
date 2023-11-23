@@ -58,6 +58,8 @@ class "StorageFacility" <<master-data>>
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
+"data.CustodyEventTypeID" → CustodyEventType
+==
 "data.GeoContexts[].GeoTypeID" → BasinType
 "data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
 "data.GeoContexts[].GeoTypeID" → PlayType

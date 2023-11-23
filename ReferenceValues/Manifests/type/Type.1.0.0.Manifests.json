@@ -2365,7 +2365,7 @@
       },
       "data": {
         "Name": "Sample",
-        "Description": "This object captures attributes of a sample/ specimen (rock or fluid) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples /specimens or derived through the applicatio of some laboratory process on the parent sample.",
+        "Description": "This object captures attributes of a sample/ specimen (rock or fluid) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples /specimens or derived through the application of some laboratory process on the parent sample.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Sample.2.0.0.json",
         "SchemaKind": "osdu:wks:master-data--Sample:2.0.0",
@@ -5878,7 +5878,7 @@
       },
       "data": {
         "Name": "CustodyEventType",
-        "Description": "Enter a meaningful description for CustodyEventType.",
+        "Description": "Type of Chain of Custody Action",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CustodyEventType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--CustodyEventType:1.0.0",

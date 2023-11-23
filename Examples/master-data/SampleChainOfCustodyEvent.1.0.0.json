@@ -167,7 +167,7 @@
     "OpeningCondition": "{\n    Pressure: 100,\n    Temperature: 60\n}",
     "ClosingCondition": "{\n    Pressure: 100,\n    Temperature: 60\n}",
     "CustodyDate": "2022-01-01T10:00:00",
-    "CustodyEventTypeID": "namespace:reference-data--ChainOfCustodyActionType:TRANSFER:",
+    "CustodyEventTypeID": "namespace:reference-data--CustodyEventType:SampleTransfer",
     "Custodian": "Harris A.",
     "PreviousStorageLocation": "Warehouse Storage Unit 1",
     "CurrentStorageLocation": "Warehouse Storage Unit 2",

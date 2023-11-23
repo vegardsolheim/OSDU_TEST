@@ -168,15 +168,15 @@
               "type": "string",
               "title": "Type of Chain of Custody Action",
               "description": "The action for this chain of custody event. Enum. See sample action.\nReference: \nCustodyActionID = PRODML:2.1:FluidSample.FluidSampleChainOfCustodyEvent[].CustodyAction",
-              "example": "namespace:reference-data--ChainOfCustodyActionType:TRANSFER:",
+              "example": "namespace:reference-data--CustodyEventType:SampleTransfer",
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "ProdML",
               "x-osdu-attribution-revision": 2.1,
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ChainOfCustodyActionType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CustodyEventType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",
-                  "EntityType": "ChainOfCustodyActionType"
+                  "EntityType": "CustodyEventType"
                 }
               ]
             },

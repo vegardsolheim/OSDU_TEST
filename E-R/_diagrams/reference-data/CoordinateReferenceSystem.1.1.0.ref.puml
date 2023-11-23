@@ -48,7 +48,7 @@ PerforationJob  →  VerticalMeasurement.VerticalCRSID
 RockImage  →  VerticalMeasurement.VerticalCRSID
 RockSample  →  VerticalMeasurement.VerticalCRSID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalCRSID
-Sample  →  VerticalMeasurements.VerticalCRSID
+Sample  →  VerticalMeasurement.VerticalCRSID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalCRSID
 SurveyProgram  →  VerticalMeasurement.VerticalCRSID
 TubularAssembly  →  VerticalMeasurement.VerticalCRSID

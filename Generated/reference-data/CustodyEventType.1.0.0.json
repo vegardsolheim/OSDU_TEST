@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--CustodyEventType:1.0.0",
   "title": "CustodyEventType",
-  "description": "Enter a meaningful description for CustodyEventType.",
+  "description": "Type of Chain of Custody Action",
   "type": "object",
   "properties": {
     "id": {

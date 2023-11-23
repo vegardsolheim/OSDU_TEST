@@ -27,6 +27,13 @@ package "CustodyEventType Referenced-by View" <<rectangle>>
 class "<size:16>CustodyEventType</size>" as CustodyEventType <<reference-data>>
 left to right direction
 class "CustodyEventType" <<reference-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "SampleChainOfCustodyEvent" <<master-data>> {
+CustodyEventTypeID
+}
+}
+"MasterData" -->  "CustodyEventType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "CustodyEventType" -right-|>  "AbstractReferenceType"
 }

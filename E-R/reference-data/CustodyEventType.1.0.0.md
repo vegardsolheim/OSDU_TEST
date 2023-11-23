@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # CustodyEventType [Status: Pending]
-Enter a meaningful description for CustodyEventType.
+Type of Chain of Custody Action
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CustodyEventType:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
@@ -165,6 +165,7 @@ Enter a meaningful description for CustodyEventType.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | CustodyEventTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

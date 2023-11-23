@@ -29,6 +29,9 @@ left to right direction
 class "WellProductType" <<reference-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
+class "Sample" <<master-data>> {
+GrossFluidKindID
+}
 class "Wellbore" <<master-data>> {
 PrimaryProductTypeID
 SecondaryProductTypeID

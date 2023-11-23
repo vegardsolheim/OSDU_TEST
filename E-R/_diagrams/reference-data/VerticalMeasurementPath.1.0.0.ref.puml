@@ -42,7 +42,7 @@ PerforationJob  →  VerticalMeasurement.VerticalMeasurementPathID
 RockImage  →  VerticalMeasurement.VerticalMeasurementPathID
 RockSample  →  VerticalMeasurement.VerticalMeasurementPathID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalMeasurementPathID
-Sample  →  VerticalMeasurements.VerticalMeasurementPathID
+Sample  →  VerticalMeasurement.VerticalMeasurementPathID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementPathID
 SurveyProgram  →  VerticalMeasurement.VerticalMeasurementPathID
 TubularAssembly  →  VerticalMeasurement.VerticalMeasurementPathID
