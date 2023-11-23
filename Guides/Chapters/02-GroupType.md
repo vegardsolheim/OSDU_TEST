@@ -47,7 +47,7 @@ some characteristics:
 
 - The objects tend to be physical (e.g., wellbore, oil field) or business activities (e.g., seismic acquisition); refer
   to Section 4.3.2 of the *OSDU Technical Standard* (
-  see [1.4 Available Resources](01-Introduction.md#14-available-resources)) for a list of current entities
+  see [1.5 Available Resources](01-Introduction.md#15-available-resources)) for a list of current entities
 
 ## 2.2 Reference Data
 
@@ -62,7 +62,7 @@ exist outside a company’s business processes. They have the following characte
 - Their names and identities may be defined by entities outside the company, such as organizations that are responsible
   or are delegated responsibility for clarity in classifying Data Object Type concepts that they manage or own.
 - Refer to Section 4.3.2 of the *OSDU Technical Standard*
-  (see [1.4 Available Resources](01-Introduction.md#14-available-resources))
+  (see [1.5 Available Resources](01-Introduction.md#15-available-resources))
   for a list of current entities; for example, AgreementType, DocumentType, ExistenceKind, FeatureType, LogType,
   MarkerType, ProjectRole, VelocityAnalysisMethod, and UnitOfMeasure
 
@@ -218,7 +218,7 @@ two or more separate files. These are some characteristics of work product compo
   supplied prior to ingestion under certain circumstances when an existing work product component needs to be updated.
   This creates a new record with the same identifier but a new version number. Referencing objects may include the
   version number to access a particular record or omit it to access the current record. For more details, refer to *OSDU
-  Data Object Identifiers*; see [1.4 Available Resources](01-Introduction.md#14-available-resources).
+  Data Object Identifiers*; see [1.5 Available Resources](01-Introduction.md#15-available-resources).
 
 - Along with the file entity, work product components are immutable in the sense that if any of the business content is
   changed they become a new work product component, with a new identity
