@@ -883,7 +883,29 @@
                   "type": "array",
                   "title": "Recombined Sample Fraction",
                   "description": "Object capturing the mixture and contributions from multiple samples.",
-                  "example": "[\n\t{\n\t\t\"VolumeFraction\": 0.2,\n\t\t\"MassFraction\": 0.3,\n\t\t\"MoleFraction\": 0.3,\n\t\tSampleID: \"namespace:master-data--Sample:c7d3735f-b720-5db2-88c9-771d396d8a4e:\"\n\t},\n\t{\n\t\t\"VolumeFraction\": 0.2,\n\t\t\"MassFraction\": 0.3,\n\t\t\"MoleFraction\": 0.3,\n\t\tSampleID: \"namespace:master-data--Sample:d7d3735f-b720-5db2-88c9-771d396d8a4e:\"\n\t},\n\t{\n\t\t\"VolumeFraction\": 0.6,\n\t\t\"MassFraction\": 0.4,\n\t\t\"MoleFraction\": 0.4,\n\t\tSampleID: \"namespace:master-data--Sample:e7d3735f-b720-5db2-88c9-771d396d8a4e:\"\n\t}\n]",
+                  "example": [
+                    {
+                      "VolumeFraction": 0.2,
+                      "MassFraction": 0.3,
+                      "MoleFraction": 0.3,
+                      "SampleID": "namespace:master-data--Sample:c7d3735f-b720-5db2-88c9-771d396d8a4e:",
+                      "SampleCompositionComponentID": null
+                    },
+                    {
+                      "VolumeFraction": 0.2,
+                      "MassFraction": 0.3,
+                      "MoleFraction": 0.3,
+                      "SampleID": "namespace:master-data--Sample:d7d3735f-b720-5db2-88c9-771d396d8a4e:",
+                      "SampleCompositionComponentID": null
+                    },
+                    {
+                      "VolumeFraction": 0.6,
+                      "MassFraction": 0.4,
+                      "MoleFraction": 0.4,
+                      "SampleID": "namespace:master-data--Sample:e7d3735f-b720-5db2-88c9-771d396d8a4e:",
+                      "SampleCompositionComponentID": null
+                    }
+                  ],
                   "x-osdu-attribution-authority": "OpenGroup",
                   "x-osdu-attribution-publication": "ProdML",
                   "x-osdu-attribution-revision": 2.2,
@@ -953,7 +975,10 @@
               "type": "array",
               "title": "Parent Sample IDs",
               "description": "This attribute stores the array of OSDU record IDs for the parent samples used in creating this sample. Creation of this sample could be achieved through through extractions, sub sampling, derived sampling or recombination.",
-              "example": "[namespace:master-data--Sample:b7d3735f-b720-5db2-88c9-771d396d8a4e:]",
+              "example": [
+                "namespace:master-data--Sample:b7d3735f-b720-5db2-88c9-771d396d8a4e:",
+                "namespace:master-data--Sample:c7d3735f-b720-5db2-88c9-771d396d8a4e:"
+              ],
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "OSDU",
               "x-osdu-attribution-revision": "Evergreen",
