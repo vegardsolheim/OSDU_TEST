@@ -163,17 +163,26 @@
     },
     "VersionCreationReason": "Example VersionCreationReason",
     "TechnicalAssuranceTypeID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
-    "TransferCondition": "{\n    Pressure: 100,\n    Temperature: 60\n}",
-    "OpeningCondition": "{\n    Pressure: 100,\n    Temperature: 60\n}",
-    "ClosingCondition": "{\n    Pressure: 100,\n    Temperature: 60\n}",
+    "TransferCondition": {
+      "Pressure": 100,
+      "Temperature": 60
+    },
+    "OpeningCondition": {
+      "Pressure": 100,
+      "Temperature": 60
+    },
+    "ClosingCondition": {
+      "Pressure": 100,
+      "Temperature": 60
+    },
     "CustodyDate": "2022-01-01T10:00:00",
-    "CustodyEventTypeID": "namespace:reference-data--CustodyEventType:SampleTransfer",
+    "CustodyEventTypeID": "namespace:reference-data--CustodyEventType:SampleTransfer:",
     "Custodian": "Harris A.",
     "PreviousStorageLocation": "Warehouse Storage Unit 1",
     "CurrentStorageLocation": "Warehouse Storage Unit 2",
-    "CustodyEventLocationID": "Laboratory 1",
-    "PreviousContainerID": "namespace:master-data--SampleContainer:b7d3735f-b720-5db2-88c9-771d396d8a4e",
-    "CurrentContainerID": "namespace:master-data--SampleContainer:b7d3735f-b720-5db2-88c9-771d396d8a4e",
+    "CustodyEventLocationID": "namespace:master-data--Organisation:Laboratory 1",
+    "PreviousContainerID": "namespace:master-data--SampleContainer:b7d3735f-b720-5db2-88c9-771d396d8a4e:",
+    "CurrentContainerID": "namespace:master-data--SampleContainer:b7d3735f-b720-5db2-88c9-771d396d8a4e:",
     "Remarks": [
       {
         "RemarkID": "1",
@@ -181,7 +190,7 @@
         "RemarkSource": "Lab Analyst 1"
       }
     ],
-    "SampleID": "namespace:master-data--Sample:b7d3735f-b720-5db2-88c9-771d396d8a4e",
+    "SampleID": "namespace:master-data--Sample:b7d3735f-b720-5db2-88c9-771d396d8a4e:",
     "ExtensionProperties": {}
   }
 }

@@ -173,16 +173,16 @@
     },
     "VersionCreationReason": "Example VersionCreationReason",
     "TechnicalAssuranceTypeID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
-    "ManufacturerID": "namespace:master-data--Organization:7dd54874-46de-5ec1-a358-5a0d8abf5242:",
+    "ManufacturerID": "namespace:master-data--Organisation:7dd54874-46de-5ec1-a358-5a0d8abf5242:",
     "Model": "PS100",
     "SerialNumber": "SN102334555",
     "ContainerIdentifier": "BTL-12345",
     "Capacity": 200.0,
-    "OwnerID": "namespace:master-data--Organization:7dd54874-46de-5ec1-a358-5a0d8abf5242:",
+    "OwnerID": "namespace:master-data--Organisation:7dd54874-46de-5ec1-a358-5a0d8abf5242:",
     "MaterialConstruction": "Stainless Steel, Aluminium Alloy, Glass.",
     "OperatingConditionRating": {
       "Pressure": 200,
-      "Termperature": 100
+      "Temperature": 100
     },
     "ContainerCertifications": [
       {
@@ -201,7 +201,7 @@
       }
     ],
     "SampleContainerTypeID": "namespace:reference-data--SampleContainerType:PressurizedPressureCompensatedSample:",
-    "SampleContainerServiceTypeIDs": "[namespace:reference-data--SampleContainerServiceType:Hydrocarbon.ExtremeSour]",
+    "SampleContainerServiceTypeIDs": "[namespace:reference-data--SampleContainerServiceType:Hydrocarbon.ExtremeSour:]",
     "StartDate": "2023-01-01T12:00:00Z",
     "ExpirationDate": "2020-02-13T09:13:15.55Z",
     "Remarks": {
