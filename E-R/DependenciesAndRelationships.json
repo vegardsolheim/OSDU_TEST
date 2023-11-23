@@ -12849,8 +12849,8 @@
         "type": "relation"
       },
       {
-        "cardinality": "1",
-        "name": "Remarks",
+        "cardinality": "*",
+        "name": "Remarks[]",
         "targetEntity": "AbstractRemark.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"

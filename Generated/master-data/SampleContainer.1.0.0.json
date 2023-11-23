@@ -106,7 +106,7 @@
               "type": "string",
               "title": "Manufacturer ID",
               "description": "The make or manufacturer of the sample container",
-              "example": "namespace:master-data--Organization:7dd54874-46de-5ec1-a358-5a0d8abf5242:",
+              "example": "namespace:master-data--Organisation:7dd54874-46de-5ec1-a358-5a0d8abf5242:",
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "OSDU",
               "x-osdu-attribution-revision": "Evergreen",
@@ -159,7 +159,7 @@
               "type": "string",
               "title": "Owner ID",
               "description": "The OSDU Record ID for the organization obtained from a reference list.",
-              "example": "namespace:master-data--Organization:7dd54874-46de-5ec1-a358-5a0d8abf5242:",
+              "example": "namespace:master-data--Organisation:7dd54874-46de-5ec1-a358-5a0d8abf5242:",
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "ProdML",
               "x-osdu-attribution-revision": 2.1,
@@ -186,7 +186,7 @@
               "description": "This provides the recommended operating conditions (Pressure and Temperature) rating for the sample container.",
               "example": {
                 "Pressure": 200,
-                "Termperature": 100
+                "Temperature": 100
               },
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "OSDU",
@@ -296,7 +296,7 @@
               "type": "array",
               "title": "Sample Container Service Type IDs",
               "description": "The list of substances, certified by the manufacturer, that the sample container can hold.",
-              "example": "[namespace:reference-data--SampleContainerServiceType:Hydrocarbon.ExtremeSour]",
+              "example": "[namespace:reference-data--SampleContainerServiceType:Hydrocarbon.ExtremeSour:]",
               "x-osdu-attribution-authority": "OpenGroup",
               "x-osdu-attribution-publication": "OSDU",
               "x-osdu-attribution-revision": "Evergreen",

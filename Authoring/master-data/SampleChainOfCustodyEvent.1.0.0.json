@@ -40,7 +40,10 @@
           "$ref": "../abstract/AbstractPTCondition.1.0.0.json",
           "title": "Transfer Condition",
           "description": "The pressure and temperature conditions recorded during the sample transfer operation between containers for the current chain of custody event.\nEg. if ingesting from PRODML Sample object, then the mapping can be seen below:\nTransferCondition.Pressure = PRODML:2.1:FluidSample.FluidSampleChainOfCustodyEvent[].TransferPressure\nTransferCondition.Temperature = PRODML:2.1:FluidSample.FluidSampleChainOfCustodyEvent[].TransferTemperature",
-          "example": "{\n    Pressure: 100,\n    Temperature: 60\n}",
+          "example": {
+            "Pressure": 100,
+            "Temperature": 60
+          },
           "x-osdu-attribution-authority": "OpenGroup",
           "x-osdu-attribution-publication": "PRODML",
           "x-osdu-attribution-revision": "2.2"
@@ -49,7 +52,10 @@
           "$ref": "../abstract/AbstractPTCondition.1.0.0.json",
           "title": "Opening Condition",
           "description": "The pressure and temperature conditions recorded when the previous sample container is opened for the current chain of custody event.",
-          "example": "{\n    Pressure: 100,\n    Temperature: 60\n}",
+          "example": {
+            "Pressure": 100,
+            "Temperature": 60
+          },
           "x-osdu-attribution-authority": "OpenGroup",
           "x-osdu-attribution-publication": "OSDU",
           "x-osdu-attribution-revision": "Evergreen"
@@ -58,7 +64,10 @@
           "$ref": "../abstract/AbstractPTCondition.1.0.0.json",
           "title": "Closing Condition",
           "description": "The pressure and temperature conditions recorded when the current sample container is closed for the current chain of custody event.",
-          "example": "{\n    Pressure: 100,\n    Temperature: 60\n}",
+          "example": {
+            "Pressure": 100,
+            "Temperature": 60
+          },
           "x-osdu-attribution-authority": "OpenGroup",
           "x-osdu-attribution-publication": "OSDU",
           "x-osdu-attribution-revision": "Evergreen"
@@ -102,7 +111,7 @@
           "type": "string",
           "title": "Type of Chain of Custody Action",
           "description": "The action for this chain of custody event. Enum. See sample action.\nReference: \nCustodyActionID = PRODML:2.1:FluidSample.FluidSampleChainOfCustodyEvent[].CustodyAction",
-          "example": "namespace:reference-data--CustodyEventType:SampleTransfer",
+          "example": "namespace:reference-data--CustodyEventType:SampleTransfer:",
           "x-osdu-attribution-authority": "OpenGroup",
           "x-osdu-attribution-publication": "ProdML",
           "x-osdu-attribution-revision": 2.1,
@@ -139,7 +148,7 @@
           "type": "string",
           "title": "Custody Event Location ID",
           "description": "The physical location or organisation where this chain of custody event occurred.\nEg. if ingesting from PRODML Sample object, then the mapping can be seen below: \nCustodyEventLocation = PRODML:2.1:FluidSample.FluidSampleChainOfCustodyEvent[].ContainerLocation",
-          "example": "Laboratory 1",
+          "example": "namespace:master-data--Organisation:Laboratory 1",
           "x-osdu-attribution-authority": "OpenGroup",
           "x-osdu-attribution-publication": "OSDU",
           "x-osdu-attribution-revision": "Evergreen",
@@ -149,7 +158,7 @@
           "type": "string",
           "title": "Previous Container ID",
           "description": "The OSDU record ID of the previous container used to hold the sample at the start of the chain of custody event.\nEg. if ingesting from PRODML Sample object, then the mapping can be seen below: \nPreviousContainerID = PRODML:2.1:FluidSample.FluidSampleChainOfCustodyEvent[].PreviousContainer",
-          "example": "namespace:master-data--SampleContainer:b7d3735f-b720-5db2-88c9-771d396d8a4e",
+          "example": "namespace:master-data--SampleContainer:b7d3735f-b720-5db2-88c9-771d396d8a4e:",
           "x-osdu-attribution-authority": "OpenGroup",
           "x-osdu-attribution-publication": "PRODML",
           "x-osdu-attribution-revision": "2.2",
@@ -159,14 +168,14 @@
           "type": "string",
           "title": "Current Container ID",
           "description": "The OSDU ID of the current container used to hold the sample at the end of the chain of custody event.\nEg. if ingesting from PRODML Sample object, then the mapping can be seen below: \nCurrentContainerID = PRODML:2.1:FluidSample.FluidSampleChainOfCustodyEvent[].CurrentContainer",
-          "example": "namespace:master-data--SampleContainer:b7d3735f-b720-5db2-88c9-771d396d8a4e",
+          "example": "namespace:master-data--SampleContainer:b7d3735f-b720-5db2-88c9-771d396d8a4e:",
           "x-osdu-attribution-authority": "OpenGroup",
           "x-osdu-attribution-publication": "PRODML",
           "x-osdu-attribution-revision": "2.2",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-SampleContainer:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "Remarks": {
-          "$ref": "../abstract/AbstractRemark.1.0.0.json",
+          "type": "array",
           "title": "Remarks",
           "description": "Pertinent information about this object stored alongside other attributes of this object.\nEg. if ingesting from PRODML Sample object, then the mapping can be seen below: \nRemarks = PRODML:2.1:FluidSample.FluidSampleChainOfCustodyEvent[].Remark",
           "example": [
@@ -178,13 +187,16 @@
           ],
           "x-osdu-attribution-authority": "OpenGroup",
           "x-osdu-attribution-publication": "OSDU",
-          "x-osdu-attribution-revision": "Evergreen"
+          "x-osdu-attribution-revision": "Evergreen",
+          "items": {
+            "$ref": "../abstract/AbstractRemark.1.0.0.json"
+          }
         },
         "SampleID": {
           "type": "string",
           "title": "Sample ID",
           "description": "The OSDU Record ID for the Sample.",
-          "example": "namespace:master-data--Sample:b7d3735f-b720-5db2-88c9-771d396d8a4e",
+          "example": "namespace:master-data--Sample:b7d3735f-b720-5db2-88c9-771d396d8a4e:",
           "x-osdu-attribution-authority": "OpenGroup",
           "x-osdu-attribution-publication": "OSDU",
           "x-osdu-attribution-revision": "Evergreen",
