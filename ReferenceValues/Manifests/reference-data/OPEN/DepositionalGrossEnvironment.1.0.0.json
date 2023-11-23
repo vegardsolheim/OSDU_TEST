@@ -34,8 +34,10 @@
         ],
         "Description": "Siliciclastic sediments deposited in a continental, non-marine setting.",
         "Code": "ClasticContinental",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 0219c4b4.",
-        "CommitDate": "2023-11-23T10:10:49+00:00"
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "2023",
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
+        "CommitDate": "2023-11-23T16:03:07+00:00"
       }
     },
     {
@@ -71,8 +73,10 @@
         ],
         "Description": "Siliciclastic sediments deposited in a marine setting extending from paralic to blow wave-based shelf deposits.",
         "Code": "ClasticParalicShallowMarine",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 0219c4b4.",
-        "CommitDate": "2023-11-23T10:10:49+00:00"
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "2023",
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
+        "CommitDate": "2023-11-23T16:03:07+00:00"
       }
     },
     {
@@ -108,8 +112,10 @@
         ],
         "Description": "Siliciclastic sediments deposited in a marine setting on slope and basin floor.",
         "Code": "ClasticDeepMarine",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 0219c4b4.",
-        "CommitDate": "2023-11-23T10:10:49+00:00"
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "2023",
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
+        "CommitDate": "2023-11-23T16:03:07+00:00"
       }
     },
     {
@@ -145,8 +151,10 @@
         ],
         "Description": "Carbonate sediments deposited in a continental, non-marine setting.",
         "Code": "CarbonateContinental",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 0219c4b4.",
-        "CommitDate": "2023-11-23T10:10:49+00:00"
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "2023",
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
+        "CommitDate": "2023-11-23T16:03:07+00:00"
       }
     },
     {
@@ -182,8 +190,10 @@
         ],
         "Description": "Carbonate sediments deposited in a marine setting above the storm wave base.",
         "Code": "CarbonateParalicShallowMarine",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 0219c4b4.",
-        "CommitDate": "2023-11-23T10:10:49+00:00"
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "2023",
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
+        "CommitDate": "2023-11-23T16:03:07+00:00"
       }
     },
     {
@@ -219,8 +229,10 @@
         ],
         "Description": "Carbonate sediments deposited in a marine setting below the storm wave base.",
         "Code": "CarbonateDeepMarine",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 0219c4b4.",
-        "CommitDate": "2023-11-23T10:10:49+00:00"
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "2023",
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
+        "CommitDate": "2023-11-23T16:03:07+00:00"
       }
     },
     {
@@ -256,8 +268,10 @@
         ],
         "Description": "Igneous rock is formed through the cooling and solidification of magma or lava. Solidification into rock occurs on the surface as extrusive rocks. Extrusive igneous rock, also known as volcanic rock, is formed by the cooling of molten magma on the earth's surface. The magma, which is brought to the surface through fissures or volcanic eruptions, rapidly solidifies. Hence such rocks are fine-grained (aphanitic) or even glassy. Basalt is the most common extrusive igneous rock[9] and forms lava flows, lava sheets and lava plateaus. ",
         "Code": "IgneousVolcanic",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 2fcd00d7.",
-        "CommitDate": "2023-11-23T09:58:35+00:00"
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "2023",
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
+        "CommitDate": "2023-11-23T16:03:07+00:00"
       }
     },
     {
@@ -293,8 +307,10 @@
         ],
         "Description": "Igneous rock is formed through the cooling and solidification of magma or lava. Solidification into rock occurs below the surface as intrusive rocks. Intrusive igneous rocks make up the majority of igneous rocks and are formed from magma that cools and solidifies within the crust of a planet. Bodies of intrusive rock are known as intrusions and are surrounded by pre-existing rock (called country rock). The country rock is an excellent thermal insulator, so the magma cools slowly, and intrusive rocks are coarse-grained (phaneritic). The mineral grains in such rocks can generally be identified with the naked eye.  The behaviour of lava depends upon its viscosity, which is determined by temperature, composition, and crystal content. ",
         "Code": "IgneousIntrusive",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 2fcd00d7.",
-        "CommitDate": "2023-11-23T09:58:35+00:00"
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "2023",
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
+        "CommitDate": "2023-11-23T16:03:07+00:00"
       }
     },
     {
@@ -330,8 +346,10 @@
         ],
         "Description": "Metamorphic rocks form when rocks are subjected to high heat, high pressure, hot mineral-rich fluids or, more commonly, some combination of these factors. Metamorphic rocks started out as some other type of rock, but have been substantially changed from their original igneous, sedimentary, or earlier metamorphic form.",
         "Code": "Metamorphic",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 2fcd00d7.",
-        "CommitDate": "2023-11-23T09:58:35+00:00"
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "2023",
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
+        "CommitDate": "2023-11-23T16:03:07+00:00"
       }
     },
     {
@@ -367,8 +385,10 @@
         ],
         "Description": "Evaporite deposits in non-marine settings. Non-marine evaporites are usually composed of minerals that are not common in marine environments because in general the water from which non-marine evaporite precipitates has proportions of chemical elements different from those found in the marine environments.",
         "Code": "EvaporiteContinental",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 2fcd00d7.",
-        "CommitDate": "2023-11-23T09:58:35+00:00"
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "2023",
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
+        "CommitDate": "2023-11-23T16:03:07+00:00"
       }
     },
     {
@@ -404,8 +424,10 @@
         ],
         "Description": "Evaporites deposited in a shallow marine setting. The platform model deposits evaporites a few 10s of metres thick, that interfinger with shallow water siliciclastic and carbonate facies and their associated fauna and flora, including shoreface and sabkha facies.",
         "Code": "EvaporitePlatform ",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 0219c4b4.",
-        "CommitDate": "2023-11-23T10:10:49+00:00"
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "2023",
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
+        "CommitDate": "2023-11-23T16:03:07+00:00"
       }
     },
     {
@@ -441,8 +463,10 @@
         ],
         "Description": "Basinwide evaporites are defined as marine evaporite successions that have filled large-scale tectonically and hydrographically isolated subsealevel sedimentary basins to their hydrological equilibrium level. Basinwide typically are made up of thick stacked halite beds.",
         "Code": "EvaporiteSlopeAndBasin ",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 0219c4b4.",
-        "CommitDate": "2023-11-23T10:10:49+00:00"
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "2023",
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
+        "CommitDate": "2023-11-23T16:03:07+00:00"
       }
     },
     {
@@ -478,8 +502,10 @@
         ],
         "Description": "Sediments deposited in the environment of alpine orogens.",
         "Code": "Alpine",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 2fcd00d7.",
-        "CommitDate": "2023-11-23T09:58:35+00:00"
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "2023",
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
+        "CommitDate": "2023-11-23T16:03:07+00:00"
       }
     },
     {
@@ -515,8 +541,10 @@
         ],
         "Description": "Sediments deposited in a continental lowland.",
         "Code": "Lowland",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 2fcd00d7.",
-        "CommitDate": "2023-11-23T09:58:35+00:00"
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "2023",
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
+        "CommitDate": "2023-11-23T16:03:07+00:00"
       }
     },
     {
@@ -552,8 +580,10 @@
         ],
         "Description": "Sediments deposited on a continental shelf.",
         "Code": "Shelf",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 2fcd00d7.",
-        "CommitDate": "2023-11-23T09:58:35+00:00"
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "2023",
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
+        "CommitDate": "2023-11-23T16:03:07+00:00"
       }
     },
     {
@@ -589,8 +619,10 @@
         ],
         "Description": "Sediments deposited on a continental slope.",
         "Code": "Slope",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 2fcd00d7.",
-        "CommitDate": "2023-11-23T09:58:35+00:00"
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "2023",
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
+        "CommitDate": "2023-11-23T16:03:07+00:00"
       }
     },
     {
@@ -626,8 +658,10 @@
         ],
         "Description": "Sediments deposited on a basin floor.",
         "Code": "BasinFloor",
-        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 0219c4b4.",
-        "CommitDate": "2023-11-23T10:10:49+00:00"
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "2023",
+        "Source": "Workbook ReferenceValues/Authoring/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA ec556e65.",
+        "CommitDate": "2023-11-23T16:03:07+00:00"
       }
     }
   ]

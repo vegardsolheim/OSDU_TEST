@@ -130,10 +130,10 @@ class Excelreader(object):
         at_col = self.lut.get('AliasNameTypeID_1')
         rid, l_record = row.get_record()
         if rid:
-            alias = '|'.join([row.prp.get('Code'), row.prp.get('Name')])
+            alias = '|'.join([str(row.prp.get('Code')), row.prp.get('Name')])
             self.sheet.cell(x_row, id_col, rid)
             self.sheet.cell(x_row, nm_col, rid.replace('.', ' '))
-            self.sheet.cell(x_row, lc_col, row.prp[self.__category].title())
+            self.sheet.cell(x_row, lc_col, row.prp[self.__category].title().replace(' ', ''))
             self.sheet.cell(x_row, ds_col, row.prp['Description'].title())
             self.sheet.cell(x_row, ac_col, alias)
             self.sheet.cell(x_row, at_col, 'IntegerCode|IndustryCode')
@@ -146,16 +146,26 @@ class Excelreader(object):
 
 class Litho(object):
     def __init__(self):
-        path = '/Users/tomg/Downloads/inLithologyType.1.1.0.xlsx'
-        source = Excelreader(path, 'LithologyType')
-        n_path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, 'Authoring', 'LithologyType.1.1.0.xlsx')
-        new_litho = Excelreader(n_path, 'LithologyType')
+        path = '/Users/tomg/Downloads/inDepositionalEnvironment.1.0.0.xlsx'
+        source = Excelreader(path, 'DepositionalEnvironment')
+        n_path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, 'Authoring', 'DepositionalEnvironment.1.0.0.xlsx')
+        new_litho = Excelreader(n_path, 'DepositionalEnvironment')
         new_litho.populate(source)
-        path = '/Users/tomg/Downloads/inLithologyQualifier.1.0.0.xlsx'
-        source = Excelreader(path, 'LithologyQualifier')
-        n_path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, 'Authoring', 'LithologyQualifier.1.0.0.xlsx')
-        new_litho = Excelreader(n_path, 'LithologyQualifier')
+        path = '/Users/tomg/Downloads/inDepositionalSubEnvironment.1.0.0.xlsx'
+        source = Excelreader(path, 'DepositionalSubEnvironment')
+        n_path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, 'Authoring', 'DepositionalSubEnvironment.1.0.0.xlsx')
+        new_litho = Excelreader(n_path, 'DepositionalSubEnvironment')
         new_litho.populate(source)
+        # path = '/Users/tomg/Downloads/inLithologyType.1.1.0.xlsx'
+        # source = Excelreader(path, 'LithologyType')
+        # n_path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, 'Authoring', 'LithologyType.1.1.0.xlsx')
+        # new_litho = Excelreader(n_path, 'LithologyType')
+        # new_litho.populate(source)
+        # path = '/Users/tomg/Downloads/inLithologyQualifier.1.0.0.xlsx'
+        # source = Excelreader(path, 'LithologyQualifier')
+        # n_path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, 'Authoring', 'LithologyQualifier.1.0.0.xlsx')
+        # new_litho = Excelreader(n_path, 'LithologyQualifier')
+        # new_litho.populate(source)
         pass
 
 
