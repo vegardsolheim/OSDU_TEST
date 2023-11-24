@@ -41,7 +41,7 @@ The published M21 catalog was patched for the change FlowAssuranceProperties &ra
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook SampleAnalysisFamily.1.0.0.xlsx](../../../ReferenceValues/Authoring/SampleAnalysisFamily.1.0.0.xlsx)
+* [Reference value workbook SampleAnalysisFamily.1.0.0.xlsx](../../../ReferenceValues/Published/SampleAnalysisFamily.1.0.0.xlsx)
 * [Manifest record SampleAnalysisFamily.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisFamily.1.0.0.json)
 
 [Back to TOC](#TOC)

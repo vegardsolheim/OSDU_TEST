@@ -120,7 +120,7 @@ The published M21 catalog was patched for the changes
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook SampleAnalysisType.1.0.0.xlsx](../../../ReferenceValues/Authoring/SampleAnalysisType.1.0.0.xlsx)
+* [Reference value workbook SampleAnalysisType.1.0.0.xlsx](../../../ReferenceValues/Published/SampleAnalysisType.1.0.0.xlsx)
 * [Manifest record SampleAnalysisType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisType.1.0.0.json)
 
 [Back to TOC](#TOC)

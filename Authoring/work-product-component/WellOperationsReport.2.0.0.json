@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/WellOperationsReport.2.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "WellOperationsReport",
@@ -11,7 +11,10 @@
       "type": "object",
       "priority": [
         {
-          "path": "data.SpatialLocation"
+          "path": "data.SpatialArea"
+        },
+        {
+          "path": "data.SpatialPoint"
         }
       ]
     },

@@ -10,7 +10,7 @@ Type of Chain of Custody Action
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CustodyEventType.1.0.0.xlsx](../../ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx)
+* Reference value workbook [CustodyEventType.1.0.0.xlsx](../../ReferenceValues/Published/CustodyEventType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-CustodyEventType.1.0.0.xlsx](../../Proposals/reference-data/schema-CustodyEventType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CustodyEventType.1.0.0.json](../../Authoring/reference-data/CustodyEventType.1.0.0.json)
 * Link to &rarr; [Generated Schema CustodyEventType.1.0.0.json](../../Generated/reference-data/CustodyEventType.1.0.0.json)
@@ -129,20 +129,20 @@ Type of Chain of Custody Action
 
 # Reference Values for CustodyEventType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CustodyEventType](../../ReferenceValues/Manifests/reference-data/OPEN/CustodyEventType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CustodyEventType.1.0.0.xlsx](../../ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [CustodyEventType.1.0.0.xlsx](../../ReferenceValues/Published/CustodyEventType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CustodyEventType:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CustodyTransfer|CustodyTransfer|Custody Transfer|-|The action on the sample for this event was custody transfer to new custodian.|CustodyTransfer|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
-|Destroyed|Destroyed|Destroyed|-|The action on the sample for this event was destruction.|Destroyed|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
-|SampleTransfer|SampleTransfer|Sample Transfer|-|The action on the sample for this event was sample transfer.|SampleTransfer|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
-|Stored|Stored|Stored|-|The action on the sample for this event was movement to storage.|Stored|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
-|SubSampleDead|SubSampleDead|SubSample Dead|-|The action on the sample for this event was sub-sampling under dead conditions.|SubSampleDead|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA b5670c58.|2023-11-19T19:06:39+00:00|
-|SubSampleLive|SubSampleLive|SubSample Live|-|The action on the sample for this event was sub-sampling under live conditions.|SubSampleLive|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Authoring/CustodyEventType.1.0.0.xlsx; commit SHA b5670c58.|2023-11-19T19:06:39+00:00|
+|CustodyTransfer|CustodyTransfer|Custody Transfer|-|The action on the sample for this event was custody transfer to new custodian.|CustodyTransfer|OpenGroup|PRODML|2.0|Workbook Published/CustodyEventType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Destroyed|Destroyed|Destroyed|-|The action on the sample for this event was destruction.|Destroyed|OpenGroup|PRODML|2.0|Workbook Published/CustodyEventType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|SampleTransfer|SampleTransfer|Sample Transfer|-|The action on the sample for this event was sample transfer.|SampleTransfer|OpenGroup|PRODML|2.0|Workbook Published/CustodyEventType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Stored|Stored|Stored|-|The action on the sample for this event was movement to storage.|Stored|OpenGroup|PRODML|2.0|Workbook Published/CustodyEventType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|SubSampleDead|SubSampleDead|SubSample Dead|-|The action on the sample for this event was sub-sampling under dead conditions.|SubSampleDead|OpenGroup|PRODML|2.0|Workbook Published/CustodyEventType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|SubSampleLive|SubSampleLive|SubSample Live|-|The action on the sample for this event was sub-sampling under live conditions.|SubSampleLive|OpenGroup|PRODML|2.0|Workbook Published/CustodyEventType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

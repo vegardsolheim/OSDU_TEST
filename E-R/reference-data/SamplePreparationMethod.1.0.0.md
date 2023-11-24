@@ -10,7 +10,7 @@ Provide additional details on which industrial/lab method used to conduct the sa
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SamplePreparationMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/SamplePreparationMethod.1.0.0.xlsx)
+* Reference value workbook [SamplePreparationMethod.1.0.0.xlsx](../../ReferenceValues/Published/SamplePreparationMethod.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-SamplePreparationMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-SamplePreparationMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SamplePreparationMethod.1.0.0.json](../../Authoring/reference-data/SamplePreparationMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema SamplePreparationMethod.1.0.0.json](../../Generated/reference-data/SamplePreparationMethod.1.0.0.json)
@@ -129,19 +129,19 @@ Provide additional details on which industrial/lab method used to conduct the sa
 
 # Reference Values for SamplePreparationMethod.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SamplePreparationMethod](../../ReferenceValues/Manifests/reference-data/OPEN/SamplePreparationMethod.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SamplePreparationMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/SamplePreparationMethod.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [SamplePreparationMethod.1.0.0.xlsx](../../ReferenceValues/Published/SamplePreparationMethod.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--SamplePreparationMethod:`|Code|Name|Alias|Description|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|AcidWash|AcidWash|Acid Wash|-|The acid wash involves immersing the rock sample in a dilute acid solution, such as hydrochloric acid, to dissolve and remove soluble minerals, followed by thorough rinsing with distilled water.|AcidWash|Workbook ReferenceValues/Authoring/SamplePreparationMethod.1.0.0.xlsx; commit SHA c4fa9a2d.|2023-11-23T19:28:39+00:00|
-|AirDrying|AirDrying|Air Drying|-|The rock sample is left to air dry naturally, allowing moisture to evaporate slowly from its surface|AirDrying|Workbook ReferenceValues/Authoring/SamplePreparationMethod.1.0.0.xlsx; commit SHA c4fa9a2d.|2023-11-23T19:28:39+00:00|
-|OvenDrying|OvenDrying|Oven Drying|-|Involves placing the washed samples in an oven at a low temperature to facilitate efficient and controlled removal of moisture|OvenDrying|Workbook ReferenceValues/Authoring/SamplePreparationMethod.1.0.0.xlsx; commit SHA c4fa9a2d.|2023-11-23T19:28:39+00:00|
-|WaterJetCutting|WaterJetCutting|Water Jet Cutting|-|Water jet cutting uses a high-pressure stream of water mixed with abrasive particles to cut through rock samples|WaterJetCutting|Workbook ReferenceValues/Authoring/SamplePreparationMethod.1.0.0.xlsx; commit SHA c4fa9a2d.|2023-11-23T19:28:39+00:00|
-|WaterWash|WaterWash|Water Wash|-|Washing rock samples involves thorough rinsing with distilled water to remove loose particles, dust, and contaminants, often complemented by gentle scrubbing and, if necessary, ultrasonic or acid treatments.|WaterWash|Workbook ReferenceValues/Authoring/SamplePreparationMethod.1.0.0.xlsx; commit SHA c4fa9a2d.|2023-11-23T19:28:39+00:00|
+|AcidWash|AcidWash|Acid Wash|-|The acid wash involves immersing the rock sample in a dilute acid solution, such as hydrochloric acid, to dissolve and remove soluble minerals, followed by thorough rinsing with distilled water.|AcidWash|Workbook Published/SamplePreparationMethod.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|AirDrying|AirDrying|Air Drying|-|The rock sample is left to air dry naturally, allowing moisture to evaporate slowly from its surface|AirDrying|Workbook Published/SamplePreparationMethod.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|OvenDrying|OvenDrying|Oven Drying|-|Involves placing the washed samples in an oven at a low temperature to facilitate efficient and controlled removal of moisture|OvenDrying|Workbook Published/SamplePreparationMethod.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|WaterJetCutting|WaterJetCutting|Water Jet Cutting|-|Water jet cutting uses a high-pressure stream of water mixed with abrasive particles to cut through rock samples|WaterJetCutting|Workbook Published/SamplePreparationMethod.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|WaterWash|WaterWash|Water Wash|-|Washing rock samples involves thorough rinsing with distilled water to remove loose particles, dust, and contaminants, often complemented by gentle scrubbing and, if necessary, ultrasonic or acid treatments.|WaterWash|Workbook Published/SamplePreparationMethod.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
