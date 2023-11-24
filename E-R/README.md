@@ -24,7 +24,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 74
+Total number of schemas in this group-type: 75
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
@@ -82,6 +82,7 @@ Total number of schemas in this group-type: 74
 * [AbstractReferenceValueUpgrade.1.0.0](abstract/AbstractReferenceValueUpgrade.1.0.0.md) &mdash; _Schema for reference-value upgrade usages and value look-up tables._
 * [AbstractRemark.1.0.0](abstract/AbstractRemark.1.0.0.md) &mdash; _A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case._
 * [AbstractRepresentation.1.0.0](abstract/AbstractRepresentation.1.0.0.md) &mdash; _The group of properties shared by all different kinds of representations._
+* [AbstractSampleProperties.1.0.0](abstract/AbstractSampleProperties.1.0.0.md) &mdash; _Enter a meaningful description for AbstractSampleProperties._
 * [AbstractSeismicPrecision.1.0.0](abstract/AbstractSeismicPrecision.1.0.0.md) &mdash; _A structure describing the numeric precision of a seismic dataset._
 * [AbstractSpatialLocation.1.1.0](abstract/AbstractSpatialLocation.1.1.0.md) &mdash; _A geographic object which can be described by a set of points._
 * [AbstractSpatialReference.1.0.0](abstract/AbstractSpatialReference.1.0.0.md) &mdash; _A schema fragment providing a spatial reference context, i.e. relationship(s) to CoordinateReferenceSystem instances and persistable reference strings (self-contained, engine consumable CRS definitions)._
@@ -179,7 +180,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 57
+Total number of schemas in this group-type: 62
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -198,6 +199,8 @@ Total number of schemas in this group-type: 57
 * [EvaluationPlan.1.1.0](master-data/EvaluationPlan.1.1.0.md) &mdash; _A planned evaluation on a drilling operation_
 * [Field.1.1.0](master-data/Field.1.1.0.md) &mdash; _A mineral deposit that has been exploited for commercial purposes._
 * [FluidsProgram.1.2.0](master-data/FluidsProgram.1.2.0.md) &mdash; _The planned or actual drilling fluid program per hole section or depth interval._
+* [GenericFacility.1.0.0](master-data/GenericFacility.1.0.0.md) &mdash; _A generic facility, which is not one of the explicitly modelled 'facilities', like Well, Wellbore, StorageFacility , IsolatedInterval, Rig, etc._
+* [GenericSite.1.0.0](master-data/GenericSite.1.0.0.md) &mdash; _A location of interest classified by a site type, for example an outcrop, where a sample has been acquired._
 * [GeometricTargetSet.1.1.0](master-data/GeometricTargetSet.1.1.0.md) &mdash; _Targets (in the geometrical point of view) for a drilling plan_
 * [GeoPoliticalEntity.1.1.0](master-data/GeoPoliticalEntity.1.1.0.md) &mdash; _A named geographical area which is defined and administered by an official entity._
 * [GravityMagneticAcquisitionSurvey.1.0.0](master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) &mdash; _A gravity and magnetics acquisition survey is a type of a geophysical survey acquisition and a business project that deploys resources to the field to record (passive) gravity and or magnetic geophysical measurement data.Several types of gravity and magnetic data can be acquired simultaneously from the same survey, and different acquisition platforms can be used to acquire the data, for example, land, air, marine, satellite and borehole.It may be referred to as a field survey, acquisition survey, or field program._
@@ -218,7 +221,10 @@ Total number of schemas in this group-type: 57
 * [Risk.1.2.0](master-data/Risk.1.2.0.md) &mdash; _The exposure to the possibility of loss, injury, or other adverse or unwelcome circumstance; a chance or situation involving such a possibility. For example, the possible loss, injury, or other adverse or unwelcome circumstance encountered during the run of a drilling program or a single drilling string run._
 * [RockSample.1.1.0](master-data/RockSample.1.1.0.md) &mdash; _A rock sample retrieved from an outcrop or Well.  It can be core, sample cut from core, cutting, outcrop, slide etc._
 * [RockVolumeFeature.1.1.0](master-data/RockVolumeFeature.1.1.0.md) &mdash; _A volume of rock that is identified based on some specific attribute, like its mineral content or other physical characteristic. It exists typically in the scope of a model._
-* [Sample.1.0.0](master-data/Sample.1.0.0.md) &mdash; _Enter a meaningful description for Sample._
+* [Sample.2.0.0](master-data/Sample.2.0.0.md) &mdash; _This object captures attributes of a sample/ specimen (rock or fluid) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples /specimens or derived through the application of some laboratory process on the parent sample._
+* [SampleAcquisitionJob.1.0.0](master-data/SampleAcquisitionJob.1.0.0.md) &mdash; _This provides information about the project / job responsible for managing one or more sample acquisition events undertaken within a given period._
+* [SampleChainOfCustodyEvent.1.0.0](master-data/SampleChainOfCustodyEvent.1.0.0.md) &mdash; _This provides historical information on the events that affect the physical sample, such as sub-sampling, or changing storage container or storage location._
+* [SampleContainer.1.0.0](master-data/SampleContainer.1.0.0.md) &mdash; _Information on the sample container used in storing the sample._
 * [Seismic2DInterpretationSet.1.2.0](master-data/Seismic2DInterpretationSet.1.2.0.md) &mdash; _A seismic 2D interpretation set is a collection of logical processed lines and associated trace datasets that represent an important and uniform set for interpretation.  It does not comprise all of the datasets with a common processing geometry, nor all of the lines/datasets from a processing project, nor all of the lines/datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include 2D lines and datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity.  Interpretation objects (horizons) are hung from an interpretation project to give context and to derive spatial location based on the processing geometry of the associated 2D lines. Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property._
 * [Seismic3DInterpretationSet.1.2.0](master-data/Seismic3DInterpretationSet.1.2.0.md) &mdash; _A seismic 3D interpretation survey is a collection of trace datasets with a common bin grid that are important for interpretation.  It does not comprise all of the datasets with a common bin grid, nor all of the datasets from a processing project, nor all of the datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity. Interpretation objects (horizons) are hung from an interpretation survey to give context and to derive spatial location based on the common bin grid.  Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property._
 * [SeismicAcquisitionSurvey.1.4.0](master-data/SeismicAcquisitionSurvey.1.4.0.md) &mdash; _A seismic acquisition project is a type of business project that deploys resources to the field to record seismic data.  It may be referred to as a field survey, acquisition survey, or field program.  It is not the same as the geometry of the deployed equipment (nav), which is a work product component._
@@ -247,7 +253,7 @@ Total number of schemas in this group-type: 57
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 382
+Total number of schemas in this group-type: 394
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -333,6 +339,7 @@ Total number of schemas in this group-type: 382
 * [Currency.1.0.0](reference-data/Currency.1.0.0.md) &mdash; _Used to describe the type of currencies._
 * [CurveIndexDimensionType.1.0.0](reference-data/CurveIndexDimensionType.1.0.0.md) &mdash; _~~DEPRECATED: (not used anywhere) Describes the physical dimension a curve index is defined from - can be Depth, Time, Counter,...~~_
 * [CurveSampleType.1.0.0](reference-data/CurveSampleType.1.0.0.md) &mdash; _The value type of well log curve samples, e.g. Float, double, string._
+* [CustodyEventType.1.0.0](reference-data/CustodyEventType.1.0.0.md) &mdash; _Type of Chain of Custody Action_
 * [DataGovernanceRoleType.1.0.0](reference-data/DataGovernanceRoleType.1.0.0.md) &mdash; _The data governance role a persona in data management can play as defined by the data governance processes._
 * [DataQualityRule.1.0.0](reference-data/DataQualityRule.1.0.0.md) &mdash; _A reference value describing a data quality rule._
 * [DataQualityRuleSet.1.0.0](reference-data/DataQualityRuleSet.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data. It can_
@@ -430,6 +437,7 @@ Total number of schemas in this group-type: 382
 * [MaterialType.1.0.0](reference-data/MaterialType.1.0.0.md) &mdash; _~~DEPRECATED: Used to describe the type of materials. This catalog contains a mixture of very different materials and has been replaced by TubularMaterialType and WellProductType.~~_
 * [MudBaseType.1.0.0](reference-data/MudBaseType.1.0.0.md) &mdash; _The base fluid type of the Mud/Drilling Fluid in well at time of the Formation Integrity test._
 * [MudClass.1.0.0](reference-data/MudClass.1.0.0.md) &mdash; _The status of the fluid liquid. Proposed reference values: water based, oil based, other, pneumatic, unknown_
+* [MudTracerType.1.0.0](reference-data/MudTracerType.1.0.0.md) &mdash; _Enter a meaningful description for MudTracerType._
 * [OAuth2FlowType.1.0.0](reference-data/OAuth2FlowType.1.0.0.md) &mdash; _Flows, or grants, supported within the OAuth 2.0 authorization framework._
 * [ObjectiveType.1.0.0](reference-data/ObjectiveType.1.0.0.md) &mdash; _Purpose or intended use of a work product component, such as Stacking, Depth Migration, Time Migration, Time-depth Conversion._
 * [ObligationType.1.0.0](reference-data/ObligationType.1.0.0.md) &mdash; _An article or clause [OSDU calls this Obligation Type] that introduces a condition or term which the fulfillment of an agreement depends (provides operational and/or earning requirements) A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement._
@@ -515,11 +523,20 @@ Total number of schemas in this group-type: 382
 * [RockImageType.1.0.0](reference-data/RockImageType.1.0.0.md) &mdash; _The type of image taken of a rock sample. For example a photograph or CT image_
 * [RockSampleAnalysisType.1.0.0](reference-data/RockSampleAnalysisType.1.0.0.md) &mdash; _A reference value catalog containing the names of the nested analysis objects in the work-product-component--RockSampleAnalysis. Examples are RoutineCoreAnalysis, GrainSizeAnalysis. Using these values it will be possible to query for RockSampleAnalysis records containing a specific kind of analysis. This list is fixed and governed by OSDU._
 * [RockSampleType.1.0.0](reference-data/RockSampleType.1.0.0.md) &mdash; _The classification of rock samples._
+* [SampleAcquisitionType.1.0.0](reference-data/SampleAcquisitionType.1.0.0.md) &mdash; _This is a reference list of the different types of sample acquisition events used in acquiring samples. i.e. downhole sample acquisition type, outcrop, coring, non-facility site, etc_
 * [SampleAnalysisFamily.1.0.0](reference-data/SampleAnalysisFamily.1.0.0.md) &mdash; _The higher level of the hierarchy in organising sample analysis data for the purpose of ingestion and discovery. Family sometimes represents the trait measured. In other cases, Family represents a general method or suite of analysis, such as those where there are many traits measured, like "compositional analysis". The key considerations for adding to this list are (a) whether this information is relevant for searching and discovering the data record, and (b) keeping items on this list mutually exclusive._
 * [SampleAnalysisSubFamily.1.0.0](reference-data/SampleAnalysisSubFamily.1.0.0.md) &mdash; _The lower level of the hierarchy in organising sample analysis data for the purpose of ingestion and discovery. SubFamily can represent the trait measured, the method by which a trait is measured, and/or highly relevant parameters for the analysis. The key considerations for adding to this list are (a) whether this information is relevant for searching and discovering the data record, and (b) keeping each combination of Family and SubFamily unique._
 * [SampleAnalysisType.1.0.0](reference-data/SampleAnalysisType.1.0.0.md) &mdash; _A two-level, hierarchical sample analysis classification combining a higher level SampleAnalysisFamily with a lower level SampleAnalysisSubFamily. Please see descriptions of those reference lists for detail. The dot-separated code combination, SampleAnalysisFamily.SampleAnalysisSubFamily is designed to ease choices during ingestion and aid the discovery of SamplesAnalysis or SamplesAnalysesReport records holding relevant content._
+* [SampleCompositionComponent.1.0.0](reference-data/SampleCompositionComponent.1.0.0.md) &mdash; _The list of sample components that make up a sample._
+* [SampleContainerServiceType.1.0.0](reference-data/SampleContainerServiceType.1.0.0.md) &mdash; _The list of substances, certified by the manufacturer, that the sample container can hold._
+* [SampleContainerType.1.0.0](reference-data/SampleContainerType.1.0.0.md) &mdash; _The type or kind of the sample container used._
 * [SampleOrientationType.1.0.0](reference-data/SampleOrientationType.1.0.0.md) &mdash; _The sample orientation direction, which describes the core sample's relationship to the bedding or drilling direction._
+* [SampleOriginType.1.0.0](reference-data/SampleOriginType.1.0.0.md) &mdash; _This provides information about the type of the origin of the sample. It can be used to determine if the sample was acquired from an original source location, result of recombination, subsampling or derived from some laboratory process._
+* [SamplePreparationMethod.1.0.0](reference-data/SamplePreparationMethod.1.0.0.md) &mdash; _Provide additional details on which industrial/lab method used to conduct the sample preparation._
+* [SamplePreparationType.1.0.0](reference-data/SamplePreparationType.1.0.0.md) &mdash; _Provides extra details on any processes applied after the sample has been acquired._
 * [SamplesAnalysisCategoryTag.1.0.0](reference-data/SamplesAnalysisCategoryTag.1.0.0.md) &mdash; _List of higher level grouping terms for rock and fluid sample analyses that are often used within organisations to search for analysis types in addition to the formal SampleAnalysisType, but which are variable across organisations and therefore do not need to be governed strictly by the OSDU Forum. For example: SCAL, Static SCAL, Dynamic SCAL, Source Rock Analysis. We suggest you use a prefix, like the operators name, e.g., Shell.SCAL, BP.SCAL, Equinor.SCAL, Chevron.SCAL, Exxon.SCAL and so on._
+* [SampleType.1.0.0](reference-data/SampleType.1.0.0.md) &mdash; _The reference list of the type of rock or fluid sample e.g. Fluid, Core, Cuttings, Core Slab, Core Plug, Core Chip, Slides._
+* [SamplingPointType.1.0.0](reference-data/SamplingPointType.1.0.0.md) &mdash; _A reference list containing the different types of sampling points. It refers to the information associated with specific locations or points where samples are collected_
 * [SatelliteGeometry.1.0.0](reference-data/SatelliteGeometry.1.0.0.md) &mdash; _the reference value type defining the orbit or flight direction of the satellite over the image area_
 * [SatelliteMission.1.0.0](reference-data/SatelliteMission.1.0.0.md) &mdash; _The reference value type defining the satellite mission and the operational period_
 * [SaturationMethodType.1.0.1](reference-data/SaturationMethodType.1.0.1.md) &mdash; _The method used to measure water saturation in routine core analysis._
@@ -552,6 +569,7 @@ Total number of schemas in this group-type: 382
 * [SequenceStratigraphicSchemaType.1.0.0](reference-data/SequenceStratigraphicSchemaType.1.0.0.md) &mdash; _Sequence Stratigraphic Schema type, valid if Stratigraphic Column role type is set to Chronostratigraphic_
 * [SequenceStratigraphySurfaceType.1.0.0](reference-data/SequenceStratigraphySurfaceType.1.0.0.md) &mdash; _Describes the horizon sequence stratigraphic information (flooding, ravinement, maximum flooding, transgressive)._
 * [SidewallCoreType.1.0.1](reference-data/SidewallCoreType.1.0.1.md) &mdash; _A type of sidewall core based on the method of collection._
+* [SiteType.1.0.0](reference-data/SiteType.1.0.0.md) &mdash; _The reference value list containing site classification._
 * [SoilGasAnalysisType.1.0.0](reference-data/SoilGasAnalysisType.1.0.0.md) &mdash; _Analytical method used by laboratory to complete soil gas analysis testing_
 * [SoilGasApplication.1.0.0](reference-data/SoilGasApplication.1.0.0.md) &mdash; _The soil gas application or situational setting that the data is being used for or acquired within. Examples include carbon capture & storage, depleted oil or gas field, water reservoir, producing oil or gas, fracking, etc_
 * [SoilGasSamplingMethod.1.0.0](reference-data/SoilGasSamplingMethod.1.0.0.md) &mdash; _Methodology detailing how the soil gas sample was acquired_

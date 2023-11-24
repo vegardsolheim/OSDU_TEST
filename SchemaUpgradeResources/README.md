@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 317 configurations defined.
+There are 321 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -129,6 +129,7 @@ There are 317 configurations defined.
 |[osdu:wks:reference-data--FluidType:1.0.2](reference-data/FluidType.1.0.2.json)|_Default_|
 |[osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1](reference-data/GrainDensityMeasurementType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ImageLightingCondition:1.0.1](reference-data/ImageLightingCondition.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--LithologyType:1.1.0](reference-data/LithologyType.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--LogCurveFamily:1.1.0](reference-data/LogCurveFamily.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--LogCurveType:1.1.0](reference-data/LogCurveType.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--MarkerType:1.0.1](reference-data/MarkerType.1.0.1.json)|_Default_|
@@ -208,6 +209,7 @@ There are 317 configurations defined.
 |[osdu:wks:work-product-component--GeobodyBoundaryInterpretation:1.2.0](work-product-component/GeobodyBoundaryInterpretation.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--GeobodyInterpretation:1.1.0](work-product-component/GeobodyInterpretation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--GeobodyInterpretation:1.2.0](work-product-component/GeobodyInterpretation.1.2.0.json)|_Default_|
+|[osdu:wks:work-product-component--GeobodyInterpretation:1.3.0](work-product-component/GeobodyInterpretation.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--GeologicUnitOccurrenceInterpretation:1.1.0](work-product-component/GeologicUnitOccurrenceInterpretation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--GeologicUnitOccurrenceInterpretation:1.2.0](work-product-component/GeologicUnitOccurrenceInterpretation.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--GpGridRepresentation:1.1.0](work-product-component/GpGridRepresentation.1.1.0.json)|_Default_|
@@ -244,6 +246,7 @@ There are 317 configurations defined.
 |[osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.2.0](work-product-component/RockFluidOrganizationInterpretation.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--RockFluidUnitInterpretation:1.1.0](work-product-component/RockFluidUnitInterpretation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--RockFluidUnitInterpretation:1.2.0](work-product-component/RockFluidUnitInterpretation.1.2.0.json)|_Default_|
+|[osdu:wks:work-product-component--RockFluidUnitInterpretation:1.3.0](work-product-component/RockFluidUnitInterpretation.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--RockImage:1.1.0](work-product-component/RockImage.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--RockImage:1.2.0](work-product-component/RockImage.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--RockImage:1.3.0](work-product-component/RockImage.1.3.0.json)|_Default_|
@@ -281,6 +284,7 @@ There are 317 configurations defined.
 |[osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.3.0](work-product-component/StratigraphicColumnRankInterpretation.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.1.0](work-product-component/StratigraphicUnitInterpretation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.2.0](work-product-component/StratigraphicUnitInterpretation.1.2.0.json)|_Default_|
+|[osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.3.0](work-product-component/StratigraphicUnitInterpretation.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--StructuralOrganizationInterpretation:1.1.0](work-product-component/StructuralOrganizationInterpretation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--StructuralOrganizationInterpretation:1.2.0](work-product-component/StructuralOrganizationInterpretation.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--SubRepresentation:1.1.0](work-product-component/SubRepresentation.1.1.0.json)|_Default_|

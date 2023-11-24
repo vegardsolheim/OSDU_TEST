@@ -1,0 +1,150 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleOriginType:Synthetic",
+      "kind": "osdu:wks:reference-data--SampleOriginType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Synthetic",
+        "ID": "Synthetic",
+        "Description": "A synthetic sample is one that is created by a recombination of fluids that are not necessary collected from production stream directly. For example if you replace a separator gas sample with a mixture of pure component gas such as C1, C2, C3 in the lab to mimic the separator gas sample, then you will end up with a synthetic fluid. In other words, if you create mixtures of pure gases and liquids in the lab to either mimic the any production streams for recombination work ,then you will end up with a synthetic sample",
+        "Code": "Synthetic",
+        "AttributionAuthority": "OpenGroup",
+        "Source": "Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA 56a60dc6.",
+        "CommitDate": "2023-11-19T17:46:23+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleOriginType:Recombined",
+      "kind": "osdu:wks:reference-data--SampleOriginType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Recombined",
+        "ID": "Recombined",
+        "Description": "This describes samples that are created through a recombination process involving 2 or more samples.",
+        "Code": "Recombined",
+        "AttributionAuthority": "OpenGroup",
+        "Source": "Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA 56a60dc6.",
+        "CommitDate": "2023-11-19T17:46:23+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleOriginType:Commingled",
+      "kind": "osdu:wks:reference-data--SampleOriginType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Commingled",
+        "ID": "Commingled",
+        "Description": "This describes samples which are obtained from the commingling of production streams from multiple reservoirs",
+        "Code": "Commingled",
+        "AttributionAuthority": "OpenGroup",
+        "Source": "Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA 716b16f1.",
+        "CommitDate": "2023-11-19T18:04:37+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleOriginType:SubSampled",
+      "kind": "osdu:wks:reference-data--SampleOriginType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SubSampled",
+        "ID": "SubSampled",
+        "Description": "This describes samples which are obtained from sub-sampling process into child samples.",
+        "Code": "SubSampled",
+        "AttributionAuthority": "OpenGroup",
+        "Source": "Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA b5670c58.",
+        "CommitDate": "2023-11-19T19:06:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleOriginType:Slick",
+      "kind": "osdu:wks:reference-data--SampleOriginType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Slick",
+        "ID": "Slick",
+        "Description": "This describes hydrocarbon sample that originated as a slick (unintentional spill) on any environmental surface.",
+        "Code": "Slick",
+        "AttributionAuthority": "OpenGroup",
+        "Source": "Workbook ReferenceValues/Authoring/SampleOriginType.1.0.0.xlsx; commit SHA 56a60dc6.",
+        "CommitDate": "2023-11-19T17:46:23+00:00"
+      }
+    }
+  ]
+}

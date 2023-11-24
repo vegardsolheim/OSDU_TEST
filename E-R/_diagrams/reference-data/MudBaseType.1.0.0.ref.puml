@@ -27,6 +27,12 @@ package "MudBaseType Referenced-by View" <<rectangle>>
 class "<size:16>MudBaseType</size>" as MudBaseType <<reference-data>>
 left to right direction
 class "MudBaseType" <<reference-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "Sample" <<master-data>> {
+MudBaseTypeID
+}
+}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "CementJob" <<work-product-component>> {
@@ -36,6 +42,7 @@ class "FormationIntegrityTest" <<work-product-component>> {
 MudBaseType
 }
 }
+"MasterData" -->  "MudBaseType"
 "WorkProductComponent" -->  "MudBaseType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "MudBaseType" -right-|>  "AbstractReferenceType"

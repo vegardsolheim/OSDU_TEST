@@ -60,6 +60,10 @@ Field  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 Field  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 FluidsProgram  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 FluidsProgram  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+GenericFacility  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+GenericFacility  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+GenericSite  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+GenericSite  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 GeoPoliticalEntity  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 GeoPoliticalEntity  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 GeometricTargetSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
@@ -102,6 +106,12 @@ RockVolumeFeature  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 RockVolumeFeature  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 Sample  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 Sample  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+SampleAcquisitionJob  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+SampleAcquisitionJob  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+SampleChainOfCustodyEvent  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+SampleChainOfCustodyEvent  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+SampleContainer  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+SampleContainer  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 Seismic3DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID

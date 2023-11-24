@@ -179,6 +179,8 @@ adico
 adif
 adim
 adip
+adit
+adits
 adj
 adjs
 adns
@@ -391,6 +393,8 @@ alhi
 alhix
 alhiy
 alkalinity
+alkane
+alkanes
 alkhalifah
 alluvium
 alperovitch
@@ -467,6 +471,8 @@ anadrill
 analcime
 analogic
 analogues
+analyte
+analytes
 anastomosing
 anatase
 anch
@@ -533,6 +539,7 @@ aocb
 aoco
 aoff
 aoid
+aom
 aooo
 aopr
 aore
@@ -1050,6 +1057,7 @@ bakcground
 bakken
 bamler
 bandpass
+bandsaw
 baracarb
 barbuda
 bargefloor
@@ -1451,6 +1459,7 @@ britllx
 brko
 brl
 brn
+brokenup
 brookite
 brop
 brq
@@ -2128,6 +2137,11 @@ chwcr
 chwr
 chy
 chyt
+ch₂
+ch₃
+ch₃ch₂chch₂ch₂ch₂ch₃
+ch₃c₅h₉
+ch₃c₆h₁₁
 ciax
 cidc
 cidl
@@ -2400,6 +2414,7 @@ compg
 compresibility
 compressibilities
 compressibility
+compressible
 compressional
 comr
 comresssional
@@ -2491,10 +2506,12 @@ coulombs
 counterion
 counterions
 countrate
+covalently
 covar
 covo
 covp
 coyr
+co₂
 cp
 cpac
 cpas
@@ -2653,6 +2670,7 @@ crsid
 crss
 crsx
 crth
+crudes
 crv
 crvd
 crvi
@@ -2887,6 +2905,8 @@ cyca
 cycl
 cyclically
 cyclicity
+cycloalkane
+cyclohexane
 cyco
 cycr
 cycu
@@ -2916,6 +2936,17 @@ czechia
 czk
 czmd
 côte
+c₃h₈
+c₄h₁₀
+c₅h₁₂—that
+c₆h₁₂
+c₆h₁₄
+c₆h₄
+c₆h₅ch₂ch₃
+c₆h₆
+c₇h₁₆
+c₈h₁₈
+c₉h₂₀
 d
 dabsp
 dac
@@ -3132,6 +3163,7 @@ debonding
 debrites
 decafoot
 decameter
+decane
 decanewton
 decc
 decca
@@ -3239,6 +3271,7 @@ derrickfloor
 dervied
 desand
 desander
+desaturated
 desc
 descriptively
 desilt
@@ -3246,6 +3279,7 @@ desilter
 desl
 desn
 desnity
+desorption
 desp
 despiked
 detonateperforatingcharges
@@ -3371,9 +3405,11 @@ diachronous
 diag
 diagenetic
 diagnstic
+diagrammatic
 diam
 diametral
 diamictite
+diamondoid
 diapir
 diapirs
 diaseal
@@ -3392,6 +3428,7 @@ differencing
 differental
 diffpres
 diffpress
+diffracted
 diffractions
 diffusivity
 difp
@@ -3399,8 +3436,12 @@ difv
 dih
 dihv
 diin
+dilatancy
 dimater
 dimensionless
+dimethylbenzene
+dimethylbutane
+dimethylpropane
 dinocysts
 dinoflagellate
 dinotropyridine
@@ -3704,6 +3745,7 @@ dril
 drillable
 drillcement
 drilldualstagecementingtool
+drillhole
 drillingmanual
 drillingrunotheractivities
 drillmousehole
@@ -3941,6 +3983,7 @@ dumd
 dumm
 dummytubinghangerrun
 dumpc
+dusbm
 dv
 dvamp
 dvc
@@ -4279,6 +4322,7 @@ elsr
 elsz
 eltd
 elth
+elutes
 ema
 emag
 emb
@@ -4313,6 +4357,7 @@ emsl
 emte
 emtrv
 emwt
+enantiomers
 enar
 enc
 enca
@@ -4551,6 +4596,8 @@ ethene
 ethk
 ethnr
 ethr
+ethylbenzene
+ethylcyclohexane
 etim
 etimd
 etime
@@ -4654,6 +4701,7 @@ expon
 expvolcust
 expw
 exrb
+exsolved
 exsp
 exten
 extenda
@@ -5331,6 +5379,8 @@ fpxx
 fq
 fr
 frac
+fractionated
+fractionation
 frad
 fragmental
 framestone
@@ -5599,6 +5649,7 @@ gc
 gcal
 gcf
 gcff
+gcms
 gcod
 gcs
 gcsp
@@ -5646,6 +5697,7 @@ gemoco
 genv
 geobiology
 geobody
+geochem
 geochemical
 geochemistry
 geochronologic
@@ -6559,6 +6611,7 @@ htfd
 htfs
 htft
 htg
+htgc
 hthc
 hthn
 htho
@@ -6678,6 +6731,10 @@ hypw
 hypwc
 hz
 hzmd
+h₂
+h₂o
+h₂s
+h₃c
 iaab
 iact
 iadc
@@ -6719,6 +6776,8 @@ ichnofauna
 icid
 icm
 icmintplt
+icp
+icpms
 icr
 ics
 icv
@@ -6925,11 +6984,13 @@ indexer
 indic
 induan
 inductance
+inductively
 indvar
 indx
 inel
 inelasic
 inelastic
+inertinite
 inesuf
 infd
 inflatecasingpacker
@@ -7132,6 +7193,8 @@ isobath
 isobutane
 isochores
 isohexane
+isomeric
+isomers
 isonic
 isopentane
 isostatic
@@ -7323,6 +7386,7 @@ kecho
 kellybushing
 kelvins
 kerogen
+kerogens
 keyseat
 kf
 kfac
@@ -7639,6 +7703,7 @@ ldtl
 ldts
 ldum
 leakoff
+leco
 ledn
 lempel
 lempira
@@ -7720,6 +7785,7 @@ litholog
 lithologic
 lithological
 lithologically
+lithologies
 lithology
 lithorop
 lithoset
@@ -8003,6 +8069,7 @@ m
 maars
 maarten
 maastrichtian
+macerals
 macrofossil
 macropalaeontology
 macrotidal
@@ -8264,6 +8331,14 @@ metering
 methar
 metharbsmp
 methr
+methylbutane
+methylcyclohexane
+methylcyclohexanes
+methylcyclopentane
+methylheptane
+methylhexane
+methylpentane
+methylpropane
 metical
 metrication
 mf
@@ -8363,6 +8438,7 @@ micrometre
 micromho
 micronesia
 micronewton
+micronize
 microohm
 micropalaeontology
 micropaleontologist
@@ -8374,6 +8450,7 @@ micropound
 microradian
 microresistivity
 microsand
+microscale
 microscopy
 microsiemens
 microsphere
@@ -8753,6 +8830,7 @@ mspp
 msps
 mss
 mssp
+mssv
 mssw
 mst
 mstc
@@ -8829,6 +8907,7 @@ mudline
 mudlogger
 mudlogging
 mudmotor
+mudpot
 mudpump
 mudrock
 mudrocks
@@ -8987,6 +9066,7 @@ nanovolt
 nanowatt
 nanoweber
 naphtha
+naphthalenes
 naphthenate
 napi
 nasir
@@ -9128,6 +9208,7 @@ neoarchean
 neocomian
 neof
 neogene
+neohexane
 neopentane
 neoproterozoic
 nephelometric
@@ -9274,12 +9355,14 @@ noiser
 noiz
 nolte
 nomthk
+nonane
 nonemulsified
 nonemulsifier
 nonhydrocarbon
 noninvaded
 nonionic
 nonmagnetic
+nonmetal
 nonvolcanic
 nonwell
 norbutane
@@ -9621,6 +9704,7 @@ opb
 opc
 opendownholeisolationvalve
 opengroup
+openhole
 openholesidetrackrunotheractivities
 openlubricatorvalve
 openorclose
@@ -9967,6 +10051,7 @@ peah
 peaz
 peb
 peba
+pebbly
 pebh
 pecc
 pef
@@ -10053,6 +10138,7 @@ pesc
 pesd
 pesdh
 pesi
+petcoke
 petcom
 petrographic
 petrography
@@ -10133,6 +10219,7 @@ phc
 phd
 phdi
 phds
+phenanthrenes
 phex
 phfama
 phfamp
@@ -10170,6 +10257,7 @@ phosphatic
 phosphorite
 photoactive
 photoionisation
+photometric
 photomicrograph
 php
 phpa
@@ -10317,6 +10405,7 @@ pls
 plsu
 plurinational
 plusdensity
+plusn
 plut
 plutons
 plw
@@ -10385,6 +10474,7 @@ pnhw
 pnhwa
 pnhwm
 pnhws
+pnictogens
 pnin
 pnl
 pnlprm
@@ -10768,6 +10858,7 @@ psdm
 psdn
 psdo
 pseudocritical
+pseudocumene
 pseudosteady
 psf
 psfl
@@ -10983,6 +11074,7 @@ pyg
 pyr
 pyri
 pyritic
+pyrolysate
 pyrolysed
 pyroxenite
 pyw
@@ -11367,6 +11459,7 @@ qpsg
 qpsp
 qpt
 qpv
+qqq
 qr
 qra
 qralo
@@ -13131,6 +13224,7 @@ sdtu
 sdu
 sdum
 sdvw
+sealable
 sealbore
 sealevel
 searchanddiscovery
@@ -13825,6 +13919,7 @@ spl
 splays
 splicecontrollines
 spline
+splitless
 splw
 spm
 spmn
@@ -13966,6 +14061,7 @@ sriv
 srivo
 srlcp
 srlow
+srm
 srmb
 srmc
 srmh
@@ -14151,6 +14247,7 @@ stepnbr
 stepnum
 stepwise
 steradian
+steranes
 stereonet
 stetho
 stf
@@ -14273,11 +14370,15 @@ subns
 subparallel
 subperiod
 subsalt
+subsample
+subsampled
 subsea
 subsealevel
 subseries
 subsetname
 substage
+substituent
+substituents
 substroke
 subtended
 subtends
@@ -14357,6 +14458,7 @@ swfx
 swg
 swgp
 swgt
+swirr
 swld
 swm
 swmfl
@@ -14625,6 +14727,7 @@ teravolt
 teraweber
 terex
 terminatecontrollines
+terpanes
 terrawatt
 terreneuvian
 terrestric
@@ -14888,6 +14991,7 @@ tofs
 tohm
 toj
 tokelau
+toluol
 tommotian
 tonalite
 tonf
@@ -14981,6 +15085,7 @@ tqa
 tqfl
 tqgn
 tqls
+tqms
 tqsp
 tqst
 tqwv
@@ -15038,6 +15143,7 @@ trihazi
 triibc
 trilinear
 trimc
+trimethylbenzene
 tripintodepth
 tripintodepthwith
 tripinwirelineondrillpipetodepth
@@ -15061,6 +15167,7 @@ trivfi
 trivfiavg
 trivfiref
 trivfirefavg
+trivially
 trjmode
 trk
 trmgn
@@ -15527,6 +15634,7 @@ unpd
 unpg
 unpl
 unps
+unreactive
 unrecog
 unreferenced
 unsethanger
@@ -15780,6 +15888,7 @@ vhs
 viax
 vib
 viblat
+vibra
 vibro
 vibroseis
 vibtor
@@ -16325,6 +16434,7 @@ wtr
 wtrc
 wtrf
 wtrg
+wtrhin
 wts
 wtt
 wtvc
@@ -16471,6 +16581,8 @@ xqgsta
 xr
 xrbk
 xrco
+xrd
+xrf
 xrmi
 xrms
 xrwf
@@ -16537,6 +16649,8 @@ xxx
 xyai
 xyar
 xycrs
+xylene
+xylenes
 xyscalar
 xyzb
 xz
@@ -16755,6 +16869,15 @@ zł
 ​
 ‘third
 ‰
+₁₂
+₂
+₂ch
+₂chch
+₃
+₄ch₃
+₅ch₃
+₅h
+₆ch₃
 ₡
 ₦
 ₨
@@ -16772,5 +16895,6 @@ zł
 ₹
 ∆p
 −oh
+∼
 ﬂoor
 ﷼

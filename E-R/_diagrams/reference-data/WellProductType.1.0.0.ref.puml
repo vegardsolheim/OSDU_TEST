@@ -24,11 +24,14 @@ skinparam class {
 }
 package "WellProductType Referenced-by View" <<rectangle>>
 {
-class "<size:16>WellProductType</size>" as WellProductType <<reference-data>>
+class "<size:24>WellProductType</size>" as WellProductType <<reference-data>>
 left to right direction
 class "WellProductType" <<reference-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
+class "Sample" <<master-data>> {
+GrossFluidKindID
+}
 class "WellLicense" <<master-data>> {
 ApprovedTargetObjectiveProductIDs[]
 }

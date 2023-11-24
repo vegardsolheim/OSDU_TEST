@@ -50,6 +50,8 @@ Coring  →  GeoContexts[].GeoPoliticalEntityID
 EvaluationPlan  →  GeoContexts[].GeoPoliticalEntityID
 Field  →  GeoContexts[].GeoPoliticalEntityID
 FluidsProgram  →  GeoContexts[].GeoPoliticalEntityID
+GenericFacility  →  GeoContexts[].GeoPoliticalEntityID
+GenericSite  →  GeoContexts[].GeoPoliticalEntityID
 GeoPoliticalEntity  →  GeoContexts[].GeoPoliticalEntityID
 GeometricTargetSet  →  GeoContexts[].GeoPoliticalEntityID
 GravityMagneticAcquisitionSurvey  →  GeoContexts[].GeoPoliticalEntityID
@@ -71,6 +73,9 @@ Risk  →  GeoContexts[].GeoPoliticalEntityID
 RockSample  →  GeoContexts[].GeoPoliticalEntityID
 RockVolumeFeature  →  GeoContexts[].GeoPoliticalEntityID
 Sample  →  GeoContexts[].GeoPoliticalEntityID
+SampleAcquisitionJob  →  GeoContexts[].GeoPoliticalEntityID
+SampleChainOfCustodyEvent  →  GeoContexts[].GeoPoliticalEntityID
+SampleContainer  →  GeoContexts[].GeoPoliticalEntityID
 Seismic2DInterpretationSet  →  GeoContexts[].GeoPoliticalEntityID
 Seismic3DInterpretationSet  →  GeoContexts[].GeoPoliticalEntityID
 SeismicAcquisitionSurvey  →  GeoContexts[].GeoPoliticalEntityID
