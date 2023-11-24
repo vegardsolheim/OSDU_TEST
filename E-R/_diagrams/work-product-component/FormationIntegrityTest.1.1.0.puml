@@ -44,8 +44,6 @@ class "GeoPoliticalEntity" <<master-data>>
 "GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 class "HoleSection" <<master-data>>
 "FormationIntegrityTest" --> "1" "HoleSection" : "HoleSectionID"
-class "OperationsReport" <<master-data>>
-"FormationIntegrityTest" --> "1" "OperationsReport" : "OperationsReportID"
 class "Organisation" <<master-data>>
 abstract "NameAliases[]" <<nested array>>
 "FormationIntegrityTest" *-- "*" "NameAliases[]"
@@ -68,6 +66,8 @@ class "Well" <<master-data>>
 class "Wellbore" <<master-data>>
 "VerticalMeasurement" --> "1" "Wellbore" : "VerticalReferenceEntityID"
 "FormationIntegrityTest" --> "1" "Wellbore" : "WellboreID"
+class "WellOperationsReport" <<work-product-component>>
+"FormationIntegrityTest" --> "1" "WellOperationsReport" : "OperationsReportID"
 class "WellboreMarkerSet" <<work-product-component>>
 "FormationIntegrityTest" --> "1" "WellboreMarkerSet" : "WellboreMarkerID"
 class "WellboreTrajectory" <<work-product-component>>

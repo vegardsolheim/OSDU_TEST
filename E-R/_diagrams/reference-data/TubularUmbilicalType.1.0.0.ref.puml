@@ -27,13 +27,13 @@ package "TubularUmbilicalType Referenced-by View" <<rectangle>>
 class "<size:16>TubularUmbilicalType</size>" as TubularUmbilicalType <<reference-data>>
 left to right direction
 class "TubularUmbilicalType" <<reference-data>>
-package "work-product-component Entities" as WorkProductComponent <<frame>>
+package "master-data Entities" as MasterData <<frame>>
 {
-class "TubularUmbilical" <<work-product-component>> {
+class "TubularUmbilical" <<master-data>> {
 UmbilicalTypeID
 }
 }
-"WorkProductComponent" -->  "TubularUmbilicalType" 
+"MasterData" -->  "TubularUmbilicalType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "TubularUmbilicalType" -right-|>  "AbstractReferenceType"
 }

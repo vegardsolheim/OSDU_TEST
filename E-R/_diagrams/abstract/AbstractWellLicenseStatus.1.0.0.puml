@@ -1,0 +1,41 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "AbstractWellLicenseStatus Outgoing Relationships View" <<rectangle>>
+{
+abstract "<size:16>AbstractWellLicenseStatus</size>" as AbstractWellLicenseStatus <<abstract>>
+class "BusinessAssociate" <<master-data>>
+"AbstractWellLicenseStatus" --> "1" "BusinessAssociate" : "StatusAssignedByID"
+class "Well" <<master-data>>
+"AbstractWellLicenseStatus" --> "1" "Well" : "WellID"
+class "Wellbore" <<master-data>>
+"AbstractWellLicenseStatus" --> "1" "Wellbore" : "WellboreID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.LicenseStatusTypeID" → WellLicenseStatusType
+}
+"AbstractWellLicenseStatus" .up.> "Reference Data Relationships"
+}
+@enduml

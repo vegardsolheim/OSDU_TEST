@@ -27,6 +27,13 @@ package "UserProfile Referenced-by View" <<rectangle>>
 class "<size:16>UserProfile</size>" as UserProfile <<master-data>>
 left to right direction
 class "UserProfile" <<master-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractContactUserProfile" <<abstract>> {
+BusinessAssociate  →  Contacts[].UserProfileID
+WellOperationsReport  →  JobContact[].UserProfileID
+}
+}
 package "master-data Entities" as MasterData <<frame>>
 {
 class "Risk" <<master-data>> {
@@ -38,6 +45,7 @@ class "UserProfile" <<master-data>> {
 UserProfilePredecessorID
 }
 }
+"Abstract" -->  "UserProfile"
 "MasterData" -->  "UserProfile"
 abstract "AbstractMaster" <<Abstraction>>
 "UserProfile" -right-|>  "AbstractMaster"

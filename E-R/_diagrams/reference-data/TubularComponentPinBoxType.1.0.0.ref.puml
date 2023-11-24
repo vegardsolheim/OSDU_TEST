@@ -27,13 +27,13 @@ package "TubularComponentPinBoxType Referenced-by View" <<rectangle>>
 class "<size:16>TubularComponentPinBoxType</size>" as TubularComponentPinBoxType <<reference-data>>
 left to right direction
 class "TubularComponentPinBoxType" <<reference-data>>
-package "work-product-component Entities" as WorkProductComponent <<frame>>
+package "master-data Entities" as MasterData <<frame>>
 {
-class "TubularComponent" <<work-product-component>> {
+class "TubularComponent" <<master-data>> {
 TubularComponentBoxPinConfigID
 }
 }
-"WorkProductComponent" -->  "TubularComponentPinBoxType" 
+"MasterData" -->  "TubularComponentPinBoxType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "TubularComponentPinBoxType" -right-|>  "AbstractReferenceType"
 }

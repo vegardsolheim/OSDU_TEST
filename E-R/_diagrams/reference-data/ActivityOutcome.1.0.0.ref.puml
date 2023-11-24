@@ -27,14 +27,14 @@ package "ActivityOutcome Referenced-by View" <<rectangle>>
 class "<size:16>ActivityOutcome</size>" as ActivityOutcome <<reference-data>>
 left to right direction
 class "ActivityOutcome" <<reference-data>>
-package "master-data Entities" as MasterData <<frame>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
-class "OperationsReport" <<master-data>> {
+class "WellOperationsReport" <<work-product-component>> {
 DrillActivity[].ActivityOutcomeID
 OperationsActivity[].ActivityOutcomeID
 }
 }
-"MasterData" -->  "ActivityOutcome" 
+"WorkProductComponent" -->  "ActivityOutcome"
 abstract "AbstractReferenceType" <<Abstraction>>
 "ActivityOutcome" -right-|>  "AbstractReferenceType"
 }

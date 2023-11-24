@@ -159,6 +159,7 @@ Used to describe the type of tubular umbilical.
 | Referred to by | [TubularUmbilical.1.0.0](../work-product-component/TubularUmbilical.1.0.0.md) | UmbilicalTypeID | one |  |
 | Referred to by | [TubularUmbilical.1.1.0](../work-product-component/TubularUmbilical.1.1.0.md) | UmbilicalTypeID | one |  |
 | Referred to by | [TubularUmbilical.1.2.0](../work-product-component/TubularUmbilical.1.2.0.md) | UmbilicalTypeID | one |  |
+| Referred to by | [TubularUmbilical.2.0.0](../master-data/TubularUmbilical.2.0.0.md) | UmbilicalTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -1,0 +1,140 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/TubularUmbilical.2.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TubularUmbilical",
+  "description": "An umbilical is any control, power or sensor cable or tube run through an outlet on the wellhead down to a particular receptacle on a downhole component (power or hydraulic line) or simply to a specific depth (sensors). Examples include Gas lift injection tube, Subsea valve control line, ESP power cable, iWire for external gauges, external Fiber Optic Sensor cable. Umbilicals are run outside of the casing or completion assembly and are typically attached by clamps. Umbilicals are run in hole same time as the host assembly. Casing Umbilicals may be cemented in place e.g. Fiber Optic.",
+  "type": "object",
+  "x-osdu-superseding-kind": "osdu:wks:work-product-component--TubularUmbilical:1.2.0",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.2.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "The name of the tubular umbilical.",
+          "example": "0.75\" Fiber Optic Line"
+        },
+        "ParentWellboreID": {
+          "type": "string",
+          "title": "Parent Wellbore Identifier",
+          "description": "Identifier of the Parent Wellbore",
+          "example": "namespace:master-data--Wellbore:11000091175501:",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ParentAssemblyID": {
+          "type": "string",
+          "title": "Parent Tubular Assembly Identifier",
+          "description": "Identifier of the Parent Tubular Assembly",
+          "example": "namespace:master-data--TubularAssembly:11000091175501.7inProd:",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ConnectedTubularComponentID": {
+          "type": "string",
+          "title": "Parent Tubular Component",
+          "description": "Identifier of the Tubular Component that the Umbilical is connected to.",
+          "example": "namespace:master-data--TubularComponent:11000091175501.7inProd.7inCsgJt:",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-TubularComponent:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "WellheadOutletKeyID": {
+          "type": "string",
+          "title": "WellHead Outlet Identifier",
+          "description": "Identifier of the Wellhead Outlet the Umbilical is connected to"
+        },
+        "UmbilicalTypeID": {
+          "type": "string",
+          "title": "Umbilical Type Identifier",
+          "description": "Identifier of the Umbilical Type",
+          "example": "namespace:reference-data--TubularUmbilicalType:Gauge:",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularUmbilicalType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "Cut": {
+          "type": "boolean",
+          "title": "Cut",
+          "description": "Flag describing the existence of a cut (accidentally or intentionally) in the line",
+          "example": false
+        },
+        "CutDate": {
+          "type": "string",
+          "title": "Cut Date",
+          "description": "The date the cut has happened",
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime"
+        },
+        "CutMD": {
+          "type": "number",
+          "title": "Cut Measured Depth",
+          "description": "Measured Depth at which the cut has happened",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "ServiceTypeID": {
+          "type": "string",
+          "title": "Service Type Identifier",
+          "description": "Identifier of the Type of Service the umbilical is facilitating",
+          "example": "namespace:reference-data--TubularUmbilicalServiceType:StandardService:",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularUmbilicalServiceType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "Description": {
+          "type": "string",
+          "title": "Description",
+          "description": "Description",
+          "example": "Fiber optic sensor cable cemented behind casing"
+        },
+        "Model": {
+          "type": "string",
+          "title": "Model",
+          "description": "Model Name/Number",
+          "example": "HeatView"
+        },
+        "ManufacturerID": {
+          "type": "string",
+          "title": "Manufacturer Identifier",
+          "description": "Unique identifier for the manufacturer of this umbilical.",
+          "example": "namespace:master-data--Organisation:SLB:",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "Size": {
+          "type": "number",
+          "title": "Size",
+          "description": "Size (diameter) of the umbilical line",
+          "example": "0.750 in",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "Length": {
+          "type": "number",
+          "title": "Length",
+          "description": "Length of the umbilical line",
+          "example": "1500 m",
+          "x-osdu-frame-of-reference": "UOM:length"
+        }
+      },
+      "required": [
+        "ParentWellboreID",
+        "ParentAssemblyID",
+        "ConnectedTubularComponentID"
+      ]
+    }
+  ]
+}

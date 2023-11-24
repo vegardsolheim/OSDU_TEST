@@ -191,9 +191,12 @@ A section of a wellbore of a constant diameter
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [BHARun.1.0.0](BHARun.1.0.0.md) | HoleSectionID | one |  |
 | Referred to by | [BHARun.1.1.0](BHARun.1.1.0.md) | HoleSectionID | one |  |
+| Referred to by | [BHARun.1.2.0](BHARun.1.2.0.md) | HoleSectionID | one |  |
 | Referred to by | [CasingDesign.1.0.0](CasingDesign.1.0.0.md) | HoleSectionID | one |  |
 | Referred to by | [CasingDesign.1.1.0](CasingDesign.1.1.0.md) | HoleSectionID | one |  |
+| Referred to by | [CasingDesign.1.2.0](CasingDesign.1.2.0.md) | HoleSectionID | one |  |
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | HoleSectionID | one |  |
+| Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | HoleSectionID | one |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
@@ -203,6 +206,7 @@ A section of a wellbore of a constant diameter
 | Referred to by | [EvaluationPlan.1.1.0](EvaluationPlan.1.1.0.md) | ReservoirEvaluations[].HoleSectionID | many (as array) |  |
 | Referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | FluidIntervals[].HoleSectionID | many (as array) |  |
 | Referred to by | [FluidsProgram.1.1.0](FluidsProgram.1.1.0.md) | FluidIntervals[].HoleSectionID | many (as array) |  |
+| Referred to by | [FluidsProgram.1.2.0](FluidsProgram.1.2.0.md) | FluidIntervals[].HoleSectionID | many (as array) |  |
 | Referred to by | [FormationIntegrityTest.1.0.0](../work-product-component/FormationIntegrityTest.1.0.0.md) | HoleSectionID | one |  |
 | Referred to by | [FormationIntegrityTest.1.1.0](../work-product-component/FormationIntegrityTest.1.1.0.md) | HoleSectionID | one |  |
 | Referred to by | [FormationIntegrityTest.1.2.0](../work-product-component/FormationIntegrityTest.1.2.0.md) | HoleSectionID | one |  |
@@ -217,6 +221,7 @@ A section of a wellbore of a constant diameter
 | Referred to by | [RigUtilization.1.1.0](RigUtilization.1.1.0.md) | HoleSectionId | one |  |
 | Referred to by | [WellboreArchitecture.1.0.0](WellboreArchitecture.1.0.0.md) | HoleSectionIDs[] | many (as array) |  |
 | Referred to by | [WellboreArchitecture.1.1.0](WellboreArchitecture.1.1.0.md) | HoleSectionIDs[] | many (as array) |  |
+| Referred to by | [WellboreArchitecture.1.2.0](WellboreArchitecture.1.2.0.md) | HoleSectionIDs[] | many (as array) |  |
 | Referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | HoleSectionID | one |  |
 | Referred to by | [WellPlanningWellbore.1.1.0](WellPlanningWellbore.1.1.0.md) | HoleSectionID | one |  |
 

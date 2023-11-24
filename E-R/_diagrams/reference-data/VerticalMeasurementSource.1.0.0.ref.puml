@@ -47,6 +47,7 @@ SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementSourceID
 SurveyProgram  →  VerticalMeasurement.VerticalMeasurementSourceID
 TubularAssembly  →  VerticalMeasurement.VerticalMeasurementSourceID
 Well  →  VerticalMeasurements[].VerticalMeasurementSourceID
+WellLicense  →  VerticalMeasurement.VerticalMeasurementSourceID
 WellLog  →  SeismicReferenceElevation.VerticalMeasurementSourceID
 WellLog  →  VerticalMeasurement.VerticalMeasurementSourceID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalMeasurementSourceID
