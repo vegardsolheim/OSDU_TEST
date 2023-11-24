@@ -18,10 +18,7 @@
       "type": "object",
       "priority": [
         {
-          "path": "data.SpatialArea"
-        },
-        {
-          "path": "data.SpatialPoint"
+          "path": "data.SpatialLocation"
         }
       ]
     }

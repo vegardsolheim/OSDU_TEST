@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# GenericSite [Status: Pending]
+# GenericSite [Status: Accepted]
 A location of interest classified by a site type, for example an outcrop, where a sample has been acquired.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--GenericSite:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [GenericSite.1.0.0.xlsx](../../Proposals/master-data/GenericSite.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GenericSite.1.0.0.json](../../Authoring/master-data/GenericSite.1.0.0.json)
