@@ -1156,10 +1156,9 @@
       },
       "data": {
         "Name": "Combustion",
-        "Description": "Total Organic Carbon (TOC) measured using a combusion method that is not pyrolysis. Usually the results also include sulfur and inorganic carbon. This is used in both organic chemistry and analytical chemistry to determine the elemental composition (more precisely empirical formula) of a pure organic compound by combusting the sample under conditions where the resulting combustion products can be quantitatively analyzed. LECO is a common method. (Note that HAWK is not ElementalComposition; Please use Pyrolysis.Bulk for HAWK analysis including TOC.)",
+        "Description": "Total Organic Carbon (TOC) measured using a combustion method that is not pyrolysis. Usually the results also include sulfur and inorganic carbon. This is used in both organic chemistry and analytical chemistry to determine the elemental composition (more precisely empirical formula) of a pure organic compound by combusting the sample under conditions where the resulting combustion products can be quantitatively analyzed. LECO is a common method. (Note that HAWK is not ElementalComposition; Please use Pyrolysis.Bulk for HAWK analysis including TOC.)",
         "Code": "Combustion",
-        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
-        "CommitDate": "2023-11-24T14:54:03+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1480,10 +1479,9 @@
       },
       "data": {
         "Name": "Sulfur Detection",
-        "Description": "Relative abundance sulfur-bearing hydrocarbon compounds by injecting microliter volumes ofof an oil or extract into a split/splitless injector of a gas chromatograph (GC).  A capillary column is used to provide separation of the  for detection by a flame photometric detector (FPD).",
+        "Description": "Relative abundance sulfur-bearing hydrocarbon compounds by injecting microliter volumes of an oil or extract into a split/splitless injector of a gas chromatograph (GC).  A capillary column is used to provide separation of the  for detection by a flame photometric detector (FPD).",
         "Code": "SulfurDetection",
-        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
-        "CommitDate": "2023-11-24T14:54:03+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1939,10 +1937,9 @@
       },
       "data": {
         "Name": "Thermal",
-        "Description": "Measurements of basic thermal physical properties including thermal expansion coefficent, specific heat, and thermal conductivity. ",
+        "Description": "Measurements of basic thermal physical properties including thermal expansion coefficient, specific heat, and thermal conductivity. ",
         "Code": "Thermal",
-        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
-        "CommitDate": "2023-11-24T14:54:03+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -2263,10 +2260,9 @@
       },
       "data": {
         "Name": "Kinetics",
-        "Description": "Pyrolysis laboratory measurements using instruments like Microscale Sealed Vessel (MSSV) and Source Rock Analyzer (SRA) are modelled to estimate the distributon of activation energy and frequency factors in immature source rocks samples for use in estimating hydrocarbon yield. ",
+        "Description": "Pyrolysis laboratory measurements using instruments like Microscale Sealed Vessel (MSSV) and Source Rock Analyzer (SRA) are modelled to estimate the distribution of activation energy and frequency factors in immature source rocks samples for use in estimating hydrocarbon yield. ",
         "Code": "Kinetics",
-        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
-        "CommitDate": "2023-11-24T14:54:03+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -2290,10 +2286,9 @@
       },
       "data": {
         "Name": "Steady State",
-        "Description": "Calculated using Darcy's law.  It assumes the stauration profile is homogeneous with the same pressure drop in each phrase. ",
+        "Description": "Calculated using Darcy's law.  It assumes the saturation profile is homogeneous with the same pressure drop in each phrase. ",
         "Code": "SteadyState",
-        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
-        "CommitDate": "2023-11-24T14:54:03+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -2587,10 +2582,9 @@
       },
       "data": {
         "Name": "Amott-Harvey",
-        "Description": "Experiment which measures the interaction between two fluids and the rock sample surface by comparing the spontaneous imbitition of the two fluids ",
+        "Description": "Experiment which measures the interaction between two fluids and the rock sample surface by comparing the spontaneous imbibition of the two fluids ",
         "Code": "Amott%2DHarvey",
-        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
-        "CommitDate": "2023-11-24T14:54:03+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA No SHA yet."
       }
     },
     {

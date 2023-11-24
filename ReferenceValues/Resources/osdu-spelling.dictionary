@@ -394,6 +394,7 @@ alhix
 alhiy
 alkalinity
 alkane
+alkanes
 alkhalifah
 alluvium
 alperovitch
@@ -538,6 +539,7 @@ aocb
 aoco
 aoff
 aoid
+aom
 aooo
 aopr
 aore
@@ -1457,6 +1459,7 @@ britllx
 brko
 brl
 brn
+brokenup
 brookite
 brop
 brq
@@ -3276,6 +3279,7 @@ desilter
 desl
 desn
 desnity
+desorption
 desp
 despiked
 detonateperforatingcharges
@@ -3401,9 +3405,11 @@ diachronous
 diag
 diagenetic
 diagnstic
+diagrammatic
 diam
 diametral
 diamictite
+diamondoid
 diapir
 diapirs
 diaseal
@@ -3422,6 +3428,7 @@ differencing
 differental
 diffpres
 diffpress
+diffracted
 diffractions
 diffusivity
 difp
@@ -3429,6 +3436,7 @@ difv
 dih
 dihv
 diin
+dilatancy
 dimater
 dimensionless
 dimethylbenzene
@@ -3975,6 +3983,7 @@ dumd
 dumm
 dummytubinghangerrun
 dumpc
+dusbm
 dv
 dvamp
 dvc
@@ -6602,6 +6611,7 @@ htfd
 htfs
 htft
 htg
+htgc
 hthc
 hthn
 htho
@@ -6766,6 +6776,8 @@ ichnofauna
 icid
 icm
 icmintplt
+icp
+icpms
 icr
 ics
 icv
@@ -6972,11 +6984,13 @@ indexer
 indic
 induan
 inductance
+inductively
 indvar
 indx
 inel
 inelasic
 inelastic
+inertinite
 inesuf
 infd
 inflatecasingpacker
@@ -7372,6 +7386,7 @@ kecho
 kellybushing
 kelvins
 kerogen
+kerogens
 keyseat
 kf
 kfac
@@ -7688,6 +7703,7 @@ ldtl
 ldts
 ldum
 leakoff
+leco
 ledn
 lempel
 lempira
@@ -7769,6 +7785,7 @@ litholog
 lithologic
 lithological
 lithologically
+lithologies
 lithology
 lithorop
 lithoset
@@ -8052,6 +8069,7 @@ m
 maars
 maarten
 maastrichtian
+macerals
 macrofossil
 macropalaeontology
 macrotidal
@@ -8315,6 +8333,7 @@ metharbsmp
 methr
 methylbutane
 methylcyclohexane
+methylcyclohexanes
 methylcyclopentane
 methylheptane
 methylhexane
@@ -8431,6 +8450,7 @@ micropound
 microradian
 microresistivity
 microsand
+microscale
 microscopy
 microsiemens
 microsphere
@@ -8810,6 +8830,7 @@ mspp
 msps
 mss
 mssp
+mssv
 mssw
 mst
 mstc
@@ -9045,6 +9066,7 @@ nanovolt
 nanowatt
 nanoweber
 naphtha
+naphthalenes
 naphthenate
 napi
 nasir
@@ -10197,6 +10219,7 @@ phc
 phd
 phdi
 phds
+phenanthrenes
 phex
 phfama
 phfamp
@@ -10234,6 +10257,7 @@ phosphatic
 phosphorite
 photoactive
 photoionisation
+photometric
 photomicrograph
 php
 phpa
@@ -11050,6 +11074,7 @@ pyg
 pyr
 pyri
 pyritic
+pyrolysate
 pyrolysed
 pyroxenite
 pyw
@@ -13894,6 +13919,7 @@ spl
 splays
 splicecontrollines
 spline
+splitless
 splw
 spm
 spmn
@@ -14035,6 +14061,7 @@ sriv
 srivo
 srlcp
 srlow
+srm
 srmb
 srmc
 srmh
@@ -14220,6 +14247,7 @@ stepnbr
 stepnum
 stepwise
 steradian
+steranes
 stereonet
 stetho
 stf
@@ -14699,6 +14727,7 @@ teravolt
 teraweber
 terex
 terminatecontrollines
+terpanes
 terrawatt
 terreneuvian
 terrestric
@@ -15056,6 +15085,7 @@ tqa
 tqfl
 tqgn
 tqls
+tqms
 tqsp
 tqst
 tqwv
@@ -16552,6 +16582,7 @@ xr
 xrbk
 xrco
 xrd
+xrf
 xrmi
 xrms
 xrwf
@@ -16866,34 +16897,3 @@ zł
 −oh
 ﬂoor
 ﷼
-alkanes
-aom
-brokenup
-desorption
-diagrammatic
-diamondoid
-diffracted
-dilatancy
-dusbm
-htgc
-icp
-icpms
-inductively
-inertinite
-kerogens
-leco
-lithologies
-macerals
-methylcyclohexanes
-microscale
-mssv
-naphthalenes
-phenanthrenes
-photometric
-pyrolysate
-splitless
-srm
-steranes
-terpanes
-tqms
-xrf
