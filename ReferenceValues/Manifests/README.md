@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2023-11-24T08:52:13+00:00 UTC**
+**Youngest commit date for all manifests: 2023-11-24T13:53:56+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -277,7 +277,7 @@ There are some interdependencies between different reference value types, which 
 |RockSampleType:1.0.0|OPEN|Published|25|`ad1bf0bf`|Committed|&rarr; [RockSampleType.1.0.0.xlsx](../Published/RockSampleType.1.0.0.xlsx)|&rarr; [RockSampleType.1.0.0.json](reference-data/OPEN/RockSampleType.1.0.0.json) [264]|<tt>2022&#8209;05&#8209;19T15:22:09</tt>|
 |SEGY-HeaderMappingTemplate:1.0.0|LOCAL|Published|8|`ad1bf0bf`|Committed|&rarr; [SEGY-HeaderMappingTemplate.1.0.0.xlsx](../Published/SEGY-HeaderMappingTemplate.1.0.0.xlsx)|&rarr; [SEGY-HeaderMappingTemplate.1.0.0.json](reference-data/LOCAL/SEGY-HeaderMappingTemplate.1.0.0.json) [266]|<tt>2022&#8209;10&#8209;26T10:27:17</tt>|
 |SampleAcquisitionType:1.0.0|OPEN|Authoring|10|`720d9ab7`|Committed|&rarr; [SampleAcquisitionType.1.0.0.xlsx](../Authoring/SampleAcquisitionType.1.0.0.xlsx)|&rarr; [SampleAcquisitionType.1.0.0.json](reference-data/OPEN/SampleAcquisitionType.1.0.0.json) [267]|<tt>2023&#8209;11&#8209;23T13:21:12</tt>|
-|SampleAnalysisFamily:1.0.0|OPEN|Authoring|11|`ab27b1ec`|Committed|&rarr; [SampleAnalysisFamily.1.0.0.xlsx](../Authoring/SampleAnalysisFamily.1.0.0.xlsx)|&rarr; [SampleAnalysisFamily.1.0.0.json](reference-data/OPEN/SampleAnalysisFamily.1.0.0.json) [268]|<tt>2023&#8209;10&#8209;11T13:33:25</tt>|
+|SampleAnalysisFamily:1.0.0|OPEN|Authoring|26|`39431c7e`|Committed|&rarr; [SampleAnalysisFamily.1.0.0.xlsx](../Authoring/SampleAnalysisFamily.1.0.0.xlsx)|&rarr; [SampleAnalysisFamily.1.0.0.json](reference-data/OPEN/SampleAnalysisFamily.1.0.0.json) [268]|<tt>2023&#8209;11&#8209;24T13:53:56</tt>|
 |SampleAnalysisSubFamily:1.0.0|OPEN|Authoring|40|`8921324a`|Committed|&rarr; [SampleAnalysisSubFamily.1.0.0.xlsx](../Authoring/SampleAnalysisSubFamily.1.0.0.xlsx)|&rarr; [SampleAnalysisSubFamily.1.0.0.json](reference-data/OPEN/SampleAnalysisSubFamily.1.0.0.json) [269]|<tt>2023&#8209;10&#8209;06T07:08:51</tt>|
 |SampleAnalysisType:1.0.0|OPEN|Authoring|49|`ab27b1ec`|Committed|&rarr; [SampleAnalysisType.1.0.0.xlsx](../Authoring/SampleAnalysisType.1.0.0.xlsx)|&rarr; [SampleAnalysisType.1.0.0.json](reference-data/OPEN/SampleAnalysisType.1.0.0.json) [270]|<tt>2023&#8209;10&#8209;11T13:33:25</tt>|
 |SampleCompositionComponent:1.0.0|OPEN|Authoring|85|`c4fa9a2d`|Committed|&rarr; [SampleCompositionComponent.1.0.0.xlsx](../Authoring/SampleCompositionComponent.1.0.0.xlsx)|&rarr; [SampleCompositionComponent.1.0.0.json](reference-data/OPEN/SampleCompositionComponent.1.0.0.json) [271]|<tt>2023&#8209;11&#8209;23T19:28:39</tt>|
