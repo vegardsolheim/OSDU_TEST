@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/SampleAcquisitionJob.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Sample Acquisition Job",
@@ -10,7 +10,7 @@
       "type": "string",
       "priority": [
         {
-          "path": "data.Name"
+          "path": "data.ProjectName"
         }
       ]
     },
@@ -28,6 +28,12 @@
       "$ref": "../abstract/AbstractMaster.1.2.0.json"
     },
     {
+      "$ref": "../abstract/AbstractProject.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractProjectActivity.1.2.0.json"
+    },
+    {
       "type": "object",
       "properties": {
         "ReferenceJobNumber": {
@@ -39,11 +45,6 @@
           "type": "string",
           "title": "Job Type ID",
           "description": "Free form text to specify the type of the sample acquisition job"
-        },
-        "SampleAcquisitionJobSpecifications": {
-          "$ref": "../abstract/AbstractProject.1.0.0.json",
-          "title": "Sample Acquisition Job Specifications",
-          "description": "Contains details inherited from AbstractProject about the sample acquisition job date, service company and location"
         }
       }
     }

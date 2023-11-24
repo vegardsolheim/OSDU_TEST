@@ -1395,21 +1395,32 @@
     "data.TechnicalAssurances[].Reviewers[]": "flattened",
     "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
-    "data.SampleAcquisitionJobSpecifications.ProjectNames[]": "object",
-    "data.SampleAcquisitionJobSpecifications.FundsAuthorizations[]": "nested",
-    "data.SampleAcquisitionJobSpecifications.Contractors[]": "nested",
-    "data.SampleAcquisitionJobSpecifications.Personnel[]": "flattened",
-    "data.SampleAcquisitionJobSpecifications.ProjectSpecifications[]": "flattened",
-    "data.SampleAcquisitionJobSpecifications.ProjectStates[]": "flattened"
+    "data.ProjectNames[]": "object",
+    "data.FundsAuthorizations[]": "nested",
+    "data.Contractors[]": "nested",
+    "data.Personnel[]": "flattened",
+    "data.ProjectSpecifications[]": "flattened",
+    "data.ProjectStates[]": "flattened",
+    "data.Parameters[]": "nested",
+    "data.Parameters[].Keys[]": "object",
+    "data.ActivityStates[]": "flattened"
   },
   "osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
     "data.Remarks[]": "object"
   },
   "osdu:wks:master-data--SampleContainer:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
     "data.ContainerCertifications[]": "object"
   },
   "osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0": {

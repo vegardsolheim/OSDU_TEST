@@ -49,6 +49,8 @@ Coring  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 EvaluationPlan  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Field  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 FluidsProgram  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+GenericFacility  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+GenericSite  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 GeoPoliticalEntity  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 GeometricTargetSet  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 GravityMagneticAcquisitionSurvey  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
@@ -70,6 +72,9 @@ Risk  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 RockSample  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 RockVolumeFeature  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Sample  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+SampleAcquisitionJob  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+SampleChainOfCustodyEvent  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+SampleContainer  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Seismic2DInterpretationSet  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Seismic3DInterpretationSet  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 SeismicAcquisitionSurvey  →  SpatialLocation.QualitativeSpatialAccuracyTypeID

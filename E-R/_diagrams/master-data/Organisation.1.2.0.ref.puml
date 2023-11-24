@@ -44,6 +44,10 @@ BusinessAssociate  →  Contacts[].OrganisationID
 WellOperationsReport  →  JobContact[].OrganisationID
 }
 abstract "AbstractFacility" <<abstract>> {
+GenericFacility  →  CurrentOperatorID
+GenericFacility  →  DataSourceOrganisationID
+GenericFacility  →  FacilityOperators[].FacilityOperatorOrganisationID
+GenericFacility  →  InitialOperatorID
 IsolatedInterval  →  CurrentOperatorID
 IsolatedInterval  →  DataSourceOrganisationID
 IsolatedInterval  →  FacilityOperators[].FacilityOperatorOrganisationID
@@ -96,6 +100,10 @@ Field  →  NameAliases[].DefinitionOrganisationID
 Field  →  TechnicalAssurances[].Reviewers[].OrganisationID
 FluidsProgram  →  NameAliases[].DefinitionOrganisationID
 FluidsProgram  →  TechnicalAssurances[].Reviewers[].OrganisationID
+GenericFacility  →  NameAliases[].DefinitionOrganisationID
+GenericFacility  →  TechnicalAssurances[].Reviewers[].OrganisationID
+GenericSite  →  NameAliases[].DefinitionOrganisationID
+GenericSite  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GeoPoliticalEntity  →  NameAliases[].DefinitionOrganisationID
 GeoPoliticalEntity  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GeometricTargetSet  →  NameAliases[].DefinitionOrganisationID
@@ -138,6 +146,12 @@ RockVolumeFeature  →  NameAliases[].DefinitionOrganisationID
 RockVolumeFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Sample  →  NameAliases[].DefinitionOrganisationID
 Sample  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SampleAcquisitionJob  →  NameAliases[].DefinitionOrganisationID
+SampleAcquisitionJob  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SampleChainOfCustodyEvent  →  NameAliases[].DefinitionOrganisationID
+SampleChainOfCustodyEvent  →  TechnicalAssurances[].Reviewers[].OrganisationID
+SampleContainer  →  NameAliases[].DefinitionOrganisationID
+SampleContainer  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Seismic2DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Seismic3DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
@@ -207,6 +221,9 @@ GravityMagneticAcquisitionSurvey  →  Personnel[].CompanyOrganisationID
 RigUtilization  →  Contractors[].ContractorOrganisationID
 RigUtilization  →  Operator
 RigUtilization  →  Personnel[].CompanyOrganisationID
+SampleAcquisitionJob  →  Contractors[].ContractorOrganisationID
+SampleAcquisitionJob  →  Operator
+SampleAcquisitionJob  →  Personnel[].CompanyOrganisationID
 Seismic2DInterpretationSet  →  Contractors[].ContractorOrganisationID
 Seismic2DInterpretationSet  →  Operator
 Seismic2DInterpretationSet  →  Personnel[].CompanyOrganisationID
@@ -313,6 +330,7 @@ CoordinateTransformation  →  NameAlias[].DefinitionOrganisationID
 CorePreservationType  →  NameAlias[].DefinitionOrganisationID
 Currency  →  NameAlias[].DefinitionOrganisationID
 CurveSampleType  →  NameAlias[].DefinitionOrganisationID
+CustodyEventType  →  NameAlias[].DefinitionOrganisationID
 DataGovernanceRoleType  →  NameAlias[].DefinitionOrganisationID
 DataQualityRule  →  NameAlias[].DefinitionOrganisationID
 DataQualityRuleSet  →  NameAlias[].DefinitionOrganisationID
@@ -405,6 +423,7 @@ MarkerPropertyType  →  NameAlias[].DefinitionOrganisationID
 MarkerType  →  NameAlias[].DefinitionOrganisationID
 MudBaseType  →  NameAlias[].DefinitionOrganisationID
 MudClass  →  NameAlias[].DefinitionOrganisationID
+MudTracerType  →  NameAlias[].DefinitionOrganisationID
 OAuth2FlowType  →  NameAlias[].DefinitionOrganisationID
 OSDUJsonExtensions  →  NameAlias[].DefinitionOrganisationID
 OSDURegion  →  NameAlias[].DefinitionOrganisationID
@@ -491,11 +510,20 @@ RockImageType  →  NameAlias[].DefinitionOrganisationID
 RockSampleAnalysisType  →  NameAlias[].DefinitionOrganisationID
 RockSampleType  →  NameAlias[].DefinitionOrganisationID
 SEGY-HeaderMappingTemplate  →  NameAlias[].DefinitionOrganisationID
+SampleAcquisitionType  →  NameAlias[].DefinitionOrganisationID
 SampleAnalysisFamily  →  NameAlias[].DefinitionOrganisationID
 SampleAnalysisSubFamily  →  NameAlias[].DefinitionOrganisationID
 SampleAnalysisType  →  NameAlias[].DefinitionOrganisationID
+SampleCompositionComponent  →  NameAlias[].DefinitionOrganisationID
+SampleContainerServiceType  →  NameAlias[].DefinitionOrganisationID
+SampleContainerType  →  NameAlias[].DefinitionOrganisationID
 SampleOrientationType  →  NameAlias[].DefinitionOrganisationID
+SampleOriginType  →  NameAlias[].DefinitionOrganisationID
+SamplePreparationMethod  →  NameAlias[].DefinitionOrganisationID
+SamplePreparationType  →  NameAlias[].DefinitionOrganisationID
+SampleType  →  NameAlias[].DefinitionOrganisationID
 SamplesAnalysisCategoryTag  →  NameAlias[].DefinitionOrganisationID
+SamplingPointType  →  NameAlias[].DefinitionOrganisationID
 SatelliteGeometry  →  NameAlias[].DefinitionOrganisationID
 SatelliteMission  →  NameAlias[].DefinitionOrganisationID
 SaturationMethodType  →  NameAlias[].DefinitionOrganisationID
@@ -527,6 +555,7 @@ SeismicWaveType  →  NameAlias[].DefinitionOrganisationID
 SequenceStratigraphicSchemaType  →  NameAlias[].DefinitionOrganisationID
 SequenceStratigraphySurfaceType  →  NameAlias[].DefinitionOrganisationID
 SidewallCoreType  →  NameAlias[].DefinitionOrganisationID
+SiteType  →  NameAlias[].DefinitionOrganisationID
 SoilGasAnalysisType  →  NameAlias[].DefinitionOrganisationID
 SoilGasApplication  →  NameAlias[].DefinitionOrganisationID
 SoilGasSamplingMethod  →  NameAlias[].DefinitionOrganisationID
@@ -613,6 +642,8 @@ abstract "AbstractStorageLocation" <<abstract>> {
 PhysicalMedia  →  CurrentStorageLocation.StorageOrganisationID
 PhysicalMedia  →  PreviousStorageLocations[].StorageOrganisationID
 RockSample  →  SampleStorageLocations[].StorageOrganisationID
+SampleChainOfCustodyEvent  →  CurrentStorageLocation.StorageOrganisationID
+SampleChainOfCustodyEvent  →  PreviousStorageLocation.StorageOrganisationID
 }
 abstract "AbstractTechnicalAssurance" <<abstract>> {
 GenericWorkProductComponent  →  TechnicalAssurances[].Reviewers[].OrganisationID
@@ -806,6 +837,17 @@ AffectedPersonnel
 }
 class "RockSample" <<master-data>> {
 SampleOwnerID
+}
+class "Sample" <<master-data>> {
+CollectionServiceCompanyID
+HandlingServiceCompanyID
+}
+class "SampleChainOfCustodyEvent" <<master-data>> {
+CustodyEventLocationID
+}
+class "SampleContainer" <<master-data>> {
+ManufacturerID
+OwnerID
 }
 class "SurveyProgram" <<master-data>> {
 SurveySections[].SurveyCompanyID

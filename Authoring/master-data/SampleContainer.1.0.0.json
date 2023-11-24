@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/SampleContainer.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Sample Container",
@@ -28,18 +28,20 @@
   },
   "allOf": [
     {
-      "$ref": "../abstract/AbstractMaster.1.1.0.json"
-    },
-    {
-      "$ref": "../abstract/AbstractMaster.1.0.0.json"
+      "$ref": "../abstract/AbstractMaster.1.2.0.json"
     },
     {
       "type": "object",
       "properties": {
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "The name of the container."
+        },
         "ManufacturerID": {
           "type": "string",
           "title": "Manufacturer ID",
-          "description": "The make or manufacturer of the sample container",
+          "description": "The make or manufacturer of the sample container.",
           "example": "namespace:master-data--Organisation:7dd54874-46de-5ec1-a358-5a0d8abf5242:",
           "x-osdu-attribution-authority": "OpenGroup",
           "x-osdu-attribution-publication": "OSDU",

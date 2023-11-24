@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/Sample.2.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Sample",
@@ -10,7 +10,7 @@
       "type": "string",
       "priority": [
         {
-          "path": "data.Name"
+          "path": "data.SampleName"
         }
       ]
     },
@@ -26,9 +26,6 @@
   "allOf": [
     {
       "$ref": "../abstract/AbstractMaster.1.2.0.json"
-    },
-    {
-      "$ref": "../abstract/AbstractMaster.1.0.0.json"
     },
     {
       "type": "object",

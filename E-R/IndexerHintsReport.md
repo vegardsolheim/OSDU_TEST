@@ -1091,8 +1091,6 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--Sample:2.0.0](master-data/Sample.2.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Sample:2.0.0](master-data/Sample.2.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Sample:2.0.0](master-data/Sample.2.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
-|&rarr; [osdu:wks:master-data--Sample:2.0.0](master-data/Sample.2.0.0.md)|data.NameAliases[]|nested|-|
-|&rarr; [osdu:wks:master-data--Sample:2.0.0](master-data/Sample.2.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--Sample:2.0.0](master-data/Sample.2.0.0.md)|data.SampleAcquisition.Remarks[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Sample:2.0.0](master-data/Sample.2.0.0.md)|data.Remarks[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Sample:2.0.0](master-data/Sample.2.0.0.md)|data.RecombinationSpecification.TargetSampleComposition[]|object (default)|-|
@@ -1106,21 +1104,28 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--SampleAcquisitionJob:1.0.0](master-data/SampleAcquisitionJob.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
 |&rarr; [osdu:wks:master-data--SampleAcquisitionJob:1.0.0](master-data/SampleAcquisitionJob.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--SampleAcquisitionJob:1.0.0](master-data/SampleAcquisitionJob.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
-|&rarr; [osdu:wks:master-data--SampleAcquisitionJob:1.0.0](master-data/SampleAcquisitionJob.1.0.0.md)|data.SampleAcquisitionJobSpecifications.ProjectNames[]|object (default)|Deprecated|
-|&rarr; [osdu:wks:master-data--SampleAcquisitionJob:1.0.0](master-data/SampleAcquisitionJob.1.0.0.md)|data.SampleAcquisitionJobSpecifications.FundsAuthorizations[]|nested|-|
-|&rarr; [osdu:wks:master-data--SampleAcquisitionJob:1.0.0](master-data/SampleAcquisitionJob.1.0.0.md)|data.SampleAcquisitionJobSpecifications.Contractors[]|nested|-|
-|&rarr; [osdu:wks:master-data--SampleAcquisitionJob:1.0.0](master-data/SampleAcquisitionJob.1.0.0.md)|data.SampleAcquisitionJobSpecifications.Personnel[]|flattened|-|
-|&rarr; [osdu:wks:master-data--SampleAcquisitionJob:1.0.0](master-data/SampleAcquisitionJob.1.0.0.md)|data.SampleAcquisitionJobSpecifications.ProjectSpecifications[]|flattened|-|
-|&rarr; [osdu:wks:master-data--SampleAcquisitionJob:1.0.0](master-data/SampleAcquisitionJob.1.0.0.md)|data.SampleAcquisitionJobSpecifications.ProjectStates[]|flattened|-|
+|&rarr; [osdu:wks:master-data--SampleAcquisitionJob:1.0.0](master-data/SampleAcquisitionJob.1.0.0.md)|data.ProjectNames[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:master-data--SampleAcquisitionJob:1.0.0](master-data/SampleAcquisitionJob.1.0.0.md)|data.FundsAuthorizations[]|nested|-|
+|&rarr; [osdu:wks:master-data--SampleAcquisitionJob:1.0.0](master-data/SampleAcquisitionJob.1.0.0.md)|data.Contractors[]|nested|-|
+|&rarr; [osdu:wks:master-data--SampleAcquisitionJob:1.0.0](master-data/SampleAcquisitionJob.1.0.0.md)|data.Personnel[]|flattened|-|
+|&rarr; [osdu:wks:master-data--SampleAcquisitionJob:1.0.0](master-data/SampleAcquisitionJob.1.0.0.md)|data.ProjectSpecifications[]|flattened|-|
+|&rarr; [osdu:wks:master-data--SampleAcquisitionJob:1.0.0](master-data/SampleAcquisitionJob.1.0.0.md)|data.ProjectStates[]|flattened|-|
+|&rarr; [osdu:wks:master-data--SampleAcquisitionJob:1.0.0](master-data/SampleAcquisitionJob.1.0.0.md)|data.Parameters[]|nested|-|
+|&rarr; [osdu:wks:master-data--SampleAcquisitionJob:1.0.0](master-data/SampleAcquisitionJob.1.0.0.md)|data.Parameters[].Keys[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--SampleAcquisitionJob:1.0.0](master-data/SampleAcquisitionJob.1.0.0.md)|data.ActivityStates[]|flattened|-|
 |&rarr; [osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0](master-data/SampleChainOfCustodyEvent.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0](master-data/SampleChainOfCustodyEvent.1.0.0.md)|data.GeoContexts[]|nested|-|
-|&rarr; [osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0](master-data/SampleChainOfCustodyEvent.1.0.0.md)|data.NameAliases[]|nested|-|
-|&rarr; [osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0](master-data/SampleChainOfCustodyEvent.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0](master-data/SampleChainOfCustodyEvent.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0](master-data/SampleChainOfCustodyEvent.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0](master-data/SampleChainOfCustodyEvent.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0](master-data/SampleChainOfCustodyEvent.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0](master-data/SampleChainOfCustodyEvent.1.0.0.md)|data.Remarks[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--SampleContainer:1.0.0](master-data/SampleContainer.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--SampleContainer:1.0.0](master-data/SampleContainer.1.0.0.md)|data.GeoContexts[]|nested|-|
-|&rarr; [osdu:wks:master-data--SampleContainer:1.0.0](master-data/SampleContainer.1.0.0.md)|data.NameAliases[]|nested|-|
-|&rarr; [osdu:wks:master-data--SampleContainer:1.0.0](master-data/SampleContainer.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--SampleContainer:1.0.0](master-data/SampleContainer.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--SampleContainer:1.0.0](master-data/SampleContainer.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--SampleContainer:1.0.0](master-data/SampleContainer.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--SampleContainer:1.0.0](master-data/SampleContainer.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
 |&rarr; [osdu:wks:master-data--SampleContainer:1.0.0](master-data/SampleContainer.1.0.0.md)|data.ContainerCertifications[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)|data.GeoContexts[]|nested|-|

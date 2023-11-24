@@ -13486,7 +13486,6 @@
   "master-data--Sample.2.0.0": {
     "dependencies": [
       "AbstractMaster.1.2.0",
-      "AbstractMaster.1.0.0",
       "AbstractFacilityVerticalMeasurement.1.0.0",
       "AbstractPTCondition.1.0.0",
       "AbstractRemark.1.0.0",
@@ -13501,13 +13500,6 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractMaster.1.2.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -13796,7 +13788,8 @@
   "master-data--SampleAcquisitionJob.1.0.0": {
     "dependencies": [
       "AbstractMaster.1.2.0",
-      "AbstractProject.1.0.0"
+      "AbstractProject.1.0.0",
+      "AbstractProjectActivity.1.2.0"
     ],
     "entity_name": "SampleAcquisitionJob",
     "group": "master-data",
@@ -13804,6 +13797,10 @@
       {
         "kind": "osdu:wks:AbstractProject:1.0.0",
         "name": "Project"
+      },
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.2.0",
+        "name": "Activity"
       }
     ],
     "kind": "osdu:wks:master-data--SampleAcquisitionJob:1.0.0",
@@ -13817,8 +13814,15 @@
       },
       {
         "cardinality": "1",
-        "name": "SampleAcquisitionJobSpecifications",
+        "name": "allOf",
         "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -13826,8 +13830,7 @@
   },
   "master-data--SampleChainOfCustodyEvent.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.1.0",
-      "AbstractMaster.1.0.0",
+      "AbstractMaster.1.2.0",
       "AbstractPTCondition.1.0.0",
       "AbstractSampleProperties.1.0.0",
       "AbstractStorageLocation.1.0.0",
@@ -13841,14 +13844,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractMaster.1.1.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
+        "targetEntity": "AbstractMaster.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -13954,8 +13950,7 @@
   },
   "master-data--SampleContainer.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.1.0",
-      "AbstractMaster.1.0.0",
+      "AbstractMaster.1.2.0",
       "AbstractPTCondition.1.0.0",
       "AbstractRemark.1.0.0"
     ],
@@ -13967,14 +13962,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractMaster.1.1.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
+        "targetEntity": "AbstractMaster.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       },

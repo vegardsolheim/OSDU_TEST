@@ -37,7 +37,7 @@ ConnectedSourceRegistryEntry  →  Contractors[].ContractorTypeID
 EvaluationPlan  →  Contractors[].ContractorTypeID
 GravityMagneticAcquisitionSurvey  →  Contractors[].ContractorTypeID
 RigUtilization  →  Contractors[].ContractorTypeID
-SampleAcquisitionJob  →  SampleAcquisitionJobSpecifications.Contractors[].ContractorTypeID
+SampleAcquisitionJob  →  Contractors[].ContractorTypeID
 Seismic2DInterpretationSet  →  Contractors[].ContractorTypeID
 Seismic3DInterpretationSet  →  Contractors[].ContractorTypeID
 SeismicAcquisitionSurvey  →  Contractors[].ContractorTypeID

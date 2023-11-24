@@ -38,5 +38,7 @@ abstract "AbstractMaster" <<Abstraction>>
 "SampleAcquisitionJob" -right-|>  "AbstractMaster"
 abstract "AbstractProject" <<Abstraction>>
 "SampleAcquisitionJob" -right-|>  "AbstractProject"
+abstract "AbstractProjectActivity" <<Abstraction>>
+"SampleAcquisitionJob" -right-|>  "AbstractProjectActivity"
 }
 @enduml

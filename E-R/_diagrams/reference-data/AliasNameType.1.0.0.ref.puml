@@ -35,11 +35,13 @@ BHARun  →  ProjectNames[].AliasNameTypeID
 ConnectedSourceDataJob  →  ProjectNames[].AliasNameTypeID
 ConnectedSourceRegistryEntry  →  ProjectNames[].AliasNameTypeID
 EvaluationPlan  →  ProjectNames[].AliasNameTypeID
+GenericFacility  →  FacilityNameAliases[].AliasNameTypeID
 GravityMagneticAcquisitionSurvey  →  ProjectNames[].AliasNameTypeID
 IsolatedInterval  →  FacilityNameAliases[].AliasNameTypeID
 PhysicalMedia  →  NameAliases[].AliasNameTypeID
 Rig  →  FacilityNameAliases[].AliasNameTypeID
 RigUtilization  →  ProjectNames[].AliasNameTypeID
+SampleAcquisitionJob  →  ProjectNames[].AliasNameTypeID
 Seismic2DInterpretationSet  →  ProjectNames[].AliasNameTypeID
 Seismic3DInterpretationSet  →  ProjectNames[].AliasNameTypeID
 SeismicAcquisitionSurvey  →  ProjectNames[].AliasNameTypeID
@@ -68,6 +70,8 @@ Coring  →  NameAliases[].AliasNameTypeID
 EvaluationPlan  →  NameAliases[].AliasNameTypeID
 Field  →  NameAliases[].AliasNameTypeID
 FluidsProgram  →  NameAliases[].AliasNameTypeID
+GenericFacility  →  NameAliases[].AliasNameTypeID
+GenericSite  →  NameAliases[].AliasNameTypeID
 GeoPoliticalEntity  →  NameAliases[].AliasNameTypeID
 GeometricTargetSet  →  NameAliases[].AliasNameTypeID
 GravityMagneticAcquisitionSurvey  →  NameAliases[].AliasNameTypeID
@@ -89,6 +93,9 @@ Risk  →  NameAliases[].AliasNameTypeID
 RockSample  →  NameAliases[].AliasNameTypeID
 RockVolumeFeature  →  NameAliases[].AliasNameTypeID
 Sample  →  NameAliases[].AliasNameTypeID
+SampleAcquisitionJob  →  NameAliases[].AliasNameTypeID
+SampleChainOfCustodyEvent  →  NameAliases[].AliasNameTypeID
+SampleContainer  →  NameAliases[].AliasNameTypeID
 Seismic2DInterpretationSet  →  NameAliases[].AliasNameTypeID
 Seismic3DInterpretationSet  →  NameAliases[].AliasNameTypeID
 SeismicAcquisitionSurvey  →  NameAliases[].AliasNameTypeID
@@ -194,6 +201,7 @@ CoordinateTransformation  →  NameAlias[].AliasNameTypeID
 CorePreservationType  →  NameAlias[].AliasNameTypeID
 Currency  →  NameAlias[].AliasNameTypeID
 CurveSampleType  →  NameAlias[].AliasNameTypeID
+CustodyEventType  →  NameAlias[].AliasNameTypeID
 DataGovernanceRoleType  →  NameAlias[].AliasNameTypeID
 DataQualityRule  →  NameAlias[].AliasNameTypeID
 DataQualityRuleSet  →  NameAlias[].AliasNameTypeID
@@ -286,6 +294,7 @@ MarkerPropertyType  →  NameAlias[].AliasNameTypeID
 MarkerType  →  NameAlias[].AliasNameTypeID
 MudBaseType  →  NameAlias[].AliasNameTypeID
 MudClass  →  NameAlias[].AliasNameTypeID
+MudTracerType  →  NameAlias[].AliasNameTypeID
 OAuth2FlowType  →  NameAlias[].AliasNameTypeID
 OSDUJsonExtensions  →  NameAlias[].AliasNameTypeID
 OSDURegion  →  NameAlias[].AliasNameTypeID
@@ -372,11 +381,20 @@ RockImageType  →  NameAlias[].AliasNameTypeID
 RockSampleAnalysisType  →  NameAlias[].AliasNameTypeID
 RockSampleType  →  NameAlias[].AliasNameTypeID
 SEGY-HeaderMappingTemplate  →  NameAlias[].AliasNameTypeID
+SampleAcquisitionType  →  NameAlias[].AliasNameTypeID
 SampleAnalysisFamily  →  NameAlias[].AliasNameTypeID
 SampleAnalysisSubFamily  →  NameAlias[].AliasNameTypeID
 SampleAnalysisType  →  NameAlias[].AliasNameTypeID
+SampleCompositionComponent  →  NameAlias[].AliasNameTypeID
+SampleContainerServiceType  →  NameAlias[].AliasNameTypeID
+SampleContainerType  →  NameAlias[].AliasNameTypeID
 SampleOrientationType  →  NameAlias[].AliasNameTypeID
+SampleOriginType  →  NameAlias[].AliasNameTypeID
+SamplePreparationMethod  →  NameAlias[].AliasNameTypeID
+SamplePreparationType  →  NameAlias[].AliasNameTypeID
+SampleType  →  NameAlias[].AliasNameTypeID
 SamplesAnalysisCategoryTag  →  NameAlias[].AliasNameTypeID
+SamplingPointType  →  NameAlias[].AliasNameTypeID
 SatelliteGeometry  →  NameAlias[].AliasNameTypeID
 SatelliteMission  →  NameAlias[].AliasNameTypeID
 SaturationMethodType  →  NameAlias[].AliasNameTypeID
@@ -408,6 +426,7 @@ SeismicWaveType  →  NameAlias[].AliasNameTypeID
 SequenceStratigraphicSchemaType  →  NameAlias[].AliasNameTypeID
 SequenceStratigraphySurfaceType  →  NameAlias[].AliasNameTypeID
 SidewallCoreType  →  NameAlias[].AliasNameTypeID
+SiteType  →  NameAlias[].AliasNameTypeID
 SoilGasAnalysisType  →  NameAlias[].AliasNameTypeID
 SoilGasApplication  →  NameAlias[].AliasNameTypeID
 SoilGasSamplingMethod  →  NameAlias[].AliasNameTypeID

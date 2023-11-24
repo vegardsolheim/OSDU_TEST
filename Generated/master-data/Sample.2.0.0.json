@@ -97,9 +97,6 @@
           "$ref": "../abstract/AbstractMaster.1.2.0.json"
         },
         {
-          "$ref": "../abstract/AbstractMaster.1.0.0.json"
-        },
-        {
           "type": "object",
           "properties": {
             "SampleIdentifier": {
@@ -1070,13 +1067,13 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
       "type": "string",
       "priority": [
         {
-          "path": "data.Name"
+          "path": "data.SampleName"
         }
       ]
     },

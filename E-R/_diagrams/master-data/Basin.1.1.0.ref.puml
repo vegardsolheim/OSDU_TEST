@@ -45,6 +45,8 @@ Coring  →  GeoContexts[].BasinID
 EvaluationPlan  →  GeoContexts[].BasinID
 Field  →  GeoContexts[].BasinID
 FluidsProgram  →  GeoContexts[].BasinID
+GenericFacility  →  GeoContexts[].BasinID
+GenericSite  →  GeoContexts[].BasinID
 GeoPoliticalEntity  →  GeoContexts[].BasinID
 GeometricTargetSet  →  GeoContexts[].BasinID
 GravityMagneticAcquisitionSurvey  →  GeoContexts[].BasinID
@@ -66,6 +68,9 @@ Risk  →  GeoContexts[].BasinID
 RockSample  →  GeoContexts[].BasinID
 RockVolumeFeature  →  GeoContexts[].BasinID
 Sample  →  GeoContexts[].BasinID
+SampleAcquisitionJob  →  GeoContexts[].BasinID
+SampleChainOfCustodyEvent  →  GeoContexts[].BasinID
+SampleContainer  →  GeoContexts[].BasinID
 Seismic2DInterpretationSet  →  GeoContexts[].BasinID
 Seismic3DInterpretationSet  →  GeoContexts[].BasinID
 SeismicAcquisitionSurvey  →  GeoContexts[].BasinID

@@ -56,6 +56,8 @@ Coring  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 EvaluationPlan  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Field  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 FluidsProgram  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+GenericFacility  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+GenericSite  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GeometricTargetSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].Reviewers[].RoleTypeID
@@ -77,6 +79,9 @@ Risk  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockSample  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockVolumeFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Sample  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+SampleAcquisitionJob  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+SampleChainOfCustodyEvent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+SampleContainer  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Seismic3DInterpretationSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 SeismicAcquisitionSurvey  →  TechnicalAssurances[].Reviewers[].RoleTypeID

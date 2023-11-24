@@ -2439,7 +2439,7 @@
           "OSDU"
         ],
         "NaturalKeys": [
-          "data.SampleAcquisitionJobSpecifications.ProjectName"
+          "data.ProjectName"
         ]
       }
     },

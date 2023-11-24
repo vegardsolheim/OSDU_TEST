@@ -45,7 +45,7 @@ ConnectedSourceRegistryEntry  →  ProjectSpecifications[].ParameterTypeID
 EvaluationPlan  →  ProjectSpecifications[].ParameterTypeID
 GravityMagneticAcquisitionSurvey  →  ProjectSpecifications[].ParameterTypeID
 RigUtilization  →  ProjectSpecifications[].ParameterTypeID
-SampleAcquisitionJob  →  SampleAcquisitionJobSpecifications.ProjectSpecifications[].ParameterTypeID
+SampleAcquisitionJob  →  ProjectSpecifications[].ParameterTypeID
 Seismic2DInterpretationSet  →  ProjectSpecifications[].ParameterTypeID
 Seismic3DInterpretationSet  →  ProjectSpecifications[].ParameterTypeID
 SeismicAcquisitionSurvey  →  ProjectSpecifications[].ParameterTypeID

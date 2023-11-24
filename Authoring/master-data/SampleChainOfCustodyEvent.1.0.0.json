@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/SampleChainOfCustodyEvent.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Sample Chain Of Custody Event",
@@ -28,14 +28,16 @@
   },
   "allOf": [
     {
-      "$ref": "../abstract/AbstractMaster.1.1.0.json"
-    },
-    {
-      "$ref": "../abstract/AbstractMaster.1.0.0.json"
+      "$ref": "../abstract/AbstractMaster.1.2.0.json"
     },
     {
       "type": "object",
       "properties": {
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "The name of this 'chain of custody' event."
+        },
         "TransferCondition": {
           "$ref": "../abstract/AbstractPTCondition.1.0.0.json",
           "title": "Transfer Condition",

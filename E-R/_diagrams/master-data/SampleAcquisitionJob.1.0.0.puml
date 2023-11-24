@@ -24,11 +24,20 @@ skinparam class {
 }
 package "SampleAcquisitionJob Outgoing Relationships View" <<rectangle>>
 {
-class "<size:24>SampleAcquisitionJob</size>" as SampleAcquisitionJob <<master-data>>
+class "<size:36>SampleAcquisitionJob</size>" as SampleAcquisitionJob <<master-data>>
+class "AnyGroupTypeObject" <<any-group-type>>
+abstract "Parameters[]" <<nested array>>
+"SampleAcquisitionJob" *-- "*" "Parameters[]"
+"Parameters[]" --> "1" "AnyGroupTypeObject" : "DataObjectParameter"
+abstract "Keys[]" <<nested array>>
+"Parameters[]" *-- "*" "Keys[]"
+"Keys[]" --> "1" "AnyGroupTypeObject" : "ObjectParameterKey"
+class "ActivityTemplate" <<master-data>>
+"SampleAcquisitionJob" --> "1" "ActivityTemplate" : "ActivityTemplateID"
 class "Agreement" <<master-data>>
-abstract "SampleAcquisitionJobSpecifications" <<nested>>
-"SampleAcquisitionJob" *-- "1" "SampleAcquisitionJobSpecifications"
-"SampleAcquisitionJobSpecifications" --> "*" "Agreement" : "ContractIDs[]"
+"SampleAcquisitionJob" --> "*" "Agreement" : "ContractIDs[]"
+class "AnyMasterData" <<master-data>>
+"SampleAcquisitionJob" --> "1" "AnyMasterData" : "ParentProjectID"
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "SampleAcquisitionJob" *-- "*" "GeoContexts[]"
@@ -38,15 +47,15 @@ class "Field" <<master-data>>
 class "GeoPoliticalEntity" <<master-data>>
 "GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 class "Organisation" <<master-data>>
+abstract "Contractors[]" <<nested array>>
+"SampleAcquisitionJob" *-- "*" "Contractors[]"
+"Contractors[]" --> "1" "Organisation" : "ContractorOrganisationID"
 abstract "NameAliases[]" <<nested array>>
 "SampleAcquisitionJob" *-- "*" "NameAliases[]"
 "NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
-abstract "Contractors[]" <<nested array>>
-"SampleAcquisitionJobSpecifications" *-- "*" "Contractors[]"
-"Contractors[]" --> "1" "Organisation" : "ContractorOrganisationID"
-"SampleAcquisitionJobSpecifications" --> "1" "Organisation" : "Operator"
+"SampleAcquisitionJob" --> "1" "Organisation" : "Operator"
 abstract "Personnel[]" <<nested array>>
-"SampleAcquisitionJobSpecifications" *-- "*" "Personnel[]"
+"SampleAcquisitionJob" *-- "*" "Personnel[]"
 "Personnel[]" --> "1" "Organisation" : "CompanyOrganisationID"
 abstract "TechnicalAssurances[]" <<nested array>>
 "SampleAcquisitionJob" *-- "*" "TechnicalAssurances[]"
@@ -67,24 +76,32 @@ abstract "UnacceptableUsage[]" <<nested array>>
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
+"data.ActivityStates[].ActivityStatusID" → ActivityStatus
+==
+"data.Contractors[].ContractorTypeID" → ContractorType
+==
+"data.FundsAuthorizations[].CurrencyID" → Currency
+==
 "data.GeoContexts[].GeoTypeID" → BasinType
 "data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
 "data.GeoContexts[].GeoTypeID" → PlayType
 "data.GeoContexts[].GeoTypeID" → ProspectType
 ==
+"data.LastActivityState.ActivityStatusID" → ActivityStatus
+==
 "data.NameAliases[].AliasNameTypeID" → AliasNameType
 "data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
 ==
-"data.SampleAcquisitionJobSpecifications.Contractors[].ContractorTypeID" → ContractorType
+"data.Parameters[].DataQuantityParameterUOMID" → UnitOfMeasure
+"data.Parameters[].ParameterKindID" → ParameterKind
+"data.Parameters[].ParameterRoleID" → ParameterRole
 ==
-"data.SampleAcquisitionJobSpecifications.FundsAuthorizations[].CurrencyID" → Currency
+"data.Personnel[].ProjectRoleID" → ProjectRole
 ==
-"data.SampleAcquisitionJobSpecifications.Personnel[].ProjectRoleID" → ProjectRole
+"data.ProjectSpecifications[].ParameterTypeID" → ParameterType
+"data.ProjectSpecifications[].UnitOfMeasureID" → UnitOfMeasure
 ==
-"data.SampleAcquisitionJobSpecifications.ProjectSpecifications[].ParameterTypeID" → ParameterType
-"data.SampleAcquisitionJobSpecifications.ProjectSpecifications[].UnitOfMeasureID" → UnitOfMeasure
-==
-"data.SampleAcquisitionJobSpecifications.ProjectStates[].ProjectStateTypeID" → ProjectStateType
+"data.ProjectStates[].ProjectStateTypeID" → ProjectStateType
 ==
 "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
@@ -124,5 +141,7 @@ abstract "AbstractMaster" <<Abstraction>>
 "SampleAcquisitionJob" -right-|>  "AbstractMaster"
 abstract "AbstractProject" <<Abstraction>>
 "SampleAcquisitionJob" -right-|>  "AbstractProject"
+abstract "AbstractProjectActivity" <<Abstraction>>
+"SampleAcquisitionJob" -right-|>  "AbstractProjectActivity"
 }
 @enduml

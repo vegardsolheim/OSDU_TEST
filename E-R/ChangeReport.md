@@ -1636,7 +1636,7 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
           similar to the above, however, primarily a report containing/referring to multiple sample analyses. When
           parsed, the report may produce multiple SamplesAnalysis, which are tied back to the original report.
        3. The analyses refer to samples, however, the
-          current [`osdu:wks:master-data--Sample:1.0.0`](./master-data/Sample.1.0.0.md) is not completed yet and acts as
+          current `osdu:wks:master-data--Sample:1.0.0` is not completed yet and acts as
           a placeholder, which is extended in a later milestone to cover acquisition and activity details.
        4. Sample analysis comes with classifications, which are captured by reference-data:
           1. OPEN [`osdu:wks:reference-data--SampleAnalysisFamily:1.0.0`](./reference-data/SampleAnalysisFamily.1.0.0.md) and

@@ -35,11 +35,13 @@ BHARun  →  ProjectNames[].DefinitionOrganisationID
 ConnectedSourceDataJob  →  ProjectNames[].DefinitionOrganisationID
 ConnectedSourceRegistryEntry  →  ProjectNames[].DefinitionOrganisationID
 EvaluationPlan  →  ProjectNames[].DefinitionOrganisationID
+GenericFacility  →  FacilityNameAliases[].DefinitionOrganisationID
 GravityMagneticAcquisitionSurvey  →  ProjectNames[].DefinitionOrganisationID
 IsolatedInterval  →  FacilityNameAliases[].DefinitionOrganisationID
 PhysicalMedia  →  NameAliases[].DefinitionOrganisationID
 Rig  →  FacilityNameAliases[].DefinitionOrganisationID
 RigUtilization  →  ProjectNames[].DefinitionOrganisationID
+SampleAcquisitionJob  →  ProjectNames[].DefinitionOrganisationID
 Seismic2DInterpretationSet  →  ProjectNames[].DefinitionOrganisationID
 Seismic3DInterpretationSet  →  ProjectNames[].DefinitionOrganisationID
 SeismicAcquisitionSurvey  →  ProjectNames[].DefinitionOrganisationID
@@ -68,6 +70,8 @@ Coring  →  NameAliases[].DefinitionOrganisationID
 EvaluationPlan  →  NameAliases[].DefinitionOrganisationID
 Field  →  NameAliases[].DefinitionOrganisationID
 FluidsProgram  →  NameAliases[].DefinitionOrganisationID
+GenericFacility  →  NameAliases[].DefinitionOrganisationID
+GenericSite  →  NameAliases[].DefinitionOrganisationID
 GeoPoliticalEntity  →  NameAliases[].DefinitionOrganisationID
 GeometricTargetSet  →  NameAliases[].DefinitionOrganisationID
 GravityMagneticAcquisitionSurvey  →  NameAliases[].DefinitionOrganisationID
@@ -89,6 +93,9 @@ Risk  →  NameAliases[].DefinitionOrganisationID
 RockSample  →  NameAliases[].DefinitionOrganisationID
 RockVolumeFeature  →  NameAliases[].DefinitionOrganisationID
 Sample  →  NameAliases[].DefinitionOrganisationID
+SampleAcquisitionJob  →  NameAliases[].DefinitionOrganisationID
+SampleChainOfCustodyEvent  →  NameAliases[].DefinitionOrganisationID
+SampleContainer  →  NameAliases[].DefinitionOrganisationID
 Seismic2DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
 Seismic3DInterpretationSet  →  NameAliases[].DefinitionOrganisationID
 SeismicAcquisitionSurvey  →  NameAliases[].DefinitionOrganisationID
@@ -194,6 +201,7 @@ CoordinateTransformation  →  NameAlias[].DefinitionOrganisationID
 CorePreservationType  →  NameAlias[].DefinitionOrganisationID
 Currency  →  NameAlias[].DefinitionOrganisationID
 CurveSampleType  →  NameAlias[].DefinitionOrganisationID
+CustodyEventType  →  NameAlias[].DefinitionOrganisationID
 DataGovernanceRoleType  →  NameAlias[].DefinitionOrganisationID
 DataQualityRule  →  NameAlias[].DefinitionOrganisationID
 DataQualityRuleSet  →  NameAlias[].DefinitionOrganisationID
@@ -286,6 +294,7 @@ MarkerPropertyType  →  NameAlias[].DefinitionOrganisationID
 MarkerType  →  NameAlias[].DefinitionOrganisationID
 MudBaseType  →  NameAlias[].DefinitionOrganisationID
 MudClass  →  NameAlias[].DefinitionOrganisationID
+MudTracerType  →  NameAlias[].DefinitionOrganisationID
 OAuth2FlowType  →  NameAlias[].DefinitionOrganisationID
 OSDUJsonExtensions  →  NameAlias[].DefinitionOrganisationID
 OSDURegion  →  NameAlias[].DefinitionOrganisationID
@@ -372,11 +381,20 @@ RockImageType  →  NameAlias[].DefinitionOrganisationID
 RockSampleAnalysisType  →  NameAlias[].DefinitionOrganisationID
 RockSampleType  →  NameAlias[].DefinitionOrganisationID
 SEGY-HeaderMappingTemplate  →  NameAlias[].DefinitionOrganisationID
+SampleAcquisitionType  →  NameAlias[].DefinitionOrganisationID
 SampleAnalysisFamily  →  NameAlias[].DefinitionOrganisationID
 SampleAnalysisSubFamily  →  NameAlias[].DefinitionOrganisationID
 SampleAnalysisType  →  NameAlias[].DefinitionOrganisationID
+SampleCompositionComponent  →  NameAlias[].DefinitionOrganisationID
+SampleContainerServiceType  →  NameAlias[].DefinitionOrganisationID
+SampleContainerType  →  NameAlias[].DefinitionOrganisationID
 SampleOrientationType  →  NameAlias[].DefinitionOrganisationID
+SampleOriginType  →  NameAlias[].DefinitionOrganisationID
+SamplePreparationMethod  →  NameAlias[].DefinitionOrganisationID
+SamplePreparationType  →  NameAlias[].DefinitionOrganisationID
+SampleType  →  NameAlias[].DefinitionOrganisationID
 SamplesAnalysisCategoryTag  →  NameAlias[].DefinitionOrganisationID
+SamplingPointType  →  NameAlias[].DefinitionOrganisationID
 SatelliteGeometry  →  NameAlias[].DefinitionOrganisationID
 SatelliteMission  →  NameAlias[].DefinitionOrganisationID
 SaturationMethodType  →  NameAlias[].DefinitionOrganisationID
@@ -408,6 +426,7 @@ SeismicWaveType  →  NameAlias[].DefinitionOrganisationID
 SequenceStratigraphicSchemaType  →  NameAlias[].DefinitionOrganisationID
 SequenceStratigraphySurfaceType  →  NameAlias[].DefinitionOrganisationID
 SidewallCoreType  →  NameAlias[].DefinitionOrganisationID
+SiteType  →  NameAlias[].DefinitionOrganisationID
 SoilGasAnalysisType  →  NameAlias[].DefinitionOrganisationID
 SoilGasApplication  →  NameAlias[].DefinitionOrganisationID
 SoilGasSamplingMethod  →  NameAlias[].DefinitionOrganisationID
