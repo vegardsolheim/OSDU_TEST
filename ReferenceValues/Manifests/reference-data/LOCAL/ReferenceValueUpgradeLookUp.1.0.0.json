@@ -1826,6 +1826,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:master-data--Sample:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:master-data--Sample:2.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -3549,8 +3555,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA ac18f7b6.",
-        "CommitDate": "2023-11-24T08:52:13+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 2bb2a59b.",
+        "CommitDate": "2023-11-24T16:42:49+00:00"
       }
     },
     {
@@ -4393,6 +4399,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:master-data--Sample:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:master-data--Sample:2.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -6116,8 +6128,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA ac18f7b6.",
-        "CommitDate": "2023-11-24T08:52:13+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 2bb2a59b.",
+        "CommitDate": "2023-11-24T16:42:49+00:00"
       }
     },
     {
@@ -6966,6 +6978,12 @@
             }
           ],
           "osdu:wks:master-data--RockVolumeFeature:1.1.0": [
+            {
+              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:master-data--Sample:1.0.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -9778,8 +9796,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA ac18f7b6.",
-        "CommitDate": "2023-11-24T08:52:13+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 2bb2a59b.",
+        "CommitDate": "2023-11-24T16:42:49+00:00"
       }
     },
     {

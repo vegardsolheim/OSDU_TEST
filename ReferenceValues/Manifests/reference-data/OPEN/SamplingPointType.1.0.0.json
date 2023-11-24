@@ -28,8 +28,8 @@
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "Evergreen",
-        "Source": "Workbook ReferenceValues/Authoring/SamplingPointType.1.0.0.xlsx; commit SHA b5670c58.",
-        "CommitDate": "2023-11-19T19:06:39+00:00"
+        "Source": "Workbook Published/SamplingPointType.1.0.0.xlsx; commit SHA 4a76d5a5.",
+        "CommitDate": "2023-11-24T16:45:22+00:00"
       }
     },
     {
@@ -59,8 +59,8 @@
         "AttributionAuthority": "OpenGroup",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "Evergreen",
-        "Source": "Workbook ReferenceValues/Authoring/SamplingPointType.1.0.0.xlsx; commit SHA b5670c58.",
-        "CommitDate": "2023-11-19T19:06:39+00:00"
+        "Source": "Workbook Published/SamplingPointType.1.0.0.xlsx; commit SHA 4a76d5a5.",
+        "CommitDate": "2023-11-24T16:45:22+00:00"
       }
     }
   ]

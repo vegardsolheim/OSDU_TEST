@@ -10,7 +10,7 @@ The reference list of the type of rock or fluid sample e.g. Fluid, Core, Cutting
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SampleType.1.0.0.xlsx](../../ReferenceValues/Authoring/SampleType.1.0.0.xlsx)
+* Reference value workbook [SampleType.1.0.0.xlsx](../../ReferenceValues/Published/SampleType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-SampleType.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleType.1.0.0.json](../../Authoring/reference-data/SampleType.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleType.1.0.0.json](../../Generated/reference-data/SampleType.1.0.0.json)
@@ -129,56 +129,56 @@ The reference list of the type of rock or fluid sample e.g. Fluid, Core, Cutting
 
 # Reference Values for SampleType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 42 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SampleType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SampleType.1.0.0.xlsx](../../ReferenceValues/Authoring/SampleType.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [SampleType.1.0.0.xlsx](../../ReferenceValues/Published/SampleType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--SampleType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Additive.Liquid|Additive.Liquid|Additive.Liquid|-|An additive material sample in the liquid phase|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Additive.Solid|Additive.Solid|Additive.Solid|-|An additive material sample in the solid phase|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Additive|Additive|Additive|-|An additive is a representative substance or mixture introduced into petroleum products during production, refining, or transportation processes|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 56a60dc6.|2023-11-19T17:46:23+00:00|
-|Air%20Core|Air Core|Air Core|-|rotary drilling and coring method where circulation is driven by compressed air|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Asphaltene|Asphaltene|Asphaltene|-|Asphaltene sample is a high molecular weight and polar fraction of crude oil that can precipitate under certain conditions|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Auger%20Core|Auger Core|Auger Core|-|Core taken using auger drilling method|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Bitumen|Bitumen|Bitumen|-|Bitumen sample is a viscous, black, and sticky material obtained from crude oil during the refining process|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Concrete|Concrete|Concrete|-|A concrete sample is a representative specimen of a mixture of cement, aggregates, and water, typically cast and cured under controlled conditions, used for testing to evaluate its strength, durability, and other properties in construction and engineering applications|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Condensate|Condensate|Condensate|-|Hydrocarbon condensate sample|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Dead%20Oil|Dead Oil|Dead Oil|-|A dead oil sample is a representative portion of crude oil taken from a reservoir or well that has not undergone any natural gas separation|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Diesel|Diesel|Diesel|-|A sample of diesel fuel, usually tied to a refinery site|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Fluid|Fluid|Fluid|-|A fluid sample type refers to any substance that exists in a physically fluid or liquid state at room temperature, example is water or oil, can be used if the substance is not well defined|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Formation%20Water|Formation Water|Formation Water|-|A formation water sample is a representative fluid collected from subsurface geological formations during oil and gas drilling.|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Gas|Gas|Gas|-|Hydrocarbon gas sample|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Ground%20Water|Ground Water|Ground Water|-|A groundwater sample is water collected from beneath the Earth&#x27;s surface, typically from wells or aquifers.|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Headspace%20Gas|Headspace Gas|Headspace Gas|-|A headspace gas sample refers to the gas present in the space above a liquid or solid sample within a sealed container.|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Hydrate|Hydrate|Hydrate|-|A hydrate sample is a crystalline solid composed of water molecules forming a lattice structure around certain gas molecules or ions, typically methane, commonly encountered in natural gas production and transportation.|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Kerogen|Kerogen|Kerogen|-|A kerogen sample is a portion of shale rock extracted for analysis, providing insights into the organic material&#x27;s composition, thermal maturity, and potential for hydrocarbon generation in petroleum source rocks.|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Mud%20Filtrate|Mud Filtrate|Mud Filtrate|-|A mud filtrate sample refers to a portion of the drilling mud that has permeated into the formation during drilling operations|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Mud%20Gas|Mud Gas|Mud Gas|-|A mud gas sample refers to the gases that are present in the drilling mud circulating in the wellbore.|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Mud%20Oil|Mud Oil|Mud Oil|-|Mud oil samples are typically collected during drilling operations in the oil and gas industry.|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Oil|Oil|Oil|-|Hydrocarbon oil sample|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Plastic|Plastic|Plastic|-|Used for environmental science, a plastic sample is representative of a polymer-based material.|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Processing%20Water|Processing Water|Processing Water|-|A sample of water used in industrial processes, manufacturing, or other applications|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Push%20Core|Push Core|Push Core|-|Push cores are made of a removable clear poly carbonate tube that is used to collect sediment samples.|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Refined%20Oil|Refined Oil|Refined Oil|-|A refined oil sample is a representative portion of an oil product that has undergone purification and processing to remove impurities, resulting in a higher quality and more desirable end product|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Rock.Oil|Rock.Oil|Rock.Oil|-|A rock sample containing hydrocarbon oil|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Rock.Soil.Oil|Rock.Soil.Oil|Rock.Soil.Oil|-|A rock sample containing solids and hydrocarbon oil|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Rock|Rock|Rock|-|A generic rock sample of undefined details|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Saline|Saline|Saline|-|A solution sample containing dissolved salts|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Sediment|Sediment|Sediment|-|A sediment sample is a collection of marine, brackish or freshwater sediments from the seabed|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Soil.Oil|Soil.Oil|Soil.Oil|-|A soil sample containing hydrocarbon oil|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Soil.Solid%20HC.Oil|Soil.Solid HC.Oil|Soil.Solid HC.Oil|-|A mixture of soil, solid hydrocarbon (e.g. wax) and hydrocarbon oil|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Soil|Soil|Soil|-|A soil sample is a small, representative portion of earth or ground material collected from a specific location, typically analyzed to assess its composition, nutrient content, and physical properties|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Solid|Solid|Solid|-|A solid sample type refers to any substance that exists in a physically stable and rigid state at room temperature, example is wax or asphaltene, can be used if the substance is not well defined|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Steam|Steam|Steam|-|A steam sample is a representative portion of vaporized water obtained from a steam system.|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Tar|Tar|Tar|-|A tar sample is a dark, viscous, and sticky substance derived from the distillation of organic materials, such as coal, wood, or petroleum|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Trip%20Gas|Trip Gas|Trip Gas|-|This sample may be taken from a wellbore or a pipeline to analyze the gas composition, pressure, and other relevant properties during a drilling trip/journey|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Undefined|Undefined|Undefined|-|Undefined sample type|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Water.Oil|Water.Oil|Water.Oil|-|A mixed oil and water sample|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Water|Water|Water|-|A generic water sample|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
-|Wax|Wax|Wax|-|Hydrocarbon waxes are derived from crude oil or natural gas and consist mainly of long-chain hydrocarbons.|Workbook ReferenceValues/Authoring/SampleType.1.0.0.xlsx; commit SHA 62ab03db.|2023-11-19T14:40:50+00:00|
+|Additive.Liquid|Additive.Liquid|Additive.Liquid|-|An additive material sample in the liquid phase|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Additive.Solid|Additive.Solid|Additive.Solid|-|An additive material sample in the solid phase|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Additive|Additive|Additive|-|An additive is a representative substance or mixture introduced into petroleum products during production, refining, or transportation processes|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Air%20Core|Air Core|Air Core|-|rotary drilling and coring method where circulation is driven by compressed air|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Asphaltene|Asphaltene|Asphaltene|-|Asphaltene sample is a high molecular weight and polar fraction of crude oil that can precipitate under certain conditions|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Auger%20Core|Auger Core|Auger Core|-|Core taken using auger drilling method|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Bitumen|Bitumen|Bitumen|-|Bitumen sample is a viscous, black, and sticky material obtained from crude oil during the refining process|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Concrete|Concrete|Concrete|-|A concrete sample is a representative specimen of a mixture of cement, aggregates, and water, typically cast and cured under controlled conditions, used for testing to evaluate its strength, durability, and other properties in construction and engineering applications|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Condensate|Condensate|Condensate|-|Hydrocarbon condensate sample|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Dead%20Oil|Dead Oil|Dead Oil|-|A dead oil sample is a representative portion of crude oil taken from a reservoir or well that has not undergone any natural gas separation|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Diesel|Diesel|Diesel|-|A sample of diesel fuel, usually tied to a refinery site|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Fluid|Fluid|Fluid|-|A fluid sample type refers to any substance that exists in a physically fluid or liquid state at room temperature, example is water or oil, can be used if the substance is not well defined|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Formation%20Water|Formation Water|Formation Water|-|A formation water sample is a representative fluid collected from subsurface geological formations during oil and gas drilling.|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Gas|Gas|Gas|-|Hydrocarbon gas sample|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Ground%20Water|Ground Water|Ground Water|-|A groundwater sample is water collected from beneath the Earth&#x27;s surface, typically from wells or aquifers.|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Headspace%20Gas|Headspace Gas|Headspace Gas|-|A headspace gas sample refers to the gas present in the space above a liquid or solid sample within a sealed container.|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Hydrate|Hydrate|Hydrate|-|A hydrate sample is a crystalline solid composed of water molecules forming a lattice structure around certain gas molecules or ions, typically methane, commonly encountered in natural gas production and transportation.|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Kerogen|Kerogen|Kerogen|-|A kerogen sample is a portion of shale rock extracted for analysis, providing insights into the organic material&#x27;s composition, thermal maturity, and potential for hydrocarbon generation in petroleum source rocks.|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Mud%20Filtrate|Mud Filtrate|Mud Filtrate|-|A mud filtrate sample refers to a portion of the drilling mud that has permeated into the formation during drilling operations|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Mud%20Gas|Mud Gas|Mud Gas|-|A mud gas sample refers to the gases that are present in the drilling mud circulating in the wellbore.|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Mud%20Oil|Mud Oil|Mud Oil|-|Mud oil samples are typically collected during drilling operations in the oil and gas industry.|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Oil|Oil|Oil|-|Hydrocarbon oil sample|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Plastic|Plastic|Plastic|-|Used for environmental science, a plastic sample is representative of a polymer-based material.|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Processing%20Water|Processing Water|Processing Water|-|A sample of water used in industrial processes, manufacturing, or other applications|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Push%20Core|Push Core|Push Core|-|Push cores are made of a removable clear poly carbonate tube that is used to collect sediment samples.|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Refined%20Oil|Refined Oil|Refined Oil|-|A refined oil sample is a representative portion of an oil product that has undergone purification and processing to remove impurities, resulting in a higher quality and more desirable end product|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Rock.Oil|Rock.Oil|Rock.Oil|-|A rock sample containing hydrocarbon oil|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Rock.Soil.Oil|Rock.Soil.Oil|Rock.Soil.Oil|-|A rock sample containing solids and hydrocarbon oil|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Rock|Rock|Rock|-|A generic rock sample of undefined details|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Saline|Saline|Saline|-|A solution sample containing dissolved salts|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Sediment|Sediment|Sediment|-|A sediment sample is a collection of marine, brackish or freshwater sediments from the seabed|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Soil.Oil|Soil.Oil|Soil.Oil|-|A soil sample containing hydrocarbon oil|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Soil.Solid%20HC.Oil|Soil.Solid HC.Oil|Soil.Solid HC.Oil|-|A mixture of soil, solid hydrocarbon (e.g. wax) and hydrocarbon oil|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Soil|Soil|Soil|-|A soil sample is a small, representative portion of earth or ground material collected from a specific location, typically analyzed to assess its composition, nutrient content, and physical properties|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Solid|Solid|Solid|-|A solid sample type refers to any substance that exists in a physically stable and rigid state at room temperature, example is wax or asphaltene, can be used if the substance is not well defined|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Steam|Steam|Steam|-|A steam sample is a representative portion of vaporized water obtained from a steam system.|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Tar|Tar|Tar|-|A tar sample is a dark, viscous, and sticky substance derived from the distillation of organic materials, such as coal, wood, or petroleum|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Trip%20Gas|Trip Gas|Trip Gas|-|This sample may be taken from a wellbore or a pipeline to analyze the gas composition, pressure, and other relevant properties during a drilling trip/journey|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Undefined|Undefined|Undefined|-|Undefined sample type|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Water.Oil|Water.Oil|Water.Oil|-|A mixed oil and water sample|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Water|Water|Water|-|A generic water sample|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Wax|Wax|Wax|-|Hydrocarbon waxes are derived from crude oil or natural gas and consist mainly of long-chain hydrocarbons.|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

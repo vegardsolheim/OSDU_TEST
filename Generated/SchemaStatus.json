@@ -242,6 +242,7 @@
   "osdu:wks:master-data--RockSample:1.1.0": "PUBLISHED",
   "osdu:wks:master-data--RockVolumeFeature:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--RockVolumeFeature:1.1.0": "PUBLISHED",
+  "osdu:wks:master-data--Sample:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--Sample:2.0.0": "PUBLISHED",
   "osdu:wks:master-data--SampleAcquisitionJob:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--SampleChainOfCustodyEvent:1.0.0": "PUBLISHED",

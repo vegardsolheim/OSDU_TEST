@@ -9,6 +9,7 @@ This object captures attributes of a sample/ specimen (rock or fluid) acquired e
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Sample:2.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Migration Guide (M22)** [`osdu:wks:master-data--Sample:1.0.0` &rarr; `osdu:wks:master-data--Sample:2.0.0`](../../Guides/MigrationGuides/M22/master-data--Sample.1.0.0.md)
 * Link to &rarr; Proposal workbook [Sample.2.0.0.xlsx](../../Proposals/master-data/Sample.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Sample.2.0.0.json](../../Authoring/master-data/Sample.2.0.0.json)
 * Link to &rarr; [Generated Schema Sample.2.0.0.json](../../Generated/master-data/Sample.2.0.0.json)

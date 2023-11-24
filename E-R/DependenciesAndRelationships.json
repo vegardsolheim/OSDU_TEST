@@ -13537,6 +13537,28 @@
     ],
     "superseded_by_latest": "master-data--RockVolumeFeature.1.1.0"
   },
+  "master-data--Sample.1.0.0": {
+    "DEPRECATED": true,
+    "dependencies": [
+      "AbstractMaster.1.2.0"
+    ],
+    "entity_name": "Sample",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--Sample:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "master-data--Sample.2.0.0",
+    "superseded_by_latest": "master-data--Sample.2.0.0"
+  },
   "master-data--Sample.2.0.0": {
     "dependencies": [
       "AbstractMaster.1.2.0",
@@ -13837,7 +13859,8 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by_latest": "master-data--Sample.2.0.0"
   },
   "master-data--SampleAcquisitionJob.1.0.0": {
     "dependencies": [
