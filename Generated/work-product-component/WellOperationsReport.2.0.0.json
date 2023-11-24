@@ -3383,14 +3383,17 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-superseding-kind": "osdu:wks:master-data--OperationsReport:1.4.0",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",
       "priority": [
         {
-          "path": "data.SpatialLocation"
+          "path": "data.SpatialArea"
+        },
+        {
+          "path": "data.SpatialPoint"
         }
       ]
     },

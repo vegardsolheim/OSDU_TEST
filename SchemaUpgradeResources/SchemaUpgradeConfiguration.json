@@ -234,6 +234,9 @@
   "osdu:wks:master-data--RockVolumeFeature:1.1.0": [
     "osdu:wks:master-data--RockVolumeFeature:1.0.0"
   ],
+  "osdu:wks:master-data--Sample:2.0.0": [
+    "osdu:wks:master-data--Sample:1.0.0"
+  ],
   "osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0": [
     "osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0"
   ],

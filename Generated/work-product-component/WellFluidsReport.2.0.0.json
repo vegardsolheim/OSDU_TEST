@@ -1059,7 +1059,10 @@
       "type": "object",
       "priority": [
         {
-          "path": "data.SpatialLocation"
+          "path": "data.SpatialArea"
+        },
+        {
+          "path": "data.SpatialPoint"
         }
       ]
     },

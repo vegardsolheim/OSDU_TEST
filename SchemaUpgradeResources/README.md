@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 321 configurations defined.
+There are 322 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -73,6 +73,7 @@ There are 321 configurations defined.
 |[osdu:wks:master-data--Risk:1.2.0](master-data/Risk.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--RockSample:1.1.0](master-data/RockSample.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--RockVolumeFeature:1.1.0](master-data/RockVolumeFeature.1.1.0.json)|_Default_|
+|[osdu:wks:master-data--Sample:2.0.0](master-data/Sample.2.0.0.json)|_Default_|
 |[osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0](master-data/Seismic2DInterpretationSet.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Seismic2DInterpretationSet:1.2.0](master-data/Seismic2DInterpretationSet.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0](master-data/Seismic3DInterpretationSet.1.1.0.json)|_Default_|

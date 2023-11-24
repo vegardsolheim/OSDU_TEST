@@ -10,7 +10,7 @@ List of higher level grouping terms for rock and fluid sample analyses that are 
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [SamplesAnalysisCategoryTag.1.0.0.xlsx](../../ReferenceValues/Authoring/SamplesAnalysisCategoryTag.1.0.0.xlsx)
+* Reference value workbook [SamplesAnalysisCategoryTag.1.0.0.xlsx](../../ReferenceValues/Published/SamplesAnalysisCategoryTag.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-SamplesAnalysisCategoryTag.1.0.0.xlsx](../../Proposals/reference-data/schema-SamplesAnalysisCategoryTag.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SamplesAnalysisCategoryTag.1.0.0.json](../../Authoring/reference-data/SamplesAnalysisCategoryTag.1.0.0.json)
 * Link to &rarr; [Generated Schema SamplesAnalysisCategoryTag.1.0.0.json](../../Generated/reference-data/SamplesAnalysisCategoryTag.1.0.0.json)
@@ -129,15 +129,15 @@ List of higher level grouping terms for rock and fluid sample analyses that are 
 
 # Reference Values for SamplesAnalysisCategoryTag.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: LOCAL
 * The table below shows all 1 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SamplesAnalysisCategoryTag](../../ReferenceValues/Manifests/reference-data/LOCAL/SamplesAnalysisCategoryTag.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SamplesAnalysisCategoryTag.1.0.0.xlsx](../../ReferenceValues/Authoring/SamplesAnalysisCategoryTag.1.0.0.xlsx).
+* Link to the reference value workbook for &rarr; [SamplesAnalysisCategoryTag.1.0.0.xlsx](../../ReferenceValues/Published/SamplesAnalysisCategoryTag.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--SamplesAnalysisCategoryTag:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|GreenCompany.SCAL|GreenCompany.SCAL|GreenCompany&#x27;s SCAL Tag|-|SCAL has a specific meaning for the GreenCompany. It is expected that GreenCompany explains the expected content of Special Core Analysis here in this description. Since the term SCAL is used by other organizations the Code is prefixed by the organization&#x27;s name.|Workbook ReferenceValues/Authoring/SamplesAnalysisCategoryTag.1.0.0.xlsx; commit SHA ac2511a8.|2023-10-06T07:56:05+00:00|
+|GreenCompany.SCAL|GreenCompany.SCAL|GreenCompany&#x27;s SCAL Tag|-|SCAL has a specific meaning for the GreenCompany. It is expected that GreenCompany explains the expected content of Special Core Analysis here in this description. Since the term SCAL is used by other organizations the Code is prefixed by the organization&#x27;s name.|Workbook Published/SamplesAnalysisCategoryTag.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
