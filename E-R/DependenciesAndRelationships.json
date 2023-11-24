@@ -7427,6 +7427,13 @@
       },
       {
         "cardinality": "1",
+        "name": "Person",
+        "targetEntity": "AbstractContactUserProfile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
         "name": "SuccessorID",
         "targetEntity": "BusinessAssociate",
         "targetGroup": "master-data",

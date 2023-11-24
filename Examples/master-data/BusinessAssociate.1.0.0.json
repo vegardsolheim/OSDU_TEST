@@ -282,7 +282,17 @@
         "ServiceQualityTypeID": "namespace:reference-data--BusinessAssociateServiceQualityType:Excellent:"
       }
     ],
-    "Person": {},
+    "Person": {
+      "EmailAddress": "support@company.com",
+      "PhoneNumber": "1-555-281-5555",
+      "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
+      "DataGovernanceRoleTypeID": "namespace:reference-data--DataGovernanceRoleType:ExecutiveSponsor:",
+      "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:All:",
+      "Comment": "Example Comment",
+      "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+      "Name": "Example Name",
+      "UserProfileID": "namespace:master-data--UserProfile:JohnSmith:"
+    },
     "SuccessorID": "namespace:master-data--BusinessAssociate:SomeUniqueBusinessAssociateID:",
     "ExtensionProperties": {}
   }
