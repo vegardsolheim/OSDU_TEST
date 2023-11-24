@@ -3,7 +3,7 @@
     "kind": "ANT_ANTC_SO",
     "Key": "ANT_ANTC_SO",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ANT_ANTC_SO.json",
-    "LastCommitDate": "2023-07-21T06:40:05+00:00"
+    "LastCommitDate": "2023-11-22T11:20:38+00:00"
   },
   {
     "kind": "reference-data--ActivityLevel:1.0.0",
@@ -576,6 +576,24 @@
     "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
+    "kind": "reference-data--DepositionalGrossEnvironment:1.0.0",
+    "Key": "DepositionalGrossEnvironment.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DepositionalGrossEnvironment.1.0.0.json",
+    "LastCommitDate": "2023-11-23T16:03:07+00:00"
+  },
+  {
+    "kind": "reference-data--DepositionalEnvironment:1.0.0",
+    "Key": "DepositionalEnvironment.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DepositionalEnvironment.1.0.0.json",
+    "LastCommitDate": "2023-11-23T19:02:49+00:00"
+  },
+  {
+    "kind": "reference-data--DepositionalSubEnvironment:1.0.0",
+    "Key": "DepositionalSubEnvironment.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DepositionalSubEnvironment.1.0.0.json",
+    "LastCommitDate": "2023-11-23T19:02:49+00:00"
+  },
+  {
     "kind": "reference-data--DimensionType:1.0.0",
     "Key": "DimensionType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DimensionType.1.0.0.json",
@@ -1002,10 +1020,16 @@
     "LastCommitDate": "2021-12-06T11:34:44+01:00"
   },
   {
-    "kind": "reference-data--LithologyType:1.0.0",
-    "Key": "LithologyType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/LithologyType.1.0.0.json",
-    "LastCommitDate": "2021-12-06T11:34:44+01:00"
+    "kind": "reference-data--LithologyQualifier:1.0.0",
+    "Key": "LithologyQualifier.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/LithologyQualifier.1.0.0.json",
+    "LastCommitDate": "2023-11-23T10:10:49+00:00"
+  },
+  {
+    "kind": "reference-data--LithologyType:1.1.0",
+    "Key": "LithologyType.1.1.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/LithologyType.1.1.0.json",
+    "LastCommitDate": "2023-11-22T17:08:53+00:00"
   },
   {
     "kind": "reference-data--LogCurveBusinessValue:1.0.0",

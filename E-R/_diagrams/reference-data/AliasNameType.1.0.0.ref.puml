@@ -201,6 +201,9 @@ DataQualityRuleStatus  →  NameAlias[].AliasNameTypeID
 DataRuleDimensionType  →  NameAlias[].AliasNameTypeID
 DataRulePurposeType  →  NameAlias[].AliasNameTypeID
 DepositionGeometryType  →  NameAlias[].AliasNameTypeID
+DepositionalEnvironment  →  NameAlias[].AliasNameTypeID
+DepositionalGrossEnvironment  →  NameAlias[].AliasNameTypeID
+DepositionalSubEnvironment  →  NameAlias[].AliasNameTypeID
 DimensionType  →  NameAlias[].AliasNameTypeID
 DiscoverabilityBySearch  →  NameAlias[].AliasNameTypeID
 DiscretisationSchemeType  →  NameAlias[].AliasNameTypeID
@@ -276,6 +279,7 @@ LicenseState  →  NameAlias[].AliasNameTypeID
 LineageRelationshipType  →  NameAlias[].AliasNameTypeID
 LinerType  →  NameAlias[].AliasNameTypeID
 LithoStratigraphy  →  NameAlias[].AliasNameTypeID
+LithologyQualifier  →  NameAlias[].AliasNameTypeID
 LithologyType  →  NameAlias[].AliasNameTypeID
 LogCurveBusinessValue  →  NameAlias[].AliasNameTypeID
 LogCurveFamily  →  NameAlias[].AliasNameTypeID

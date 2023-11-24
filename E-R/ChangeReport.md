@@ -1706,12 +1706,31 @@ Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-20
    [`osdu:wks:work-product-component--SeismicFault:1.3.0`](./work-product-component/SeismicFault.1.3.0.md) now relates
    to a 2D or 3D seismic interpretation set, just like SeismicHorizon does. This allows grouping a consistent set of
    fault and horizon interpretations on a 2D or 3D interpretation set.
-4. **Well Domain**
+4. **Earth Modeling/Reservoir Domain**<br>
+   Adding support for detailed lithology and depositional environment classification at the level of geological units:
+    1. Reference value lists
+       1. Fully revised [reference-data--LithologyType:1.1.0 contents](./reference-data/LithologyType.1.1.0.md) with new property 
+          `LithologyCategory` ([Change details](../Guides/MigrationGuides/M22/reference-data--LithologyType.1.0.0.md))) 
+       2. New [reference-data--LithologyQualifier:1.0.0](./reference-data/LithologyQualifier.1.0.0.md) allowing 
+          geological units to be further qualified in multiple categories.
+       3. New [reference-data--DepositionalGrossEnvironment:1.0.0](./reference-data/DepositionalGrossEnvironment.1.0.0.md),
+          used by the following depositional environment classifications:
+          1. [reference-data--DepositionalEnvironment:1.0.0](./reference-data/DepositionalEnvironment.1.0.0.md), and
+          2. [reference-data--DepositionalSubEnvironment:1.0.0](./reference-data/DepositionalSubEnvironment.1.0.0.md)
+    2. Extended [AbstractGeologicUnitInterpretation:1.2.0](./abstract/AbstractGeologicUnitInterpretation.1.1.0.md) with
+       1. new `LithologyQualifierIDs` referring to the new reference-data--LithologyQualifier 
+       2. new `DepositionalEnvironmentID` referring to reference-data--DepositionalEnvironment
+       3. new `DepositionalSubEnvironmentID` referring to reference-data--DepositionalSubEnvironment
+       4. As a consequence, the following types including AbstractGeologicUnitInterpretation are revised:
+          1. [work-product-component--GeobodyInterpretation:1.3.0](../Guides/MigrationGuides/M22/work-product-component--GeobodyInterpretation.1.2.0.md) 
+          2. [work-product-component--RockFluidUnitInterpretation:1.3.0](../Guides/MigrationGuides/M22/work-product-component--RockFluidUnitInterpretation.1.2.0.md)
+          3. [work-product-component--StratigraphicUnitInterpretation:1.3.0](../Guides/MigrationGuides/M22/work-product-component--StratigraphicUnitInterpretation.1.2.0.md)
+5. **Well Domain**
     1. **Correction** the `TubularUmbilicalType` contained by mistake tubular direction values. Appropriate values for
        TubularUmbilical types have been added instead. The incorrect values are deprecated as documented in
        the [migration instructions](../Guides/MigrationGuides/M22/reference-data--TubularUmbilicalType.1.0.0.md).
     2. **Change of Governance** for `BitType`, which is changed from FIXED to OPEN. The content is derived from PPDM.
-5. **Well Delivery** <br>group-type migrations
+6. **Well Delivery** <br>group-type migrations
    1. master-data &rarr; work-product-component
       * [master-data--FluidsReport](./master-data/FluidsReport.1.2.0.md) &rarr; [work-product-component--WellFluidsReport](./work-product-component/WellFluidsReport.2.0.0.md)
       * [master-data--OperationsReport](./master-data/OperationsReport.1.4.0.md) &rarr; [work-product-component--WellOperationsReport](work-product-component/WellOperationsReport.2.0.0.md)
