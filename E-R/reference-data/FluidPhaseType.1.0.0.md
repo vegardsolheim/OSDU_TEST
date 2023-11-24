@@ -166,6 +166,7 @@ The fluid phase present in a geological unit's pore space. Examples: aquifer, ga
 | Referred to by | [RockFluidUnitInterpretation.1.0.0](../work-product-component/RockFluidUnitInterpretation.1.0.0.md) | FluidPhaseTypeID | one |  |
 | Referred to by | [RockFluidUnitInterpretation.1.1.0](../work-product-component/RockFluidUnitInterpretation.1.1.0.md) | FluidPhaseTypeID | one |  |
 | Referred to by | [RockFluidUnitInterpretation.1.2.0](../work-product-component/RockFluidUnitInterpretation.1.2.0.md) | FluidPhaseTypeID | one |  |
+| Referred to by | [RockFluidUnitInterpretation.1.3.0](../work-product-component/RockFluidUnitInterpretation.1.3.0.md) | FluidPhaseTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

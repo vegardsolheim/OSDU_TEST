@@ -405,7 +405,7 @@ marked relationships (1), (2), (3).
   examples for such types are
   [StratigraphicColumn](../../E-R/work-product-component/StratigraphicColumn.1.2.0.md),
   [StratigraphicColumnRankInterpretation](../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.3.0.md)
-  and [StratigraphicUnitInterpretation](../../E-R/work-product-component/StratigraphicUnitInterpretation.1.2.0.md) with
+  and [StratigraphicUnitInterpretation](../../E-R/work-product-component/StratigraphicUnitInterpretation.1.3.0.md) with
   examples in [Stratigraphic Column](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md).
 
 ### 2.4.2 Content and Content Transformations
