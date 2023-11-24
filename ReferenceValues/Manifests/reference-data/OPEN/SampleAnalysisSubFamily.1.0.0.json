@@ -650,7 +650,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Non-Gas",
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Non%252DGas",
       "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
       "acl": {
         "owners": [
@@ -671,9 +671,9 @@
       "data": {
         "Name": "Non-Gas",
         "Description": "Isotope analysis (for example, d13C, dD, d34S) of a bulk sample, which might be a whole oil, saturate fraction, water, rock, etc.",
-        "Code": "Non-Gas",
-        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 91dcba4b.",
-        "CommitDate": "2023-10-06T07:08:51+00:00"
+        "Code": "Non%2DGas",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
       }
     },
     {
@@ -1079,6 +1079,1545 @@
         "Code": "VaporLiquidEquilibria",
         "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 91dcba4b.",
         "CommitDate": "2023-10-06T07:08:51+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDS%252DMapping",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EDS-Mapping",
+        "Description": "Elemental Dispersive Spectroscopy technique applied to the surface of a thin section",
+        "Code": "EDS%2DMapping",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ICPMS",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ICPMS",
+        "Description": "ICP (Inductively Coupled Plasma) Spectroscopy is an analytical technique used to measure and identify elements within a sample matrix based on the ionization of the elements withing the sample. Mass Spectrometer (MS) separates the ions out by their mass-to-charge ratio after going through the ICP, and the detector counts the number of selected ions per second which allows the instrument to determine the concentration of each chosen element.",
+        "Code": "ICPMS",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Combustion",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Combustion",
+        "Description": "Total Organic Carbon (TOC) measured using a combusion method that is not pyrolysis. Usually the results also include sulfur and inorganic carbon. This is used in both organic chemistry and analytical chemistry to determine the elemental composition (more precisely empirical formula) of a pure organic compound by combusting the sample under conditions where the resulting combustion products can be quantitatively analyzed. LECO is a common method. (Note that HAWK is not ElementalComposition; Please use Pyrolysis.Bulk for HAWK analysis including TOC.)",
+        "Code": "Combustion",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ElementalComposition",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Elemental Composition",
+        "Description": "ElementalComposition with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or c) if no effort has been made to determine and assign a relevant subfamily.",
+        "Code": "ElementalComposition",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:XRF",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "XRF",
+        "Description": "The expanded full name is X-ray Fluorescence. XRF is an analytical technique that uses the interaction of X-rays with a material to determine its elemental composition. This could be measured continuously, or in smaller pieces using a handheld device. ",
+        "Code": "XRF",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SARA",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SARA",
+        "Description": "Measurements of the relative abundance saturate, aromatic, resin, and asphaltene (SARA) fractions in an oil or extract. Separation is accomplished by various methods including Open Column, High Performance Liquid Chromatography, Thin Layer Chromatography, etc.  Preparation steps could include processes like Topping and Precipitation. ",
+        "Code": "SARA",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Fractionation",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fractionation",
+        "Description": "Fractionation is the separation of the component parts, or fractions, of petroleum according to various differentiating properties. Fractionation with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or, c) if no effort has been made to determine and assign a relevant subfamily.\")",
+        "Code": "Fractionation",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Aromatic",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Aromatic",
+        "Description": "Qualitative and quantitative abundance of aromatic compounds (e.g., phenanthrenes and naphthalenes) in crude oils and extracts.",
+        "Code": "Aromatic",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:GasComposition",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Composition",
+        "Description": "Relative abundance of hydrocarbon (e.g., methane, ethane, propane) and non-hydrocarbon (e.g., carbon dioxide, hydrogen sulfide) gases measured using gas chromatography.",
+        "Code": "GasComposition",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Gasoline",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gasoline",
+        "Description": "Gasoline-range hydrocarbon abundance measured using GasChromatography. Results are generally reported in peak heights and/or peak areas for individual compound peaks such as normal alkanes, methylcyclohexanes, toluene, benzene, etc.",
+        "Code": "Gasoline",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:HighTemperature",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "High Temperature",
+        "Description": "Also known as HTGC. High temperature hydrocarbon abundance measured using GasChromatography. Results are generally reported in peak heights and/or peak areas for individual compound peaks such as normal alkanes and include higher carbon number \"waxy\" alkanes  (nC40+)",
+        "Code": "HighTemperature",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Pyrolysis",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pyrolysis",
+        "Description": "In pyrolysis, which is a specific process of combustion, large molecules are brokenup into smaller ones (pyrolysate) which are then separated.  ",
+        "Code": "Pyrolysis",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Saturate",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Saturate",
+        "Description": "Also known as Alkanes. Qualitative and quantitative abundance of saturate compounds (e.g. terpanes, steranes) in crude oils and extracts.",
+        "Code": "Saturate",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SimulatedDistillation",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Simulated Distillation",
+        "Description": "Simulated distillation is used to determine the true boiling point distribution of crude oil and petroleum refining fractions by gas-liquid chromatography.",
+        "Code": "SimulatedDistillation",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SulfurDetection",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sulfur Detection",
+        "Description": "Relative abundance sulfur-bearing hydrocarbon compounds by injecting microliter volumes ofof an oil or extract into a split/splitless injector of a gas chromatograph (GC).  A capillary column is used to provide separation of the  for detection by a flame photometric detector (FPD).",
+        "Code": "SulfurDetection",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ThermalExtraction",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Thermal Extraction",
+        "Description": "Relative abundance hydrocarbon compounds introduced to a gas chromatograph by thermal desorption from a solid sample.",
+        "Code": "ThermalExtraction",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:WholeOil",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Whole Oil",
+        "Description": "Relative abundance hydrocarbon compounds in the n-C4 to n-C42 carbon range by injecting microliter volumes of the whole oil or extract into a split/splitless injector of a gas chromatograph (GC). A capillary column is used to provide separation of the  for detection by a flame ionization detector (FID).",
+        "Code": "WholeOil",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:GasChromatography",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Chromatography",
+        "Description": "Gas chromatography (GC) is the process of separating compounds in a mixture by injecting a gaseous or liquid sample into a mobile phase, typically called the carrier gas, and passing the gas through a stationary phase.  GasChromatography with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or c) if no effort has been made to determine and assign a relevant subfamily.\")",
+        "Code": "GasChromatography",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Diamondoid",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Diamondoid",
+        "Description": "Qualitative and quantitative abundance of diamondoid compounds, found in mature high-temperature\u00a0petroleum\u00a0fluids. The sample is separated on capillary column, and as each peak elutes, the mass spectrometer breaks each molecule into\u00a0ionized\u00a0fragments and detects these fragments using their mass-to-charge ratio.",
+        "Code": "Diamondoid",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:TandemMassSpectroscopy",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tandem Mass Spectroscopy",
+        "Description": "Gas Chromatography\u2013Tandem Mass spectrometry\u00a0(GC-MS-MS) couples a Gas Chromatograph (GC) with two Mass Spectrometers which increases detail in molecular structure analysis. ",
+        "Code": "TandemMassSpectroscopy",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ThermalExtract",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Thermal Extract",
+        "Description": "Samples collected and concentrated via thermal desorption are transferred to a GC column and then analyzed via mass spectrometry. This technique accesses much of the organic matter that is not accessible via traditional liquid extraction techniques.",
+        "Code": "ThermalExtract",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:GasChromatographyMassSpectroscopy",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Chromatography Mass Spectroscopy",
+        "Description": "GasChromatographyMassSpectroscopy (GCMS) is composed of two major building blocks: the gas chromatograph (GC) and the mass spectrometer (MS). GCMS with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or c) if no effort has been made to determine and assign a relevant subfamily.\")",
+        "Code": "GasChromatographyMassSpectroscopy",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:GasChromatographyMassSpectroscopyMassSpectroscopy",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Chromatography Mass Spectroscopy Mass Spectroscopy",
+        "Description": "Gas Chromatography\u2013Tandem Mass spectrometry\u00a0(GC-MS-MS) couples a Gas Chromatograph (GC) with two Mass Spectrometers which increases detail in molecular structure analysis. GC-MS-MS with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or c) if no effort has been made to determine and assign a relevant subfamily.\")",
+        "Code": "GasChromatographyMassSpectroscopyMassSpectroscopy",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:QQQ",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "QQQ",
+        "Description": "A\u00a0triple quadrupole mass spectrometer\u00a0(TQMS), is a\u00a0tandem mass spectrometer\u00a0consisting of two\u00a0quadrupole mass analyzers\u00a0in series, with a (non-mass-resolving)\u00a0radio frequency (RF)\u2013only quadrupole\u00a0between them to act as a cell for\u00a0collision-induced dissociation. This configuration is often abbreviated QQQ. One of the more common uses of a triple quadrupole mass analyzer is for structural elucidation, which provides information about fragmentation patterns. ",
+        "Code": "QQQ",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:MRM",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "MRM",
+        "Description": "Multiple Reaction Monitoring, (MRM) also called Selected Reaction Monitoring (SRM), is a method used in tandem mass spectrometry in which an ion of a particular mass is selected in the first stage of a tandem mass spectrometer and an ion product of a fragmentation reaction of the precursor ions is selected in the second mass spectrometer stage for detection.",
+        "Code": "MRM",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:IndexTest",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Index Test",
+        "Description": "Index tests measure physical properties of rocks that can be correlated to elasticity and strength. Common types in index tests include *Hardness* tests and *Scratch* tests.",
+        "Code": "IndexTest",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:TensileStrengthAnalysis",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tensile Strength Analysis",
+        "Description": "Tensile strength tests provide a measure of rock strength",
+        "Code": "TensileStrengthAnalysis",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:TriaxialStrengthTesting",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Triaxial Strength Testing",
+        "Description": "Triaxial compressive strength tests provide a number of measurements for applications to drilling and completions, including: \"static\" elastic moduli (Young's modulus and Poisson's ratio), strength parameters (UCS, cohesion, friction angle), ultrasonic velocities, and in some cases additional parameters (e.g. dilatancy, residual strength).",
+        "Code": "TriaxialStrengthTesting",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:UniaxialTesting",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Uniaxial Testing",
+        "Description": "Uniaxial compression tests can refer to two different tests, depending on the boundary conditions. Uniaxial strain tests typically provide measurements of compressibility, elastic moduli, and the stress path coefficient. Uniaxial stress tests are another name for unconfined compressive strength tests. ",
+        "Code": "UniaxialTesting",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Compressibility",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Compressibility",
+        "Description": "Compressibility measurements are core analysis tests typically applied to reservoir simulation - pore volume compressibility, bulk volume compressibility, formation compressibility, and other such measurements.  These measurements should be done under stress and pressure conditions that simulate depletion and/or injection. ",
+        "Code": "Compressibility",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CoreLog",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CoreLog",
+        "Description": "Core Log measurements include petrophysical and geomechanics properties, typically reported as continuous (or nearly so) functions of depth or pseudo logs. Examples include ultrasonic velocities and unconfined compressive strength derived from the Scratch test.",
+        "Code": "CoreLog",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Thermal",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Thermal",
+        "Description": "Measurements of basic thermal physical properties including thermal expansion coefficent, specific heat, and thermal conductivity. ",
+        "Code": "Thermal",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Geomechanics",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Geomechanics",
+        "Description": "Geomechanics with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or c) if no effort has been made to determine and assign a relevant subfamily.",
+        "Code": "Geomechanics",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:FTIR",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FTIR",
+        "Description": "Mineralogy determined via Fourier Transform Infrared spectroscopy methodology. Also known as FTIR.",
+        "Code": "FTIR",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:HyperspectralAnalysis",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hyperspectral Analysis",
+        "Description": "Mineralogy determined via hyperspectral photographic techniques",
+        "Code": "HyperspectralAnalysis",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:PointCounting",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Point Counting",
+        "Description": "Mineralogy determined via a point-counting method on thin sections. Point counting could be manual or automated.",
+        "Code": "PointCounting",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Mineralogy",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mineralogy",
+        "Description": "Mineralogy with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or c) if no effort has been made to determine and assign a relevant subfamily.",
+        "Code": "Mineralogy",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:XRD",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "XRD",
+        "Description": "XRD (X-ray Diffraction) is a technique for the mineralogical analysis of a sample by measuring the diffraction peaks in X-rays diffracted by the sample.",
+        "Code": "XRD",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:BrinePermeability",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Brine Permeability",
+        "Description": "Permeability of a rock sample to brine (salt water similar to formation water or injection water); These experiments are typically carried out at several flow rates using simulated formation water. ",
+        "Code": "BrinePermeability",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:VisualKerogen",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Visual Kerogen",
+        "Description": "Microscopic observations of isolated kerogens under transmitted white light to estimate the relative abundances of macerals such as vitrinite, inertinite, and amorphous organic matter (AOM).",
+        "Code": "VisualKerogen",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:VitriniteReflectance",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Vitrinite Reflectance",
+        "Description": "Vitrinite reflectance\u00a0measures the percentage of incident light that is reflected from the surface of vitrinite as calibrated to a standard of known reflectance. This measurement is often regarded as the gold standard thermal maturity parameter and is used in oil and gas resource assessment and basin analysis studies.",
+        "Code": "VitriniteReflectance",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:NMR",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NMR",
+        "Description": "Also known as Nuclear Magnetic Resonance. NMR with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or, c) if no effort has been made to determine and assign a relevant subfamily.\")",
+        "Code": "NMR",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Bulk",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Bulk",
+        "Description": "Pyrolysis bulk methods include HAWK and RockEval. The goal is to screen rocks for organic richness. Typical results include S1, S2, S3, and Tmax measurements. The output could also include total organic carbon (TOC).",
+        "Code": "Bulk",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Kinetics",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Kinetics",
+        "Description": "Pyrolysis laboratory measurements using instruments like Microscale Sealed Vessel (MSSV) and Source Rock Analyzer (SRA) are modelled to estimate the distributon of activation energy and frequency factors in immature source rocks samples for use in estimating hydrocarbon yield. ",
+        "Code": "Kinetics",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SteadyState",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Steady State",
+        "Description": "Calculated using Darcy's law.  It assumes the stauration profile is homogeneous with the same pressure drop in each phrase. ",
+        "Code": "SteadyState",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SingleSpeedCentrifuge",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Single Speed Centrifuge",
+        "Description": "Measuring the relative permeability on the displaced phase using a centrifuge at one rotational speed.",
+        "Code": "SingleSpeedCentrifuge",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:UnsteadyState",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unsteady State",
+        "Description": "Unsteady state is a continuous single phase injection that does not achieve saturation equilibrium during the test.",
+        "Code": "UnsteadyState",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:DrySieveAnalysis",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dry Sieve Analysis",
+        "Description": "Standard sieve analysis of a crushed sample",
+        "Code": "DrySieveAnalysis",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:LaserParticleSizeDistributionAnalysis",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Laser Particle Size Distribution Analysis",
+        "Description": "Also known as LPSA. Grain size and sorting from LPSA on a crushed rock sample.\n\n",
+        "Code": "LaserParticleSizeDistributionAnalysis",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:GrainSizeAnalysis",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Grain Size Analysis",
+        "Description": "GrainSizeAnalysis with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or c) if no effort has been made to determine and assign a relevant subfamily. Note that grain density measured with routine core analysis is under the Family called \"Basic Rock Properties\".",
+        "Code": "GrainSizeAnalysis",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:BiostratigraphicAnalysis",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Biostratigraphic Analysis",
+        "Description": "Biostratigraphy is the branch of stratigraphy which focuses on correlating and assigning relative ages of rock strata and their depositional environment by using the fossil assemblages contained within them.",
+        "Code": "BiostratigraphicAnalysis",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CoreDescription",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Core Description",
+        "Description": "Written and/or diagrammatic representation of the core to describe the lithologies, minerals, fractures, fossils, and structure of the core ",
+        "Code": "CoreDescription",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SampleDescription",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sample Description",
+        "Description": "Visual description of the sample",
+        "Code": "SampleDescription",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SEM",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SEM",
+        "Description": "SEM is Scanning Electron Microscopy. Visual analysis of the pore and grain structure of a sample using an electron microscope. This includes FIB-SEM and FeSEM.",
+        "Code": "SEM",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ThinSectionDescription",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Thin Section Description",
+        "Description": "Analysis of a thin section of rock mounted on a slide to provide mineralogy, porosity, and structural features of the rock.",
+        "Code": "ThinSectionDescription",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DHarvey",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Amott-Harvey",
+        "Description": "Experiment which measures the interaction between two fluids and the rock sample surface by comparing the spontaneous imbitition of the two fluids ",
+        "Code": "Amott%2DHarvey",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DUSBM",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Amott-USBM",
+        "Description": "Experiment which measures the interaction between two fluids and the rock sample surface by utilising the ratio of drainage to imbibition capillary pressure curves. ",
+        "Code": "Amott%2DUSBM",
+        "Source": "Workbook ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 88ad2dcd.",
+        "CommitDate": "2023-11-24T14:54:03+00:00"
       }
     }
   ]
