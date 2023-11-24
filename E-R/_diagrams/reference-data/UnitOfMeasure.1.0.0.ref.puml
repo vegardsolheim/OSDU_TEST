@@ -43,6 +43,7 @@ WellboreIntervalSet  →  IntervalProperties.Columns[].UnitOfMeasureID
 WellboreIntervalSet  →  IntervalProperties.KeyColumns[].UnitOfMeasureID
 }
 abstract "AbstractFacility" <<abstract>> {
+GenericFacility  →  FacilitySpecifications[].UnitOfMeasureID
 IsolatedInterval  →  FacilitySpecifications[].UnitOfMeasureID
 Rig  →  FacilitySpecifications[].UnitOfMeasureID
 StorageFacility  →  FacilitySpecifications[].UnitOfMeasureID
@@ -62,6 +63,7 @@ PerforationJob  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 RockImage  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 RockSample  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+Sample  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 SurveyProgram  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 TubularAssembly  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
@@ -92,6 +94,8 @@ Coring  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 EvaluationPlan  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Field  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 FluidsProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+GenericFacility  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+GenericSite  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 GeoPoliticalEntity  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 GeometricTargetSet  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 GravityMagneticAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -113,6 +117,9 @@ Risk  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 RockSample  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 RockVolumeFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Sample  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+SampleAcquisitionJob  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+SampleChainOfCustodyEvent  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+SampleContainer  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Seismic2DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Seismic3DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -157,6 +164,7 @@ ConnectedSourceRegistryEntry  →  ProjectSpecifications[].UnitOfMeasureID
 EvaluationPlan  →  ProjectSpecifications[].UnitOfMeasureID
 GravityMagneticAcquisitionSurvey  →  ProjectSpecifications[].UnitOfMeasureID
 RigUtilization  →  ProjectSpecifications[].UnitOfMeasureID
+SampleAcquisitionJob  →  ProjectSpecifications[].UnitOfMeasureID
 Seismic2DInterpretationSet  →  ProjectSpecifications[].UnitOfMeasureID
 Seismic3DInterpretationSet  →  ProjectSpecifications[].UnitOfMeasureID
 SeismicAcquisitionSurvey  →  ProjectSpecifications[].UnitOfMeasureID
@@ -171,6 +179,7 @@ ConnectedSourceDataJob  →  Parameters[].DataQuantityParameterUOMID
 ConnectedSourceRegistryEntry  →  Parameters[].DataQuantityParameterUOMID
 Coring  →  Parameters[].DataQuantityParameterUOMID
 GravityMagneticAcquisitionSurvey  →  Parameters[].DataQuantityParameterUOMID
+SampleAcquisitionJob  →  Parameters[].DataQuantityParameterUOMID
 Seismic2DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID
 Seismic3DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID
 SeismicAcquisitionSurvey  →  Parameters[].DataQuantityParameterUOMID

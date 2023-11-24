@@ -57,6 +57,8 @@ Coring  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 EvaluationPlan  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Field  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 FluidsProgram  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+GenericFacility  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+GenericSite  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GeometricTargetSet  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
@@ -78,6 +80,9 @@ Risk  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 RockSample  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 RockVolumeFeature  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Sample  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+SampleAcquisitionJob  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+SampleChainOfCustodyEvent  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+SampleContainer  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Seismic3DInterpretationSet  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 SeismicAcquisitionSurvey  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

@@ -37,6 +37,7 @@ ConnectedSourceRegistryEntry  →  ProjectStates[].ProjectStateTypeID
 EvaluationPlan  →  ProjectStates[].ProjectStateTypeID
 GravityMagneticAcquisitionSurvey  →  ProjectStates[].ProjectStateTypeID
 RigUtilization  →  ProjectStates[].ProjectStateTypeID
+SampleAcquisitionJob  →  ProjectStates[].ProjectStateTypeID
 Seismic2DInterpretationSet  →  ProjectStates[].ProjectStateTypeID
 Seismic3DInterpretationSet  →  ProjectStates[].ProjectStateTypeID
 SeismicAcquisitionSurvey  →  ProjectStates[].ProjectStateTypeID

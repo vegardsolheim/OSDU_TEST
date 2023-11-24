@@ -72,6 +72,10 @@ Field  →  TechnicalAssuranceTypeID
 Field  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 FluidsProgram  →  TechnicalAssuranceTypeID
 FluidsProgram  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+GenericFacility  →  TechnicalAssuranceTypeID
+GenericFacility  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+GenericSite  →  TechnicalAssuranceTypeID
+GenericSite  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GeoPoliticalEntity  →  TechnicalAssuranceTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GeometricTargetSet  →  TechnicalAssuranceTypeID
@@ -114,6 +118,12 @@ RockVolumeFeature  →  TechnicalAssuranceTypeID
 RockVolumeFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 Sample  →  TechnicalAssuranceTypeID
 Sample  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+SampleAcquisitionJob  →  TechnicalAssuranceTypeID
+SampleAcquisitionJob  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+SampleChainOfCustodyEvent  →  TechnicalAssuranceTypeID
+SampleChainOfCustodyEvent  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+SampleContainer  →  TechnicalAssuranceTypeID
+SampleContainer  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 Seismic2DInterpretationSet  →  TechnicalAssuranceTypeID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 Seismic3DInterpretationSet  →  TechnicalAssuranceTypeID

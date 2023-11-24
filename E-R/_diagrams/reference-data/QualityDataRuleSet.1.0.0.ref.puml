@@ -63,6 +63,10 @@ Field  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 Field  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 FluidsProgram  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 FluidsProgram  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+GenericFacility  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+GenericFacility  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+GenericSite  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+GenericSite  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 GeoPoliticalEntity  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 GeoPoliticalEntity  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 GeometricTargetSet  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
@@ -105,6 +109,12 @@ RockVolumeFeature  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleS
 RockVolumeFeature  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 Sample  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 Sample  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+SampleAcquisitionJob  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+SampleAcquisitionJob  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+SampleChainOfCustodyEvent  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+SampleChainOfCustodyEvent  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+SampleContainer  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+SampleContainer  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 Seismic3DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID

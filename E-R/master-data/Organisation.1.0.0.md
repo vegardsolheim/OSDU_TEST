@@ -309,6 +309,11 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | AnalysisOrganisationID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | AnalysisOrganisationID | one |  |
 | Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | AnalysisOrganisationID | one |  |
+| Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | CollectionServiceCompanyID | one |  |
+| Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | HandlingServiceCompanyID | one |  |
+| Referred to by | [SampleChainOfCustodyEvent.1.0.0](SampleChainOfCustodyEvent.1.0.0.md) | CustodyEventLocationID | one |  |
+| Referred to by | [SampleContainer.1.0.0](SampleContainer.1.0.0.md) | ManufacturerID | one |  |
+| Referred to by | [SampleContainer.1.0.0](SampleContainer.1.0.0.md) | OwnerID | one |  |
 | Referred to by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | LaboratoryIDs[] | many (as array) |  |
 | Referred to by | [SamplesAnalysis.1.0.0](../work-product-component/SamplesAnalysis.1.0.0.md) | LaboratoryIDs[] | many (as array) |  |
 | Referred to by | [SurveyProgram.1.0.0](SurveyProgram.1.0.0.md) | SurveySections[].SurveyCompanyID | many (as array) |  |

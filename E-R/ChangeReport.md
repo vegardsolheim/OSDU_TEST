@@ -1636,7 +1636,7 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
           similar to the above, however, primarily a report containing/referring to multiple sample analyses. When
           parsed, the report may produce multiple SamplesAnalysis, which are tied back to the original report.
        3. The analyses refer to samples, however, the
-          current [`osdu:wks:master-data--Sample:1.0.0`](./master-data/Sample.1.0.0.md) is not completed yet and acts as
+          current `osdu:wks:master-data--Sample:1.0.0` is not completed yet and acts as
           a placeholder, which is extended in a later milestone to cover acquisition and activity details.
        4. Sample analysis comes with classifications, which are captured by reference-data:
           1. OPEN [`osdu:wks:reference-data--SampleAnalysisFamily:1.0.0`](./reference-data/SampleAnalysisFamily.1.0.0.md) and
@@ -1684,29 +1684,7 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
 
 Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-2023-10-06.md).
 
-1. **Legal Agreement Domain**<br>
-   New schema to support documenting a well license and its life cycle with relationships to business associates.
-   The data model has been developed in collaboration with PPDM. The two main types added are:
-    1. [`osdu:wks:master-data--WellLicense:1.0.0`](./master-data/WellLicense.1.0.0.md) containing fragments
-        1. [AbstractWellLicenseCondition:1.0.0](./abstract/AbstractWellLicenseCondition.1.0.0.md)
-        2. [AbstractWellLicenseService:1.0.0](./abstract/AbstractWellLicenseService.1.0.0.md)
-        3. [AbstractWellLicenseStatus:1.0.0](./abstract/AbstractWellLicenseStatus.1.0.0.md)
-        4. [AbstractWellLicenseViolation:1.0.0](./abstract/AbstractWellLicenseViolation.1.0.0.md)
-    2. [`osdu:wks:master-data--BusinessAssociate:1.0.0`](./master-data/BusinessAssociate.1.0.0.md), a legal or
-       administrative body, person, institution, or company, or any of its divisions - linking to existing
-       [Organisation](./master-data/Organisation.1.2.0.md) and/or
-       [UserProfile](./master-data/UserProfile.1.0.0.md).
-    3. WellLicense and BusinessAssociate are supported by a number of reference value lists, which have preliminary,
-       incomplete content (value descriptions are often missing). The schemas are kept in DEVELOPMENT state to indicate
-       the state and to allow updates of the schema descriptions without incremental minor/patch versions.
-2. **Reservoir Management**<br>
-   [`osdu:wks:master-data--Reservoir:1.2.0`](./master-data/Reservoir.1.2.0.md) has now `data.Remarks[]` added as a way
-   to capture knowledge. Changes are [recorded here](../Guides/MigrationGuides/M22/master-data--Reservoir.1.1.0.md).
-3. **Seismic Domain**<br>
-   [`osdu:wks:work-product-component--SeismicFault:1.3.0`](./work-product-component/SeismicFault.1.3.0.md) now relates
-   to a 2D or 3D seismic interpretation set, just like SeismicHorizon does. This allows grouping a consistent set of
-   fault and horizon interpretations on a 2D or 3D interpretation set.
-4. **Earth Modeling/Reservoir Domain**<br>
+1. **Earth Modeling/Reservoir Domain**<br>
    Adding support for detailed lithology and depositional environment classification at the level of geological units:
     1. Reference value lists
        1. Fully revised [reference-data--LithologyType:1.1.0 contents](./reference-data/LithologyType.1.1.0.md) with new property 
@@ -1725,12 +1703,59 @@ Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-20
           1. [work-product-component--GeobodyInterpretation:1.3.0](../Guides/MigrationGuides/M22/work-product-component--GeobodyInterpretation.1.2.0.md) 
           2. [work-product-component--RockFluidUnitInterpretation:1.3.0](../Guides/MigrationGuides/M22/work-product-component--RockFluidUnitInterpretation.1.2.0.md)
           3. [work-product-component--StratigraphicUnitInterpretation:1.3.0](../Guides/MigrationGuides/M22/work-product-component--StratigraphicUnitInterpretation.1.2.0.md)
-5. **Well Domain**
+2. **Legal Agreement Domain**<br>
+   New schema to support documenting a well license and its life cycle with relationships to business associates.
+   The data model has been developed in collaboration with PPDM. The two main types added are:
+    1. [`osdu:wks:master-data--WellLicense:1.0.0`](./master-data/WellLicense.1.0.0.md) containing fragments
+        1. [AbstractWellLicenseCondition:1.0.0](./abstract/AbstractWellLicenseCondition.1.0.0.md)
+        2. [AbstractWellLicenseService:1.0.0](./abstract/AbstractWellLicenseService.1.0.0.md)
+        3. [AbstractWellLicenseStatus:1.0.0](./abstract/AbstractWellLicenseStatus.1.0.0.md)
+        4. [AbstractWellLicenseViolation:1.0.0](./abstract/AbstractWellLicenseViolation.1.0.0.md)
+    2. [`osdu:wks:master-data--BusinessAssociate:1.0.0`](./master-data/BusinessAssociate.1.0.0.md), a legal or
+       administrative body, person, institution, or company, or any of its divisions - linking to existing
+       [Organisation](./master-data/Organisation.1.2.0.md) and/or
+       [UserProfile](./master-data/UserProfile.1.0.0.md).
+    3. WellLicense and BusinessAssociate are supported by a number of reference value lists, which have preliminary,
+       incomplete content (value descriptions are often missing). The schemas are kept in DEVELOPMENT state to indicate
+       the state and to allow updates of the schema descriptions without incremental minor/patch versions.
+3. **Reservoir Management**<br>
+   [`osdu:wks:master-data--Reservoir:1.2.0`](./master-data/Reservoir.1.2.0.md) has now `data.Remarks[]` added as a way
+   to capture knowledge. Changes are [recorded here](../Guides/MigrationGuides/M22/master-data--Reservoir.1.1.0.md).
+4. **Rock and Fluid Sample Analysis**<br>
+   Completion of the unified sample model, including sample acquisition covering any type of rock or fluids sample.
+   The new types are:
+    1. [master-data--Sample:2.0.0](./master-data/Sample.2.0.0.md) - This object captures attributes of a sample/
+       specimen (rock or fluid) acquired either through an acquisition job, sub-sampling or recombination.
+    2. [master-data/SampleAcquisitionJob:1.0.0](./master-data/SampleAcquisitionJob.1.0.0.md) - The activity of acquiring
+       a sample.
+    3. [master-data--SampleChainOfCustodyEvent:1.0.0](./master-data/SampleChainOfCustodyEvent.1.0.0.md) to capture the
+       conditions and lineage of individually tracked samples.
+    4. [master-data--SampleContainer:1.0.0](./master-data/SampleContainer.1.0.0.md) to capture details about sample
+       storage.
+    5. Sites, in which samples are acquired (other than Well and Wellbore):
+       1. [master-data----GenericFacility:1.0.0](./master-data/GenericFacility.1.0.0.md) for non-wellbore facilities
+       2. [master-data--GenericSite:1.0.0](./master-data/GenericSite.1.0.0.md) for non-facility and non-wellbore sites with
+       3. [reference-data--SiteType:1.0.0](./reference-data/SiteType.1.0.0.md) as site classification.
+    6. Reference data types supporting rock and fluid samples:
+       1. [reference-data--SampleAcquisitionType:1.0.0](./reference-data/SampleAcquisitionType.1.0.0.md)
+       2. [reference-data--SampleCompositionComponent:1.0.0](./reference-data/SampleCompositionComponent.1.0.0.md)
+       3. [reference-data--SampleContainerServiceType:1.0.0](./reference-data/SampleContainerServiceType.1.0.0.md)
+       4. [reference-data--SampleContainerType:1.0.0](./reference-data/SampleContainerType.1.0.0.md)
+       5. [reference-data--SampleOriginType:1.0.0](./reference-data/SampleOriginType.1.0.0.md)
+       6. [reference-data--SamplePreparationMethod:1.0.0](./reference-data/SamplePreparationMethod.1.0.0.md)
+       7. [reference-data--SamplePreparationType:1.0.0](./reference-data/SamplePreparationType.1.0.0.md)
+       8. [reference-data--SampleType:1.0.0](./reference-data/SampleType.1.0.0.md)
+       9. [reference-data--SamplingPointType:1.0.0](./reference-data/SamplingPointType.1.0.0.md)
+5. **Seismic Domain**<br>
+   [`osdu:wks:work-product-component--SeismicFault:1.3.0`](./work-product-component/SeismicFault.1.3.0.md) now relates
+   to a 2D or 3D seismic interpretation set, just like SeismicHorizon does. This allows grouping a consistent set of
+   fault and horizon interpretations on a 2D or 3D interpretation set.
+6. **Well Domain**
     1. **Correction** the `TubularUmbilicalType` contained by mistake tubular direction values. Appropriate values for
        TubularUmbilical types have been added instead. The incorrect values are deprecated as documented in
        the [migration instructions](../Guides/MigrationGuides/M22/reference-data--TubularUmbilicalType.1.0.0.md).
     2. **Change of Governance** for `BitType`, which is changed from FIXED to OPEN. The content is derived from PPDM.
-6. **Well Delivery** <br>group-type migrations
+7. **Well Delivery** <br>group-type migrations
    1. master-data &rarr; work-product-component
       * [master-data--FluidsReport](./master-data/FluidsReport.1.2.0.md) &rarr; [work-product-component--WellFluidsReport](./work-product-component/WellFluidsReport.2.0.0.md)
       * [master-data--OperationsReport](./master-data/OperationsReport.1.4.0.md) &rarr; [work-product-component--WellOperationsReport](work-product-component/WellOperationsReport.2.0.0.md)

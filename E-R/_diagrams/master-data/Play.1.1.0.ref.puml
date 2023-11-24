@@ -45,6 +45,8 @@ Coring  →  GeoContexts[].PlayID
 EvaluationPlan  →  GeoContexts[].PlayID
 Field  →  GeoContexts[].PlayID
 FluidsProgram  →  GeoContexts[].PlayID
+GenericFacility  →  GeoContexts[].PlayID
+GenericSite  →  GeoContexts[].PlayID
 GeoPoliticalEntity  →  GeoContexts[].PlayID
 GeometricTargetSet  →  GeoContexts[].PlayID
 GravityMagneticAcquisitionSurvey  →  GeoContexts[].PlayID
@@ -66,6 +68,9 @@ Risk  →  GeoContexts[].PlayID
 RockSample  →  GeoContexts[].PlayID
 RockVolumeFeature  →  GeoContexts[].PlayID
 Sample  →  GeoContexts[].PlayID
+SampleAcquisitionJob  →  GeoContexts[].PlayID
+SampleChainOfCustodyEvent  →  GeoContexts[].PlayID
+SampleContainer  →  GeoContexts[].PlayID
 Seismic2DInterpretationSet  →  GeoContexts[].PlayID
 Seismic3DInterpretationSet  →  GeoContexts[].PlayID
 SeismicAcquisitionSurvey  →  GeoContexts[].PlayID

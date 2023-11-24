@@ -35,8 +35,11 @@ PreservationTypeID
 class "RockSample" <<master-data>> {
 PreservationTypeID
 }
+class "Sample" <<master-data>> {
+PreservationTypeID
 }
-"MasterData" -->  "CorePreservationType" 
+}
+"MasterData" -->  "CorePreservationType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "CorePreservationType" -right-|>  "AbstractReferenceType"
 }

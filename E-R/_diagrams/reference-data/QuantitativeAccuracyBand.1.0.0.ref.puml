@@ -49,6 +49,8 @@ Coring  →  SpatialLocation.QuantitativeAccuracyBandID
 EvaluationPlan  →  SpatialLocation.QuantitativeAccuracyBandID
 Field  →  SpatialLocation.QuantitativeAccuracyBandID
 FluidsProgram  →  SpatialLocation.QuantitativeAccuracyBandID
+GenericFacility  →  SpatialLocation.QuantitativeAccuracyBandID
+GenericSite  →  SpatialLocation.QuantitativeAccuracyBandID
 GeoPoliticalEntity  →  SpatialLocation.QuantitativeAccuracyBandID
 GeometricTargetSet  →  SpatialLocation.QuantitativeAccuracyBandID
 GravityMagneticAcquisitionSurvey  →  SpatialLocation.QuantitativeAccuracyBandID
@@ -70,6 +72,9 @@ Risk  →  SpatialLocation.QuantitativeAccuracyBandID
 RockSample  →  SpatialLocation.QuantitativeAccuracyBandID
 RockVolumeFeature  →  SpatialLocation.QuantitativeAccuracyBandID
 Sample  →  SpatialLocation.QuantitativeAccuracyBandID
+SampleAcquisitionJob  →  SpatialLocation.QuantitativeAccuracyBandID
+SampleChainOfCustodyEvent  →  SpatialLocation.QuantitativeAccuracyBandID
+SampleContainer  →  SpatialLocation.QuantitativeAccuracyBandID
 Seismic2DInterpretationSet  →  SpatialLocation.QuantitativeAccuracyBandID
 Seismic3DInterpretationSet  →  SpatialLocation.QuantitativeAccuracyBandID
 SeismicAcquisitionSurvey  →  SpatialLocation.QuantitativeAccuracyBandID

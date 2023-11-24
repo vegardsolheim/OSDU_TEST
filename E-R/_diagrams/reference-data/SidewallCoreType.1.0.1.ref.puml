@@ -32,6 +32,9 @@ package "master-data Entities" as MasterData <<frame>>
 class "Coring" <<master-data>> {
 CoreTypeID
 }
+class "Sample" <<master-data>> {
+SampleTypeID
+}
 }
 "MasterData" -->  "SidewallCoreType"
 abstract "AbstractReferenceType" <<Abstraction>>

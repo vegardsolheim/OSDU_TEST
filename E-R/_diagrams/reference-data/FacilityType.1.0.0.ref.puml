@@ -30,6 +30,7 @@ class "FacilityType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacility" <<abstract>> {
+GenericFacility  →  FacilityTypeID
 IsolatedInterval  →  FacilityTypeID
 Rig  →  FacilityTypeID
 StorageFacility  →  FacilityTypeID
@@ -37,7 +38,7 @@ Well  →  FacilityTypeID
 Wellbore  →  FacilityTypeID
 }
 }
-"Abstract" -->  "FacilityType" 
+"Abstract" -->  "FacilityType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "FacilityType" -right-|>  "AbstractReferenceType"
 }
