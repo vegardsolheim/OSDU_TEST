@@ -37,6 +37,7 @@
 * [Content change in osdu:wks:reference-data--FluidRole:1.0.0](reference-data--FluidRole.1.0.0.md)
 * [Content change in osdu:wks:reference-data--FluidType:1.0.1](reference-data--FluidType.1.0.1.md)
 * [Migration from osdu:wks:reference-data--LithologyType:1.0.0 &rarr; osdu:wks:reference-data--LithologyType:1.1.0](reference-data--LithologyType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--PreferredSchemaVersion:1.0.0](reference-data--PreferredSchemaVersion.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](reference-data--ReferenceValueUpgradeLookUp.1.0.0.md)
 * [Content change in osdu:wks:reference-data--SampleAnalysisFamily:1.0.0](reference-data--SampleAnalysisFamily.1.0.0.md)
 * [Content change in osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0](reference-data--SampleAnalysisSubFamily.1.0.0.md)
