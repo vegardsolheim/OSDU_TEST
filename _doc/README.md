@@ -179,3 +179,11 @@ Back to the [TOC](#TOC)
 * [Domain Specific Extensions (Side-Car)](DomainSpecificExtensions.md)
 
 [Back to top-level README](../README.md), back to the [TOC](#TOC)
+
+
+# Milestone Procedure
+
+For instructions on how to prepare and execute a milestone 'release' for OSDU Data Concepts, please refer to the
+instructions in [MilestonePublishProcedure](./MilestonePublishProcedure.md).
+
+[Back to top-level README](../README.md), back to the [TOC](#TOC)
