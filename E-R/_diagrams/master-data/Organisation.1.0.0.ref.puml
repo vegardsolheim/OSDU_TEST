@@ -41,6 +41,7 @@ WellOperationsReport  →  JobContact[].OrganisationID
 }
 abstract "AbstractContactUserProfile" <<abstract>> {
 BusinessAssociate  →  Contacts[].OrganisationID
+BusinessAssociate  →  Person.OrganisationID
 WellOperationsReport  →  JobContact[].OrganisationID
 }
 abstract "AbstractFacility" <<abstract>> {

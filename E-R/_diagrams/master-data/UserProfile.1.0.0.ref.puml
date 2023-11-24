@@ -31,6 +31,7 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractContactUserProfile" <<abstract>> {
 BusinessAssociate  →  Contacts[].UserProfileID
+BusinessAssociate  →  Person.UserProfileID
 WellOperationsReport  →  JobContact[].UserProfileID
 }
 }
