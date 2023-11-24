@@ -41,6 +41,7 @@ WellOperationsReport  →  JobContact[].OrganisationID
 }
 abstract "AbstractContactUserProfile" <<abstract>> {
 BusinessAssociate  →  Contacts[].OrganisationID
+BusinessAssociate  →  Person.OrganisationID
 WellOperationsReport  →  JobContact[].OrganisationID
 }
 abstract "AbstractFacility" <<abstract>> {
@@ -338,6 +339,9 @@ DataQualityRuleStatus  →  NameAlias[].DefinitionOrganisationID
 DataRuleDimensionType  →  NameAlias[].DefinitionOrganisationID
 DataRulePurposeType  →  NameAlias[].DefinitionOrganisationID
 DepositionGeometryType  →  NameAlias[].DefinitionOrganisationID
+DepositionalEnvironment  →  NameAlias[].DefinitionOrganisationID
+DepositionalGrossEnvironment  →  NameAlias[].DefinitionOrganisationID
+DepositionalSubEnvironment  →  NameAlias[].DefinitionOrganisationID
 DimensionType  →  NameAlias[].DefinitionOrganisationID
 DiscoverabilityBySearch  →  NameAlias[].DefinitionOrganisationID
 DiscretisationSchemeType  →  NameAlias[].DefinitionOrganisationID
@@ -413,6 +417,7 @@ LicenseState  →  NameAlias[].DefinitionOrganisationID
 LineageRelationshipType  →  NameAlias[].DefinitionOrganisationID
 LinerType  →  NameAlias[].DefinitionOrganisationID
 LithoStratigraphy  →  NameAlias[].DefinitionOrganisationID
+LithologyQualifier  →  NameAlias[].DefinitionOrganisationID
 LithologyType  →  NameAlias[].DefinitionOrganisationID
 LogCurveBusinessValue  →  NameAlias[].DefinitionOrganisationID
 LogCurveFamily  →  NameAlias[].DefinitionOrganisationID

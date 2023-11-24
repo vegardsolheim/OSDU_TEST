@@ -173,6 +173,9 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [DataQualityRuleStatus.1.0.0](../reference-data/DataQualityRuleStatus.1.0.0.md) | allOf | one |  |
 | Included by | [DataRuleDimensionType.1.0.0](../reference-data/DataRuleDimensionType.1.0.0.md) | allOf | one |  |
 | Included by | [DataRulePurposeType.1.0.0](../reference-data/DataRulePurposeType.1.0.0.md) | allOf | one |  |
+| Included by | [DepositionalEnvironment.1.0.0](../reference-data/DepositionalEnvironment.1.0.0.md) | allOf | one |  |
+| Included by | [DepositionalGrossEnvironment.1.0.0](../reference-data/DepositionalGrossEnvironment.1.0.0.md) | allOf | one |  |
+| Included by | [DepositionalSubEnvironment.1.0.0](../reference-data/DepositionalSubEnvironment.1.0.0.md) | allOf | one |  |
 | Included by | [DepositionGeometryType.1.0.0](../reference-data/DepositionGeometryType.1.0.0.md) | allOf | one |  |
 | Included by | [DimensionType.1.0.0](../reference-data/DimensionType.1.0.0.md) | allOf | one |  |
 | Included by | [DiscoverabilityBySearch.1.0.0](../reference-data/DiscoverabilityBySearch.1.0.0.md) | allOf | one |  |
@@ -255,7 +258,9 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [LicenseState.1.0.0](../reference-data/LicenseState.1.0.0.md) | allOf | one |  |
 | Included by | [LineageRelationshipType.1.0.0](../reference-data/LineageRelationshipType.1.0.0.md) | allOf | one |  |
 | Included by | [LinerType.1.0.0](../reference-data/LinerType.1.0.0.md) | allOf | one |  |
+| Included by | [LithologyQualifier.1.0.0](../reference-data/LithologyQualifier.1.0.0.md) | allOf | one |  |
 | Included by | [LithologyType.1.0.0](../reference-data/LithologyType.1.0.0.md) | allOf | one |  |
+| Included by | [LithologyType.1.1.0](../reference-data/LithologyType.1.1.0.md) | allOf | one |  |
 | Included by | [LithoStratigraphy.1.0.0](../reference-data/LithoStratigraphy.1.0.0.md) | allOf | one |  |
 | Included by | [LogCurveBusinessValue.1.0.0](../reference-data/LogCurveBusinessValue.1.0.0.md) | allOf | one |  |
 | Included by | [LogCurveFamily.1.0.0](../reference-data/LogCurveFamily.1.0.0.md) | allOf | one |  |

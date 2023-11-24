@@ -1471,7 +1471,54 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "abstract--AbstractGeologicUnitInterpretation.1.1.0",
+    "superseded_by_latest": "abstract--AbstractGeologicUnitInterpretation.1.1.0"
+  },
+  "abstract--AbstractGeologicUnitInterpretation.1.1.0": {
+    "dependencies": [],
+    "entity_name": "AbstractGeologicUnitInterpretation",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractGeologicUnitInterpretation:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "LithologyTypeID",
+        "targetEntity": "LithologyType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "LithologyQualifierIDs[]",
+        "targetEntity": "LithologyQualifier",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DepositionalEnvironmentID",
+        "targetEntity": "DepositionalEnvironment",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DepositionalSubEnvironmentID",
+        "targetEntity": "DepositionalSubEnvironment",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "GeologicUnitShapeTypeID",
+        "targetEntity": "GeologicUnitShapeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "abstract--AbstractGeologicUnitInterpretation.1.1.0"
   },
   "abstract--AbstractGridRepresentation.1.0.0": {
     "dependencies": [
@@ -7385,6 +7432,13 @@
         "targetEntity": "BusinessAssociateServiceQualityType",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Person",
+        "targetEntity": "AbstractContactUserProfile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       },
       {
         "cardinality": "1",
@@ -21472,6 +21526,89 @@
       }
     ]
   },
+  "reference-data--DepositionalEnvironment.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DepositionalEnvironment",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DepositionalEnvironment:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DepositionalGrossEnvironmentID",
+        "targetEntity": "DepositionalGrossEnvironment",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "reference-data--DepositionalGrossEnvironment.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DepositionalGrossEnvironment",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DepositionalGrossEnvironment:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--DepositionalSubEnvironment.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DepositionalSubEnvironment",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DepositionalSubEnvironment:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DepositionalGrossEnvironmentID",
+        "targetEntity": "DepositionalGrossEnvironment",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "reference-data--DimensionType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -23508,6 +23645,29 @@
       }
     ]
   },
+  "reference-data--LithologyQualifier.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "LithologyQualifier",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--LithologyQualifier:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--LithologyType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -23529,7 +23689,33 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--LithologyType.1.1.0",
+    "superseded_by_latest": "reference-data--LithologyType.1.1.0"
+  },
+  "reference-data--LithologyType.1.1.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "LithologyType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--LithologyType:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--LithologyType.1.1.0"
   },
   "reference-data--LogCurveBusinessValue.1.0.0": {
     "dependencies": [
@@ -35118,7 +35304,7 @@
       }
     ],
     "superseded_by": "work-product-component--GeobodyInterpretation.1.1.0",
-    "superseded_by_latest": "work-product-component--GeobodyInterpretation.1.2.0"
+    "superseded_by_latest": "work-product-component--GeobodyInterpretation.1.3.0"
   },
   "work-product-component--GeobodyInterpretation.1.1.0": {
     "dependencies": [
@@ -35181,7 +35367,7 @@
       }
     ],
     "superseded_by": "work-product-component--GeobodyInterpretation.1.2.0",
-    "superseded_by_latest": "work-product-component--GeobodyInterpretation.1.2.0"
+    "superseded_by_latest": "work-product-component--GeobodyInterpretation.1.3.0"
   },
   "work-product-component--GeobodyInterpretation.1.2.0": {
     "dependencies": [
@@ -35243,7 +35429,70 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "work-product-component--GeobodyInterpretation.1.2.0"
+    "superseded_by": "work-product-component--GeobodyInterpretation.1.3.0",
+    "superseded_by_latest": "work-product-component--GeobodyInterpretation.1.3.0"
+  },
+  "work-product-component--GeobodyInterpretation.1.3.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractGeologicUnitInterpretation.1.1.0",
+      "AbstractInterpretation.1.1.0"
+    ],
+    "entity_name": "GeobodyInterpretation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--GeobodyInterpretation:1.3.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractGeologicUnitInterpretation.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractInterpretation.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "RockVolumeFeature",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "LocalRockVolumeFeature",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "work-product-component--GeobodyInterpretation.1.3.0"
   },
   "work-product-component--GeologicUnitOccurrenceInterpretation.1.0.0": {
     "dependencies": [
@@ -39009,7 +39258,7 @@
       }
     ],
     "superseded_by": "work-product-component--RockFluidUnitInterpretation.1.1.0",
-    "superseded_by_latest": "work-product-component--RockFluidUnitInterpretation.1.2.0"
+    "superseded_by_latest": "work-product-component--RockFluidUnitInterpretation.1.3.0"
   },
   "work-product-component--RockFluidUnitInterpretation.1.1.0": {
     "dependencies": [
@@ -39079,7 +39328,7 @@
       }
     ],
     "superseded_by": "work-product-component--RockFluidUnitInterpretation.1.2.0",
-    "superseded_by_latest": "work-product-component--RockFluidUnitInterpretation.1.2.0"
+    "superseded_by_latest": "work-product-component--RockFluidUnitInterpretation.1.3.0"
   },
   "work-product-component--RockFluidUnitInterpretation.1.2.0": {
     "dependencies": [
@@ -39148,7 +39397,77 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "work-product-component--RockFluidUnitInterpretation.1.2.0"
+    "superseded_by": "work-product-component--RockFluidUnitInterpretation.1.3.0",
+    "superseded_by_latest": "work-product-component--RockFluidUnitInterpretation.1.3.0"
+  },
+  "work-product-component--RockFluidUnitInterpretation.1.3.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractGeologicUnitInterpretation.1.1.0",
+      "AbstractInterpretation.1.1.0"
+    ],
+    "entity_name": "RockFluidUnitInterpretation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--RockFluidUnitInterpretation:1.3.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractGeologicUnitInterpretation.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractInterpretation.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "RockVolumeFeature",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "LocalRockVolumeFeature",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FluidPhaseTypeID",
+        "targetEntity": "FluidPhaseType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "work-product-component--RockFluidUnitInterpretation.1.3.0"
   },
   "work-product-component--RockImage.1.0.0": {
     "dependencies": [
@@ -44651,7 +44970,7 @@
       }
     ],
     "superseded_by": "work-product-component--StratigraphicUnitInterpretation.1.1.0",
-    "superseded_by_latest": "work-product-component--StratigraphicUnitInterpretation.1.2.0"
+    "superseded_by_latest": "work-product-component--StratigraphicUnitInterpretation.1.3.0"
   },
   "work-product-component--StratigraphicUnitInterpretation.1.1.0": {
     "dependencies": [
@@ -44742,7 +45061,7 @@
       }
     ],
     "superseded_by": "work-product-component--StratigraphicUnitInterpretation.1.2.0",
-    "superseded_by_latest": "work-product-component--StratigraphicUnitInterpretation.1.2.0"
+    "superseded_by_latest": "work-product-component--StratigraphicUnitInterpretation.1.3.0"
   },
   "work-product-component--StratigraphicUnitInterpretation.1.2.0": {
     "dependencies": [
@@ -44832,7 +45151,98 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "work-product-component--StratigraphicUnitInterpretation.1.2.0"
+    "superseded_by": "work-product-component--StratigraphicUnitInterpretation.1.3.0",
+    "superseded_by_latest": "work-product-component--StratigraphicUnitInterpretation.1.3.0"
+  },
+  "work-product-component--StratigraphicUnitInterpretation.1.3.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractGeologicUnitInterpretation.1.1.0",
+      "AbstractInterpretation.1.1.0"
+    ],
+    "entity_name": "StratigraphicUnitInterpretation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.3.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractGeologicUnitInterpretation.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractInterpretation.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "RockVolumeFeature",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "LocalRockVolumeFeature",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DepositionGeometryTypeID",
+        "targetEntity": "DepositionGeometryType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StratigraphicRoleTypeID",
+        "targetEntity": "StratigraphicRoleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ColumnStratigraphicHorizonTopID",
+        "targetEntity": "HorizonInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ColumnStratigraphicHorizonBaseID",
+        "targetEntity": "HorizonInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "work-product-component--StratigraphicUnitInterpretation.1.3.0"
   },
   "work-product-component--StructuralOrganizationInterpretation.1.0.0": {
     "dependencies": [

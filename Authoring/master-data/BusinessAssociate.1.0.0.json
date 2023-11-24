@@ -436,7 +436,7 @@
           }
         },
         "Person": {
-          "type": "object",
+          "$ref": "../abstract/AbstractContactUserProfile.1.0.0.json",
           "title": "Person",
           "description": "Where the Business Associate is a person, this holds the contact information.",
           "x-osdu-attribution-authority": "PPDM informed",

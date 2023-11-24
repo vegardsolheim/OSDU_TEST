@@ -180,6 +180,7 @@ The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic,
 | Referred to by | [StratigraphicUnitInterpretation.1.0.0](../work-product-component/StratigraphicUnitInterpretation.1.0.0.md) | StratigraphicRoleTypeID | one |  |
 | Referred to by | [StratigraphicUnitInterpretation.1.1.0](../work-product-component/StratigraphicUnitInterpretation.1.1.0.md) | StratigraphicRoleTypeID | one |  |
 | Referred to by | [StratigraphicUnitInterpretation.1.2.0](../work-product-component/StratigraphicUnitInterpretation.1.2.0.md) | StratigraphicRoleTypeID | one |  |
+| Referred to by | [StratigraphicUnitInterpretation.1.3.0](../work-product-component/StratigraphicUnitInterpretation.1.3.0.md) | StratigraphicRoleTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

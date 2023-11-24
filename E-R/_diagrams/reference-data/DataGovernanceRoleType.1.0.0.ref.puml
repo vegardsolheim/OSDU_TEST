@@ -38,6 +38,7 @@ WellOperationsReport  →  JobContact[].DataGovernanceRoleTypeID
 }
 abstract "AbstractContactUserProfile" <<abstract>> {
 BusinessAssociate  →  Contacts[].DataGovernanceRoleTypeID
+BusinessAssociate  →  Person.DataGovernanceRoleTypeID
 WellOperationsReport  →  JobContact[].DataGovernanceRoleTypeID
 }
 abstract "AbstractMaster" <<Abstraction>> {
