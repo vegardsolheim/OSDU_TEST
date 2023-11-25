@@ -253,7 +253,7 @@ Total number of schemas in this group-type: 62
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 394
+Total number of schemas in this group-type: 395
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -392,6 +392,7 @@ Total number of schemas in this group-type: 394
 * [FossilPreservation.1.0.0](reference-data/FossilPreservation.1.0.0.md) &mdash; _Descriptive terms for the quality and condition of fossils within a sample._
 * [FossilRecovery.1.0.0](reference-data/FossilRecovery.1.0.0.md) &mdash; _Descriptive terms for the quantity of fossils within a sample._
 * [GasReadingType.1.0.0](reference-data/GasReadingType.1.0.0.md) &mdash; _Type of gas readings associated with an operations report_
+* [GeoLabelType.1.0.0](reference-data/GeoLabelType.1.0.0.md) &mdash; _A reference value list to categorize GeoLabels (used by work-product-component--GeoLabelSet). Labels can be numerical, Boolean, textual or relational. Numerical labels can be associated with physical properties (via PWLS3 codes via PropertyType). Labels holding relationships to other reference-data can also be defined. GeoLabels are further classified by facets, which narrow the scope of the labels._
 * [GeologicalFormation.1.0.0](reference-data/GeologicalFormation.1.0.0.md) &mdash; _The name given to a body of rock having a consistent set of physical (litho-stratigraphic), temporal (chrono-stratigraphic) or fossil (bio-stratigraphic) characteristics that distinguishes it from adjacent bodies of rock, and which occupies a particular position in the layers of rock in a geographical region._
 * [GeologicUnitShapeType.1.0.0](reference-data/GeologicUnitShapeType.1.0.0.md) &mdash; _GeologicUnitShapeType holds the values for 3D shape classifications corresponding to the Energistics Shape3dExt._
 * [GeoPoliticalEntityType.1.0.0](reference-data/GeoPoliticalEntityType.1.0.0.md) &mdash; _Used to describe the type of geopolitical entities._
@@ -667,7 +668,7 @@ Total number of schemas in this group-type: 1
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 68
+Total number of schemas in this group-type: 69
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -687,6 +688,7 @@ Total number of schemas in this group-type: 68
 * [GenericRepresentation.1.2.0](work-product-component/GenericRepresentation.1.2.0.md) &mdash; _1D or 2D representations of Geologic Objects such as fault sticks, horizon surfaces, etc._
 * [GeobodyBoundaryInterpretation.1.2.0](work-product-component/GeobodyBoundaryInterpretation.1.2.0.md) &mdash; _Geologic information associated to geobody boundary-related objects  (marker, seismic picks, modeled objects like triangulated surface)_
 * [GeobodyInterpretation.1.3.0](work-product-component/GeobodyInterpretation.1.3.0.md) &mdash; _One of potentially many geobody interpretations as a single consistent description of a local rock volume feature. An interpretation is subjective and very strongly tied to the intellectual activity of the project team members._
+* [GeoLabelSet.1.0.0](work-product-component/GeoLabelSet.1.0.0.md) &mdash; _Missing description for GeoLabelSet_
 * [GeologicUnitOccurrenceInterpretation.1.2.0](work-product-component/GeologicUnitOccurrenceInterpretation.1.2.0.md) &mdash; _Interpretation of a sequence of geologic units actually observed (interpreted)  along or inside a representation, the representation can be •	1D such as a well or an arbitrary line•	2D like a cross section•	3D like a entire model or a group of fault blocksIt is typically based on a stratigraphic column rank but can include more units (example intrusive bodies), duplicated units (repeated sequence along a well or lines), or less units (Eroded or non-deposited).An ordering criteria indicates the reason for the order (age, apparent depth or measured depth)._
 * [GeoReferencedImage.1.3.0](work-product-component/GeoReferencedImage.1.3.0.md) &mdash; _An image representation which contains a coordinate reference system or relates the image map or aerial photo image to a coordinate reference system. With this reference it is possible to compute world coordinates for each image pixel position. The mapping from pixel to world coordinates is often provided by companion file, a so-called world file, see: https://en.wikipedia.org/wiki/World_file._
 * [GpGridRepresentation.1.2.0](work-product-component/GpGridRepresentation.1.2.0.md) &mdash; _General Purpose Grid. This Grid is the only one to be able to mix different grid representations (ijk, unstructured column layer, unstructured) into a single one without having to use grid refinement._
