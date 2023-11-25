@@ -71,9 +71,8 @@ class MigrationGuideInventory(object):
             return {}
         entity_version = os.path.basename(md_path).replace('.md', '')
         name = Constants.entity_name_from_entity_version(entity_version)
-        with open(md_path, encoding=Constants.UTF8) as f:
-            content = f.read()
-        for line in content.split('\n'):
+        lines = Utility.load_md(md_path)
+        for line in lines:
             if to_kind := MigrationGuideInventory.__extract_kind_from_md_header(line, name, os.path.basename(md_path)):
                 from_kind = MigrationGuideInventory.__kind_from_md_path(md_path, to_kind)
                 return {MigrationGuideInventory.FROM_SCHEMA: from_kind,
@@ -154,7 +153,7 @@ class MigrationGuideInventory(object):
     def get_migration_info(entity_version: str) -> str:
         if kind := EntityDependencies.ENTITY_DEPENDENCIES.get(entity_version, {}).get(Constants.SYS_KIND):
             if migration_infos := MigrationGuideInventory.INVENTORY.get(kind):
-                m_info = migration_infos[0]  # only interested in the first one
+                m_info = migration_infos[-1]  # only interested in the last one
                 kind_fr = m_info.get(MigrationGuideInventory.FROM_SCHEMA, 'from kind error')
                 kind_to = m_info.get(MigrationGuideInventory.TO_SCHEMA, 'to kind error')
                 msg = MigrationGuideInventory.__check_group_type_migration(kind_fr, kind_to)

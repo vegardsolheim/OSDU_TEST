@@ -1,9 +1,10 @@
 # Reference Value Migration Resources
 
-In total 26 reference-value lists provide migration configurations:
+In total 29 reference-value lists provide migration configurations:
 
 | `kind` with Migration Configurations | Number of Configurations |
 |---|---:|
+| [osdu:wks:reference-data--ActivityType](Configurations/ActivityType.json) | 2 |
 | [osdu:wks:reference-data--AdditiveType](Configurations/AdditiveType.json) | 42 |
 | [osdu:wks:reference-data--AgreementType](Configurations/AgreementType.json) | 7 |
 | [osdu:wks:reference-data--BitType](Configurations/BitType.json) | 5 |
@@ -11,6 +12,8 @@ In total 26 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--ConventionalCoreType](Configurations/ConventionalCoreType.json) | 2 |
 | [osdu:wks:reference-data--CorePreservationType](Configurations/CorePreservationType.json) | 7 |
 | [osdu:wks:reference-data--DrillingReasonType](Configurations/DrillingReasonType.json) | 8 |
+| [osdu:wks:reference-data--FluidRole](Configurations/FluidRole.json) | 11 |
+| [osdu:wks:reference-data--FluidType](Configurations/FluidType.json) | 27 |
 | [osdu:wks:reference-data--GeoPoliticalEntityType](Configurations/GeoPoliticalEntityType.json) | 1 |
 | [osdu:wks:reference-data--MarkerType](Configurations/MarkerType.json) | 5 |
 | [osdu:wks:reference-data--PerforationGunPhasingType](Configurations/PerforationGunPhasingType.json) | 6 |

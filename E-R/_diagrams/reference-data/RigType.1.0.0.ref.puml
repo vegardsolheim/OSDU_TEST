@@ -32,8 +32,12 @@ package "master-data Entities" as MasterData <<frame>>
 class "Rig" <<master-data>> {
 TypeRig
 }
+class "WellLicense" <<master-data>> {
+ApprovedRigTypeID
+RigTypeID
 }
-"MasterData" -->  "RigType" 
+}
+"MasterData" -->  "RigType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "RigType" -right-|>  "AbstractReferenceType"
 }

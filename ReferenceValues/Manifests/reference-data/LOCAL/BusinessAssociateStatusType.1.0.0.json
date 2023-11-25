@@ -1,0 +1,109 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--BusinessAssociateStatusType:Active",
+      "kind": "osdu:wks:reference-data--BusinessAssociateStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Active",
+        "Code": "Active",
+        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateStatusType.1.0.0.xlsx; commit SHA 9c68d2b2.",
+        "CommitDate": "2023-10-16T16:01:42+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BusinessAssociateStatusType:InReceivership",
+      "kind": "osdu:wks:reference-data--BusinessAssociateStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "In Receivership",
+        "Code": "InReceivership",
+        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateStatusType.1.0.0.xlsx; commit SHA 9c68d2b2.",
+        "CommitDate": "2023-10-16T16:01:42+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BusinessAssociateStatusType:Sold",
+      "kind": "osdu:wks:reference-data--BusinessAssociateStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sold",
+        "Code": "Sold",
+        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateStatusType.1.0.0.xlsx; commit SHA 9c68d2b2.",
+        "CommitDate": "2023-10-16T16:01:42+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BusinessAssociateStatusType:Merged",
+      "kind": "osdu:wks:reference-data--BusinessAssociateStatusType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Merged",
+        "Code": "Merged",
+        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateStatusType.1.0.0.xlsx; commit SHA 9c68d2b2.",
+        "CommitDate": "2023-10-16T16:01:42+00:00"
+      }
+    }
+  ]
+}

@@ -24,20 +24,30 @@ skinparam class {
 }
 package "Document Referenced-by View" <<rectangle>>
 {
-class "<size:16>Document</size>" as Document <<work-product-component>>
+class "<size:24>Document</size>" as Document <<work-product-component>>
 left to right direction
 class "Document" <<work-product-component>>
 package "master-data Entities" as MasterData <<frame>>
 {
-class "OperationsReport" <<master-data>> {
-DrillActivity[].AttachmentIDs[]
-OperationsActivity[].AttachmentIDs[]
+class "Sample" <<master-data>> {
+SampleDisposalInstructionID
+}
+class "SampleContainer" <<master-data>> {
+ContainerCertifications[].TransportCertificateDocumentID
 }
 class "WellBarrierElementTest" <<master-data>> {
 TestSteps[].SchematicID
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "WellOperationsReport" <<work-product-component>> {
+DrillActivity[].AttachmentIDs[]
+OperationsActivity[].AttachmentIDs[]
+}
+}
 "MasterData" -->  "Document"
+"WorkProductComponent" -->  "Document"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "Document" -right-|>  "AbstractWPCGroupType"
 }

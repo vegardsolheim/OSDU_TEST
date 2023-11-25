@@ -56,7 +56,7 @@ Example for the chart above: [`StratigraphicColumnRankInterpretation` record](Ch
 Example for the chart above: [`StratigraphicColumnRankInterpretation` record](ChronoStratigraphySets/ColumnRankInterpretationSeries.json)
 
 [`StratigraphicColumnRankInterpretation`](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.3.0.md)
-collects an ordered list of [`StratigraphicUnitInterpretation`](../../../../E-R/work-product-component/StratigraphicUnitInterpretation.1.2.0.md)
+collects an ordered list of [`StratigraphicUnitInterpretation`](../../../../E-R/work-product-component/StratigraphicUnitInterpretation.1.3.0.md)
 with the intention to create a columns of non-overlapping intervals. Typically, the base of one
 `StratigraphicUnitInterpretation` is the top of the next.
 
@@ -316,9 +316,9 @@ to state the stratigraphic organisation.
 
 Each interval structure in the `data.Intervals[]` may refer to
 1. a list of unit interpretations, which are either
-   1. [StratigraphicUnitInterpretation](../../../../E-R/work-product-component/StratigraphicUnitInterpretation.1.2.0.md) or
-   2. [GeobodyInterpretation](../../../../E-R/work-product-component/GeobodyInterpretation.1.2.0.md) or
-   3. [RockFluidUnitInterpretation](../../../../E-R/work-product-component/RockFluidUnitInterpretation.1.2.0.md)
+   1. [StratigraphicUnitInterpretation](../../../../E-R/work-product-component/StratigraphicUnitInterpretation.1.3.0.md) or
+   2. [GeobodyInterpretation](../../../../E-R/work-product-component/GeobodyInterpretation.1.3.0.md) or
+   3. [RockFluidUnitInterpretation](../../../../E-R/work-product-component/RockFluidUnitInterpretation.1.3.0.md)
 2. a top interpretation and/or
 3. a base interpretation, each of which can be of type:
    1. [HorizonInterpretation](../../../../E-R/work-product-component/HorizonInterpretation.1.2.0.md) or

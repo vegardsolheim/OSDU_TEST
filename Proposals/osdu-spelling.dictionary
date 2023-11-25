@@ -134,6 +134,7 @@ dms
 dotnet
 downhole
 drawworks
+drillship
 drillstem
 drillstring
 drillstrings
@@ -275,8 +276,10 @@ lbf
 lbs
 lcm
 legaltags
+licensees
 linearity
 listric
+lithification
 lithologic
 lithological
 lithology
@@ -291,6 +294,7 @@ lwd
 m
 maasp
 maceral
+mandrel
 mappable
 mappings
 max
@@ -364,6 +368,7 @@ parameterized
 params
 pb
 pc
+pcp
 pdf
 pentane
 perfs
@@ -398,6 +403,7 @@ prj
 prodml
 proj
 projjson
+proscriptive
 prototyped
 pswc
 pt
@@ -447,7 +453,9 @@ segy
 seismic2d
 seismic3d
 seismicdomaintype
+semisub
 semver
+separators
 serialized
 sg
 shapefile
@@ -489,6 +497,7 @@ subnodes
 subrepresentation
 subsample
 subsamples
+subsampling
 subsea
 superclass
 sv

@@ -234,6 +234,7 @@ Representation describing the vertical location of rock units in a particular ar
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractWellLicenseCondition.1.0.0](../abstract/AbstractWellLicenseCondition.1.0.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentActivityID | one | Untyped relationship |
@@ -268,6 +269,7 @@ Representation describing the vertical location of rock units in a particular ar
 | Referred to by | [WellboreMarkerSet.1.2.1](WellboreMarkerSet.1.2.1.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WellboreMarkerSet.1.3.0](WellboreMarkerSet.1.3.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WellboreMarkerSet.1.4.0](WellboreMarkerSet.1.4.0.md) | StratigraphicColumnID | one |  |
+| Referred to by | [WellLicense.1.0.0](../master-data/WellLicense.1.0.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

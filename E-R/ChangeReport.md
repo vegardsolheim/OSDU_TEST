@@ -28,7 +28,7 @@ Detailed report of changes _after_ [2021-04-29](./_ChangeReports/ChangeReport-20
 1. **WellLog** <br>
    Added [`osdu:wks:work-product-component--WellLog:1.1.0`](../E-R/work-product-component/WellLog.1.1.0.md), which
    enables WellLogs to support sampling other than measured depth.
-    1. Added [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md), 
+    1. Added [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md),
        classifying the WellLog sampling type.
 2. Correcting the
    [`osdu:wks:work-product-component--TubularUmbilical:1.0.0`](../E-R/work-product-component/TubularUmbilical.1.0.0.md)
@@ -142,8 +142,8 @@ Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-20
    Based on issue
    [#255](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/issues/255)
    "Well Log Curve depths and units in WellLog:1.1.0", some deprecated properties (`data.Curves[].TopDepth`,
-   `data.Curves[].BaseDepth`, `data.Curves[].DepthUnit`) have been revived. The names stay unchanged to avoid 
-   disruptions for consumers. The description have been updated to note that the values may refer to other references 
+   `data.Curves[].BaseDepth`, `data.Curves[].DepthUnit`) have been revived. The names stay unchanged to avoid
+   disruptions for consumers. The description have been updated to note that the values may refer to other references
    than only depth.
 8. **ActivityTemplate**, **ActivityTemplateArc**
     1. Added `data.Name` and `data.Description` to
@@ -484,7 +484,7 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
     2. Create a new version of
        FaultSystem [`osdu:wks:work-product-component--FaultSystem:1.1.0`](./work-product-component/FaultSystem.1.0.0.md).
        This version encompasses multiple representations. Each member of the `data.Faults[]` array can refer to a
-       FaultInterpretation and declare representation `Type` and `Role`. 
+       FaultInterpretation and declare representation `Type` and `Role`.
        [Migration Notes](../Guides/MigrationGuides/M11/FaultSystem.1.0.0.md).
     3. For full symmetry with SeismicHorizon a
        new  [`osdu:wks:work-product-component--SeismicFault:1.0.0`](./work-product-component/SeismicFault.1.0.0.md) was
@@ -495,11 +495,11 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
        populated. [Migration Notes](../Guides/MigrationGuides/M11/UnsealedSurfaceFramework.1.0.0.md).
 7. **Wellbore to Earth Modelling Integration**<br>
    Similar to the **_Seismic to Earth Modelling Integration_** above, here the result of the activity to link from the
-   wellbore domain to "interpretations", particularly to HorizonInterpretation and StratigraphicUnitInterpretation. 
+   wellbore domain to "interpretations", particularly to HorizonInterpretation and StratigraphicUnitInterpretation.
     1. abstract schema fragment
        1. [`osdu:wks:AbstractColumnBasedTable:1.0.0`](./abstract/AbstractColumnBasedTable.1.0.0.md) used by WellboreIntervalSet. Description: _The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize) included by types carrying embedded table properties. Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
     2. work-product-component
-       1. [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0`](./work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md) - extending to [`ChronoStratigraphy`](./reference-data/ChronoStratigraphy.1.0.0.md) 
+       1. [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0`](./work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md) - extending to [`ChronoStratigraphy`](./reference-data/ChronoStratigraphy.1.0.0.md)
        2. [`osdu:wks:work-product-component--WellboreIntervalSet:1.0.0`](./work-product-component/WellboreIntervalSet.1.0.0.md) entirely new type with relationships to earth modelling domain.
        3. [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.0`](./work-product-component/WellboreMarkerSet.1.2.0.md) new minor version with relationships to the earth modelling domain.
 8. **DataQuality**<br>Indexing behaviour changes:
@@ -514,7 +514,7 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
    Curve Data Formats (from [LAS 3.0 File Structure Specifications](https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf))
    inside the well log.
     1. `work-product-component`
-        1. [`osdu:wks:work-product-component--WellLog:1.2.0`](./work-product-component/WellLog.1.2.0.md) with 
+        1. [`osdu:wks:work-product-component--WellLog:1.2.0`](./work-product-component/WellLog.1.2.0.md) with
            [migration instructions here](../Guides/MigrationGuides/M11/WellLog.1.1.0.md).
     2. `reference-data`
         1. [`osdu:wks:reference-data--CurveSampleType:1.0.0`](./reference-data/CurveSampleType.1.0.0.md)
@@ -540,18 +540,18 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
       to figure out _what_ to index. This milestone adds a `type` keyword in addition to `const`, which is redundant
       from a schema perspective, however, compatible with non-breaking schema change if the `const` keyword stays. The
       affected schema fragments are
-      * [AbstractGeoFieldContext](../Generated/abstract/AbstractGeoFieldContext.1.0.0.json#L22) and 
+      * [AbstractGeoFieldContext](../Generated/abstract/AbstractGeoFieldContext.1.0.0.json#L22) and
       * [AbstractMetaItem](../Generated/abstract/AbstractMetaItem.1.0.0.json#L15) in four different places.
    2. New Keys properties in [AbstractActivityParameter](abstract/AbstractActivityParameter.1.0.0.md):
       1. `IntegerParameterKey`: Integer value from "ParameterKey" parameter, associated with this parameter. Example: {"ParameterKey": "index", "StringParameterKey: 2}.
       2. `StringParameterKey`: String value from "ParameterKey" parameter, associated with this parameter. Can be used to associate with parameter values of type string or data quantity. In the later case, the string representation of the quantity value will be used. Example: {"ParameterKey": "facies", "StringParameterKey: "shale"}, {"ParameterKey":"depth", "StringParameterKey":"1545.43m"}
-   3. `AbstractFacilityVerticalMeasurement`<br> This schema fragment is included as part of the `data.VerticalMeasurements[]` array in Well and Wellbore, as well as in numerous work-product-component and mater-data types, which hold vertical measurements/references. 
+   3. `AbstractFacilityVerticalMeasurement`<br> This schema fragment is included as part of the `data.VerticalMeasurements[]` array in Well and Wellbore, as well as in numerous work-product-component and mater-data types, which hold vertical measurements/references.
        1. In order to support **_shared_** vertical references via the `VerticalReferenceID` property,
           a `VerticalReferenceEntityID` has been added to declare the record where the `VerticalReferenceID` is to be
           looked up. For further details
           1. see the fragment documentation [AbstractFacilityVerticalMeasurement](abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)
           2. see the [migration guide](../Guides/MigrationGuides/M12/AbstractFacilityVerticalMeasurement.1.0.0.md),
-          3. see [Schema Usage Guide](../Guides/Chapters/03-VerticalMeasurements.md) with updated recommendations. 
+          3. see [Schema Usage Guide](../Guides/Chapters/03-VerticalMeasurements.md) with updated recommendations.
    4. Revision of **Technical Assurance**<br>It is paramount for the data platform to capture context for further usage
       of data. Originally `data.TechnicalAssuranceID` was added for that purpose in `AbstractCommonResources`. This
       provides insufficient details whether a particular data item is accepted for usage or not. Therefore, the
@@ -624,7 +624,7 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
           It also now supports specifying `data.EvaluatedKind` new property to be able to know
           which OSDU data type this rule-set applies to. [Migration Notes](../Guides/MigrationGuides/M12/QualityDataRuleSet.1.0.0.md).
    3. `work-product-component`
-       1. [`osdu:wks:work-product-component--DataQuality:1.1.0`](./work-product-component/DataQuality.1.1.0.md). 
+       1. [`osdu:wks:work-product-component--DataQuality:1.1.0`](./work-product-component/DataQuality.1.1.0.md).
           [Migration Notes](../Guides/MigrationGuides/M12/DataQuality.1.0.0.md).
 6. **Well Status and Classification V3 (PPDM)**
    1. **_Changed reference-data types_**
@@ -632,42 +632,42 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
          from LOCAL to OPEN governance and sourced from PPDM. No migration needed since all the codes remain only with
          PPDM quality
          descriptions.
-      2. [`osdu:wks:reference-data--PlayType:1.0.0`](../E-R/reference-data/PlayType.1.0.0.md) changed from LOCAL to 
+      2. [`osdu:wks:reference-data--PlayType:1.0.0`](../E-R/reference-data/PlayType.1.0.0.md) changed from LOCAL to
          OPEN governance and sourced from PPDM. [Migration notes](../Guides/MigrationGuides/M12/PlayType.1.0.0.md).
-      3. [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../E-R/reference-data/WellboreTrajectoryType.1.0.0.md), 
+      3. [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../E-R/reference-data/WellboreTrajectoryType.1.0.0.md),
          now sourced from PPDM. [Migration notes](../Guides/MigrationGuides/M12/WellboreTrajectoryType.1.0.0.md).
-      4. [`osdu:wks:reference-data--WellInterestType:1.0.0`](../E-R/reference-data/WellInterestType.1.0.0.md) changed 
-         from LOCAL to OPEN governance and sourced from PPDM. 
+      4. [`osdu:wks:reference-data--WellInterestType:1.0.0`](../E-R/reference-data/WellInterestType.1.0.0.md) changed
+         from LOCAL to OPEN governance and sourced from PPDM.
          [Migration notes](../Guides/MigrationGuides/M12/WellInterestType.1.0.0.md).
    2. **_New Schema Versions_**
-      1. [`osdu:wks:reference-data--WellBusinessIntention:1.0.0`](../E-R/reference-data/WellBusinessIntention.1.0.0.md), 
+      1. [`osdu:wks:reference-data--WellBusinessIntention:1.0.0`](../E-R/reference-data/WellBusinessIntention.1.0.0.md),
          a new reference-data type introduced by Well Status and Classification.
-      2. [`osdu:wks:reference-data--WellBusinessIntentionOutcome:1.0.0`](../E-R/reference-data/WellBusinessIntentionOutcome.1.0.0.md), 
+      2. [`osdu:wks:reference-data--WellBusinessIntentionOutcome:1.0.0`](../E-R/reference-data/WellBusinessIntentionOutcome.1.0.0.md),
          a new reference-data type introduced by Well Status and Classification.
-      3. [`osdu:wks:reference-data--WellCondition:1.0.0`](../E-R/reference-data/WellCondition.1.0.0.md), 
+      3. [`osdu:wks:reference-data--WellCondition:1.0.0`](../E-R/reference-data/WellCondition.1.0.0.md),
          a new reference-data type introduced by Well Status and Classification.
-      4. [`osdu:wks:reference-data--WellProductType:1.0.0`](../E-R/reference-data/WellProductType.1.0.0.md), 
-         superseding MaterialType, which is now deprecated due to previously mixed usage by well product and tubular 
+      4. [`osdu:wks:reference-data--WellProductType:1.0.0`](../E-R/reference-data/WellProductType.1.0.0.md),
+         superseding MaterialType, which is now deprecated due to previously mixed usage by well product and tubular
          component types.
-      5. [`osdu:wks:reference-data--WellRole:1.0.0`](../E-R/reference-data/WellRole.1.0.0.md), 
+      5. [`osdu:wks:reference-data--WellRole:1.0.0`](../E-R/reference-data/WellRole.1.0.0.md),
          a new reference-data type introduced by Well Status and Classification.
       6. [`osdu:wks:reference-data--WellStatusSummary:1.0.0`](../E-R/reference-data/WellStatusSummary.1.0.0.md), a new
          summary configuration, which allows custom combinations of standard Well Status and Classification states.
    3. **_Main master-data changes for Well and Wellbore_**
       1. [`osdu:wks:master-data--Well:1.1.0`](../E-R/master-data/Well.1.1.0.md) with new properties for Well Status
-         and Classification V3 (PPDM). 
+         and Classification V3 (PPDM).
          * `data.VerticalMeasurements[]` got extended by an optional relationship to `Rig`.
       2. [`osdu:wks:master-data--Wellbore:1.1.0`](../E-R/master-data/Wellbore.1.1.0.md) with new properties for Well
-         Status and Classification V3 (PPDM). 
+         Status and Classification V3 (PPDM).
          * `data.VerticalMeasurements[]` got extended by an optional relationship to `Rig`.
-7. **Seismic Domain, VSP Acquisition** 
-   * Extension of the [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0`](../E-R/master-data/SeismicAcquisitionSurvey.1.2.0.md) 
-     to record the Wellbore relationships in the SourceConfigurations and ReceiverConfigurations, as well as the 
-     depth range for sources and receivers. There is no migration effort expected because only new features are 
+7. **Seismic Domain, VSP Acquisition**
+   * Extension of the [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0`](../E-R/master-data/SeismicAcquisitionSurvey.1.2.0.md)
+     to record the Wellbore relationships in the SourceConfigurations and ReceiverConfigurations, as well as the
+     depth range for sources and receivers. There is no migration effort expected because only new features are
      enabled. Details in the [SeismicAcquisitionSurvey migration page](../Guides/MigrationGuides/M12/SeismicAcquisitionSurvey.1.1.0.md).
 8. **ProcessedInSAR** provided by the Carbon Capture and Storage work-stream.<br>
    This milestone introduces a work-product-component for ProcessedInSAR measurements: "Interferometric Synthetic Aperture Radar (InSAR) is a representation of surface or ground deformation from satellite radar image data over time"
-   1. [`osdu:wks:work-product-component--ProcessedInSAR:1.0.0`](../E-R/work-product-component/ProcessedInSAR.1.0.0.md) 
+   1. [`osdu:wks:work-product-component--ProcessedInSAR:1.0.0`](../E-R/work-product-component/ProcessedInSAR.1.0.0.md)
       as the main new entity type,<br>supported by the following reference value types:
    2. [`osdu:wks:reference-data--InSARApplication:1.0.0`](../E-R/reference-data/InSARApplication.1.0.0.md) (LOCAL governance)
    3. [`osdu:wks:reference-data--InSARFrequencyBand:1.0.0`](../E-R/reference-data/InSARFrequencyBand.1.0.0.md) (FIXED governance)
@@ -677,7 +677,7 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
    7. [`osdu:wks:reference-data--SatelliteGeometry:1.0.0`](../E-R/reference-data/SatelliteGeometry.1.0.0.md) (OPEN governance)
    8. [`osdu:wks:reference-data--SatelliteMission:1.0.0`](../E-R/reference-data/SatelliteMission.1.0.0.md) (LOCAL governance)
 9. **Rock Sample Analysis**<br>
-   This milestone introduces types to support first level of Coring, RockSample and RockSampleAnalysis, focussing on 
+   This milestone introduces types to support first level of Coring, RockSample and RockSampleAnalysis, focussing on
    supporting Routine Core Analysis (RCA). The following types are introduced:
    1. New **master-data** types
       1. [`osdu:wks:master-data--Coring:1.0.0`](./master-data/Coring.1.0.0.md) _The activity of acquiring a core from
@@ -690,20 +690,20 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
       3. [`osdu:wks:master-data--StorageFacility:1.0.0`](./master-data/StorageFacility.1.0.0.md) _A generic storage
          facility for e.g., core and rock or fluid samples, seismic tapes, etc._
    2. New work-product-component type
-       1. [`osdu:wks:work-product-component--RockSampleAnalysis:1.0.0`](./work-product-component/RockSampleAnalysis.1.0.0.md) 
+       1. [`osdu:wks:work-product-component--RockSampleAnalysis:1.0.0`](./work-product-component/RockSampleAnalysis.1.0.0.md)
           _The meta-data about a rock sample analysis related to core or outcrop rock samples._
    3. New reference-data types
        1. [`osdu:wks:reference-data--ConventionalCoreType:1.0.0`](./reference-data/ConventionalCoreType.1.0.0.md) _A
           reference value type for Conventional Cores._
        2. [`osdu:wks:reference-data--CorePreservationType:1.0.0`](./reference-data/CorePreservationType.1.0.0.md) _The
           core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc._
-       3. [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0`](./reference-data/GrainDensityMeasurementType.1.0.0.md) 
+       3. [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0`](./reference-data/GrainDensityMeasurementType.1.0.0.md)
           _The kind of grain density measurement, which is applied in, e.g. routine core analysis._
-       4. [`osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0`](./reference-data/PermeabilityMeasurementType.1.0.0.md) 
+       4. [`osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0`](./reference-data/PermeabilityMeasurementType.1.0.0.md)
           _The kind of permeability measurement applied in, e.g., routine core analysis._
        5. [`osdu:wks:reference-data--PorosityMeasurementType:1.0.0`](./reference-data/PorosityMeasurementType.1.0.0.md)
           _The kind of porosity measurement applied in, e.g., routine core analysis._
-       6. [`osdu:wks:reference-data--PressureMeasurementType:1.0.0`](./reference-data/PressureMeasurementType.1.0.0.md) 
+       6. [`osdu:wks:reference-data--PressureMeasurementType:1.0.0`](./reference-data/PressureMeasurementType.1.0.0.md)
           _The enumeration for PressureMeasurement types like Ambient or Overburden._
        7. [`osdu:wks:reference-data--RockSampleType:1.0.0`](./reference-data/RockSampleType.1.0.0.md) _The classification
           of rock samples._
@@ -716,7 +716,7 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
            value type for Sidewall Cores._
    4. New schema fragment
       1. [`osdu:wks:AbstractStorageLocation:1.0.0`](./abstract/AbstractStorageLocation.1.0.0.md) _A record about the
-           storage location of an item, e.g. a rock or fluid sample, seismic tape, where (facility), by whom 
+           storage location of an item, e.g. a rock or fluid sample, seismic tape, where (facility), by whom
            (organisation), when (dates) and how (description)._
 
 ---
@@ -778,7 +778,7 @@ Detailed report of changes _after_ [2022-05-20](./_ChangeReports/ChangeReport-20
         2. [`osdu:wks:work-product-component--VelocityModeling:1.2.0`](./work-product-component/VelocityModeling.1.1.0.md) got
            augmented by relationships to `SeismicLineGeometries` for the 2D line navigation
            context. [Migration notes](../Guides/MigrationGuides/M13/VelocityModeling.1.0.0.md).
-    3. `BinGridID` relationship added to [`osdu:wks:master-data--SeismicProcessingProject:1.2.0`](./master-data/SeismicProcessingProject.1.2.0.md) 
+    3. `BinGridID` relationship added to [`osdu:wks:master-data--SeismicProcessingProject:1.2.0`](./master-data/SeismicProcessingProject.1.2.0.md)
         with [migrations instructions](../Guides/MigrationGuides/M13/SeismicProcessingProject.1.1.0.md).
 3. **External Data Sources, also known as Connected Data Sources**<br>
    Adding the required entities to support connected, external data sources. The way the connection to external data
@@ -820,11 +820,11 @@ Detailed report of changes _after_ [2022-05-20](./_ChangeReports/ChangeReport-20
            fluid in wellbore at time of perforation job.
         2. [`osdu:wks:reference-data--BottomHolePressureType:1.0.0`](./reference-data/BottomHolePressureType.1.0.0.md):
            The Method used to calculate or measure bottomhole pressure during perforation job.
-        3. [`osdu:wks:reference-data--PerforationCentralizationMethodType:1.0.0`](./reference-data/PerforationCentralizationMethodType.1.0.0.md): 
+        3. [`osdu:wks:reference-data--PerforationCentralizationMethodType:1.0.0`](./reference-data/PerforationCentralizationMethodType.1.0.0.md):
            The Perforating Gun Centralization Method Type used in a perforation interval.
-        4. [`osdu:wks:reference-data--PerforationConveyedMethod:1.0.0`](./reference-data/PerforationConveyedMethod.1.0.0.md): 
+        4. [`osdu:wks:reference-data--PerforationConveyedMethod:1.0.0`](./reference-data/PerforationConveyedMethod.1.0.0.md):
            Equipment type used to run perforation equipment downhole.
-        5. [`osdu:wks:reference-data--PerforationGunCarrierCategory:1.0.0`](./reference-data/PerforationGunCarrierCategory.1.0.0.md): 
+        5. [`osdu:wks:reference-data--PerforationGunCarrierCategory:1.0.0`](./reference-data/PerforationGunCarrierCategory.1.0.0.md):
            The Perforating Gun Category used in a perforation interval.
         6. [`osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0`](./reference-data/PerforationGunCarrierModel.1.0.0.md):
            The Perforating Gun Carrier Model used in a perforation interval.
@@ -858,7 +858,7 @@ Detailed report of changes _after_ [2022-05-20](./_ChangeReports/ChangeReport-20
 Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-2022-07-22.md).
 
 1. **Reference Value Changes/Updates**
-    1. [`osdu:wks:reference-data--SeismicProcessingStageType:1.0.1`](./reference-data/SeismicProcessingStageType.1.0.1.md) 
+    1. [`osdu:wks:reference-data--SeismicProcessingStageType:1.0.1`](./reference-data/SeismicProcessingStageType.1.0.1.md)
        schema patch to update the entity type description to
        match PPDM's definition. PPDM reference values are also added, earlier OSDU values are deprecated with
        instructions to replacements in the
@@ -880,19 +880,19 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
    3. The master-data types including [`osdu:wks:AbstractProjectActivity:1.0.0`](./abstract/AbstractProjectActivity.1.0.0.md) have
       **_not_** been updated yet.
 3. **External Data Sources, also known as Connected Data Sources**<br>
-    * The [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`](./master-data/ConnectedSourceRegistryEntry.1.1.0.md) 
+    * The [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`](./master-data/ConnectedSourceRegistryEntry.1.1.0.md)
       is augmented to contain `SmtpSchemes[]` for the
       email notifications and `AirflowStableAPIUrl`. The `ClientID` is deprecated in favor of `ClientIDKeyName`.
-      The temporary storage `ReferenceValueMappings` is added as object without search support.  
+      The temporary storage `ReferenceValueMappings` is added as object without search support.
         * [Documentation](./master-data/ConnectedSourceRegistryEntry.1.1.0.md)
         * [Migration guide](../Guides/MigrationGuides/M14/ConnectedSourceRegistryEntry.1.0.0.md).
-    * The [`osdu:wks:master-data--ConnectedSourceDataJob:1.1.0`](./master-data/ConnectedSourceDataJob.1.1.0.md)  is 
-      augmented with a temporary list of `FailedRecords[]` capturing the record ids, which failed synchronization. This 
+    * The [`osdu:wks:master-data--ConnectedSourceDataJob:1.1.0`](./master-data/ConnectedSourceDataJob.1.1.0.md)  is
+      augmented with a temporary list of `FailedRecords[]` capturing the record ids, which failed synchronization. This
       list may be kept externally in future releases. No [migration](../Guides/MigrationGuides/M14/ConnectedSourceDataJob.1.0.0.md) required.
 4. **RockSampleAnalysis Enhancements**<br>
    M14 extends support to cover GrainSizeAnalysis in addition to the previously supported RoutineCoreAnalysis. This
    introduces a new version of
-   * [`osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](./work-product-component/RockSampleAnalysis.1.1.0.md), 
+   * [`osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](./work-product-component/RockSampleAnalysis.1.1.0.md),
      which has the following [migration instructions ](../Guides/MigrationGuides/M14/RockSampleAnalysis.1.0.0.md)
      (defaulting `data.AnalysisTypeIDs[]`),
      <br>and the following **_new_** reference value lists:
@@ -915,7 +915,7 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
      1. [SeismicPhase](./reference-data/SeismicPhase.1.0.0.md), and
      2. [SeismicPolarity](./reference-data/SeismicPolarity.1.0.0.md), which are used by a revised
      3. [osdu:wks:work-product-component--SeismicTraceData:1.3.0](./work-product-component/SeismicTraceData.1.3.0.md) with new reference value relationships. [Migration details here](../Guides/MigrationGuides/M14/SeismicTraceData.1.2.0.md).
-     4. [osdu:wks:work-product-component--SeismicTraceData:1.0.0](./work-product-component/SeismicTraceData.1.0.0.md) was **_updated_** to meet the requirements of the indexer that changes to `x-osdu-indexing` are considered breaking changes. Unfortunately, the ProcessingParameter array was declared to be indexed as flattened structure, while in version 1.1.0 and higher the ProcessingParameter array is indexed just as object and not accessible via search queries. The 1.0.0 version is not changed in existing environments because of the `PUBLISHED` status. New environments will bootstrap the corrected version. 
+     4. [osdu:wks:work-product-component--SeismicTraceData:1.0.0](./work-product-component/SeismicTraceData.1.0.0.md) was **_updated_** to meet the requirements of the indexer that changes to `x-osdu-indexing` are considered breaking changes. Unfortunately, the ProcessingParameter array was declared to be indexed as flattened structure, while in version 1.1.0 and higher the ProcessingParameter array is indexed just as object and not accessible via search queries. The 1.0.0 version is not changed in existing environments because of the `PUBLISHED` status. New environments will bootstrap the corrected version.
    * Additional two reference values for [SeismicTraceSortOrder](./reference-data/SeismicTraceSortOrder.1.0.0.md) to support Crossline and Inline sort order for completeness.
 6. **WellCompletions**<br>
    _PerforationIntervals_ (M13) are now 'connected' to the surrounding reservoir via **_WellboreOpening_** and
@@ -952,7 +952,7 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
       1. [`osdu:wks:reference-data--WellActivityType:1.0.0`](./reference-data/WellActivityType.1.0.0.md)
       2. [`osdu:wks:reference-data--WellheadConnection:1.0.0`](./reference-data/WellheadConnection.1.0.0.md)
       3. [`osdu:wks:reference-data--WellTechnologyApplied:1.0.0`](./reference-data/WellTechnologyApplied.1.0.0.md)
-8. **Patch Changes in Well Domain** 
+8. **Patch Changes in Well Domain**
    1. **WellboreMarkerSet** patch: [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](./work-product-component/WellboreMarkerSet.1.2.1.md) was patched with description string (`data.Markers[].Missing`), which was previously absent. In M14 v0.17.0 this schema contained breaking changes, which have been fixed in v0.17.1.
    2. **Wellbore** patch: the duplicate `data.WellboreTrajectoryTypeID` is deprecated in [`osdu:wks:master-data--Wellbore:1.1.1`](./master-data/Wellbore.1.1.1.md). Only the original `data.TrajectoryTypeID` (now with the PPDM description) should be used.
 
@@ -962,7 +962,7 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
 
 Detailed report of changes _after_ [2022-09-23](./_ChangeReports/ChangeReport-2022-09-23.md).
 
-The E-R diagrams for all the entity reports have been revised and split into two separate views: 
+The E-R diagrams for all the entity reports have been revised and split into two separate views:
 
 1. Given an entity or schema fragment, provide an **_Outgoing Relationships View_** focussing on the entities the entity
    relates to. Reference-data relationships are grouped into a single block.
@@ -1025,10 +1025,10 @@ Changes to entity schemas:
            revision, `AbstractFacility:1.1.0` is included making the Remark string in `AbstractFacilityEvent:1.1.0`,
            `AbstractFacilityOperator:1.1.0` and `AbstractFacilityState:1.1.0` available.
     3. **OperationsReport** with value type corrections<br>
-       Updated minor version [`osdu-wks-master-data--OperationsReport:1.2.0`](./master-data/OperationsReport.1.2.0.md) 
-       (non-breaking) enabling the migration of three string properties to number properties. The number properties have 
-       new property names. Migration instructions and a detailed overview of the changes are given in the 
-       [M15 migration guides](../Guides/MigrationGuides/M15/OperationsReport.1.1.0.md). 
+       Updated minor version [`osdu-wks-master-data--OperationsReport:1.2.0`](./master-data/OperationsReport.1.2.0.md)
+       (non-breaking) enabling the migration of three string properties to number properties. The number properties have
+       new property names. Migration instructions and a detailed overview of the changes are given in the
+       [M15 migration guides](../Guides/MigrationGuides/M15/OperationsReport.1.1.0.md).
     4. **HoleSection**, augmented<br>
        A VerticalMeasurement was added to [`osdu-wks-master-data--HoleSection:1.1.0`](./master-data/HoleSection.1.1.0.md)
        to provide a firm zero-depth point.
@@ -1036,7 +1036,7 @@ Changes to entity schemas:
    1. A new [`osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0`](./reference-data/SEGY-HeaderMappingTemplate.1.0.0.md)
       is added to enable definitions of frequently used header parameter settings for SEG-Y file parsing. The
       template reuses the [AbstractVectorHeaderMapping](./abstract/AbstractVectorHeaderMapping.1.0.0.md), which is
-      included in [dataset--FileCollection.SEGY](./dataset/FileCollection.SEGY.1.0.0.md). The 
+      included in [dataset--FileCollection.SEGY](./dataset/FileCollection.SEGY.1.0.0.md). The
       [worked example](../Examples/WorkedExamples/SeismicLoadingManifests/README.md) has been
       extended to cover the usage of this reference value type.
    2. The recommended usage for BinGrid has been clarified. [AbstractBinGrid:1.1.0](./abstract/AbstractBinGrid.1.1.0.md)
@@ -1045,14 +1045,14 @@ Changes to entity schemas:
       2. [`osdu:wks:work-product-component--SeismicBinGrid:1.1.0`](./work-product-component/SeismicBinGrid.1.1.0.md)
 5. **Facilities**<br>
    AbstractFacility includes a number of Facility-specific schema fragments, which carry status, event and operator
-   history records. These fragments did not contain a free text `Remark` string capturing additional context. In M15 
+   history records. These fragments did not contain a free text `Remark` string capturing additional context. In M15
    `Remark` strings are added. This causes a number if incremental versions for the consuming entity types:
    1. [`osdu:wks:AbstractFacilityEvent:1.1.0`](./abstract/AbstractFacilityEvent.1.1.0.md) with added `Remark` string.
-   2. [`osdu:wks:AbstractFacilityOperator:1.1.0`](./abstract/AbstractFacilityOperator.1.1.0.md) with added `Remark` string.  
+   2. [`osdu:wks:AbstractFacilityOperator:1.1.0`](./abstract/AbstractFacilityOperator.1.1.0.md) with added `Remark` string.
    3. [`osdu:wks:AbstractFacilityState:1.1.0`](./abstract/AbstractFacilityState.1.1.0.md) with added `Remark` string.
    4. [`osdu:wks:AbstractFacility:1.1.0`](./abstract/AbstractFacility.1.1.0.md) including the 1.1.0 fragments from 1. to 3.
    5. [`osdu:wks:master-data--Rig:1.1.0`](./master-data/Rig.1.1.0.md) including AbstractFacility:1.1.0.
-   6. [`osdu:wks:master-data--StorageFacility:1.1.0`](./master-data/StorageFacility.1.1.0.md) including AbstractFacility:1.1.0.  
+   6. [`osdu:wks:master-data--StorageFacility:1.1.0`](./master-data/StorageFacility.1.1.0.md) including AbstractFacility:1.1.0.
    7. [`osdu:wks:master-data--Well:1.2.0`](./master-data/Well.1.2.0.md) including AbstractFacility:1.1.0.
 6. **Schema and Reference Value Upgrades**<br>
    In preparation for the schema and reference-value upgrade 'tool' or 'service', Data Definitions paved the way by
@@ -1090,7 +1090,7 @@ Changes to entity schemas:
        governance for this reference value list. The description has been improved and a revised reference value list
        has been published. Deprecation information is available
        in [this migration note](../Guides/MigrationGuides/M16/ConventionalCoreType.1.0.0.md).
-    2. [`osdu:wks:reference-data--MarkerType:1.0.1`](./reference-data/Markertype.1.0.1.md): PPDM has taken over
+    2. [`osdu:wks:reference-data--MarkerType:1.0.1`](./reference-data/MarkerType.1.0.1.md): PPDM has taken over
        governance for this reference value list. The description has been improved and a revised reference value list
        has been published. Deprecation information is available
        in [this migration note](../Guides/MigrationGuides/M16/MarkerType.1.0.0.md).
@@ -1100,20 +1100,20 @@ Changes to entity schemas:
        deprecated. [Details in the migration guide](../Guides/MigrationGuides/M16/VelocityAnalysisMethod.1.0.0.md).
     4. CRS_CT, consisting of CoordinateTransformation and CoordinateReferenceSystem sub-catalogs have been updated to
        IOGP version 10.081 dated
-       2023-01-17. [Details are listed here](../ReferenceValues/ChangeLogs/M16/ChangesAfter-2022-11-09.md). No schema 
+       2023-01-17. [Details are listed here](../ReferenceValues/ChangeLogs/M16/ChangesAfter-2022-11-09.md). No schema
        changes, content changes only.
 2. **Connected Source/External Data Services**
     1. New [`osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0`](./reference-data/ExternalReferenceValueMapping.1.0.0.md)
        enabling re-usable reference value look-ups, scoped by [ExternalCatalogNamespace](./reference-data/ExternalCatalogNamespace.1.0.0.md),
-       which can be used both in context of EDS and general ingestion use cases. This mechanism supersedes 
+       which can be used both in context of EDS and general ingestion use cases. This mechanism supersedes
        `data.ReferenceValueMappings` in [ConnectedSourceRegistryEntry](./master-data/ConnectedSourceRegistryEntry.1.1.0.md).
     2. [`osdu:wks:master-data--ConnectedSourceDataJob:1.3.0`](./master-data/ConnectedSourceDataJob.1.3.0.md) includes
-       now [AbstractProjectActivity:1.1.0](./abstract/AbstractProjectActivity.1.1.0.md) for dynamic extensions and 
-       governance via ActivityTemplate, see [note](../Guides/MigrationGuides/M16/ConnectedSourceDataJob.1.2.0.md). 
-    3. [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0`](./master-data/ConnectedSourceRegistryEntry.1.2.0.md) 
+       now [AbstractProjectActivity:1.1.0](./abstract/AbstractProjectActivity.1.1.0.md) for dynamic extensions and
+       governance via ActivityTemplate, see [note](../Guides/MigrationGuides/M16/ConnectedSourceDataJob.1.2.0.md).
+    3. [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0`](./master-data/ConnectedSourceRegistryEntry.1.2.0.md)
        includes now
-       [AbstractProjectActivity:1.1.0](./abstract/AbstractProjectActivity.1.1.0.md) for dynamic extensions and 
-       governance via ActivityTemplate, see [note](../Guides/MigrationGuides/M16/ConnectedSourceRegistryEntry.1.1.0.md). 
+       [AbstractProjectActivity:1.1.0](./abstract/AbstractProjectActivity.1.1.0.md) for dynamic extensions and
+       governance via ActivityTemplate, see [note](../Guides/MigrationGuides/M16/ConnectedSourceRegistryEntry.1.1.0.md).
 3. **Earth Modelling/Reservoir**
     1. New work-product-component types:
         1. [`osdu:wks:work-product-component--FluidBoundaryInterpretation:1.0.0`](work-product-component/FluidBoundaryInterpretation.1.0.0.md)
@@ -1149,7 +1149,7 @@ Changes to entity schemas:
         5. [MudBaseType.1.0.0](reference-data/MudBaseType.1.0.0.md)&mdash;_The base fluid type of the Mud/Drilling Fluid
            in well at time of the Formation Integrity test._
 6. **Well Activity (Well Execution)**
-    1. [osdu:wks-master-data--WellActivity:1.1.0](master-data/WellActivity.1.1.0.md) is extended by an array of 
+    1. [osdu:wks-master-data--WellActivity:1.1.0](master-data/WellActivity.1.1.0.md) is extended by an array of
        RigAssignments. See also [migration notes](../Guides/MigrationGuides/M16/WellActivity.1.0.0.md).
 7. **Wellbore**
     1. [`osdu:wks:master-data--Wellbore:1.3.0`](master-data/Wellbore.1.3.0.md) is extended by a `WellboreReasonID`, an
@@ -1282,7 +1282,7 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
         3. [`osdu:wks:reference-data--WellboreReason:1.0.1`](./reference-data/WellboreReason.1.0.1.md), the previous
            version was still under 'Authoring', which allows the removal of values not endorsed by
            PPDM. [Detailed list of changes here](../Guides/MigrationGuides/M18/WellboreReason.1.0.0.md).
-        4. **Update:** [`osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`](./reference-data/QuantitativeAccuracyBand.1.0.0.md) 
+        4. **Update:** [`osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`](./reference-data/QuantitativeAccuracyBand.1.0.0.md)
            with changes to codes documented in [migration instructions](../Guides/MigrationGuides/M18/QuantitativeAccuracyBand.1.0.0.md).
     2. OSDU reference value list augmentations:
         1. [`osdu:wks:reference-data--EncodingFormatType:1.0.0`](../Guides/MigrationGuides/M18/EncodingFormatType.1.0.0.md)
@@ -1297,8 +1297,8 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
     4. **External Data Sources**<br>
        Support for master data instance mapping by defining matching rules. This is facilitated by the new, LOCAL
        reference value
-       list [`osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0`](./reference-data/ParentMatchingRuleSets.1.0.0.md). 
-    5. Description changes to [`osdu:wks:reference-data--ValueChainStatusType:1.0.1`](./reference-data/ValueChainStatusType.1.0.1.md) 
+       list [`osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0`](./reference-data/ParentMatchingRuleSets.1.0.0.md).
+    5. Description changes to [`osdu:wks:reference-data--ValueChainStatusType:1.0.1`](./reference-data/ValueChainStatusType.1.0.1.md)
        schema and [values](../Guides/MigrationGuides/M18/ValueChainStatusType.1.0.0.md).
     6. **Environmental Monitoring**<br> introduces the following new reference value lists to support SoilGasMonitoring:
        1. [`osdu:wks:reference-data--SoilGasAnalysisType:1.0.0`](./reference-data/SoilGasAnalysisType.1.0.0.md)
@@ -1348,14 +1348,14 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
         * [ColumnBasedTable](../Guides/MigrationGuides/M19/work-product-component--ColumnBasedTable.1.1.0.md)
         * [WellboreIntervalSet](../Guides/MigrationGuides/M19/work-product-component--WellboreIntervalSet.1.1.0.md)
 2. **Extensions to master-data entities** <br>
-   [AbstractMaster:1.2.0](abstract/AbstractMaster.1.2.0.md) is included by **_all_** master-data schemas. Changes are 
+   [AbstractMaster:1.2.0](abstract/AbstractMaster.1.2.0.md) is included by **_all_** master-data schemas. Changes are
    listed [here](../Guides/MigrationGuides/M19/abstract--AbstractMaster.1.1.0.md). This, in turn,
    includes the new `AbstractTechnicalAssurance:1.2.0`, which achieves parity with work-product-component
    entities. The links to all changes master-data are available in
    the [migration guide](../Guides/MigrationGuides/M19/README.md#master-data).
 3. **Consumption by work-product-component entities** <br>
    [AbstractWPCGroupType:1.2.0](abstract/AbstractWPCGroupType.1.2.0.md) now includes
-   [AbstractTechnicalAssurance:1.2.0](abstract/AbstractTechnicalAssurance.1.2.0.md). Detailed changes are listed 
+   [AbstractTechnicalAssurance:1.2.0](abstract/AbstractTechnicalAssurance.1.2.0.md). Detailed changes are listed
    [here](../Guides/MigrationGuides/M19/abstract--AbstractWPCGroupType.1.1.0.md).
    All work-product-component types are updated to offer the same Search behavior in regard to the Reviewers[]. More details in
    the [migration guide](../Guides/MigrationGuides/M19/README.md#work-product-component).
@@ -1451,7 +1451,7 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
            one example demonstrating the rule aggregation.
         3. [`osdu:wks:reference-data--DataQualityRuleStatus`](./reference-data/DataQualityRuleStatus.1.0.0.md) (FIXED) like "Active", "Inactive", "Development".
         4. [`osdu:wks:reference-data--QualityAssessmentMethod:1.0.0`](./reference-data/QualityAssessmentMethod.1.0.0.md) (LOCAL) with examples "DimensionWeightedAverageAssessment", "WeightedAverageAssessment".
-        5. [`osdu:wks:reference-data--QualityAssessmentState:1.0.0`](./reference-data/QualityAssessmentState.1.0.0.md) (FIXED) with "Passed", "Failed", "Error", "Unevaluated". 
+        5. [`osdu:wks:reference-data--QualityAssessmentState:1.0.0`](./reference-data/QualityAssessmentState.1.0.0.md) (FIXED) with "Passed", "Failed", "Error", "Unevaluated".
     4. **Well Domain**<br>Deprecating reference value lists, which carry too generic names and replacing them by
        context-revealing names:
         1. [`osdu:wks:reference-data--ActivityType.1.0.1`](../Guides/MigrationGuides/M19/reference-data--ActivityType.1.0.0.md)
@@ -1484,7 +1484,7 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
        in [this manifest](../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.0.0.json).
        See also the Schema Usage Guide [Appendix D.5 Schema Version Management/Configuration](../Guides/Chapters/93-OSDU-Schemas.md#appendix-d5-schema-version-managementconfiguration)
     6. **Reservoir Management** related new reference value lists:
-       1. [`osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:1.0.0`](./reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md) _The list of estimated in-place or technical recoverable volume property types. Used by ReservoirEstimatedVolume._ 
+       1. [`osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:1.0.0`](./reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md) _The list of estimated in-place or technical recoverable volume property types. Used by ReservoirEstimatedVolume._
        2. [`osdu:wks:reference-data--ReservoirEstimatedVolumeType:1.0.0`](./reference-data/ReservoirEstimatedVolumeType.1.0.0.md) _The discriminator type to scope work-product-component--ReservoirEstimatedVolumes to either in-place or technical recoverable volume._
        3. [`osdu:wks:reference-data--ReservoirSegmentType:1.0.0`](./reference-data/ReservoirSegmentType.1.0.0.md) _List of brief reservoir segment description such as intent/purpose/use_
        4. [`osdu:wks:reference-data--ReservoirStatusType:1.0.0`](./reference-data/ReservoirStatusType.1.0.0.md) _List of reservoir status values, describing past and current state of the reservoir entity (Active / Abandoned / First Production / Discovery / First Injection)._
@@ -1517,7 +1517,7 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
        storage of e.g. tapes and their tape and box labels. All changes
        are [summarised in the migration guide](../Guides/MigrationGuides/M20/dataset--FileCollection.SEGY.1.1.0.md).
 3. **Well Delivery Domain**
-    1. The [`osdu:wks:master-data--PlannedCementJob:1.2.0`](./master-data/PlannedCementJob.1.2.0.md) is now followed by 
+    1. The [`osdu:wks:master-data--PlannedCementJob:1.2.0`](./master-data/PlannedCementJob.1.2.0.md) is now followed by
        an actual CementJob [`osdu:wks:work-product-component--CementJob:1.0.0`](./work-product-component/CementJob.1.0.0.md).
     2. CementJob refers to 33 new reference value lists specific to cementing:
         1. [`osdu:wks:reference-data--CementConstantGasMethod:1.0.0`](./reference-data/CementConstantGasMethod.1.0.0.md)
@@ -1555,13 +1555,13 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
         33. [`osdu:wks:reference-data--FluidRheometerTempDirection:1.0.0`](./reference-data/FluidRheometerTempDirection.1.0.0.md)
 4. **Stratigraphy**
     1. ChronoStratigraphy - to be able to keep multiple schemes in parallel, a new
-        1. [`osdu:wks:reference-data--ChronoStratigraphicScheme:1.0.0`](./reference-data/ChronoStratigraphicScheme.1.0.0.md) 
+        1. [`osdu:wks:reference-data--ChronoStratigraphicScheme:1.0.0`](./reference-data/ChronoStratigraphicScheme.1.0.0.md)
            has been added with populated reference values for well-known schemes. New schema versions now refer to ChronoStratigraphicScheme for
         2. [`osdu:wks:reference-data--ChronoStratigraphy:1.1.0`](./reference-data/ChronoStratigraphy.1.1.0.md), and
         3. [`osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0`](./reference-data/StratigraphicColumnRankUnitType.1.1.0.md).
     2. New reference value lists in support of Biostratigraphy:
         1. [`osdu:wks:reference-data--BiostratigraphicCountMethods:1.0.0`](./reference-data/BiostratigraphicCountMethods.1.0.0.md)
-        2. [`osdu:wks:reference-data--BiostratigraphicDiscipline:1.0.0`](./reference-data/BiostratigraphicDiscipline.1.0.0.md) 
+        2. [`osdu:wks:reference-data--BiostratigraphicDiscipline:1.0.0`](./reference-data/BiostratigraphicDiscipline.1.0.0.md)
         3. [`osdu:wks:reference-data--BiostratigraphicEventType:1.0.0`](./reference-data/BiostratigraphicEventType.1.0.0.md)
         4. [`osdu:wks:reference-data--Biozone:1.0.0`](./reference-data/Biozone.1.0.0.md)
         5. [`osdu:wks:reference-data--FossilPreservation:1.0.0`](./reference-data/FossilPreservation.1.0.0.md)
@@ -1583,8 +1583,8 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
     4. A new value set for [`ResourceLifecycleStatus`](./reference-data/ResourceLifecycleStatus.1.0.0.md) with
        recommended usage described in
        the [Schema Usage Guide](../Guides/Chapters/06-LifecycleProperties.md#62-abstract-common-resources).
-    5. All PPDM curated reference value lists have been updated to carry the AttributionAuthority "PPDM Association" (52 lists in total). 
-       [Details here](../Guides/MigrationGuides/M20/README.md#changes-in-attributionauthority-only). 
+    5. All PPDM curated reference value lists have been updated to carry the AttributionAuthority "PPDM Association" (52 lists in total).
+       [Details here](../Guides/MigrationGuides/M20/README.md#changes-in-attributionauthority-only).
 
 
 # Snapshot 2023-08-18 (towards M21)
@@ -1593,38 +1593,38 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
 
 1. **Generic Domain**
     1. [`osdu:wks:master-data--Risk:1.2.0`](./master-data/Risk.1.2.0.md) can now also relate to responsible parties by
-       reference to [master-data--UserProfile](./master-data/UserProfile.1.0.0.md) in addition to the 'by value' 
+       reference to [master-data--UserProfile](./master-data/UserProfile.1.0.0.md) in addition to the 'by value'
        inclusion of [AbstractContact](./abstract/AbstractContact.1.1.0.md). The alternative
        descriptions of contacts and UserProfiles can be justified by the different purposes of the records: the explicit
        values in the included AbstractContact describe the actual state of the contact at the time of the risk
        evaluation and the 'by reference' UserProfile can relate to the master-data record of the user; the user may move
        on to other roles and responsibilities than recorded in the AbstractContact.
-    2. [`osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0`](./reference-data/ParentMatchingRuleSets.1.2.0.md) is 
-       revised/extended in the data.MatchingRules[].Conditions[] with a new ReplaceProperty, 
+    2. [`osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0`](./reference-data/ParentMatchingRuleSets.1.2.0.md) is
+       revised/extended in the data.MatchingRules[].Conditions[] with a new ReplaceProperty,
        [see changes](../Guides/MigrationGuides/M21/reference-data--ParentMatchingRuleSets.1.1.0.md).
-    3. [`osdu:wks:reference-data--FacetRole:1.1.0`](./reference-data/FacetRole.1.1.0.md) got extended with a 
-       relationship to FacetType to clearly express the business rule, which FacetType the FacetRole is 
-       qualifying, and which values to be paired in [AbstractFacet](./abstract/AbstractFacet.1.0.0.md). The 
-       [reference values](../ReferenceValues/Published/FacetRole.1.1.0.xlsx) are updated with populated 
+    3. [`osdu:wks:reference-data--FacetRole:1.1.0`](./reference-data/FacetRole.1.1.0.md) got extended with a
+       relationship to FacetType to clearly express the business rule, which FacetType the FacetRole is
+       qualifying, and which values to be paired in [AbstractFacet](./abstract/AbstractFacet.1.0.0.md). The
+       [reference values](../ReferenceValues/Published/FacetRole.1.1.0.xlsx) are updated with populated
        `FacetTypeID` relationships.
     4. [`osdu:wks:AbstractContactUserProfile:1.0.0`](./abstract/AbstractContactUserProfile.1.0.0.md), a convenience
        schema fragment combining 'by value' AbstractContact with a 'by reference' relationship to UserProfile.
 2. **Geophysics Domain**
    1. **Gravity and Magnetics**<br>
       Initial creation of a [`osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0`](./master-data/GravityMagneticAcquisitionSurvey.1.0.0.md)
-      capturing the acquisition of (passive) gravity and or magnetic geophysical measurements. The surveys can be 
+      capturing the acquisition of (passive) gravity and or magnetic geophysical measurements. The surveys can be
       further classified via the following reference new value lists:
       1. [`osdu:wks:reference-data--AirborneClearanceMethod:1.0.0`](reference-data/AirborneClearanceMethod.1.0.0.md) &mdash; _The airborne survey ground clearance method, for example, constant or drape._
       2. [`osdu:wks:reference-data--AirborneInstrumentation:1.0.0`](reference-data/AirborneInstrumentation.1.0.0.md) &mdash; _The instruments or equipment used to measure the specified flying height. This can be one or several different types of equipment, for example, laser scanner, GPS, radar altimeter._
       3. [`osdu:wks:reference-data--GravityMagneticAcquisitionPlatform:1.0.0`](reference-data/GravityMagneticAcquisitionPlatform.1.0.0.md) &mdash; _The acquisition platform method for this survey, for example, airborne, marine, land, satellite, borehole, ocean bottom, UAV, etc._
       4. [`osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0`](reference-data/GravityMagneticDataAcquisitionType.1.0.0.md) &mdash; _The type of gravity and magnetics geophysical data acquired in this survey, for example, gravity, magnetic, full tensor gradiometry/airborne gravity gradiometry.This could be one or several acquisition types that were acquired simultaneously in the same survey._
    2. **Seismic**<br>
-      Support for seismic 2D line navigation content. This is achieved by 
-      1. a specialized [`osdu:wks:dataset--File.SeismicLineGeometry.1.0.0`](./dataset/File.SeismicLineGeometry.1.0.0.md), 
+      Support for seismic 2D line navigation content. This is achieved by
+      1. a specialized [`osdu:wks:dataset--File.SeismicLineGeometry.1.0.0`](./dataset/File.SeismicLineGeometry.1.0.0.md),
          and
-      2. a content schema [`osdu:wks:content--SeismicTraceNavigation:1.0.0`](./content/SeismicTraceNavigation.1.0.0.md), 
+      2. a content schema [`osdu:wks:content--SeismicTraceNavigation:1.0.0`](./content/SeismicTraceNavigation.1.0.0.md),
          employing AbstractSpatialLocation with a GeoJSON property schema
-      3. [`osdu:wks:AbstractGeoJson.PropertiesSeismic2DLineNavigation:1.0.0`](./abstract/AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0.md) 
+      3. [`osdu:wks:AbstractGeoJson.PropertiesSeismic2DLineNavigation:1.0.0`](./abstract/AbstractGeoJson.PropertiesSeismic2DLineNavigation.1.0.0.md)
          to carry seismic trace labels.
 3. **Rock and Fluid Sample Analysis**<br>
     1. Partial release of sample analysis entities, with a placeholder for a future `master-data--Sample`:
@@ -1636,7 +1636,7 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
           similar to the above, however, primarily a report containing/referring to multiple sample analyses. When
           parsed, the report may produce multiple SamplesAnalysis, which are tied back to the original report.
        3. The analyses refer to samples, however, the
-          current [`osdu:wks:master-data--Sample:1.0.0`](./master-data/Sample.1.0.0.md) is not completed yet and acts as
+          current `osdu:wks:master-data--Sample:1.0.0` is not completed yet and acts as
           a placeholder, which is extended in a later milestone to cover acquisition and activity details.
        4. Sample analysis comes with classifications, which are captured by reference-data:
           1. OPEN [`osdu:wks:reference-data--SampleAnalysisFamily:1.0.0`](./reference-data/SampleAnalysisFamily.1.0.0.md) and
@@ -1648,11 +1648,11 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
        allowing a firm vertical referencing of the image depths as well as the driller's or logger's depth
        classification.
 4. **Well Domain**
-   1. [`osdu:wks:master-data--Wellbore:1.5.0`](./master-data/Wellbore.1.5.0.md): Correction of 
+   1. [`osdu:wks:master-data--Wellbore:1.5.0`](./master-data/Wellbore.1.5.0.md): Correction of
       `data.WellboreCosts[].ActivityTypeID` to refer to [reference-data--WellActivityType](./reference-data/WellActivityType.1.0.0.md).
-   2. Extensions to [osdu:wks:master-data--IsolatedInterval:1.2.0](./master-data/IsolatedInterval.1.2.0.md), 
-      [added properties listed here](../Guides/MigrationGuides/M21/master-data--IsolatedInterval.1.1.0.md) with 
-      relations to new reference-data types: 
+   2. Extensions to [osdu:wks:master-data--IsolatedInterval:1.2.0](./master-data/IsolatedInterval.1.2.0.md),
+      [added properties listed here](../Guides/MigrationGuides/M21/master-data--IsolatedInterval.1.1.0.md) with
+      relations to new reference-data types:
       1. [`osdu:wks:reference-data--IsolatedIntervalCementOption:1.0.0`](./reference-data/IsolatedIntervalCementOption.1.0.0.md)
          _Cement option used for the isolated interval, for example, Cemented, Uncemented._
       2. [`osdu:wks:reference-data--IsolatedIntervalClassification:1.0.0`](./reference-data/IsolatedIntervalClassification.1.0.0.md)
@@ -1667,7 +1667,7 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
          Plug & Perf, Tubing Conveyed Perforation, Sliding Sleeves, etc._
 5. **Reservoir Management**<br>
    Increased integration with the Earth Modeling domain by allowing references to data records created by the Reservoir
-   DDMS. An interaction scenario is worked out in the 
+   DDMS. An interaction scenario is worked out in the
    [WorkedExamples](../Examples/WorkedExamples/ReservoirManagement/ModelByCompartments/README.md) section.
     1. [`osdu:wks:AbstractGenericReservoirUnit:1.1.0`](./abstract/AbstractGenericReservoirUnit.1.1.0.md) has some
        deprecated properties, which were 'moved' to ReservoirSegment. Changes are
@@ -1684,7 +1684,100 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
 
 Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-2023-10-06.md).
 
-1. **Well Domain**
+1. **Earth Modeling/Reservoir Domain**<br>
+   Adding support for detailed lithology and depositional environment classification at the level of geological units:
+    1. Reference value lists
+       1. Fully revised [reference-data--LithologyType:1.1.0 contents](./reference-data/LithologyType.1.1.0.md) with new property
+          `LithologyCategory` ([Change details](../Guides/MigrationGuides/M22/reference-data--LithologyType.1.0.0.md)))
+       2. New [reference-data--LithologyQualifier:1.0.0](./reference-data/LithologyQualifier.1.0.0.md) allowing
+          geological units to be further qualified in multiple categories.
+       3. New [reference-data--DepositionalGrossEnvironment:1.0.0](./reference-data/DepositionalGrossEnvironment.1.0.0.md),
+          used by the following depositional environment classifications:
+          1. [reference-data--DepositionalEnvironment:1.0.0](./reference-data/DepositionalEnvironment.1.0.0.md), and
+          2. [reference-data--DepositionalSubEnvironment:1.0.0](./reference-data/DepositionalSubEnvironment.1.0.0.md)
+    2. Extended [AbstractGeologicUnitInterpretation:1.2.0](./abstract/AbstractGeologicUnitInterpretation.1.1.0.md) with
+       1. new `LithologyQualifierIDs` referring to the new reference-data--LithologyQualifier
+       2. new `DepositionalEnvironmentID` referring to reference-data--DepositionalEnvironment
+       3. new `DepositionalSubEnvironmentID` referring to reference-data--DepositionalSubEnvironment
+       4. As a consequence, the following types including AbstractGeologicUnitInterpretation are revised:
+          1. [work-product-component--GeobodyInterpretation:1.3.0](../Guides/MigrationGuides/M22/work-product-component--GeobodyInterpretation.1.2.0.md)
+          2. [work-product-component--RockFluidUnitInterpretation:1.3.0](../Guides/MigrationGuides/M22/work-product-component--RockFluidUnitInterpretation.1.2.0.md)
+          3. [work-product-component--StratigraphicUnitInterpretation:1.3.0](../Guides/MigrationGuides/M22/work-product-component--StratigraphicUnitInterpretation.1.2.0.md)
+2. **Legal Agreement Domain**<br>
+   New schema to support documenting a well license and its life cycle with relationships to business associates.
+   The data model has been developed in collaboration with PPDM. The two main types added are:
+    1. [`osdu:wks:master-data--WellLicense:1.0.0`](./master-data/WellLicense.1.0.0.md) containing fragments
+        1. [AbstractWellLicenseCondition:1.0.0](./abstract/AbstractWellLicenseCondition.1.0.0.md)
+        2. [AbstractWellLicenseService:1.0.0](./abstract/AbstractWellLicenseService.1.0.0.md)
+        3. [AbstractWellLicenseStatus:1.0.0](./abstract/AbstractWellLicenseStatus.1.0.0.md)
+        4. [AbstractWellLicenseViolation:1.0.0](./abstract/AbstractWellLicenseViolation.1.0.0.md)
+    2. [`osdu:wks:master-data--BusinessAssociate:1.0.0`](./master-data/BusinessAssociate.1.0.0.md), a legal or
+       administrative body, person, institution, or company, or any of its divisions - linking to existing
+       [Organisation](./master-data/Organisation.1.2.0.md) and/or
+       [UserProfile](./master-data/UserProfile.1.0.0.md).
+    3. WellLicense and BusinessAssociate are supported by a number of reference value lists, which have preliminary,
+       incomplete content (value descriptions are often missing). The schemas are kept in DEVELOPMENT state to indicate
+       the state and to allow updates of the schema descriptions without incremental minor/patch versions.
+3. **Reservoir Management**<br>
+   [`osdu:wks:master-data--Reservoir:1.2.0`](./master-data/Reservoir.1.2.0.md) has now `data.Remarks[]` added as a way
+   to capture knowledge. Changes are [recorded here](../Guides/MigrationGuides/M22/master-data--Reservoir.1.1.0.md).
+4. **Rock and Fluid Sample Analysis**<br>
+   Completion of the unified sample model, including sample acquisition covering any type of rock or fluids sample.
+   The new types are:
+    1. [master-data--Sample:2.0.0](./master-data/Sample.2.0.0.md) - This object captures attributes of a sample/
+       specimen (rock or fluid) acquired either through an acquisition job, sub-sampling or recombination.
+    2. [master-data/SampleAcquisitionJob:1.0.0](./master-data/SampleAcquisitionJob.1.0.0.md) - The activity of acquiring
+       a sample.
+    3. [master-data--SampleChainOfCustodyEvent:1.0.0](./master-data/SampleChainOfCustodyEvent.1.0.0.md) to capture the
+       conditions and lineage of individually tracked samples.
+    4. [master-data--SampleContainer:1.0.0](./master-data/SampleContainer.1.0.0.md) to capture details about sample
+       storage.
+    5. Sites, in which samples are acquired (other than Well and Wellbore):
+       1. [master-data----GenericFacility:1.0.0](./master-data/GenericFacility.1.0.0.md) for non-wellbore facilities
+       2. [master-data--GenericSite:1.0.0](./master-data/GenericSite.1.0.0.md) for non-facility and non-wellbore sites with
+       3. [reference-data--SiteType:1.0.0](./reference-data/SiteType.1.0.0.md) as site classification.
+    6. Reference data types supporting rock and fluid samples:
+       1. [reference-data--SampleAcquisitionType:1.0.0](./reference-data/SampleAcquisitionType.1.0.0.md)
+       2. [reference-data--SampleCompositionComponent:1.0.0](./reference-data/SampleCompositionComponent.1.0.0.md)
+       3. [reference-data--SampleContainerServiceType:1.0.0](./reference-data/SampleContainerServiceType.1.0.0.md)
+       4. [reference-data--SampleContainerType:1.0.0](./reference-data/SampleContainerType.1.0.0.md)
+       5. [reference-data--SampleOriginType:1.0.0](./reference-data/SampleOriginType.1.0.0.md)
+       6. [reference-data--SamplePreparationMethod:1.0.0](./reference-data/SamplePreparationMethod.1.0.0.md)
+       7. [reference-data--SamplePreparationType:1.0.0](./reference-data/SamplePreparationType.1.0.0.md)
+       8. [reference-data--SampleType:1.0.0](./reference-data/SampleType.1.0.0.md)
+       9. [reference-data--SamplingPointType:1.0.0](./reference-data/SamplingPointType.1.0.0.md)
+5. **Seismic Domain**<br>
+   [`osdu:wks:work-product-component--SeismicFault:1.3.0`](./work-product-component/SeismicFault.1.3.0.md) now relates
+   to a 2D or 3D seismic interpretation set, just like SeismicHorizon does. This allows grouping a consistent set of
+   fault and horizon interpretations on a 2D or 3D interpretation set.
+6. **Well Domain**
     1. **Correction** the `TubularUmbilicalType` contained by mistake tubular direction values. Appropriate values for
        TubularUmbilical types have been added instead. The incorrect values are deprecated as documented in
        the [migration instructions](../Guides/MigrationGuides/M22/reference-data--TubularUmbilicalType.1.0.0.md).
+    2. **Change of Governance** for `BitType`, which is changed from FIXED to OPEN. The content is derived from PPDM.
+7. **Well Delivery** <br>group-type migrations
+   1. master-data &rarr; work-product-component
+      * [master-data--FluidsReport](./master-data/FluidsReport.1.2.0.md) &rarr; [work-product-component--WellFluidsReport](./work-product-component/WellFluidsReport.2.0.0.md)
+      * [master-data--OperationsReport](./master-data/OperationsReport.1.4.0.md) &rarr; [work-product-component--WellOperationsReport](work-product-component/WellOperationsReport.2.0.0.md)
+   2. work-product-component &rarr; master-data
+      * [work-product-component--TubularAssembly](work-product-component/TubularAssembly.1.3.0.md) &rarr; [master-data--TubularAssembly](master-data/TubularAssembly.2.0.0.md)
+      * [work-product-component--TubularComponent](work-product-component/TubularComponent.1.3.0.md) &rarr; [master-data--TubularComponent](master-data/TubularComponent.2.0.0.md)
+      * [work-product-component--TubularExternalComponent](work-product-component/TubularExternalComponent.1.1.0.md) &rarr; [master-data--TubularExternalComponent](master-data/TubularExternalComponent.2.0.0.md)
+      * [work-product-component--TubularUmbilical](work-product-component/TubularUmbilical.1.2.0.md) &rarr; [master-data--TubularUmbilical](master-data/TubularUmbilical.2.0.0.md)
+   3. Reference values
+       * Already in M19: [reference-data--ActivityType](reference-data/ActivityType.1.0.1.md)
+         &rarr; [reference-data--TubularAssemblyActivityType](reference-data/TubularAssemblyActivityType.1.0.0.md)
+       * New [reference-data--TubularDirection](reference-data/TubularDirection.1.0.0.md)
+       * Deprecated and
+         renamed [reference-data--FluidType](../Guides/MigrationGuides/M22/reference-data--FluidType.1.0.1.md)
+         &rarr; [reference-data--WellFluidType](./reference-data/WellFluidType.1.0.0.md). Types previously referring to
+         FluidType are updated to also permit relationships to the new WellFluidType.
+       * Deprecated and
+         renamed [reference-data--FluidRole](../Guides/MigrationGuides/M22/reference-data--FluidRole.1.0.0.md)
+         &rarr; [reference-data--WellFluidRole](./reference-data/WellFluidRole.1.0.0.md). Types previously referring to
+         FluidRole are updated to also permit relationships to the new WellFluidRole.
+
+
+# Snapshot 2023-11-24 (towards M23)
+
+Detailed report of changes _after_ [2023-11-24](./_ChangeReports/ChangeReport-2023-11-24.md).

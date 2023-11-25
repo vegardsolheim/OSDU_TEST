@@ -18,6 +18,15 @@ Attributes needed to find and retrieve the analysis of one particular rock or fl
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for work-product-component--SamplesAnalysis
+
+* Governing Domain: &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams SamplesAnalysis
 
 
@@ -245,7 +254,7 @@ Attributes needed to find and retrieve the analysis of one particular rock or fl
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.SampleIDs[]<br> &rarr; [Sample](../master-data/Sample.1.0.0.md)| |string|optional|Sample I Ds|OSDU Record IDs for the Rock and/or Fluid Sample or Samples on which this batch or batches of analysis were performed.|<code>^[\w\-\.]+:master-data\-\-Sample:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Sample](../master-data/Sample.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["namespace:master-data--Sample:Kentish-Knock-South-1_KK-16:", "namespace:master-data--Sample:Kentish-Knock-South-1_KK-17:", "namespace:master-data--Sample:Kentish-Knock-South-1_KK-21:"]|
+|data.SampleIDs[]<br> &rarr; [Sample](../master-data/Sample.2.0.0.md)| |string|optional|Sample I Ds|OSDU Record IDs for the Rock and/or Fluid Sample or Samples on which this batch or batches of analysis were performed.|<code>^[\w\-\.]+:master-data\-\-Sample:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Sample](../master-data/Sample.2.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["namespace:master-data--Sample:Kentish-Knock-South-1_KK-16:", "namespace:master-data--Sample:Kentish-Knock-South-1_KK-17:", "namespace:master-data--Sample:Kentish-Knock-South-1_KK-21:"]|
 |data.ReportSampleIdentifiers[]| |string|optional|Report Sample Identifiers|The names or identifiers of the analyzed samples in this report or document. These names or identifiers are often assigned by the laboratory. This list can be used to assist in locating the appropriate OSDU Sample records or to find the dataset in the parent report.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["KK-16", "KK-17", "KK-21"]|
 |data.DateAnalyzed| |string|optional|Date Analyzed|The date the batch of sample analysis was completed.|(No pattern)|date|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.LaboratoryIDs[]<br> &rarr; [Organisation](../master-data/Organisation.1.2.0.md)| |string|optional|Laboratory ID|OSDU Record IDs for the laboratories used to conduct the sample analyses contained in this report.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

@@ -24,8 +24,8 @@
         "Name": "GreenCompany's SCAL Tag",
         "Description": "SCAL has a specific meaning for the GreenCompany. It is expected that GreenCompany explains the expected content of Special Core Analysis here in this description. Since the term SCAL is used by other organizations the Code is prefixed by the organization's name.",
         "Code": "GreenCompany.SCAL",
-        "Source": "Workbook ReferenceValues/Authoring/SamplesAnalysisCategoryTag.1.0.0.xlsx; commit SHA ac2511a8.",
-        "CommitDate": "2023-10-06T07:56:05+00:00"
+        "Source": "Workbook Published/SamplesAnalysisCategoryTag.1.0.0.xlsx; commit SHA 4a76d5a5.",
+        "CommitDate": "2023-11-24T16:45:22+00:00"
       }
     }
   ]

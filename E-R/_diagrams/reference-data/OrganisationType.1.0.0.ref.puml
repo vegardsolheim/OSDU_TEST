@@ -29,11 +29,14 @@ left to right direction
 class "OrganisationType" <<reference-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
+class "BusinessAssociate" <<master-data>> {
+OrganisationTypeID
+}
 class "Organisation" <<master-data>> {
 OrganisationTypeID
 }
 }
-"MasterData" -->  "OrganisationType" 
+"MasterData" -->  "OrganisationType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "OrganisationType" -right-|>  "AbstractReferenceType"
 }

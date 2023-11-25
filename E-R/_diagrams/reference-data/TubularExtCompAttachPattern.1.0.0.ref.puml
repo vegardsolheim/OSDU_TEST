@@ -27,13 +27,13 @@ package "TubularExtCompAttachPattern Referenced-by View" <<rectangle>>
 class "<size:16>TubularExtCompAttachPattern</size>" as TubularExtCompAttachPattern <<reference-data>>
 left to right direction
 class "TubularExtCompAttachPattern" <<reference-data>>
-package "work-product-component Entities" as WorkProductComponent <<frame>>
+package "master-data Entities" as MasterData <<frame>>
 {
-class "TubularExternalComponent" <<work-product-component>> {
+class "TubularExternalComponent" <<master-data>> {
 AttachPatternID
 }
 }
-"WorkProductComponent" -->  "TubularExtCompAttachPattern"
+"MasterData" -->  "TubularExtCompAttachPattern"
 abstract "AbstractReferenceType" <<Abstraction>>
 "TubularExtCompAttachPattern" -right-|>  "AbstractReferenceType"
 }
