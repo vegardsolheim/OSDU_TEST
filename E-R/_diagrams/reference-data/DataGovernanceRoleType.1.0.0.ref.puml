@@ -176,6 +176,9 @@ VelocityModeling  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeI
 VoidageGroupInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellFluidsReport  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellLog  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+WellLogAcquisitionActivity  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+WellLogInterpretationActivity  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+WellLogProcessingActivity  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellOperationsReport  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellboreIntervalSet  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 WellboreMarkerSet  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

@@ -296,6 +296,12 @@ WellFluidsReport  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 WellFluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 WellLog  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 WellLog  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+WellLogAcquisitionActivity  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+WellLogAcquisitionActivity  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+WellLogInterpretationActivity  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+WellLogInterpretationActivity  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+WellLogProcessingActivity  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+WellLogProcessingActivity  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 WellboreIntervalSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID

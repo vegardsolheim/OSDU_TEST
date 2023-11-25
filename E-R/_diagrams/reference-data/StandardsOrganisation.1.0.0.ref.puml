@@ -582,6 +582,9 @@ VelocityModeling  →  NameAliases[].DefinitionOrganisationID
 VoidageGroupInterpretation  →  NameAliases[].DefinitionOrganisationID
 WellFluidsReport  →  NameAliases[].DefinitionOrganisationID
 WellLog  →  NameAliases[].DefinitionOrganisationID
+WellLogAcquisitionActivity  →  NameAliases[].DefinitionOrganisationID
+WellLogInterpretationActivity  →  NameAliases[].DefinitionOrganisationID
+WellLogProcessingActivity  →  NameAliases[].DefinitionOrganisationID
 WellOperationsReport  →  NameAliases[].DefinitionOrganisationID
 WellboreIntervalSet  →  NameAliases[].DefinitionOrganisationID
 WellboreMarkerSet  →  NameAliases[].DefinitionOrganisationID

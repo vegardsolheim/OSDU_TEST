@@ -11,7 +11,7 @@ Used to describe the type of logs, like raw acquired, processed or interpreted.
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [LogType.1.0.1.xlsx](../../ReferenceValues/Published/LogType.1.0.1.xlsx)
-* **Migration Guide (M22)** [`osdu:wks:reference-data--LogType:1.0.0` &rarr; `osdu:wks:reference-data--LogType:1.0.1`](../../Guides/MigrationGuides/M22/reference-data--LogType.1.0.0.md)
+* **Migration Guide (M23)** [`osdu:wks:reference-data--LogType:1.0.0` &rarr; `osdu:wks:reference-data--LogType:1.0.1`](../../Guides/MigrationGuides/M23/reference-data--LogType.1.0.0.md)
 * Link to &rarr; [Authoring Schema LogType.1.0.1.json](../../Authoring/reference-data/LogType.1.0.1.json)
 * Link to &rarr; [Generated Schema LogType.1.0.1.json](../../Generated/reference-data/LogType.1.0.1.json)
 * Link to &rarr; [Community Schema Registration Resource LogType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/LogType.1.0.1.json)

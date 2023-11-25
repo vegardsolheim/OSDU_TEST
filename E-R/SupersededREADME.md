@@ -190,7 +190,7 @@ Total number of schemas in this group-type: 99
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 57
+Total number of schemas in this group-type: 58
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -214,6 +214,7 @@ Total number of schemas in this group-type: 57
 * [LithologyType.1.0.0](reference-data/LithologyType.1.0.0.md) &mdash; _Geological description for the type of lithology_
 * [LogCurveFamily.1.0.0](reference-data/LogCurveFamily.1.0.0.md) &mdash; _LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity_
 * [LogCurveType.1.0.0](reference-data/LogCurveType.1.0.0.md) &mdash; _LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list_
+* [LogType.1.0.0](reference-data/LogType.1.0.0.md) &mdash; _Used to describe the type of logs._
 * [MarkerType.1.0.0](reference-data/MarkerType.1.0.0.md) &mdash; _Used to describe the type of markers._
 * [ParentMatchingRuleSets.1.0.0](reference-data/ParentMatchingRuleSets.1.0.0.md) &mdash; _Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching._
 * [ParentMatchingRuleSets.1.1.0](reference-data/ParentMatchingRuleSets.1.1.0.md) &mdash; _Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching._

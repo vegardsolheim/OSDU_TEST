@@ -164,6 +164,9 @@ VelocityModeling  →  GeoContexts[].ProspectID
 VoidageGroupInterpretation  →  GeoContexts[].ProspectID
 WellFluidsReport  →  GeoContexts[].ProspectID
 WellLog  →  GeoContexts[].ProspectID
+WellLogAcquisitionActivity  →  GeoContexts[].ProspectID
+WellLogInterpretationActivity  →  GeoContexts[].ProspectID
+WellLogProcessingActivity  →  GeoContexts[].ProspectID
 WellOperationsReport  →  GeoContexts[].ProspectID
 WellboreIntervalSet  →  GeoContexts[].ProspectID
 WellboreMarkerSet  →  GeoContexts[].ProspectID

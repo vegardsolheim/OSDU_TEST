@@ -24,7 +24,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 75
+Total number of schemas in this group-type: 76
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
@@ -41,6 +41,7 @@ Total number of schemas in this group-type: 75
 * [AbstractContent.1.0.0](abstract/AbstractContent.1.0.0.md) &mdash; _The common properties used in content schemas._
 * [AbstractCoordinates.1.0.0](abstract/AbstractCoordinates.1.0.0.md) &mdash; _A geographic position on the surface of the earth._
 * [AbstractDataset.1.0.0](abstract/AbstractDataset.1.0.0.md) &mdash; _Schema fragment holding properties common for all datasets._
+* [AbstractDateTimeInterval.1.0.0](abstract/AbstractDateTimeInterval.1.0.0.md) &mdash; _A schema fragment holding the start and end date-time of a time interval._
 * [AbstractFacet.1.0.0](abstract/AbstractFacet.1.0.0.md) &mdash; _A tuple FacetType, FacetRole, both calling specific referencesFacetType: Enumeration of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics). FacetRole: Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as "maximum", "minimum" which apply to a lot of different property types._
 * [AbstractFacility.1.1.0](abstract/AbstractFacility.1.1.0.md) &mdash; _The schema fragment included by facilities. A facility is a grouping of equipment that is located within a specific geographic boundary or site and that is used in the context of energy-related activities such as exploration, extraction, generation, storage, processing, disposal, supply, or transfer. Clarifications: (1) A facility may be surface or subsurface located. (2) Usually facility equipment is commonly owned or operated. (3) Industry definitions may vary and differ from this one. This schema fragment is included by Well, Wellbore, Rig, as well as Tank Batteries, Compression Stations, Storage Facilities, Wind Farms, Wind Turbines, Mining Facilities, etc., once these types are included in to the OSDU._
 * [AbstractFacilityEvent.1.1.0](abstract/AbstractFacilityEvent.1.1.0.md) &mdash; _A significant occurrence in the life of a facility, which often changes its state, or the state of one of its components. It can describe a point-in-time (event) or a time interval of a specific type (FacilityEventType)._
@@ -431,7 +432,7 @@ Total number of schemas in this group-type: 394
 * [LogCurveFamily.1.1.0](reference-data/LogCurveFamily.1.1.0.md) &mdash; _LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity._
 * [LogCurveMainFamily.1.0.0](reference-data/LogCurveMainFamily.1.0.0.md) &mdash; _LogCurveMainFamily is the Geological Physical Quantity Measured - such as porosity _
 * [LogCurveType.1.1.0](reference-data/LogCurveType.1.1.0.md) &mdash; _LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list._
-* [LogType.1.0.0](reference-data/LogType.1.0.0.md) &mdash; _Used to describe the type of logs._
+* [LogType.1.0.1](reference-data/LogType.1.0.1.md) &mdash; _Used to describe the type of logs, like raw acquired, processed or interpreted._
 * [MarkerPropertyType.1.0.0](reference-data/MarkerPropertyType.1.0.0.md) &mdash; _The wellbore marker property catalog for e.g. WellboreMarkerSet data.AvailableMarkerProperties. Similar to LogCurveType and the TrajectoryStationPropertyType which describes well-known properties (or curves or channels in an array view), which can be accessed via the Wellbore Domain Data Management Services._
 * [MarkerType.1.0.1](reference-data/MarkerType.1.0.1.md) &mdash; _Type of stratigraphic body for which a geologist picks a wellbore intersection depth._
 * [MaterialType.1.0.0](reference-data/MaterialType.1.0.0.md) &mdash; _~~DEPRECATED: Used to describe the type of materials. This catalog contains a mixture of very different materials and has been replaced by TubularMaterialType and WellProductType.~~_
@@ -667,7 +668,7 @@ Total number of schemas in this group-type: 1
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 68
+Total number of schemas in this group-type: 71
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -738,6 +739,9 @@ Total number of schemas in this group-type: 68
 * [WellboreTrajectory.1.3.0](work-product-component/WellboreTrajectory.1.3.0.md) &mdash; _Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space._
 * [WellFluidsReport.2.0.0](work-product-component/WellFluidsReport.2.0.0.md) &mdash; _Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured via data.Artefacts[]._
 * [WellLog.1.4.0](work-product-component/WellLog.1.4.0.md) &mdash; _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._
+* [WellLogAcquisitionActivity.1.0.0](work-product-component/WellLogAcquisitionActivity.1.0.0.md) &mdash; _Acquisition related context to a WellLog providing details about the conditions under which the well log curves were acquired._
+* [WellLogInterpretationActivity.1.0.0](work-product-component/WellLogInterpretationActivity.1.0.0.md) &mdash; _Interpretation related context to a WellLog providing details about the conditions under which the well log curves were composed and/or interpreted._
+* [WellLogProcessingActivity.1.0.0](work-product-component/WellLogProcessingActivity.1.0.0.md) &mdash; _Processing related context to a WellLog providing details about the conditions under which the well log curves were corrected and or edited._
 * [WellOperationsReport.2.0.0](work-product-component/WellOperationsReport.2.0.0.md) &mdash; _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone._
 
 ---

@@ -791,6 +791,12 @@ WellFluidsReport  →  NameAliases[].DefinitionOrganisationID
 WellFluidsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellLog  →  NameAliases[].DefinitionOrganisationID
 WellLog  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellLogAcquisitionActivity  →  NameAliases[].DefinitionOrganisationID
+WellLogAcquisitionActivity  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellLogInterpretationActivity  →  NameAliases[].DefinitionOrganisationID
+WellLogInterpretationActivity  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellLogProcessingActivity  →  NameAliases[].DefinitionOrganisationID
+WellLogProcessingActivity  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellOperationsReport  →  NameAliases[].DefinitionOrganisationID
 WellOperationsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellboreIntervalSet  →  NameAliases[].DefinitionOrganisationID
@@ -898,6 +904,18 @@ class "WellFluidsReport" <<work-product-component>> {
 Fluid[].CompanyID
 }
 class "WellLog" <<work-product-component>> {
+CompanyID
+ServiceCompanyID
+}
+class "WellLogAcquisitionActivity" <<work-product-component>> {
+CompanyID
+ServiceCompanyID
+}
+class "WellLogInterpretationActivity" <<work-product-component>> {
+CompanyID
+ServiceCompanyID
+}
+class "WellLogProcessingActivity" <<work-product-component>> {
 CompanyID
 ServiceCompanyID
 }

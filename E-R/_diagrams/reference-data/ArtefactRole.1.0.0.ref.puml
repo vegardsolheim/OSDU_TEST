@@ -98,6 +98,9 @@ VelocityModeling  →  Artefacts[].RoleID
 VoidageGroupInterpretation  →  Artefacts[].RoleID
 WellFluidsReport  →  Artefacts[].RoleID
 WellLog  →  Artefacts[].RoleID
+WellLogAcquisitionActivity  →  Artefacts[].RoleID
+WellLogInterpretationActivity  →  Artefacts[].RoleID
+WellLogProcessingActivity  →  Artefacts[].RoleID
 WellOperationsReport  →  Artefacts[].RoleID
 WellboreIntervalSet  →  Artefacts[].RoleID
 WellboreMarkerSet  →  Artefacts[].RoleID

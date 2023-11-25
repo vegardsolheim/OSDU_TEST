@@ -1062,10 +1062,10 @@
     "LastCommitDate": "2021-11-22T16:45:54+01:00"
   },
   {
-    "kind": "reference-data--LogType:1.0.0",
-    "Key": "LogType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/LogType.1.0.0.json",
-    "LastCommitDate": "2021-03-16T11:23:02+01:00"
+    "kind": "reference-data--LogType:1.0.1",
+    "Key": "LogType.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/LogType.1.0.1.json",
+    "LastCommitDate": "2023-10-25T09:47:46+00:00"
   },
   {
     "kind": "reference-data--MarkerPropertyType:1.0.0",

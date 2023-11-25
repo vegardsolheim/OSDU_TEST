@@ -1484,8 +1484,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--LogCurveType](../../E-R/reference-data/LogCurveType.1.1.0.md)
 <a name="Log-Type"></a>
 * **Log Type**<br>
-  (OSDU entity type **LogType** in group-type reference-data) Description: _Used to describe the type of logs._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--LogType](../../E-R/reference-data/LogType.1.0.0.md)
+  (OSDU entity type **LogType** in group-type reference-data) Description: _Used to describe the type of logs, like raw acquired, processed or interpreted._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--LogType](../../E-R/reference-data/LogType.1.0.1.md)
 <a name="LOT"></a>
 * **LOT**<br>
   (OSDU FormationIntegrityTest) Abbreviation for Leak Off Test, which is represented by the Formation Integrity Test<br>
@@ -3096,6 +3096,18 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Log**<br>
   (OSDU entity type **WellLog** in group-type work-product-component) Description: _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--WellLog](../../E-R/work-product-component/WellLog.1.4.0.md)
+<a name="Well-Log-Acquisition-Activity"></a>
+* **Well Log Acquisition Activity**<br>
+  (OSDU entity type **WellLogAcquisitionActivity** in group-type work-product-component) Description: _Acquisition related context to a WellLog providing details about the conditions under which the well log curves were acquired._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellLogAcquisitionActivity](../../E-R/work-product-component/WellLogAcquisitionActivity.1.0.0.md)
+<a name="Well-Log-Interpretation-Activity"></a>
+* **Well Log Interpretation Activity**<br>
+  (OSDU entity type **WellLogInterpretationActivity** in group-type work-product-component) Description: _Interpretation related context to a WellLog providing details about the conditions under which the well log curves were composed and/or interpreted._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellLogInterpretationActivity](../../E-R/work-product-component/WellLogInterpretationActivity.1.0.0.md)
+<a name="Well-Log-Processing-Activity"></a>
+* **Well Log Processing Activity**<br>
+  (OSDU entity type **WellLogProcessingActivity** in group-type work-product-component) Description: _Processing related context to a WellLog providing details about the conditions under which the well log curves were corrected and or edited._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellLogProcessingActivity](../../E-R/work-product-component/WellLogProcessingActivity.1.0.0.md)
 <a name="Well-Log-Sampling-Domain-Type"></a>
 * **Well Log Sampling Domain Type**<br>
   (OSDU entity type **WellLogSamplingDomainType** in group-type reference-data) Description: _The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime._<br>
