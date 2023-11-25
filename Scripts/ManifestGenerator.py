@@ -1080,9 +1080,8 @@ class ChangesSince(object):
     @staticmethod
     def __read_changes_since(md_path: str) -> datetime.date:
         if os.path.isfile(md_path):
-            with open(md_path, encoding=Constants.UTF8) as f:
-                content = f.readlines()
-            for line in content:
+            lines = Utility.load_md(md_path)
+            for line in lines:
                 if line.startswith(RvConstants.CHANGES_SINCE):
                     dts = line.replace(RvConstants.CHANGES_SINCE, '').strip().split(' ')[0]
                     return datetime.date.fromisoformat(dts)
@@ -1129,15 +1128,14 @@ class ChangesSince(object):
     def __update_milestone_readme(self):
         if not os.path.isfile(self.md_path):
             return
-        with open(self.md_path, encoding=Constants.UTF8) as f:
-            content = f.read().splitlines()
-        found = any(line.startswith('* [Detailed Change Log') for line in content)
+        lines = Utility.load_md(self.md_path)
+        found = any(line.startswith('* [Detailed Change Log') for line in lines)
         if not found:
-            idx = next((i + 1 for i, line in enumerate(content) if line.startswith(RvConstants.CHANGES_SINCE)), None)
+            idx = next((i + 1 for i, line in enumerate(lines) if line.startswith(RvConstants.CHANGES_SINCE)), None)
             info = f'* [Detailed Change Log]({os.path.basename(self.details_md_path)}) for reference values.'
-            content.insert(idx + 1, '')
-            content.insert(idx + 1, info)
-            Utility.save_md(content, self.md_path)
+            lines.insert(idx + 1, '')
+            lines.insert(idx + 1, info)
+            Utility.save_md(lines, self.md_path)
 
     def save(self):
         if self.since_date == datetime.date.min:

@@ -123,8 +123,7 @@ class WorkedExamples(object):
     @staticmethod
     def __get_readme_title(md_path: str) -> str:
         if os.path.isfile(md_path):
-            with open(md_path, encoding=Constants.UTF8) as f:
-                content = f.readlines()
+            content = Utility.load_md(md_path)
             for line in content:
                 if line.startswith('#'):
                     return line[1:].strip()
@@ -134,8 +133,7 @@ class WorkedExamples(object):
     def __get_readme_referenced_kinds(md_path: str) -> list:
         result = []
         if os.path.isfile(md_path):
-            with open(md_path, encoding=Constants.UTF8) as f:
-                content = f.read()
+            content = '\n'.join(Utility.load_md(md_path))
             links = list(WorkedExamples.INLINE_LINK_RE.findall(content))
             for key, value in links:
                 if Constants.ER_FOLDER[0] in value:

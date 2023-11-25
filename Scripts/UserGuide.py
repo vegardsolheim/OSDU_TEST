@@ -77,8 +77,7 @@ class UsageGuide(object):
 
     def __update_chapter_content(self, md_path, headers):
         base_fn = os.path.basename(md_path)
-        with open(md_path, encoding=Constants.UTF8) as f:
-            content = f.read()
+        content = '\n'.join(Utility.load_md(md_path))
         to_swap = self.__determine_links_to_swap(base_fn, content, headers)
         if to_swap:
             for swap in to_swap:
@@ -222,9 +221,8 @@ class UsageGuide(object):
         for md_path in sorted_files:
             if os.path.isfile(md_path):
                 chapter_no = int(os.path.basename(md_path).split('-')[0])
-                with open(md_path, encoding=Constants.UTF8) as f:
-                    content = f.read()
-                headers.extend(self.__extract_headers(content.split('\n'), md_path, chapter_no))
+                lines = Utility.load_md(md_path)
+                headers.extend(self.__extract_headers(lines, md_path, chapter_no))
         return headers
 
     def toc_link_to_chapter_name(self, toc_link: str) -> Union[str, None]:
@@ -583,8 +581,7 @@ class ValidateInternalLinks(object):
         for md_path in files:
             if os.path.basename(md_path) in self.SKIP:
                 continue
-            with open(md_path, encoding=Constants.UTF8) as f:
-                content = f.read()
+            content = '\n'.join(Utility.load_md(md_path))
             self.__extract_outgoing_links(md_path, content)
             self.__extract_anchors(md_path, content)
 
