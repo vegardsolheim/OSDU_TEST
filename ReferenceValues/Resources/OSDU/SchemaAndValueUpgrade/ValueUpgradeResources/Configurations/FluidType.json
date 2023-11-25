@@ -1,0 +1,110 @@
+{
+  "{{NAMESPACE}}:reference-data--FluidType:BopFluid:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:BopFluid:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20CaBr2:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineCaBr2:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20CaCl2:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineCaCl2:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20Cs%20Formate:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineCsFormate:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20K%20Formate:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineKFormate:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20Na%20Formate:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineNaFormate:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20NaBr:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineNaBr:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20NaCl%2C%20KCl:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineNaCl_KCl:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:Completion%20Brine%20ZnBr2:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:CompletionBrineZnBr2:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:Direct%20Emulsion%20Fluid:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:DirectEmulsionFluid:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:Foam:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:Foam:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:Fresh%20Water:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:FreshWater:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:HydraulicFluid:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:HydraulicFluid:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:Invert%20Emulsion%20-%20Diesel:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:InvertEmulsion-Diesel:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:Invert%20Emulsion%20-%20Mineral%20Oil:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:InvertEmulsion-MineralOil:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:Invert%20Emulsion%20-%20RDF:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:InvertEmulsion-RDF:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:Invert%20Emulsion%20-%20Synthetic:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:InvertEmulsion-Synthetic:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:MonoethyleneGlycol:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:MonoethyleneGlycol:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:Seawater:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:Seawater:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20Flocculated:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-Flocculated:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20Gel:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-Gel:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20High%20Performance:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-HighPerformance:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20KCl%2FPolymer:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-KCl_Polymer:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20PAD%20Mud:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-PADMud:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20RDF:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-RDF:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20Salt%20Saturated:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-SaltSaturated:"
+  },
+  "{{NAMESPACE}}:reference-data--FluidType:WBM%20-%20Silicate:": {
+    "MigrateToKind": "osdu:wks:reference-data--WellFluidType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-Silicate:"
+  }
+}

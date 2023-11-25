@@ -259,6 +259,8 @@ The origin of a set of wellbores.
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalReferenceEntityID | one |  |
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWellLicenseStatus.1.0.0](../abstract/AbstractWellLicenseStatus.1.0.0.md) | WellID | one |  |
+| Referred to by | [AbstractWellLicenseViolation.1.0.0](../abstract/AbstractWellLicenseViolation.1.0.0.md) | WellID | one |  |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
@@ -287,6 +289,7 @@ The origin of a set of wellbores.
 | Referred to by | [Wellbore.1.3.0](Wellbore.1.3.0.md) | WellID | one |  |
 | Referred to by | [Wellbore.1.4.0](Wellbore.1.4.0.md) | WellID | one |  |
 | Referred to by | [Wellbore.1.5.0](Wellbore.1.5.0.md) | WellID | one |  |
+| Referred to by | [WellLicense.1.0.0](WellLicense.1.0.0.md) | ApprovedWellIDs[] | many (as array) |  |
 | Side-Car extension | [WellPlanningWell.1.0.0](WellPlanningWell.1.0.0.md) | WellID | one |  |
 | Side-Car extension | [WellPlanningWell.1.1.0](WellPlanningWell.1.1.0.md) | WellID | one |  |
 

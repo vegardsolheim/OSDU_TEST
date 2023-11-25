@@ -42,10 +42,12 @@ PerforationJob  →  VerticalMeasurement.VerticalReferenceEntityID
 RockImage  →  VerticalMeasurement.VerticalReferenceEntityID
 RockSample  →  VerticalMeasurement.VerticalReferenceEntityID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalReferenceEntityID
+Sample  →  VerticalMeasurement.VerticalReferenceEntityID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalReferenceEntityID
 SurveyProgram  →  VerticalMeasurement.VerticalReferenceEntityID
 TubularAssembly  →  VerticalMeasurement.VerticalReferenceEntityID
 Well  →  VerticalMeasurements[].VerticalReferenceEntityID
+WellLicense  →  VerticalMeasurement.VerticalReferenceEntityID
 WellLog  →  SeismicReferenceElevation.VerticalReferenceEntityID
 WellLog  →  VerticalMeasurement.VerticalReferenceEntityID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalReferenceEntityID
@@ -69,6 +71,9 @@ RigAssignments[].RigID
 }
 class "WellActivityProgram" <<master-data>> {
 RigID
+}
+class "WellLicense" <<master-data>> {
+ApprovedRigID
 }
 class "Wellbore" <<master-data>> {
 RigID

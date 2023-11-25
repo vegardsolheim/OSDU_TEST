@@ -501,6 +501,36 @@
         "Source": "Workbook ReferenceValues/Published/AliasNameType.1.0.0.xlsx; commit SHA f753a472.",
         "CommitDate": "2023-07-21T06:40:05+00:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AliasNameType:IntegerCode",
+      "kind": "osdu:wks:reference-data--AliasNameType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Integer Code",
+        "Description": "An alternative unique identifier code as integer number. Alias names are always strings, in this case the integer number is represented as string and is expected to be convertible to an integer number.",
+        "Code": "IntegerCode",
+        "AttributionAuthority": "OSDU",
+        "AliasNameUniqueValueIndicator": true,
+        "AliasNameTypeClassID": "{{NAMESPACE}}:reference-data--AliasNameTypeClass:SystemIdentifier:",
+        "Source": "Workbook ReferenceValues/Published/AliasNameType.1.0.0.xlsx; commit SHA 68933381.",
+        "CommitDate": "2023-11-22T11:20:38+00:00"
+      }
     }
   ]
 }

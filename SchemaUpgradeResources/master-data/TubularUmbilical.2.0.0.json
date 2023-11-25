@@ -1,0 +1,22 @@
+{
+  "SourceKind": "osdu:wks:work-product-component--TubularUmbilical:1.2.0",
+  "TargetKind": "osdu:wks:master-data--TubularUmbilical:1.0.0",
+  "JoltConfigurations": [
+    {
+      "operation": "remove",
+      "spec": {
+        "kind": ""
+      }
+    },
+    {
+      "operation": "shift",
+      "spec": {
+        "*": "&",
+        "#osdu:wks:master-data--TubularUmbilical:1\\.0\\.0": "kind"
+      }
+    }
+  ],
+  "ExpectedResults": {
+    "kind": "osdu:wks:master-data--TubularUmbilical:1.0.0"
+  }
+}

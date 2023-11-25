@@ -43,12 +43,12 @@ class "Play" <<master-data>>
 "GeoContexts[]" --> "1" "Play" : "PlayID"
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
-class "Wellbore" <<master-data>>
-"WellboreArchitecture" --> "1" "Wellbore" : "WellboreID"
-class "TubularAssembly" <<work-product-component>>
+class "TubularAssembly" <<master-data>>
 abstract "InstalledTubulars[]" <<nested array>>
 "WellboreArchitecture" *-- "*" "InstalledTubulars[]"
 "InstalledTubulars[]" --> "1" "TubularAssembly" : "TubularAssemblyID"
+class "Wellbore" <<master-data>>
+"WellboreArchitecture" --> "1" "Wellbore" : "WellboreID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==

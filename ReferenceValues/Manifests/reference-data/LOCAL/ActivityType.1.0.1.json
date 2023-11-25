@@ -22,13 +22,14 @@
       },
       "data": {
         "Name": "Run Tubular",
-        "Description": "Pick up casing/liner joints, make it up to a string and run in hole. Includes casing, liner, tie back string, centre pillar and production tubing Does not include drillstring or coiled tubing.",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"TubularAssemblyActivityType:RunTubular\" with Name=\"Run Tubular\" instead. Pick up casing/liner joints, make it up to a string and run in hole. Includes casing, liner, tie back string, centre pillar and production tubing Does not include drillstring or coiled tubing.",
         "Code": "RunTubular",
         "AttributionAuthority": "POSC",
         "AttributionPublication": "http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html",
         "AttributionRevision": "2.2.2",
-        "Source": "Workbook ReferenceValues/Published/ActivityType.1.0.1.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/ActivityType.1.0.1.xlsx; commit SHA b31090e5.",
+        "CommitDate": "2023-07-21T14:31:52+00:00"
       }
     },
     {
@@ -52,13 +53,14 @@
       },
       "data": {
         "Name": "Pull Tubular",
-        "Description": "Pull tubular (casing, liner, production tubing or tie back string) out of hole and lay down joints. A tubular normally includes drillstring, but drillstring is not included in this activity, nor coiled tubing.",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"TubularAssemblyActivityType:PullTubular\" with Name=\"Pull Tubular\" instead. Pull tubular (casing, liner, production tubing or tie back string) out of hole and lay down joints. A tubular normally includes drillstring, but drillstring is not included in this activity, nor coiled tubing.",
         "Code": "PullTubular",
         "AttributionAuthority": "POSC",
         "AttributionPublication": "http://w3.energistics.org/archive/Epicentre/Epicentre_v3.0/DataModel/LogicalDictionary/StandardValues/activity_class.html",
         "AttributionRevision": "2.2.2",
-        "Source": "Workbook ReferenceValues/Published/ActivityType.1.0.1.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/ActivityType.1.0.1.xlsx; commit SHA b31090e5.",
+        "CommitDate": "2023-07-21T14:31:52+00:00"
       }
     }
   ]

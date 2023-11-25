@@ -70,6 +70,10 @@ class "Rig" <<master-data>>
 abstract "VerticalMeasurement" <<nested>>
 "CementJob" *-- "1" "VerticalMeasurement"
 "VerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
+class "TubularAssembly" <<master-data>>
+"CementJob" --> "1" "TubularAssembly" : "WellboreTubularID\nWorkStringID"
+class "TubularComponent" <<master-data>>
+"CementJob" --> "1" "TubularComponent" : "CementToolTubularComponentID"
 class "Well" <<master-data>>
 "VerticalMeasurement" --> "1" "Well" : "VerticalReferenceEntityID"
 class "WellActivity" <<master-data>>
@@ -86,10 +90,6 @@ abstract "AcceptableUsage[]" <<nested array>>
 abstract "UnacceptableUsage[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
 "UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
-class "TubularAssembly" <<work-product-component>>
-"CementJob" --> "1" "TubularAssembly" : "WellboreTubularID\nWorkStringID"
-class "TubularComponent" <<work-product-component>>
-"CementJob" --> "1" "TubularComponent" : "CementToolTubularComponentID"
 class "WellLog" <<work-product-component>>
 abstract "LogEvaluation[]" <<nested array>>
 "CementJob" *-- "*" "LogEvaluation[]"

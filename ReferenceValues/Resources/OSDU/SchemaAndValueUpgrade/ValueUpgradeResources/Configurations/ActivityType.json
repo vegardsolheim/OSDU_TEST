@@ -1,0 +1,10 @@
+{
+  "{{NAMESPACE}}:reference-data--ActivityType:PullTubular:": {
+    "MigrateToKind": "osdu:wks:reference-data--TubularAssemblyActivityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--TubularAssemblyActivityType:PullTubular:"
+  },
+  "{{NAMESPACE}}:reference-data--ActivityType:RunTubular:": {
+    "MigrateToKind": "osdu:wks:reference-data--TubularAssemblyActivityType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--TubularAssemblyActivityType:RunTubular:"
+  }
+}

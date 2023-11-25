@@ -27,13 +27,13 @@ package "GasReadingType Referenced-by View" <<rectangle>>
 class "<size:16>GasReadingType</size>" as GasReadingType <<reference-data>>
 left to right direction
 class "GasReadingType" <<reference-data>>
-package "master-data Entities" as MasterData <<frame>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
-class "OperationsReport" <<master-data>> {
+class "WellOperationsReport" <<work-product-component>> {
 GasReading[].ReadingType
 }
 }
-"MasterData" -->  "GasReadingType" 
+"WorkProductComponent" -->  "GasReadingType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "GasReadingType" -right-|>  "AbstractReferenceType"
 }

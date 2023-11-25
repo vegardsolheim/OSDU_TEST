@@ -9,7 +9,7 @@ A standard report of all drilling, completion or well work events conducted on a
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--OperationsReport:1.3.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:master-data--OperationsReport:1.4.0`](OperationsReport.1.4.0.md)
+* **Superseded by** &rarr; [`osdu:wks:master-data--OperationsReport:1.4.0`](OperationsReport.1.4.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--WellOperationsReport:2.0.0`](../work-product-component/WellOperationsReport.2.0.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--OperationsReport:1.3.0` &rarr; `osdu:wks:master-data--OperationsReport:1.4.0`](../../Guides/MigrationGuides/M19/master-data--OperationsReport.1.3.0.md)
 * **Migration Guide (M18)** [`osdu:wks:master-data--OperationsReport:1.2.0` &rarr; `osdu:wks:master-data--OperationsReport:1.3.0`](../../Guides/MigrationGuides/M18/OperationsReport.1.2.0.md)
 * Link to &rarr; Proposal workbook [OperationsReport.1.3.0.xlsx](../../Proposals/master-data/OperationsReport.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -17,15 +17,6 @@ A standard report of all drilling, completion or well work events conducted on a
 * Link to &rarr; [Generated Schema OperationsReport.1.3.0.json](../../Generated/master-data/OperationsReport.1.3.0.json)
 * Link to &rarr; [Community Schema Registration Resource OperationsReport.1.3.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/OperationsReport.1.3.0.json)
 * Link to &rarr; [Example Record OperationsReport.1.3.0.json](../../Examples/master-data/OperationsReport.1.3.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
-
-## Data Domain for master-data--OperationsReport
-
-* Governing Domain: &rarr; [Well WellActivity](../_SubDomains/Domain-Well.WellActivity.md)
-* Back to [Domain overview](../Domains.md).
-* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -152,7 +143,7 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.BitRecord[].DiameterPassThrough| |number|optional|Pass Through Diameter|Minimum hole or tubing which bit will pass through (for bi-center bits).|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].DiameterPilot| |number|optional|Pilot Diameter|Diameter of pilot bit (for bi-center bits).|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].Manufacturer| |string|optional|Manufacturer|Manufacturer / supplier of the item.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.BitRecord[].TypeBit<br> &rarr; [BitType](../reference-data/BitType.1.0.1.md)| |string|optional|Bit Type|Type of bit.|<code>^[\w\-\.]+:reference-data\-\-BitType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [BitType](../reference-data/BitType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.BitRecord[].TypeBit<br> &rarr; [BitType](../reference-data/BitType.1.0.2.md)| |string|optional|Bit Type|Type of bit.|<code>^[\w\-\.]+:reference-data\-\-BitType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [BitType](../reference-data/BitType.1.0.2.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].Cost| |number|optional|Cost|Bit cost in local currency.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].CostCurrency| |string|optional|Cost Currency|The name of the local currency|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].MfgCode| |string|optional|Manufacturer Code|The manufacturers code for the bit.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

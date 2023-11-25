@@ -1,0 +1,83 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLicenseSubstanceLoss:Spill",
+      "kind": "osdu:wks:reference-data--WellLicenseSubstanceLoss:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Spill",
+        "Code": "Spill",
+        "Source": "Workbook ReferenceValues/Authoring/WellLicenseSubstanceLoss.1.0.0.xlsx; commit SHA c55aa50e.",
+        "CommitDate": "2023-10-22T14:10:59+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLicenseSubstanceLoss:Vent",
+      "kind": "osdu:wks:reference-data--WellLicenseSubstanceLoss:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Vent",
+        "Code": "Vent",
+        "Source": "Workbook ReferenceValues/Authoring/WellLicenseSubstanceLoss.1.0.0.xlsx; commit SHA c55aa50e.",
+        "CommitDate": "2023-10-22T14:10:59+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLicenseSubstanceLoss:Escape",
+      "kind": "osdu:wks:reference-data--WellLicenseSubstanceLoss:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Escape",
+        "Code": "Escape",
+        "Source": "Workbook ReferenceValues/Authoring/WellLicenseSubstanceLoss.1.0.0.xlsx; commit SHA c55aa50e.",
+        "CommitDate": "2023-10-22T14:10:59+00:00"
+      }
+    }
+  ]
+}

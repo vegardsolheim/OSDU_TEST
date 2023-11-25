@@ -209,7 +209,7 @@ A measured depth range within a Wellbore that is constructed to put the Wellbore
 |data.MeasuredDepthBase| |number|optional|MeasuredDepthBase|This is the bottom MD of the interval (copied from Perf Interval)|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.PerforationIntervalID<br> &rarr; [PerforationInterval](PerforationInterval.1.1.0.md)| |string|optional|Associated Perforation Interval ID|Perf Interval which created the Wellbore Opening — this would be absent for open hole or slotted liner.|<code>^[\w\-\.]+:master-data\-\-PerforationInterval:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PerforationInterval](PerforationInterval.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.IsolatedIntervalIDs[]<br> &rarr; [IsolatedInterval](IsolatedInterval.1.2.0.md)| |string|optional|Associated Isolated Interval IDs|A list of Associated Isolated Interval IDs|<code>^[\w\-\.]+:master-data\-\-IsolatedInterval:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [IsolatedInterval](IsolatedInterval.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ReservoirIDs[]<br> &rarr; [Reservoir](Reservoir.1.1.0.md)| |string|optional|Reservoir IDs|The relationships to reservoirs, to which this WellboreOpening connects. In the most common cases this will be a single reservoir. This array can be left empty when the ReservoirSegmentIDs property is populated since each ReservoirSegment will identify a unique Reservoir.|<code>^[\w\-\.]+:master-data\-\-Reservoir:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Reservoir](Reservoir.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ReservoirIDs[]<br> &rarr; [Reservoir](Reservoir.1.2.0.md)| |string|optional|Reservoir IDs|The relationships to reservoirs, to which this WellboreOpening connects. In the most common cases this will be a single reservoir. This array can be left empty when the ReservoirSegmentIDs property is populated since each ReservoirSegment will identify a unique Reservoir.|<code>^[\w\-\.]+:master-data\-\-Reservoir:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Reservoir](Reservoir.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirSegmentIDs[]<br> &rarr; [ReservoirSegment](ReservoirSegment.1.1.0.md)| |string|optional|Reservoir Segment IDs|The relationship to the ReservoirSegments, to which this WellboreOpening connects. ReservoirSegments offer a finer granularity of connection. ReservoirSegmentIDs may stay empty in case of reservoirs not sub-divided into ReservoirSegments.|<code>^[\w\-\.]+:master-data\-\-ReservoirSegment:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ReservoirSegment](ReservoirSegment.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -234,6 +234,7 @@ A measured depth range within a Wellbore that is constructed to put the Wellbore
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | SqueezeWellboreOpeningID[] | many (as array) |  |
+| Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | SqueezeWellboreOpeningID[] | many (as array) |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
@@ -249,6 +250,7 @@ A measured depth range within a Wellbore that is constructed to put the Wellbore
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | ContributingWellboreOpeningIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

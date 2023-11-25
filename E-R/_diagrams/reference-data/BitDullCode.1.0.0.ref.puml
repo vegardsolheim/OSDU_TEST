@@ -27,14 +27,14 @@ package "BitDullCode Referenced-by View" <<rectangle>>
 class "<size:16>BitDullCode</size>" as BitDullCode <<reference-data>>
 left to right direction
 class "BitDullCode" <<reference-data>>
-package "master-data Entities" as MasterData <<frame>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
-class "OperationsReport" <<master-data>> {
+class "WellOperationsReport" <<work-product-component>> {
 BitRecord[].FinalConditionDull
 BitRecord[].InitialConditionDull
 }
 }
-"MasterData" -->  "BitDullCode" 
+"WorkProductComponent" -->  "BitDullCode"
 abstract "AbstractReferenceType" <<Abstraction>>
 "BitDullCode" -right-|>  "AbstractReferenceType"
 }

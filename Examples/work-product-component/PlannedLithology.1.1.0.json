@@ -352,9 +352,9 @@
         "Description": "Example Description",
         "ReferenceWellboreTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
         "ReferenceDatum": "Example Reference Datum",
-        "LithologyTypeID": "namespace:reference-data--LithologyType:AFR:",
+        "LithologyTypeID": "namespace:reference-data--LithologyType:Sedimentite.Evaporite.Anhydrite:",
         "LithologyTypeIDs": [
-          "namespace:reference-data--LithologyType:AFR:"
+          "namespace:reference-data--LithologyType:Sedimentite.Evaporite.Anhydrite:"
         ]
       }
     ],
