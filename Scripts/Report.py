@@ -993,7 +993,7 @@ class Report(object):
     @staticmethod
     def __skip_it(path: str, e_r: str) -> bool:
         skip = Constants.PROPOSAL_TEMPLATE.split('.')[0] in path or \
-               ChangeReport.CHANGE_REPORTS_FOLDER in path or \
+               Constants.CHANGE_REPORTS_FOLDER in path or \
                DomainDescriptions.DOMAIN_FOLDER in path or DomainDescriptions.ROOT_PATH == path
         skip = skip or os.path.basename(os.path.dirname(path)) == e_r
         return skip or os.path.basename(path) == os.path.basename(Constants.get_overview_readme_path())

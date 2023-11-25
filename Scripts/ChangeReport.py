@@ -642,16 +642,16 @@ class ChangeReport(object):
     FIXED = '`{}`'
     __MISSING_LINK = '|`'
     __FIXED_TAG = '`'
-    CHANGE_REPORTS_FOLDER = '_ChangeReports'
 
     @staticmethod
     def get_change_report_path() -> str:
-        path_parts = [Constants.ER_FOLDER[0], 'ChangeReport.md']
+        path_parts = [Constants.ER_FOLDER[0], f'{Constants.CHANGE_REPORT_PREFIX}.md']
         return os.path.join(Constants.SCHEMA_ROOT, *path_parts)
 
     @staticmethod
     def __get_change_report_path_with_date(last_upd: str):
-        path_parts = [Constants.ER_FOLDER[0], ChangeReport.CHANGE_REPORTS_FOLDER, f'ChangeReport-{last_upd}.md']
+        path_parts = [Constants.ER_FOLDER[0], Constants.CHANGE_REPORTS_FOLDER,
+                      f'{Constants.CHANGE_REPORT_PREFIX}-{last_upd}.md']
         return os.path.join(Constants.SCHEMA_ROOT, *path_parts)
 
     def __init__(self, dependencies: dict):
@@ -683,7 +683,7 @@ class ChangeReport(object):
                 self.report_dir_w_date = os.path.dirname(self.__get_change_report_path_with_date(self.last_upd))
             self.__load_reference_schema_paths()
             self.__load_local_schema_paths()
-            self.__save_report()
+            self.__save_report(community_repo)
             SchemaInfo.remove_kinds_without_schema(self.local_schemas)
             SchemaInfo.save_schema_status_dictionary()
         Logger.stage_info_pop()
@@ -813,30 +813,37 @@ class ChangeReport(object):
         js = os.path.splitext(os.path.basename(generated_path))[0] + Constants.JSON_EXTENSION
         return os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, gt, js)
 
-    def __save_report(self):
+    def __save_report(self, community_repo: CommunityRepo):
         if not self.last_upd:
             return
         path = self.__get_change_report_path_with_date(self.last_upd)
+        dirname = os.path.dirname(path)
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=Constants.UTF8) as text_file:
-            text_file.writelines('\n'.join(self.lines))
+        Utility.save_md(self.lines, path)
         path = self.get_change_report_path()
-        with open(path, encoding=Constants.UTF8) as f:
-            content = f.readlines()
+        content = Utility.load_md(path)
         search_hdr = f'# Snapshot {self.last_upd}'
         search_lnk = f'Detailed report of changes _after_ ' \
-                     f'[{self.last_upd}](./{self.CHANGE_REPORTS_FOLDER}/ChangeReport-{self.last_upd}.md).'
+                     f'[{self.last_upd}](./{Constants.CHANGE_REPORTS_FOLDER}/ChangeReport-{self.last_upd}.md).'
         for i, line in enumerate(content):
             if line.startswith(search_hdr) and \
                     ((i + 1 < len(content) and (content[i + 1].startswith(search_lnk))) or
                      (i + 2 < len(content) and (content[i + 2].startswith(search_lnk)))):
                 return  # we found a header already
+        # New milestone case
         content.extend(
             ['\n', '\n', f'{search_hdr} (towards {self.next_milestone})' + '\n',
              '\n', search_lnk + '\n'])  # add a header and link to the new change report
-        with open(path, "w", encoding=Constants.UTF8) as text_file:
-            text_file.writelines(''.join(content))
+        Utility.save_md(content, path)
         MigrationGuide.prepare_milestone_folder(self.next_milestone)
+        change_report_paths = community_repo.remote_change_report_paths()
+        for file_name, community_path in change_report_paths.items():
+            if os.path.isfile(community_path):
+                lines = Utility.load_md(community_path)
+                l_path = os.path.join(dirname, file_name)
+                wrote = Utility.save_md(lines, l_path)
+                if wrote:
+                    print(f'Updated {l_path}')
 
     def __analyse(self, kind: str, schema: dict) -> str:
         self.home_group_type = EntityInfo.from_kind(kind).group_type
