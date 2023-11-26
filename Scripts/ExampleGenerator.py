@@ -16,8 +16,17 @@ class ExampleGenerator(object):
     CHECKSUM_PATTERN = '^[0-9a-fA-F]{32}$'
     __DATA = '.data.'
     __GEO_CONTEXT_KIND = 'osdu:wks:AbstractGeoContext:'
-    ONE_OF_EXCEPTIONS = ['AbstractMetaItem', 'AbstractAnyCrsFeatureCollection', 'AbstractFeatureCollection',
-                         'AbstractGeoContext', 'AbstractPersistableReference']
+    __ONE_OF_EXCEPTIONS = ['AbstractMetaItem', 'AbstractAnyCrsFeatureCollection', 'AbstractFeatureCollection',
+                           'AbstractGeoContext', 'AbstractPersistableReference']
+    __EMPTY_OBJECTS = ['data.ExtensionProperties', 'data.DatasetProperties', 'data.ReferenceValueMappings',
+                       'data.JoltConfigurations[]', 'data.ExpectedResults',
+                       'data.Addresses[].PrimaryContact',  # real mistake
+                       ]
+    __EXTENSION_PROPERTIES = ['.ExtensionProperties', 'features[].properties']
+    __WELL_KNOWN_KIND_EXCEPTIONS = ['osdu:wks:master-data--BusinessAssociate:1.0.0',
+                                    'osdu:wks:master-data--ConnectedSourceRegistryEntry:',
+                                    'osdu:wks:dataset--GenericDataset',
+                                    'osdu:wks:reference-data--SchemaUpgradeSpecification:']
 
     def __init__(self, schema, schema_id, all_properties=None, sub_schema_stack=None):
         self.__schema_kind = schema.get(Constants.X_SCHEMA_SOURCE, '')
@@ -60,6 +69,7 @@ class ExampleGenerator(object):
                 self.__current_one_of = ''
                 if 'Manifest' in example.get(Constants.SYS_KIND, ''):
                     self.__post_process_manifest(example)
+                self.__check_for_empty_objects(example, '')
 
     def suppress_warnings(self, suppress: bool):
         self.__report_warnings = not suppress
@@ -438,7 +448,7 @@ class ExampleGenerator(object):
     @staticmethod
     def __exceptional_one_of(schema_fragment) -> str:
         fragment_kind = schema_fragment.get(Constants.X_SCHEMA_SOURCE, '')
-        return next((one for one in ExampleGenerator.ONE_OF_EXCEPTIONS if one in fragment_kind), '')
+        return next((one for one in ExampleGenerator.__ONE_OF_EXCEPTIONS if one in fragment_kind), '')
 
     def __one_of_to_pick_one(self, schema_fragment: dict, key: str) -> dict:
         result = {}
@@ -739,3 +749,40 @@ class ExampleGenerator(object):
             self.one_ofs = result
         else:
             self.one_ofs = ['']
+
+    def __check_for_empty_objects(self, example: Union[list, dict], prefix: str):
+        if isinstance(example, dict):
+            pfx = f'{prefix}.' if prefix else prefix
+            if example:
+                for key, value in example.items():
+                    self.__check_for_empty_objects(value, f'{pfx}{key}')
+            else:
+                if self.__is_this_a_well_known_empty_object(prefix, self.__schema_kind):
+                    return
+                Logger.log_error_or_warning(f'Error (likely): Empty object in property {prefix}, '
+                                            f'kind: {self.__schema_kind}')
+        elif isinstance(example, list):
+            for item in example:
+                self.__check_for_empty_objects(item, f'{prefix}[]')
+
+    @staticmethod
+    def __is_this_a_well_known_empty_object(prefix, kind) -> bool:
+        if ExampleGenerator.__standard_extensions(prefix):
+            return True
+        if prefix in ExampleGenerator.__EMPTY_OBJECTS:
+            return ExampleGenerator.__well_known_types_with_issues(kind)
+        return False
+
+    @staticmethod
+    def __standard_extensions(property_prefix: str) -> bool:
+        for test in ExampleGenerator.__EXTENSION_PROPERTIES:
+            if property_prefix.endswith(test):
+                return True
+        return False
+
+    @staticmethod
+    def __well_known_types_with_issues(kind: str) -> bool:
+        for test in ExampleGenerator.__WELL_KNOWN_KIND_EXCEPTIONS:
+            if kind.startswith(test):
+                return True
+        return False
