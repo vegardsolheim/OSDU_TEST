@@ -71,9 +71,8 @@ class MigrationGuideInventory(object):
             return {}
         entity_version = os.path.basename(md_path).replace('.md', '')
         name = Constants.entity_name_from_entity_version(entity_version)
-        with open(md_path, encoding=Constants.UTF8) as f:
-            content = f.read()
-        for line in content.split('\n'):
+        lines = Utility.load_md(md_path)
+        for line in lines:
             if to_kind := MigrationGuideInventory.__extract_kind_from_md_header(line, name, os.path.basename(md_path)):
                 from_kind = MigrationGuideInventory.__kind_from_md_path(md_path, to_kind)
                 return {MigrationGuideInventory.FROM_SCHEMA: from_kind,

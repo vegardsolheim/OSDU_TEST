@@ -27,14 +27,14 @@ package "BitReasonPulled Referenced-by View" <<rectangle>>
 class "<size:16>BitReasonPulled</size>" as BitReasonPulled <<reference-data>>
 left to right direction
 class "BitReasonPulled" <<reference-data>>
-package "master-data Entities" as MasterData <<frame>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
-class "OperationsReport" <<master-data>> {
+class "WellOperationsReport" <<work-product-component>> {
 BitRecord[].FinalConditionReason
 BitRecord[].InitialConditionReason
 }
 }
-"MasterData" -->  "BitReasonPulled" 
+"WorkProductComponent" -->  "BitReasonPulled"
 abstract "AbstractReferenceType" <<Abstraction>>
 "BitReasonPulled" -right-|>  "AbstractReferenceType"
 }

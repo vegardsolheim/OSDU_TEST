@@ -8,6 +8,8 @@
 Common properties for entities describing an opinion of a volume-based geologic feature or unit.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGeologicUnitInterpretation:1.0.0`
 * Schema status: PUBLISHED
+* **Superseded by** &rarr; [`osdu:wks:AbstractGeologicUnitInterpretation:1.1.0`](AbstractGeologicUnitInterpretation.1.1.0.md)
+* **Migration Guide (M22)** [`osdu:wks:AbstractGeologicUnitInterpretation:1.0.0` &rarr; `osdu:wks:AbstractGeologicUnitInterpretation:1.1.0`](../../Guides/MigrationGuides/M22/abstract--AbstractGeologicUnitInterpretation.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractGeologicUnitInterpretation.1.0.0.xlsx](../../Proposals/abstract/AbstractGeologicUnitInterpretation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractGeologicUnitInterpretation.1.0.0.json](../../Authoring/abstract/AbstractGeologicUnitInterpretation.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractGeologicUnitInterpretation.1.0.0.json](../../Generated/abstract/AbstractGeologicUnitInterpretation.1.0.0.json)
@@ -49,7 +51,7 @@ Common properties for entities describing an opinion of a volume-based geologic 
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|LithologyTypeID<br> &rarr; [LithologyType](../reference-data/LithologyType.1.0.0.md)| |string|optional|Lithology Type ID|The relationship to a LithologyType, corresponding to Energistics GeologicUnitComposition.|<code>^[\w\-\.]+:reference-data\-\-LithologyType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LithologyType](../reference-data/LithologyType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--LithologyType:sand:|
+|LithologyTypeID<br> &rarr; [LithologyType](../reference-data/LithologyType.1.1.0.md)| |string|optional|Lithology Type ID|The relationship to a LithologyType, corresponding to Energistics GeologicUnitComposition.|<code>^[\w\-\.]+:reference-data\-\-LithologyType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LithologyType](../reference-data/LithologyType.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--LithologyType:sand:|
 |IsIntrusive| |boolean|optional|Is Intrusive Flag|Corresponding to Energistics GeologicUnitMaterialEmplacement 'intrusive' and 'non-intrusive'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|No|
 |GeologicUnitShapeTypeID<br> &rarr; [GeologicUnitShapeType](../reference-data/GeologicUnitShapeType.1.0.0.md)| |string|optional|Geologic Unit Shape Type ID|The relationship to a GeologicUnitShapeType like sheet, dyke, dome, mushroom, channel and more.|<code>^[\w\-\.]+:reference-data\-\-GeologicUnitShapeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GeologicUnitShapeType](../reference-data/GeologicUnitShapeType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--GeologicUnitShapeType:Delta:|
 

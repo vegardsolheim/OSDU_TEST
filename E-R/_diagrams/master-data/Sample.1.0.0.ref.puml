@@ -27,6 +27,15 @@ package "Sample Referenced-by View" <<rectangle>>
 class "<size:16>Sample</size>" as Sample <<master-data>>
 left to right direction
 class "Sample" <<master-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "Sample" <<master-data>> {
+ParentSampleIDs[]
+}
+class "SampleChainOfCustodyEvent" <<master-data>> {
+SampleID
+}
+}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "SamplesAnalysesReport" <<work-product-component>> {
@@ -36,6 +45,7 @@ class "SamplesAnalysis" <<work-product-component>> {
 SampleIDs[]
 }
 }
+"MasterData" -->  "Sample"
 "WorkProductComponent" -->  "Sample"
 abstract "AbstractMaster" <<Abstraction>>
 "Sample" -right-|>  "AbstractMaster"

@@ -650,9 +650,8 @@ class ChangesSince(object):
     @staticmethod
     def __read_changes_since(md_path: str) -> datetime.date:
         if os.path.isfile(md_path):
-            with open(md_path, encoding=Constants.UTF8) as f:
-                content = f.readlines()
-            for line in content:
+            lines = Utility.load_md(md_path)
+            for line in lines:
                 if line.startswith(RvConstants.CHANGES_SINCE):
                     dts = line.replace(RvConstants.CHANGES_SINCE, '').strip().split(' ')[0]
                     return datetime.date.fromisoformat(dts)
@@ -699,15 +698,14 @@ class ChangesSince(object):
     def __update_milestone_readme(self):
         if not os.path.isfile(self.md_path):
             return
-        with open(self.md_path, encoding=Constants.UTF8) as f:
-            content = f.read().splitlines()
-        found = any(line.startswith('* [Detailed Change Log') for line in content)
+        lines = Utility.load_md(self.md_path)
+        found = any(line.startswith('* [Detailed Change Log') for line in lines)
         if not found:
-            idx = next((i + 1 for i, line in enumerate(content) if line.startswith(RvConstants.CHANGES_SINCE)), None)
+            idx = next((i + 1 for i, line in enumerate(lines) if line.startswith(RvConstants.CHANGES_SINCE)), None)
             info = f'* [Detailed Change Log]({os.path.basename(self.details_md_path)}) for reference values.'
-            content.insert(idx + 1, '')
-            content.insert(idx + 1, info)
-            Utility.save_md(content, self.md_path)
+            lines.insert(idx + 1, '')
+            lines.insert(idx + 1, info)
+            Utility.save_md(lines, self.md_path)
 
     def save(self):
         if self.since_date == datetime.date.min:
@@ -1081,8 +1079,7 @@ class ManifestGenerator(object):
             community = ReferenceCatalogs(community_folder)
             community.scan_and_compare()
             return
-        ppdm_lists = PPDMLists(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                                            Constants.REFERENCE_VALUES_RESOURCES, 'PPDM'))
+        ppdm_lists = PPDMLists()
         rng = len(self.dependencies.manifests_to_be_ordered())
         Progress.REF_VALUES_RANGE = rng + self.__compute_amount_of_work(arguments)
         self.entity = None
@@ -1677,7 +1674,9 @@ class ManifestGenerator(object):
                 gov_model = f'{Constants.STRIKE}{gov_model} (DEPRECATED){Constants.STRIKE}' if deprecated \
                     else gov_model
                 folder = f'{Constants.STRIKE}{folder}{Constants.STRIKE}' if deprecated else folder
-                parts = [versioned_type, gov_model, folder, n_records, f"`{d.get(RvConstants.SHA, 'SHA not found')}`",
+                sha = d.get(RvConstants.SHA, 'SHA not found')
+                sha = f'`{sha}`' if sha else '-'
+                parts = [versioned_type, gov_model, folder, n_records, sha,
                          d.get(RvConstants.COMMIT, 'commit status not found'),
                          wb_link, mf_link, f'<tt>{last_committed}</tt>']
                 RvConstants.prn(f'Reporting {versioned_type}')
@@ -1689,8 +1688,9 @@ class ManifestGenerator(object):
 
     def __get_workbook_link_and_urls(self, d: dict, wb_name: str, url_lookup: dict):
         path = os.path.join(Constants.SCHEMA_ROOT, d[RvConstants.PATH])
+        is_cache = (d[RvConstants.PATH]).startswith(PPDMLists.PPDM_CACHE_PATH)
         r_p = self.__get_relative_path(path)
-        wb_link = [Constants.ARROW_LINK.format(wb_name, r_p)]
+        wb_link = [] if is_cache else [Constants.ARROW_LINK.format(wb_name, r_p)]
         key = wb_name.replace(Constants.EXCEL_EXTENSION, '')
         if key in url_lookup:
             for link in url_lookup.get(key, []):
@@ -1769,6 +1769,8 @@ class ManifestGenerator(object):
         elif RvConstants.AUTHORING in data:
             d = data[RvConstants.AUTHORING]
             folder = RvConstants.AUTHORING
+        if folder.startswith(PPDMLists.PPDM_CACHE_PATH):
+            folder = '-'
         return d, folder
 
     def __check_exceptional_types(self, data: dict) -> Tuple[bool, Union[dict, None], Union[str, None]]:

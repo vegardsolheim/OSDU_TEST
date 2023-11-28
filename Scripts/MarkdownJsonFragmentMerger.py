@@ -32,13 +32,10 @@ class MarkdownJsonFragmentMerger(object):
     def merge_json_fragments(md_path: str):
         if os.path.isfile(md_path):
             MarkdownJsonFragmentMerger.__CURRENT_MD = md_path
-            with open(md_path, encoding=Constants.UTF8) as f:
-                content = f.read()
+            content = '\n'.join(Utility.load_md(md_path))
             if fragments := MarkdownJsonFragmentMerger.__extract_fragment_references(content):
                 new_content = MarkdownJsonFragmentMerger.__process(md_path, content, fragments)
-                if content != new_content:  # leave unchanged files alone
-                    with open(md_path, "w", encoding=Constants.UTF8) as f:
-                        f.write(new_content)
+                Utility.save_md(new_content.split('\n'), md_path)
         MarkdownJsonFragmentMerger.__CURRENT_MD = ''
 
     @staticmethod

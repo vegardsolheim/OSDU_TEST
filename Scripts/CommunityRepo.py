@@ -111,6 +111,18 @@ class CommunityRepo(object):
             return Utility.load_json(path)
         return {}
 
+    def remote_change_report_paths(self) -> dict[str, str]:
+        result = {}
+        if not self.ok:
+            return result
+        path = os.path.join(self.community_repo.working_dir, *Constants.ER_FOLDER,
+                            Constants.CHANGE_REPORTS_FOLDER)
+        candidates = Utility.find_files([], path, '*.md')
+        for candidate in candidates:
+            if os.path.basename(candidate).startswith(Constants.CHANGE_REPORT_PREFIX):
+                result[os.path.basename(candidate)] = candidate
+        return result
+
     def report(self) -> list:
         if not self.ok:
             return []
@@ -240,6 +252,8 @@ class TagComparator(object):
 
 
 if __name__ == '__main__':
-    cr = CommunityRepo('C:\\Users\\gehrmann\\git_repos\\PyCharm\\community_dd')
+    cdd = '/Users/tomg/PycharmProjects/data-definitions'  # 'C:\\Users\\gehrmann\\git_repos\\PyCharm\\community_dd'
+    cr = CommunityRepo(cdd)
     ss = cr.remote_schema_status()
+    change_reports = cr.remote_change_report_paths()
     pass

@@ -30,11 +30,17 @@ class "WorkflowPersonaType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractContact" <<abstract>> {
-OperationsReport  →  JobContact[].WorkflowPersonaTypeID
 Reservoir  →  BusinessAssociate.WorkflowPersonaTypeID
 Risk  →  Mitigations[].Responsibles[].WorkflowPersonaTypeID
 Risk  →  Preventions[].Responsibles[].WorkflowPersonaTypeID
 Risk  →  RiskResponsibles[].WorkflowPersonaTypeID
+WellOperationsReport  →  JobContact[].WorkflowPersonaTypeID
+}
+abstract "AbstractContactUserProfile" <<abstract>> {
+BusinessAssociate  →  Addresses[].PrimaryContact.WorkflowPersonaTypeID
+BusinessAssociate  →  Contacts[].WorkflowPersonaTypeID
+BusinessAssociate  →  Person.WorkflowPersonaTypeID
+WellOperationsReport  →  JobContact[].WorkflowPersonaTypeID
 }
 abstract "AbstractMaster" <<Abstraction>> {
 ActivityPlan  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
@@ -72,6 +78,11 @@ BoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTyp
 BoundaryFeature  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 BoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 BoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+BusinessAssociate  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+BusinessAssociate  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+BusinessAssociate  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+BusinessAssociate  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+BusinessAssociate  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 CasingDesign  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
@@ -107,11 +118,16 @@ FluidsProgram  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeI
 FluidsProgram  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 FluidsProgram  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 FluidsProgram  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
-FluidsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
-FluidsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
-FluidsReport  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
-FluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
-FluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+GenericFacility  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+GenericFacility  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+GenericFacility  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+GenericFacility  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+GenericFacility  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+GenericSite  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+GenericSite  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+GenericSite  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+GenericSite  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+GenericSite  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 GeoPoliticalEntity  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 GeoPoliticalEntity  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
@@ -142,11 +158,6 @@ ModelFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 ModelFeature  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 ModelFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 ModelFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
-OperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
-OperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
-OperationsReport  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
-OperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
-OperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 Organisation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 Organisation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 Organisation  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
@@ -222,6 +233,21 @@ Sample  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 Sample  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 Sample  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 Sample  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+SampleAcquisitionJob  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+SampleAcquisitionJob  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+SampleAcquisitionJob  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+SampleAcquisitionJob  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+SampleAcquisitionJob  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+SampleChainOfCustodyEvent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+SampleChainOfCustodyEvent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+SampleChainOfCustodyEvent  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+SampleChainOfCustodyEvent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+SampleChainOfCustodyEvent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+SampleContainer  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+SampleContainer  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+SampleContainer  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+SampleContainer  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+SampleContainer  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 Seismic2DInterpretationSet  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 Seismic2DInterpretationSet  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
@@ -252,6 +278,26 @@ SurveyProgram  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeI
 SurveyProgram  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 SurveyProgram  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 SurveyProgram  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+TubularAssembly  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+TubularAssembly  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+TubularAssembly  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+TubularAssembly  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+TubularAssembly  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+TubularComponent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+TubularComponent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+TubularComponent  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+TubularComponent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+TubularComponent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+TubularExternalComponent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+TubularExternalComponent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+TubularExternalComponent  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+TubularExternalComponent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+TubularExternalComponent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+TubularUmbilical  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+TubularUmbilical  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+TubularUmbilical  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+TubularUmbilical  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+TubularUmbilical  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 UserProfile  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 UserProfile  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 UserProfile  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
@@ -277,6 +323,21 @@ WellBarrierElementTest  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPer
 WellBarrierElementTest  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 WellBarrierElementTest  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+WellFluidsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+WellFluidsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+WellFluidsReport  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+WellFluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+WellFluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+WellLicense  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+WellLicense  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+WellLicense  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+WellLicense  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+WellLicense  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+WellOperationsReport  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 WellPlanningWell  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 WellPlanningWell  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 WellPlanningWell  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
@@ -640,11 +701,21 @@ VoidageGroupInterpretation  →  TechnicalAssurances[].AcceptableUsage[].Workflo
 VoidageGroupInterpretation  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 VoidageGroupInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 VoidageGroupInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+WellFluidsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+WellFluidsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+WellFluidsReport  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+WellFluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+WellFluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 WellLog  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 WellLog  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 WellLog  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 WellLog  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 WellLog  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+WellOperationsReport  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 WellboreIntervalSet  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 WellboreIntervalSet  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 WellboreIntervalSet  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID

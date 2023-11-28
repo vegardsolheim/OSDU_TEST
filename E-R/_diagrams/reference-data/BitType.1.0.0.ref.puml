@@ -27,13 +27,13 @@ package "BitType Referenced-by View" <<rectangle>>
 class "<size:16>BitType</size>" as BitType <<reference-data>>
 left to right direction
 class "BitType" <<reference-data>>
-package "master-data Entities" as MasterData <<frame>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
-class "OperationsReport" <<master-data>> {
+class "WellOperationsReport" <<work-product-component>> {
 BitRecord[].TypeBit
 }
 }
-"MasterData" -->  "BitType" 
+"WorkProductComponent" -->  "BitType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "BitType" -right-|>  "AbstractReferenceType"
 }
