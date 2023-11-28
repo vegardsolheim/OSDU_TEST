@@ -22,7 +22,7 @@ for the example records, which demonstrate the usage of the data model.
 
 ## PerforationJob (1.2)
 
-The `PerforationJob` documentation  [can be found here](../../../E-R/master-data/PerforationJob.1.1.0.md). The example
+The `PerforationJob` documentation  [can be found here](../../../E-R/master-data/PerforationJob.1.2.0.md). The example
 below reflects the job in the in step number
 "_2. First set of perforations added during first perforation gun run_"  in "_1. Initial Completion_"
 as shown in [Figure 1](#LifeCycleFigure).
@@ -58,7 +58,7 @@ as shown in [Figure 1](#LifeCycleFigure).
       "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
     },
-    "WellboreTubularID": "partition-id:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "WellboreTubularID": "partition-id:master-data--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ContractorID": "partition-id:master-data--Organisation:Schlumberger:",
     "ContractorSupervisor": "Joe Bloggs",
     "MethodID": "partition-id:reference-data--PerforationIntervalType:JetPerforate:",
@@ -501,7 +501,7 @@ as shown in [Figure 1](#LifeCycleFigure).
       "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
     },
-    "WellboreTubularID": "partition-id:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "WellboreTubularID": "partition-id:master-data--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ContractorID": "partition-id:master-data--Organisation:Schlumberger:",
     "ContractorSupervisor": "Joe Bloggs",
     "MethodID": "partition-id:reference-data--PerforationIntervalType:JetPerforate:",

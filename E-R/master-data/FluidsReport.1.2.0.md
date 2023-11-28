@@ -9,6 +9,8 @@ Used to capture an analysis of the drilling mud, completion fluid or other fluid
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--FluidsReport:1.2.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--WellFluidsReport:2.0.0`](../work-product-component/WellFluidsReport.2.0.0.md)
+* **Migration Guide (M22)** [`osdu:wks:master-data--FluidsReport:1.2.0` &rarr; `osdu:wks:work-product-component--WellFluidsReport:2.0.0`](../../Guides/MigrationGuides/M22/master-data--FluidsReport.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--FluidsReport:1.1.0` &rarr; `osdu:wks:master-data--FluidsReport:1.2.0`](../../Guides/MigrationGuides/M19/master-data--FluidsReport.1.1.0.md)
 * Link to &rarr; Proposal workbook [FluidsReport.1.2.0.xlsx](../../Proposals/master-data/FluidsReport.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidsReport.1.2.0.json](../../Authoring/master-data/FluidsReport.1.2.0.json)
@@ -16,15 +18,6 @@ Used to capture an analysis of the drilling mud, completion fluid or other fluid
 * Link to &rarr; [Community Schema Registration Resource FluidsReport.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/FluidsReport.1.2.0.json)
 * Link to &rarr; [Example Record FluidsReport.1.2.0.json](../../Examples/master-data/FluidsReport.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Well Execution](../../Examples/WorkedExamples/WellExecution/README.md)
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
-
-## Data Domain for master-data--FluidsReport
-
-* Governing Domain: &rarr; [Well WellActivity](../_SubDomains/Domain-Well.WellActivity.md)
-* Back to [Domain overview](../Domains.md).
-* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -178,7 +171,7 @@ Used to capture an analysis of the drilling mud, completion fluid or other fluid
 |data.EndDateTime| |string|required|Report Date Time|End DateTime of the reporting period|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NumReport| |number|optional|Report Number|Fluids report number|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.Fluid[]_| |_object_|_optional_|_Fluid_|_The drilling fluids that are represented on this report Fragment Description: Information regarding an individual fluid that is part of the Drilling Report._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.Fluid[].Type<br> &rarr; [FluidType](../reference-data/FluidType.1.0.1.md)| |string|optional|Type|Description for the type of fluid.|<code>^[\w\-\.]+:reference-data\-\-FluidType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FluidType](../reference-data/FluidType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Fluid[].Type<br> &rarr; [FluidType](../reference-data/FluidType.1.0.2.md)| |string|optional|Type|Description for the type of fluid.|<code>^[\w\-\.]+:reference-data\-\-FluidType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FluidType](../reference-data/FluidType.1.0.2.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Fluid[].BrandName| |string|optional|Brand Name|The name of the fluid as given by the supplier|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Fluid[].SampleLocation| |string|optional|Sample Location|Sample location.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Fluid[].SampleDateTime| |string|optional|Date Time|The time when fluid readings were recorded.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

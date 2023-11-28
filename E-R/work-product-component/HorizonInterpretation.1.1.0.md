@@ -274,6 +274,8 @@ Geologic information associated to horizon-related object types (marker, seismic
 | Referred to by | [StratigraphicUnitInterpretation.1.1.0](StratigraphicUnitInterpretation.1.1.0.md) | ColumnStratigraphicHorizonBaseID | one |  |
 | Referred to by | [StratigraphicUnitInterpretation.1.2.0](StratigraphicUnitInterpretation.1.2.0.md) | ColumnStratigraphicHorizonTopID | one |  |
 | Referred to by | [StratigraphicUnitInterpretation.1.2.0](StratigraphicUnitInterpretation.1.2.0.md) | ColumnStratigraphicHorizonBaseID | one |  |
+| Referred to by | [StratigraphicUnitInterpretation.1.3.0](StratigraphicUnitInterpretation.1.3.0.md) | ColumnStratigraphicHorizonTopID | one |  |
+| Referred to by | [StratigraphicUnitInterpretation.1.3.0](StratigraphicUnitInterpretation.1.3.0.md) | ColumnStratigraphicHorizonBaseID | one |  |
 | Referred to by | [StructuralOrganizationInterpretation.1.0.0](StructuralOrganizationInterpretation.1.0.0.md) | HorizonInterpretationIDs[] | many (as array) |  |
 | Referred to by | [StructuralOrganizationInterpretation.1.1.0](StructuralOrganizationInterpretation.1.1.0.md) | HorizonInterpretationIDs[] | many (as array) |  |
 | Referred to by | [StructuralOrganizationInterpretation.1.2.0](StructuralOrganizationInterpretation.1.2.0.md) | HorizonInterpretationIDs[] | many (as array) |  |

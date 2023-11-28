@@ -12,6 +12,7 @@
 
 ## Types Governed by the "Organisation" Data Domain
 
+* **master-data--BusinessAssociate** &mdash; [osdu:wks:master-data--BusinessAssociate:1.0.0](../master-data/BusinessAssociate.1.0.0.md)<br>_A legal or administrative body, person, institution, or company, or any of its divisions._
 * **master-data--Organisation** &mdash; [osdu:wks:master-data--Organisation:1.2.0](../master-data/Organisation.1.2.0.md)<br>_A legal or administrative body, institution, or company, or any of its divisions._
 * **master-data--UserProfile** &mdash; [osdu:wks:master-data--UserProfile:1.0.0](../master-data/UserProfile.1.0.0.md)<br>_A user profile for an individual using the OSDU data platform. This profile represents one given instance of the user activation._
 

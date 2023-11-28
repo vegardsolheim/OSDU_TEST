@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:master-data--Sample:1.0.0",
   "title": "Sample",
-  "description": "Enter a meaningful description for Sample.",
+  "description": "DEPRECATED: Empty placeholder schema superseded by osdu:wks:master-data--Sample:2.0.0.",
   "type": "object",
   "properties": {
     "id": {

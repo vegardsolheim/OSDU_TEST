@@ -202,9 +202,13 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [Agreement.1.0.0](Agreement.1.0.0.md) | Counterparties[] | many (as array) |  |
 | Referred to by | [Agreement.1.1.0](Agreement.1.1.0.md) | Counterparties[] | many (as array) |  |
+| Referred to by | [BusinessAssociate.1.0.0](BusinessAssociate.1.0.0.md) | OrganisationID | one |  |
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | ContractorID | one |  |
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | CementStages[].CementingFluid[].FluidSupplier | many (as array) |  |
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | CementStages[].PlugManufacturer | many (as array) |  |
+| Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | ContractorID | one |  |
+| Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | CementStages[].CementingFluid[].FluidSupplier | many (as array) |  |
+| Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | CementStages[].PlugManufacturer | many (as array) |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.0.0](ConnectedSourceRegistryEntry.1.0.0.md) | SourceOrganisationID | one |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.1.0](ConnectedSourceRegistryEntry.1.1.0.md) | SourceOrganisationID | one |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.2.0](ConnectedSourceRegistryEntry.1.2.0.md) | SourceOrganisationID | one |  |
@@ -218,6 +222,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | FluidsSupplierID | one |  |
 | Referred to by | [FluidsProgram.1.1.0](FluidsProgram.1.1.0.md) | FluidsSupplierID | one |  |
+| Referred to by | [FluidsProgram.1.2.0](FluidsProgram.1.2.0.md) | FluidsSupplierID | one |  |
 | Referred to by | [FluidsReport.1.0.0](FluidsReport.1.0.0.md) | Fluid[].CompanyID | many (as array) |  |
 | Referred to by | [FluidsReport.1.1.0](FluidsReport.1.1.0.md) | Fluid[].CompanyID | many (as array) |  |
 | Referred to by | [FluidsReport.1.2.0](FluidsReport.1.2.0.md) | Fluid[].CompanyID | many (as array) |  |
@@ -276,12 +281,14 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [PerforationInterval.1.1.0](PerforationInterval.1.1.0.md) | ChargeManufacturerID | one |  |
 | Referred to by | [PerforationJob.1.0.0](PerforationJob.1.0.0.md) | ContractorID | one |  |
 | Referred to by | [PerforationJob.1.1.0](PerforationJob.1.1.0.md) | ContractorID | one |  |
+| Referred to by | [PerforationJob.1.2.0](PerforationJob.1.2.0.md) | ContractorID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedCementJob.1.0.0](PlannedCementJob.1.0.0.md) | ContractorID | one |  |
 | Referred to by | [PlannedCementJob.1.1.0](PlannedCementJob.1.1.0.md) | ContractorID | one |  |
 | Referred to by | [PlannedCementJob.1.2.0](PlannedCementJob.1.2.0.md) | ContractorID | one |  |
+| Referred to by | [PlannedCementJob.1.3.0](PlannedCementJob.1.3.0.md) | ContractorID | one |  |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [PPFGDataset.1.1.0](../work-product-component/PPFGDataset.1.1.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [PPFGDataset.1.2.0](../work-product-component/PPFGDataset.1.2.0.md) | ServiceCompanyID | one |  |
@@ -304,6 +311,11 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | AnalysisOrganisationID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | AnalysisOrganisationID | one |  |
 | Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | AnalysisOrganisationID | one |  |
+| Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | CollectionServiceCompanyID | one |  |
+| Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | HandlingServiceCompanyID | one |  |
+| Referred to by | [SampleChainOfCustodyEvent.1.0.0](SampleChainOfCustodyEvent.1.0.0.md) | CustodyEventLocationID | one |  |
+| Referred to by | [SampleContainer.1.0.0](SampleContainer.1.0.0.md) | ManufacturerID | one |  |
+| Referred to by | [SampleContainer.1.0.0](SampleContainer.1.0.0.md) | OwnerID | one |  |
 | Referred to by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | LaboratoryIDs[] | many (as array) |  |
 | Referred to by | [SamplesAnalysis.1.0.0](../work-product-component/SamplesAnalysis.1.0.0.md) | LaboratoryIDs[] | many (as array) |  |
 | Referred to by | [SurveyProgram.1.0.0](SurveyProgram.1.0.0.md) | SurveySections[].SurveyCompanyID | many (as array) |  |
@@ -317,6 +329,9 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [TubularComponent.1.2.0](../work-product-component/TubularComponent.1.2.0.md) | SupplierID | one |  |
 | Referred to by | [TubularComponent.1.3.0](../work-product-component/TubularComponent.1.3.0.md) | ManufacturerID | one |  |
 | Referred to by | [TubularComponent.1.3.0](../work-product-component/TubularComponent.1.3.0.md) | SupplierID | one |  |
+| Referred to by | [TubularComponent.2.0.0](TubularComponent.2.0.0.md) | ManufacturerID | one |  |
+| Referred to by | [TubularComponent.2.0.0](TubularComponent.2.0.0.md) | SupplierID | one |  |
+| Referred to by | [TubularUmbilical.2.0.0](TubularUmbilical.2.0.0.md) | ManufacturerID | one |  |
 | Referred to by | [UserProfile.1.0.0](UserProfile.1.0.0.md) | UserCompanyID | one |  |
 | Referred to by | [UserProfile.1.0.0](UserProfile.1.0.0.md) | UserDataGovernanceRoles[].OrganisationID | many (as array) |  |
 | Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | ServiceCompanyID | one |  |
@@ -326,6 +341,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [WellboreTrajectory.1.2.0](../work-product-component/WellboreTrajectory.1.2.0.md) | CompanyID | one |  |
 | Referred to by | [WellboreTrajectory.1.3.0](../work-product-component/WellboreTrajectory.1.3.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellboreTrajectory.1.3.0](../work-product-component/WellboreTrajectory.1.3.0.md) | CompanyID | one |  |
+| Referred to by | [WellFluidsReport.2.0.0](../work-product-component/WellFluidsReport.2.0.0.md) | Fluid[].CompanyID | many (as array) |  |
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | CompanyID | one |  |
@@ -335,6 +351,10 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | CompanyID | one |  |
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | CompanyID | one |  |
+| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | OperationsActivity[].OperatorID | many (as array) |  |
+| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | OperationsActivity[].ServiceProviderID | many (as array) |  |
+| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | Personnel[].OrganizationID | many (as array) |  |
+| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | Incident[].OrganisationID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -11,6 +11,7 @@ Used to describe the type of name aliases.
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [AliasNameType.1.0.0.xlsx](../../ReferenceValues/Published/AliasNameType.1.0.0.xlsx)
+* **Migration Guide (M22)** [`osdu:wks:reference-data--AliasNameType:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--AliasNameType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--AliasNameType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--AliasNameType.1.0.0.md)
 * Link to &rarr; [Authoring Schema AliasNameType.1.0.0.json](../../Authoring/reference-data/AliasNameType.1.0.0.json)
 * Link to &rarr; [Generated Schema AliasNameType.1.0.0.json](../../Generated/reference-data/AliasNameType.1.0.0.json)
@@ -133,7 +134,7 @@ Used to describe the type of name aliases.
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 17 values in the reference-values repository's manifest.
+* The table below shows all 18 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [AliasNameType](../../ReferenceValues/Manifests/reference-data/OPEN/AliasNameType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [AliasNameType.1.0.0.xlsx](../../ReferenceValues/Published/AliasNameType.1.0.0.xlsx).
 
@@ -146,6 +147,7 @@ Used to describe the type of name aliases.
 |EDSConnectedSourceIdentifier|EDSConnectedSourceIdentifier|EDS Connected Source Identifier|-|The alias type used when tagging an object in the receiver system instance with the identifier of the corresponding record in the connected, external source system. It is used while ingesting the data into receiver instance to capture associated parent records in the external source and receiver instance.|OSDU|True|AliasNameTypeClass:SystemIdentifier:|Workbook ReferenceValues/Published/AliasNameType.1.0.0.xlsx; commit SHA f753a472.|2023-07-21T06:40:05+00:00|
 |IndustryCode|IndustryCode|Industry Code|-|Short identifier from industry standard register|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
 |IndustryName|IndustryName|Industry Name|-|Name from industry standard register.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|IntegerCode|IntegerCode|Integer Code|-|An alternative unique identifier code as integer number. Alias names are always strings, in this case the integer number is represented as string and is expected to be convertible to an integer number.|OSDU|True|AliasNameTypeClass:SystemIdentifier:|Workbook ReferenceValues/Published/AliasNameType.1.0.0.xlsx; commit SHA 68933381.|2023-11-22T11:20:38+00:00|
 |LeaseIdentifier|LeaseIdentifier|Lease Identifier|-|A name usually associated with the lease or block, the leaseholder, or other entity associated with the lease.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
 |LocalLanguageName|LocalLanguageName|Local Language Name|-|An alias name in local language.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
 |PreferredName|PreferredName|Preferred Name|-|Preferred name assigned by the firm.|OSDU|False|-|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|

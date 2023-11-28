@@ -520,7 +520,7 @@ how the planned parameters are defined.
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
     "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
     "Name": "Drilling run",
-    "TubularID": "namespace:work-product-component--TubularAssembly:c04450c2-3255-45fc-9073-a6c1393e2664:1635454823791",
+    "TubularID": "namespace:master-data--TubularAssembly:c04450c2-3255-45fc-9073-a6c1393e2664:1635454823791",
     "StatusBhaID": "namespace:reference-data--BhaStatus:final:",
     "StringRunNumber": 0.0,
     "TripReasonID": "namespace:reference-data--ReasonTripType:none:",

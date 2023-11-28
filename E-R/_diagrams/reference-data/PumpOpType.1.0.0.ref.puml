@@ -27,13 +27,13 @@ package "PumpOpType Referenced-by View" <<rectangle>>
 class "<size:16>PumpOpType</size>" as PumpOpType <<reference-data>>
 left to right direction
 class "PumpOpType" <<reference-data>>
-package "master-data Entities" as MasterData <<frame>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
-class "OperationsReport" <<master-data>> {
+class "WellOperationsReport" <<work-product-component>> {
 PumpOp[].OperationType
 }
 }
-"MasterData" -->  "PumpOpType" 
+"WorkProductComponent" -->  "PumpOpType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "PumpOpType" -right-|>  "AbstractReferenceType"
 }

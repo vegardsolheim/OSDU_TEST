@@ -47,6 +47,10 @@ class "Play" <<master-data>>
 "GeoContexts[]" --> "1" "Play" : "PlayID"
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "TubularAssembly" <<master-data>>
+"PlannedCementJob" --> "1" "TubularAssembly" : "TubularAssemblyID\nWorkStringID"
+class "TubularComponent" <<master-data>>
+"PlannedCementJob" --> "1" "TubularComponent" : "CementToolTubularComponentID"
 class "WellPlanningWellbore" <<master-data>>
 "PlannedCementJob" --> "1" "WellPlanningWellbore" : "WellboreID"
 class "WellboreArchitecture" <<master-data>>
@@ -58,10 +62,6 @@ abstract "AcceptableUsage[]" <<nested array>>
 abstract "UnacceptableUsage[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
 "UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
-class "TubularAssembly" <<work-product-component>>
-"PlannedCementJob" --> "1" "TubularAssembly" : "TubularAssemblyID\nWorkStringID"
-class "TubularComponent" <<work-product-component>>
-"PlannedCementJob" --> "1" "TubularComponent" : "CementToolTubularComponentID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==

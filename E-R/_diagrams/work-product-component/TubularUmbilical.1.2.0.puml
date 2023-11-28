@@ -55,6 +55,10 @@ class "Play" <<master-data>>
 "GeoContexts[]" --> "1" "Play" : "PlayID"
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "TubularAssembly" <<master-data>>
+"TubularUmbilical" --> "1" "TubularAssembly" : "ParentAssemblyID"
+class "TubularComponent" <<master-data>>
+"TubularUmbilical" --> "1" "TubularComponent" : "ConnectedTubularComponentID"
 class "Wellbore" <<master-data>>
 "TubularUmbilical" --> "1" "Wellbore" : "ParentWellboreID"
 class "DataQuality" <<work-product-component>>
@@ -64,10 +68,6 @@ abstract "AcceptableUsage[]" <<nested array>>
 abstract "UnacceptableUsage[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
 "UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
-class "TubularAssembly" <<work-product-component>>
-"TubularUmbilical" --> "1" "TubularAssembly" : "ParentAssemblyID"
-class "TubularComponent" <<work-product-component>>
-"TubularUmbilical" --> "1" "TubularComponent" : "ConnectedTubularComponentID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==

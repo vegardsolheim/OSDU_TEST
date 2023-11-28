@@ -17,7 +17,7 @@ class DomainConstants(object):
     CONSUMED = 'Consumed'
     L1 = 'L1'
     L2 = 'L2'
-    CATALOG_SPEC = os.path.join(Constants.SCHEMA_ROOT, '_doc','_Domain','reference-data--Catalogs-Selection.json')
+    CATALOG_SPEC = os.path.join(Constants.SCHEMA_ROOT, '_doc', '_Domain', 'reference-data--Catalogs-Selection.json')
 
     @staticmethod
     def load_catalog_types() -> list[str]:
@@ -145,6 +145,12 @@ class EntityDomainAssignments(object):
         self.__domain_assignments = {}
         self.__header = {}
         self.__columns = {}
+        self.__active_entities = EntityDependencies.list_active_entities()
+        self.__active_entities_list = []
+        for g_t in self.__active_entities:
+            key = f'{g_t.get(EntityDependencies.ENTITY_GROUP, "")}' \
+                  f'{Constants.SEPARATOR_UNESCAPED}{g_t.get(EntityDependencies.ENTITY_NAME, "")}'
+            self.__active_entities_list.append(key)
         if self.ok:
             with open(self.__path, newline='', encoding=Constants.UTF8) as csvfile:
                 csv_reader = csv.reader(csvfile)
@@ -192,6 +198,7 @@ class EntityDomainAssignments(object):
     def augment_domain_assignment(self):
         p = f'{self.__path}.csv'
         self.__augment_entity_list()
+        self.__remove_migrated_entities()
         self.save(p)
 
     def __set_header(self, row: list[str]):
@@ -272,10 +279,13 @@ class EntityDomainAssignments(object):
                                 quotechar='"', quoting=csv.QUOTE_MINIMAL)
             writer.writerow(self.__columns.keys())
             keys = sorted(self.__assignments.keys())  # , key=str.casefold)
-            for i, key in enumerate(keys):
-                record = self.__assignments[key]
-                row = self.__fill_a_row(i, key, record)
-                writer.writerow(row)
+            i = 0
+            for key in keys:
+                if key in self.__active_entities_list:
+                    record = self.__assignments[key]
+                    row = self.__fill_a_row(i, key, record)
+                    writer.writerow(row)
+                    i += 1
 
     def __fill_a_row(self, n: int, key: str, record: dict[str, str]) -> list[str]:
         ok = False
@@ -331,7 +341,7 @@ class EntityDomainAssignments(object):
         entities.extend(
             f'{g_t.get(EntityDependencies.ENTITY_GROUP, "")}'
             f'{Constants.SEPARATOR_UNESCAPED}{g_t.get(EntityDependencies.ENTITY_NAME, "")}'
-            for g_t in EntityDependencies.list_active_entities()
+            for g_t in self.__active_entities
         )
         for i, et in enumerate(entities):
             gt_to_process = (et.split(Constants.SEPARATOR_UNESCAPED)[0] in [Constants.MASTER_DATA_GROUP_TYPE,
@@ -340,6 +350,13 @@ class EntityDomainAssignments(object):
             if i > 0 and gt_to_process and et not in self.__assignments:
                 self.__assignments[et] = {}
                 self.__domain_assignments[et] = DomainAssignment(et, {})
+
+    def __remove_migrated_entities(self):
+        n_da = {}
+        for key, domain_assignment in self.__domain_assignments.items():
+            if key in self.__active_entities_list:
+                n_da[key] = domain_assignment
+        self.__domain_assignments = n_da
 
 
 class DomainDescriptions(object):

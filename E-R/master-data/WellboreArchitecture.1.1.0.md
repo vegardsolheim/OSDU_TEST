@@ -9,13 +9,14 @@ Describes the physical structures for a borehole
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellboreArchitecture:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--WellboreArchitecture:1.2.0`](WellboreArchitecture.1.2.0.md)
+* **Migration Guide (M22)** [`osdu:wks:master-data--WellboreArchitecture:1.1.0` &rarr; `osdu:wks:master-data--WellboreArchitecture:1.2.0`](../../Guides/MigrationGuides/M22/master-data--WellboreArchitecture.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--WellboreArchitecture:1.0.0` &rarr; `osdu:wks:master-data--WellboreArchitecture:1.1.0`](../../Guides/MigrationGuides/M19/master-data--WellboreArchitecture.1.0.0.md)
 * Link to &rarr; Proposal workbook [WellboreArchitecture.1.1.0.xlsx](../../Proposals/master-data/WellboreArchitecture.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreArchitecture.1.1.0.json](../../Authoring/master-data/WellboreArchitecture.1.1.0.json)
 * Link to &rarr; [Generated Schema WellboreArchitecture.1.1.0.json](../../Generated/master-data/WellboreArchitecture.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource WellboreArchitecture.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/WellboreArchitecture.1.1.0.json)
 * Link to &rarr; [Example Record WellboreArchitecture.1.1.0.json](../../Examples/master-data/WellboreArchitecture.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -220,10 +221,12 @@ Describes the physical structures for a borehole
 | Referred to by | [PlannedCementJob.1.0.0](PlannedCementJob.1.0.0.md) | WellboreArchitectureID | one |  |
 | Referred to by | [PlannedCementJob.1.1.0](PlannedCementJob.1.1.0.md) | WellboreArchitectureID | one |  |
 | Referred to by | [PlannedCementJob.1.2.0](PlannedCementJob.1.2.0.md) | WellboreArchitectureID | one |  |
+| Referred to by | [PlannedCementJob.1.3.0](PlannedCementJob.1.3.0.md) | WellboreArchitectureID | one |  |
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases[].WellboreArchitectureID | many (as array) |  |
 | Referred to by | [WellActivityProgram.1.1.0](WellActivityProgram.1.1.0.md) | Phases[].WellboreArchitectureID | many (as array) |  |
 | Referred to by | [WellBarrierElementTest.1.0.0](WellBarrierElementTest.1.0.0.md) | WellboreArchitectureID | one |  |
 | Referred to by | [WellBarrierElementTest.1.1.0](WellBarrierElementTest.1.1.0.md) | WellboreArchitectureID | one |  |
+| Referred to by | [WellBarrierElementTest.1.2.0](WellBarrierElementTest.1.2.0.md) | WellboreArchitectureID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

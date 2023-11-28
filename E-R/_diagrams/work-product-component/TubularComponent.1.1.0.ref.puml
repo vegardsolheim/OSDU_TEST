@@ -32,14 +32,14 @@ package "master-data Entities" as MasterData <<frame>>
 class "PlannedCementJob" <<master-data>> {
 CementToolTubularComponentID
 }
+class "TubularUmbilical" <<master-data>> {
+ConnectedTubularComponentID
+}
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "CementJob" <<work-product-component>> {
 CementToolTubularComponentID
-}
-class "TubularUmbilical" <<work-product-component>> {
-ConnectedTubularComponentID
 }
 }
 "MasterData" -->  "TubularComponent"

@@ -52,10 +52,10 @@ class "Play" <<master-data>>
 "GeoContexts[]" --> "1" "Play" : "PlayID"
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "TubularAssembly" <<master-data>>
+"TubularAssembly" --> "1" "TubularAssembly" : "ParentAssemblyID"
 class "Wellbore" <<master-data>>
 "TubularAssembly" --> "1" "Wellbore" : "ParentWellboreID"
-class "TubularAssembly" <<work-product-component>>
-"TubularAssembly" --> "1" "TubularAssembly" : "ParentAssemblyID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
