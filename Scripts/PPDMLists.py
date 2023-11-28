@@ -48,6 +48,7 @@ class PPDMList(object):
 class PPDMLists(object):
     __CACHE = 'Cache'
     __URLS = 'ReferenceValueListURLs'
+    __PPDM = 'PPDM'
     __PPDM_LISTS = f'PPDM_ReferenceLists{Constants.JSON_EXTENSION}'
     __HDR = ['LIST_NAME', 'LIST_AUTHORITY', 'LIST_SHEET', 'OSDU_OBJECT', 'LAST_UPDATED']
     __PPDM_ASSOC = 'PPDM Association'
@@ -64,11 +65,13 @@ class PPDMLists(object):
     __PATH = 'Path'
     __OPEN_FILE = '~$'
     VERY_OLD = '2020-01-01T00:00:00'
+    PPDM_CACHE_PATH = os.path.join(Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES, __PPDM, __CACHE)
 
-    def __init__(self, list_dir: str):
+    def __init__(self):
         self.__ok = False
         self.__wb = None
-        self.__cache_path = os.path.join(list_dir, self.__CACHE)
+        self.__cache_path = os.path.join(Constants.SCHEMA_ROOT, PPDMLists.PPDM_CACHE_PATH)
+        list_dir = os.path.dirname(self.__cache_path)
         self.__inventory = {}
         ppdm_workbooks = []
         candidates = Utility.find_files(None, os.path.join(list_dir, self.__URLS), '*.xls*')
@@ -118,7 +121,7 @@ class PPDMLists(object):
                 row_dict[PPDMLists.__WORKBOOK] = workbook
                 row_dict[PPDMLists.__PATH] = path
                 file_lup = os.path.getmtime(path) if os.path.isfile(path) \
-                    else datetime.fromisoformat(PPDMLists.VERY_OLD).timestamp().astimezone(pytz.utc)
+                    else datetime.fromisoformat(PPDMLists.VERY_OLD).timestamp()
                 file_dt = datetime.fromtimestamp(file_lup, timezone.utc)
                 ppdm_dt = datetime.fromisoformat(lup).astimezone(pytz.utc)
                 if not os.path.isfile(path) or ppdm_dt > file_dt:

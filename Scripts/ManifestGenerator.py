@@ -1079,8 +1079,7 @@ class ManifestGenerator(object):
             community = ReferenceCatalogs(community_folder)
             community.scan_and_compare()
             return
-        ppdm_lists = PPDMLists(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                                            Constants.REFERENCE_VALUES_RESOURCES, 'PPDM'))
+        ppdm_lists = PPDMLists()
         rng = len(self.dependencies.manifests_to_be_ordered())
         Progress.REF_VALUES_RANGE = rng + self.__compute_amount_of_work(arguments)
         self.entity = None
@@ -1675,7 +1674,9 @@ class ManifestGenerator(object):
                 gov_model = f'{Constants.STRIKE}{gov_model} (DEPRECATED){Constants.STRIKE}' if deprecated \
                     else gov_model
                 folder = f'{Constants.STRIKE}{folder}{Constants.STRIKE}' if deprecated else folder
-                parts = [versioned_type, gov_model, folder, n_records, f"`{d.get(RvConstants.SHA, 'SHA not found')}`",
+                sha = d.get(RvConstants.SHA, 'SHA not found')
+                sha = f'`{sha}`' if sha else '-'
+                parts = [versioned_type, gov_model, folder, n_records, sha,
                          d.get(RvConstants.COMMIT, 'commit status not found'),
                          wb_link, mf_link, f'<tt>{last_committed}</tt>']
                 RvConstants.prn(f'Reporting {versioned_type}')
@@ -1687,8 +1688,9 @@ class ManifestGenerator(object):
 
     def __get_workbook_link_and_urls(self, d: dict, wb_name: str, url_lookup: dict):
         path = os.path.join(Constants.SCHEMA_ROOT, d[RvConstants.PATH])
+        is_cache = (d[RvConstants.PATH]).startswith(PPDMLists.PPDM_CACHE_PATH)
         r_p = self.__get_relative_path(path)
-        wb_link = [Constants.ARROW_LINK.format(wb_name, r_p)]
+        wb_link = [] if is_cache else [Constants.ARROW_LINK.format(wb_name, r_p)]
         key = wb_name.replace(Constants.EXCEL_EXTENSION, '')
         if key in url_lookup:
             for link in url_lookup.get(key, []):
@@ -1767,6 +1769,8 @@ class ManifestGenerator(object):
         elif RvConstants.AUTHORING in data:
             d = data[RvConstants.AUTHORING]
             folder = RvConstants.AUTHORING
+        if folder.startswith(PPDMLists.PPDM_CACHE_PATH):
+            folder = '-'
         return d, folder
 
     def __check_exceptional_types(self, data: dict) -> Tuple[bool, Union[dict, None], Union[str, None]]:
