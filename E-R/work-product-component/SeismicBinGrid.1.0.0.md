@@ -263,7 +263,6 @@ A representation of the surface positions for each subsurface node in a set of p
 | Referred to by | [GeoReferencedImage.1.1.0](GeoReferencedImage.1.1.0.md) | SharedBinGridID | one |  |
 | Referred to by | [GeoReferencedImage.1.2.0](GeoReferencedImage.1.2.0.md) | SharedBinGridID | one |  |
 | Referred to by | [GeoReferencedImage.1.3.0](GeoReferencedImage.1.3.0.md) | SharedBinGridID | one |  |
-| Referred to by | [MicroseismicAcquisitionProject.1.0.0](../master-data/MicroseismicAcquisitionProject.1.0.0.md) | FieldMicroseismicID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

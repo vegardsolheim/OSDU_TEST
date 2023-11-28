@@ -279,7 +279,6 @@ Pore Pressure and Fracture (Pressure) Gradient (PPFG) data describes the predict
 | Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [MicroseismicAcquisitionProject.1.0.0](../master-data/MicroseismicAcquisitionProject.1.0.0.md) | FieldMicroseismicID | one | Untyped relationship |
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | PorePressure[] | many (as array) |  |
 | Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | PorePressure[] | many (as array) |  |
 | Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | PorePressure[] | many (as array) |  |

@@ -8766,13 +8766,6 @@
         "type": "relation"
       },
       {
-        "cardinality": "1",
-        "name": "FieldMicroseismicID",
-        "targetEntity": "AnyObject",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      },
-      {
         "cardinality": "*",
         "name": "Instrumentation[].InstrumentTypeIDs[]",
         "targetEntity": "MicroseismicInstrumentType",
@@ -8788,7 +8781,7 @@
       },
       {
         "cardinality": "*",
-        "name": "Instrumentation[].DeploymentMethodID",
+        "name": "Instrumentation[].DeploymentMethodIDs[]",
         "targetEntity": "MicroseismicInstrumentDeploymentMethod",
         "targetGroup": "reference-data",
         "type": "relation"

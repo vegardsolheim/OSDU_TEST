@@ -11,6 +11,7 @@ The lower level of the hierarchy in organising sample analysis data for the purp
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SampleAnalysisSubFamily.1.0.0.xlsx](../../ReferenceValues/Authoring/SampleAnalysisSubFamily.1.0.0.xlsx)
+* **Migration Guide (M23)** [`osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--SampleAnalysisSubFamily.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SampleAnalysisSubFamily.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleAnalysisSubFamily.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleAnalysisSubFamily.1.0.0.json](../../Authoring/reference-data/SampleAnalysisSubFamily.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleAnalysisSubFamily.1.0.0.json](../../Generated/reference-data/SampleAnalysisSubFamily.1.0.0.json)

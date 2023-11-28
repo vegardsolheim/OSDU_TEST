@@ -1683,3 +1683,8 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
 # Snapshot 2023-10-06 (towards M22)
 
 Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-2023-10-06.md).
+
+
+# Snapshot 2023-11-24 (towards M23)
+
+Detailed report of changes _after_ [2023-11-24](./_ChangeReports/ChangeReport-2023-11-24.md).

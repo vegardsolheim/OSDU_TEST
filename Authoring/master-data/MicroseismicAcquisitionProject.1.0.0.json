@@ -3,7 +3,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/master-data/MicroseismicAcquisitionProject.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "MicroseismicAcquisitionProject",
-  "description": "**This need to be completed**\n\nEnter a meaningful description for MicroseismicAcquisitionProject.\n\nThe geometry resides in the work product component",
+  "description": "**This needs to be completed**\n\nEnter a meaningful description for MicroseismicAcquisitionProject.\n\nThe geometry resides in the work product component (This is an assumption - TBA!)",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
@@ -38,7 +38,7 @@
       "properties": {
         "ActiveWellboreIDs": {
           "type": "array",
-          "title": "ActiveWellboreIDs",
+          "title": "Active Wellbore IDs",
           "description": "The active wellbore in which the fracking or injection operation is taking place. This can be one or more wellbores. Typically there is only one active wellbore",
           "items": {
             "type": "string",
@@ -47,7 +47,7 @@
         },
         "MonitoringWellboreIDs": {
           "type": "array",
-          "title": "MonitoringWellboreIDs",
+          "title": "Monitoring Wellbore IDs",
           "description": "The monitoring wellbores associated with a fracking or injection event. This can be one or more wellbores.",
           "items": {
             "type": "string",
@@ -56,28 +56,22 @@
         },
         "MonitoringDateRange": {
           "type": "object",
-          "title": "MonitoringDateRange",
+          "title": "Monitoring Date Range",
           "description": "The start and end time and date range of a microseismic monitoring operation.",
           "properties": {
             "StartDateTime": {
               "type": "number",
-              "title": "StartDateTime",
+              "title": "Start Date Time",
               "description": "The start of the microseismic data acquisition",
               "x-osdu-frame-of-reference": "DateTime"
             },
             "EndDateTime": {
               "type": "number",
-              "title": "EndDateTime",
+              "title": "End Date Time",
               "description": "The end of the microseismic data acquisition",
               "x-osdu-frame-of-reference": "DateTime"
             }
           }
-        },
-        "FieldMicroseismicID": {
-          "type": "string",
-          "title": "FieldMicroseismicID",
-          "description": "The relationship to the field microseismic work product component.",
-          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "Instrumentation": {
           "type": "array",
@@ -96,7 +90,7 @@
               "InstrumentTypeIDs": {
                 "type": "array",
                 "title": "Instrument Type IDs",
-                "description": "Type of instruments or tools used to capture the microseismic events, for example, Seism\u03bfmeter, Accelerometer, Geophone, Fiber. This can one or more types of tools.",
+                "description": "Type of instruments or tools used to capture the microseismic events, for example, seismometer, Accelerometer, Geophone, Fiber. This can one or more types of tools.",
                 "items": {
                   "type": "string",
                   "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-MicroseismicInstrumentType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
@@ -108,11 +102,14 @@
                 "description": "The orientation angle in which the instrument is placed, for example Rotation Matrix - Trace polarity. This only applies to 3 component instrument.",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-MicroseismicInstrumentOrientation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
-              "DeploymentMethodID": {
-                "type": "string",
-                "title": "Deployment Method",
+              "DeploymentMethodIDs": {
+                "type": "array",
+                "title": "Deployment Method IDs",
                 "description": "Describes how the instrument are deployed for this survey, for example,  Surface, Downhole or Burried or Single Array or MultiArray",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-MicroseismicInstrumentDeploymentMethod:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                "items": {
+                  "type": "string",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-MicroseismicInstrumentDeploymentMethod:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                }
               }
             }
           }

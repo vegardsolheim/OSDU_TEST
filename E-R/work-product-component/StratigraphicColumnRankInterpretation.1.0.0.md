@@ -246,7 +246,6 @@ A global hierarchy containing an ordered list of stratigraphic unit interpretati
 | Referred to by | [GeologicUnitOccurrenceInterpretation.1.1.0](GeologicUnitOccurrenceInterpretation.1.1.0.md) | StratigraphicColumnRankInterpretationID | one |  |
 | Referred to by | [GeologicUnitOccurrenceInterpretation.1.2.0](GeologicUnitOccurrenceInterpretation.1.2.0.md) | StratigraphicColumnRankInterpretationID | one |  |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [MicroseismicAcquisitionProject.1.0.0](../master-data/MicroseismicAcquisitionProject.1.0.0.md) | FieldMicroseismicID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

@@ -309,7 +309,6 @@
       "StartDateTime": 12345.6,
       "EndDateTime": 12345.6
     },
-    "FieldMicroseismicID": "namespace:work-product-component--AnyWorkProductComponent:AnyWorkProductComponent-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "Instrumentation": [
       {
         "Name": "Example Name",
@@ -317,7 +316,9 @@
           "namespace:reference-data--MicroseismicInstrumentType:SomeUniqueMicroseismicInstrumentTypeID:"
         ],
         "OrientationID": "namespace:reference-data--MicroseismicInstrumentOrientation:SomeUniqueMicroseismicInstrumentOrientationID:",
-        "DeploymentMethodID": "namespace:reference-data--MicroseismicInstrumentDeploymentMethod:SomeUniqueMicroseismicInstrumentDeploymentMethodID:"
+        "DeploymentMethodIDs": [
+          "namespace:reference-data--MicroseismicInstrumentDeploymentMethod:SomeUniqueMicroseismicInstrumentDeploymentMethodID:"
+        ]
       }
     ],
     "ExtensionProperties": {}

@@ -11,6 +11,7 @@ A two-level, hierarchical sample analysis classification combining a higher leve
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SampleAnalysisType.1.0.0.xlsx](../../ReferenceValues/Authoring/SampleAnalysisType.1.0.0.xlsx)
+* **Migration Guide (M23)** [`osdu:wks:reference-data--SampleAnalysisType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--SampleAnalysisType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SampleAnalysisType.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleAnalysisType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleAnalysisType.1.0.0.json](../../Authoring/reference-data/SampleAnalysisType.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleAnalysisType.1.0.0.json](../../Generated/reference-data/SampleAnalysisType.1.0.0.json)
