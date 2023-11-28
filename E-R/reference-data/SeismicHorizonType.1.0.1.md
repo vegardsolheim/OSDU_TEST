@@ -11,6 +11,7 @@ The position on a seismic waveform where a reflection horizon is picked.
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SeismicHorizonType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicHorizonType.1.0.1.xlsx)
+* **Migration Guide (M23)** [`osdu:wks:reference-data--SeismicHorizonType:1.0.1`](../../Guides/MigrationGuides/M23/reference-data--SeismicHorizonType.1.0.1.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--SeismicHorizonType:1.0.1`](../../Guides/MigrationGuides/M22/reference-data--SeismicHorizonType.1.0.1.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--SeismicHorizonType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--SeismicHorizonType.1.0.1.md)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--SeismicHorizonType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicHorizonType:1.0.1`](../../Guides/MigrationGuides/M17/SeismicHorizonType.1.0.0.md)

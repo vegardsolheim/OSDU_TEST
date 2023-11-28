@@ -11,6 +11,7 @@ A scheme for packing data into a smaller digital space.
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [CompressionMethodType.1.0.0.xlsx](../../ReferenceValues/Published/CompressionMethodType.1.0.0.xlsx)
+* **Migration Guide (M23)** [`osdu:wks:reference-data--CompressionMethodType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--CompressionMethodType.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--CompressionMethodType:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--CompressionMethodType.1.0.0.md)
 * Link to &rarr; [Authoring Schema CompressionMethodType.1.0.0.json](../../Authoring/reference-data/CompressionMethodType.1.0.0.json)
 * Link to &rarr; [Generated Schema CompressionMethodType.1.0.0.json](../../Generated/reference-data/CompressionMethodType.1.0.0.json)

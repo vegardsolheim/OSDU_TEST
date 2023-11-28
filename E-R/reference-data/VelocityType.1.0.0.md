@@ -11,6 +11,7 @@ Name describing the statistic represented by the velocity model such as RMS, Ave
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [VelocityType.1.0.0.xlsx](../../ReferenceValues/Published/VelocityType.1.0.0.xlsx)
+* **Migration Guide (M23)** [`osdu:wks:reference-data--VelocityType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--VelocityType.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--VelocityType:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--VelocityType.1.0.0.md)
 * Link to &rarr; [Authoring Schema VelocityType.1.0.0.json](../../Authoring/reference-data/VelocityType.1.0.0.json)
 * Link to &rarr; [Generated Schema VelocityType.1.0.0.json](../../Generated/reference-data/VelocityType.1.0.0.json)

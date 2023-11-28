@@ -11,6 +11,7 @@ Methods to rearrange seismic information elements so that reflections and diffra
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [SeismicMigrationType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicMigrationType.1.0.1.xlsx)
+* **Migration Guide (M23)** [`osdu:wks:reference-data--SeismicMigrationType:1.0.1`](../../Guides/MigrationGuides/M23/reference-data--SeismicMigrationType.1.0.1.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--SeismicMigrationType:1.0.1`](../../Guides/MigrationGuides/M22/reference-data--SeismicMigrationType.1.0.1.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--SeismicMigrationType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--SeismicMigrationType.1.0.1.md)
 * **Migration Guide (M13)** [`osdu:wks:reference-data--SeismicMigrationType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicMigrationType:1.0.1`](../../Guides/MigrationGuides/M13/SeismicMigrationType.1.0.0.md)

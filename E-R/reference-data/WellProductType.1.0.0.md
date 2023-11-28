@@ -11,6 +11,7 @@ Product Type [Well Product Type] is the physical product(s) that can be attribut
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellProductType.1.0.0.xlsx](../../ReferenceValues/Published/WellProductType.1.0.0.xlsx)
+* **Migration Guide (M23)** [`osdu:wks:reference-data--WellProductType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--WellProductType.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--WellProductType:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--WellProductType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--WellProductType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--WellProductType.1.0.0.md)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--WellProductType:1.0.0`](../../Guides/MigrationGuides/M12/WellProductType.1.0.0.md)

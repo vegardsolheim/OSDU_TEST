@@ -11,6 +11,7 @@ The method to calculate a wellbore path from the discrete station measurements o
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [CalculationMethodType.1.0.0.xlsx](../../ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx)
+* **Migration Guide (M23)** [`osdu:wks:reference-data--CalculationMethodType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--CalculationMethodType.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--CalculationMethodType:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--CalculationMethodType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--CalculationMethodType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--CalculationMethodType.1.0.0.md)
 * Link to &rarr; [Authoring Schema CalculationMethodType.1.0.0.json](../../Authoring/reference-data/CalculationMethodType.1.0.0.json)

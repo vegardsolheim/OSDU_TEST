@@ -11,6 +11,7 @@ The method of introducing seismic energy  into the earth. This list is about typ
 * Governance Authorities: None
 * Reference value type, governance model: OPEN
 * Reference value workbook [SeismicEnergySourceType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicEnergySourceType.1.0.1.xlsx)
+* **Migration Guide (M23)** [`osdu:wks:reference-data--SeismicEnergySourceType:1.0.1`](../../Guides/MigrationGuides/M23/reference-data--SeismicEnergySourceType.1.0.1.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--SeismicEnergySourceType:1.0.1`](../../Guides/MigrationGuides/M22/reference-data--SeismicEnergySourceType.1.0.1.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--SeismicEnergySourceType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--SeismicEnergySourceType.1.0.1.md)
 * **Migration Guide (M15)** [`osdu:wks:reference-data--SeismicEnergySourceType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicEnergySourceType:1.0.1`](../../Guides/MigrationGuides/M15/SeismicEnergySourceType.1.0.0.md)
