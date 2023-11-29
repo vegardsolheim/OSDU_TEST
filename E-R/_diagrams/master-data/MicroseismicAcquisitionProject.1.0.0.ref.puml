@@ -27,6 +27,13 @@ package "MicroseismicAcquisitionProject Referenced-by View" <<rectangle>>
 class "<size:16>MicroseismicAcquisitionProject</size>" as MicroseismicAcquisitionProject <<master-data>>
 left to right direction
 class "MicroseismicAcquisitionProject" <<master-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "MicroseismicAcquisitionProject" <<master-data>> {
+PrecedingTimeLapseProjectID
+}
+}
+"MasterData" -->  "MicroseismicAcquisitionProject"
 abstract "AbstractMaster" <<Abstraction>>
 "MicroseismicAcquisitionProject" -right-|>  "AbstractMaster"
 abstract "AbstractProject" <<Abstraction>>

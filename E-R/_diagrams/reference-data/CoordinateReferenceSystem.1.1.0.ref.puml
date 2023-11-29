@@ -42,6 +42,7 @@ FormationIntegrityTest  →  VerticalMeasurement.VerticalCRSID
 GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.VerticalCRSID
 HoleSection  →  VerticalMeasurement.VerticalCRSID
 IsolatedInterval  →  VerticalMeasurement.VerticalCRSID
+MicroseismicAcquisitionProject  →  VerticalMeasurement.VerticalCRSID
 PPFGDataset  →  VerticalMeasurement.VerticalCRSID
 PerforationInterval  →  VerticalMeasurement.VerticalCRSID
 PerforationJob  →  VerticalMeasurement.VerticalCRSID

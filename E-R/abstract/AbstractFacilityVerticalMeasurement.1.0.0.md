@@ -86,6 +86,7 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [IsolatedInterval.1.1.0](../master-data/IsolatedInterval.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [IsolatedInterval.1.2.0](../master-data/IsolatedInterval.1.2.0.md) | VerticalMeasurement | one |  |
+| Included by | [MicroseismicAcquisitionProject.1.0.0](../master-data/MicroseismicAcquisitionProject.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [PerforationInterval.1.1.0](../master-data/PerforationInterval.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [PerforationJob.1.0.0](../master-data/PerforationJob.1.0.0.md) | VerticalMeasurement | one |  |

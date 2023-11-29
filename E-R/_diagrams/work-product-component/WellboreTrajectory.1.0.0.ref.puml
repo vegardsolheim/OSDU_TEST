@@ -36,6 +36,7 @@ FormationIntegrityTest  →  VerticalMeasurement.WellboreTVDTrajectoryID
 GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.WellboreTVDTrajectoryID
 HoleSection  →  VerticalMeasurement.WellboreTVDTrajectoryID
 IsolatedInterval  →  VerticalMeasurement.WellboreTVDTrajectoryID
+MicroseismicAcquisitionProject  →  VerticalMeasurement.WellboreTVDTrajectoryID
 PPFGDataset  →  VerticalMeasurement.WellboreTVDTrajectoryID
 PerforationInterval  →  VerticalMeasurement.WellboreTVDTrajectoryID
 PerforationJob  →  VerticalMeasurement.WellboreTVDTrajectoryID

@@ -3,7 +3,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/master-data/MicroseismicAcquisitionProject.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "MicroseismicAcquisitionProject",
-  "description": "**This needs to be completed**\n\nEnter a meaningful description for MicroseismicAcquisitionProject.\n\nThe geometry resides in the work product component (This is an assumption - TBA!)",
+  "description": "**This needs to be completed**\n\nEnter a meaningful description for MicroseismicAcquisitionProject. Is Project the best name, or is it a Survey?\n\nThe geometry resides in the work product component (This is an assumption!)",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
@@ -113,6 +113,17 @@
               }
             }
           }
+        },
+        "VerticalMeasurement": {
+          "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+          "title": "Vertical Measurement",
+          "description": "The vertical measurement reference for wellbores, defining the vertical reference datum for the measured depths."
+        },
+        "PrecedingTimeLapseProjectID": {
+          "type": "string",
+          "title": "Preceding Time Lapse Project ID",
+          "description": "If populated, this survey is part of a time-lapse survey sequence. It identifies the preceding MicroseismicAcquisitionProject. The first survey in the sequence has an empty or absent PrecedingTimeLapseProjectID.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-MicroseismicAcquisitionProject:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }

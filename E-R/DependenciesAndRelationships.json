@@ -8714,7 +8714,8 @@
     "dependencies": [
       "AbstractMaster.1.2.0",
       "AbstractProject.1.0.0",
-      "AbstractProjectActivity.1.2.0"
+      "AbstractProjectActivity.1.2.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
     ],
     "entity_name": "MicroseismicAcquisitionProject",
     "group": "master-data",
@@ -8784,6 +8785,20 @@
         "name": "Instrumentation[].DeploymentMethodIDs[]",
         "targetEntity": "MicroseismicInstrumentDeploymentMethod",
         "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "PrecedingTimeLapseProjectID",
+        "targetEntity": "MicroseismicAcquisitionProject",
+        "targetGroup": "master-data",
         "type": "relation"
       }
     ]

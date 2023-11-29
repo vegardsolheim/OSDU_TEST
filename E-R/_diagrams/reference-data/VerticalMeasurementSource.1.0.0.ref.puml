@@ -36,6 +36,7 @@ FormationIntegrityTest  →  VerticalMeasurement.VerticalMeasurementSourceID
 GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementSourceID
 HoleSection  →  VerticalMeasurement.VerticalMeasurementSourceID
 IsolatedInterval  →  VerticalMeasurement.VerticalMeasurementSourceID
+MicroseismicAcquisitionProject  →  VerticalMeasurement.VerticalMeasurementSourceID
 PPFGDataset  →  VerticalMeasurement.VerticalMeasurementSourceID
 PerforationInterval  →  VerticalMeasurement.VerticalMeasurementSourceID
 PerforationJob  →  VerticalMeasurement.VerticalMeasurementSourceID
