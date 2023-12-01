@@ -48,6 +48,7 @@ class PPDMList(object):
 class PPDMLists(object):
     __CACHE = 'Cache'
     __URLS = 'ReferenceValueListURLs'
+    __INVENTORY_XLS = 'InventoryOfLists'
     __PPDM = 'PPDM'
     __PPDM_LISTS = f'PPDM_ReferenceLists{Constants.JSON_EXTENSION}'
     __HDR = ['LIST_NAME', 'LIST_AUTHORITY', 'LIST_SHEET', 'OSDU_OBJECT', 'LAST_UPDATED']
@@ -73,20 +74,19 @@ class PPDMLists(object):
         self.__cache_path = os.path.join(Constants.SCHEMA_ROOT, PPDMLists.PPDM_CACHE_PATH)
         list_dir = os.path.dirname(self.__cache_path)
         self.__inventory = {}
-        ppdm_workbooks = []
-        candidates = Utility.find_files(None, os.path.join(list_dir, self.__URLS), '*.xls*')
+        candidates = Utility.find_files(None, os.path.join(list_dir, self.__INVENTORY_XLS), '*.xls*')
         self.__name_to_entity_version()
+        ppdm_workbook = ''
+        lup = datetime.fromisoformat(PPDMLists.VERY_OLD).timestamp()
         for candidate in candidates:
-            if not os.path.basename(candidate).startswith(self.__OPEN_FILE):
-                ppdm_workbooks.append(candidate)
-        self.__ok = ppdm_workbooks and len(ppdm_workbooks) == 1
+            if not os.path.basename(candidate).startswith(self.__OPEN_FILE) and os.path.getmtime(candidate) > lup:
+                lup = os.path.getmtime(candidate)
+                ppdm_workbook = candidate
+                self.__ok = True
 
-        if not self.__ok and ppdm_workbooks:
-            msg = '\n...'.join(ppdm_workbooks)
-            msg = f'Error: Multiple PPDM lists found; only one should be present in {list_dir}' + '\n...' + msg
-            Logger.log_error_or_warning(msg)
         if self.__ok:
-            self.__parse_wb(ppdm_workbooks[0])
+            print(f'PPDM Inventory: {ppdm_workbook} ({datetime.fromtimestamp(lup)})')
+            self.__parse_wb(ppdm_workbook)
             self.__download()
             Utility.save_json(self.__inventory, os.path.join(list_dir, self.__URLS, self.__PPDM_LISTS))
 
@@ -197,4 +197,3 @@ class PPDMLists(object):
                 row_dict.get(PPDMLists.__AUTHORITY, '').startswith(PPDMLists.__PPDM_ASSOC)):
             return key, row_dict
         return '', {}
-
