@@ -40,6 +40,7 @@ Risk  →  RiskResponsibles[].OrganisationID
 WellOperationsReport  →  JobContact[].OrganisationID
 }
 abstract "AbstractContactUserProfile" <<abstract>> {
+BusinessAssociate  →  Addresses[].PrimaryContact.OrganisationID
 BusinessAssociate  →  Contacts[].OrganisationID
 BusinessAssociate  →  Person.OrganisationID
 WellOperationsReport  →  JobContact[].OrganisationID

@@ -37,6 +37,7 @@ Risk  →  RiskResponsibles[].RoleTypeID
 WellOperationsReport  →  JobContact[].RoleTypeID
 }
 abstract "AbstractContactUserProfile" <<abstract>> {
+BusinessAssociate  →  Addresses[].PrimaryContact.RoleTypeID
 BusinessAssociate  →  Contacts[].RoleTypeID
 BusinessAssociate  →  Person.RoleTypeID
 WellOperationsReport  →  JobContact[].RoleTypeID
