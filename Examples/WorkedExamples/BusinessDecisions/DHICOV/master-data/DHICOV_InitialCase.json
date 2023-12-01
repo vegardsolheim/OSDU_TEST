@@ -51,7 +51,7 @@
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-    "Name": "DHICOV_NorthAmericaGOM",
+    "Name": "DHICOV_NorthAmericaGOM_InitialCase",
     "NameAliases": [
       {
         "AliasName": "Example AliasName",
