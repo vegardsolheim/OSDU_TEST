@@ -101,7 +101,13 @@
         },
         {
           "type": "object",
-          "properties": {},
+          "properties": {
+            "RelatedReferenceDataRecordID": {
+              "type": "string",
+              "title": "Related Reference Data Record ID",
+              "description": "If the RelationshipTargetKind is set to a reference-data kind, this optional relationship may identify one specific record providing the context to the GeoLabel."
+            }
+          },
           "title": "IndividualProperties"
         },
         {
