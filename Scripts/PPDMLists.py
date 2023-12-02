@@ -10,6 +10,7 @@ from typing import Tuple
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
+from Scripts.Progress import Progress
 
 import pathlib
 
@@ -80,9 +81,10 @@ class PPDMLists(object):
     PPDM_LIST_JSON_PATH = os.path.join(Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,
                                        __PPDM, __URLS, __PPDM_LISTS)
 
-    def __init__(self):
+    def __init__(self, force: bool):
         self.__ok = False
         self.__wb = None
+        self.__force = force
         PPDMLists.__PPDM_XLSX_LOOKUP = {}  # reset
         self.__cache_path = os.path.join(Constants.SCHEMA_ROOT, PPDMLists.PPDM_CACHE_PATH)
         list_dir = os.path.dirname(self.__cache_path)
@@ -98,10 +100,21 @@ class PPDMLists(object):
                 self.__ok = True
 
         if self.__ok:
+            Logger.stage_info_push('PPDM workbook download', True)
             print(f'PPDM Inventory: {ppdm_workbook} ({datetime.fromtimestamp(lup)})')
+            self.__clean_cache(self.__force)
             self.__parse_wb(ppdm_workbook)
             self.__download()
             Utility.save_json(self.__inventory, PPDMLists.PPDM_LIST_JSON_PATH)
+            Logger.stage_info_pop()
+
+    def __clean_cache(self, force: bool):
+        if force:
+            print('Cleaning PPDM workbook cache...')
+            for candidate in Utility.find_files(None, self.__cache_path, '*.xls*'):
+                os.remove(candidate)
+        Progress.REF_VALUES += 1
+        Progress.set_gauge_reference_values_gauge_values(Progress.REF_VALUES, Progress.REF_VALUES_RANGE)
 
     def __name_to_entity_version(self):
         path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
@@ -140,10 +153,14 @@ class PPDMLists(object):
                 if not os.path.isfile(path) or ppdm_dt > file_dt:
                     print(f'PPDM Downloading {entity_version}')
                     os.makedirs(os.path.dirname(path), exist_ok=True)
+                    Logger.stage_info_push(f'Downloading {os.path.basename(path)}', True)
                     urllib.request.urlretrieve(url, path)
+                    Logger.stage_info_pop()
                 else:
                     print(f'PPDM (already up to date): {entity_version}')
                 PPDMLists.__PPDM_XLSX_LOOKUP[os.path.basename(path)] = ppdm_dt.isoformat()
+                Progress.REF_VALUES += 1
+                Progress.set_gauge_reference_values_gauge_values(Progress.REF_VALUES, Progress.REF_VALUES_RANGE)
 
     def __parse_wb(self, file_path: str):
         warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
@@ -222,3 +239,10 @@ class PPDMLists(object):
             if info.workbook == xlsx_workbook:
                 return datetime.fromisoformat(info.last_update).astimezone(pytz.utc).isoformat()
         return PPDMLists.VERY_OLD
+
+    @staticmethod
+    def number_of_ppdm_lists() -> int:
+        if PPDMLists.__PPDM_XLSX_LOOKUP:
+            return len(PPDMLists.__PPDM_XLSX_LOOKUP)
+        inventory = Utility.load_json(PPDMLists.PPDM_LIST_JSON_PATH)
+        return len(inventory)

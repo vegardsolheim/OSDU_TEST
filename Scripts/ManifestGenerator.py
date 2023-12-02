@@ -1059,9 +1059,9 @@ class ManifestGenerator(object):
             community = ReferenceCatalogs(community_folder)
             community.scan_and_compare()
             return
-        ppdm_lists = PPDMLists()
         rng = len(self.dependencies.manifests_to_be_ordered())
         Progress.REF_VALUES_RANGE = rng + self.__compute_amount_of_work(arguments)
+        ppdm_lists = PPDMLists(self.force)
         self.entity = None
         self.scanner = GitScanner(ppdm_lists)  # this deletes remaining PPDM lists from the repo
         self.data = self.__scanner_or_non_git_data(self.scanner)
@@ -1138,6 +1138,7 @@ class ManifestGenerator(object):
         n += len(fs)
         fs = Utility.find_files([Constants.REFERENCE_VALUES, RvConstants.RESOURCES], Constants.SCHEMA_ROOT, search)
         n += len(fs)
+        n += PPDMLists.number_of_ppdm_lists()
         return n
 
     @staticmethod
