@@ -1138,7 +1138,7 @@ class ManifestGenerator(object):
         n += len(fs)
         fs = Utility.find_files([Constants.REFERENCE_VALUES, RvConstants.RESOURCES], Constants.SCHEMA_ROOT, search)
         n += len(fs)
-        n += PPDMLists.number_of_ppdm_lists()
+        n += PPDMLists.number_of_ppdm_lists() + 1
         return n
 
     @staticmethod

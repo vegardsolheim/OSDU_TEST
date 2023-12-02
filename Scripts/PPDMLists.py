@@ -153,7 +153,7 @@ class PPDMLists(object):
                 if not os.path.isfile(path) or ppdm_dt > file_dt:
                     print(f'PPDM Downloading {entity_version}')
                     os.makedirs(os.path.dirname(path), exist_ok=True)
-                    Logger.stage_info_push(f'Downloading {os.path.basename(path)}', True)
+                    Logger.stage_info_push(f'{os.path.basename(path)}', True)
                     urllib.request.urlretrieve(url, path)
                     Logger.stage_info_pop()
                 else:
@@ -244,5 +244,7 @@ class PPDMLists(object):
     def number_of_ppdm_lists() -> int:
         if PPDMLists.__PPDM_XLSX_LOOKUP:
             return len(PPDMLists.__PPDM_XLSX_LOOKUP)
-        inventory = Utility.load_json(PPDMLists.PPDM_LIST_JSON_PATH)
-        return len(inventory)
+        if os.path.isfile(PPDMLists.PPDM_LIST_JSON_PATH):
+            inventory = Utility.load_json(PPDMLists.PPDM_LIST_JSON_PATH)
+            return len(inventory)
+        return 100  # guess a number
