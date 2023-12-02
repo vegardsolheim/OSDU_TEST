@@ -44,6 +44,14 @@ class PPDMList(object):
     def __str__(self):
         return f'{self.workbook}: {self.last_update}'
 
+    @classmethod
+    def from_dict(cls, item: dict[str, str]):
+        workbook = item.get('Workbook', '')
+        path = item.get('Path', '')
+        last_update = item.get('LastUpdate', '')
+        url = item.get('URL', '')
+        return cls(workbook, path, last_update, url)
+
 
 class PPDMLists(object):
     __CACHE = 'Cache'
@@ -65,12 +73,17 @@ class PPDMLists(object):
     __WORKBOOK = 'Workbook'
     __PATH = 'Path'
     __OPEN_FILE = '~$'
-    VERY_OLD = '2020-01-01T00:00:00'
-    PPDM_CACHE_PATH = os.path.join(Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES, __PPDM, __CACHE)
+    __PPDM_XLSX_LOOKUP = {}
+    VERY_OLD = '2020-01-01T00:00:00+00:00'
+    PPDM_CACHE_PATH = os.path.join(Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,
+                                   __PPDM, __CACHE)
+    PPDM_LIST_JSON_PATH = os.path.join(Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,
+                                       __PPDM, __URLS, __PPDM_LISTS)
 
     def __init__(self):
         self.__ok = False
         self.__wb = None
+        PPDMLists.__PPDM_XLSX_LOOKUP = {}  # reset
         self.__cache_path = os.path.join(Constants.SCHEMA_ROOT, PPDMLists.PPDM_CACHE_PATH)
         list_dir = os.path.dirname(self.__cache_path)
         self.__inventory = {}
@@ -88,7 +101,7 @@ class PPDMLists(object):
             print(f'PPDM Inventory: {ppdm_workbook} ({datetime.fromtimestamp(lup)})')
             self.__parse_wb(ppdm_workbook)
             self.__download()
-            Utility.save_json(self.__inventory, os.path.join(list_dir, self.__URLS, self.__PPDM_LISTS))
+            Utility.save_json(self.__inventory, PPDMLists.PPDM_LIST_JSON_PATH)
 
     def __name_to_entity_version(self):
         path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
@@ -130,6 +143,7 @@ class PPDMLists(object):
                     urllib.request.urlretrieve(url, path)
                 else:
                     print(f'PPDM (already up to date): {entity_version}')
+                PPDMLists.__PPDM_XLSX_LOOKUP[os.path.basename(path)] = ppdm_dt.isoformat()
 
     def __parse_wb(self, file_path: str):
         warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
@@ -197,3 +211,14 @@ class PPDMLists(object):
                 row_dict.get(PPDMLists.__AUTHORITY, '').startswith(PPDMLists.__PPDM_ASSOC)):
             return key, row_dict
         return '', {}
+
+    @staticmethod
+    def get_last_update_date(xlsx_workbook: str) -> str:
+        if PPDMLists.__PPDM_XLSX_LOOKUP:
+            return PPDMLists.__PPDM_XLSX_LOOKUP.get(xlsx_workbook, PPDMLists.VERY_OLD)
+        inventory = Utility.load_json(PPDMLists.PPDM_LIST_JSON_PATH)
+        for item in inventory.values():
+            info = PPDMList.from_dict(item)
+            if info.workbook == xlsx_workbook:
+                return datetime.fromisoformat(info.last_update).astimezone(pytz.utc).isoformat()
+        return PPDMLists.VERY_OLD

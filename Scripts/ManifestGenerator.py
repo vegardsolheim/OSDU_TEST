@@ -247,26 +247,6 @@ class RvConstants(object):
         return response
 
     @staticmethod
-    def __merge_one_mapping_into_mappings(one_mapping: dict, mappings: dict):
-        for in_key, mapping in one_mapping.items():
-            keys = in_key.split(',')
-            for key in keys:
-                key = key.strip()
-                existing = mappings.get(key, {})
-                if existing:
-                    for k, v in mapping.items():
-                        if ev := existing.get(k):
-                            parts = ev.split('|')
-                            if v not in parts:
-                                parts.append(v)
-                        else:
-                            parts = [v]
-                        existing[k] = '|'.join(sorted(parts, key=str.casefold))
-                else:
-                    existing = mapping
-                mappings[key] = existing
-
-    @staticmethod
     def create_id(in_code: str) -> str:
         return urllib.parse.quote(in_code, safe=':', encoding=Constants.UTF8)
 
@@ -1849,7 +1829,12 @@ class ManifestGenerator(object):
         committed_path = src.split(';')[0].split(' ')[-1]
         cdt = None
         old_rel_path, new_rel_path = self.__get_relative_paths(current_path)
-        if not src[:-1].endswith(GitScanner.NO_SHA) or always_set_source:
+        if new_rel_path.startswith(PPDMLists.PPDM_CACHE_PATH):  # special handling for PPDM cached workbooks
+            record[RvConstants.SYS_DATA][RvConstants.DATA_SOURCE] = RvConstants.DATA_SOURCE_FMT.format(
+                'curated by PPDM', 'Workbook not committed')
+            xlsx_name = os.path.basename(new_rel_path)
+            record[RvConstants.SYS_DATA][RvConstants.COMMIT_DATE] = PPDMLists.get_last_update_date(xlsx_name)
+        elif not src[:-1].endswith(GitScanner.NO_SHA) or always_set_source:
             if self.__moving_authoring_to_published(committed_path, old_rel_path, new_rel_path):
                 sha = workbook_sha  # take workbook sha, update RvConstants.DATA_SOURCE
                 record[RvConstants.SYS_DATA][RvConstants.DATA_SOURCE] = RvConstants.DATA_SOURCE_FMT.format(old_rel_path,
@@ -2066,7 +2051,7 @@ class GitScanner(object):
                 Logger.stage_info_push(workbook)
                 if workbook in ppdm_workbooks:
                     Logger.log_error_or_warning(f'Info: Deleting workbook {workbook} as it is under PPDM governance.')
-                    # self.repo.index.remove([_path], working_tree=True)
+                    self.repo.index.remove([_path], working_tree=True)
                 elif workbook not in RvConstants.EXCLUDED_WORKBOOKS:
                     data = self.data.get(workbook, {})
                     data[folder] = {}
