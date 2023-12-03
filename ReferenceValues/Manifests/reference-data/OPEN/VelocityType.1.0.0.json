@@ -26,7 +26,8 @@
         "Description": "The phase velocity that a wavefront appears to have along a line of geophones.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Velocity",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:25:40+00:00"
       }
     },
     {
@@ -54,7 +55,8 @@
         "Description": "The distance traversed divided by the time required, both with respect to some particular travel path and with respect to a datum.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Velocity",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:25:40+00:00"
       }
     },
     {
@@ -82,7 +84,8 @@
         "Description": "The speed at any given moment of a wavefront in the direction of the energy propagation.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Velocity",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:25:40+00:00"
       }
     },
     {
@@ -110,7 +113,8 @@
         "Description": "The average velocity over some interval of travel path.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Velocity",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:25:40+00:00"
       }
     },
     {
@@ -145,7 +149,8 @@
         "Description": "The velocity for the normal-moveout correction in the limit as the source-receiver distance becomes very small.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Velocity",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:25:40+00:00"
       }
     },
     {
@@ -180,7 +185,8 @@
         "Description": "The square root of the average of the squares of a series of measurements. The autocorrelation value (without normalising) for zero lag is the mean square value.",
         "AttributionPublication": "Encyclopedic Dictionary Of Applied Geophysics, Third Edition",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:25:40+00:00"
       }
     },
     {
@@ -208,7 +214,8 @@
         "InactiveIndicator": true,
         "Description": "Indicates that the Velocity has been computed using Dix formula",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:25:40+00:00"
       }
     },
     {
@@ -236,7 +243,8 @@
         "InactiveIndicator": true,
         "Description": "Indicates that the Velocity type is a Migration velocity",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:25:40+00:00"
       }
     },
     {
@@ -264,7 +272,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"NormalMoveout\" with Name=\"NormalMoveout\" instead. Indicates that the Velocity type is a Normal Moveout velocity",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:25:40+00:00"
       }
     },
     {
@@ -292,7 +301,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"RootMeanSquare\" with Name=\"RootMeanSquare\" instead. Indicates that the Velocity type is a Root Mean Square velocity",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:25:40+00:00"
       }
     },
     {
@@ -320,7 +330,8 @@
         "InactiveIndicator": true,
         "Description": "Indicates that the Velocity type is a Stacking velocity",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/VelocityType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:25:40+00:00"
       }
     }
   ]

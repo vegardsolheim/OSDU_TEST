@@ -130,22 +130,22 @@ The kind of permeability measurement applied in, e.g., routine core analysis.
 
 # Reference Values for PermeabilityMeasurementType.1.0.0
 
-* Status: Unknown
-* Governance: Unknown
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Permeability Measurement Method**"
   * [PPDM Association "Permeability_Measurement_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Permeability_Measurement_Method)
 * The table below shows all 7 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [PermeabilityMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/PermeabilityMeasurementType.1.0.0.json).
 
-|`id` with prefix `namespace:reference-data--PermeabilityMeasurementType:`|Code|Name|Alias|Description|AttributionAuthority|Source|
-|-----|-----|-----|-----|-----|-----|-----|
-|Gas|Gas|Gas|-|The property of rock samples that allows the passage of a gas (air, nitrogen, or helium) through the body in the presence of a differential pressure and usually should be corrected for non-Darcy effects.|PPDM Association|Workbook Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA .|
-|Klinkenberg|Klinkenberg|Klinkenberg|-|Slippage-corrected gas permeability by either several measurements of gas permeability at different mean pressure and extrapolation to infinite pressure or measuring one single gas permeability and using a empirical correlation (e.g., Jones, 1987)|PPDM Association|Workbook Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA .|
-|PressureDecay|PressureDecay|Pressure decay|-|A type of unsteady state gas permeability technique resulting in a maximum permeability to gas in crushed rock samples|PPDM Association|Workbook Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA .|
-|Probe|Probe|Probe|-|(Or Profile) Highly resolved measurements of permeability which is performed on slabbed cores especially in formations where conventional plug analysis cannot adequately capture the degree of heterogeneity|PPDM Association|Workbook Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA .|
-|PulseDecay|PulseDecay|Pulse decay|-|Method designed for low permeability rock samples in an as-received state resulting in a relative permeability|PPDM Association|Workbook Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA .|
-|SteadyState|SteadyState|Steady state|-|A physical condition in permeability measurement in which the flow rate of fluid passing through the core sample is steady (no change with time) for a constant applied ∆P at the ends of the sample|PPDM Association|Workbook Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA .|
-|UnsteadyState|UnsteadyState|Unsteady state|-|A physical condition in permeability measurement in which the flow rate of fluid passing through the core sample is not steady (changes with time)|PPDM Association|Workbook Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA .|
+|`id` with prefix `namespace:reference-data--PermeabilityMeasurementType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Gas|Gas|Gas|-|The property of rock samples that allows the passage of a gas (air, nitrogen, or helium) through the body in the presence of a differential pressure and usually should be corrected for non-Darcy effects.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:23:14+00:00|
+|Klinkenberg|Klinkenberg|Klinkenberg|-|Slippage-corrected gas permeability by either several measurements of gas permeability at different mean pressure and extrapolation to infinite pressure or measuring one single gas permeability and using a empirical correlation (e.g., Jones, 1987)|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:23:14+00:00|
+|PressureDecay|PressureDecay|Pressure decay|-|A type of unsteady state gas permeability technique resulting in a maximum permeability to gas in crushed rock samples|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:23:14+00:00|
+|Probe|Probe|Probe|-|(Or Profile) Highly resolved measurements of permeability which is performed on slabbed cores especially in formations where conventional plug analysis cannot adequately capture the degree of heterogeneity|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:23:14+00:00|
+|PulseDecay|PulseDecay|Pulse decay|-|Method designed for low permeability rock samples in an as-received state resulting in a relative permeability|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:23:14+00:00|
+|SteadyState|SteadyState|Steady state|-|A physical condition in permeability measurement in which the flow rate of fluid passing through the core sample is steady (no change with time) for a constant applied ∆P at the ends of the sample|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:23:14+00:00|
+|UnsteadyState|UnsteadyState|Unsteady state|-|A physical condition in permeability measurement in which the flow rate of fluid passing through the core sample is not steady (changes with time)|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:23:14+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

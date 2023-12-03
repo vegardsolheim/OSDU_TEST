@@ -33,7 +33,8 @@
         "Description": "Lossy data compression (a general category of methods) eliminates data perceived to be less important or relevant in favor of reducing file size.  Lossy compressions cannot be reversed.",
         "AttributionPublication": "https://pubmed.ncbi.nlm.nih.gov/18244634/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -61,7 +62,8 @@
         "Description": "Java compression archive",
         "AttributionPublication": "http://commons.apache.org/proper/commons-compress/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -101,7 +103,8 @@
         "Description": "A wavelet transform where the discrete-time (sampled) signal is passed through more filters than the discrete wavelet transform (DWT).",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Advanced_Video_Coding",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -129,7 +132,8 @@
         "Description": "Various compression methods employing artifical neural networks (machine learning) applied to layers.",
         "AttributionPublication": "https://library.seg.org/doi/10.1190/1.1440443",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -164,7 +168,8 @@
         "Description": "Archive format that supports lossless data compression",
         "AttributionPublication": "https://en.wikipedia.org/wiki/ARC_(file_format)",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -192,7 +197,8 @@
         "Description": "In digital audio using pulse-code modulation (PCM), bit depth is the number of bits of information in each sample, and it directly corresponds to the resolution of each sample.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Audio_bit_depth",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -220,7 +226,8 @@
         "Description": "In digital audio using pulse-code modulation (PCM), bit depth is the number of bits of information in each sample, and it directly corresponds to the resolution of each sample.",
         "AttributionPublication": "http://help.dugeo.com/m/faq/l/652200-what-should-i-know-about-insight-s-16-bit-data-compression",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -247,7 +254,8 @@
         "Code": "BitResolutionCompression.BitResolutionCompression32BitFloatingPoint",
         "Description": "Dictionary learning has shown to provide representations with high level of sparsity. It stores the shape of the redundant events once, and represents each occurrence of these events with a single sparse coefficient.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -274,7 +282,8 @@
         "Code": "BitResolutionCompression.BitResolutionCompression32BitInteger",
         "Description": "In digital audio using pulse-code modulation (PCM), bit depth is the number of bits of information in each sample, and it directly corresponds to the resolution of each sample.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -301,7 +310,8 @@
         "Code": "BitResolutionCompression.BitResolutionCompression8Bit",
         "Description": "In digital audio using pulse-code modulation (PCM), bit depth is the number of bits of information in each sample, and it directly corresponds to the resolution of each sample.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -328,7 +338,8 @@
         "Code": "BitResolutionCompression.BitResolutionCompression8BitFloatingPoint",
         "Description": "In digital audio using pulse-code modulation (PCM), bit depth is the number of bits of information in each sample, and it directly corresponds to the resolution of each sample.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -368,7 +379,8 @@
         "Description": "LZ77 and LZ78 are the two lossless data compression algorithms published in papers by Abraham Lempel and Jacob Ziv in 1977[1] and 1978...They are both theoretically dictionary coders.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Burrows%E2%80%93Wheeler_transform",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -402,7 +414,8 @@
         "Code": "Lossless.BytePairEncoding",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Byte_pair_encoding",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -437,7 +450,8 @@
         "Description": "ARC is a lossless data compression and archival format. The file format and the program were both called ARC.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Data_differencing",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -472,7 +486,8 @@
         "Description": "LPC is a method used mostly in audio signal processing and speech processing for representing the spectral envelope of a digital signal of speech in compressed form, using the information of a linear predictive model.",
         "AttributionPublication": "https://onepetro.org/SEGAM/proceedings-abstract/SEG19/4-SEG19/D043S112R004/105628",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -500,7 +515,8 @@
         "Description": "A lossy data compression framework based on an approximate two-dimensional (2D) pattern matching (2D-PMC) extension of the Lempel-Ziv (1977, 1978) lossless scheme.",
         "AttributionPublication": "https://www.earthdoc.org/content/papers/10.3997/2214-4609.202034036",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -535,7 +551,8 @@
         "Description": "A data differencing algorithm takes as input source data and target data, and produces difference data such that given the source data and the difference data, one can reconstruct the target data",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Discrete_cosine_transform",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -570,7 +587,8 @@
         "Description": "Compression and decompression file format",
         "AttributionPublication": "http://commons.apache.org/proper/commons-compress/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -598,7 +616,8 @@
         "Description": "A simple form of data compression in which the most common pair of consecutive bytes of data is replaced with a byte that does not occur within that data.",
         "AttributionPublication": "http://commons.apache.org/proper/commons-compress/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -633,7 +652,8 @@
         "Description": "A dictionary coder, LZ77 maintains a sliding window during compression.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/LZ77_and_LZ78",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -673,7 +693,8 @@
         "Description": "SBC is any form of transform coding that breaks a signal into a number of different frequency bands, typically by using a fast Fourier transform, and encodes each one independently. This decomposition is often the first step in data compression for audio and video signals.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Linear_predictive_coding",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -700,7 +721,8 @@
         "Code": "Lossless",
         "Description": "BWT rearranges a character string into runs of similar characters. The process is reversible.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -727,7 +749,8 @@
         "Code": "Lossy",
         "Description": "Lossless data compression\u00a0algorithms\u00a0use statistical data redundancy\u00a0to represent data without losing any\u00a0information, so that the process is reversible.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -767,7 +790,8 @@
         "Description": "Conceptually, LZ78 decompression could allow random access to the input if the entire dictionary were known in advance. However, in practice the dictionary is created during encoding and decoding by creating a new phrase whenever a token is output",
         "AttributionPublication": "https://en.wikipedia.org/wiki/LZ77_and_LZ78",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -807,7 +831,8 @@
         "Description": "DCT expresses a finite sequence of data points in terms of a sum of cosine functions oscillating at different frequencies. The DCT, first proposed by Nasir Ahmed in 1972, is a widely used transformation technique in signal processing and data compression",
         "AttributionPublication": "https://en.wikipedia.org/wiki/LZ77_and_LZ78",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -842,7 +867,8 @@
         "Description": "In digital audio using pulse-code modulation (PCM), bit depth is the number of bits of information in each sample, and it directly corresponds to the resolution of each sample.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Sub-band_coding",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -877,7 +903,8 @@
         "Description": "Compression of the signal in the time domain",
         "AttributionPublication": "https://library.seg.org/doi/10.1190/1.1440443",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -917,7 +944,8 @@
         "Description": "A class of Fourier transforms.",
         "AttributionPublication": "https://www.ep.total.com/en/innovations/best-innovators-2019/using-wavelet-packet-compression-seismic-data",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -952,7 +980,8 @@
         "Description": "Compression and decompression file format",
         "AttributionPublication": "http://commons.apache.org/proper/commons-compress/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -988,7 +1017,8 @@
         "Description": "Lossy data compression (a general category of methods) eliminates data perceived to be less important or relevant in favor of reducing file size.  Lossy compressions cannot be reversed.",
         "AttributionPublication": "https://pubmed.ncbi.nlm.nih.gov/18244634/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -1017,7 +1047,8 @@
         "Description": "Java compression archive",
         "AttributionPublication": "http://commons.apache.org/proper/commons-compress/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -1046,7 +1077,8 @@
         "AttributionPublication": "https://library.seg.org/doi/10.1190/1.1440443",
         "AttributionAuthority": "PPDM Association",
         "Code": "Analogous Time-domain",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -1075,7 +1107,8 @@
         "AttributionPublication": "https://en.wikipedia.org/wiki/Audio_bit_depth",
         "AttributionAuthority": "PPDM Association",
         "Code": "Bit Resolution Compression",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -1104,7 +1137,8 @@
         "Description": "In digital audio using pulse-code modulation (PCM), bit depth is the number of bits of information in each sample, and it directly corresponds to the resolution of each sample.",
         "AttributionPublication": "http://help.dugeo.com/m/faq/l/652200-what-should-i-know-about-insight-s-16-bit-data-compression",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -1132,7 +1166,8 @@
         "InactiveIndicator": true,
         "Description": "Dictionary learning has shown to provide representations with high level of sparsity. It stores the shape of the redundant events once, and represents each occurrence of these events with a single sparse coefficient.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -1160,7 +1195,8 @@
         "InactiveIndicator": true,
         "Description": "In digital audio using pulse-code modulation (PCM), bit depth is the number of bits of information in each sample, and it directly corresponds to the resolution of each sample.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -1188,7 +1224,8 @@
         "InactiveIndicator": true,
         "Description": "In digital audio using pulse-code modulation (PCM), bit depth is the number of bits of information in each sample, and it directly corresponds to the resolution of each sample.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -1216,7 +1253,8 @@
         "InactiveIndicator": true,
         "Description": "In digital audio using pulse-code modulation (PCM), bit depth is the number of bits of information in each sample, and it directly corresponds to the resolution of each sample.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -1245,7 +1283,8 @@
         "Description": "LZ77 and LZ78 are the two lossless data compression algorithms published in papers by Abraham Lempel and Jacob Ziv in 1977[1] and 1978...They are both theoretically dictionary coders.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Burrows%E2%80%93Wheeler_transform",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -1281,7 +1320,8 @@
         "Description": "A data differencing algorithm takes as input source data and target data, and produces difference data such that given the source data and the difference data, one can reconstruct the target data",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Discrete_cosine_transform",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -1317,7 +1357,8 @@
         "Description": "Compression and decompression file format",
         "AttributionPublication": "http://commons.apache.org/proper/commons-compress/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -1346,7 +1387,8 @@
         "Description": "A simple form of data compression in which the most common pair of consecutive bytes of data is replaced with a byte that does not occur within that data.",
         "AttributionPublication": "http://commons.apache.org/proper/commons-compress/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -1382,7 +1424,8 @@
         "Description": "A dictionary coder, LZ77 maintains a sliding window during compression.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/LZ77_and_LZ78",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -1418,7 +1461,8 @@
         "Description": "In digital audio using pulse-code modulation (PCM), bit depth is the number of bits of information in each sample, and it directly corresponds to the resolution of each sample.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Sub-band_coding",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     },
     {
@@ -1454,7 +1498,8 @@
         "AttributionPublication": "https://library.seg.org/doi/10.1190/1.1440443",
         "AttributionAuthority": "PPDM Association",
         "Code": "Walsh Transform",
-        "Source": "Workbook Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
       }
     }
   ]

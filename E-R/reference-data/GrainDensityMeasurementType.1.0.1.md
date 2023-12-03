@@ -130,8 +130,8 @@ The type of measurement used to calculate the mass of solid material within a sa
 
 # Reference Values for GrainDensityMeasurementType.1.0.1
 
-* Status: Unknown
-* Governance: Unknown
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Grain Density Measurement Type**", PPDM Table Name "**WELL_CORE_SAMPLE_ANAL**"
   * [PPDM Association "Grain_Density_Measurement_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Grain_Density_Measurement_Type)
 * The table below shows all 2 values in the reference-values repository's manifest.
@@ -139,8 +139,8 @@ The type of measurement used to calculate the mass of solid material within a sa
 
 |`id` with prefix `namespace:reference-data--GrainDensityMeasurementType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|BoylesLaw|BoylesLaw|Boyles law|-|Grain density is calculated by using the expansion of gas and Boyle&#x27;s law to determine the grain volume and a scale for mass.|PPDM Association|Workbook Resources/PPDM/Cache/GrainDensityMeasurementType.1.0.1.xlsx; commit SHA .|2023-04-22T08:51:00+00:00|
-|Buoyancy|Buoyancy|Buoyancy|-|A technique for measuring the bulk volume of a core sample by submerging it in a bath of mercury or other liquid and observing the increase in weight of the bath, following Archimedes principle.|PPDM Association|Workbook Resources/PPDM/Cache/GrainDensityMeasurementType.1.0.1.xlsx; commit SHA .|2023-04-22T08:51:00+00:00|
+|BoylesLaw|BoylesLaw|Boyles law|-|Grain density is calculated by using the expansion of gas and Boyle&#x27;s law to determine the grain volume and a scale for mass.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:20:22+00:00|
+|Buoyancy|Buoyancy|Buoyancy|-|A technique for measuring the bulk volume of a core sample by submerging it in a bath of mercury or other liquid and observing the increase in weight of the bath, following Archimedes principle.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:20:22+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

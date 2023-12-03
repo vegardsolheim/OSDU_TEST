@@ -25,7 +25,8 @@
         "Code": "Gas",
         "Description": "The property of rock samples that allows the passage of a gas (air, nitrogen, or helium) through the body in the presence of a differential pressure and usually should be corrected for non-Darcy effects.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:23:14+00:00"
       }
     },
     {
@@ -52,7 +53,8 @@
         "Code": "Klinkenberg",
         "Description": "Slippage-corrected gas permeability by either several measurements of gas permeability at different mean pressure and extrapolation to infinite pressure or measuring one single gas permeability and using a empirical correlation (e.g., Jones, 1987)",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:23:14+00:00"
       }
     },
     {
@@ -79,7 +81,8 @@
         "Code": "Probe",
         "Description": "(Or Profile) Highly resolved measurements of permeability which is performed on slabbed cores especially in formations where conventional plug analysis cannot adequately capture the degree of heterogeneity",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:23:14+00:00"
       }
     },
     {
@@ -106,7 +109,8 @@
         "Code": "SteadyState",
         "Description": "A physical condition in permeability measurement in which the flow rate of fluid passing through the core sample is steady (no change with time) for a constant applied \u2206P at the ends of the sample",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:23:14+00:00"
       }
     },
     {
@@ -133,7 +137,8 @@
         "Code": "UnsteadyState",
         "Description": "A physical condition in permeability measurement in which the flow rate of fluid passing through the core sample is not steady (changes with time)",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:23:14+00:00"
       }
     },
     {
@@ -160,7 +165,8 @@
         "Code": "PulseDecay",
         "Description": "Method designed for low permeability rock samples in an as-received state resulting in a relative permeability",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:23:14+00:00"
       }
     },
     {
@@ -187,7 +193,8 @@
         "Code": "PressureDecay",
         "Description": "A type of unsteady state gas permeability technique resulting in a maximum permeability to gas in crushed rock samples",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:23:14+00:00"
       }
     }
   ]

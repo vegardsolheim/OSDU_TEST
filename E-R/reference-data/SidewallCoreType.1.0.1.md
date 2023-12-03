@@ -132,8 +132,8 @@ A type of sidewall core based on the method of collection.
 
 # Reference Values for SidewallCoreType.1.0.1
 
-* Status: Unknown
-* Governance: Unknown
+* Status: Published by PPDM
+* Governance: FIXED, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Sidewall Core Type**"
   * [PPDM Association "Sidewall_Core_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Sidewall_Core_Type)
 * The table below shows all 3 values in the reference-values repository's manifest.
@@ -141,9 +141,9 @@ A type of sidewall core based on the method of collection.
 
 |`id` with prefix `namespace:reference-data--SidewallCoreType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Percussion|Percussion|Percussion|-|A hollow, retrievable, cylindrical bullet is shot into the borehole wall and retrieved with the rock sample inside.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PSWC",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook Resources/PPDM/Cache/SidewallCoreType.1.0.1.xlsx; commit SHA .|2023-02-03T13:18:21+00:00|
-|Pressurized|Pressurized|Pressurized|-|A rotary sidewall core brought to surface at reservoir pressure.|-|PPDM Association|Workbook Resources/PPDM/Cache/SidewallCoreType.1.0.1.xlsx; commit SHA .|2023-02-03T13:18:21+00:00|
-|Rotary|Rotary|Rotary|-|A diamond-tipped drill cuts a plug from the borehole wall. The drill and sample are retracted into the body of the tool.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"RSWC",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook Resources/PPDM/Cache/SidewallCoreType.1.0.1.xlsx; commit SHA .|2023-02-03T13:18:21+00:00|
+|Percussion|Percussion|Percussion|-|A hollow, retrievable, cylindrical bullet is shot into the borehole wall and retrieved with the rock sample inside.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PSWC",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:13:36+00:00|
+|Pressurized|Pressurized|Pressurized|-|A rotary sidewall core brought to surface at reservoir pressure.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:13:36+00:00|
+|Rotary|Rotary|Rotary|-|A diamond-tipped drill cuts a plug from the borehole wall. The drill and sample are retracted into the body of the tool.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"RSWC",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:13:36+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
