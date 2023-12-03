@@ -75,6 +75,7 @@ class PPDMLists(object):
     __PATH = 'Path'
     __OPEN_FILE = '~$'
     __PPDM_XLSX_LOOKUP = {}
+    __PPDM_INVENTORY = {}
     VERY_OLD = '2020-01-01T00:00:00+00:00'
     PPDM_CACHE_PATH = os.path.join(Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,
                                    __PPDM, __CACHE)
@@ -106,6 +107,7 @@ class PPDMLists(object):
             self.__parse_wb(ppdm_workbook)
             self.__download()
             Utility.save_json(self.__inventory, PPDMLists.PPDM_LIST_JSON_PATH)
+            PPDMLists.__PPDM_INVENTORY = self.__inventory
             Logger.stage_info_pop()
 
     def __clean_cache(self, force: bool):
@@ -241,10 +243,27 @@ class PPDMLists(object):
         return PPDMLists.VERY_OLD
 
     @staticmethod
-    def number_of_ppdm_lists() -> int:
-        if PPDMLists.__PPDM_XLSX_LOOKUP:
-            return len(PPDMLists.__PPDM_XLSX_LOOKUP)
+    def __load_inventory() -> dict[str, dict]:
+        if PPDMLists.__PPDM_INVENTORY:
+            return PPDMLists.__PPDM_INVENTORY
         if os.path.isfile(PPDMLists.PPDM_LIST_JSON_PATH):
-            inventory = Utility.load_json(PPDMLists.PPDM_LIST_JSON_PATH)
+            PPDMLists.__PPDM_INVENTORY = Utility.load_json(PPDMLists.PPDM_LIST_JSON_PATH)
+            return PPDMLists.__PPDM_INVENTORY
+        return {}
+
+    @staticmethod
+    def number_of_ppdm_lists() -> int:
+        if inventory := PPDMLists.__load_inventory():
             return len(inventory)
         return 100  # guess a number
+
+    @staticmethod
+    def ppdm_list_info_dict() -> dict[str, PPDMList]:
+        result = {}
+        inventory = PPDMLists.__load_inventory()
+        for row_dict in inventory.values():
+            if wb := row_dict.get(PPDMLists.__WORKBOOK):
+                info = PPDMList(row_dict.get(PPDMLists.__WORKBOOK), row_dict.get(PPDMLists.__PATH),
+                                row_dict.get(PPDMLists.__LUP), row_dict.get(PPDMLists.__URL))
+                result[wb.replace(Constants.EXCEL_EXTENSION, '')] = info
+        return result

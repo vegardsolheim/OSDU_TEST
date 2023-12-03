@@ -1833,7 +1833,7 @@ class ManifestGenerator(object):
         old_rel_path, new_rel_path = self.__get_relative_paths(current_path)
         if new_rel_path.startswith(PPDMLists.PPDM_CACHE_PATH):  # special handling for PPDM cached workbooks
             record[RvConstants.SYS_DATA][RvConstants.DATA_SOURCE] = RvConstants.DATA_SOURCE_FMT.format(
-                'curated by PPDM', 'Workbook not committed')
+                'curated by PPDM', '- No SHA (Workbook not committed)')
             xlsx_name = os.path.basename(new_rel_path)
             record[RvConstants.SYS_DATA][RvConstants.COMMIT_DATE] = PPDMLists.get_last_update_date(xlsx_name)
         elif not src[:-1].endswith(GitScanner.NO_SHA) or always_set_source:

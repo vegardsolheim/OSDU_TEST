@@ -126,7 +126,7 @@ class PPDMWorkbook(object):
     ALIAS = HDR[3]
     NAME4 = HDR[4]
     PARENT = HDR[6]
-    DESCRIPTION = HDR[7]
+    DESCRIPTION = 'Description'
     SOURCE = HDR[8]
     RESOURCE = HDR[9]
     LAST_UPDATED = HDR[10]
