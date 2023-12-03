@@ -10,7 +10,6 @@ The chief purpose or reason for adding a substance to a fluid used in a downhole
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [AdditiveRole.1.0.0.xlsx](../../ReferenceValues/Published/AdditiveRole.1.0.0.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--AdditiveRole:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--AdditiveRole.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-AdditiveRole.1.0.0.xlsx](../../Proposals/reference-data/schema-AdditiveRole.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AdditiveRole.1.0.0.json](../../Authoring/reference-data/AdditiveRole.1.0.0.json)
@@ -130,14 +129,13 @@ The chief purpose or reason for adding a substance to a fluid used in a downhole
 
 # Reference Values for AdditiveRole.1.0.0
 
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Additive Role**"
   * [PPDM Association "Additive_Role" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Additive_Role)
-  * [PPDM Association "oil-gas-reference-materials.html" URL _(Requires a PPDM member or guest account)_](https://ihsmarkit.com/products/oil-gas-reference-materials.html)
+  * [Additional External Reference oil-gas-reference-materials.html](https://ihsmarkit.com/products/oil-gas-reference-materials.html)
 * The table below shows all 84 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [AdditiveRole](../../ReferenceValues/Manifests/reference-data/OPEN/AdditiveRole.1.0.0.json).
-* Link to the reference value workbook for &rarr; [AdditiveRole.1.0.0.xlsx](../../ReferenceValues/Published/AdditiveRole.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--AdditiveRole:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

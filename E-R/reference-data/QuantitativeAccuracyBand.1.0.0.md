@@ -10,7 +10,6 @@ A number to express the proximity of a measurement to the true value.
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [QuantitativeAccuracyBand.1.0.0.xlsx](../../ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--QuantitativeAccuracyBand.1.0.0.md)
 * **Migration Guide (M18)** [`osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`](../../Guides/MigrationGuides/M18/QuantitativeAccuracyBand.1.0.0.md)
 * Link to &rarr; [Authoring Schema QuantitativeAccuracyBand.1.0.0.json](../../Authoring/reference-data/QuantitativeAccuracyBand.1.0.0.json)
@@ -121,13 +120,12 @@ A number to express the proximity of a measurement to the true value.
 
 # Reference Values for QuantitativeAccuracyBand.1.0.0
 
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Quantitative Accuracy Band**", PPDM Table Name "**R_PPDM_QC_QUALITY**"
   * [PPDM Association "Quantitative_Accuracy_Band" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantitative_Accuracy_Band)
 * The table below shows all 37 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [QuantitativeAccuracyBand](../../ReferenceValues/Manifests/reference-data/OPEN/QuantitativeAccuracyBand.1.0.0.json).
-* Link to the reference value workbook for &rarr; [QuantitativeAccuracyBand.1.0.0.xlsx](../../ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--QuantitativeAccuracyBand:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

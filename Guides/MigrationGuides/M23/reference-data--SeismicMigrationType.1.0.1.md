@@ -30,8 +30,8 @@ Changes between [osdu:wks:reference-data--SeismicMigrationType:1.0.1](../../../E
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook SeismicMigrationType.1.0.1.xlsx](../../../ReferenceValues/Resources/PPDM/Cache/SeismicMigrationType.1.0.1.xlsx)
-* [Manifest record SeismicMigrationType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicMigrationType.1.0.1.json)
+* &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Migration_Method)
+* &rarr; [Manifest record SeismicMigrationType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicMigrationType.1.0.1.json)
 
 [Back to TOC](#TOC)
 

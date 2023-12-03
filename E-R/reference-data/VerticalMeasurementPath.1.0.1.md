@@ -10,7 +10,6 @@ The type of distance of a point relative to a defined reference point.
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [VerticalMeasurementPath.1.0.1.xlsx](../../ReferenceValues/Published/VerticalMeasurementPath.1.0.1.xlsx)
 * **Migration Guide (M23)** [`osdu:wks:reference-data--VerticalMeasurementPath:1.0.1`](../../Guides/MigrationGuides/M23/reference-data--VerticalMeasurementPath.1.0.1.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--VerticalMeasurementPath:1.0.1`](../../Guides/MigrationGuides/M22/reference-data--VerticalMeasurementPath.1.0.1.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--VerticalMeasurementPath:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--VerticalMeasurementPath.1.0.1.md)
@@ -124,13 +123,12 @@ The type of distance of a point relative to a defined reference point.
 
 # Reference Values for VerticalMeasurementPath.1.0.1
 
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Well Depth Measurement Type**"
   * [PPDM Association "Well_Depth_Measurement_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Depth_Measurement_Type)
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [VerticalMeasurementPath](../../ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementPath.1.0.1.json).
-* Link to the reference value workbook for &rarr; [VerticalMeasurementPath.1.0.1.xlsx](../../ReferenceValues/Published/VerticalMeasurementPath.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--VerticalMeasurementPath:`|Code|Name|Alias|Description|NameAlias|AttributionPublication|AttributionAuthority|Source|InactiveIndicator|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

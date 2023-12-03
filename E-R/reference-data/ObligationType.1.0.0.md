@@ -10,7 +10,6 @@ An article or clause [OSDU calls this Obligation Type] that introduces a conditi
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: LOCAL
-* Reference value workbook [ObligationType.1.0.0.xlsx](../../ReferenceValues/Published/ObligationType.1.0.0.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--ObligationType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--ObligationType.1.0.0.md)
 * Link to &rarr; [Authoring Schema ObligationType.1.0.0.json](../../Authoring/reference-data/ObligationType.1.0.0.json)
 * Link to &rarr; [Generated Schema ObligationType.1.0.0.json](../../Generated/reference-data/ObligationType.1.0.0.json)
@@ -120,13 +119,12 @@ An article or clause [OSDU calls this Obligation Type] that introduces a conditi
 
 # Reference Values for ObligationType.1.0.0
 
-* Status: Published
-* Governance: LOCAL
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Contract Clause Type**", PPDM List Name "**Contract Provision Condition**", PPDM Table Name "**R_CONT_PROVISION_TYPE**"
   * [PPDM Association "Contract_Provision_Condition" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract_Provision_Condition)
 * The table below shows all 20 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ObligationType](../../ReferenceValues/Manifests/reference-data/LOCAL/ObligationType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ObligationType.1.0.0.xlsx](../../ReferenceValues/Published/ObligationType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ObligationType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -10,7 +10,6 @@ The general geometrical layout of sources and receivers in a seismic acquisition
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [SeismicGeometryType.1.0.2.xlsx](../../ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--SeismicGeometryType:1.0.2`](../../Guides/MigrationGuides/M20/reference-data--SeismicGeometryType.1.0.2.md)
 * **Migration Guide (M19)** [`osdu:wks:reference-data--SeismicGeometryType:1.0.1` &rarr; `osdu:wks:reference-data--SeismicGeometryType:1.0.2`](../../Guides/MigrationGuides/M19/reference-data--SeismicGeometryType.1.0.1.md)
 * Link to &rarr; Proposal workbook [schema-SeismicGeometryType.1.0.2.xlsx](../../Proposals/reference-data/schema-SeismicGeometryType.1.0.2.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -132,13 +131,12 @@ The general geometrical layout of sources and receivers in a seismic acquisition
 
 # Reference Values for SeismicGeometryType.1.0.2
 
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Geometry Type**", PPDM Table Name "**R_SEIS_DIMENSION**"
   * [PPDM Association "Seismic_Geometry_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Geometry_Type)
 * The table below shows all 8 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicGeometryType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicGeometryType.1.0.2.json).
-* Link to the reference value workbook for &rarr; [SeismicGeometryType.1.0.2.xlsx](../../ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicGeometryType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

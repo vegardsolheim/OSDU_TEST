@@ -29,8 +29,8 @@ Changes between [osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0](../
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook PermeabilityMeasurementType.1.0.0.xlsx](../../../ReferenceValues/Resources/PPDM/Cache/PermeabilityMeasurementType.1.0.0.xlsx)
-* [Manifest record PermeabilityMeasurementType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/PermeabilityMeasurementType.1.0.0.json)
+* &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Permeability_Measurement_Method)
+* &rarr; [Manifest record PermeabilityMeasurementType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/PermeabilityMeasurementType.1.0.0.json)
 
 [Back to TOC](#TOC)
 

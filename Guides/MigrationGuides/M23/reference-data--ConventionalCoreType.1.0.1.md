@@ -24,8 +24,8 @@ Changes between [osdu:wks:reference-data--ConventionalCoreType:1.0.1](../../../E
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook ConventionalCoreType.1.0.1.xlsx](../../../ReferenceValues/Resources/PPDM/Cache/ConventionalCoreType.1.0.1.xlsx)
-* [Manifest record ConventionalCoreType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/FIXED/ConventionalCoreType.1.0.1.json)
+* &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Conventional_Core_Type)
+* &rarr; [Manifest record ConventionalCoreType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/FIXED/ConventionalCoreType.1.0.1.json)
 
 [Back to TOC](#TOC)
 

@@ -10,7 +10,6 @@ A kind of document, record or other publication containing the terms of an agree
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [AgreementType.1.0.0.xlsx](../../ReferenceValues/Published/AgreementType.1.0.0.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--AgreementType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--AgreementType.1.0.0.md)
 * Link to &rarr; [Authoring Schema AgreementType.1.0.0.json](../../Authoring/reference-data/AgreementType.1.0.0.json)
 * Link to &rarr; [Generated Schema AgreementType.1.0.0.json](../../Generated/reference-data/AgreementType.1.0.0.json)
@@ -120,13 +119,12 @@ A kind of document, record or other publication containing the terms of an agree
 
 # Reference Values for AgreementType.1.0.0
 
-* Status: Published
-* Governance: LOCAL
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Agreement Type**", PPDM List Name "**Contract Type**", PPDM Table Name "**R_CONT_TYPE**"
   * [PPDM Association "Contract_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract_Type)
 * The table below shows all 80 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [AgreementType](../../ReferenceValues/Manifests/reference-data/LOCAL/AgreementType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [AgreementType.1.0.0.xlsx](../../ReferenceValues/Published/AgreementType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--AgreementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|AttributionPublication|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

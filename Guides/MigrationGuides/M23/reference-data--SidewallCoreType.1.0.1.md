@@ -24,8 +24,8 @@ Changes between [osdu:wks:reference-data--SidewallCoreType:1.0.1](../../../E-R/r
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook SidewallCoreType.1.0.1.xlsx](../../../ReferenceValues/Resources/PPDM/Cache/SidewallCoreType.1.0.1.xlsx)
-* [Manifest record SidewallCoreType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.0.1.json)
+* &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Sidewall_Core_Type)
+* &rarr; [Manifest record SidewallCoreType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.0.1.json)
 
 [Back to TOC](#TOC)
 

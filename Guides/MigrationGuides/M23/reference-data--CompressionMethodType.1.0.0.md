@@ -69,8 +69,8 @@ Changes between [osdu:wks:reference-data--CompressionMethodType:1.0.0](../../../
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook CompressionMethodType.1.0.0.xlsx](../../../ReferenceValues/Resources/PPDM/Cache/CompressionMethodType.1.0.0.xlsx)
-* [Manifest record CompressionMethodType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/CompressionMethodType.1.0.0.json)
+* &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Compression_Method)
+* &rarr; [Manifest record CompressionMethodType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/CompressionMethodType.1.0.0.json)
 
 [Back to TOC](#TOC)
 

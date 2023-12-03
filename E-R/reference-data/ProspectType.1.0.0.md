@@ -10,7 +10,6 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [ProspectType.1.0.0.xlsx](../../ReferenceValues/Published/ProspectType.1.0.0.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--ProspectType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--ProspectType.1.0.0.md)
 * Link to &rarr; [Authoring Schema ProspectType.1.0.0.json](../../Authoring/reference-data/ProspectType.1.0.0.json)
 * Link to &rarr; [Generated Schema ProspectType.1.0.0.json](../../Generated/reference-data/ProspectType.1.0.0.json)
@@ -120,13 +119,12 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 
 # Reference Values for ProspectType.1.0.0
 
-* Status: Published
-* Governance: LOCAL
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Prospect Type**"
   * [PPDM Association "Prospect_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Prospect_Type)
 * The table below shows all 23 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ProspectType](../../ReferenceValues/Manifests/reference-data/LOCAL/ProspectType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ProspectType.1.0.0.xlsx](../../ReferenceValues/Published/ProspectType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ProspectType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|AttributionPublication|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

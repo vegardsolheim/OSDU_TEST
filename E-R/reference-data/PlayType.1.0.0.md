@@ -10,7 +10,6 @@ Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discove
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [PlayType.1.0.0.xlsx](../../ReferenceValues/Published/PlayType.1.0.0.xlsx)
 * **Migration Guide (M23)** [`osdu:wks:reference-data--PlayType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--PlayType.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--PlayType:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--PlayType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--PlayType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--PlayType.1.0.0.md)
@@ -133,14 +132,13 @@ Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discove
 
 # Reference Values for PlayType.1.0.0
 
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Play Type**", PPDM Alias/Alternate Name "**Resource Play Type**", PPDM List Name "**Well Play Type**", PPDM Table Name "**R_WELL_STATUS**"
   * [PPDM Association "Well_Play_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Play_Type)
   * [PPDM Association "Well_Status_Classification" URL _(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)
 * The table below shows all 14 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [PlayType](../../ReferenceValues/Manifests/reference-data/OPEN/PlayType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [PlayType.1.0.0.xlsx](../../ReferenceValues/Published/PlayType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--PlayType:`|Code|Name|Alias|Description|NameAlias|AttributionPublication|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

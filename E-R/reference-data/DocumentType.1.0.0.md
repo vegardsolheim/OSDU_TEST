@@ -10,7 +10,6 @@ A piece of printed or electronic material containing communication or evidence t
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [DocumentType.1.0.0.xlsx](../../ReferenceValues/Published/DocumentType.1.0.0.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--DocumentType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--DocumentType.1.0.0.md)
 * Link to &rarr; [Authoring Schema DocumentType.1.0.0.json](../../Authoring/reference-data/DocumentType.1.0.0.json)
 * Link to &rarr; [Generated Schema DocumentType.1.0.0.json](../../Generated/reference-data/DocumentType.1.0.0.json)
@@ -120,13 +119,12 @@ A piece of printed or electronic material containing communication or evidence t
 
 # Reference Values for DocumentType.1.0.0
 
-* Status: Published
-* Governance: LOCAL
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Document Type**", PPDM Table Name "**R_ITEM_CATEGORY**"
   * [PPDM Association "Document_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Document_Type)
 * The table below shows all 27 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DocumentType](../../ReferenceValues/Manifests/reference-data/LOCAL/DocumentType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DocumentType.1.0.0.xlsx](../../ReferenceValues/Published/DocumentType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--DocumentType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

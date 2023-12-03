@@ -10,7 +10,6 @@ A general category of an enterprise,  government or other industrial group.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [OrganisationType.1.0.0.xlsx](../../ReferenceValues/Published/OrganisationType.1.0.0.xlsx)
 * **Migration Guide (M23)** [`osdu:wks:reference-data--OrganisationType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--OrganisationType.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--OrganisationType:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--OrganisationType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--OrganisationType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--OrganisationType.1.0.0.md)
@@ -122,13 +121,12 @@ A general category of an enterprise,  government or other industrial group.
 
 # Reference Values for OrganisationType.1.0.0
 
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Organisation Type**", PPDM List Name "**Organization Type**", PPDM Table Name "**R_BA_TYPE**"
   * [PPDM Association "Organization_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Organization_Type)
 * The table below shows all 13 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [OrganisationType](../../ReferenceValues/Manifests/reference-data/OPEN/OrganisationType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [OrganisationType.1.0.0.xlsx](../../ReferenceValues/Published/OrganisationType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--OrganisationType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -121,13 +121,12 @@ Direction or orientation associated with the velocity model such as vertical, di
 # Reference Values for VelocityDirectionType.1.0.1
 
 * **Note:** The example records refer to a newer schema version VelocityDirectionType.1.0.1.
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Velocity Direction Type**", PPDM Table Name "**R_VELOCITY_TYPE**"
   * [PPDM Association "Seismic_Velocity_Direction_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Velocity_Direction_Type)
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [VelocityDirectionType](../../ReferenceValues/Manifests/reference-data/OPEN/VelocityDirectionType.1.0.1.json).
-* Link to the reference value workbook for &rarr; [VelocityDirectionType.1.0.1.xlsx](../../ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--VelocityDirectionType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

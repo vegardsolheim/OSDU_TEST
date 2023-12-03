@@ -10,7 +10,6 @@ A scheme for packing data into a smaller digital space.
 * Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [CompressionMethodType.1.0.0.xlsx](../../ReferenceValues/Published/CompressionMethodType.1.0.0.xlsx)
 * **Migration Guide (M23)** [`osdu:wks:reference-data--CompressionMethodType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--CompressionMethodType.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--CompressionMethodType:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--CompressionMethodType.1.0.0.md)
 * Link to &rarr; [Authoring Schema CompressionMethodType.1.0.0.json](../../Authoring/reference-data/CompressionMethodType.1.0.0.json)
@@ -121,13 +120,12 @@ A scheme for packing data into a smaller digital space.
 
 # Reference Values for CompressionMethodType.1.0.0
 
-* Status: Published
-* Governance: LOCAL
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Bit-rate Reduction**", PPDM Alias/Alternate Name "**Data Compression**", PPDM Alias/Alternate Name "**Encoding Type**", PPDM List Name "**Compression Method**", PPDM Table Name "**R_ENCODING_TYPE**"
   * [PPDM Association "Compression_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Compression_Method)
 * The table below shows all 45 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CompressionMethodType](../../ReferenceValues/Manifests/reference-data/LOCAL/CompressionMethodType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CompressionMethodType.1.0.0.xlsx](../../ReferenceValues/Published/CompressionMethodType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CompressionMethodType:`|Code|Name|Alias|Description|NameAlias|AttributionPublication|AttributionAuthority|Source|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

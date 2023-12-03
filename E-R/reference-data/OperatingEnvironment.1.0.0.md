@@ -10,7 +10,6 @@ The geographic environment in which operations occur or data is collected.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [OperatingEnvironment.1.0.0.xlsx](../../ReferenceValues/Published/OperatingEnvironment.1.0.0.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--OperatingEnvironment:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--OperatingEnvironment.1.0.0.md)
 * Link to &rarr; [Authoring Schema OperatingEnvironment.1.0.0.json](../../Authoring/reference-data/OperatingEnvironment.1.0.0.json)
 * Link to &rarr; [Generated Schema OperatingEnvironment.1.0.0.json](../../Generated/reference-data/OperatingEnvironment.1.0.0.json)
@@ -120,13 +119,12 @@ The geographic environment in which operations occur or data is collected.
 
 # Reference Values for OperatingEnvironment.1.0.0
 
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Environment**", PPDM List Name "**Operating Environment**", PPDM Table Name "**R_ENVIRONMENT**"
   * [PPDM Association "Operating_Environment" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Operating_Environment)
 * The table below shows all 12 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [OperatingEnvironment](../../ReferenceValues/Manifests/reference-data/OPEN/OperatingEnvironment.1.0.0.json).
-* Link to the reference value workbook for &rarr; [OperatingEnvironment.1.0.0.xlsx](../../ReferenceValues/Published/OperatingEnvironment.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--OperatingEnvironment:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -121,13 +121,12 @@ Used to describe the type of markers.
 # Reference Values for MarkerType.1.0.1
 
 * **Note:** The example records refer to a newer schema version MarkerType.1.0.1.
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Wellbore Marker Type**", PPDM Table Name "**R_STRAT_TYPE**"
   * [PPDM Association "Wellbore_Marker_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Wellbore_Marker_Type)
 * The table below shows all 12 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [MarkerType](../../ReferenceValues/Manifests/reference-data/OPEN/MarkerType.1.0.1.json).
-* Link to the reference value workbook for &rarr; [MarkerType.1.0.1.xlsx](../../ReferenceValues/Published/MarkerType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--MarkerType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

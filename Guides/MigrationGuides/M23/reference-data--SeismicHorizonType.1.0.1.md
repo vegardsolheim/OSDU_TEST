@@ -24,8 +24,8 @@ Changes between [osdu:wks:reference-data--SeismicHorizonType:1.0.1](../../../E-R
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook SeismicHorizonType.1.0.1.xlsx](../../../ReferenceValues/Resources/PPDM/Cache/SeismicHorizonType.1.0.1.xlsx)
-* [Manifest record SeismicHorizonType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicHorizonType.1.0.1.json)
+* &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Horizon_Type)
+* &rarr; [Manifest record SeismicHorizonType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicHorizonType.1.0.1.json)
 
 [Back to TOC](#TOC)
 

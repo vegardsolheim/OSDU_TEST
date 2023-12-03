@@ -10,7 +10,6 @@ The definition of north in a spatial reference survey. A reference table identif
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [AzimuthReferenceType.1.0.0.xlsx](../../ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--AzimuthReferenceType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--AzimuthReferenceType.1.0.0.md)
 * Link to &rarr; [Authoring Schema AzimuthReferenceType.1.0.0.json](../../Authoring/reference-data/AzimuthReferenceType.1.0.0.json)
 * Link to &rarr; [Generated Schema AzimuthReferenceType.1.0.0.json](../../Generated/reference-data/AzimuthReferenceType.1.0.0.json)
@@ -120,13 +119,12 @@ The definition of north in a spatial reference survey. A reference table identif
 
 # Reference Values for AzimuthReferenceType.1.0.0
 
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Azimuth Reference Type**", PPDM List Name "**Reference North**", PPDM Table Name "**R_NORTH**"
   * [PPDM Association "Reference_North" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Reference_North)
 * The table below shows all 12 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [AzimuthReferenceType](../../ReferenceValues/Manifests/reference-data/OPEN/AzimuthReferenceType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [AzimuthReferenceType.1.0.0.xlsx](../../ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--AzimuthReferenceType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

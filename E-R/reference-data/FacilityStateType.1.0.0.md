@@ -10,7 +10,6 @@ Life Cycle [Facility State Type] is a set of major phases that are significant t
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [FacilityStateType.1.0.0.xlsx](../../ReferenceValues/Published/FacilityStateType.1.0.0.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--FacilityStateType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--FacilityStateType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-FacilityStateType.1.0.0.xlsx](../../Proposals/reference-data/schema-FacilityStateType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FacilityStateType.1.0.0.json](../../Authoring/reference-data/FacilityStateType.1.0.0.json)
@@ -130,13 +129,12 @@ Life Cycle [Facility State Type] is a set of major phases that are significant t
 
 # Reference Values for FacilityStateType.1.0.0
 
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Life Cycle Phases**", PPDM List Name "**Life Cycle**", PPDM Table Name "**R_WELL_STATUS**"
   * [PPDM Association "Life_Cycle" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Life_Cycle)
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FacilityStateType](../../ReferenceValues/Manifests/reference-data/OPEN/FacilityStateType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [FacilityStateType.1.0.0.xlsx](../../ReferenceValues/Published/FacilityStateType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--FacilityStateType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

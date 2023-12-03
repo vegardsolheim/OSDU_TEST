@@ -10,7 +10,6 @@ The assumed direction of the stacking geometry in a velocity model.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU, PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [VelocityDirectionType.1.0.1.xlsx](../../ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--VelocityDirectionType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--VelocityDirectionType.1.0.1.md)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--VelocityDirectionType:1.0.0` &rarr; `osdu:wks:reference-data--VelocityDirectionType:1.0.1`](../../Guides/MigrationGuides/M17/VelocityDirectionType.1.0.0.md)
 * Link to &rarr; [Authoring Schema VelocityDirectionType.1.0.1.json](../../Authoring/reference-data/VelocityDirectionType.1.0.1.json)
@@ -121,13 +120,12 @@ The assumed direction of the stacking geometry in a velocity model.
 
 # Reference Values for VelocityDirectionType.1.0.1
 
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Velocity Direction Type**", PPDM Table Name "**R_VELOCITY_TYPE**"
   * [PPDM Association "Seismic_Velocity_Direction_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Velocity_Direction_Type)
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [VelocityDirectionType](../../ReferenceValues/Manifests/reference-data/OPEN/VelocityDirectionType.1.0.1.json).
-* Link to the reference value workbook for &rarr; [VelocityDirectionType.1.0.1.xlsx](../../ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--VelocityDirectionType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

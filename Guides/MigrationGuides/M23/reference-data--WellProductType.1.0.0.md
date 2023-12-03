@@ -36,8 +36,9 @@ Changes between [osdu:wks:reference-data--WellProductType:1.0.0](../../../E-R/re
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook WellProductType.1.0.0.xlsx](../../../ReferenceValues/Resources/PPDM/Cache/WellProductType.1.0.0.xlsx)
-* [Manifest record WellProductType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/WellProductType.1.0.0.json)
+* &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Product_Type)
+* &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)
+* &rarr; [Manifest record WellProductType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/WellProductType.1.0.0.json)
 
 [Back to TOC](#TOC)
 

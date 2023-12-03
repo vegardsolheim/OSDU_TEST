@@ -10,7 +10,6 @@ A horizontal plane of reference for well depth and elevation measurements.
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [VerticalMeasurementType.1.0.2.xlsx](../../ReferenceValues/Published/VerticalMeasurementType.1.0.2.xlsx)
 * **Migration Guide (M23)** [`osdu:wks:reference-data--VerticalMeasurementType:1.0.2`](../../Guides/MigrationGuides/M23/reference-data--VerticalMeasurementType.1.0.2.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--VerticalMeasurementType:1.0.2`](../../Guides/MigrationGuides/M22/reference-data--VerticalMeasurementType.1.0.2.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--VerticalMeasurementType:1.0.2`](../../Guides/MigrationGuides/M20/reference-data--VerticalMeasurementType.1.0.2.md)
@@ -124,13 +123,12 @@ A horizontal plane of reference for well depth and elevation measurements.
 
 # Reference Values for VerticalMeasurementType.1.0.2
 
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Vertical Measurement Type**", PPDM Alias/Alternate Name "**Zero Depth Point**", PPDM List Name "**Well Datum Type**", PPDM Table Name "**R_VERTICAL_DATUM_TYPE**"
   * [PPDM Association "Well_Datum_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Datum_Type)
 * The table below shows all 55 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [VerticalMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementType.1.0.2.json).
-* Link to the reference value workbook for &rarr; [VerticalMeasurementType.1.0.2.xlsx](../../ReferenceValues/Published/VerticalMeasurementType.1.0.2.xlsx).
 
 |`id` with prefix `namespace:reference-data--VerticalMeasurementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

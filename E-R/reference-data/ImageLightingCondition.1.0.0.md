@@ -131,13 +131,12 @@ The type of lighting conditions captured in the image.
 # Reference Values for ImageLightingCondition.1.0.1
 
 * **Note:** The example records refer to a newer schema version ImageLightingCondition.1.0.1.
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Image Lighting Condition**", PPDM List Name "**Image Lighting Type**"
   * [PPDM Association "Image_Lighting_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Image_Lighting_Type)
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ImageLightingCondition](../../ReferenceValues/Manifests/reference-data/OPEN/ImageLightingCondition.1.0.1.json).
-* Link to the reference value workbook for &rarr; [ImageLightingCondition.1.0.1.xlsx](../../ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ImageLightingCondition:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

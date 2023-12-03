@@ -10,7 +10,6 @@ Name describing the statistic represented by the velocity model such as RMS, Ave
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [VelocityType.1.0.0.xlsx](../../ReferenceValues/Published/VelocityType.1.0.0.xlsx)
 * **Migration Guide (M23)** [`osdu:wks:reference-data--VelocityType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--VelocityType.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--VelocityType:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--VelocityType.1.0.0.md)
 * Link to &rarr; [Authoring Schema VelocityType.1.0.0.json](../../Authoring/reference-data/VelocityType.1.0.0.json)
@@ -121,14 +120,13 @@ Name describing the statistic represented by the velocity model such as RMS, Ave
 
 # Reference Values for VelocityType.1.0.0
 
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Velocity Type**", PPDM Table Name "**R_Velocity_Type**"
   * [PPDM Association "Seismic_Velocity_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Velocity_Type)
-  * [PPDM Association "Dictionary:Velocity" URL _(Requires a PPDM member or guest account)_](https://wiki.seg.org/wiki/Dictionary:Velocity)
+  * [Additional External Reference Dictionary:Velocity](https://wiki.seg.org/wiki/Dictionary:Velocity)
 * The table below shows all 11 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [VelocityType](../../ReferenceValues/Manifests/reference-data/OPEN/VelocityType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [VelocityType.1.0.0.xlsx](../../ReferenceValues/Published/VelocityType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--VelocityType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|NameAlias|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

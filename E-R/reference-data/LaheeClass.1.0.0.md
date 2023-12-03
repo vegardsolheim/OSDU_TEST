@@ -10,7 +10,6 @@ A traditional, commonly accepted, scheme to categorize wells by the general degr
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [LaheeClass.1.0.0.xlsx](../../ReferenceValues/Published/LaheeClass.1.0.0.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--LaheeClass:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--LaheeClass.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-LaheeClass.1.0.0.xlsx](../../Proposals/reference-data/schema-LaheeClass.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema LaheeClass.1.0.0.json](../../Authoring/reference-data/LaheeClass.1.0.0.json)
@@ -130,14 +129,13 @@ A traditional, commonly accepted, scheme to categorize wells by the general degr
 
 # Reference Values for LaheeClass.1.0.0
 
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Lahee Class**", PPDM Table Name "**R_WELL_STATUS**"
   * [PPDM Association "Lahee_Class" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Lahee_Class)
-  * [PPDM Association "index.htm" URL _(Requires a PPDM member or guest account)_](https://www.searchanddiscovery.com/documents/murray/index.htm)
+  * [Additional External Reference index.htm](https://www.searchanddiscovery.com/documents/murray/index.htm)
 * The table below shows all 10 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [LaheeClass](../../ReferenceValues/Manifests/reference-data/OPEN/LaheeClass.1.0.0.json).
-* Link to the reference value workbook for &rarr; [LaheeClass.1.0.0.xlsx](../../ReferenceValues/Published/LaheeClass.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--LaheeClass:`|Code|Name|Alias|Description|NameAlias|AttributionPublication|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

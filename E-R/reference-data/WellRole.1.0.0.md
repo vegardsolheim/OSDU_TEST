@@ -10,7 +10,6 @@ Role [Well Role] is the current purpose, whether planned or actual. If there are
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellRole.1.0.0.xlsx](../../ReferenceValues/Published/WellRole.1.0.0.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--WellRole:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--WellRole.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellRole.1.0.0.xlsx](../../Proposals/reference-data/schema-WellRole.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellRole.1.0.0.json](../../Authoring/reference-data/WellRole.1.0.0.json)
@@ -130,14 +129,13 @@ Role [Well Role] is the current purpose, whether planned or actual. If there are
 
 # Reference Values for WellRole.1.0.0
 
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Role**", PPDM List Name "**Well Role**", PPDM Table Name "**R_WELL_STATUS**"
   * [PPDM Association "Well_Role" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Role)
   * [PPDM Association "Well_Status_Classification" URL _(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)
 * The table below shows all 15 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellRole](../../ReferenceValues/Manifests/reference-data/OPEN/WellRole.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WellRole.1.0.0.xlsx](../../ReferenceValues/Published/WellRole.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellRole:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

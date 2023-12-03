@@ -10,7 +10,6 @@ The light used to illuminate a rock sample.
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [ImageLightingCondition.1.0.1.xlsx](../../ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--ImageLightingCondition:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--ImageLightingCondition.1.0.1.md)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--ImageLightingCondition:1.0.0` &rarr; `osdu:wks:reference-data--ImageLightingCondition:1.0.1`](../../Guides/MigrationGuides/M17/ImageLightingCondition.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ImageLightingCondition.1.0.1.xlsx](../../Proposals/reference-data/schema-ImageLightingCondition.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -131,13 +130,12 @@ The light used to illuminate a rock sample.
 
 # Reference Values for ImageLightingCondition.1.0.1
 
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Image Lighting Condition**", PPDM List Name "**Image Lighting Type**"
   * [PPDM Association "Image_Lighting_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Image_Lighting_Type)
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ImageLightingCondition](../../ReferenceValues/Manifests/reference-data/OPEN/ImageLightingCondition.1.0.1.json).
-* Link to the reference value workbook for &rarr; [ImageLightingCondition.1.0.1.xlsx](../../ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ImageLightingCondition:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -10,7 +10,6 @@ The method to calculate a wellbore path from the discrete station measurements o
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [CalculationMethodType.1.0.0.xlsx](../../ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx)
 * **Migration Guide (M23)** [`osdu:wks:reference-data--CalculationMethodType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--CalculationMethodType.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--CalculationMethodType:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--CalculationMethodType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--CalculationMethodType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--CalculationMethodType.1.0.0.md)
@@ -122,13 +121,12 @@ The method to calculate a wellbore path from the discrete station measurements o
 
 # Reference Values for CalculationMethodType.1.0.0
 
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Calculation Method Type**", PPDM List Name "**Directional Survey Compute Method**", PPDM Table Name "**R_DIR_SRVY_COMPUTE**"
   * [PPDM Association "Directional_Survey_Compute_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Directional_Survey_Compute_Method)
 * The table below shows all 23 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CalculationMethodType](../../ReferenceValues/Manifests/reference-data/OPEN/CalculationMethodType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CalculationMethodType.1.0.0.xlsx](../../ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--CalculationMethodType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|NameAlias|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

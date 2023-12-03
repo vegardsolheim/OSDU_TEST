@@ -10,7 +10,6 @@ Well Business Interest [Well Interest Type] describes whether a company currentl
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellInterestType.1.0.0.xlsx](../../ReferenceValues/Published/WellInterestType.1.0.0.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--WellInterestType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--WellInterestType.1.0.0.md)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--WellInterestType:1.0.0`](../../Guides/MigrationGuides/M12/WellInterestType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellInterestType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellInterestType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -131,14 +130,13 @@ Well Business Interest [Well Interest Type] describes whether a company currentl
 
 # Reference Values for WellInterestType.1.0.0
 
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Business Interest**", PPDM Alias/Alternate Name "**Well Interest Type**", PPDM List Name "**Well Business Interest**", PPDM Table Name "**R_WELL_STATUS**"
   * [PPDM Association "Well_Business_Interest" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Business_Interest)
   * [PPDM Association "Well_Status_Classification" URL _(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)
 * The table below shows all 9 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellInterestType](../../ReferenceValues/Manifests/reference-data/OPEN/WellInterestType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WellInterestType.1.0.0.xlsx](../../ReferenceValues/Published/WellInterestType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellInterestType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

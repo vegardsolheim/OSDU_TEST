@@ -36,8 +36,8 @@ Changes between [osdu:wks:reference-data--CalculationMethodType:1.0.0](../../../
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook CalculationMethodType.1.0.0.xlsx](../../../ReferenceValues/Resources/PPDM/Cache/CalculationMethodType.1.0.0.xlsx)
-* [Manifest record CalculationMethodType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/CalculationMethodType.1.0.0.json)
+* &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Directional_Survey_Compute_Method)
+* &rarr; [Manifest record CalculationMethodType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/CalculationMethodType.1.0.0.json)
 
 [Back to TOC](#TOC)
 

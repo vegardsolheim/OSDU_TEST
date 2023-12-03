@@ -121,13 +121,12 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
 # Reference Values for VelocityAnalysisMethod.1.0.1
 
 * **Note:** The example records refer to a newer schema version VelocityAnalysisMethod.1.0.1.
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Velocity Analysis Method**"
   * [PPDM Association "Velocity_Analysis_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Velocity_Analysis_Method)
 * The table below shows all 9 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [VelocityAnalysisMethod](../../ReferenceValues/Manifests/reference-data/OPEN/VelocityAnalysisMethod.1.0.1.json).
-* Link to the reference value workbook for &rarr; [VelocityAnalysisMethod.1.0.1.xlsx](../../ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--VelocityAnalysisMethod:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|NameAlias|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

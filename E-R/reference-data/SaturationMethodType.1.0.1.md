@@ -10,7 +10,6 @@ The method used to measure water saturation in routine core analysis.
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [SaturationMethodType.1.0.1.xlsx](../../ReferenceValues/Published/SaturationMethodType.1.0.1.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--SaturationMethodType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--SaturationMethodType.1.0.1.md)
 * **Migration Guide (M19)** [`osdu:wks:reference-data--SaturationMethodType:1.0.0` &rarr; `osdu:wks:reference-data--SaturationMethodType:1.0.1`](../../Guides/MigrationGuides/M19/reference-data--SaturationMethodType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SaturationMethodType.1.0.1.xlsx](../../Proposals/reference-data/schema-SaturationMethodType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -131,13 +130,12 @@ The method used to measure water saturation in routine core analysis.
 
 # Reference Values for SaturationMethodType.1.0.1
 
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Saturation Method**"
   * [PPDM Association "Saturation_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Saturation_Method)
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SaturationMethodType](../../ReferenceValues/Manifests/reference-data/OPEN/SaturationMethodType.1.0.1.json).
-* Link to the reference value workbook for &rarr; [SaturationMethodType.1.0.1.xlsx](../../ReferenceValues/Published/SaturationMethodType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SaturationMethodType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

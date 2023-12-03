@@ -10,7 +10,6 @@ The type of measurement used to calculate the mass of solid material within a sa
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [GrainDensityMeasurementType.1.0.1.xlsx](../../ReferenceValues/Published/GrainDensityMeasurementType.1.0.1.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--GrainDensityMeasurementType.1.0.1.md)
 * **Migration Guide (M18)** [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0` &rarr; `osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1`](../../Guides/MigrationGuides/M18/GrainDensityMeasurementType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-GrainDensityMeasurementType.1.0.1.xlsx](../../Proposals/reference-data/schema-GrainDensityMeasurementType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -131,13 +130,12 @@ The type of measurement used to calculate the mass of solid material within a sa
 
 # Reference Values for GrainDensityMeasurementType.1.0.1
 
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Grain Density Measurement Type**", PPDM Table Name "**WELL_CORE_SAMPLE_ANAL**"
   * [PPDM Association "Grain_Density_Measurement_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Grain_Density_Measurement_Type)
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [GrainDensityMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/GrainDensityMeasurementType.1.0.1.json).
-* Link to the reference value workbook for &rarr; [GrainDensityMeasurementType.1.0.1.xlsx](../../ReferenceValues/Published/GrainDensityMeasurementType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--GrainDensityMeasurementType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

@@ -10,7 +10,6 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [DataRuleDimensionType.1.0.0.xlsx](../../ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--DataRuleDimensionType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--DataRuleDimensionType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-DataRuleDimensionType.1.0.0.xlsx](../../Proposals/reference-data/schema-DataRuleDimensionType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DataRuleDimensionType.1.0.0.json](../../Authoring/reference-data/DataRuleDimensionType.1.0.0.json)
@@ -131,13 +130,12 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 
 # Reference Values for DataRuleDimensionType.1.0.0
 
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Data Quality Dimensions**", PPDM Alias/Alternate Name "**Data quality dimensions**", PPDM List Name "**Quality Data Rule Set**", PPDM Table Name "**R_PPDM_RULE_CLASS**"
   * [PPDM Association "Quality_Data_Rule_Set" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quality_Data_Rule_Set)
 * The table below shows all 9 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DataRuleDimensionType](../../ReferenceValues/Manifests/reference-data/OPEN/DataRuleDimensionType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DataRuleDimensionType.1.0.0.xlsx](../../ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--DataRuleDimensionType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

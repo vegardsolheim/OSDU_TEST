@@ -10,7 +10,6 @@ Condition [Well Condition] is the operational state of a well component relative
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellCondition.1.0.0.xlsx](../../ReferenceValues/Published/WellCondition.1.0.0.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--WellCondition:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--WellCondition.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellCondition.1.0.0.xlsx](../../Proposals/reference-data/schema-WellCondition.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellCondition.1.0.0.json](../../Authoring/reference-data/WellCondition.1.0.0.json)
@@ -130,14 +129,13 @@ Condition [Well Condition] is the operational state of a well component relative
 
 # Reference Values for WellCondition.1.0.0
 
-* Status: Published
-* Governance: OPEN
+* Status: Unknown
+* Governance: Unknown
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Condition**", PPDM List Name "**Well Condition**", PPDM Table Name "**R_WELL_STATUS**"
   * [PPDM Association "Well_Condition" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Condition)
   * [PPDM Association "Well_Status_Classification" URL _(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellCondition](../../ReferenceValues/Manifests/reference-data/OPEN/WellCondition.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WellCondition.1.0.0.xlsx](../../ReferenceValues/Published/WellCondition.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellCondition:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

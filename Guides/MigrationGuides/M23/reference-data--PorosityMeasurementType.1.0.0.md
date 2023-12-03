@@ -26,8 +26,8 @@ Changes between [osdu:wks:reference-data--PorosityMeasurementType:1.0.0](../../.
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook PorosityMeasurementType.1.0.0.xlsx](../../../ReferenceValues/Resources/PPDM/Cache/PorosityMeasurementType.1.0.0.xlsx)
-* [Manifest record PorosityMeasurementType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/PorosityMeasurementType.1.0.0.json)
+* &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=%20Porosity_Measurement_Method)
+* &rarr; [Manifest record PorosityMeasurementType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/PorosityMeasurementType.1.0.0.json)
 
 [Back to TOC](#TOC)
 
