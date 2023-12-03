@@ -218,9 +218,7 @@ class RvConstants(object):
         path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
                             RvConstants.RESOURCES, RvConstants.TYPE_MAPPINGS_PATH)
         mappings = Utility.load_json(path) if os.path.exists(path) else {}
-        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                            RvConstants.RESOURCES, RvConstants.PPDM_URL_MAPPINGS_PATH)
-        url_mappings = Utility.load_json(path) if os.path.exists(path) else {}
+        url_mappings = PPDMUtility.get_url_mappings()
         ppdm_urls = []
         ppdm_names = []
         for ppdm_list_name, val_dict in mappings.items():
@@ -236,7 +234,10 @@ class RvConstants(object):
                                     name = url.split('=')[-1]
                                 else:
                                     name = url.split('/')[-1].replace('.aspx', '')
-                                note = RvConstants.PPDM_URL_NOTE_FMT.format(name)
+                                if 'ppdm.org' in url:
+                                    note = RvConstants.PPDM_URL_NOTE_FMT.format(name)
+                                else:
+                                    note = f'Additional External Reference {name}'
                                 link = f'[{note}]({url})'
                                 if link not in ppdm_urls:
                                     ppdm_urls.append(link)
