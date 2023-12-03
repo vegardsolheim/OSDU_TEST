@@ -10,6 +10,7 @@ from typing import Tuple
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
+from Scripts.Progress import Progress
 
 import pathlib
 
@@ -44,10 +45,19 @@ class PPDMList(object):
     def __str__(self):
         return f'{self.workbook}: {self.last_update}'
 
+    @classmethod
+    def from_dict(cls, item: dict[str, str]):
+        workbook = item.get('Workbook', '')
+        path = item.get('Path', '')
+        last_update = item.get('LastUpdate', '')
+        url = item.get('URL', '')
+        return cls(workbook, path, last_update, url)
+
 
 class PPDMLists(object):
     __CACHE = 'Cache'
     __URLS = 'ReferenceValueListURLs'
+    __INVENTORY_XLS = 'InventoryOfLists'
     __PPDM = 'PPDM'
     __PPDM_LISTS = f'PPDM_ReferenceLists{Constants.JSON_EXTENSION}'
     __HDR = ['LIST_NAME', 'LIST_AUTHORITY', 'LIST_SHEET', 'OSDU_OBJECT', 'LAST_UPDATED']
@@ -64,31 +74,47 @@ class PPDMLists(object):
     __WORKBOOK = 'Workbook'
     __PATH = 'Path'
     __OPEN_FILE = '~$'
-    VERY_OLD = '2020-01-01T00:00:00'
-    PPDM_CACHE_PATH = os.path.join(Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES, __PPDM, __CACHE)
+    __PPDM_XLSX_LOOKUP = {}
+    VERY_OLD = '2020-01-01T00:00:00+00:00'
+    PPDM_CACHE_PATH = os.path.join(Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,
+                                   __PPDM, __CACHE)
+    PPDM_LIST_JSON_PATH = os.path.join(Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,
+                                       __PPDM, __URLS, __PPDM_LISTS)
 
-    def __init__(self):
+    def __init__(self, force: bool):
         self.__ok = False
         self.__wb = None
+        self.__force = force
+        PPDMLists.__PPDM_XLSX_LOOKUP = {}  # reset
         self.__cache_path = os.path.join(Constants.SCHEMA_ROOT, PPDMLists.PPDM_CACHE_PATH)
         list_dir = os.path.dirname(self.__cache_path)
         self.__inventory = {}
-        ppdm_workbooks = []
-        candidates = Utility.find_files(None, os.path.join(list_dir, self.__URLS), '*.xls*')
+        candidates = Utility.find_files(None, os.path.join(list_dir, self.__INVENTORY_XLS), '*.xls*')
         self.__name_to_entity_version()
+        ppdm_workbook = ''
+        lup = datetime.fromisoformat(PPDMLists.VERY_OLD).timestamp()
         for candidate in candidates:
-            if not os.path.basename(candidate).startswith(self.__OPEN_FILE):
-                ppdm_workbooks.append(candidate)
-        self.__ok = ppdm_workbooks and len(ppdm_workbooks) == 1
+            if not os.path.basename(candidate).startswith(self.__OPEN_FILE) and os.path.getmtime(candidate) > lup:
+                lup = os.path.getmtime(candidate)
+                ppdm_workbook = candidate
+                self.__ok = True
 
-        if not self.__ok and ppdm_workbooks:
-            msg = '\n...'.join(ppdm_workbooks)
-            msg = f'Error: Multiple PPDM lists found; only one should be present in {list_dir}' + '\n...' + msg
-            Logger.log_error_or_warning(msg)
         if self.__ok:
-            self.__parse_wb(ppdm_workbooks[0])
+            Logger.stage_info_push('PPDM workbook download', True)
+            print(f'PPDM Inventory: {ppdm_workbook} ({datetime.fromtimestamp(lup)})')
+            self.__clean_cache(self.__force)
+            self.__parse_wb(ppdm_workbook)
             self.__download()
-            Utility.save_json(self.__inventory, os.path.join(list_dir, self.__URLS, self.__PPDM_LISTS))
+            Utility.save_json(self.__inventory, PPDMLists.PPDM_LIST_JSON_PATH)
+            Logger.stage_info_pop()
+
+    def __clean_cache(self, force: bool):
+        if force:
+            print('Cleaning PPDM workbook cache...')
+            for candidate in Utility.find_files(None, self.__cache_path, '*.xls*'):
+                os.remove(candidate)
+        Progress.REF_VALUES += 1
+        Progress.set_gauge_reference_values_gauge_values(Progress.REF_VALUES, Progress.REF_VALUES_RANGE)
 
     def __name_to_entity_version(self):
         path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
@@ -127,9 +153,14 @@ class PPDMLists(object):
                 if not os.path.isfile(path) or ppdm_dt > file_dt:
                     print(f'PPDM Downloading {entity_version}')
                     os.makedirs(os.path.dirname(path), exist_ok=True)
+                    Logger.stage_info_push(f'{os.path.basename(path)}', True)
                     urllib.request.urlretrieve(url, path)
+                    Logger.stage_info_pop()
                 else:
                     print(f'PPDM (already up to date): {entity_version}')
+                PPDMLists.__PPDM_XLSX_LOOKUP[os.path.basename(path)] = ppdm_dt.isoformat()
+                Progress.REF_VALUES += 1
+                Progress.set_gauge_reference_values_gauge_values(Progress.REF_VALUES, Progress.REF_VALUES_RANGE)
 
     def __parse_wb(self, file_path: str):
         warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
@@ -198,3 +229,22 @@ class PPDMLists(object):
             return key, row_dict
         return '', {}
 
+    @staticmethod
+    def get_last_update_date(xlsx_workbook: str) -> str:
+        if PPDMLists.__PPDM_XLSX_LOOKUP:
+            return PPDMLists.__PPDM_XLSX_LOOKUP.get(xlsx_workbook, PPDMLists.VERY_OLD)
+        inventory = Utility.load_json(PPDMLists.PPDM_LIST_JSON_PATH)
+        for item in inventory.values():
+            info = PPDMList.from_dict(item)
+            if info.workbook == xlsx_workbook:
+                return datetime.fromisoformat(info.last_update).astimezone(pytz.utc).isoformat()
+        return PPDMLists.VERY_OLD
+
+    @staticmethod
+    def number_of_ppdm_lists() -> int:
+        if PPDMLists.__PPDM_XLSX_LOOKUP:
+            return len(PPDMLists.__PPDM_XLSX_LOOKUP)
+        if os.path.isfile(PPDMLists.PPDM_LIST_JSON_PATH):
+            inventory = Utility.load_json(PPDMLists.PPDM_LIST_JSON_PATH)
+            return len(inventory)
+        return 100  # guess a number

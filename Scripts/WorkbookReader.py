@@ -16,6 +16,9 @@ class PPDMUtility(object):
     RESOURCES = 'Resources'
     PPDM_URL_MAPPINGS_PATH = 'PPDM-URL-Mappings.json'
     TYPE_MAPPINGS_PATH = 'TypeMappings.json'
+    __PPDM_URL_NOTE = 'PPDM Association URL<br>_(Requires a PPDM member or guest account)_'
+    __PPDM_URL_EXT = 'External Reference'
+    __MAPPING_CACHE = {}
 
     def __init__(self):
         pass  # all static
@@ -28,6 +31,7 @@ class PPDMUtility(object):
         for key, value in mapping.items():
             mappings[key] = value
         Utility.save_json(mappings, path, sort_keys=True)
+        PPDMUtility.__MAPPING_CACHE = mappings
 
     @staticmethod
     def add_type_mapping(mapping: dict):
@@ -38,12 +42,15 @@ class PPDMUtility(object):
             if key != 'No PPDM Table':
                 PPDMUtility.__merge_one_mapping_into_mappings(mapping, mappings)
         Utility.save_json(mappings, path, sort_keys=True)
+        PPDMUtility.__MAPPING_CACHE = mappings
 
     @staticmethod
     def get_url_mappings() -> dict:
-        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                            PPDMUtility.RESOURCES, PPDMUtility.PPDM_URL_MAPPINGS_PATH)
-        return Utility.load_json(path) if os.path.exists(path) else {}
+        if not PPDMUtility.__MAPPING_CACHE:
+            path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                                PPDMUtility.RESOURCES, PPDMUtility.PPDM_URL_MAPPINGS_PATH)
+            PPDMUtility.__MAPPING_CACHE = Utility.load_json(path) if os.path.exists(path) else {}
+        return PPDMUtility.__MAPPING_CACHE
 
     @staticmethod
     def base_type(path: str) -> str:
@@ -72,6 +79,18 @@ class PPDMUtility(object):
                 else:
                     existing = mapping
                 mappings[key] = existing
+
+    @staticmethod
+    def url_links_by_wb_name(wb_name: str) -> list[str]:
+        result = []
+        key = wb_name.replace(Constants.EXCEL_EXTENSION, '') if wb_name.endswith(Constants.EXCEL_EXTENSION) else wb_name
+        if key in PPDMUtility.__MAPPING_CACHE:
+            for link in PPDMUtility.__MAPPING_CACHE.get(key, []):
+                if 'ppdm.org' in link:  # only these URLs require the note
+                    result.append(Constants.ARROW_LINK.format(PPDMUtility.__PPDM_URL_NOTE, link.replace(' ', '%20')))
+                else:  # external reference URL
+                    result.append(Constants.ARROW_LINK.format(PPDMUtility.__PPDM_URL_EXT, link.replace(' ', '%20')))
+        return result
 
 
 class PPDMWorkbook(object):
@@ -120,7 +139,6 @@ class PPDMWorkbook(object):
     OSDU = 'OSDU'
     CODE = 'Code'
     NAME = 'Name'
-    DESCRIPTION = 'Description'
     CHANGE_LOG = 'ChangeLog'
     SYS_LAST_UPDATED = 'LastUpdated'
     SYS_UPDATE_MESSAGE = 'UpdateMessage'
@@ -492,9 +510,3 @@ class WorkbookReader(object):
             elif not isinstance(val, str):
                 result = str(val)
         return result
-
-
-if __name__ == '__main__':
-    reader = WorkbookReader('/Users/tomg/PycharmProjects/schema/ReferenceValues/PPDM/Cache/WellboreReason.1.0.1.xlsx',
-                            'A general description of the technical or operational reason for drilling a wellbore.')
-    pass

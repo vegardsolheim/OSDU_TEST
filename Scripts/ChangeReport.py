@@ -20,6 +20,7 @@ from Scripts.ProposalSheet import ProposalSheet
 from Scripts.EntityInfo import EntityInfo
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.MigrationGuideInventory import MigrationGuideInventory
+from Scripts.WorkbookReader import PPDMUtility
 
 
 class MigrationGuide(object):
@@ -506,6 +507,7 @@ class ReferenceValueChanges(object):
     __DELIMITERS = 'DEPRECATED: Please use Code="', '" with Name="', '" instead. '
     SUPERSEDED_PATTERN = '|'.join(map(re.escape, __DELIMITERS))
     NO_CHANGES = 'No change.'
+    __FMT = '* &rarr; [{}]({})'
 
     def __init__(self, mig_md_path: str, superseded_md_path: str):
         path = os.path.basename(os.path.splitext(superseded_md_path)[0])
@@ -618,17 +620,25 @@ class ReferenceValueChanges(object):
         return 'Changes in ' + ', '.join(changes) if changes else ReferenceValueChanges.NO_CHANGES
 
     def __manifest_and_spreadsheet(self, mig_md_path: str, superseded_md_path: str) -> list[str]:
-        fmt = '* [{}]({})'
         result = ['', MigrationGuide.MANIFEST_SPREADSHEET, '']
         wb_name = os.path.basename(os.path.splitext(superseded_md_path)[0])
         if wb_name.startswith('CoordinateReferenceSystem') or wb_name.startswith('CoordinateTransformation'):
             wb_name = os.path.splitext(Constants.OSDU_CRS_CT_CATALOG_XLS)[0]
-        spreadsheet = self.__spreadsheet_path(wb_name)
-        rel_path = pathlib.Path(os.path.relpath(spreadsheet, os.path.dirname(mig_md_path))).as_posix()
-        result.append(fmt.format(f'Reference value workbook {os.path.basename(spreadsheet)}', rel_path))
+        result.extend(self.__speadsheet_link(wb_name, mig_md_path))
         rel_path = pathlib.Path(os.path.relpath(self.__manifest_path, os.path.dirname(mig_md_path))).as_posix()
-        result.append(fmt.format(f'Manifest record {os.path.basename(self.__manifest_path)}', rel_path))
+        result.append(self.__FMT.format(f'Manifest record {os.path.basename(self.__manifest_path)}', rel_path))
         return result
+
+    def __speadsheet_link(self, wb_name: str, mig_md_path: str) -> list[str]:
+        if links := PPDMUtility.url_links_by_wb_name(wb_name):
+            for i, link in enumerate(links):
+                links[i] = '* ' + link
+            return links
+        else:
+            spreadsheet = self.__spreadsheet_path(wb_name)
+            rel_path = pathlib.Path(os.path.relpath(spreadsheet, os.path.dirname(mig_md_path))).as_posix()
+            return [self.__FMT.format(f'Reference value workbook {os.path.basename(spreadsheet)}', rel_path)]
+
 
 
 class ChangeReport(object):
