@@ -129,8 +129,8 @@ Outcome [Well Business Intention Outcome] is the result of attempting to accompl
 
 # Reference Values for WellBusinessIntentionOutcome.1.0.0
 
-* Status: Unknown
-* Governance: Unknown
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Outcome**", PPDM Alias/Alternate Name "**Well Business Intention Outcome**", PPDM List Name "**Well Outcome**", PPDM Table Name "**R_WELL_STATUS**"
   * [PPDM Association "Well_Outcome" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Outcome)
   * [PPDM Association "Well_Status_Classification" URL _(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)
@@ -139,8 +139,8 @@ Outcome [Well Business Intention Outcome] is the result of attempting to accompl
 
 |`id` with prefix `namespace:reference-data--WellBusinessIntentionOutcome:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Achieved|Achieved|Achieved|-|An Outcome of Achieved means that the Business Intention was accomplished.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook Resources/PPDM/Cache/WellBusinessIntentionOutcome.1.0.0.xlsx; commit SHA .|2023-02-05T17:48:53+00:00|
-|Unachieved|Unachieved|Unachieved|-|An Outcome of Unachieved means that the Business Intention was not accomplished.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook Resources/PPDM/Cache/WellBusinessIntentionOutcome.1.0.0.xlsx; commit SHA .|2023-02-05T17:48:53+00:00|
+|Achieved|Achieved|Achieved|-|An Outcome of Achieved means that the Business Intention was accomplished.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:58:59+00:00|
+|Unachieved|Unachieved|Unachieved|-|An Outcome of Unachieved means that the Business Intention was not accomplished.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:58:59+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

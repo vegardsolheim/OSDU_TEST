@@ -32,8 +32,8 @@
         "Code": "Structural.Anticline",
         "Description": "Reservoir is convex-upward sequence of porous rocks capped by a seal (impermeable rock).",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -67,8 +67,8 @@
         "Code": "Stratigraphic.Backreef",
         "Description": "Porous carbonate reservoir behind a reef margin.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -102,8 +102,8 @@
         "Code": "Stratigraphic.Beach",
         "Description": "Reservoir is sand beach on a marine margin.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Code": "Stratigraphic.Channel",
         "Description": "Reservoir is sand fill in a river channel.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -172,8 +172,8 @@
         "Code": "Stratigraphic.DeltaSand",
         "Description": "Reservoir is river deposits at the marine margin.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -208,8 +208,8 @@
         "Description": "Porous reservoir capped by top seal and laterally truncated by sealing fault.",
         "AttributionPublication": "https://project.geo.msu.edu/geogmich/pinnacle_reefs_II.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -243,8 +243,8 @@
         "Code": "Structural.FaultPlane",
         "Description": "Reservoir is porous rock abutting a sealing fault or non-permeable rock across the fault.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -278,8 +278,8 @@
         "Code": "StructuralStratigraphic.HybridTrap",
         "Description": "Prospect involves more than one trapping constraint.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -313,8 +313,8 @@
         "Code": "Unconventional.HydrodynamicTrap",
         "Description": "Hydrocarbons trapped by a flowing aquifer in reservoir.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -348,8 +348,8 @@
         "Code": "Stratigraphic.Pinchout",
         "Description": "Reservoir is porous sand tapering updip into shale.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -383,8 +383,8 @@
         "Code": "Stratigraphic.PinnacleReef",
         "Description": "Isolated carbonate reef in marine shale.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -418,8 +418,8 @@
         "Code": "Stratigraphic.Reef",
         "Description": "Porous carbonate reef",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -453,8 +453,8 @@
         "Code": "Stratigraphic.ReefMargin",
         "Description": "Carbonate reef margin with updip and top seals of marine shale",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -488,8 +488,8 @@
         "Code": "Structural.SaltDome",
         "Description": "Porous rocks deformed and sealed by a salt diapir moving upward through the strata.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -524,8 +524,8 @@
         "Description": "Reservoir is sand bar deposited in a river.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Petroleum_trap#Stratigraphic_trap",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -559,8 +559,8 @@
         "Code": "Unconventional.Shale",
         "Description": "Hydrocarbon-bearing shale requiring specialized unconventional completion methods.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -594,8 +594,8 @@
         "Code": "Stratigraphic.StackedPay",
         "Description": "Multiple hydrocarbon reservoir zones in a thick vertical section.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -629,8 +629,8 @@
         "Code": "Structural.Subsalt",
         "Description": "Reservoir is tilted or deformed porous sediments beneath a salt layer.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -664,8 +664,8 @@
         "Code": "Unconventional.TightSand",
         "Description": "Very low porosity sand requiring specialized unconventional completion methods.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -699,8 +699,8 @@
         "Code": "Stratigraphic.TurbiditeSand",
         "Description": "Reservoir is sand moved by gravity flow down the continental margin and deposited as a sand lens in the basin.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -735,8 +735,8 @@
         "Description": "Reservoir rock is overlain by non-porous sediments deposited after a major gap in the geological time record.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Petroleum_trap#Salt_dome_trap",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -771,8 +771,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"StructuralStratigraphic.Hybrid\" with Name=\"StructuralStratigraphic.Hybrid\" instead. Prospect involves more than one trapping constraint.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     },
     {
@@ -807,8 +807,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"Unconventional.Hydrodynamic\" with Name=\"Unconventional.Hydrodynamic\" instead. Hydrocarbons trapped by a flowing aquifer in reservoir.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/ProspectType.1.0.0.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-09-20T10:53:34+00:00"
       }
     }
   ]

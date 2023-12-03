@@ -25,8 +25,8 @@
         "Code": "PoststackDepth",
         "Description": "Imaging with lateral velocity gradients applied to stacked traces",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/SeismicMigrationType.1.0.1.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:57:04+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Code": "PoststackDepthKirchhoff",
         "Description": "Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/SeismicMigrationType.1.0.1.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:57:04+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Code": "PoststackTime",
         "Description": "Imaging with approximately flat earth assumption applied to stacked traces",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/SeismicMigrationType.1.0.1.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:57:04+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Code": "PoststackTimeKirchhoff",
         "Description": "Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/SeismicMigrationType.1.0.1.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:57:04+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Code": "PrestackDepth",
         "Description": "Imaging with lateral velocity gradients applied to gathers",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/SeismicMigrationType.1.0.1.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:57:04+00:00"
       }
     },
     {
@@ -165,8 +165,8 @@
         "Code": "PrestackDepthKirchhoff",
         "Description": "Imaging with lateral velocity gradients applied to gathers  using Kirchhoff algorithm",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/SeismicMigrationType.1.0.1.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:57:04+00:00"
       }
     },
     {
@@ -193,8 +193,8 @@
         "Code": "PrestackTime",
         "Description": "Imaging with approximately flat earth assumption applied to gathers",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/SeismicMigrationType.1.0.1.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:57:04+00:00"
       }
     },
     {
@@ -221,8 +221,8 @@
         "Code": "PrestackTimeKirchhoff",
         "Description": "Imaging with approximately flat earth assumption applied to gathers using Kirchhoff algorithm",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/SeismicMigrationType.1.0.1.xlsx; commit SHA .",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:57:04+00:00"
       }
     },
     {
@@ -250,7 +250,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"PoststackDepth\" with Name=\"PoststackDepth\" instead. Imaging with lateral velocity gradients applied to stacked traces",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/SeismicMigrationType.1.0.1.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:57:04+00:00"
       }
     },
     {
@@ -278,7 +279,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"PoststackDepthKirchhoff\" with Name=\"PoststackDepthKirchhoff\" instead. Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/SeismicMigrationType.1.0.1.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:57:04+00:00"
       }
     },
     {
@@ -306,7 +308,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"PrestackDepth\" with Name=\"PrestackDepth\" instead. Imaging with lateral velocity gradients applied to gathers",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/SeismicMigrationType.1.0.1.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:57:04+00:00"
       }
     },
     {
@@ -334,7 +337,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"PrestackDepthKirchhoff\" with Name=\"PrestackDepthKirchhoff\" instead. Imaging with lateral velocity gradients applied to gathers  using Kirchhoff algorithm",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/SeismicMigrationType.1.0.1.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:57:04+00:00"
       }
     },
     {
@@ -362,7 +366,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"PrestackTime\" with Name=\"PrestackTime\" instead. Imaging with approximately flat earth assumption applied to gathers",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/SeismicMigrationType.1.0.1.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:57:04+00:00"
       }
     },
     {
@@ -390,7 +395,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"PrestackTimeKirchhoff\" with Name=\"PrestackTimeKirchhoff\" instead. Imaging with approximately flat earth assumption applied to gathers using Kirchhoff algorithm",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/SeismicMigrationType.1.0.1.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:57:04+00:00"
       }
     },
     {
@@ -418,7 +424,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"PoststackTime\" with Name=\"PoststackTime\" instead. Imaging with approximately flat earth assumption applied to stacked traces",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/SeismicMigrationType.1.0.1.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:57:04+00:00"
       }
     },
     {
@@ -446,7 +453,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"PoststackTimeKirchhoff\" with Name=\"PoststackTimeKirchhoff\" instead. Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook Resources/PPDM/Cache/SeismicMigrationType.1.0.1.xlsx; commit SHA ."
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:57:04+00:00"
       }
     }
   ]

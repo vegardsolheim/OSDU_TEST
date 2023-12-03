@@ -130,8 +130,8 @@ The light used to illuminate a rock sample.
 
 # Reference Values for ImageLightingCondition.1.0.1
 
-* Status: Unknown
-* Governance: Unknown
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Image Lighting Condition**", PPDM List Name "**Image Lighting Type**"
   * [PPDM Association "Image_Lighting_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Image_Lighting_Type)
 * The table below shows all 4 values in the reference-values repository's manifest.
@@ -139,10 +139,10 @@ The light used to illuminate a rock sample.
 
 |`id` with prefix `namespace:reference-data--ImageLightingCondition:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CrossPolar|CrossPolar|Cross-polar|-|A process wherein two polarisers with perpendicular orientation to one another are used on the incident and reflected lights.|PPDM Association|Workbook Resources/PPDM/Cache/ImageLightingCondition.1.0.1.xlsx; commit SHA .|2023-03-09T09:47:25+00:00|https://pubmed.ncbi.nlm.nih.gov/29318893/#:~:text=Cross%2Dpolarisation%2C%20with%20regard%20to,are%20otherwise%20invisible%20become%20apparent.|
-|Natural|Natural|Natural|-|Image collected in natural light.|PPDM Association|Workbook Resources/PPDM/Cache/ImageLightingCondition.1.0.1.xlsx; commit SHA .|2023-03-09T09:47:25+00:00|-|
-|UltraViolet|UltraViolet|Ultraviolet|-|Image collected in ultraviolet light, of wavelengths from 10 to 400 nm.|PPDM Association|Workbook Resources/PPDM/Cache/ImageLightingCondition.1.0.1.xlsx; commit SHA .|2023-03-09T09:47:25+00:00|-|
-|White|White|White|-|Image collected in artificial white light.|PPDM Association|Workbook Resources/PPDM/Cache/ImageLightingCondition.1.0.1.xlsx; commit SHA .|2023-03-09T09:47:25+00:00|-|
+|CrossPolar|CrossPolar|Cross-polar|-|A process wherein two polarisers with perpendicular orientation to one another are used on the incident and reflected lights.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:19:51+00:00|https://pubmed.ncbi.nlm.nih.gov/29318893/#:~:text=Cross%2Dpolarisation%2C%20with%20regard%20to,are%20otherwise%20invisible%20become%20apparent.|
+|Natural|Natural|Natural|-|Image collected in natural light.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:19:51+00:00|-|
+|UltraViolet|UltraViolet|Ultraviolet|-|Image collected in ultraviolet light, of wavelengths from 10 to 400 nm.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:19:51+00:00|-|
+|White|White|White|-|Image collected in artificial white light.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:19:51+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

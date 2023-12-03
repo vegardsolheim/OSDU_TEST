@@ -119,8 +119,8 @@ A representation of some or all of an original product adapted to a purpose.
 
 # Reference Values for ArtefactRole.1.0.0
 
-* Status: Unknown
-* Governance: Unknown
+* Status: Published by PPDM
+* Governance: LOCAL, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Artefact Type. Artifact is the alternate spelling esp. N. America**", PPDM List Name "**Artefact Role**"
   * [PPDM Association "Artefact_Role" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Artefact_Role)
 * The table below shows all 16 values in the reference-values repository's manifest.
@@ -128,22 +128,22 @@ A representation of some or all of an original product adapted to a purpose.
 
 |`id` with prefix `namespace:reference-data--ArtefactRole:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|AdaptedContent|AdaptedContent|Adapted Content|-|Original content modified for a new purpose.|PPDM Association|Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .|2023-02-09T15:51:32+00:00|-|
-|AlternateFormat|AlternateFormat|Alternate Format|-|A full representation of the original content|PPDM Association|Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .|2023-02-09T15:51:32+00:00|-|
-|ContentMetadata|ContentMetadata|Content Metadata|-|Information about the content, e.g. format, date, storage location.|PPDM Association|Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .|2023-02-09T15:51:32+00:00|-|
-|ContentOverview|ContentOverview|Content Overview|-|Used for preview of a map, core photograph, satellite image, etc.|PPDM Association|Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .|2023-02-09T15:51:32+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Thumbnail",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
-|ContentSummary|ContentSummary|Content Summary|-|Original content reduced to its essentials.|PPDM Association|Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .|2023-02-09T15:51:32+00:00|-|
-|ConvertedContent|ConvertedContent|Converted Content|-|A different presentation of the original content, e.g. OVDS or OpenZGY for SEG Y data|PPDM Association|Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .|2023-02-09T15:51:32+00:00|-|
-|DigitizedContent|DigitizedContent|Digitized Content|-|Original analog record converted to a digital record, e.g. well log|PPDM Association|Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .|2023-02-09T15:51:32+00:00|-|
-|EmbeddedCaption|EmbeddedCaption|Embedded Caption|-|A description added to a document to explain some content, e.g. chart or photograph.|PPDM Association|Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .|2023-02-09T15:51:32+00:00|-|
-|EmbeddedImage|EmbeddedImage|Embedded Image|-|Image from another source placed in a document|PPDM Association|Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .|2023-02-09T15:51:32+00:00|-|
-|EmbeddedText|EmbeddedText|Embedded Text|-|Text content from another source placed in a document|PPDM Association|Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .|2023-02-09T15:51:32+00:00|-|
-|ExtractedContent|ExtractedContent|Extracted Content|-|A portion of the original content, e.g. trace header from a large SEG Y file|PPDM Association|Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .|2023-02-09T15:51:32+00:00|-|
-|FullIndex|FullIndex|Full Index|-|Index created for or extracted from a document|PPDM Association|Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .|2023-02-09T15:51:32+00:00|-|
-|ProjectedImage|ProjectedImage|Projected Image|-|Original image displayed in a different projection.|PPDM Association|Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .|2023-02-09T15:51:32+00:00|-|
-|ProjectedMap|ProjectedMap|Projected Map|-|Original map content displayed in a different projection.|PPDM Association|Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .|2023-02-09T15:51:32+00:00|-|
-|ScaledImage|ScaledImage|Scaled Image|-|Original image displayed at a different scale.|PPDM Association|Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .|2023-02-09T15:51:32+00:00|-|
-|ScaledMap|ScaledMap|Scaled Map|-|Original map content displayed at a different scale.|PPDM Association|Workbook Resources/PPDM/Cache/ArtefactRole.1.0.0.xlsx; commit SHA .|2023-02-09T15:51:32+00:00|-|
+|AdaptedContent|AdaptedContent|Adapted Content|-|Original content modified for a new purpose.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:27:55+00:00|-|
+|AlternateFormat|AlternateFormat|Alternate Format|-|A full representation of the original content|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:27:55+00:00|-|
+|ContentMetadata|ContentMetadata|Content Metadata|-|Information about the content, e.g. format, date, storage location.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:27:55+00:00|-|
+|ContentOverview|ContentOverview|Content Overview|-|Used for preview of a map, core photograph, satellite image, etc.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:27:55+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Thumbnail",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|ContentSummary|ContentSummary|Content Summary|-|Original content reduced to its essentials.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:27:55+00:00|-|
+|ConvertedContent|ConvertedContent|Converted Content|-|A different presentation of the original content, e.g. OVDS or OpenZGY for SEG Y data|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:27:55+00:00|-|
+|DigitizedContent|DigitizedContent|Digitized Content|-|Original analog record converted to a digital record, e.g. well log|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:27:55+00:00|-|
+|EmbeddedCaption|EmbeddedCaption|Embedded Caption|-|A description added to a document to explain some content, e.g. chart or photograph.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:27:55+00:00|-|
+|EmbeddedImage|EmbeddedImage|Embedded Image|-|Image from another source placed in a document|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:27:55+00:00|-|
+|EmbeddedText|EmbeddedText|Embedded Text|-|Text content from another source placed in a document|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:27:55+00:00|-|
+|ExtractedContent|ExtractedContent|Extracted Content|-|A portion of the original content, e.g. trace header from a large SEG Y file|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:27:55+00:00|-|
+|FullIndex|FullIndex|Full Index|-|Index created for or extracted from a document|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:27:55+00:00|-|
+|ProjectedImage|ProjectedImage|Projected Image|-|Original image displayed in a different projection.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:27:55+00:00|-|
+|ProjectedMap|ProjectedMap|Projected Map|-|Original map content displayed in a different projection.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:27:55+00:00|-|
+|ScaledImage|ScaledImage|Scaled Image|-|Original image displayed at a different scale.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:27:55+00:00|-|
+|ScaledMap|ScaledMap|Scaled Map|-|Original map content displayed at a different scale.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:27:55+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
