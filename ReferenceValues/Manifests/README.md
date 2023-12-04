@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2023-11-24T17:30:45+00:00 UTC**
+**Youngest commit date for all manifests: 2023-11-30T06:46:39+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -351,7 +351,7 @@ There are some interdependencies between different reference value types, which 
 |TubularExtCompAttachMechanism:1.0.0|OPEN|Published|7|`ac1fae7d`|Committed|&rarr; [TubularExtCompAttachMechanism.1.0.0.xlsx](../Published/TubularExtCompAttachMechanism.1.0.0.xlsx)|&rarr; [TubularExtCompAttachMechanism.1.0.0.json](reference-data/OPEN/TubularExtCompAttachMechanism.1.0.0.json) [337]|<tt>2023&#8209;05&#8209;02T16:40:52</tt>|
 |TubularExtCompAttachPattern:1.0.0|OPEN|Published|13|`ac1fae7d`|Committed|&rarr; [TubularExtCompAttachPattern.1.0.0.xlsx](../Published/TubularExtCompAttachPattern.1.0.0.xlsx)|&rarr; [TubularExtCompAttachPattern.1.0.0.json](reference-data/OPEN/TubularExtCompAttachPattern.1.0.0.json) [338]|<tt>2023&#8209;05&#8209;02T16:40:52</tt>|
 |TubularExtCompType:1.0.0|OPEN|Published|18|`ac1fae7d`|Committed|&rarr; [TubularExtCompType.1.0.0.xlsx](../Published/TubularExtCompType.1.0.0.xlsx)|&rarr; [TubularExtCompType.1.0.0.json](reference-data/OPEN/TubularExtCompType.1.0.0.json) [339]|<tt>2023&#8209;05&#8209;02T16:40:52</tt>|
-|TubularMaterialType:1.0.0|OPEN|Published|42|`ad1bf0bf`|Committed|&rarr; [TubularMaterialType.1.0.0.xlsx](../Published/TubularMaterialType.1.0.0.xlsx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=)|&rarr; [TubularMaterialType.1.0.0.json](reference-data/OPEN/TubularMaterialType.1.0.0.json) [340]|<tt>2022&#8209;12&#8209;21T07:41:03</tt>|
+|TubularMaterialType:1.0.0|OPEN|Published|42|`ebdea8cf`|Committed|&rarr; [TubularMaterialType.1.0.0.xlsx](../Published/TubularMaterialType.1.0.0.xlsx)|&rarr; [TubularMaterialType.1.0.0.json](reference-data/OPEN/TubularMaterialType.1.0.0.json) [340]|<tt>2023&#8209;11&#8209;30T06:46:39</tt>|
 |TubularSectionType:1.0.0|OPEN|Published|8|`3153e45d`|Committed|&rarr; [TubularSectionType.1.0.0.xlsx](../Published/TubularSectionType.1.0.0.xlsx)|&rarr; [TubularSectionType.1.0.0.json](reference-data/OPEN/TubularSectionType.1.0.0.json) [334]|<tt>2023&#8209;06&#8209;13T10:55:49</tt>|
 |TubularUmbilicalServiceType:1.0.0|LOCAL|Published|10|`ad1bf0bf`|Committed|&rarr; [TubularUmbilicalServiceType.1.0.0.xlsx](../Published/TubularUmbilicalServiceType.1.0.0.xlsx)|&rarr; [TubularUmbilicalServiceType.1.0.0.json](reference-data/LOCAL/TubularUmbilicalServiceType.1.0.0.json) [341]|<tt>2021&#8209;04&#8209;12T18:33:02</tt>|
 |TubularUmbilicalType:1.0.0|LOCAL|Published|6|`f3dcceca`|Committed|&rarr; [TubularUmbilicalType.1.0.0.xlsx](../Published/TubularUmbilicalType.1.0.0.xlsx)|&rarr; [TubularUmbilicalType.1.0.0.json](reference-data/LOCAL/TubularUmbilicalType.1.0.0.json) [342]|<tt>2023&#8209;10&#8209;20T07:58:19</tt>|
