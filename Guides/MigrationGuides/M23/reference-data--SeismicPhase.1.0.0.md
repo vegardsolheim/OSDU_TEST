@@ -19,7 +19,10 @@ Changes between [osdu:wks:reference-data--SeismicPhase:1.0.0](../../../E-R/refer
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
+| partition-id:reference-data--SeismicPhase:MaximumPhase | Maximum Phase | A maximum phase wavelet is a causal wavelet where energy is maximally concentrated at its end. | Changes in Description |
+| partition-id:reference-data--SeismicPhase:MinimumPhase | Minimum Phase | A minimum phase wavelet is a causal wavelet where energy is maximally concentrated at its onset. | Changes in Description |
 | partition-id:reference-data--SeismicPhase:MixedPhase | Mixed Phase | A mixed phase wavelet is a causal wavelet which is neither maximum nor minimum phase. | Value added. |
+| partition-id:reference-data--SeismicPhase:ZeroPhase | Zero Phase | A zero-phase wavelet is a symmetric, non-causal wavelet derived from processing that peaks in absolute amplitude at time t=0. | Changes in Name, Description |
 
 # Value Spreadsheet and Manifest
 
