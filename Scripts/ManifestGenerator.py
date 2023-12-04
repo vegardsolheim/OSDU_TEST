@@ -1297,13 +1297,13 @@ class ManifestGenerator(object):
         previous_count = len(previous_records)
         records = []
         ids = []
-        n = 2
+        n = reader.header_rows + 1
         kind = None
         for row in reader.table:
             identity = self.__make_id(reader, row, n)
+            n += 1
             if identity is not None:
                 Logger.CONTEXT = identity
-                n += 1
                 data, add_me = self.__create_data_block(row)
                 if add_me:
                     new_record = self.__create_manifest_record(reader.entity, identity, data, reader.path, sha)

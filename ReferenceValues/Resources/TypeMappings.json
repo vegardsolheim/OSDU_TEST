@@ -147,10 +147,6 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "FacilityStateType"
   },
-  "Material Type": {
-    "AliasName": "PPDM Alias/Alternate Name",
-    "OSDU": "TubularMaterialType"
-  },
   "Operating Environment": {
     "AliasName": "PPDM List Name",
     "OSDU": "OperatingEnvironment"
@@ -414,10 +410,6 @@
   "Subsidence regime": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "BasinType"
-  },
-  "Tubular Material Type": {
-    "AliasName": "PPDM List Name",
-    "OSDU": "TubularMaterialType"
   },
   "Velocity Analysis Method": {
     "AliasName": "PPDM List Name",

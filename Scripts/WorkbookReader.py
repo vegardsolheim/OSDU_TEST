@@ -398,6 +398,7 @@ class WorkbookReader(object):
         self.headers = None
         self.header_set = None
         self.table = None
+        self.header_rows = 0
         self.read_by_file_path(file_path)
 
     def read_by_file_path(self, file_path: str):
@@ -481,6 +482,7 @@ class WorkbookReader(object):
 
     def __create_columns_look_up(self, look_up: dict, v_types: dict, t_types: dict, row: tuple) -> bool:
         for cell in row:
+            hdr_row = cell.row
             if cell.value is not None:
                 value = str(cell.value).strip()
                 if value in WorkbookReader.DEFAULT_HDR:
@@ -500,6 +502,7 @@ class WorkbookReader(object):
             ok = ok and header in look_up
             if not ok:
                 break
+        self.header_rows = hdr_row
         return ok
 
     def __make_default_properties_schema_compliant(self, col_name: str, val):
