@@ -11,6 +11,7 @@ Seismic phase describes the phase of the seismic wavelet.  The seismic wavelet c
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [SeismicPhase.1.0.0.xlsx](../../ReferenceValues/Published/SeismicPhase.1.0.0.xlsx)
+* **Migration Guide (M23)** [`osdu:wks:reference-data--SeismicPhase:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--SeismicPhase.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SeismicPhase.1.0.0.xlsx](../../Proposals/reference-data/schema-SeismicPhase.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicPhase.1.0.0.json](../../Authoring/reference-data/SeismicPhase.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicPhase.1.0.0.json](../../Generated/reference-data/SeismicPhase.1.0.0.json)
@@ -131,15 +132,16 @@ Seismic phase describes the phase of the seismic wavelet.  The seismic wavelet c
 
 * Status: Published
 * Governance: FIXED
-* The table below shows all 3 values in the reference-values repository's manifest.
+* The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicPhase](../../ReferenceValues/Manifests/reference-data/FIXED/SeismicPhase.1.0.0.json).
 * Link to the reference value workbook for &rarr; [SeismicPhase.1.0.0.xlsx](../../ReferenceValues/Published/SeismicPhase.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicPhase:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|MaximumPhase|MaximumPhase|Maximum Phase|-|If a wavelet has maximum energy is maximum at the end of the wavelet, it is maximum phase.|SEG|https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Phase:_Assessment_and_examples|Workbook Authoring/SeismicPhase.1.0.0.xlsx; commit SHA 4d0e5334.|2022-08-29T08:23:14+02:00|
-|MinimumPhase|MinimumPhase|Minimum Phase|-|If a wavelet has maximum energy at time=0 and no energy before time=0, it is minimum phase.|SEG|https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Phase:_Assessment_and_examples|Workbook Authoring/SeismicPhase.1.0.0.xlsx; commit SHA 4d0e5334.|2022-08-29T08:23:14+02:00|
-|ZeroPhase|ZeroPhase|Zero Phase.|-|A wavelet that is symmetric around time=0 and has it peak amplitude at time=0 is zero-phase.|SEG|https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Phase:_Assessment_and_examples|Workbook Authoring/SeismicPhase.1.0.0.xlsx; commit SHA 4d0e5334.|2022-08-29T08:23:14+02:00|
+|MaximumPhase|MaximumPhase|Maximum Phase|-|If a wavelet has maximum energy is maximum at the end of the wavelet, it is maximum phase.|SEG|https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Phase:_Assessment_and_examples|Workbook ReferenceValues/Published/SeismicPhase.1.0.0.xlsx; commit SHA 51a2ebb3.|2023-12-04T11:02:42+00:00|
+|MinimumPhase|MinimumPhase|Minimum Phase|-|If a wavelet has maximum energy at time=0 and no energy before time=0, it is minimum phase.|SEG|https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Phase:_Assessment_and_examples|Workbook ReferenceValues/Published/SeismicPhase.1.0.0.xlsx; commit SHA 51a2ebb3.|2023-12-04T11:02:42+00:00|
+|MixedPhase|MixedPhase|Mixed Phase|-|A mixed phase wavelet is a causal wavelet which is neither maximum nor minimum phase.|-|-|Workbook ReferenceValues/Published/SeismicPhase.1.0.0.xlsx; commit SHA ad1bf0bf.|2022-12-21T08:41:03+01:00|
+|ZeroPhase|ZeroPhase|Zero Phase.|-|A wavelet that is symmetric around time=0 and has it peak amplitude at time=0 is zero-phase.|SEG|https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Phase:_Assessment_and_examples|Workbook ReferenceValues/Published/SeismicPhase.1.0.0.xlsx; commit SHA 51a2ebb3.|2023-12-04T11:02:42+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
