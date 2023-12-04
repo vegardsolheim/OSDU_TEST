@@ -26,8 +26,8 @@
         "Code": "ZeroPhase",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Phase:_Assessment_and_examples",
-        "Source": "Workbook Authoring/SeismicPhase.1.0.0.xlsx; commit SHA 4d0e5334.",
-        "CommitDate": "2022-08-29T08:23:14+02:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicPhase.1.0.0.xlsx; commit SHA 51a2ebb3.",
+        "CommitDate": "2023-12-04T11:02:42+00:00"
       }
     },
     {
@@ -55,8 +55,8 @@
         "Code": "MinimumPhase",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Phase:_Assessment_and_examples",
-        "Source": "Workbook Authoring/SeismicPhase.1.0.0.xlsx; commit SHA 4d0e5334.",
-        "CommitDate": "2022-08-29T08:23:14+02:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicPhase.1.0.0.xlsx; commit SHA 51a2ebb3.",
+        "CommitDate": "2023-12-04T11:02:42+00:00"
       }
     },
     {
@@ -84,8 +84,35 @@
         "Code": "MaximumPhase",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Phase:_Assessment_and_examples",
-        "Source": "Workbook Authoring/SeismicPhase.1.0.0.xlsx; commit SHA 4d0e5334.",
-        "CommitDate": "2022-08-29T08:23:14+02:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicPhase.1.0.0.xlsx; commit SHA 51a2ebb3.",
+        "CommitDate": "2023-12-04T11:02:42+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicPhase:MixedPhase",
+      "kind": "osdu:wks:reference-data--SeismicPhase:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mixed Phase",
+        "Description": "A mixed phase wavelet is a causal wavelet which is neither maximum nor minimum phase.",
+        "Code": "MixedPhase",
+        "Source": "Workbook ReferenceValues/Published/SeismicPhase.1.0.0.xlsx; commit SHA ad1bf0bf.",
+        "CommitDate": "2022-12-21T08:41:03+01:00"
       }
     }
   ]
