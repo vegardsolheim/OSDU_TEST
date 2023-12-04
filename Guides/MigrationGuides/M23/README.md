@@ -6,6 +6,7 @@
 
 ## reference-data Group Type
 
+* [Content change in osdu:wks:reference-data--SeismicPhase:1.0.0](reference-data--SeismicPhase.1.0.0.md)
 * [Content change in osdu:wks:reference-data--TubularMaterialType:1.0.0](reference-data--TubularMaterialType.1.0.0.md)
 
 ---
