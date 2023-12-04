@@ -1781,3 +1781,8 @@ Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-20
 # Snapshot 2023-11-24 (towards M23)
 
 Detailed report of changes _after_ [2023-11-24](./_ChangeReports/ChangeReport-2023-11-24.md).
+
+1. Reference Value Lists
+    1. Governance for [TubularMaterialType](./reference-data/TubularMaterialType.1.0.0.md) is transferred back to OSDU.
+       No changes in the reference values themselves except for setting the 
+       [attribution authority back to OSDU](../Guides/MigrationGuides/M23/reference-data--TubularMaterialType.1.0.0.md).
