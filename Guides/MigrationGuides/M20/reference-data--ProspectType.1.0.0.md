@@ -45,7 +45,6 @@ Changes between [osdu:wks:reference-data--ProspectType:1.0.0](../../../E-R/refer
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook ProspectType.1.0.0.xlsx](../../../ReferenceValues/Published/ProspectType.1.0.0.xlsx)
 * [Manifest record ProspectType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/ProspectType.1.0.0.json)
 
 [Back to TOC](#TOC)
