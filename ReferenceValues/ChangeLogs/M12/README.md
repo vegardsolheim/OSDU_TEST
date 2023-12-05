@@ -410,9 +410,9 @@ One value, `Directional` has been marked as deprecated and should be replaced by
 A set of data quality rules to assess a specific aspect in the trustworthiness of data ([source: PPDM Association](https://og.enterprise.slack.com/files/U027UFFRUUA/F038SGPGDRU/quality_data_rule_set_ppdm_20220328.xlsx)).
 Also known as Data Quality Dimensions. This new reference value type is about the quality dimensions in which a dataset may be assessed, e.g. completeness. A data item usually requires assessment by several sets of rules before it can be trusted. This is not a list of the actual quality rules. 
 
-|Type|Governance Mode|Workbook|Manifest|
-|---|---|---|---|
-|DataRuleDimensionType:1.0.0|OPEN|&rarr; [DataRuleDimensionType.1.0.0.xlsx](../../Published/DataRuleDimensionType.1.0.0.xlsx)|&rarr; [DataRuleDimensionType.1.0.0.json](../../Manifests/reference-data/OPEN/DataRuleDimensionType.1.0.0.json) |
+| Type                        | Governance Mode | Manifest                                                                                                         |
+|-----------------------------|-----------------|------------------------------------------------------------------------------------------------------------------|
+| DataRuleDimensionType:1.0.0 | OPEN            | &rarr; [DataRuleDimensionType.1.0.0.json](../../Manifests/reference-data/OPEN/DataRuleDimensionType.1.0.0.json)  |
 
 [Back to TOC](#TOC)
 
