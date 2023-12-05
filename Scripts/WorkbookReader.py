@@ -263,8 +263,9 @@ class PPDMWorkbook(object):
                     for replacement in table:
                         if superseded in [replacement.get(PPDMWorkbook.NAME), replacement.get(PPDMWorkbook.CODE)]:
                             code = replacement.get(PPDMWorkbook.CODE)
+                            name = replacement.get(PPDMWorkbook.NAME, superseded)
                             record[PPDMWorkbook.DESCRIPTION] = f'DEPRECATED: Please use Code="{code}" with ' \
-                                                               f'Name="{superseded}" instead. {dsc}'
+                                                               f'Name="{name}" instead. {dsc}'
                             break  # stop here, assuming that the non-deprecated values are at the top of the table
 
     def __add_record(self, row: tuple, table: list):
