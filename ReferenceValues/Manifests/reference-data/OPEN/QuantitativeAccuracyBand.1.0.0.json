@@ -970,7 +970,7 @@
         "Code": "Mass.1gram",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Mass.1g\" with Name=\"Mass.1g\" instead. ",
+        "Description": "DEPRECATED: Please use Code=\"Mass.1g\" with Name=\"mass.1 g\" instead. ",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:21:37+00:00"
       }
@@ -1006,7 +1006,7 @@
         "Code": "Mass.1kilogram",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Mass.1kg\" with Name=\"Mass.1kg\" instead. ",
+        "Description": "DEPRECATED: Please use Code=\"Mass.1kg\" with Name=\"mass.1 kg\" instead. ",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:21:37+00:00"
       }
@@ -1042,7 +1042,7 @@
         "Code": "Mass.10grams",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Mass.10g\" with Name=\"Mass.10g\" instead. ",
+        "Description": "DEPRECATED: Please use Code=\"Mass.10g\" with Name=\"mass.10 g\" instead. ",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:21:37+00:00"
       }
@@ -1078,7 +1078,7 @@
         "Code": "Time.LessThan1Minute",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Time.LessThan1min\" with Name=\"Time.LessThan1min\" instead. ",
+        "Description": "DEPRECATED: Please use Code=\"Time.LessThan1min\" with Name=\"time.Less than 1 min\" instead. ",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:21:37+00:00"
       }
@@ -1114,7 +1114,7 @@
         "Code": "Time.1minute",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Time.1min\" with Name=\"Time.1min\" instead. ",
+        "Description": "DEPRECATED: Please use Code=\"Time.1min\" with Name=\"time.1 min\" instead. ",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:21:37+00:00"
       }
@@ -1150,7 +1150,7 @@
         "Code": "Time.LessThan1Second",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Time.LessThan1s\" with Name=\"Time.LessThan1s\" instead. ",
+        "Description": "DEPRECATED: Please use Code=\"Time.LessThan1s\" with Name=\"time.Less than 1 s\" instead. ",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:21:37+00:00"
       }
@@ -1186,7 +1186,7 @@
         "Code": "Time.1second",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Time.1s\" with Name=\"Time.1s\" instead. ",
+        "Description": "DEPRECATED: Please use Code=\"Time.1s\" with Name=\"time.1 s\" instead. ",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:21:37+00:00"
       }
@@ -1222,7 +1222,7 @@
         "Code": "Time.1millisecond",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Time.1ms\" with Name=\"Time.1ms\" instead. ",
+        "Description": "DEPRECATED: Please use Code=\"Time.1ms\" with Name=\"time.1 ms\" instead. ",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:21:37+00:00"
       }
@@ -1258,7 +1258,7 @@
         "Code": "Time.2millisecond",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Time.2ms\" with Name=\"Time.2ms\" instead. ",
+        "Description": "DEPRECATED: Please use Code=\"Time.2ms\" with Name=\"time.2 ms\" instead. ",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:21:37+00:00"
       }
@@ -1294,7 +1294,7 @@
         "Code": "Time.2second",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Time.2s\" with Name=\"Time.2s\" instead. ",
+        "Description": "DEPRECATED: Please use Code=\"Time.2s\" with Name=\"time.2 s\" instead. ",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:21:37+00:00"
       }
@@ -1330,7 +1330,7 @@
         "Code": "Time.10millisecond",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Time.10ms\" with Name=\"Time.10ms\" instead. ",
+        "Description": "DEPRECATED: Please use Code=\"Time.10ms\" with Name=\"time.10 ms\" instead. ",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:21:37+00:00"
       }
@@ -1366,7 +1366,7 @@
         "Code": "Time.10second",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Time.10s\" with Name=\"Time.10s\" instead. ",
+        "Description": "DEPRECATED: Please use Code=\"Time.10s\" with Name=\"time.10 s\" instead. ",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:21:37+00:00"
       }

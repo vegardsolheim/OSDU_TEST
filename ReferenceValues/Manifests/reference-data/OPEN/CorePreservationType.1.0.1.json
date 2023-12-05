@@ -339,7 +339,7 @@
         "Name": "Cling-wrap and Wax-sealed",
         "Code": "ClingWrapWaxSealed",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"ClingWrapAndWaxSeal\" with Name=\"ClingWrapAndWaxSeal\" instead. Combination of cling-wrap and wax-sealed. Will be cling-wrapped first such as plastic cling-wrap.",
+        "Description": "DEPRECATED: Please use Code=\"ClingWrapAndWaxSeal\" with Name=\"Cling wrap and wax seal\" instead. Combination of cling-wrap and wax-sealed. Will be cling-wrapped first such as plastic cling-wrap.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:17:50+00:00"
@@ -397,7 +397,7 @@
         "Name": "Foam-injected",
         "Code": "FoamInjected",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"FoamInjection\" with Name=\"FoamInjection\" instead. Core injected with foam",
+        "Description": "DEPRECATED: Please use Code=\"FoamInjection\" with Name=\"Foam injection\" instead. Core injected with foam",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:17:50+00:00"
@@ -426,7 +426,7 @@
         "Name": "Foil-wrap and Wax-sealed",
         "Code": "FoilWrapWaxSealed",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"FoilWrapAndWaxSeal\" with Name=\"FoilWrapAndWaxSeal\" instead. Combination of foil-wrap and wax-sealed. Will be foil-wrapped first such as aluminum foil.",
+        "Description": "DEPRECATED: Please use Code=\"FoilWrapAndWaxSeal\" with Name=\"Foil wrap and wax seal\" instead. Combination of foil-wrap and wax-sealed. Will be foil-wrapped first such as aluminum foil.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:17:50+00:00"
@@ -455,7 +455,7 @@
         "Name": "Mineral Oil",
         "Code": "MineralOil",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"MineralOilCoat\" with Name=\"MineralOilCoat\" instead. Preserved in mineral oil typically for shale samples reserved for rock mechanics",
+        "Description": "DEPRECATED: Please use Code=\"MineralOilCoat\" with Name=\"Mineral oil coat\" instead. Preserved in mineral oil typically for shale samples reserved for rock mechanics",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:17:50+00:00"
@@ -484,7 +484,7 @@
         "Name": "Resin-coated",
         "Code": "ResinCoated",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"ResinCoat\" with Name=\"ResinCoat\" instead. Core coated in resin",
+        "Description": "DEPRECATED: Please use Code=\"ResinCoat\" with Name=\"Resin coat\" instead. Core coated in resin",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:17:50+00:00"
@@ -513,7 +513,7 @@
         "Name": "Standard",
         "Code": "Standard",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"NoPreservation\" with Name=\"NoPreservation\" instead. Non-preserved, standard core.",
+        "Description": "DEPRECATED: Please use Code=\"NoPreservation\" with Name=\"No preservation\" instead. Non-preserved, standard core.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:17:50+00:00"
@@ -542,7 +542,7 @@
         "Name": "Wax-sealed",
         "Code": "WaxSealed",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"WaxSeal\" with Name=\"WaxSeal\" instead. Core sealed in wax, either with or without inner barrel.",
+        "Description": "DEPRECATED: Please use Code=\"WaxSeal\" with Name=\"Wax seal\" instead. Core sealed in wax, either with or without inner barrel.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:17:50+00:00"

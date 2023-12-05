@@ -429,7 +429,7 @@
         ],
         "Code": "CarbonCaptureStorage",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"CarbonCaptureAndStorage\" with Name=\"CarbonCaptureAndStorage\" instead. A Carbon Capture and Storage (CCS) Play Type describes an intention or development to sequester and/or store CO2 in the subsurface.",
+        "Description": "DEPRECATED: Please use Code=\"CarbonCaptureAndStorage\" with Name=\"Carbon Capture and Storage\" instead. A Carbon Capture and Storage (CCS) Play Type describes an intention or development to sequester and/or store CO2 in the subsurface.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",

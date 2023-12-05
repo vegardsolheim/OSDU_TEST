@@ -584,7 +584,7 @@
         "Name": "Air gun",
         "Code": "Airgun",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"AirGun\" with Name=\"AirGun\" instead. Compressed air is released from a chamber towed by a ship. Originally developed by Bolt Technology.",
+        "Description": "DEPRECATED: Please use Code=\"AirGun\" with Name=\"Air gun\" instead. Compressed air is released from a chamber towed by a ship. Originally developed by Bolt Technology.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-24T14:00:34+00:00"
@@ -671,7 +671,7 @@
         "Name": "Water gun",
         "Code": "Watergun",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"Implosion.WaterGun\" with Name=\"Implosion.WaterGun\" instead. A seismic source that propels a slug of water into the water mass, producing an implosive effect.",
+        "Description": "DEPRECATED: Please use Code=\"Implosion.WaterGun\" with Name=\"Implosion.Water gun\" instead. A seismic source that propels a slug of water into the water mass, producing an implosive effect.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-24T14:00:34+00:00"

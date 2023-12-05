@@ -340,7 +340,7 @@
         "Name": "Academic institution",
         "Code": "AcademicInstitution",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"Academy\" with Name=\"Academy\" instead. Institution of higher learning.",
+        "Description": "DEPRECATED: Please use Code=\"Academy\" with Name=\"Academic institution\" instead. Institution of higher learning.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-24T13:54:21+00:00"
@@ -369,7 +369,7 @@
         "Name": "Government agency",
         "Code": "GovernmentAgency",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"Government\" with Name=\"Government\" instead. An organization performing an official governmental function.",
+        "Description": "DEPRECATED: Please use Code=\"Government\" with Name=\"Government agency\" instead. An organization performing an official governmental function.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-24T13:54:21+00:00"
@@ -398,7 +398,7 @@
         "Name": "Industry organization",
         "Code": "IndustryOrganization",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"Association\" with Name=\"Association\" instead. Association or industry companies",
+        "Description": "DEPRECATED: Please use Code=\"Association\" with Name=\"Not-for-profit association\" instead. Association or industry companies",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-24T13:54:21+00:00"

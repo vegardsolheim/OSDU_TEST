@@ -272,7 +272,7 @@
         "Name": "Conventional core",
         "Code": "ConventionalCore",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"Conventional\" with Name=\"Conventional\" instead. Standard or routine cylindrical continuous core, typically cut in 2.375-5.5 inch diameters, and in 6 or 9 metre core barrel lengths.",
+        "Description": "DEPRECATED: Please use Code=\"Conventional\" with Name=\"Conventional core\" instead. Standard or routine cylindrical continuous core, typically cut in 2.375-5.5 inch diameters, and in 6 or 9 metre core barrel lengths.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:10:44+00:00"
@@ -313,7 +313,7 @@
         ],
         "Code": "DropCore",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"Piston\" with Name=\"Piston\" instead. Shallow sediment cores typically collected for geo-technical reasons, for example, rig stability or rig leg penetration.",
+        "Description": "DEPRECATED: Please use Code=\"Piston\" with Name=\"Piston core\" instead. Shallow sediment cores typically collected for geo-technical reasons, for example, rig stability or rig leg penetration.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:10:44+00:00"

@@ -523,7 +523,7 @@
         "Name": "PDC core",
         "Code": "PDC core",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"PDC\" with Name=\"PDC\" instead. polycrystalline diamond compact fixed cutter bit",
+        "Description": "DEPRECATED: Please use Code=\"PDC\" with Name=\"Polycrystalline diamond compact\" instead. polycrystalline diamond compact fixed cutter bit",
         "AttributionPublication": "http://www.rock-drill-bit.com/iadc-classification.html",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",

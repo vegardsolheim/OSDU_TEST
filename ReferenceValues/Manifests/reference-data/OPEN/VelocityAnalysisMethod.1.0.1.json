@@ -269,7 +269,7 @@
         "Name": "NMO",
         "Code": "NMO",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"NormalMoveout\" with Name=\"NormalMoveout\" instead. Indicates that the velocity analysis method uses NMO (Normal Moveout)",
+        "Description": "DEPRECATED: Please use Code=\"NormalMoveout\" with Name=\"Normal moveout\" instead. Indicates that the velocity analysis method uses NMO (Normal Moveout)",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:11:28+00:00"

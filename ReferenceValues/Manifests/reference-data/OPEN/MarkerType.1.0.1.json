@@ -336,7 +336,7 @@
         "Name": "Seismic",
         "Code": "Seismic",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"SequenceStratigraphy\" with Name=\"SequenceStratigraphy\" instead. A seismic marker, typically based on an interpretation of seismic reflection data at a depth for well log correlation.",
+        "Description": "DEPRECATED: Please use Code=\"SequenceStratigraphy\" with Name=\"Sequence Stratigraphy\" instead. A seismic marker, typically based on an interpretation of seismic reflection data at a depth for well log correlation.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-11-09T08:09:58+00:00"

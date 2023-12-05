@@ -134,7 +134,7 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
 |Oblique|Oblique|Oblique|-|A fault with significant motion in strike and dip directions.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:55:03+00:00|-|
 |Reverse|Reverse|Reverse|-|High angle dip-slip fault with hanging wall moving up relative to footwall.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:55:03+00:00|-|
 |StrikeSlip|StrikeSlip|Strike-slip|-|Fault with lateral slip.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:55:03+00:00|-|
-|Strikeslip|~~Strikeslip~~|~~Strike-slip~~|~~-~~|~~DEPRECATED: Please use Code=&quot;StrikeSlip&quot; with Name=&quot;StrikeSlip&quot; instead. Fault with lateral slip.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T13:55:03+00:00~~|~~True~~|
+|Strikeslip|~~Strikeslip~~|~~Strike-slip~~|~~-~~|~~DEPRECATED: Please use Code=&quot;StrikeSlip&quot; with Name=&quot;Strike-slip&quot; instead. Fault with lateral slip.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T13:55:03+00:00~~|~~True~~|
 |Thrust|Thrust|Thrust|-|Low angle dip-slip fault with hanging wall moving up relative to footwall.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:55:03+00:00|-|
 
 

@@ -19,8 +19,10 @@ Changes between [osdu:wks:reference-data--SeismicEnergySourceType:1.0.1](../../.
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
+| partition-id:reference-data--SeismicEnergySourceType:Airgun | Air gun | DEPRECATED: Please use Code="AirGun" with Name="Air gun" instead. Compressed air is released from a chamber towed by a ship. Originally developed by Bolt Technology. | **DEPRECATED, superseded by Code: AirGun**<br>Changes in Description |
 | partition-id:reference-data--SeismicEnergySourceType:AirGun.GasGun | Air gun.Gas gun | A seismic energy source in which a mixture of propane or butane with oxygen or air is exploded under the water. | Changes in NameAlias |
 | partition-id:reference-data--SeismicEnergySourceType:Explosion.Cord | Explosion.Cord | An explosive rope. A detonation at one end starts an explosion wave traveling down the cord, detonating other explosives that may be attached to the cord. | Changes in NameAlias |
+| partition-id:reference-data--SeismicEnergySourceType:Watergun | Water gun | DEPRECATED: Please use Code="Implosion.WaterGun" with Name="Implosion.Water gun" instead. A seismic source that propels a slug of water into the water mass, producing an implosive effect. | **DEPRECATED, superseded by Code: Implosion.WaterGun**<br>Changes in Description |
 
 # Value Spreadsheet and Manifest
 

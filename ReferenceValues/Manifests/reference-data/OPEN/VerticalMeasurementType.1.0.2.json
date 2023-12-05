@@ -869,7 +869,7 @@
         ],
         "Code": "CH",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"CasingHeadFlange\" with Name=\"CasingHeadFlange\" instead. The function of the installed casing head on a well serving as origin for position measurements along a wellbore.",
+        "Description": "DEPRECATED: Please use Code=\"CasingHeadFlange\" with Name=\"Casing head flange\" instead. The function of the installed casing head on a well serving as origin for position measurements along a wellbore.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -905,7 +905,7 @@
         ],
         "Code": "CF",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"CasingHeadFlange\" with Name=\"CasingHeadFlange\" instead. Position along wellbore corresponding to well head's casing flange.",
+        "Description": "DEPRECATED: Please use Code=\"CasingHeadFlange\" with Name=\"Casing head flange\" instead. Position along wellbore corresponding to well head's casing flange.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1013,7 +1013,7 @@
         ],
         "Code": "CV",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"SwabValve\" with Name=\"SwabValve\" instead. Also known as a swab valve. This is the uppermost valve on the vertical bore of the christmas tree above the flowing outlet, and is sometimes used as a reference point for wellbore measurements.",
+        "Description": "DEPRECATED: Please use Code=\"SwabValve\" with Name=\"Swab valve\" instead. Also known as a swab valve. This is the uppermost valve on the vertical bore of the christmas tree above the flowing outlet, and is sometimes used as a reference point for wellbore measurements.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1193,7 +1193,7 @@
         ],
         "Code": "PT",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"CasingHeadFlange\" with Name=\"CasingHeadFlange\" instead. The top of the wellbore pipe.",
+        "Description": "DEPRECATED: Please use Code=\"CasingHeadFlange\" with Name=\"Casing head flange\" instead. The top of the wellbore pipe.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1265,7 +1265,7 @@
         ],
         "Code": "RF",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"DrillFloor\" with Name=\"DrillFloor\" instead. The point where the wellbore meets the rig floor.",
+        "Description": "DEPRECATED: Please use Code=\"DrillFloor\" with Name=\"Drill floor\" instead. The point where the wellbore meets the rig floor.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1301,7 +1301,7 @@
         ],
         "Code": "RB",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"KellyBushing\" with Name=\"KellyBushing\" instead. The point where the wellbore meets the rig bracing.",
+        "Description": "DEPRECATED: Please use Code=\"KellyBushing\" with Name=\"Kelly bushing\" instead. The point where the wellbore meets the rig bracing.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1330,7 +1330,7 @@
         "Name": "Plug back depth",
         "Code": "PBD",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"PlugBackDepth\" with Name=\"PlugBackDepth\" instead. The depth to the top of the permanent plug at the deepest accessible point in a wellbore.",
+        "Description": "DEPRECATED: Please use Code=\"PlugBackDepth\" with Name=\"Plug back depth\" instead. The depth to the top of the permanent plug at the deepest accessible point in a wellbore.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1359,7 +1359,7 @@
         "Name": "Total depth",
         "Code": "TD",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"TotalDepth\" with Name=\"TotalDepth\" instead. The depth of farthest penetration of the drill bit in a wellbore.",
+        "Description": "DEPRECATED: Please use Code=\"TotalDepth\" with Name=\"Total depth\" instead. The depth of farthest penetration of the drill bit in a wellbore.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1400,7 +1400,7 @@
         ],
         "Code": "KB",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"KellyBushing\" with Name=\"KellyBushing\" instead. A device on top of the rotary table, used to transmit torque to the kelly (a special section of the drill pipe.)",
+        "Description": "DEPRECATED: Please use Code=\"KellyBushing\" with Name=\"Kelly bushing\" instead. A device on top of the rotary table, used to transmit torque to the kelly (a special section of the drill pipe.)",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1429,7 +1429,7 @@
         "Name": "Rotary table",
         "Code": "RT",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"RotaryTable\" with Name=\"RotaryTable\" instead. A device in the drilling rig floor that applies rotational force to the drill string.",
+        "Description": "DEPRECATED: Please use Code=\"RotaryTable\" with Name=\"Rotary table\" instead. A device in the drilling rig floor that applies rotational force to the drill string.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1458,7 +1458,7 @@
         "Name": "Drill floor",
         "Code": "DF",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"DrillFloor\" with Name=\"DrillFloor\" instead. The chief work area of a drilling rig where the crew handles the drill string.",
+        "Description": "DEPRECATED: Please use Code=\"DrillFloor\" with Name=\"Drill floor\" instead. The chief work area of a drilling rig where the crew handles the drill string.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1494,7 +1494,7 @@
         ],
         "Code": "MSL",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"MeanSeaLevel\" with Name=\"MeanSeaLevel\" instead. An average level of the ocean(s), used as a datum for elevations, marine charts and/or atmospheric pressure.",
+        "Description": "DEPRECATED: Please use Code=\"MeanSeaLevel\" with Name=\"Mean sea level\" instead. An average level of the ocean(s), used as a datum for elevations, marine charts and/or atmospheric pressure.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1523,7 +1523,7 @@
         "Name": "Lowest astronomical tide",
         "Code": "LAT",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"LowestAstronomicalTide\" with Name=\"LowestAstronomicalTide\" instead. The lowest tide level for average meteorological and astronomical conditions, used as a datum for elevations and marine charts.",
+        "Description": "DEPRECATED: Please use Code=\"LowestAstronomicalTide\" with Name=\"Lowest astronomical tide\" instead. The lowest tide level for average meteorological and astronomical conditions, used as a datum for elevations and marine charts.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1564,7 +1564,7 @@
         ],
         "Code": "GR",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"GroundLevel\" with Name=\"GroundLevel\" instead. The elevation of the land surface at a well site.",
+        "Description": "DEPRECATED: Please use Code=\"GroundLevel\" with Name=\"Ground level\" instead. The elevation of the land surface at a well site.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1622,7 +1622,7 @@
         "Name": "Kick off point",
         "Code": "KOP",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"KickOffPoint\" with Name=\"KickOffPoint\" instead. A point in a wellbore where the path deviates sharply within the wellbore or as the start of a sidetrack or lateral wellbore.",
+        "Description": "DEPRECATED: Please use Code=\"KickOffPoint\" with Name=\"Kick off point\" instead. A point in a wellbore where the path deviates sharply within the wellbore or as the start of a sidetrack or lateral wellbore.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1651,7 +1651,7 @@
         "Name": "Arbitrary point",
         "Code": "AP",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"ArbitraryPoint\" with Name=\"ArbitraryPoint\" instead. Any point in or above the well, designated for a specific purpose.",
+        "Description": "DEPRECATED: Please use Code=\"ArbitraryPoint\" with Name=\"Arbitrary point\" instead. Any point in or above the well, designated for a specific purpose.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1680,7 +1680,7 @@
         "Name": "Seismic reference datum",
         "Code": "SRD",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"SeismicReferenceDatum\" with Name=\"SeismicReferenceDatum\" instead. A plane that is above the highest elevation in a seismic survey and is assigned a time of zero milliseconds. In marine surveys, the SRD is usually equal to mean sea level.",
+        "Description": "DEPRECATED: Please use Code=\"SeismicReferenceDatum\" with Name=\"Seismic reference datum\" instead. A plane that is above the highest elevation in a seismic survey and is assigned a time of zero milliseconds. In marine surveys, the SRD is usually equal to mean sea level.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1781,7 +1781,7 @@
         ],
         "Code": "TBF",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"TopBottomFlange\" with Name=\"TopBottomFlange\" instead. The upper surface of the base flange.",
+        "Description": "DEPRECATED: Please use Code=\"TopBottomFlange\" with Name=\"Top bottom flange\" instead. The upper surface of the base flange.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1810,7 +1810,7 @@
         "Name": "Top cellar",
         "Code": "TC",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"TopCellar\" with Name=\"TopCellar\" instead. A walled section below ground to shelter the entry to the well the annular access valves.",
+        "Description": "DEPRECATED: Please use Code=\"TopCellar\" with Name=\"Top cellar\" instead. A walled section below ground to shelter the entry to the well the annular access valves.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1851,7 +1851,7 @@
         ],
         "Code": "TIP",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"TieInPoint\" with Name=\"TieInPoint\" instead. A point in an existing wellbore where another wellbore path connects.",
+        "Description": "DEPRECATED: Please use Code=\"TieInPoint\" with Name=\"Tie in point\" instead. A point in an existing wellbore where another wellbore path connects.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1880,7 +1880,7 @@
         "Name": "Tubing Head",
         "Code": "TH",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"TubingHeadFlange\" with Name=\"TubingHeadFlange\" instead. Position along wellbore corresponding to well head's tubing flange.",
+        "Description": "DEPRECATED: Please use Code=\"TubingHeadFlange\" with Name=\"Tubing head flange\" instead. Position along wellbore corresponding to well head's tubing flange.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1909,7 +1909,7 @@
         "Name": "Fluid contact surface",
         "Code": "FCS",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"FluidContactSurface\" with Name=\"FluidContactSurface\" instead. The interface between two reservoir fluids: gas/oil, gas/water, oil/water.",
+        "Description": "DEPRECATED: Please use Code=\"FluidContactSurface\" with Name=\"Fluid contact surface\" instead. The interface between two reservoir fluids: gas/oil, gas/water, oil/water.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"

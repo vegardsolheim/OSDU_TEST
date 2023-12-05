@@ -19,8 +19,8 @@ Changes between [osdu:wks:reference-data--ConventionalCoreType:1.0.1](../../../E
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
-| partition-id:reference-data--ConventionalCoreType:ConventionalCore | Conventional core | DEPRECATED: Please use Code="Conventional" with Name="Conventional" instead. Standard or routine cylindrical continuous core, typically cut in 2.375-5.5 inch diameters, and in 6 or 9 metre core barrel lengths. | **DEPRECATED, superseded by Code: Conventional**<br>Changes in Name |
-| partition-id:reference-data--ConventionalCoreType:DropCore | Drop core | DEPRECATED: Please use Code="Piston" with Name="Piston" instead. Shallow sediment cores typically collected for geo-technical reasons, for example, rig stability or rig leg penetration. | **DEPRECATED, superseded by Code: Piston**<br>Changes in Name, NameAlias |
+| partition-id:reference-data--ConventionalCoreType:ConventionalCore | Conventional core | DEPRECATED: Please use Code="Conventional" with Name="Conventional core" instead. Standard or routine cylindrical continuous core, typically cut in 2.375-5.5 inch diameters, and in 6 or 9 metre core barrel lengths. | **DEPRECATED, superseded by Code: Conventional**<br>Changes in Name, Description |
+| partition-id:reference-data--ConventionalCoreType:DropCore | Drop core | DEPRECATED: Please use Code="Piston" with Name="Piston core" instead. Shallow sediment cores typically collected for geo-technical reasons, for example, rig stability or rig leg penetration. | **DEPRECATED, superseded by Code: Piston**<br>Changes in Name, NameAlias, Description |
 
 # Value Spreadsheet and Manifest
 

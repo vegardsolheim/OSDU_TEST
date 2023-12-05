@@ -444,7 +444,7 @@
         "Name": "5\u00b0",
         "Code": "5-deg",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"5Degrees\" with Name=\"5Degrees\" instead. Successive shots are offset by 5 degrees, i.e. 6 shots in sequence before repeating.",
+        "Description": "DEPRECATED: Please use Code=\"5Degrees\" with Name=\"5 degrees\" instead. Successive shots are offset by 5 degrees, i.e. 6 shots in sequence before repeating.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-24T14:04:26+00:00"
@@ -473,7 +473,7 @@
         "Name": "8\u00b0",
         "Code": "8-deg",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"8Degrees\" with Name=\"8Degrees\" instead. Successive shots are offset by 8 degrees, i.e. 6 shots in sequence before repeating.",
+        "Description": "DEPRECATED: Please use Code=\"8Degrees\" with Name=\"8 degrees\" instead. Successive shots are offset by 8 degrees, i.e. 6 shots in sequence before repeating.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-24T14:04:26+00:00"
@@ -502,7 +502,7 @@
         "Name": "20\u00b0",
         "Code": "20-deg",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"20Degrees\" with Name=\"20Degrees\" instead. Successive shots are offset by 20 degrees, i.e. 6 shots in sequence before repeating.",
+        "Description": "DEPRECATED: Please use Code=\"20Degrees\" with Name=\"20 degrees\" instead. Successive shots are offset by 20 degrees, i.e. 6 shots in sequence before repeating.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-24T14:04:26+00:00"
@@ -531,7 +531,7 @@
         "Name": "30\u00b0",
         "Code": "30-deg",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"30Degrees\" with Name=\"30Degrees\" instead. Successive shots are offset by 30 degrees, i.e. 6 shots in sequence before repeating.",
+        "Description": "DEPRECATED: Please use Code=\"30Degrees\" with Name=\"30 degrees\" instead. Successive shots are offset by 30 degrees, i.e. 6 shots in sequence before repeating.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-24T14:04:26+00:00"
@@ -560,7 +560,7 @@
         "Name": "45\u00b0",
         "Code": "45-deg",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"45Degrees\" with Name=\"45Degrees\" instead. Successive shots are offset by 45 degrees, i.e. 6 shots in sequence before repeating.",
+        "Description": "DEPRECATED: Please use Code=\"45Degrees\" with Name=\"45 degrees\" instead. Successive shots are offset by 45 degrees, i.e. 6 shots in sequence before repeating.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-24T14:04:26+00:00"
@@ -589,7 +589,7 @@
         "Name": "72\u00b0",
         "Code": "72-deg",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"72Degrees\" with Name=\"72Degrees\" instead. Successive shots are offset by 72 degrees, i.e. 6 shots in sequence before repeating.",
+        "Description": "DEPRECATED: Please use Code=\"72Degrees\" with Name=\"72 degrees\" instead. Successive shots are offset by 72 degrees, i.e. 6 shots in sequence before repeating.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-24T14:04:26+00:00"

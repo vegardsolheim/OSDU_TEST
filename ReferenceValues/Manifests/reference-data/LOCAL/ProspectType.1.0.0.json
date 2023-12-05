@@ -769,7 +769,7 @@
         ],
         "Code": "StructuralStratigraphic.Hybrid",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"StructuralStratigraphic.Hybrid\" with Name=\"StructuralStratigraphic.Hybrid\" instead. Prospect involves more than one trapping constraint.",
+        "Description": "DEPRECATED: Please use Code=\"StructuralStratigraphic.Hybrid\" with Name=\"Structural/Stratigraphic.Hybrid Trap\" instead. Prospect involves more than one trapping constraint.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-09-20T10:53:34+00:00"
@@ -805,7 +805,7 @@
         ],
         "Code": "Unconventional.Hydrodynamic",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"Unconventional.Hydrodynamic\" with Name=\"Unconventional.Hydrodynamic\" instead. Hydrocarbons trapped by a flowing aquifer in reservoir.",
+        "Description": "DEPRECATED: Please use Code=\"Unconventional.Hydrodynamic\" with Name=\"Unconventional.Hydrodynamic Trap\" instead. Hydrocarbons trapped by a flowing aquifer in reservoir.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-09-20T10:53:34+00:00"
