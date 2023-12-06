@@ -653,6 +653,7 @@ class WorkbookReader(object):
         self.headers = None
         self.header_set = None
         self.table = None
+        self.header_rows = 0
         self.read_by_file_path(file_path)
 
     def read_by_file_path(self, file_path: str):
@@ -681,6 +682,7 @@ class WorkbookReader(object):
         for i, row in enumerate(self.wb.active):
             if i == 0 or not header_complete:
                 header_complete = self.__create_columns_look_up(look_up, v_types, t_types, row)
+                self.header_rows = i + 1
             else:
                 record = {}
                 for cell in row:
@@ -1080,9 +1082,8 @@ class ChangesSince(object):
     @staticmethod
     def __read_changes_since(md_path: str) -> datetime.date:
         if os.path.isfile(md_path):
-            with open(md_path, encoding=Constants.UTF8) as f:
-                content = f.readlines()
-            for line in content:
+            lines = Utility.load_md(md_path)
+            for line in lines:
                 if line.startswith(RvConstants.CHANGES_SINCE):
                     dts = line.replace(RvConstants.CHANGES_SINCE, '').strip().split(' ')[0]
                     return datetime.date.fromisoformat(dts)
@@ -1129,15 +1130,14 @@ class ChangesSince(object):
     def __update_milestone_readme(self):
         if not os.path.isfile(self.md_path):
             return
-        with open(self.md_path, encoding=Constants.UTF8) as f:
-            content = f.read().splitlines()
-        found = any(line.startswith('* [Detailed Change Log') for line in content)
+        lines = Utility.load_md(self.md_path)
+        found = any(line.startswith('* [Detailed Change Log') for line in lines)
         if not found:
-            idx = next((i + 1 for i, line in enumerate(content) if line.startswith(RvConstants.CHANGES_SINCE)), None)
+            idx = next((i + 1 for i, line in enumerate(lines) if line.startswith(RvConstants.CHANGES_SINCE)), None)
             info = f'* [Detailed Change Log]({os.path.basename(self.details_md_path)}) for reference values.'
-            content.insert(idx + 1, '')
-            content.insert(idx + 1, info)
-            Utility.save_md(content, self.md_path)
+            lines.insert(idx + 1, '')
+            lines.insert(idx + 1, info)
+            Utility.save_md(lines, self.md_path)
 
     def save(self):
         if self.since_date == datetime.date.min:
@@ -1746,13 +1746,13 @@ class ManifestGenerator(object):
         previous_count = len(previous_records)
         records = []
         ids = []
-        n = 2
+        n = reader.header_rows + 1
         kind = None
         for row in reader.table:
             identity = self.__make_id(reader, row, n)
+            n += 1
             if identity is not None:
                 Logger.CONTEXT = identity
-                n += 1
                 data, add_me = self.__create_data_block(row)
                 if add_me:
                     new_record = self.__create_manifest_record(reader.entity, identity, data, reader.path, sha)

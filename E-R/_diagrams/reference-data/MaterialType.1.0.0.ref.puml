@@ -29,18 +29,14 @@ left to right direction
 class "MaterialType" <<reference-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
+class "TubularComponent" <<master-data>> {
+TubularComponentMaterialTypeID
+}
 class "Wellbore" <<master-data>> {
 PrimaryMaterialID
 }
 }
-package "work-product-component Entities" as WorkProductComponent <<frame>>
-{
-class "TubularComponent" <<work-product-component>> {
-TubularComponentMaterialTypeID
-}
-}
-"MasterData" -->  "MaterialType" 
-"WorkProductComponent" -->  "MaterialType" 
+"MasterData" -->  "MaterialType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "MaterialType" -right-|>  "AbstractReferenceType"
 }

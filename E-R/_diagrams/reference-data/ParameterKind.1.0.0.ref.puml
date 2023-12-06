@@ -38,6 +38,7 @@ ConnectedSourceDataJob  →  Parameters[].ParameterKindID
 ConnectedSourceRegistryEntry  →  Parameters[].ParameterKindID
 Coring  →  Parameters[].ParameterKindID
 GravityMagneticAcquisitionSurvey  →  Parameters[].ParameterKindID
+SampleAcquisitionJob  →  Parameters[].ParameterKindID
 Seismic2DInterpretationSet  →  Parameters[].ParameterKindID
 Seismic3DInterpretationSet  →  Parameters[].ParameterKindID
 SeismicAcquisitionSurvey  →  Parameters[].ParameterKindID

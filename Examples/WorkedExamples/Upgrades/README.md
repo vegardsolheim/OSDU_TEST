@@ -312,7 +312,7 @@ designated for upgrade are found.
 {
   "data": {
     "UsingKinds": {
-      "osdu:wks:master-data--PlannedCementJob:1.2.0": [
+      "osdu:wks:master-data--PlannedCementJob:1.3.0": [
         {
           "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
           "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"
@@ -422,7 +422,7 @@ to place the `SupersededBy` value. This is done by looking up the ReferenceValue
 {
   "data": {
     "UsingKinds": {
-      "osdu:wks:master-data--PlannedCementJob:1.2.0": [
+      "osdu:wks:master-data--PlannedCementJob:1.3.0": [
         {
           "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID",
           "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"

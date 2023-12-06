@@ -130,6 +130,19 @@ Example file with gratuitous properties or incorrect meta[].propertyNames: Examp
 
 Changing back to  `"propertyNames": ["EmbeddedReferenceLevel.Height"]` resolves the issue.
 
+### Empty JSON Objects
+
+If a nested schema proposal is by accident not approved or rejected, the resulting schema ends up with an empty JSON 
+object, which is likely an error. The error message is reported like this:
+
+```
+Error (likely): Empty object in property data.Addresses[].PrimaryContact, kind: osdu:wks:master-data--BusinessAssociate:1.0.0
+```
+
+This validation is only in effect with M23 and later. The above case is now defined as well-known exception in the
+code [Scripts/ExampleGenerator.py](../Scripts/ExampleGenerator.py#L21-29). This section also records schema fragments,
+which are intentionally empty (intended extension points).
+
 # Features
 
 The example generator tries to add a value for each property defined in the schema.
@@ -175,5 +188,6 @@ Manifests are by default created with variables enclosed by double curly braces,
 | Error: invalid kind format, must be {namespace}:{context}:{entity}:{semantic-version}                         | The `kind` does not follow the expected pattern.                                                                                                                                                                              |
 | Error in {path}; record id: {id}                                                                              | Schema validation failed for the record in {path}. See the detailed schema validation error printout above.                                                                                                                   |
 | Error in {kind}: {property} uses an x-osdu-frame-of-reference "UOM:{UnitQuantity}" - no match in UnitQuantity | The `UnitQuantity` used in the `UOM:<value>` does not exist in the `UnitQuantity` manifest. Validation will not work and the generated example will be wrong or misleading in the example `meta[]` values.                    |
+| Error (likely): Empty object in property {PropertyName}, kind: {kind}                                         | The `PropertyName` is defined as empty JSON object, which is likely an error in the schema definition.                                                                                                                        |
 | Warning: Warning {kind}: Anonymous Object with properties: {list}                                             | Schema validation has challenges with `allOf`, `oneOf`and `anyOf` array element matching. Anonymous objects are to be avoided. Please add a unique `title` to the object (unique within the `allOf`, `oneOf`, `anyOf` array). |
 | Warning: kind {kind} did not resolve to a schema definition.                                                  | Validation could not be performed since the {kind} is not one of the OSDU defined canonical kinds.                                                                                                                            |

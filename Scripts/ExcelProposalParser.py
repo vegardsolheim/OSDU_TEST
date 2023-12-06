@@ -259,7 +259,7 @@ class ExcelProposalParser(object):
             elif len(pps.properties) > 0:
                 for p in pps.properties:
                     self.__add_nested_member(p, prp_dict)
-            else:
+            elif pps.approval_state != ProposalSheet.REJECTED:  # don't panic if Rejected anyway.
                 Logger.log_error_or_warning(
                     f'Error: workbook {self.current_workbook}; forgot to set review State in sheet {rfo}?'
                 )

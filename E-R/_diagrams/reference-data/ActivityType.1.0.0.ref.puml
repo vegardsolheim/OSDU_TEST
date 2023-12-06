@@ -27,13 +27,13 @@ package "ActivityType Referenced-by View" <<rectangle>>
 class "<size:16>ActivityType</size>" as ActivityType <<reference-data>>
 left to right direction
 class "ActivityType" <<reference-data>>
-package "work-product-component Entities" as WorkProductComponent <<frame>>
+package "master-data Entities" as MasterData <<frame>>
 {
-class "TubularAssembly" <<work-product-component>> {
+class "TubularAssembly" <<master-data>> {
 ActivityTypeID
 }
 }
-"WorkProductComponent" -->  "ActivityType" 
+"MasterData" -->  "ActivityType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "ActivityType" -right-|>  "AbstractReferenceType"
 }

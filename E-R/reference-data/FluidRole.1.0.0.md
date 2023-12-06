@@ -10,7 +10,8 @@ Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole C
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
-* Reference value workbook [FluidRole.1.0.0.xlsx](../../ReferenceValues/Published/FluidRole.1.0.0.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--FluidRole:1.0.1`](FluidRole.1.0.1.md)
+* **Migration Guide (M22)** [`osdu:wks:reference-data--FluidRole:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--FluidRole.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-FluidRole.1.0.0.xlsx](../../Proposals/reference-data/schema-FluidRole.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidRole.1.0.0.json](../../Authoring/reference-data/FluidRole.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidRole.1.0.0.json](../../Generated/reference-data/FluidRole.1.0.0.json)
@@ -127,27 +128,28 @@ Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole C
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for FluidRole.1.0.0
+# Reference Values for FluidRole.1.0.1
 
+* **Note:** The example records refer to a newer schema version FluidRole.1.0.1.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 11 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [FluidRole](../../ReferenceValues/Manifests/reference-data/OPEN/FluidRole.1.0.0.json).
-* Link to the reference value workbook for &rarr; [FluidRole.1.0.0.xlsx](../../ReferenceValues/Published/FluidRole.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [FluidRole](../../ReferenceValues/Manifests/reference-data/OPEN/FluidRole.1.0.1.json).
+* Link to the reference value workbook for &rarr; [FluidRole.1.0.1.xlsx](../../ReferenceValues/Published/FluidRole.1.0.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FluidRole:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Cement%20Displacement|Cement Displacement|Cement Displacement|-|Cement Displacement|OSDU|Cement%20Displacement|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Chemical%20Wash|Chemical Wash|Chemical Wash|-|Chemical Wash|OSDU|Chemical%20Wash|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Completion%20Fluid|Completion Fluid|Completion Fluid|-|Completion Fluid|OSDU|Completion%20Fluid|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Drilling%20Fluid|Drilling Fluid|Drilling Fluid|-|Drilling Fluid|OSDU|Drilling%20Fluid|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Flush|Flush|Flush|-|Flush|OSDU|Flush|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Hole%20Cleaning%20Sweep|Hole Cleaning Sweep|Hole Cleaning Sweep|-|Hole Cleaning Sweep|OSDU|Hole%20Cleaning%20Sweep|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Packer%20Fluid|Packer Fluid|Packer Fluid|-|Packer Fluid|OSDU|Packer%20Fluid|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Pipe%20Release%20Pill|Pipe Release Pill|Pipe Release Pill|-|Pipe Release Pill|OSDU|Pipe%20Release%20Pill|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Plug|Plug|Plug|-|Plug|OSDU|Plug|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Spacer|Spacer|Spacer|-|Spacer|OSDU|Spacer|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Suspension%20Fluid|Suspension Fluid|Suspension Fluid|-|Suspension Fluid|OSDU|Suspension%20Fluid|Workbook Published/FluidRole.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--FluidRole:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Cement%20Displacement|Cement Displacement|Cement Displacement|-|DEPRECATED: Please use Code=&quot;WellFluidRole:CementDisplacement&quot; with Name=&quot;Cement Displacement&quot; instead.|OSDU|Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
+|Chemical%20Wash|Chemical Wash|Chemical Wash|-|DEPRECATED: Please use Code=&quot;WellFluidRole:ChemicalWash&quot; with Name=&quot;Chemical Wash&quot; instead.|OSDU|Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
+|Completion%20Fluid|Completion Fluid|Completion Fluid|-|DEPRECATED: Please use Code=&quot;WellFluidRole:CompletionFluid&quot; with Name=&quot;Completion Fluid&quot; instead.|OSDU|Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
+|Drilling%20Fluid|Drilling Fluid|Drilling Fluid|-|DEPRECATED: Please use Code=&quot;WellFluidRole:DrillingFluid&quot; with Name=&quot;Drilling Fluid&quot; instead.|OSDU|Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
+|Flush|Flush|Flush|-|DEPRECATED: Please use Code=&quot;WellFluidRole:Flush&quot; with Name=&quot;Flush&quot; instead.|OSDU|Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
+|Hole%20Cleaning%20Sweep|Hole Cleaning Sweep|Hole Cleaning Sweep|-|DEPRECATED: Please use Code=&quot;WellFluidRole:HoleCleaningSweep&quot; with Name=&quot;Hole Cleaning Sweep&quot; instead.|OSDU|Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
+|Packer%20Fluid|Packer Fluid|Packer Fluid|-|DEPRECATED: Please use Code=&quot;WellFluidRole:PackerFluid&quot; with Name=&quot;Packer Fluid&quot; instead.|OSDU|Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
+|Pipe%20Release%20Pill|Pipe Release Pill|Pipe Release Pill|-|DEPRECATED: Please use Code=&quot;WellFluidRole:PipeReleasePill&quot; with Name=&quot;Pipe Release Pill&quot; instead.|OSDU|Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
+|Plug|Plug|Plug|-|DEPRECATED: Please use Code=&quot;WellFluidRole:Plug&quot; with Name=&quot;Plug&quot; instead.|OSDU|Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
+|Spacer|Spacer|Spacer|-|DEPRECATED: Please use Code=&quot;WellFluidRole:Spacer&quot; with Name=&quot;Spacer&quot; instead.|OSDU|Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
+|Suspension%20Fluid|Suspension Fluid|Suspension Fluid|-|DEPRECATED: Please use Code=&quot;WellFluidRole:SuspensionFluid&quot; with Name=&quot;Suspension Fluid&quot; instead.|OSDU|Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -165,6 +167,7 @@ Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole C
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].FluidsSystem.FluidPurposeID | many (as array) |  |
 | Referred to by | [FluidsProgram.1.1.0](../master-data/FluidsProgram.1.1.0.md) | FluidIntervals[].FluidsSystem.FluidPurposeID | many (as array) |  |
+| Referred to by | [FluidsProgram.1.2.0](../master-data/FluidsProgram.1.2.0.md) | FluidIntervals[].FluidsSystem.FluidPurposeID | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

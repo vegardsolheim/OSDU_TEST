@@ -33,6 +33,8 @@ abstract "AbstractStorageLocation" <<abstract>> {
 PhysicalMedia  →  CurrentStorageLocation.StorageFacilityID
 PhysicalMedia  →  PreviousStorageLocations[].StorageFacilityID
 RockSample  →  SampleStorageLocations[].StorageFacilityID
+SampleChainOfCustodyEvent  →  CurrentStorageLocation.StorageFacilityID
+SampleChainOfCustodyEvent  →  PreviousStorageLocation.StorageFacilityID
 }
 }
 package "dataset Entities" as Dataset <<frame>>

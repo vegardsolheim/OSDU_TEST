@@ -38,16 +38,24 @@ TubularID
 class "FluidsProgram" <<master-data>> {
 FluidIntervals[].InstalledTubularAssemblyID
 }
-class "OperationsReport" <<master-data>> {
-DrillActivity[].TubularID
-OperationsActivity[].TubularID
-}
 class "PerforationJob" <<master-data>> {
 WellboreTubularID
 }
 class "PlannedCementJob" <<master-data>> {
 TubularAssemblyID
 WorkStringID
+}
+class "TubularAssembly" <<master-data>> {
+ParentAssemblyID
+}
+class "TubularComponent" <<master-data>> {
+ParentAssemblyID
+}
+class "TubularExternalComponent" <<master-data>> {
+ParentAssemblyID
+}
+class "TubularUmbilical" <<master-data>> {
+ParentAssemblyID
 }
 class "WellboreArchitecture" <<master-data>> {
 InstalledTubulars[].TubularAssemblyID
@@ -59,17 +67,10 @@ class "CementJob" <<work-product-component>> {
 WellboreTubularID
 WorkStringID
 }
-class "TubularAssembly" <<work-product-component>> {
-ParentAssemblyID
-}
-class "TubularComponent" <<work-product-component>> {
-ParentAssemblyID
-}
-class "TubularExternalComponent" <<work-product-component>> {
-ParentAssemblyID
-}
-class "TubularUmbilical" <<work-product-component>> {
-ParentAssemblyID
+class "WellOperationsReport" <<work-product-component>> {
+DrillActivity[].TubularID
+OperationsActivity[].TubularID
+StatusInfo[].TubularID
 }
 }
 "MasterData" -->  "TubularAssembly"

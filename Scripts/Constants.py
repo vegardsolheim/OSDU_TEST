@@ -59,6 +59,8 @@ class Constants(object):
     PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
     ER_FOLDER = ['E-R']
     DIAGRAMS_FOLDER = '_diagrams'
+    CHANGE_REPORTS_FOLDER = '_ChangeReports'
+    CHANGE_REPORT_PREFIX = 'ChangeReport'
     GEO_JSON_FEATURES = 'features'
     GEO_JSON_OSDU_PROPERTIES = 'GeoJsonWithOsduProperties'
     ANY_CRS_GEO_JSON_OSDU_PROPERTIES = 'AnyCrsGeoJsonWithOsduProperties'

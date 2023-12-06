@@ -10,7 +10,7 @@ One of potentially many boundary interpretations as a single consistent descript
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.2.0`](StratigraphicUnitInterpretation.1.2.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.2.0`](StratigraphicUnitInterpretation.1.2.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.3.0`](StratigraphicUnitInterpretation.1.3.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.1.0` &rarr; `osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--StratigraphicUnitInterpretation.1.1.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.0.0` &rarr; `osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.1.0`](../../Guides/MigrationGuides/M17/StratigraphicUnitInterpretation.1.0.0.md)
 * Link to &rarr; Proposal workbook [StratigraphicUnitInterpretation.1.1.0.xlsx](../../Proposals/work-product-component/StratigraphicUnitInterpretation.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -205,7 +205,7 @@ One of potentially many boundary interpretations as a single consistent descript
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractGeologicUnitInterpretation.1.0.0](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md)_|_object_|_optional_|_AbstractGeologicUnitInterpretation_|_Common properties for entities describing an opinion of a volume-based geologic feature or unit._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.LithologyTypeID<br> &rarr; [LithologyType](../reference-data/LithologyType.1.0.0.md)|[AbstractGeologicUnitInterpretation.1.0.0](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md)|string|optional|Lithology Type ID|The relationship to a LithologyType, corresponding to Energistics GeologicUnitComposition.|<code>^[\w\-\.]+:reference-data\-\-LithologyType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LithologyType](../reference-data/LithologyType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--LithologyType:sand:|
+|data.LithologyTypeID<br> &rarr; [LithologyType](../reference-data/LithologyType.1.1.0.md)|[AbstractGeologicUnitInterpretation.1.0.0](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md)|string|optional|Lithology Type ID|The relationship to a LithologyType, corresponding to Energistics GeologicUnitComposition.|<code>^[\w\-\.]+:reference-data\-\-LithologyType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LithologyType](../reference-data/LithologyType.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--LithologyType:sand:|
 |data.IsIntrusive|[AbstractGeologicUnitInterpretation.1.0.0](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md)|boolean|optional|Is Intrusive Flag|Corresponding to Energistics GeologicUnitMaterialEmplacement 'intrusive' and 'non-intrusive'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|No|
 |data.GeologicUnitShapeTypeID<br> &rarr; [GeologicUnitShapeType](../reference-data/GeologicUnitShapeType.1.0.0.md)|[AbstractGeologicUnitInterpretation.1.0.0](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md)|string|optional|Geologic Unit Shape Type ID|The relationship to a GeologicUnitShapeType like sheet, dyke, dome, mushroom, channel and more.|<code>^[\w\-\.]+:reference-data\-\-GeologicUnitShapeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GeologicUnitShapeType](../reference-data/GeologicUnitShapeType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--GeologicUnitShapeType:Delta:|
 
@@ -256,6 +256,7 @@ One of potentially many boundary interpretations as a single consistent descript
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md) | InterpretationID | one |  |
+| Referred to by | [AbstractWellLicenseCondition.1.0.0](../abstract/AbstractWellLicenseCondition.1.0.0.md) | StratigraphicUnitInterpretationID | one |  |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentActivityID | one | Untyped relationship |
@@ -296,6 +297,7 @@ One of potentially many boundary interpretations as a single consistent descript
 | Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
 | Referred to by | [WellboreIntervalSet.1.1.0](WellboreIntervalSet.1.1.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
 | Referred to by | [WellboreIntervalSet.1.2.0](WellboreIntervalSet.1.2.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
+| Referred to by | [WellLicense.1.0.0](../master-data/WellLicense.1.0.0.md) | ProjectedStratigraphicUnitID | one |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

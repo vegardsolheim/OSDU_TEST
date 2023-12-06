@@ -535,7 +535,6 @@ information goes here.
         "PresKickTol": 12345.6,
         "VolKickTol": 12345.6,
         "MAASP": 12345.6,
-        "Tubular": "Example Tubular",
         "CostDayMud": 12345.6
       }
     ]
@@ -589,7 +588,7 @@ object is definitely NOT restricted to just drilling operations.
         "ActivityOutcomeDetailID": "partition-id:reference-data--ActivityOutcomeDetail:success:",
         "OperatorID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
         "ServiceProviderID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
-        "TubularID": "partition-id:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "TubularID": "partition-id:master-data--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
         "IsOptimum": true,
         "IsProductive": true,
         "IsOffline": true,

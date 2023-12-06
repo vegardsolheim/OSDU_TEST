@@ -162,6 +162,7 @@ Used to describe the service the umbilical is designed for (such as "Standard", 
 | Referred to by | [TubularUmbilical.1.0.0](../work-product-component/TubularUmbilical.1.0.0.md) | ServiceTypeID | one |  |
 | Referred to by | [TubularUmbilical.1.1.0](../work-product-component/TubularUmbilical.1.1.0.md) | ServiceTypeID | one |  |
 | Referred to by | [TubularUmbilical.1.2.0](../work-product-component/TubularUmbilical.1.2.0.md) | ServiceTypeID | one |  |
+| Referred to by | [TubularUmbilical.2.0.0](../master-data/TubularUmbilical.2.0.0.md) | ServiceTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

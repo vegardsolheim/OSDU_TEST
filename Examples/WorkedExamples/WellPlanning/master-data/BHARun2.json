@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data--BHARun:8edbb259-e01e-4c25-afe9-b99ed1d2d376",
-  "kind": "osdu:wks:master-data--BHARun:1.1.0",
+  "kind": "osdu:wks:master-data--BHARun:1.2.0",
   "version": 1635454819839,
   "legal": {
     "legaltags": [
@@ -22,7 +22,7 @@
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
     "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
     "Name": "Drilling run",
-    "TubularID": "namespace:work-product-component--TubularAssembly:b9ccd054-4a46-4a84-8601-761edc69e0c9:1635454819316",
+    "TubularID": "namespace:master-data--TubularAssembly:b9ccd054-4a46-4a84-8601-761edc69e0c9:1635454819316",
     "StatusBhaID": "namespace:reference-data--BhaStatus:final:",
     "StringRunNumber": 0.0,
     "TripReasonID": "namespace:reference-data--ReasonTripType:none:",

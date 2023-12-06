@@ -10,13 +10,14 @@ One of potentially many geobody interpretations as a single consistent descripti
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--GeobodyInterpretation:1.3.0`](GeobodyInterpretation.1.3.0.md)
+* **Migration Guide (M22)** [`osdu:wks:work-product-component--GeobodyInterpretation:1.2.0` &rarr; `osdu:wks:work-product-component--GeobodyInterpretation:1.3.0`](../../Guides/MigrationGuides/M22/work-product-component--GeobodyInterpretation.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--GeobodyInterpretation:1.1.0` &rarr; `osdu:wks:work-product-component--GeobodyInterpretation:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--GeobodyInterpretation.1.1.0.md)
 * Link to &rarr; Proposal workbook [GeobodyInterpretation.1.2.0.xlsx](../../Proposals/work-product-component/GeobodyInterpretation.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GeobodyInterpretation.1.2.0.json](../../Authoring/work-product-component/GeobodyInterpretation.1.2.0.json)
 * Link to &rarr; [Generated Schema GeobodyInterpretation.1.2.0.json](../../Generated/work-product-component/GeobodyInterpretation.1.2.0.json)
 * Link to &rarr; [Community Schema Registration Resource GeobodyInterpretation.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/GeobodyInterpretation.1.2.0.json)
 * Link to &rarr; [Example Record GeobodyInterpretation.1.2.0.json](../../Examples/work-product-component/GeobodyInterpretation.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--StratigraphicColumn:1.0.0`](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -212,7 +213,7 @@ One of potentially many geobody interpretations as a single consistent descripti
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractGeologicUnitInterpretation.1.0.0](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md)_|_object_|_optional_|_AbstractGeologicUnitInterpretation_|_Common properties for entities describing an opinion of a volume-based geologic feature or unit._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.LithologyTypeID<br> &rarr; [LithologyType](../reference-data/LithologyType.1.0.0.md)|[AbstractGeologicUnitInterpretation.1.0.0](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md)|string|optional|Lithology Type ID|The relationship to a LithologyType, corresponding to Energistics GeologicUnitComposition.|<code>^[\w\-\.]+:reference-data\-\-LithologyType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LithologyType](../reference-data/LithologyType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--LithologyType:sand:|
+|data.LithologyTypeID<br> &rarr; [LithologyType](../reference-data/LithologyType.1.1.0.md)|[AbstractGeologicUnitInterpretation.1.0.0](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md)|string|optional|Lithology Type ID|The relationship to a LithologyType, corresponding to Energistics GeologicUnitComposition.|<code>^[\w\-\.]+:reference-data\-\-LithologyType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LithologyType](../reference-data/LithologyType.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--LithologyType:sand:|
 |data.IsIntrusive|[AbstractGeologicUnitInterpretation.1.0.0](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md)|boolean|optional|Is Intrusive Flag|Corresponding to Energistics GeologicUnitMaterialEmplacement 'intrusive' and 'non-intrusive'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|No|
 |data.GeologicUnitShapeTypeID<br> &rarr; [GeologicUnitShapeType](../reference-data/GeologicUnitShapeType.1.0.0.md)|[AbstractGeologicUnitInterpretation.1.0.0](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md)|string|optional|Geologic Unit Shape Type ID|The relationship to a GeologicUnitShapeType like sheet, dyke, dome, mushroom, channel and more.|<code>^[\w\-\.]+:reference-data\-\-GeologicUnitShapeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GeologicUnitShapeType](../reference-data/GeologicUnitShapeType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--GeologicUnitShapeType:Delta:|
 

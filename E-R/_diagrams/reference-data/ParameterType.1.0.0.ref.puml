@@ -30,6 +30,7 @@ class "ParameterType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacility" <<abstract>> {
+GenericFacility  →  FacilitySpecifications[].ParameterTypeID
 IsolatedInterval  →  FacilitySpecifications[].ParameterTypeID
 Rig  →  FacilitySpecifications[].ParameterTypeID
 StorageFacility  →  FacilitySpecifications[].ParameterTypeID
@@ -45,6 +46,7 @@ ConnectedSourceRegistryEntry  →  ProjectSpecifications[].ParameterTypeID
 EvaluationPlan  →  ProjectSpecifications[].ParameterTypeID
 GravityMagneticAcquisitionSurvey  →  ProjectSpecifications[].ParameterTypeID
 RigUtilization  →  ProjectSpecifications[].ParameterTypeID
+SampleAcquisitionJob  →  ProjectSpecifications[].ParameterTypeID
 Seismic2DInterpretationSet  →  ProjectSpecifications[].ParameterTypeID
 Seismic3DInterpretationSet  →  ProjectSpecifications[].ParameterTypeID
 SeismicAcquisitionSurvey  →  ProjectSpecifications[].ParameterTypeID

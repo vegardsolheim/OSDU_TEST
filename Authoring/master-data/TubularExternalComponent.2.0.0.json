@@ -1,0 +1,189 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/TubularExternalComponent.2.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Tubular External Component",
+  "description": "An External Component aka Jewellery is any equipment attached to the outside of a tubular assembly. Examples include Casing Centralizers or Scratchers, Friction Reduction Devices for a Drillstring, Clamps for Umbilical Lines.",
+  "type": "object",
+  "x-osdu-superseding-kind": "osdu:wks:work-product-component--TubularExternalComponent:1.1.0",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.2.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "The name of this external tubular component.",
+          "example": "Bow Centralizers"
+        },
+        "ParentWellboreID": {
+          "type": "string",
+          "title": "Parent Wellbore Identifier",
+          "description": "Identifier of the Parent Wellbore",
+          "example": "namespace:master-data--Wellbore:11000091175501:",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "x-osdu-existing-standard": "Yes",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ParentAssemblyID": {
+          "type": "string",
+          "title": "Parent Tubular Assembly Identifier",
+          "description": "Identifier of the Parent Tubular Assembly",
+          "example": "namespace:master-data--TubularAssembly:11000091175501.7inProd:",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "x-osdu-existing-standard": "Yes",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-TubularAssembly:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ExternalComponentTypeID": {
+          "type": "string",
+          "title": "External Component Type Identifier",
+          "description": "Identifier of the External Component Type",
+          "example": "namespace:reference-data--TubularExtCompType:BowCentralizer:",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "x-osdu-existing-standard": "No",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularExtCompType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "Description": {
+          "type": "string",
+          "title": "Description",
+          "description": "External Component Description",
+          "example": "Bow Centralizers",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "NumberOfItems": {
+          "type": "integer",
+          "title": "Number of Items",
+          "description": "Number of Items",
+          "example": 135,
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "TopMeasuredDepth": {
+          "type": "number",
+          "title": "Top Measured Depth",
+          "description": "Top of the Measured Depth interval where the External Components are installed",
+          "example": "4995 m",
+          "x-osdu-frame-of-reference": "UOM:length",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "BaseMeasuredDepth": {
+          "type": "number",
+          "title": "Base Measured Depth",
+          "description": "Base of the Measured Depth interval where the External Components are installed",
+          "example": "5500 m",
+          "x-osdu-frame-of-reference": "UOM:length",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "Spacing": {
+          "type": "number",
+          "title": "Spacing",
+          "description": "External Components spacing (length)",
+          "example": "12 m",
+          "x-osdu-frame-of-reference": "UOM:length",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "AttachMechanismID": {
+          "type": "string",
+          "title": "Attach Mechanism ID",
+          "description": "Attach Mechanism",
+          "example": "namespace:reference-data--TubularExtCompAttachMechanism:Clamped:",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "x-osdu-existing-standard": "No",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularExtCompAttachMechanism:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "AttachPatternID": {
+          "type": "string",
+          "title": "Attach Pattern ID",
+          "description": "Attach pattern describing placement frequency",
+          "example": "namespace:reference-data--TubularExtCompAttachPattern:11:",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "x-osdu-existing-standard": "No",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TubularExtCompAttachPattern:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "Weight": {
+          "type": "number",
+          "title": "External Component Weight per item",
+          "description": "External Component weight per item",
+          "example": "5 lbm",
+          "x-osdu-frame-of-reference": "UOM:mass",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "Length": {
+          "type": "number",
+          "title": "External component length",
+          "description": "External component length of each item",
+          "example": "0.71 m",
+          "x-osdu-frame-of-reference": "UOM:length",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "Remark": {
+          "type": "string",
+          "title": "Remarks",
+          "description": "Any additional comments/remarks",
+          "example": "Attached at connection",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "OuterDiameter": {
+          "type": "number",
+          "title": "Outer Diameter",
+          "description": "The outer diameter of the external component.",
+          "example": "7.625 in",
+          "x-osdu-frame-of-reference": "UOM:length",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        }
+      },
+      "required": [
+        "ParentWellboreID",
+        "ParentAssemblyID"
+      ]
+    }
+  ]
+}

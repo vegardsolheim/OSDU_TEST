@@ -30,6 +30,7 @@ class "OperatingEnvironment" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacility" <<abstract>> {
+GenericFacility  →  OperatingEnvironmentID
 IsolatedInterval  →  OperatingEnvironmentID
 Rig  →  OperatingEnvironmentID
 StorageFacility  →  OperatingEnvironmentID
