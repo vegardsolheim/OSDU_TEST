@@ -298,7 +298,7 @@
           "Index": 5,
           "Selection": "Required Project Activity Element for DHICOV",
           "ParameterKindID": "namespace:reference-data--ParameterKind:String:",
-          "DataQuantityParameter": "High Confidence"
+          "StringParameter": "High Confidence"
         },
         {
           "Title": "DHICOV",
