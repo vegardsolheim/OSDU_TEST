@@ -30,9 +30,13 @@ class "UserProfile" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractContactUserProfile" <<abstract>> {
+BusinessAssociate  →  Addresses[].PrimaryContact.UserProfileID
+BusinessAssociate  →  Contacts[].UserProfileID
+BusinessAssociate  →  Person.UserProfileID
 BusinessDecision  →  Contributors[].UserProfileID
 BusinessDecision  →  DecisionMakers[].UserProfileID
 BusinessDecision  →  DecisionOwners[].UserProfileID
+WellOperationsReport  →  JobContact[].UserProfileID
 }
 }
 package "master-data Entities" as MasterData <<frame>>

@@ -87,6 +87,7 @@ BHARun  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Basin  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 BoundaryFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 BusinessAssociate  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+BusinessDecision  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 CasingDesign  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 ConnectedSourceDataJob  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 ConnectedSourceRegistryEntry  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -159,6 +160,7 @@ Manifest  →  WorkProductComponents[].meta[].unitOfMeasureID
 abstract "AbstractProject" <<Abstraction>> {
 ActivityPlan  →  ProjectSpecifications[].UnitOfMeasureID
 BHARun  →  ProjectSpecifications[].UnitOfMeasureID
+BusinessDecision  →  ProjectSpecifications[].UnitOfMeasureID
 ConnectedSourceDataJob  →  ProjectSpecifications[].UnitOfMeasureID
 ConnectedSourceRegistryEntry  →  ProjectSpecifications[].UnitOfMeasureID
 EvaluationPlan  →  ProjectSpecifications[].UnitOfMeasureID
@@ -175,6 +177,7 @@ WellActivityProgram  →  ProjectSpecifications[].UnitOfMeasureID
 WellBarrierElementTest  →  ProjectSpecifications[].UnitOfMeasureID
 }
 abstract "AbstractProjectActivity" <<Abstraction>> {
+BusinessDecision  →  Parameters[].DataQuantityParameterUOMID
 ConnectedSourceDataJob  →  Parameters[].DataQuantityParameterUOMID
 ConnectedSourceRegistryEntry  →  Parameters[].DataQuantityParameterUOMID
 Coring  →  Parameters[].DataQuantityParameterUOMID

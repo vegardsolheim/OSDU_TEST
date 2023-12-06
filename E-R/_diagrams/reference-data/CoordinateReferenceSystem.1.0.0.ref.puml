@@ -80,6 +80,8 @@ BoundaryFeature  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceS
 BoundaryFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 BusinessAssociate  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 BusinessAssociate  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+BusinessDecision  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+BusinessDecision  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 CasingDesign  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 CasingDesign  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 ConnectedSourceDataJob  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID

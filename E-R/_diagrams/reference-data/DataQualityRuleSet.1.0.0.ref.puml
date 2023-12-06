@@ -46,6 +46,8 @@ BoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSet
 BoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 BusinessAssociate  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 BusinessAssociate  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+BusinessDecision  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+BusinessDecision  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 CasingDesign  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 ConnectedSourceDataJob  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID

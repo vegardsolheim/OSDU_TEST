@@ -58,6 +58,8 @@ BoundaryFeature  →  TechnicalAssuranceTypeID
 BoundaryFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 BusinessAssociate  →  TechnicalAssuranceTypeID
 BusinessAssociate  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+BusinessDecision  →  TechnicalAssuranceTypeID
+BusinessDecision  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 CasingDesign  →  TechnicalAssuranceTypeID
 CasingDesign  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ConnectedSourceDataJob  →  TechnicalAssuranceTypeID

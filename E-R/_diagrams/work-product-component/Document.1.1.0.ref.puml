@@ -27,8 +27,22 @@ package "Document Referenced-by View" <<rectangle>>
 class "<size:24>Document</size>" as Document <<work-product-component>>
 left to right direction
 class "Document" <<work-product-component>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractDecisionQualityElement" <<abstract>> {
+BusinessDecision  →  AppropriateFrame.EvidenceDocumentID
+BusinessDecision  →  CommitmentToAction.EvidenceDocumentID
+BusinessDecision  →  DoableAlternatives[].EvidenceDocumentID
+BusinessDecision  →  InformationReliability.EvidenceDocumentID
+BusinessDecision  →  ReasoningCorrectness.EvidenceDocumentID
+BusinessDecision  →  TradeOffAnalysis.EvidenceDocumentID
+}
+}
 package "master-data Entities" as MasterData <<frame>>
 {
+class "BusinessDecision" <<master-data>> {
+RiskAssessmentDocument
+}
 class "Sample" <<master-data>> {
 SampleDisposalInstructionID
 }
@@ -46,6 +60,7 @@ DrillActivity[].AttachmentIDs[]
 OperationsActivity[].AttachmentIDs[]
 }
 }
+"Abstract" -->  "Document"
 "MasterData" -->  "Document"
 "WorkProductComponent" -->  "Document"
 abstract "AbstractWPCGroupType" <<Abstraction>>

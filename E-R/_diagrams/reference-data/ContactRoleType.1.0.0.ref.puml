@@ -40,6 +40,9 @@ abstract "AbstractContactUserProfile" <<abstract>> {
 BusinessAssociate  →  Addresses[].PrimaryContact.RoleTypeID
 BusinessAssociate  →  Contacts[].RoleTypeID
 BusinessAssociate  →  Person.RoleTypeID
+BusinessDecision  →  Contributors[].RoleTypeID
+BusinessDecision  →  DecisionMakers[].RoleTypeID
+BusinessDecision  →  DecisionOwners[].RoleTypeID
 WellOperationsReport  →  JobContact[].RoleTypeID
 }
 abstract "AbstractMaster" <<Abstraction>> {
@@ -51,6 +54,7 @@ BHARun  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Basin  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 BoundaryFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 BusinessAssociate  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+BusinessDecision  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 CasingDesign  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ConnectedSourceDataJob  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ConnectedSourceRegistryEntry  →  TechnicalAssurances[].Reviewers[].RoleTypeID
