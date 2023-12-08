@@ -653,6 +653,7 @@ class WorkbookReader(object):
         self.headers = None
         self.header_set = None
         self.table = None
+        self.header_rows = 0
         self.read_by_file_path(file_path)
 
     def read_by_file_path(self, file_path: str):
@@ -681,6 +682,7 @@ class WorkbookReader(object):
         for i, row in enumerate(self.wb.active):
             if i == 0 or not header_complete:
                 header_complete = self.__create_columns_look_up(look_up, v_types, t_types, row)
+                self.header_rows = i + 1
             else:
                 record = {}
                 for cell in row:
@@ -1744,13 +1746,13 @@ class ManifestGenerator(object):
         previous_count = len(previous_records)
         records = []
         ids = []
-        n = 2
+        n = reader.header_rows + 1
         kind = None
         for row in reader.table:
             identity = self.__make_id(reader, row, n)
+            n += 1
             if identity is not None:
                 Logger.CONTEXT = identity
-                n += 1
                 data, add_me = self.__create_data_block(row)
                 if add_me:
                     new_record = self.__create_manifest_record(reader.entity, identity, data, reader.path, sha)
