@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--VelocityType:Apparent",
-      "kind": "osdu:wks:reference-data--VelocityType:1.0.0",
+      "kind": "osdu:wks:reference-data--VelocityType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -32,7 +32,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--VelocityType:Average",
-      "kind": "osdu:wks:reference-data--VelocityType:1.0.0",
+      "kind": "osdu:wks:reference-data--VelocityType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -61,7 +61,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--VelocityType:Instantaneous",
-      "kind": "osdu:wks:reference-data--VelocityType:1.0.0",
+      "kind": "osdu:wks:reference-data--VelocityType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -90,7 +90,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--VelocityType:Interval",
-      "kind": "osdu:wks:reference-data--VelocityType:1.0.0",
+      "kind": "osdu:wks:reference-data--VelocityType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -119,7 +119,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--VelocityType:NormalMoveout",
-      "kind": "osdu:wks:reference-data--VelocityType:1.0.0",
+      "kind": "osdu:wks:reference-data--VelocityType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -155,7 +155,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--VelocityType:RootMeanSquare",
-      "kind": "osdu:wks:reference-data--VelocityType:1.0.0",
+      "kind": "osdu:wks:reference-data--VelocityType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -191,7 +191,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--VelocityType:Dix",
-      "kind": "osdu:wks:reference-data--VelocityType:1.0.0",
+      "kind": "osdu:wks:reference-data--VelocityType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -220,7 +220,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--VelocityType:Migration",
-      "kind": "osdu:wks:reference-data--VelocityType:1.0.0",
+      "kind": "osdu:wks:reference-data--VelocityType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -249,7 +249,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--VelocityType:NMO",
-      "kind": "osdu:wks:reference-data--VelocityType:1.0.0",
+      "kind": "osdu:wks:reference-data--VelocityType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -278,7 +278,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--VelocityType:RMS",
-      "kind": "osdu:wks:reference-data--VelocityType:1.0.0",
+      "kind": "osdu:wks:reference-data--VelocityType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -307,7 +307,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--VelocityType:Stacking",
-      "kind": "osdu:wks:reference-data--VelocityType:1.0.0",
+      "kind": "osdu:wks:reference-data--VelocityType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

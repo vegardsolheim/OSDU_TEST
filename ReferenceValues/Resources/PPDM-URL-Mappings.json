@@ -77,11 +77,17 @@
   "PermeabilityMeasurementType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Permeability_Measurement_Method"
   ],
+  "PermeabilityMeasurementType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Permeability_Measurement_Method"
+  ],
   "PlayType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Play_Type",
     "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx"
   ],
   "PorosityMeasurementType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname= Porosity_Measurement_Method"
+  ],
+  "PorosityMeasurementType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname= Porosity_Measurement_Method"
   ],
   "ProcessingParameterType.1.0.0": [
@@ -133,6 +139,10 @@
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Velocity_Direction_Type"
   ],
   "VelocityType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Velocity_Type",
+    "https://wiki.seg.org/wiki/Dictionary:Velocity"
+  ],
+  "VelocityType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Velocity_Type",
     "https://wiki.seg.org/wiki/Dictionary:Velocity"
   ],

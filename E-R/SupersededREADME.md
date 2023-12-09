@@ -190,7 +190,7 @@ Total number of schemas in this group-type: 99
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 57
+Total number of schemas in this group-type: 60
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -218,7 +218,9 @@ Total number of schemas in this group-type: 57
 * [ParentMatchingRuleSets.1.0.0](reference-data/ParentMatchingRuleSets.1.0.0.md) &mdash; _Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching._
 * [ParentMatchingRuleSets.1.1.0](reference-data/ParentMatchingRuleSets.1.1.0.md) &mdash; _Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching._
 * [PerforationGunPhasingType.1.0.0](reference-data/PerforationGunPhasingType.1.0.0.md) &mdash; _The Perforating Gun Phasing (the angle between perforations), always measured in degrees of arc._
+* [PermeabilityMeasurementType.1.0.0](reference-data/PermeabilityMeasurementType.1.0.0.md) &mdash; _The kind of permeability measurement applied in, e.g., routine core analysis._
 * [PlugType.1.0.0](reference-data/PlugType.1.0.0.md) &mdash; _Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off._
+* [PorosityMeasurementType.1.0.0](reference-data/PorosityMeasurementType.1.0.0.md) &mdash; _The kind of porosity measurement applied in, e.g., routine core analysis._
 * [QualityDataRule.1.0.0](reference-data/QualityDataRule.1.0.0.md) &mdash; _Generic reference object quality rule_
 * [QualityDataRule.1.1.0](reference-data/QualityDataRule.1.1.0.md) &mdash; _Generic reference object quality rule_
 * [QualityDataRuleSet.1.0.0](reference-data/QualityDataRuleSet.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
@@ -245,6 +247,7 @@ Total number of schemas in this group-type: 57
 * [ValueChainStatusType.1.0.0](reference-data/ValueChainStatusType.1.0.0.md) &mdash; _Phase of the value chain where the custom stratigraphic column has been produced._
 * [VelocityAnalysisMethod.1.0.0](reference-data/VelocityAnalysisMethod.1.0.0.md) &mdash; _Type of algorithm used to derive velocities such as Stacking NMO, Tomography._
 * [VelocityDirectionType.1.0.0](reference-data/VelocityDirectionType.1.0.0.md) &mdash; _Direction or orientation associated with the velocity model such as vertical, dip-azimuth._
+* [VelocityType.1.0.0](reference-data/VelocityType.1.0.0.md) &mdash; _Name describing the statistic represented by the velocity model such as RMS, Average, Interval, Instantaneous._
 * [VerticalMeasurementPath.1.0.0](reference-data/VerticalMeasurementPath.1.0.0.md) &mdash; _The type of vertical distance of a point in a well relative to a defined reference point._
 * [VerticalMeasurementType.1.0.0](reference-data/VerticalMeasurementType.1.0.0.md) &mdash; _The horizontal plane of reference for depth measurement in a well, where the measured value is zero._
 * [VerticalMeasurementType.1.0.1](reference-data/VerticalMeasurementType.1.0.1.md) &mdash; _The horizontal plane of reference for well depth and elevation measurements, where the measured value is zero._

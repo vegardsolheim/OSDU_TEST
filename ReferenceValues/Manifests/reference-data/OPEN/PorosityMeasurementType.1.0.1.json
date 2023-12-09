@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--PorosityMeasurementType:BrineSaturation",
-      "kind": "osdu:wks:reference-data--PorosityMeasurementType:1.0.0",
+      "kind": "osdu:wks:reference-data--PorosityMeasurementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -38,7 +38,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--PorosityMeasurementType:HeliumInjection",
-      "kind": "osdu:wks:reference-data--PorosityMeasurementType:1.0.0",
+      "kind": "osdu:wks:reference-data--PorosityMeasurementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -73,7 +73,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--PorosityMeasurementType:SummationOfFluids",
-      "kind": "osdu:wks:reference-data--PorosityMeasurementType:1.0.0",
+      "kind": "osdu:wks:reference-data--PorosityMeasurementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -101,7 +101,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--PorosityMeasurementType:Other",
-      "kind": "osdu:wks:reference-data--PorosityMeasurementType:1.0.0",
+      "kind": "osdu:wks:reference-data--PorosityMeasurementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

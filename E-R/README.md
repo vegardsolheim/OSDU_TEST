@@ -467,14 +467,14 @@ Total number of schemas in this group-type: 394
 * [PerforationIntervalType.1.0.0](reference-data/PerforationIntervalType.1.0.0.md) &mdash; _The method type used during the perforation of an interval._
 * [PerforationIntervalWLSize.1.0.0](reference-data/PerforationIntervalWLSize.1.0.0.md) &mdash; _Wireline Diameter as string value, always measured in inches  (=0.0254 m)._
 * [PerforationPillType.1.0.0](reference-data/PerforationPillType.1.0.0.md) &mdash; _Liquid pill pumped to optimise perforation job, e.g., debris prevention._
-* [PermeabilityMeasurementType.1.0.0](reference-data/PermeabilityMeasurementType.1.0.0.md) &mdash; _The kind of permeability measurement applied in, e.g., routine core analysis._
+* [PermeabilityMeasurementType.1.0.1](reference-data/PermeabilityMeasurementType.1.0.1.md) &mdash; _The method used in routine core analysis to measure the ability of gas or fluid to flow through a sample._
 * [PersonnelOrganisationRole.1.0.0](reference-data/PersonnelOrganisationRole.1.0.0.md) &mdash; _Type of Organisational Role that a person can perform_
 * [PersonnelServiceType.1.0.0](reference-data/PersonnelServiceType.1.0.0.md) &mdash; _Type of drilling service that a person can perform_
 * [PetroleumSystemElementType.1.0.0](reference-data/PetroleumSystemElementType.1.0.0.md) &mdash; _Petroleum system risk element such as Reservoir, Source, Seal, Structure (geometry)._
 * [PillarShapeType.1.0.0](reference-data/PillarShapeType.1.0.0.md) &mdash; _An enumeration of the pillar shape type based on the RESQML model, i.e., vertical, straight, curved._
 * [PlayType.1.0.0](reference-data/PlayType.1.0.0.md) &mdash; _Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discovery and includes the related activities for the development and production of the reservoir._
 * [PlugType.1.0.1](reference-data/PlugType.1.0.1.md) &mdash; _Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off._
-* [PorosityMeasurementType.1.0.0](reference-data/PorosityMeasurementType.1.0.0.md) &mdash; _The kind of porosity measurement applied in, e.g., routine core analysis._
+* [PorosityMeasurementType.1.0.1](reference-data/PorosityMeasurementType.1.0.1.md) &mdash; _The method of porosity measurement used to determine basic rock properties by routine core analysis (RCA) and crushed rock analysis. Not for special core analysis._
 * [PPFGContextType.1.0.0](reference-data/PPFGContextType.1.0.0.md) &mdash; _Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)_
 * [PPFGCurveFamily.1.0.0](reference-data/PPFGCurveFamily.1.0.0.md) &mdash; _The PPFG Curve Family reflects the 'Detailed' Geological Physical Quantity Measured - such Pore Pressure in Shale_
 * [PPFGCurveLithoType.1.0.0](reference-data/PPFGCurveLithoType.1.0.0.md) &mdash; _Reflects the lithological unit a PPFG curve is representing_
@@ -609,7 +609,7 @@ Total number of schemas in this group-type: 394
 * [ValueChainStatusType.1.0.1](reference-data/ValueChainStatusType.1.0.1.md) &mdash; _Phase of the value chain to which the referring item has been associated with, e.g., Exploration, Field Development, Production or Late Life._
 * [VelocityAnalysisMethod.1.0.1](reference-data/VelocityAnalysisMethod.1.0.1.md) &mdash; _The process of selecting the optimal wave speed (velocity) to stack or migrate seismic traces._
 * [VelocityDirectionType.1.0.1](reference-data/VelocityDirectionType.1.0.1.md) &mdash; _The assumed direction of the stacking geometry in a velocity model._
-* [VelocityType.1.0.0](reference-data/VelocityType.1.0.0.md) &mdash; _Name describing the statistic represented by the velocity model such as RMS, Average, Interval, Instantaneous._
+* [VelocityType.1.0.1](reference-data/VelocityType.1.0.1.md) &mdash; _A descriptive term applied to a seismic velocity to indicate the type of calculation applied to the seismic data._
 * [VerticalMeasurementPath.1.0.1](reference-data/VerticalMeasurementPath.1.0.1.md) &mdash; _The type of distance of a point relative to a defined reference point._
 * [VerticalMeasurementSource.1.0.0](reference-data/VerticalMeasurementSource.1.0.0.md) &mdash; _Used to describe the type of vertical measurement sources._
 * [VerticalMeasurementType.1.0.2](reference-data/VerticalMeasurementType.1.0.2.md) &mdash; _A horizontal plane of reference for well depth and elevation measurements._

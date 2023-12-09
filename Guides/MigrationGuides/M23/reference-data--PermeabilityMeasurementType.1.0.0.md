@@ -11,6 +11,10 @@ Changes between [osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0](../
 
 # Schema Changes
 
+* Changed Description
+  * Old Description: _The kind of permeability measurement applied in, e.g., routine core analysis._
+  * New Description: **_The method used in routine core analysis to measure the ability of gas or fluid to flow through a sample._**
+
 **_No Schema Changes._**
 
 [//]: # "End of section Schema Changes"
@@ -30,7 +34,7 @@ Changes between [osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0](../
 # Value Spreadsheet and Manifest
 
 * &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Permeability_Measurement_Method)
-* &rarr; [Manifest record PermeabilityMeasurementType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/PermeabilityMeasurementType.1.0.0.json)
+* &rarr; [Manifest record PermeabilityMeasurementType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/PermeabilityMeasurementType.1.0.1.json)
 
 [Back to TOC](#TOC)
 

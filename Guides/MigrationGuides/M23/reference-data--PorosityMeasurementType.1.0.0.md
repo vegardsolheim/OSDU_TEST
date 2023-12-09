@@ -11,6 +11,10 @@ Changes between [osdu:wks:reference-data--PorosityMeasurementType:1.0.0](../../.
 
 # Schema Changes
 
+* Changed Description
+  * Old Description: _The kind of porosity measurement applied in, e.g., routine core analysis._
+  * New Description: **_The method of porosity measurement used to determine basic rock properties by routine core analysis (RCA) and crushed rock analysis. Not for special core analysis._**
+
 **_No Schema Changes._**
 
 [//]: # "End of section Schema Changes"
@@ -27,7 +31,7 @@ Changes between [osdu:wks:reference-data--PorosityMeasurementType:1.0.0](../../.
 # Value Spreadsheet and Manifest
 
 * &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=%20Porosity_Measurement_Method)
-* &rarr; [Manifest record PorosityMeasurementType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/PorosityMeasurementType.1.0.0.json)
+* &rarr; [Manifest record PorosityMeasurementType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/PorosityMeasurementType.1.0.1.json)
 
 [Back to TOC](#TOC)
 

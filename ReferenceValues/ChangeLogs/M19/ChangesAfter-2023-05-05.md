@@ -53,7 +53,25 @@
 
 [Back to TOC](#TOC)
 
-## `osdu:wks:reference-data--VelocityType:1.0.0`
+## `osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|PulseDecay|2023-06-07|New value|
+|PressureDecay|2023-06-07|New value|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--PorosityMeasurementType:1.0.1`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|SummationOfFluids|2023-08-04|New value|
+|Other|2023-08-04|New value|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--VelocityType:1.0.1`
 
 |Record `id` | Date | Change Note | Superseded by Name |
 |---|---|---|---|

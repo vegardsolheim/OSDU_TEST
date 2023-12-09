@@ -10,6 +10,7 @@ The kind of permeability measurement applied in, e.g., routine core analysis.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* **Superseded by** &rarr; [`osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1`](PermeabilityMeasurementType.1.0.1.md)
 * **Migration Guide (M23)** [`osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--PermeabilityMeasurementType.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--PermeabilityMeasurementType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-PermeabilityMeasurementType.1.0.0.xlsx](../../Proposals/reference-data/schema-PermeabilityMeasurementType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -128,14 +129,15 @@ The kind of permeability measurement applied in, e.g., routine core analysis.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PermeabilityMeasurementType.1.0.0
+# Reference Values for PermeabilityMeasurementType.1.0.1
 
+* **Note:** The example records refer to a newer schema version PermeabilityMeasurementType.1.0.1.
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Permeability Measurement Method**"
   * [PPDM Association "Permeability_Measurement_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Permeability_Measurement_Method)
 * The table below shows all 7 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PermeabilityMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/PermeabilityMeasurementType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [PermeabilityMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/PermeabilityMeasurementType.1.0.1.json).
 
 |`id` with prefix `namespace:reference-data--PermeabilityMeasurementType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

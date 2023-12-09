@@ -1320,9 +1320,9 @@
     "LastCommitDate": "2022-08-04T09:24:50+02:00"
   },
   {
-    "kind": "reference-data--PermeabilityMeasurementType:1.0.0",
-    "Key": "PermeabilityMeasurementType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PermeabilityMeasurementType.1.0.0.json",
+    "kind": "reference-data--PermeabilityMeasurementType:1.0.1",
+    "Key": "PermeabilityMeasurementType.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PermeabilityMeasurementType.1.0.1.json",
     "LastCommitDate": "2023-11-09T08:23:14+00:00"
   },
   {
@@ -1362,9 +1362,9 @@
     "LastCommitDate": "2023-03-08T16:54:27+00:00"
   },
   {
-    "kind": "reference-data--PorosityMeasurementType:1.0.0",
-    "Key": "PorosityMeasurementType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PorosityMeasurementType.1.0.0.json",
+    "kind": "reference-data--PorosityMeasurementType:1.0.1",
+    "Key": "PorosityMeasurementType.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PorosityMeasurementType.1.0.1.json",
     "LastCommitDate": "2023-11-09T08:23:57+00:00"
   },
   {
@@ -2082,9 +2082,9 @@
     "LastCommitDate": "2023-11-09T08:32:32+00:00"
   },
   {
-    "kind": "reference-data--VelocityType:1.0.0",
-    "Key": "VelocityType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VelocityType.1.0.0.json",
+    "kind": "reference-data--VelocityType:1.0.1",
+    "Key": "VelocityType.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VelocityType.1.0.1.json",
     "LastCommitDate": "2023-11-09T08:25:40+00:00"
   },
   {

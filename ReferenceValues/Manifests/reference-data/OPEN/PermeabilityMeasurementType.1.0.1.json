@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--PermeabilityMeasurementType:Gas",
-      "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
+      "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -31,7 +31,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--PermeabilityMeasurementType:Klinkenberg",
-      "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
+      "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -59,7 +59,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--PermeabilityMeasurementType:Probe",
-      "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
+      "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -87,7 +87,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--PermeabilityMeasurementType:SteadyState",
-      "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
+      "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -115,7 +115,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--PermeabilityMeasurementType:UnsteadyState",
-      "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
+      "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -143,7 +143,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--PermeabilityMeasurementType:PulseDecay",
-      "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
+      "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -171,7 +171,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--PermeabilityMeasurementType:PressureDecay",
-      "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
+      "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
