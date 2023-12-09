@@ -440,9 +440,9 @@ The Petrophysics work-stream contributed a number of new reference value lists:
    core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc._<br>(OPEN governance)
 3. [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0`](../../Manifests/reference-data/OPEN/GrainDensityMeasurementType.1.0.1.json) 
    _The kind of grain density measurement, which is applied in, e.g. routine core analysis._<br>(OPEN governance)
-4. [`osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0`](../../Manifests/reference-data/OPEN/PermeabilityMeasurementType.1.0.0.json) 
+4. `osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0` 
    _The kind of permeability measurement applied in, e.g., routine core analysis._<br>(OPEN governance)
-5. [`osdu:wks:reference-data--PorosityMeasurementType:1.0.0`](../../Manifests/reference-data/OPEN/PorosityMeasurementType.1.0.0.json)
+5. `osdu:wks:reference-data--PorosityMeasurementType:1.0.0`
    _The kind of porosity measurement applied in, e.g., routine core analysis._<br>(OPEN governance)
 6. [`osdu:wks:reference-data--PressureMeasurementType:1.0.0`](../../Manifests/reference-data/OPEN/PressureMeasurementType.1.0.0.json) _
    The enumeration for PressureMeasurement types like Ambient or Overburden._<br>(OPEN governance)

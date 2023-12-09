@@ -10,7 +10,7 @@ The kind of porosity measurement applied in, e.g., routine core analysis.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [PorosityMeasurementType.1.0.0.xlsx](../../ReferenceValues/Published/PorosityMeasurementType.1.0.0.xlsx)
+* Reference value workbook [PorosityMeasurementType.1.0.0.xlsx](../../ReferenceValues/Published/PorosityMeasurementType.1.0.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-PorosityMeasurementType.1.0.0.xlsx](../../Proposals/reference-data/schema-PorosityMeasurementType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PorosityMeasurementType.1.0.0.json](../../Authoring/reference-data/PorosityMeasurementType.1.0.0.json)
 * Link to &rarr; [Generated Schema PorosityMeasurementType.1.0.0.json](../../Generated/reference-data/PorosityMeasurementType.1.0.0.json)
@@ -132,8 +132,8 @@ The kind of porosity measurement applied in, e.g., routine core analysis.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PorosityMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/PorosityMeasurementType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [PorosityMeasurementType.1.0.0.xlsx](../../ReferenceValues/Published/PorosityMeasurementType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [PorosityMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/PorosityMeasurementType.1.0.1.json).
+* Link to the reference value workbook for &rarr; [PorosityMeasurementType.1.0.0.xlsx](../../ReferenceValues/Published/PorosityMeasurementType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--PorosityMeasurementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
