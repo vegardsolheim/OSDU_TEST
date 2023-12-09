@@ -1,6 +1,6 @@
 # Reference Value Migration Resources
 
-In total 31 reference-value lists provide migration configurations:
+In total 32 reference-value lists provide migration configurations:
 
 | `kind` with Migration Configurations | Number of Configurations |
 |---|---:|
@@ -35,3 +35,4 @@ In total 31 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--VelocityType](Configurations/VelocityType.json) | 2 |
 | [osdu:wks:reference-data--VerticalMeasurementPath](Configurations/VerticalMeasurementPath.json) | 3 |
 | [osdu:wks:reference-data--VerticalMeasurementType](Configurations/VerticalMeasurementType.json) | 25 |
+| [osdu:wks:reference-data--WellProductType](Configurations/WellProductType.json) | 7 |
