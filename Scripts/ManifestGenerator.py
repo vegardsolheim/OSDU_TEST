@@ -1206,9 +1206,10 @@ class ManifestGenerator(object):
         path = os.path.join(Constants.SCHEMA_ROOT, d[RvConstants.PATH]).replace('/', os.sep)
         manifest_date = self.__manifest_last_modified(key)
         source_date = self.__source_file_date(d)
+        is_ppdm = d.get(RvConstants.PATH, '').startswith(PPDMLists.PPDM_CACHE_PATH)  # for the time being, always parse
         stale = source_date > manifest_date
         issue = path in ItemsRequiringUpdates.get_required_updates(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS)
-        return self.force or stale or issue
+        return self.force or stale or issue or is_ppdm
 
     @staticmethod
     def __source_file_date(source_info: dict) -> datetime.datetime:
