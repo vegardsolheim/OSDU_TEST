@@ -654,9 +654,10 @@ class ChangeReport(object):
                       f'{Constants.CHANGE_REPORT_PREFIX}-{last_upd}.md']
         return os.path.join(Constants.SCHEMA_ROOT, *path_parts)
 
-    def __init__(self, dependencies: dict):
+    def __init__(self, dependencies: dict, force: bool):
         Logger.stage_info_push('Change Report')
         ItemsRequiringUpdates.change_branch(LocalRepo().branch_name)
+        self.__force = force  # unconditional check for breaking changes
         self.home_group_type = ''  # the 'folder' of the current schema
         self.last_upd = ''
         SchemaInfo.reset()
@@ -719,7 +720,7 @@ class ChangeReport(object):
                 self.local_schemas[kind] = file
             status_loc = SchemaInfo.get_schema_status(kind)
             older = self.__get_older_sem_version_file(kind)
-            sem_version_report = self.__check_semantic_version(older, file)
+            sem_version_report = self.__check_semantic_version(older, file, self.__force)
             gty = os.path.basename(os.path.dirname(file))
             if gty != last_gty:
                 self.lines.extend(['', f'# `{gty}` Schemas', '', self.TBL_FMT.format(*self.TBL_HEADERS),
@@ -776,12 +777,12 @@ class ChangeReport(object):
         return status
 
     @staticmethod
-    def __check_semantic_version(older: str, younger: str) -> str:
+    def __check_semantic_version(older: str, younger: str, force: bool) -> str:
         result = ''
         comparer = SemanticVersionComparison(older, younger)
         if older != '' and comparer.is_versioned():
             kind = Constants.kind_from_file_path(younger)
-            skip = SchemaInfo.is_in_remote(kind) or os.path.dirname(older) != os.path.dirname(younger)
+            skip = (SchemaInfo.is_in_remote(kind) or os.path.dirname(older) != os.path.dirname(younger)) and not force
             msg = '; group-type migration' if os.path.dirname(older) != os.path.dirname(younger) else ''
             action = 'Skipping' if skip else 'Checking'
             print(f'{action} {comparer.report_context()}')
