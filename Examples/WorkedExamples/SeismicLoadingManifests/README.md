@@ -593,23 +593,14 @@ The activity instances can refer to an ActivityTemplate, which defines the expec
         "meta": [
           {
             "kind": "Unit",
-            "name": "m",
-            "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"USO\"}",
-            "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-            "propertyNames": [
-              "StartDepth",
-              "EndDepth",
-              "TraceLength"
-            ]
-          },
-          {
-            "kind": "Unit",
             "name": "ms",
             "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"ms\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
             "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ms:",
             "propertyNames": [
               "StartTime",
-              "EndTime"
+              "EndTime",
+              "TraceLength",
+              "SampleInterval"
             ]
           },
           {
@@ -645,9 +636,12 @@ The activity instances can refer to an ActivityTemplate, which defines the expec
           "Difference": false,
           "StartTime": 0.0,
           "EndTime": 10200.0,
+          "TraceLength": 10200.0,
+          "SampleInterval": 4.0,
+          "SampleCount": 2551,
           "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel:",
-          "ReplacementVelocity": 12345.6,
-          "ShiftApplied": 12345.6,
+          "ReplacementVelocity": 1450.0,
+          "ShiftApplied": 0.0,
           "Precision": {
             "WordFormat": "partition-id:reference-data--WordFormatType:IEEE_FLOAT:",
             "WordWidth": 4
@@ -965,7 +959,7 @@ Outcome (WorkProduct instance is omitted):
     "SampleCount": 901,
     "Difference": false,
     "StartTime": 0.0,
-    "EndTime": 10200.0,
+    "EndTime": 4090.0,
     "StartDepth": 0.0,
     "EndDepth": 4500.0,
     "TraceCount": 232925,
@@ -977,10 +971,6 @@ Outcome (WorkProduct instance is omitted):
     "CrosslineMax": 2536.0,
     "InlineIncrement": 1.0,
     "CrosslineIncrement": 1.0,
-    "FirstShotPoint": 12345.6,
-    "LastShotPoint": 12345.6,
-    "FirstCMP": 12345.6,
-    "LastCMP": 12345.6,
     "VerticalDatumOffset": 0,
     "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel:",
     "ReplacementVelocity": 1480.0,
