@@ -123,7 +123,7 @@ An article or clause [OSDU calls this Obligation Type] that introduces a conditi
 * Status: Published
 * Governance: LOCAL
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Contract Clause Type**", PPDM List Name "**Contract Provision Condition**", PPDM Table Name "**R_CONT_PROVISION_TYPE**"
-  * [PPDM Association "" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=)
+  * [PPDM Association "Contract_Provision_Condition" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract_Provision_Condition)
 * The table below shows all 20 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ObligationType](../../ReferenceValues/Manifests/reference-data/LOCAL/ObligationType.1.0.0.json).
 * Link to the reference value workbook for &rarr; [ObligationType.1.0.0.xlsx](../../ReferenceValues/Published/ObligationType.1.0.0.xlsx).

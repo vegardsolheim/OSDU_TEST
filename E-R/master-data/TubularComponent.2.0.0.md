@@ -9,6 +9,8 @@ Well Tubular data contains information on the tubular assemblies and their compo
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--TubularComponent:2.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--TubularComponent:2.1.0`](TubularComponent.2.1.0.md)
+* **Migration Guide (M23)** [`osdu:wks:master-data--TubularComponent:2.0.0` &rarr; `osdu:wks:master-data--TubularComponent:2.1.0`](../../Guides/MigrationGuides/M23/master-data--TubularComponent.2.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:work-product-component--TubularComponent:1.3.0` &rarr; `osdu:wks:master-data--TubularComponent:2.0.0`](../../Guides/MigrationGuides/M22/work-product-component--TubularComponent.1.3.0.md)
 * Link to &rarr; Proposal workbook [TubularComponent.2.0.0.xlsx](../../Proposals/master-data/TubularComponent.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularComponent.2.0.0.json](../../Authoring/master-data/TubularComponent.2.0.0.json)
@@ -175,7 +177,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name| |string|optional|Name|The name of this tubular component.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ParentWellboreID<br> &rarr; [Wellbore](Wellbore.1.5.0.md)| |string|optional|Parent Wellbore Id|Identifier of the wellbore the Component is standing in.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.5.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ParentAssemblyID<br> &rarr; [TubularAssembly](TubularAssembly.2.0.0.md)| |string|optional|Parent Assembly Id|Identifier of the Assembly the component is taking part on.|<code>^[\w\-\.]+:master-data\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](TubularAssembly.2.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ParentAssemblyID<br> &rarr; [TubularAssembly](TubularAssembly.2.1.0.md)| |string|optional|Parent Assembly Id|Identifier of the Assembly the component is taking part on.|<code>^[\w\-\.]+:master-data\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](TubularAssembly.2.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TubularComponentSequence| |integer|optional|Tubular Component Sequence|The sequence within which the components entered the hole. That is, a sequence number of 1 entered first, 2 entered next, etc.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TubularComponentNominalSize| |number|optional|Tubular Component Nominal Size|Nominal size (diameter) of the component, e.g. 9.625", 12.25|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TubularComponentNominalWeight| |number|optional|Tubular Component Nominal Weight|Nominal weight of the component.|(No pattern)|(No format)|UOM:force|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
