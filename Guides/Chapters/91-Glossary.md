@@ -1779,8 +1779,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Permeability-Measurement-Type"></a>
 * **Permeability Measurement Type**<br>
-  (OSDU entity type **PermeabilityMeasurementType** in group-type reference-data) Description: _The kind of permeability measurement applied in, e.g., routine core analysis._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--PermeabilityMeasurementType](../../E-R/reference-data/PermeabilityMeasurementType.1.0.0.md)
+  (OSDU entity type **PermeabilityMeasurementType** in group-type reference-data) Description: _The method used in routine core analysis to measure the ability of gas or fluid to flow through a sample._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PermeabilityMeasurementType](../../E-R/reference-data/PermeabilityMeasurementType.1.0.1.md)
 <a name="Persistable-Reference"></a>
 * **Persistable Reference**<br>
   (OSDU) A string-serialized JSON structure, which is a self-contained description of a UnitOfMeasure, CoordinateReferenceSystem, DateTime frame of reference definition. It is used in the meta[] array members. In the platform it is slowly replaced by references to UoM, CRS catalog members (reference data entity types). These in turn hold the persistable reference string once.<br>
@@ -1848,8 +1848,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--PlugType](../../E-R/reference-data/PlugType.1.0.1.md)
 <a name="Porosity-Measurement-Type"></a>
 * **Porosity Measurement Type**<br>
-  (OSDU entity type **PorosityMeasurementType** in group-type reference-data) Description: _The kind of porosity measurement applied in, e.g., routine core analysis._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--PorosityMeasurementType](../../E-R/reference-data/PorosityMeasurementType.1.0.0.md)
+  (OSDU entity type **PorosityMeasurementType** in group-type reference-data) Description: _The method of porosity measurement used to determine basic rock properties by routine core analysis (RCA) and crushed rock analysis. Not for special core analysis._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PorosityMeasurementType](../../E-R/reference-data/PorosityMeasurementType.1.0.1.md)
 <a name="Position-Order"></a>
 * **Position (Order)**<br>
   (PPDM) Position indicates the rank, sequence or order of an entity relative to other entities.
@@ -2937,8 +2937,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [work-product-component--VelocityModeling](../../E-R/work-product-component/VelocityModeling.1.3.0.md)
 <a name="Velocity-Type"></a>
 * **Velocity Type**<br>
-  (OSDU entity type **VelocityType** in group-type reference-data) Description: _Name describing the statistic represented by the velocity model such as RMS, Average, Interval, Instantaneous._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--VelocityType](../../E-R/reference-data/VelocityType.1.0.0.md)
+  (OSDU entity type **VelocityType** in group-type reference-data) Description: _A descriptive term applied to a seismic velocity to indicate the type of calculation applied to the seismic data._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--VelocityType](../../E-R/reference-data/VelocityType.1.0.1.md)
 <a name="Vertical-Measurement-Path"></a>
 * **Vertical Measurement Path**<br>
   (OSDU entity type **VerticalMeasurementPath** in group-type reference-data) Description: _The type of distance of a point relative to a defined reference point._<br>

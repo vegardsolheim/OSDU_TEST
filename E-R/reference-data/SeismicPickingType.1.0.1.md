@@ -11,7 +11,6 @@ The method that is used to make the seismic picks.
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * **Migration Guide (M23)** [`osdu:wks:reference-data--SeismicPickingType:1.0.1`](../../Guides/MigrationGuides/M23/reference-data--SeismicPickingType.1.0.1.md)
-* **Migration Guide (M22)** [`osdu:wks:reference-data--SeismicPickingType:1.0.1`](../../Guides/MigrationGuides/M22/reference-data--SeismicPickingType.1.0.1.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--SeismicPickingType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--SeismicPickingType.1.0.1.md)
 * **Migration Guide (M13)** [`osdu:wks:reference-data--SeismicPickingType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicPickingType:1.0.1`](../../Guides/MigrationGuides/M13/SeismicPickingType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicPickingType.1.0.1.json](../../Authoring/reference-data/SeismicPickingType.1.0.1.json)

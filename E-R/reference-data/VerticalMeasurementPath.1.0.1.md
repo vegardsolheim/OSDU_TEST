@@ -11,7 +11,6 @@ The type of distance of a point relative to a defined reference point.
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * **Migration Guide (M23)** [`osdu:wks:reference-data--VerticalMeasurementPath:1.0.1`](../../Guides/MigrationGuides/M23/reference-data--VerticalMeasurementPath.1.0.1.md)
-* **Migration Guide (M22)** [`osdu:wks:reference-data--VerticalMeasurementPath:1.0.1`](../../Guides/MigrationGuides/M22/reference-data--VerticalMeasurementPath.1.0.1.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--VerticalMeasurementPath:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--VerticalMeasurementPath.1.0.1.md)
 * **Migration Guide (M15)** [`osdu:wks:reference-data--VerticalMeasurementPath:1.0.0` &rarr; `osdu:wks:reference-data--VerticalMeasurementPath:1.0.1`](../../Guides/MigrationGuides/M15/VerticalMeasurementPath.1.0.0.md)
 * Link to &rarr; [Authoring Schema VerticalMeasurementPath.1.0.1.json](../../Authoring/reference-data/VerticalMeasurementPath.1.0.1.json)

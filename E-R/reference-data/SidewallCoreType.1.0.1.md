@@ -11,7 +11,6 @@ A type of sidewall core based on the method of collection.
 * Governance Authorities: PPDM
 * Reference value type, governance model: FIXED
 * **Migration Guide (M23)** [`osdu:wks:reference-data--SidewallCoreType:1.0.1`](../../Guides/MigrationGuides/M23/reference-data--SidewallCoreType.1.0.1.md)
-* **Migration Guide (M22)** [`osdu:wks:reference-data--SidewallCoreType:1.0.1`](../../Guides/MigrationGuides/M22/reference-data--SidewallCoreType.1.0.1.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--SidewallCoreType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--SidewallCoreType.1.0.1.md)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--SidewallCoreType:1.0.0` &rarr; `osdu:wks:reference-data--SidewallCoreType:1.0.1`](../../Guides/MigrationGuides/M17/SidewallCoreType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SidewallCoreType.1.0.1.xlsx](../../Proposals/reference-data/schema-SidewallCoreType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

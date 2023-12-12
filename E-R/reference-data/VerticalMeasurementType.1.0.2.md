@@ -11,7 +11,6 @@ A horizontal plane of reference for well depth and elevation measurements.
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * **Migration Guide (M23)** [`osdu:wks:reference-data--VerticalMeasurementType:1.0.2`](../../Guides/MigrationGuides/M23/reference-data--VerticalMeasurementType.1.0.2.md)
-* **Migration Guide (M22)** [`osdu:wks:reference-data--VerticalMeasurementType:1.0.2`](../../Guides/MigrationGuides/M22/reference-data--VerticalMeasurementType.1.0.2.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--VerticalMeasurementType:1.0.2`](../../Guides/MigrationGuides/M20/reference-data--VerticalMeasurementType.1.0.2.md)
 * **Migration Guide (M14)** [`osdu:wks:reference-data--VerticalMeasurementType:1.0.1` &rarr; `osdu:wks:reference-data--VerticalMeasurementType:1.0.2`](../../Guides/MigrationGuides/M14/VerticalMeasurementType.1.0.1.md)
 * Link to &rarr; [Authoring Schema VerticalMeasurementType.1.0.2.json](../../Authoring/reference-data/VerticalMeasurementType.1.0.2.json)
