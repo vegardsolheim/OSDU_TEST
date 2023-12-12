@@ -88,3 +88,12 @@
 |Stacking|2023-10-17|This value is a purpose not a type| |
 
 [Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--CompressionMethodType:1.0.0`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Lossy.DimensionalPatternMatching|2023-12-12|Another variant earlier in use by OSDU|Lossy.2DimensionalPatternMatching|
+|Lossy.SubbandCoding|2023-12-12|Another variant earlier in use by OSDU|Lossy.SubBandCoding|
+
+[Back to TOC](#TOC)

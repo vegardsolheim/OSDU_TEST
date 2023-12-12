@@ -1014,7 +1014,7 @@
         ],
         "Code": "DimensionalPatternMatching",
         "InactiveIndicator": true,
-        "Description": "Lossy data compression (a general category of methods) eliminates data perceived to be less important or relevant in favor of reducing file size.  Lossy compressions cannot be reversed.",
+        "Description": "DEPRECATED: Please use Code=\"Lossy.2DimensionalPatternMatching\" with Name=\"Lossy.2-Dimensional Pattern Matching\" instead. Lossy data compression (a general category of methods) eliminates data perceived to be less important or relevant in favor of reducing file size.  Lossy compressions cannot be reversed.",
         "AttributionPublication": "https://pubmed.ncbi.nlm.nih.gov/18244634/",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
@@ -1498,6 +1498,80 @@
         "AttributionPublication": "https://library.seg.org/doi/10.1190/1.1440443",
         "AttributionAuthority": "PPDM Association",
         "Code": "Walsh Transform",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossy.DimensionalPatternMatching",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lossy.2-Dimensional Pattern Matching",
+        "NameAlias": [
+          {
+            "AliasName": "2D PMC",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Lossy.DimensionalPatternMatching",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Lossy.2DimensionalPatternMatching\" with Name=\"Lossy.2-Dimensional Pattern Matching\" instead. Lossy data compression (a general category of methods) eliminates data perceived to be less important or relevant in favor of reducing file size.  Lossy compressions cannot be reversed.",
+        "AttributionPublication": "https://pubmed.ncbi.nlm.nih.gov/18244634/",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:44:04+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossy.SubbandCoding",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lossy.Sub-band Coding",
+        "NameAlias": [
+          {
+            "AliasName": "SBC",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Lossy.SubbandCoding",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Lossy.SubBandCoding\" with Name=\"Lossy.Sub-band Coding\" instead. In digital audio using pulse-code modulation (PCM), bit depth is the number of bits of information in each sample, and it directly corresponds to the resolution of each sample.",
+        "AttributionPublication": "https://en.wikipedia.org/wiki/Sub-band_coding",
+        "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T08:44:04+00:00"
       }
