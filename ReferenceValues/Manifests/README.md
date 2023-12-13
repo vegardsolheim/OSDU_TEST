@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2023-12-04T14:18:26+00:00 UTC**
+**Youngest commit date for all manifests: 2023-12-13T11:48:42+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ There are some interdependencies between different reference value types, which 
 |CalculationMethodType:1.0.0|OPEN|Published|23|`788bdcfd`|Committed|&rarr; [CalculationMethodType.1.0.0.xlsx](../Published/CalculationMethodType.1.0.0.xlsx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Directional_Survey_Compute_Method)|&rarr; [CalculationMethodType.1.0.0.json](reference-data/OPEN/CalculationMethodType.1.0.0.json) [38]|<tt>2023&#8209;02&#8209;09T15:51:32</tt>|
 |CatalogMapStateType:1.0.0|FIXED|Published|6|`ad1bf0bf`|Committed|&rarr; [CatalogMapStateType.1.0.0.xlsx](../Published/CatalogMapStateType.1.0.0.xlsx)|&rarr; [CatalogMapStateType.1.0.0.json](reference-data/FIXED/CatalogMapStateType.1.0.0.json) [39]|<tt>2022&#8209;02&#8209;05T14:50:17</tt>|
 |CellShapeType:1.0.0|FIXED|Published|5|`ad1bf0bf`|Committed|&rarr; [CellShapeType.1.0.0.xlsx](../Published/CellShapeType.1.0.0.xlsx)|&rarr; [CellShapeType.1.0.0.json](reference-data/FIXED/CellShapeType.1.0.0.json) [40]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
-|CementConstantGasMethod:1.0.0|OPEN|Published|0|`b0b307dd`|Committed|&rarr; [CementConstantGasMethod.1.0.0.xlsx](../Published/CementConstantGasMethod.1.0.0.xlsx)|&rarr; [CementConstantGasMethod.1.0.0.json](reference-data/OPEN/CementConstantGasMethod.1.0.0.json) [41]|<tt>2023&#8209;08&#8209;15T05:28:53</tt>|
+|CementConstantGasMethod:1.0.0|OPEN|Published|2|`aaee07cb`|Committed|&rarr; [CementConstantGasMethod.1.0.0.xlsx](../Published/CementConstantGasMethod.1.0.0.xlsx)|&rarr; [CementConstantGasMethod.1.0.0.json](reference-data/OPEN/CementConstantGasMethod.1.0.0.json) [41]|<tt>2023&#8209;12&#8209;13T11:48:42</tt>|
 |CementEvalLogType:1.0.0|OPEN|Published|2|`c616e6b9`|Committed|&rarr; [CementEvalLogType.1.0.0.xlsx](../Published/CementEvalLogType.1.0.0.xlsx)|&rarr; [CementEvalLogType.1.0.0.json](reference-data/OPEN/CementEvalLogType.1.0.0.json) [42]|<tt>2023&#8209;08&#8209;15T05:28:53</tt>|
 |CementExcessVolCalcMethod:1.0.0|OPEN|Published|3|`c616e6b9`|Committed|&rarr; [CementExcessVolCalcMethod.1.0.0.xlsx](../Published/CementExcessVolCalcMethod.1.0.0.xlsx)|&rarr; [CementExcessVolCalcMethod.1.0.0.json](reference-data/OPEN/CementExcessVolCalcMethod.1.0.0.json) [43]|<tt>2023&#8209;08&#8209;15T05:28:53</tt>|
 |CementFluidProductName:1.0.0|LOCAL|Published|231|`dcd2be78`|Committed|&rarr; [CementFluidProductName.1.0.0.xlsx](../Published/CementFluidProductName.1.0.0.xlsx)|&rarr; [CementFluidProductName.1.0.0.json](reference-data/LOCAL/CementFluidProductName.1.0.0.json) [45]|<tt>2023&#8209;08&#8209;15T07:18:33</tt>|
