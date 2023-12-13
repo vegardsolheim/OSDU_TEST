@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--Wellbore:DemoWellbore",
-  "kind": "osdu:wks:master-data--Wellbore:1.5.0",
+  "kind": "osdu:wks:master-data--Wellbore:1.5.1",
   "data": {
     "FacilityTypeID": "partition-id:reference-data--FacilityType:Wellbore:",
     "WellID": "partition-id:master-data--Well:WellOnshore-1:",

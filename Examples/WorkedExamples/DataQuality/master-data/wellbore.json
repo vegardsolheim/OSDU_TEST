@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--Wellbore:8816",
-  "kind": "osdu:wks:master-data--Wellbore:1.5.0",
+  "kind": "osdu:wks:master-data--Wellbore:1.5.1",
   "version": 1621149020029332,
   "acl": {
     "owners": [

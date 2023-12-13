@@ -4,6 +4,22 @@
 
 # Milestone 23 Migration
 
+## abstract Group Type
+
+* [Migration from osdu:wks:AbstractWellboreDrillingReason:1.0.0 &rarr; osdu:wks:AbstractWellboreDrillingReason:1.1.0](abstract--AbstractWellboreDrillingReason.1.1.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
+## master-data Group Type
+
+* [Migration from osdu:wks:master-data--Wellbore:1.4.0 &rarr; osdu:wks:master-data--Wellbore:1.5.0](master-data--Wellbore.1.5.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
 ## reference-data Group Type
 
 * [Content change in osdu:wks:reference-data--SeismicPhase:1.0.0](reference-data--SeismicPhase.1.0.0.md)

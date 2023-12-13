@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--Wellbore:KKS1",
-  "kind": "osdu:wks:master-data--Wellbore:1.5.0",
+  "kind": "osdu:wks:master-data--Wellbore:1.5.1",
   "meta": [
     {
       "kind": "Unit",

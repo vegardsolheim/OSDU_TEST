@@ -22,7 +22,7 @@ and `DefaultVerticalMeasurementID`.
 <details>
 <summary markdown="span">master-data--Wellbore Schema Fragment with <code>VerticalMeasurements[]</code> </summary>
 
-The full documentation and access to schemas see [Wellbore](../../E-R/master-data/Wellbore.1.5.0.md).
+The full documentation and access to schemas see [Wellbore](../../E-R/master-data/Wellbore.1.5.1.md).
 
 ```json
 {
