@@ -7401,6 +7401,13 @@
       },
       {
         "cardinality": "*",
+        "name": "Addresses[].PrimaryContact",
+        "targetEntity": "AbstractContactUserProfile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
         "name": "Authorities[].AuthorityTypeID",
         "targetEntity": "AuthorityType",
         "targetGroup": "reference-data",

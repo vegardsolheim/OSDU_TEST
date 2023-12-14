@@ -286,7 +286,9 @@ additional steps which include Tau-P filtering, pre-stack depth migration, and t
             "unitOfMeasureID": "osdu:reference-data--UnitOfMeasure:ms:",
             "propertyNames": [
               "StartTime",
-              "EndTime"
+              "EndTime",
+              "TraceLength",
+              "SampleInterval"
             ]
           },
           {
@@ -487,7 +489,6 @@ additional steps which include Tau-P filtering, pre-stack depth migration, and t
           "EndTime": 4500.0,
           "TraceCount": 58479,
           "TraceLength": 4500.0,
-          "TraceDomainUOM": "osdu:reference-data--UnitOfMeasure:ms:",
           "InlineMin": 9985,
           "InlineMax": 10369,
           "CrosslineMin": 1932,
@@ -730,7 +731,9 @@ Offset. The gathers are available for testing.
             "unitOfMeasureID": "osdu:reference-data--UnitOfMeasure:ms:",
             "propertyNames": [
               "StartTime",
-              "EndTime"
+              "EndTime",
+              "TraceLength",
+              "SampleInterval"
             ]
           },
           {
@@ -925,7 +928,7 @@ Offset. The gathers are available for testing.
           "SampleCount": 1126,
           "Difference": false,
           "StartTime": 0.0,
-          "EndTime": 10200.0,
+          "EndTime": 4500.0,
           "TraceCount": 4281512,
           "TraceLength": 4500.0,
           "TraceDomainUOM": "osdu:reference-data--UnitOfMeasure:ms:",

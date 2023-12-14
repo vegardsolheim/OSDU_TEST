@@ -37,6 +37,7 @@ Risk  →  RiskResponsibles[].WorkflowPersonaTypeID
 WellOperationsReport  →  JobContact[].WorkflowPersonaTypeID
 }
 abstract "AbstractContactUserProfile" <<abstract>> {
+BusinessAssociate  →  Addresses[].PrimaryContact.WorkflowPersonaTypeID
 BusinessAssociate  →  Contacts[].WorkflowPersonaTypeID
 BusinessAssociate  →  Person.WorkflowPersonaTypeID
 WellOperationsReport  →  JobContact[].WorkflowPersonaTypeID

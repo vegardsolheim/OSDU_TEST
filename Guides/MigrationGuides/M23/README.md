@@ -6,9 +6,8 @@
 
 ## reference-data Group Type
 
-* [Migration from osdu:wks:reference-data--LogType:1.0.0 &rarr; osdu:wks:reference-data--LogType:1.0.1](reference-data--LogType.1.0.0.md)
-* [Content change in osdu:wks:reference-data--SchemaUpgradeChain:1.0.0](reference-data--SchemaUpgradeChain.1.0.0.md)
-* [Content change in osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0](reference-data--SchemaUpgradeSpecification.1.0.0.md)
+* [Content change in osdu:wks:reference-data--SeismicPhase:1.0.0](reference-data--SeismicPhase.1.0.0.md)
+* [Content change in osdu:wks:reference-data--TubularMaterialType:1.0.0](reference-data--TubularMaterialType.1.0.0.md)
 
 ---
 

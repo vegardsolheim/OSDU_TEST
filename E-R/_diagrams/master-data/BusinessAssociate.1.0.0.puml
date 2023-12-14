@@ -50,6 +50,9 @@ abstract "ProvinceState" <<nested>>
 "ProvinceState" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 "GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 class "Organisation" <<master-data>>
+abstract "PrimaryContact" <<nested>>
+"Addresses[]" *-- "1" "PrimaryContact"
+"PrimaryContact" --> "1" "Organisation" : "OrganisationID"
 abstract "Contacts[]" <<nested array>>
 "BusinessAssociate" *-- "*" "Contacts[]"
 "Contacts[]" --> "1" "Organisation" : "OrganisationID"
@@ -70,6 +73,7 @@ class "Play" <<master-data>>
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
 class "UserProfile" <<master-data>>
+"PrimaryContact" --> "1" "UserProfile" : "UserProfileID"
 "Contacts[]" --> "1" "UserProfile" : "UserProfileID"
 "Person" --> "1" "UserProfile" : "UserProfileID"
 class "DataQuality" <<work-product-component>>
@@ -89,6 +93,10 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.Addresses[].Country.GeoTypeID" → GeoPoliticalEntityType
 ==
 "data.Addresses[].OfficeTypeID" → OfficeType
+==
+"data.Addresses[].PrimaryContact.DataGovernanceRoleTypeID" → DataGovernanceRoleType
+"data.Addresses[].PrimaryContact.RoleTypeID" → ContactRoleType
+"data.Addresses[].PrimaryContact.WorkflowPersonaTypeID" → WorkflowPersonaType
 ==
 "data.Addresses[].ProvinceState.GeoTypeID" → GeoPoliticalEntityType
 ==
