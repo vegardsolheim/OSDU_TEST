@@ -2022,6 +2022,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--SampleContainerServiceType:1.0.0](reference-data/SampleContainerServiceType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SampleContainerType:1.0.0](reference-data/SampleContainerType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SampleOrientationType:1.0.0](reference-data/SampleOrientationType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--SampleOrientationType:1.0.1](reference-data/SampleOrientationType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SampleOriginType:1.0.0](reference-data/SampleOriginType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SamplePreparationMethod:1.0.0](reference-data/SamplePreparationMethod.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SamplePreparationType:1.0.0](reference-data/SamplePreparationType.1.0.0.md)|data.NameAlias[]|nested|-|

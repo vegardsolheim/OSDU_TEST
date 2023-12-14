@@ -662,6 +662,7 @@
 |&rarr; [`osdu:wks:reference-data--SampleContainerServiceType:1.0.0`](../reference-data/SampleContainerServiceType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--SampleContainerType:1.0.0`](../reference-data/SampleContainerType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--SampleOrientationType:1.0.0`](../reference-data/SampleOrientationType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--SampleOrientationType:1.0.1`](../reference-data/SampleOrientationType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SampleOriginType:1.0.0`](../reference-data/SampleOriginType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--SamplePreparationMethod:1.0.0`](../reference-data/SamplePreparationMethod.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--SamplePreparationType:1.0.0`](../reference-data/SamplePreparationType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -1061,10 +1062,11 @@
 |&rarr; [`osdu:wks:master-data--PlannedCementJob:1.3.0`](../master-data/PlannedCementJob.1.3.0.md)|Changes: Differences: Different array length; current schema 7, baseline 6; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 
 # Summary of New Schemas
-**Number of new Schemas: 3**
+**Number of new Schemas: 4**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1`](../reference-data/PermeabilityMeasurementType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--PorosityMeasurementType:1.0.1`](../reference-data/PorosityMeasurementType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SampleOrientationType:1.0.1`](../reference-data/SampleOrientationType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--VelocityType:1.0.1`](../reference-data/VelocityType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

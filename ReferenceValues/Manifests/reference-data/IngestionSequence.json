@@ -1644,10 +1644,10 @@
     "LastCommitDate": "2023-11-24T16:45:22+00:00"
   },
   {
-    "kind": "reference-data--SampleOrientationType:1.0.0",
-    "Key": "SampleOrientationType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/SampleOrientationType.1.0.0.json",
-    "LastCommitDate": "2022-05-19T15:16:22+02:00"
+    "kind": "reference-data--SampleOrientationType:1.0.1",
+    "Key": "SampleOrientationType.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/SampleOrientationType.1.0.1.json",
+    "LastCommitDate": "2023-11-29T11:26:05+00:00"
   },
   {
     "kind": "reference-data--SampleOriginType:1.0.0",
@@ -1869,7 +1869,7 @@
     "kind": "reference-data--SidewallCoreType:1.0.1",
     "Key": "SidewallCoreType.1.0.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.0.1.json",
-    "LastCommitDate": "2023-11-09T08:13:36+00:00"
+    "LastCommitDate": "2023-11-30T11:00:18+00:00"
   },
   {
     "kind": "reference-data--SiteType:1.0.0",
@@ -2151,7 +2151,7 @@
     "kind": "reference-data--WellFluidDirection:1.0.0",
     "Key": "WellFluidDirection.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellFluidDirection.1.0.0.json",
-    "LastCommitDate": "2023-10-19T08:54:37+00:00"
+    "LastCommitDate": "2023-11-30T10:26:56+00:00"
   },
   {
     "kind": "reference-data--WellFluidRole:1.0.0",

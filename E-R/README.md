@@ -530,7 +530,7 @@ Total number of schemas in this group-type: 394
 * [SampleCompositionComponent.1.0.0](reference-data/SampleCompositionComponent.1.0.0.md) &mdash; _The list of sample components that make up a sample._
 * [SampleContainerServiceType.1.0.0](reference-data/SampleContainerServiceType.1.0.0.md) &mdash; _The list of substances, certified by the manufacturer, that the sample container can hold._
 * [SampleContainerType.1.0.0](reference-data/SampleContainerType.1.0.0.md) &mdash; _The type or kind of the sample container used._
-* [SampleOrientationType.1.0.0](reference-data/SampleOrientationType.1.0.0.md) &mdash; _The sample orientation direction, which describes the core sample's relationship to the bedding or drilling direction._
+* [SampleOrientationType.1.0.1](reference-data/SampleOrientationType.1.0.1.md) &mdash; _The orientation of the long axis of a rock sample, relative to the bedding in the source or to the wellbore path._
 * [SampleOriginType.1.0.0](reference-data/SampleOriginType.1.0.0.md) &mdash; _This provides information about the type of the origin of the sample. It can be used to determine if the sample was acquired from an original source location, result of recombination, subsampling or derived from some laboratory process._
 * [SamplePreparationMethod.1.0.0](reference-data/SamplePreparationMethod.1.0.0.md) &mdash; _Provide additional details on which industrial/lab method used to conduct the sample preparation._
 * [SamplePreparationType.1.0.0](reference-data/SamplePreparationType.1.0.0.md) &mdash; _Provides extra details on any processes applied after the sample has been acquired._

@@ -383,6 +383,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SampleContainerServiceType.1.0.0](../reference-data/SampleContainerServiceType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleContainerType.1.0.0](../reference-data/SampleContainerType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleOrientationType.1.0.0](../reference-data/SampleOrientationType.1.0.0.md) | allOf | one |  |
+| Included by | [SampleOrientationType.1.0.1](../reference-data/SampleOrientationType.1.0.1.md) | allOf | one |  |
 | Included by | [SampleOriginType.1.0.0](../reference-data/SampleOriginType.1.0.0.md) | allOf | one |  |
 | Included by | [SamplePreparationMethod.1.0.0](../reference-data/SamplePreparationMethod.1.0.0.md) | allOf | one |  |
 | Included by | [SamplePreparationType.1.0.0](../reference-data/SamplePreparationType.1.0.0.md) | allOf | one |  |

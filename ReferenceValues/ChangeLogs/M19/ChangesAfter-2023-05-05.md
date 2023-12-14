@@ -97,3 +97,14 @@
 |Lossy.SubbandCoding|2023-12-12|Another variant earlier in use by OSDU|Lossy.SubBandCoding|
 
 [Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--SampleOrientationType:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Axial|2023-11-27|Suggestion to use the superseded value|VerticalToBorehole|
+|AxialPerpendicular|2023-11-27|Suggestion to use the superseded values|VerticalToBedding|VerticalToBorehole|
+|Horizontal|2023-11-27|Suggestion to use the superseded values|HorizontalToBedding| HorizontalToBorehole|
+|Vertical|2023-11-27|Suggestion to use the superseded values|VerticalToBedding|VerticalToBorehole|
+
+[Back to TOC](#TOC)

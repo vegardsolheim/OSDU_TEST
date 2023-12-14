@@ -448,7 +448,7 @@ The Petrophysics work-stream contributed a number of new reference value lists:
    The enumeration for PressureMeasurement types like Ambient or Overburden._<br>(OPEN governance)
 7. [`osdu:wks:reference-data--RockSampleType:1.0.0`](../../Manifests/reference-data/OPEN/RockSampleType.1.0.0.json) _The classification
    of rock samples._<br>(OPEN governance)
-8. [`osdu:wks:reference-data--SampleOrientationType:1.0.0`](../../Manifests/reference-data/FIXED/SampleOrientationType.1.0.0.json) _The
+8. `osdu:wks:reference-data--SampleOrientationType:1.0.0` _The
    sample orientation direction, which describes the core sample's relationship to the bedding or drilling
    direction._<br>(FIXED governance)
 9. `osdu:wks:reference-data--SaturationMethodType:1.0.0` _The
