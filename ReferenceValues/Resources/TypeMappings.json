@@ -335,6 +335,10 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellRole"
   },
+  "Sample Orientation Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "SampleOrientationType"
+  },
   "Saturation Method": {
     "AliasName": "PPDM List Name",
     "OSDU": "SaturationMethodType"
