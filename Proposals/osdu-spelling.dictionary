@@ -86,6 +86,8 @@ coord
 coring
 corings
 counterparties
+cp
+cpdc
 cr
 cron
 crossline
@@ -133,6 +135,7 @@ dlis
 dms
 dotnet
 downhole
+dp
 drawworks
 drillship
 drillstem
@@ -277,6 +280,7 @@ lbs
 lcm
 legaltags
 licensees
+lifecyle
 linearity
 listric
 lithification
@@ -602,6 +606,8 @@ wgs
 wgs84
 wiki
 wikipedia
+wip
+wipacl
 wireline
 witsml
 wks
