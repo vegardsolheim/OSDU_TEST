@@ -60,11 +60,11 @@ class PPDMLists(object):
     __INVENTORY_XLS = 'InventoryOfLists'
     __PPDM = 'PPDM'
     __PPDM_LISTS = f'PPDM_ReferenceLists{Constants.JSON_EXTENSION}'
-    __HDR = ['LIST_NAME', 'LIST_AUTHORITY', 'LIST_SHEET', 'OSDU_OBJECT', 'LAST_UPDATED']
+    __HDR = ['LIST_NAME', 'LIST_AUTHORITY', 'LIST_SHEET_NM', 'OSDU_OBJECT', 'LAST_UPDATED']
     __PPDM_ASSOC = 'PPDM Association'
     __KEY_LUT = {'LIST_NAME': 'PPDM_Name',
                  'LIST_AUTHORITY': 'Authority',
-                 'LIST_SHEET': 'URL',
+                 'LIST_SHEET_NM': 'URL',
                  'OSDU_OBJECT': 'EntityName',
                  'LAST_UPDATED': 'LastUpdate'}
     __ENTITY_TYPE = __KEY_LUT[__HDR[3]]
@@ -77,10 +77,10 @@ class PPDMLists(object):
     __PPDM_XLSX_LOOKUP = {}
     __PPDM_INVENTORY = {}
     VERY_OLD = '2020-01-01T00:00:00+00:00'
-    PPDM_CACHE_PATH = os.path.join(Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,
-                                   __PPDM, __CACHE)
-    PPDM_LIST_JSON_PATH = os.path.join(Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,
-                                       __PPDM, __URLS, __PPDM_LISTS)
+    PPDM_CACHE_PATH = str(os.path.join(Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,
+                                       __PPDM, __CACHE))
+    PPDM_LIST_JSON_PATH = str(os.path.join(Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,
+                                           __PPDM, __URLS, __PPDM_LISTS))
 
     def __init__(self, force: bool):
         self.__ok = False
@@ -174,7 +174,8 @@ class PPDMLists(object):
                 header_complete = self.__create_columns_look_up(look_up, row)
             elif header_complete:
                 key, row_dict = self.__read_one_row(look_up, row)
-                if key and row_dict:
+                url = row_dict.get(PPDMLists.__URL)
+                if key and row_dict and url:
                     self.__inventory[key] = row_dict
 
     def ppdm_workbooks(self):
@@ -267,3 +268,7 @@ class PPDMLists(object):
                                 row_dict.get(PPDMLists.__LUP), row_dict.get(PPDMLists.__URL))
                 result[wb.replace(Constants.EXCEL_EXTENSION, '')] = info
         return result
+
+
+if __name__ == '__main__':
+    PPDMLists(False)
