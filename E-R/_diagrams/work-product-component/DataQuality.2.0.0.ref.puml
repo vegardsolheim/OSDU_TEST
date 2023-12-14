@@ -48,6 +48,8 @@ BusinessAssociate  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 BusinessAssociate  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 CasingDesign  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+CollaborationProject  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+CollaborationProject  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 ConnectedSourceDataJob  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 ConnectedSourceDataJob  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 ConnectedSourceRegistryEntry  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID

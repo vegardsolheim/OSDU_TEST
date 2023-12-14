@@ -136,6 +136,7 @@ Properties shared with all master-data schema instances.
 | Included by | [BusinessAssociate.1.0.0](../master-data/BusinessAssociate.1.0.0.md) | allOf | one |  |
 | Included by | [CasingDesign.1.1.0](../master-data/CasingDesign.1.1.0.md) | allOf | one |  |
 | Included by | [CasingDesign.1.2.0](../master-data/CasingDesign.1.2.0.md) | allOf | one |  |
+| Included by | [CollaborationProject.1.0.0](../master-data/CollaborationProject.1.0.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceDataJob.1.4.0](../master-data/ConnectedSourceDataJob.1.4.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceRegistryEntry.1.3.0](../master-data/ConnectedSourceRegistryEntry.1.3.0.md) | allOf | one |  |
 | Included by | [Coring.1.1.0](../master-data/Coring.1.1.0.md) | allOf | one |  |

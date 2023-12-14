@@ -48,6 +48,8 @@ BusinessAssociate  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatus
 BusinessAssociate  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 CasingDesign  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+CollaborationProject  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+CollaborationProject  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 ConnectedSourceDataJob  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 ConnectedSourceDataJob  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 ConnectedSourceRegistryEntry  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID

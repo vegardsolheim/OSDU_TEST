@@ -43,6 +43,7 @@ Basin  →  SpatialLocation.SpatialParameterTypeID
 BoundaryFeature  →  SpatialLocation.SpatialParameterTypeID
 BusinessAssociate  →  SpatialLocation.SpatialParameterTypeID
 CasingDesign  →  SpatialLocation.SpatialParameterTypeID
+CollaborationProject  →  SpatialLocation.SpatialParameterTypeID
 ConnectedSourceDataJob  →  SpatialLocation.SpatialParameterTypeID
 ConnectedSourceRegistryEntry  →  SpatialLocation.SpatialParameterTypeID
 Coring  →  SpatialLocation.SpatialParameterTypeID

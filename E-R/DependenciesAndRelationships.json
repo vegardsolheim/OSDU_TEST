@@ -356,6 +356,29 @@
       }
     ]
   },
+  "abstract--AbstractCollaborationLifecycleEvent.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractCollaborationLifecycleEvent",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractCollaborationLifecycleEvent:1.0.0",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "Resources[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "any-group-type",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "WIPResources[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "any-group-type",
+        "type": "relation"
+      }
+    ]
+  },
   "abstract--AbstractColumnBasedTable.1.0.0": {
     "dependencies": [
       "AbstractReferencePropertyType.1.1.0"
@@ -7626,6 +7649,86 @@
       }
     ],
     "superseded_by_latest": "master-data--CasingDesign.1.2.0"
+  },
+  "master-data--CollaborationProject.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0",
+      "AbstractProject.1.0.0",
+      "AbstractProjectActivity.1.2.0",
+      "AbstractAccessControlList.1.0.0",
+      "AbstractCollaborationLifecycleEvent.1.0.0"
+    ],
+    "entity_name": "CollaborationProject",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
+      },
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.2.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:master-data--CollaborationProject:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ProjectContributorACL",
+        "targetEntity": "AbstractAccessControlList.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DefaultWIPACL",
+        "targetEntity": "AbstractAccessControlList.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "LifecycleStatusID",
+        "targetEntity": "CollaborationProjectLifecycleStatus",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Resources[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "any-group-type",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "LifecycleEvents[]",
+        "targetEntity": "AbstractCollaborationLifecycleEvent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
   },
   "master-data--ConnectedSourceDataJob.1.0.0": {
     "dependencies": [
@@ -20730,6 +20833,29 @@
       }
     ],
     "superseded_by_latest": "reference-data--ChronoStratigraphy.1.1.0"
+  },
+  "reference-data--CollaborationProjectLifecycleStatus.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "CollaborationProjectLifecycleStatus",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--CollaborationProjectLifecycleStatus:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
   },
   "reference-data--CollectionPurpose.1.0.0": {
     "dependencies": [

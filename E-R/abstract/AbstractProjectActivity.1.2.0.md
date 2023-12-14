@@ -89,6 +89,7 @@ The activity abstraction for projects and surveys (master-data).
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [CollaborationProject.1.0.0](../master-data/CollaborationProject.1.0.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceDataJob.1.4.0](../master-data/ConnectedSourceDataJob.1.4.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceRegistryEntry.1.3.0](../master-data/ConnectedSourceRegistryEntry.1.3.0.md) | allOf | one |  |
 | Included by | [GravityMagneticAcquisitionSurvey.1.0.0](../master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) | allOf | one |  |

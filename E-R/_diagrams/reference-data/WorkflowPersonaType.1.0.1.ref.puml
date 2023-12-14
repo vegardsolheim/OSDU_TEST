@@ -88,6 +88,11 @@ CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 CasingDesign  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 CasingDesign  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 CasingDesign  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+CollaborationProject  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+CollaborationProject  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+CollaborationProject  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+CollaborationProject  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+CollaborationProject  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 ConnectedSourceDataJob  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 ConnectedSourceDataJob  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 ConnectedSourceDataJob  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID

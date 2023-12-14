@@ -44,6 +44,7 @@ Basin  →  GeoContexts[].GeoPoliticalEntityID
 BoundaryFeature  →  GeoContexts[].GeoPoliticalEntityID
 BusinessAssociate  →  GeoContexts[].GeoPoliticalEntityID
 CasingDesign  →  GeoContexts[].GeoPoliticalEntityID
+CollaborationProject  →  GeoContexts[].GeoPoliticalEntityID
 ConnectedSourceDataJob  →  GeoContexts[].GeoPoliticalEntityID
 ConnectedSourceRegistryEntry  →  GeoContexts[].GeoPoliticalEntityID
 Coring  →  GeoContexts[].GeoPoliticalEntityID

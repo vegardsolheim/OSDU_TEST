@@ -39,6 +39,7 @@ Basin  →  GeoContexts[].BasinID
 BoundaryFeature  →  GeoContexts[].BasinID
 BusinessAssociate  →  GeoContexts[].BasinID
 CasingDesign  →  GeoContexts[].BasinID
+CollaborationProject  →  GeoContexts[].BasinID
 ConnectedSourceDataJob  →  GeoContexts[].BasinID
 ConnectedSourceRegistryEntry  →  GeoContexts[].BasinID
 Coring  →  GeoContexts[].BasinID

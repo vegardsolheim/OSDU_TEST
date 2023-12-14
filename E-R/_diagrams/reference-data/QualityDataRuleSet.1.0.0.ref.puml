@@ -51,6 +51,8 @@ BusinessAssociate  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleS
 BusinessAssociate  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 CasingDesign  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+CollaborationProject  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+CollaborationProject  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 ConnectedSourceDataJob  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 ConnectedSourceDataJob  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 ConnectedSourceRegistryEntry  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID

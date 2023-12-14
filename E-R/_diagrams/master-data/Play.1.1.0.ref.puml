@@ -39,6 +39,7 @@ Basin  →  GeoContexts[].PlayID
 BoundaryFeature  →  GeoContexts[].PlayID
 BusinessAssociate  →  GeoContexts[].PlayID
 CasingDesign  →  GeoContexts[].PlayID
+CollaborationProject  →  GeoContexts[].PlayID
 ConnectedSourceDataJob  →  GeoContexts[].PlayID
 ConnectedSourceRegistryEntry  →  GeoContexts[].PlayID
 Coring  →  GeoContexts[].PlayID

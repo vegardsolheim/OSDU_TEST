@@ -82,6 +82,8 @@ BusinessAssociate  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenc
 BusinessAssociate  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 CasingDesign  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 CasingDesign  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+CollaborationProject  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+CollaborationProject  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 ConnectedSourceDataJob  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 ConnectedSourceDataJob  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 ConnectedSourceRegistryEntry  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID

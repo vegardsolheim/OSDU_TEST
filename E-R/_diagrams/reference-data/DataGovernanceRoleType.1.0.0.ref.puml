@@ -52,6 +52,7 @@ Basin  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 BoundaryFeature  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 BusinessAssociate  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 CasingDesign  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+CollaborationProject  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ConnectedSourceDataJob  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ConnectedSourceRegistryEntry  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Coring  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

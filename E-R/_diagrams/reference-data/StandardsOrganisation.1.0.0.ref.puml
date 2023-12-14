@@ -32,6 +32,7 @@ package "abstract Entities" as Abstract <<frame>>
 abstract "AbstractAliasNames" <<abstract>> {
 ActivityPlan  →  ProjectNames[].DefinitionOrganisationID
 BHARun  →  ProjectNames[].DefinitionOrganisationID
+CollaborationProject  →  ProjectNames[].DefinitionOrganisationID
 ConnectedSourceDataJob  →  ProjectNames[].DefinitionOrganisationID
 ConnectedSourceRegistryEntry  →  ProjectNames[].DefinitionOrganisationID
 EvaluationPlan  →  ProjectNames[].DefinitionOrganisationID
@@ -64,6 +65,7 @@ Basin  →  NameAliases[].DefinitionOrganisationID
 BoundaryFeature  →  NameAliases[].DefinitionOrganisationID
 BusinessAssociate  →  NameAliases[].DefinitionOrganisationID
 CasingDesign  →  NameAliases[].DefinitionOrganisationID
+CollaborationProject  →  NameAliases[].DefinitionOrganisationID
 ConnectedSourceDataJob  →  NameAliases[].DefinitionOrganisationID
 ConnectedSourceRegistryEntry  →  NameAliases[].DefinitionOrganisationID
 Coring  →  NameAliases[].DefinitionOrganisationID
@@ -188,6 +190,7 @@ CementTOCLocateMethod  →  NameAlias[].DefinitionOrganisationID
 CementToolType  →  NameAlias[].DefinitionOrganisationID
 ChronoStratigraphicScheme  →  NameAlias[].DefinitionOrganisationID
 ChronoStratigraphy  →  NameAlias[].DefinitionOrganisationID
+CollaborationProjectLifecycleStatus  →  NameAlias[].DefinitionOrganisationID
 CollectionPurpose  →  NameAlias[].DefinitionOrganisationID
 ColumnBasedTableType  →  NameAlias[].DefinitionOrganisationID
 ColumnShapeType  →  NameAlias[].DefinitionOrganisationID

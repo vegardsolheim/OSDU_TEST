@@ -60,6 +60,8 @@ BusinessAssociate  →  TechnicalAssuranceTypeID
 BusinessAssociate  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 CasingDesign  →  TechnicalAssuranceTypeID
 CasingDesign  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+CollaborationProject  →  TechnicalAssuranceTypeID
+CollaborationProject  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ConnectedSourceDataJob  →  TechnicalAssuranceTypeID
 ConnectedSourceDataJob  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ConnectedSourceRegistryEntry  →  TechnicalAssuranceTypeID
