@@ -191,13 +191,21 @@ class PPDMWorkbook(object):
                         value = value.replace('-', '')  # this must match self.LAST_UPDATED
                     elif value == 'SUPERCEDED BY':  # a persistent misspelling
                         value = 'SUPERSEDED BY'
-                    is_header = is_header and value in self.HDR
+                    is_header = self.__is_header_row(is_header, value)  # is_header and value in self.HDR
                     if is_header:
                         self.look_up[value] = cell.column
                         self.look_up[cell.column] = value
             if is_header and self.look_up:
                 return i
         return -1
+
+    def __is_header_row(self, is_header:bool, value: str) -> bool:
+        if not is_header:
+            return False
+        for hdr in self.HDR:
+            if value.startswith(hdr):
+                return True
+        return False
 
     def __read_metadata_sheet(self):
         mapping = {}
