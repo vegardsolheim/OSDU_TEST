@@ -27,7 +27,6 @@
 * [Content change in osdu:wks:reference-data--SeismicPhase:1.0.0](reference-data--SeismicPhase.1.0.0.md)
 * [Content change in osdu:wks:reference-data--SeismicPickingType:1.0.1](reference-data--SeismicPickingType.1.0.1.md)
 * [Content change in osdu:wks:reference-data--SeismicWaveType:1.0.1](reference-data--SeismicWaveType.1.0.1.md)
-* [Migration from osdu:wks:reference-data--SidewallCoreType:1.0.0 &rarr; osdu:wks:reference-data--SidewallCoreType:1.0.1](reference-data--SidewallCoreType.1.0.1.md)
 * [Content change in osdu:wks:reference-data--TubularMaterialType:1.0.0](reference-data--TubularMaterialType.1.0.0.md)
 * [Migration from osdu:wks:reference-data--VelocityAnalysisMethod:1.0.0 &rarr; osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1](reference-data--VelocityAnalysisMethod.1.0.1.md)
 * [Content change in osdu:wks:reference-data--VelocityType:1.0.0](reference-data--VelocityType.1.0.0.md)
