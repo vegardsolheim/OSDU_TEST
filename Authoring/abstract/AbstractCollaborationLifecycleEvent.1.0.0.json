@@ -1,0 +1,44 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractCollaborationLifecycleEvent.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractCollaborationLifecycleEvent",
+  "description": "Enter a meaningful description for AbstractCollaborationLifecycleEvent.",
+  "type": "object",
+  "properties": {
+    "Name": {
+      "type": "string",
+      "title": "Name",
+      "description": "A user-given event name."
+    },
+    "DateTime": {
+      "type": "string",
+      "title": "Date and Time",
+      "description": "The date and time of the event.",
+      "format": "date-time"
+    },
+    "Remark": {
+      "type": "string",
+      "title": "Remark",
+      "description": "A user defined remark associated with this event."
+    },
+    "Resources": {
+      "type": "array",
+      "title": "Resources",
+      "description": "List of System of Record Resources loaded or referenced by publishing WIP.",
+      "items": {
+        "type": "string",
+        "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+      }
+    },
+    "WIPResources": {
+      "type": "array",
+      "title": "WIP Resources",
+      "description": "List of WIP resources published.",
+      "items": {
+        "type": "string",
+        "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+      }
+    }
+  }
+}
