@@ -3228,6 +3228,9 @@
   "osdu:wks:reference-data--StringClass:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--SurveyToolType:1.0.0": {
     "data.NameAlias[]": "nested"
   },

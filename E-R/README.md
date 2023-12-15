@@ -24,7 +24,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 75
+Total number of schemas in this group-type: 76
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
@@ -66,6 +66,7 @@ Total number of schemas in this group-type: 75
 * [AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0](abstract/AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.md) &mdash; _This structure intends to define the reservoir boundary connection in an IJK grid such as aquifer connection. It can be reused in various Ijk Grid flow simulation related representations which need some boundary connections._
 * [AbstractIjkGridPatch.1.0.0](abstract/AbstractIjkGridPatch.1.0.0.md) &mdash; _Definition of a collection of hexahedra which are organized and indexable by means of 3 (almost orthogonal) directions and called I, J and K. Only an abstract group type in order to be reused in GPGrid._
 * [AbstractInterpretation.1.1.0](abstract/AbstractInterpretation.1.1.0.md) &mdash; _The group of properties shared by different kinds of interpretations_
+* [AbstractLabelAndValue.1.0.0](abstract/AbstractLabelAndValue.1.0.0.md) &mdash; _One GeoLabelType associated with a value. The value type (number, integer, boolean, string) is implied by the GeoLabelType (related via GeoLabelTypeID)._
 * [AbstractLegalParentList.1.0.0](abstract/AbstractLegalParentList.1.0.0.md) &mdash; _A list of entity id:version references to record instances recorded in the data platform, from which the current record is derived and from which the legal tags must be derived. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible._
 * [AbstractLegalTags.1.0.0](abstract/AbstractLegalTags.1.0.0.md) &mdash; _Legal meta data like legal tags, relevant other countries, legal status. This structure is included by the SystemProperties "legal", which is part of all OSDU records. Not extensible._
 * [AbstractMaster.1.2.0](abstract/AbstractMaster.1.2.0.md) &mdash; _Properties shared with all master-data schema instances._
@@ -253,7 +254,7 @@ Total number of schemas in this group-type: 62
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 395
+Total number of schemas in this group-type: 396
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -581,6 +582,7 @@ Total number of schemas in this group-type: 395
 * [StratigraphicColumnValidityAreaType.1.0.0](reference-data/StratigraphicColumnValidityAreaType.1.0.0.md) &mdash; _Member where the custom stratigraphic column has been produced._
 * [StratigraphicRoleType.1.0.0](reference-data/StratigraphicRoleType.1.0.0.md) &mdash; _The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic, etc._
 * [StringClass.1.0.0](reference-data/StringClass.1.0.0.md) &mdash; _Used to describe the string classes._
+* [SubjectiveAssessmentRating.1.0.0](reference-data/SubjectiveAssessmentRating.1.0.0.md) &mdash; _A subjective rating in terms of coarse categories along quantity/size, quality/desirability and/or strength/intensity._
 * [SurveyToolType.1.0.0](reference-data/SurveyToolType.1.0.0.md) &mdash; _Standardized Type of survey tool used. The content is generally derived from the ISCWSA Set of Generic Tool Codes._
 * [TargetShape.1.0.0](reference-data/TargetShape.1.0.0.md) &mdash; _Target shape such as point, rectangular etc._
 * [TargetType.1.0.0](reference-data/TargetType.1.0.0.md) &mdash; _Target Category such as geological target or driller target_

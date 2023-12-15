@@ -442,6 +442,7 @@ StratigraphicColumnRankUnitType  →  NameAlias[].DefinitionOrganisationID
 StratigraphicColumnValidityAreaType  →  NameAlias[].DefinitionOrganisationID
 StratigraphicRoleType  →  NameAlias[].DefinitionOrganisationID
 StringClass  →  NameAlias[].DefinitionOrganisationID
+SubjectiveAssessmentRating  →  NameAlias[].DefinitionOrganisationID
 SurveyToolType  →  NameAlias[].DefinitionOrganisationID
 TargetShape  →  NameAlias[].DefinitionOrganisationID
 TargetType  →  NameAlias[].DefinitionOrganisationID

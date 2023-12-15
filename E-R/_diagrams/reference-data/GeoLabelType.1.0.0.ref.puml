@@ -27,13 +27,13 @@ package "GeoLabelType Referenced-by View" <<rectangle>>
 class "<size:16>GeoLabelType</size>" as GeoLabelType <<reference-data>>
 left to right direction
 class "GeoLabelType" <<reference-data>>
-package "work-product-component Entities" as WorkProductComponent <<frame>>
+package "abstract Entities" as Abstract <<frame>>
 {
-class "GeoLabelSet" <<work-product-component>> {
-LabelAndValues[].GeoLabelTypeID
+abstract "AbstractLabelAndValue" <<abstract>> {
+GeoLabelSet  →  LabelAndValues[].GeoLabelTypeID
 }
 }
-"WorkProductComponent" -->  "GeoLabelType"
+"Abstract" -->  "GeoLabelType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "GeoLabelType" -right-|>  "AbstractReferenceType"
 }
