@@ -96,6 +96,12 @@
     "LastCommitDate": "2022-08-04T09:24:50+02:00"
   },
   {
+    "kind": "reference-data--AquiferStrengthType:1.0.0",
+    "Key": "AquiferStrengthType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AquiferStrengthType.1.0.0.json",
+    "LastCommitDate": "2023-12-15T16:42:23+00:00"
+  },
+  {
     "kind": "reference-data--ArtefactRole:1.0.0",
     "Key": "ArtefactRole.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ArtefactRole.1.0.0.json",
@@ -994,6 +1000,12 @@
     "Key": "KDirectionType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/KDirectionType.1.0.0.json",
     "LastCommitDate": "2022-01-06T09:31:36+01:00"
+  },
+  {
+    "kind": "reference-data--KerogenType:1.0.0",
+    "Key": "KerogenType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/KerogenType.1.0.0.json",
+    "LastCommitDate": "2023-12-15T16:42:23+00:00"
   },
   {
     "kind": "reference-data--LaheeClass:1.0.0",
@@ -1924,6 +1936,12 @@
     "Key": "StringClass.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/StringClass.1.0.0.json",
     "LastCommitDate": "2021-03-16T11:23:02+01:00"
+  },
+  {
+    "kind": "reference-data--SubjectiveAssessmentRating:1.0.0",
+    "Key": "SubjectiveAssessmentRating.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SubjectiveAssessmentRating.1.0.0.json",
+    "LastCommitDate": "2023-12-15T11:42:28+00:00"
   },
   {
     "kind": "reference-data--SurveyToolType:1.0.0",
