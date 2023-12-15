@@ -2147,6 +2147,9 @@
   "osdu:wks:reference-data--AnnularFluidType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--AquiferStrengthType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--ArtefactRole:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -2640,6 +2643,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--KDirectionType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--KerogenType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--LaheeClass:1.0.0": {

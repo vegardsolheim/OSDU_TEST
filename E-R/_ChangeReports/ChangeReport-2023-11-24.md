@@ -372,6 +372,7 @@
 |&rarr; [`osdu:wks:reference-data--AliasNameTypeClass:1.0.0`](../reference-data/AliasNameTypeClass.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--AnisotropyType:1.0.0`](../reference-data/AnisotropyType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--AnnularFluidType:1.0.0`](../reference-data/AnnularFluidType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--AquiferStrengthType:1.0.0`](../reference-data/AquiferStrengthType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--ArtefactRole:1.0.0`](../reference-data/ArtefactRole.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ArtificialLiftType:1.0.0`](../reference-data/ArtificialLiftType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--AuthorityType:1.0.0`](../reference-data/AuthorityType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -532,6 +533,7 @@
 |&rarr; [`osdu:wks:reference-data--IsolatedIntervalType:1.0.0`](../reference-data/IsolatedIntervalType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--IsolatedIntervalZoneAccessMechanism:1.0.0`](../reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--KDirectionType:1.0.0`](../reference-data/KDirectionType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--KerogenType:1.0.0`](../reference-data/KerogenType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--LaheeClass:1.0.0`](../reference-data/LaheeClass.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--LegalStatus:1.0.0`](../reference-data/LegalStatus.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--LicenseState:1.0.0`](../reference-data/LicenseState.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1062,11 +1064,13 @@
 |&rarr; [`osdu:wks:master-data--PlannedCementJob:1.3.0`](../master-data/PlannedCementJob.1.3.0.md)|Changes: Differences: Different array length; current schema 7, baseline 6; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 
 # Summary of New Schemas
-**Number of new Schemas: 4**
+**Number of new Schemas: 6**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractLabelAndValue:1.0.0`](../abstract/AbstractLabelAndValue.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--AquiferStrengthType:1.0.0`](../reference-data/AquiferStrengthType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--GeoLabelType:1.0.0`](../reference-data/GeoLabelType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--KerogenType:1.0.0`](../reference-data/KerogenType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0`](../reference-data/SubjectiveAssessmentRating.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--GeoLabelSet:1.0.0`](../work-product-component/GeoLabelSet.1.0.0.md)|**New schema**|DEVELOPMENT|-|

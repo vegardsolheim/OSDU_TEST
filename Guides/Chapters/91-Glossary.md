@@ -114,6 +114,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Aquifer Interpretation**<br>
   (OSDU entity type **AquiferInterpretation** in group-type work-product-component) Description: _An interpretation of a RockVolumeFeature as water-bearing rocks_<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--AquiferInterpretation](../../E-R/work-product-component/AquiferInterpretation.1.2.0.md)
+<a name="Aquifer-Strength-Type"></a>
+* **Aquifer Strength Type**<br>
+  (OSDU entity type **AquiferStrengthType** in group-type reference-data) Description: _A classification of the strength of the water influx rate produced be an aquifer._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--AquiferStrengthType](../../E-R/reference-data/AquiferStrengthType.1.0.0.md)
 <a name="Arc-Wrench-Ocean-Continent"></a>
 * **Arc Wrench Ocean-Continent**<br>
   (BasinType) Pullapart (strike slip) basin developed on margin of continental crust that is obliquely overriding subducting oceanic plate. Arc Wrench Ocean-Continent is represented as BasinType in OSDU.<br>
@@ -1382,6 +1386,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **K Direction Type**<br>
   (OSDU entity type **KDirectionType** in group-type reference-data) Description: _An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not monotonic._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--KDirectionType](../../E-R/reference-data/KDirectionType.1.0.0.md)
+<a name="Kerogen-Type"></a>
+* **Kerogen Type**<br>
+  (OSDU entity type **KerogenType** in group-type reference-data) Description: _The type of solid, insoluble organic matter in sedimentary rocks._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--KerogenType](../../E-R/reference-data/KerogenType.1.0.0.md)
 <a name="kind"></a>
 * **kind**<br>
   A schema identifier for an OSDU resource. It consists of four components separated by colon `:`
@@ -2672,6 +2680,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Sub-salt**<br>
   (PlayType) An intention or development to produce hydrocarbons from beneath a salt layer. Sub-salt is represented as PlayType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPlayContext](../../E-R/abstract/AbstractGeoPlayContext.1.0.0.md), [master-data--Play](../../E-R/master-data/Play.1.1.0.md)
+<a name="Subjective-Assessment-Rating"></a>
+* **Subjective Assessment Rating**<br>
+  (OSDU entity type **SubjectiveAssessmentRating** in group-type reference-data) Description: _A subjective rating in terms of coarse categories along quantity/size, quality/desirability and/or strength/intensity._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SubjectiveAssessmentRating](../../E-R/reference-data/SubjectiveAssessmentRating.1.0.0.md)
 <a name="Subsalt"></a>
 * **Subsalt**<br>
   (ProspectType) Reservoir is tilted or deformed porous sediments beneath a salt layer. Subsalt is represented as ProspectType in OSDU<br>

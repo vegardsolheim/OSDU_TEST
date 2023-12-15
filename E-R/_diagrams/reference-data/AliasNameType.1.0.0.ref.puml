@@ -137,6 +137,7 @@ AliasNameType  →  NameAlias[].AliasNameTypeID
 AliasNameTypeClass  →  NameAlias[].AliasNameTypeID
 AnisotropyType  →  NameAlias[].AliasNameTypeID
 AnnularFluidType  →  NameAlias[].AliasNameTypeID
+AquiferStrengthType  →  NameAlias[].AliasNameTypeID
 ArtefactRole  →  NameAlias[].AliasNameTypeID
 ArtificialLiftType  →  NameAlias[].AliasNameTypeID
 AuthorityType  →  NameAlias[].AliasNameTypeID
@@ -282,6 +283,7 @@ IsolatedIntervalIsolationMechanism  →  NameAlias[].AliasNameTypeID
 IsolatedIntervalType  →  NameAlias[].AliasNameTypeID
 IsolatedIntervalZoneAccessMechanism  →  NameAlias[].AliasNameTypeID
 KDirectionType  →  NameAlias[].AliasNameTypeID
+KerogenType  →  NameAlias[].AliasNameTypeID
 LaheeClass  →  NameAlias[].AliasNameTypeID
 LegalStatus  →  NameAlias[].AliasNameTypeID
 LicenseState  →  NameAlias[].AliasNameTypeID
