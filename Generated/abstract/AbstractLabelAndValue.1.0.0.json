@@ -1,0 +1,62 @@
+{
+  "x-osdu-license": "Copyright 2023, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractLabelAndValue.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "x-osdu-schema-source": "osdu:wks:AbstractLabelAndValue:1.0.0",
+  "title": "AbstractLabelAndValue",
+  "description": "One GeoLabelType associated with a value. The value type (number, integer, boolean, string) is implied by the GeoLabelType (related via GeoLabelTypeID).",
+  "type": "object",
+  "properties": {
+    "GeoLabelTypeID": {
+      "type": "string",
+      "title": "Geo Label Type ID",
+      "description": "The reference to the GeoLabelType record describing the details and facets. The content of the referenced GeoLabelType determines, which properties are expected to be populated.",
+      "example": "namespace:reference-data--GeoLabelType:Thickness.Average.Net.TrueStratigraphic.Sand:",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-GeoLabelType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "GeoLabelType"
+        }
+      ]
+    },
+    "ValueAsNumber": {
+      "type": "number",
+      "title": "Value As Number",
+      "description": "A numeric, floating point GeoLabel value. Only populated if the associated GeoLabelType data.ValueType is 'number'."
+    },
+    "ValueAsInteger": {
+      "type": "integer",
+      "title": "Value As Integer",
+      "description": "An integer GeoLabel value. Only populated if the associated GeoLabelType data.ValueType is 'integer'."
+    },
+    "ValueAsBoolean": {
+      "type": "boolean",
+      "title": "Value As Boolean",
+      "description": "A Boolean GeoLabel value. Only populated if the associated GeoLabelType data.ValueType is 'boolean'.",
+      "example": true
+    },
+    "ValueAsString": {
+      "type": "string",
+      "title": "Value As String",
+      "description": "A textual GeoLabel value. Only populated if the associated GeoLabelType data.ValueType is 'string'. Not to be used for relationships, see ValueAsRelatedID.",
+      "example": "Reef pinnacle"
+    },
+    "ValueAsRelatedID": {
+      "type": "string",
+      "title": "Value As Related ID",
+      "description": "A GeoLabel relationship to another record via its record id:version, where version is optional. The expected target type is defined in GeoLabelType.RelationshipTargetKind. Only populated if the associated GeoLabelType data.ValueType is 'string'.",
+      "example": "namespace:work-product-component--StratigraphicUnitInterpretation:Volve-NORDLAND-GP.:",
+      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+      "x-osdu-relationship": []
+    },
+    "ValueAsDateTime": {
+      "type": "string",
+      "title": "Value As Date-Time",
+      "description": "A GeoLabel value as date or date time. Only populated if the associated GeoLabelType data.ValueType is 'string'.",
+      "format": "date-time"
+    }
+  },
+  "x-osdu-inheriting-from-kind": []
+}
