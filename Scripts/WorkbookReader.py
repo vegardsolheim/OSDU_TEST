@@ -284,38 +284,39 @@ class PPDMWorkbook(object):
             if cell.value is None:
                 continue
             value = cell.value.strip() if isinstance(cell.value, str) else cell.value
-            if self.look_up[cell.column] == self.NAME1:
+            header_label = self.__safe_header_look_up(cell.column)
+            if header_label == self.NAME1:
                 record[WorkbookReader.DEFAULT_PRP[WorkbookReader.NAME]] = value
                 name1 = value
-            elif self.look_up[cell.column] == self.NAME2:
+            elif header_label == self.NAME2:
                 self.__add_alias_name(record.get(WorkbookReader.DEFAULT_PRP[WorkbookReader.NAME]), 'ShortName', record)
                 record[WorkbookReader.DEFAULT_PRP[WorkbookReader.NAME]] = value  # use long name instead
-            elif self.look_up[cell.column] == self.NAME3:
+            elif header_label == self.NAME3:
                 self.__add_alias_name(value, 'Abbreviation', record)
-            elif self.look_up[cell.column] == self.ALIAS:
+            elif header_label == self.ALIAS:
                 self.__add_alias_name(value, 'IndustryName', record)
-            elif self.look_up[cell.column] == self.NAME4:
+            elif header_label == self.NAME4:
                 record[WorkbookReader.DEFAULT_PRP[WorkbookReader.CODE]] = value
-            elif self.look_up[cell.column] == self.PARENT:
+            elif header_label == self.PARENT:
                 hierarchy_parent = value
                 if self.parent_property_set:
                     record[self.parent_property] = value
-            elif self.look_up[cell.column] in [self.DESCRIPTION, self.DEFINITION]:
+            elif header_label in [self.DESCRIPTION, self.DEFINITION]:
                 record[WorkbookReader.DEFAULT_PRP[WorkbookReader.DESCRIPTION]] = value
-            elif self.look_up[cell.column] == self.VALUE_STATUS:
+            elif header_label == self.VALUE_STATUS:
                 if value in [self.VST_REJECTED, self.VST_DUPLICATE]:
                     record = {}
                     break
                 elif value == self.VST_DEPRECATED:
                     record[WorkbookReader.INACTIVE_INDICATOR] = True
                 # else leave it - default is INACTIVE_INDICATOR = False
-            elif self.look_up[cell.column] == self.RESOURCE:
+            elif header_label == self.RESOURCE:
                 record[WorkbookReader.DEFAULT_PRP[WorkbookReader.ATTRIBUTION_PUBLICATION]] = value
-            elif self.look_up[cell.column] == self.LAST_UPDATED:
+            elif header_label == self.LAST_UPDATED:
                 self.__add_change_log(value, PPDMWorkbook.SYS_LAST_UPDATED, record)
-            elif self.look_up[cell.column] == self.UPDATED_NOTE:
+            elif header_label == self.UPDATED_NOTE:
                 self.__add_change_log(value, PPDMWorkbook.SYS_UPDATE_MESSAGE, record)
-            elif self.look_up[cell.column] == self.SUPERSEDED_BY:
+            elif header_label == self.SUPERSEDED_BY:
                 self.__add_change_log(value, PPDMWorkbook.SYS_SUPERSEDED_BY, record)
         if record:
             # ATTRIBUTION_AUTHORITY is constant for PPDM, derived from self.list_authority
@@ -326,6 +327,13 @@ class PPDMWorkbook(object):
                 ] = f'{hierarchy_parent}.{name1}'
 
             table.append(record)
+
+    def __safe_header_look_up(self, cell_column: int) -> str:
+        if cell_column in self.look_up:
+            return self.look_up[cell_column]
+        if cell_column == 16:  # sometimes the header label is missing :(
+            return PPDMWorkbook.SUPERSEDED_BY
+        return ''
 
     def __add_alias_name(self, value: str, alias_type: str, record: dict):
         splitter = self.alias_split
