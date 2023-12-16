@@ -81,7 +81,8 @@
           "Name": "permeability"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:permeability%20rock:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -129,7 +130,8 @@
           "Name": "hydrogen index"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -173,7 +175,8 @@
           }
         ],
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -207,7 +210,8 @@
         "Code": "AquiferStrengthType",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--AquiferStrengthType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -255,7 +259,8 @@
           "Name": "productivity index"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -307,7 +312,8 @@
           "Name": "temperature"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:thermodynamic%20temperature:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -351,7 +357,8 @@
           "Name": "dip angle"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -399,7 +406,8 @@
           "Name": "porosity"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -447,7 +455,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -496,7 +505,8 @@
         },
         "RelationshipTargetKind": "horizontal mean permeability",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:permeability%20rock:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -548,7 +558,8 @@
           "Name": "saturation"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -596,7 +607,8 @@
           "Name": "maturity"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -644,7 +656,8 @@
           "Name": "maturity"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -696,7 +709,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -744,7 +758,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -792,7 +807,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -840,7 +856,8 @@
           "Name": "viscosity"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dynamic%20viscosity:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -888,7 +905,8 @@
           "Name": "permeability"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:permeability%20rock:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -936,7 +954,8 @@
           "Name": "permeability"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:permeability%20rock:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -984,7 +1003,8 @@
           "Name": "permeability"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:permeability%20rock:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1029,7 +1049,8 @@
         },
         "RelationshipTargetKind": "Average Porosity",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1078,7 +1099,8 @@
         },
         "RelationshipTargetKind": "net pay porosity",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1127,7 +1149,8 @@
         },
         "RelationshipTargetKind": "net reservoir porosity",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1175,7 +1198,8 @@
           "Name": "porosity"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1224,7 +1248,8 @@
         },
         "RelationshipTargetKind": "rock compressibility",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1272,7 +1297,8 @@
           "Name": "maturity"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1324,7 +1350,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1373,7 +1400,8 @@
         },
         "RelationshipTargetKind": "f0cc6a21-1c44-4093-8235-229287329f19",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:permeability%20rock:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1421,7 +1449,8 @@
           "Name": "vitrinite reflectance"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1465,7 +1494,8 @@
           "Name": "pressure"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1509,7 +1539,8 @@
           "Name": "temperature"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:thermodynamic%20temperature:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1543,7 +1574,8 @@
         "Code": "CarbonDioxideContent",
         "ValueType": "number",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1587,7 +1619,8 @@
           "Name": "pressure"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1635,7 +1668,8 @@
           "Name": "saturation"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1683,7 +1717,8 @@
           "Name": "total organic carbon"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1717,7 +1752,8 @@
         "Code": "ChronoStratigraphicHierarchyID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1751,7 +1787,8 @@
         "Code": "CompletionType",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--IsolatedIntervalType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1785,7 +1822,8 @@
         "Code": "DepositionMode",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--DepositionGeometryType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1819,7 +1857,8 @@
         "Code": "DevelopmentStage",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--ValueChainStatusType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1857,7 +1896,8 @@
           "Name": "salinity"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1891,7 +1931,8 @@
         "Code": "DominantEnvironmentOfDeposition",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--DepositionalEnvironment:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1929,7 +1970,8 @@
           "Name": "facies type"
         },
         "RelationshipTargetKind": "facies type",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1962,7 +2004,8 @@
         "Description": "Dominant or primary geological formation.",
         "Code": "DominantGeologicalFormation",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -1996,7 +2039,8 @@
         "Code": "DominantGeologicFormationID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--GeologicalFormation:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2030,7 +2074,8 @@
         "Code": "DominantLithologyID",
         "ValueType": "string",
         "RelationshipTargetKind": "litho type",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2064,7 +2109,8 @@
         "Code": "DominantSealLithologyID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--LithologyType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2098,7 +2144,8 @@
         "Code": "DominantSourceRockLithologyID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--LithologyType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2131,7 +2178,8 @@
         "Description": "The natural and supplemental drive mechanisms for the recovery of reservoir fluids. The drive mechanism is determined by the sources of energy inherent in a reservoir which force reservoir fluids into a completion.",
         "Code": "DriveMechanism",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2175,7 +2223,8 @@
           "Name": "height"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2219,7 +2268,8 @@
           "Name": "formation volume factor"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2253,7 +2303,8 @@
         "Code": "FaultCompartmentalization",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2287,7 +2338,8 @@
         "Code": "SampleAcquisitionType",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--SampleAcquisitionType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2321,7 +2373,8 @@
         "Code": "GeologicalDuration",
         "ValueType": "number",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2355,7 +2408,8 @@
         "Code": "FractureDensity",
         "ValueType": "string",
         "RelationshipTargetKind": "Fracture Density",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2399,7 +2453,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2433,7 +2488,8 @@
         "Code": "HydrogenSulphideContent",
         "ValueType": "number",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2467,7 +2523,8 @@
         "Code": "DominantGasSourceType",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2501,7 +2558,8 @@
         "Code": "GeologicalAge",
         "ValueType": "string",
         "RelationshipTargetKind": "Reference Data Entity",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2535,7 +2593,8 @@
         "Code": "GeologicalAgeID",
         "ValueType": "string",
         "RelationshipTargetKind": "Reference Data Entity",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2587,7 +2646,8 @@
           "Name": "ratio"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2620,7 +2680,8 @@
         "Description": "Structures in the Earth's crust that have geological causes",
         "Code": "GeologicalStructureID",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2654,7 +2715,8 @@
         "Code": "GeologicalStructureTypeID",
         "ValueType": "string",
         "RelationshipTargetKind": "tectonic feature type",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2688,7 +2750,8 @@
         "Code": "GeologicConfidence",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--TechnicalAssuranceType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2740,7 +2803,8 @@
           "Name": "ratio"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2774,7 +2838,8 @@
         "Code": "HCSubType",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--WellProductType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2808,7 +2873,8 @@
         "Code": "HCType",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--WellProductType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2842,7 +2908,8 @@
         "Code": "HorizontalHeterogeneity",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2875,7 +2942,8 @@
         "Description": "An overall TRUE/FALSE indication of whether the reservoir is considered to be fractured.",
         "Code": "IsFractured",
         "ValueType": "boolean",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2908,7 +2976,8 @@
         "Description": "When a fluid pressure is higher than estimated from the normal hydrostatic fluid gradient for a given depth, it is called overpressure (wiki.aapg.org).",
         "Code": "IsOverpressured",
         "ValueType": "boolean",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2948,7 +3017,8 @@
           }
         ],
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -2982,7 +3052,8 @@
         "Code": "MethaneContent",
         "ValueType": "number",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3015,7 +3086,8 @@
         "Description": "It is an indicator of the lateral continuity of the reservoir.",
         "Code": "LateralContinuity",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3049,7 +3121,8 @@
         "Code": "LithoStratigraphicHierarchyID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3101,7 +3174,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3136,7 +3210,8 @@
         "ValueType": "number",
         "RelationshipTargetKind": "net gross thickness ratio",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3170,7 +3245,8 @@
         "Code": "NitrogenContent",
         "ValueType": "number",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3214,7 +3290,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3258,7 +3335,8 @@
           "Name": "api gravity"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20gravity:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3302,7 +3380,8 @@
           "Name": "height"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3346,7 +3425,8 @@
           "Name": "formation volume factor"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3379,7 +3459,8 @@
         "Description": "Oilfield scaling is the\u00a0precipitation\u00a0and accumulation of insoluble crystals (salts) from a mixture of incompatible\u00a0aqueous\u00a0phases in oil processing systems.",
         "Code": "Oil",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3423,7 +3504,8 @@
           "Name": "mobility"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mobility:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3475,7 +3557,8 @@
           "Name": "depth"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3528,7 +3611,8 @@
         },
         "RelationshipTargetKind": "oil water contact depth",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3573,7 +3657,8 @@
         },
         "RelationshipTargetKind": "overburden pressure",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3612,7 +3697,8 @@
         },
         "RelationshipTargetKind": "pore volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3656,7 +3742,8 @@
           "Name": "pressure"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3700,7 +3787,8 @@
           "Name": "pressure"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3734,7 +3822,8 @@
         "Code": "RecoveryFactor",
         "ValueType": "number",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3778,7 +3867,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3812,7 +3902,8 @@
         "Code": "ReservoirPlayName",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--PlayType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3846,7 +3937,8 @@
         "Code": "ReservoirQuality",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3880,7 +3972,8 @@
         "Code": "ReservoirTectonicSettingType",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--TectonicSettingType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3914,7 +4007,8 @@
         "Code": "ReservoirTectonicStressRegime",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--TectonicSettingType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -3958,7 +4052,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4002,7 +4097,8 @@
           "Name": "pressure"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4046,7 +4142,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4080,7 +4177,8 @@
         "Code": "SealDepositionalTectonicSettingType",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--TectonicSettingType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4113,7 +4211,8 @@
         "Description": "Human friendly label for the geologic age of the seal.",
         "Code": "SealGeologicalAge",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4147,7 +4246,8 @@
         "Code": "SealGeologicalAgeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--ChronoStratigraphy:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4181,7 +4281,8 @@
         "Code": "SedimentationRate",
         "ValueType": "number",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4215,7 +4316,8 @@
         "Code": "SealType",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--LithologyType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4249,7 +4351,8 @@
         "Code": "SecondaryEnvironmentOfDeposition",
         "ValueType": "string",
         "RelationshipTargetKind": "Reference Data Entity",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4284,7 +4387,8 @@
         "ValueType": "number",
         "RelationshipTargetKind": "avg seismic velocity",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20time:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4328,7 +4432,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4361,7 +4466,8 @@
         "Description": "SEPM (Society for Sedimentary Geology) formalized hierarchy of scales.",
         "Code": "SequenceStratigraphicScale",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4409,7 +4515,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4443,7 +4550,8 @@
         "Code": "SourceRockDepositionalTectonicSettingType",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--TectonicSettingType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4476,7 +4584,8 @@
         "Description": "Human friendly label for the geologic age of the source rock.",
         "Code": "SourceRockGeologicalAge",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4510,7 +4619,8 @@
         "Code": "SourceRockGeologicalAgeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--ChronoStratigraphy:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4544,7 +4654,8 @@
         "Code": "PrimarySourceRockKerogenType",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--KerogenType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4578,7 +4689,8 @@
         "Code": "SecondarySourceRockKerogenType",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--KerogenType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4612,7 +4724,8 @@
         "Code": "SulphurContent",
         "ValueType": "number",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4645,7 +4758,8 @@
         "Description": "includes Chrono, litho, bio classifications.",
         "Code": "StratigraphicUnitID",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4689,7 +4803,8 @@
           "Name": "temperature"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:thermodynamic%20temperature:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4734,7 +4849,8 @@
         },
         "RelationshipTargetKind": "formation temperature",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:thermodynamic%20temperature:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4768,7 +4884,8 @@
         "Code": "TertiaryEnvironmentOfDeposition",
         "ValueType": "string",
         "RelationshipTargetKind": "Reference Data Entity",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4816,7 +4933,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4864,7 +4982,8 @@
           "Name": "volume"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4908,7 +5027,8 @@
           }
         ],
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4956,7 +5076,8 @@
           "Name": "pore volume"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -4989,7 +5110,8 @@
         "Description": "Trapping is the mechanism by which migration of oil and gas is stopped such that an accumulation of these fluids occurs. The different mechanisms prevent the upward migration of oil and natural gas up through the reservoir rock.",
         "Code": "TrappingMechanism",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -5033,7 +5155,8 @@
           "Name": "total organic carbon"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -5081,7 +5204,8 @@
           "Name": "depth"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -5115,7 +5239,8 @@
         "Code": "VerticalConnectivity",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -5149,7 +5274,8 @@
         "Code": "VerticalHeterogeneity",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -5197,7 +5323,8 @@
           "Name": "depth"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
@@ -5231,7 +5358,8 @@
         "Code": "WaxContent",
         "ValueType": "number",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
+        "CommitDate": "2023-12-16T18:18:57+00:00"
       }
     },
     {
