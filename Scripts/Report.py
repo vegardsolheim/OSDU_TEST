@@ -26,6 +26,7 @@ from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
 from Scripts.WorkedExamples import WorkedExamples
 from Scripts.UserGuide import UsageGuide
 from Scripts.DomainManagement import EntityDomainAssignments, DomainAssignment
+from Scripts.CommunityRepo import CommunityRepo
 
 
 class Report(object):
@@ -255,6 +256,9 @@ class Report(object):
             is_experimental = ' - Experimental schema, which will be updated in place and require re-indexing of data.' \
                 if major == "0" else ''
             lines.append(f'* Schema status: {status}{is_experimental}')
+            milestone, tag = CommunityRepo.milestone_for_kind(kind)
+            if milestone and tag:
+                lines.append(f'* First deployed with milestone {milestone}, tag {tag}')
         governance_model = Constants.get_governance_model(schema)
         governance_authorities = Constants.get_governance_authorities(schema)
         ref_val = Constants.is_schema_a_reference_data_type(schema)

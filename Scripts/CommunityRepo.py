@@ -3,7 +3,7 @@ import json
 import os
 import re
 from git import Repo, IndexFile, Remote, GitCommandError
-from typing import Tuple
+from typing import Tuple, Union
 
 from Scripts.Logger import Logger
 from Scripts.LocalRepo import LocalRepo
@@ -77,8 +77,13 @@ class TagInfo(object):
 
 class CommunityRepo(object):
     __COMMUNITY_LOAD_SEQUENCE_PATH = 'SchemaRegistrationResources/shared-schemas/osdu/load_sequence.1.0.0.json'
+    __INCREMENTAL_LOAD_SEQUENCES = 'SchemaRegistrationResources/shared-schemas/osdu/_IncrementalLoadSequences'
+    __KIND_TO_MILESTONE = {}
+    __NEXT_MILESTONE = ''
+    __NEXT_MILESTONE_TAG = ''
 
     def __init__(self, path=None):
+        self.__m_tags = {}
         self.ok = False
         self.url = 'No remote URL'
         if path is None:
@@ -171,7 +176,7 @@ class CommunityRepo(object):
         last_upd = self.commit.committed_datetime
         return last_upd.date().isoformat()
 
-    def next_milestone_tag(self, what: str) -> str:
+    def last_milestone_tag(self) -> Union[TagInfo, None]:
         tags = self.__milestone_tags()
         latest = None
         major = -1
@@ -184,7 +189,13 @@ class CommunityRepo(object):
             elif tag.major == major and tag.minor > minor:
                 minor = tag.minor
                 latest = tag
+        return latest
+
+    def next_milestone_tag(self, what: str) -> str:
+        latest = self.last_milestone_tag()
         if latest:
+            major = latest.major
+            minor = latest.minor
             if what == 'Milestone':
                 prefix = 'M' if major == 0 else f'M{major}.'
                 offset = -2 if major == 0 else 1
@@ -193,18 +204,28 @@ class CommunityRepo(object):
         return ''
 
     def __milestone_tags(self) -> dict[str, TagInfo]:
-        prepare = {}
-        for tag in self.community_repo.tags:
-            dt = str(tag.commit.committed_datetime.date())
-            ti = TagInfo(tag.name, tag.commit.hexsha, dt)
-            if ti.ok:
-                prepare[ti.key] = ti
-        keys = sorted(prepare.keys(), key=TagComparator)
-        result = {}
-        for key in keys:
-            tag_info = prepare[key]
-            result[tag_info.short_key] = tag_info
-        return result
+        if not self.__m_tags:
+            prepare = {}
+            for tag in self.community_repo.tags:
+                dt = str(tag.commit.committed_datetime.date())
+                ti = TagInfo(tag.name, tag.commit.hexsha, dt)
+                if ti.ok:
+                    prepare[ti.key] = ti
+            keys = sorted(prepare.keys(), key=TagComparator)
+            result = {}
+            for key in keys:
+                tag_info = prepare[key]
+                result[tag_info.short_key] = tag_info
+            self.__m_tags = result
+        return self.__m_tags
+
+    def __get_tag_info(self, tag: str) -> Union[TagInfo, None]:
+        tag_infos = self.__milestone_tags()
+        if tag_infos:
+            for tag_info in tag_infos.values():
+                if tag_info.tag_name == tag:
+                    return tag_info
+        return None
 
     def copy_load_sequences(self, dir_path: str) -> list[TagInfo]:
         result = []
@@ -219,6 +240,60 @@ class CommunityRepo(object):
                 Utility.save_json(sequence, path)
                 result.append(tag_info)
         return result
+
+    @staticmethod
+    def reset():
+        CommunityRepo.__KIND_TO_MILESTONE = {}
+        CommunityRepo.__NEXT_MILESTONE = ''
+        CommunityRepo.__NEXT_MILESTONE_TAG = ''
+
+    @classmethod
+    def milestone_for_kind(cls, kind: str) -> Tuple[str, str]:
+        if not CommunityRepo.__KIND_TO_MILESTONE:
+            me = cls()
+            if not me.ok:
+                return '', ''
+            CommunityRepo.__KIND_TO_MILESTONE = me.__kind_to_milestone_lup()
+            CommunityRepo.__NEXT_MILESTONE = me.next_milestone_tag('Milestone')
+            CommunityRepo.__NEXT_MILESTONE_TAG = me.next_milestone_tag('')
+
+        if CommunityRepo.__KIND_TO_MILESTONE:
+            if kind in CommunityRepo.__KIND_TO_MILESTONE:
+                ms = CommunityRepo.__KIND_TO_MILESTONE[kind]
+                return ms.get('Milestone', ''), ms.get('Tag', '')
+            else:
+                return CommunityRepo.__NEXT_MILESTONE, CommunityRepo.__NEXT_MILESTONE_TAG
+        return '', ''
+
+    def __kind_to_milestone_lup(self) -> dict[str: dict[str,str]]:
+        # if not CommunityRepo.__KIND_TO_MILESTONE:
+        result = {}
+        if tag_info := self.last_milestone_tag():
+            with contextlib.suppress(GitCommandError):
+                tree_contents = self.community_repo.git.show(
+                    f'{tag_info.commit_sha}:{self.__INCREMENTAL_LOAD_SEQUENCES}'
+                )
+                for file in tree_contents.split('\n')[2:]:
+                    tag = file.replace('_load_sequence.json', '')
+                    if ti := self.__get_tag_info(tag):
+                        file_path = f'{self.__INCREMENTAL_LOAD_SEQUENCES}/{file}'
+                        self.__augment_kind_to_milestone(file_path, result, tag_info, ti)
+                file_path = self.__COMMUNITY_LOAD_SEQUENCE_PATH
+                self.__augment_kind_to_milestone(file_path, result, tag_info, None)
+        return result
+
+    def __augment_kind_to_milestone(self, file_path, result, last_tag_info: TagInfo, milestone_tag: Union[TagInfo, None]):
+        milestone_info = {'Milestone': milestone_tag.milestone, 'Tag': milestone_tag.tag_name} if milestone_tag else {
+            'Milestone': 'Initial R3', 'Tag': 'v0.5.0'}
+        file_contents = self.community_repo.git.show(
+            f'{last_tag_info.commit_sha}:{file_path}'
+        )
+        sequence = json.loads(file_contents.replace(Constants.AUTHORITY_VARIABLE,
+                                                    Constants.DEFAULT_KIND_AUTHORITY))
+        for item in sequence:
+            if kind := item.get(Constants.SYS_KIND):
+                if kind not in result:
+                    result[kind] = milestone_info
 
 
 class TagComparator(object):
@@ -252,6 +327,8 @@ class TagComparator(object):
 
 
 if __name__ == '__main__':
+    mls, ttt = CommunityRepo.milestone_for_kind('osdu:wks:work-product-component--WellboreTrajectory:1.1.0')
+    mls, ttt = CommunityRepo.milestone_for_kind('osdu:wks:reference-data--GeoLabelType:1.0.0')
     cdd = '/Users/tomg/PycharmProjects/data-definitions'  # 'C:\\Users\\gehrmann\\git_repos\\PyCharm\\community_dd'
     cr = CommunityRepo(cdd)
     ss = cr.remote_schema_status()
