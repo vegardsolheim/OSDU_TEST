@@ -12,6 +12,7 @@ Several types of gravity and magnetic data can be acquired simultaneously from t
 It may be referred to as a field survey, acquisition survey, or field program.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--GravityMagneticAcquisitionSurvey:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [GravityMagneticAcquisitionSurvey.1.0.0.xlsx](../../Proposals/master-data/GravityMagneticAcquisitionSurvey.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GravityMagneticAcquisitionSurvey.1.0.0.json](../../Authoring/master-data/GravityMagneticAcquisitionSurvey.1.0.0.json)

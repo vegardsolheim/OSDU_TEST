@@ -9,6 +9,7 @@ DEPRECATED: Used to describe the type of materials. This catalog contains a mixt
 * **_Warning: Stop using this entity._**
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--MaterialType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [MaterialType.1.0.0.xlsx](../../ReferenceValues/Published/MaterialType.1.0.0.xlsx)

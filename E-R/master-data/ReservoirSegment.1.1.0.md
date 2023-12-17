@@ -9,6 +9,7 @@ A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone,
 A comprehensive set of Segments can be built with a PersistedCollection.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ReservoirSegment:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * **Migration Guide (M21)** [`osdu:wks:master-data--ReservoirSegment:1.0.0` &rarr; `osdu:wks:master-data--ReservoirSegment:1.1.0`](../../Guides/MigrationGuides/M21/master-data--ReservoirSegment.1.0.0.md)
 * Link to &rarr; Proposal workbook [ReservoirSegment.1.1.0.xlsx](../../Proposals/master-data/ReservoirSegment.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

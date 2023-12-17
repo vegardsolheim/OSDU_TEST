@@ -8,6 +8,7 @@
 The value type of well log curve samples, e.g. Float, double, string.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CurveSampleType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M11, tag v0.14.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [CurveSampleType.1.0.0.xlsx](../../ReferenceValues/Published/CurveSampleType.1.0.0.xlsx)

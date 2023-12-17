@@ -8,6 +8,7 @@
 An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--RockImage:1.3.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Supported formats: `JPEG`, `PNG`, `TIFF`, `DICOM`
 * **Migration Guide (M21)** [`osdu:wks:work-product-component--RockImage:1.2.0` &rarr; `osdu:wks:work-product-component--RockImage:1.3.0`](../../Guides/MigrationGuides/M21/work-product-component--RockImage.1.2.0.md)

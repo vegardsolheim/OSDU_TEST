@@ -8,6 +8,7 @@
 The consequence of the violation as assigned by the regulatory or other authority, there may be more than one consequences.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLicenseViolationConsequenceType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellLicenseViolationConsequenceType.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseViolationConsequenceType.1.0.0.xlsx)

@@ -8,6 +8,7 @@
 List of methods used to attach external components to a tubular assembly.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularExtCompAttachMechanism:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [TubularExtCompAttachMechanism.1.0.0.xlsx](../../ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx)

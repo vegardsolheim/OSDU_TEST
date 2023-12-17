@@ -8,6 +8,7 @@
 The technology used to support the base of the Plug slurry.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementPlugBaseSupportType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [CementPlugBaseSupportType.1.0.0.xlsx](../../ReferenceValues/Published/CementPlugBaseSupportType.1.0.0.xlsx)

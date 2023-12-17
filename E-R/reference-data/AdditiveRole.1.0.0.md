@@ -8,6 +8,7 @@
 The chief purpose or reason for adding a substance to a fluid used in a downhole operation.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AdditiveRole:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M15, tag v0.18.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [AdditiveRole.1.0.0.xlsx](../../ReferenceValues/Published/AdditiveRole.1.0.0.xlsx)

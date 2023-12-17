@@ -8,6 +8,7 @@
 The horizontal plane of reference for depth measurement in a well, where the measured value is zero.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--VerticalMeasurementType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--VerticalMeasurementType:1.0.1`](VerticalMeasurementType.1.0.1.md); **latest version**  &rarr; [`osdu:wks:reference-data--VerticalMeasurementType:1.0.2`](VerticalMeasurementType.1.0.2.md)

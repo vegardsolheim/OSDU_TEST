@@ -8,6 +8,7 @@
 A named area or location, likely containing commercial deposits of a mineral, that is a candidate for extraction.  This normally means a candidate drilling location..
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Prospect:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * **Migration Guide (M19)** [`osdu:wks:master-data--Prospect:1.0.0` &rarr; `osdu:wks:master-data--Prospect:1.1.0`](../../Guides/MigrationGuides/M19/master-data--Prospect.1.0.0.md)
 * Link to &rarr; Proposal workbook [Prospect.1.1.0.xlsx](../../Proposals/master-data/Prospect.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

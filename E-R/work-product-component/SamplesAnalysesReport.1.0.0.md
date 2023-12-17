@@ -8,6 +8,7 @@
 Attributes needed to find and retrieve a delivered report containing rock and/or fluid sample analysis data. Often this report contains more than one data frame of analysis data and/or more than one Analysis Family. Examples of this could include end-of-well reports, well completion reports, regional multi-well studies, or SCAL reports. This report can be decomposed into analysis sets via the SamplesAnalysis work-product-component. In other cases, this report contains part of a dataset which could then be aggregated into a SamplesAnalysis work-product-component.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [SamplesAnalysesReport.1.0.0.xlsx](../../Proposals/work-product-component/SamplesAnalysesReport.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SamplesAnalysesReport.1.0.0.json](../../Authoring/work-product-component/SamplesAnalysesReport.1.0.0.json)

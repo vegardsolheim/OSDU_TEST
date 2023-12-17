@@ -8,6 +8,7 @@
 A status attribute of the Cement plug (whether it is installed in place or has since changed status, including drill out, dressed, etc.).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementPlugStatusType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [CementPlugStatusType.1.0.0.xlsx](../../ReferenceValues/Published/CementPlugStatusType.1.0.0.xlsx)

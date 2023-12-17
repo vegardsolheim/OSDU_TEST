@@ -8,6 +8,7 @@
 An actual single cement job post-job report/description/summary.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--CementJob:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--CementJob:1.1.0`](CementJob.1.1.0.md)

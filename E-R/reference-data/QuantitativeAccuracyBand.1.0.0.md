@@ -8,6 +8,7 @@
 A number to express the proximity of a measurement to the true value.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [QuantitativeAccuracyBand.1.0.0.xlsx](../../ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx)

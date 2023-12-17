@@ -8,6 +8,7 @@
 A type of sidewall core based on the method of collection.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SidewallCoreType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: FIXED
 * Reference value workbook [SidewallCoreType.1.0.1.xlsx](../../ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx)

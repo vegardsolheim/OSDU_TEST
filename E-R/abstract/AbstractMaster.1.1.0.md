@@ -8,6 +8,7 @@
 Properties shared with all master-data schema instances.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractMaster:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * **Superseded by** &rarr; [`osdu:wks:AbstractMaster:1.2.0`](AbstractMaster.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:AbstractMaster:1.1.0` &rarr; `osdu:wks:AbstractMaster:1.2.0`](../../Guides/MigrationGuides/M19/abstract--AbstractMaster.1.1.0.md)
 * **Migration Guide (M12)** [`osdu:wks:AbstractMaster:1.0.0` &rarr; `osdu:wks:AbstractMaster:1.1.0`](../../Guides/MigrationGuides/M12/AbstractMaster.1.0.0.md)

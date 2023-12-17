@@ -9,6 +9,7 @@ DEPRECATED: Empty placeholder schema superseded by osdu:wks:master-data--Sample:
 * **_Warning: Stop using this entity._**
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Sample:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--Sample:2.0.0`](Sample.2.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:master-data--Sample:1.0.0` &rarr; `osdu:wks:master-data--Sample:2.0.0`](../../Guides/MigrationGuides/M22/master-data--Sample.1.0.0.md)

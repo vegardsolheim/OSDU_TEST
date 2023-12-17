@@ -8,6 +8,7 @@
 Service Quality is the perspective of the customer on the reliability or other factors about the performance of a business associate.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--BusinessAssociateServiceQualityType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [BusinessAssociateServiceQualityType.1.0.0.xlsx](../../ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.0.0.xlsx)

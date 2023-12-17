@@ -8,6 +8,7 @@
 Reference value used by QualityDataRule to indicate the purpose and expected reaction on pass or failure.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DataRulePurposeType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [DataRulePurposeType.1.0.0.xlsx](../../ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx)

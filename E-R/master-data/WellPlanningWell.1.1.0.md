@@ -10,6 +10,7 @@ Information about a single well. A well is a unique surface location from which 
    * `osdu:wks:master-data--Well:*.*.*` &rarr; [Well](Well.1.3.0.md) via relationship property `WellID`
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellPlanningWell:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * **Migration Guide (M19)** [`osdu:wks:master-data--WellPlanningWell:1.0.0` &rarr; `osdu:wks:master-data--WellPlanningWell:1.1.0`](../../Guides/MigrationGuides/M19/master-data--WellPlanningWell.1.0.0.md)
 * Link to &rarr; Proposal workbook [WellPlanningWell.1.1.0.xlsx](../../Proposals/master-data/WellPlanningWell.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

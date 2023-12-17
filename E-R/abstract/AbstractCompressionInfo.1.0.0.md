@@ -8,6 +8,7 @@
 A schema fragment containing information about the compression applied. This is typically included for types supporting compression in the dataset group-type.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractCompressionInfo:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * **Superseded by** &rarr; [`osdu:wks:AbstractCompressionInfo:1.1.0`](AbstractCompressionInfo.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:AbstractCompressionInfo:1.0.0` &rarr; `osdu:wks:AbstractCompressionInfo:1.1.0`](../../Guides/MigrationGuides/M19/abstract--AbstractCompressionInfo.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractCompressionInfo.1.0.0.xlsx](../../Proposals/abstract/AbstractCompressionInfo.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

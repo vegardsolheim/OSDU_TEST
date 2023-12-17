@@ -8,6 +8,7 @@
 The reference value type defining a column position in a stratigraphic chart, which is ordered by rank (increasing from left to right).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0`](StratigraphicColumnRankUnitType.1.1.0.md)

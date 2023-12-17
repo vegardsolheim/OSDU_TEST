@@ -8,6 +8,7 @@
 The technique to preserve or stabilize the core sample on removal from the core barrel or at the time of sample extraction.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CorePreservationType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [CorePreservationType.1.0.1.xlsx](../../ReferenceValues/Published/CorePreservationType.1.0.1.xlsx)

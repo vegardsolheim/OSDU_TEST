@@ -8,6 +8,7 @@
 Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--FaultInterpretation:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--FaultInterpretation:1.1.0`](FaultInterpretation.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--FaultInterpretation:1.2.0`](FaultInterpretation.1.2.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--FaultInterpretation:1.0.0` &rarr; `osdu:wks:work-product-component--FaultInterpretation:1.1.0`](../../Guides/MigrationGuides/M17/FaultInterpretation.1.0.0.md)

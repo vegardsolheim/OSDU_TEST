@@ -8,6 +8,7 @@
 The exposure to the possibility of loss, injury, or other adverse or unwelcome circumstance; a chance or situation involving such a possibility. For example, the possible loss, injury, or other adverse or unwelcome circumstance encountered during the run of a drilling program or a single drilling string run.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Risk:1.2.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * **Migration Guide (M21)** [`osdu:wks:master-data--Risk:1.1.0` &rarr; `osdu:wks:master-data--Risk:1.2.0`](../../Guides/MigrationGuides/M21/master-data--Risk.1.1.0.md)
 * Link to &rarr; Proposal workbook [Risk.1.2.0.xlsx](../../Proposals/master-data/Risk.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

@@ -8,6 +8,7 @@
 The process of selecting the optimal wave speed (velocity) to stack or migrate seismic traces.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [VelocityAnalysisMethod.1.0.1.xlsx](../../ReferenceValues/Published/VelocityAnalysisMethod.1.0.1.xlsx)

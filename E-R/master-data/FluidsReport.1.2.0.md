@@ -8,6 +8,7 @@
 Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--FluidsReport:1.2.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--WellFluidsReport:2.0.0`](../work-product-component/WellFluidsReport.2.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:master-data--FluidsReport:1.2.0` &rarr; `osdu:wks:work-product-component--WellFluidsReport:2.0.0`](../../Guides/MigrationGuides/M22/master-data--FluidsReport.1.2.0.md)

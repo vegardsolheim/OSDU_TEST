@@ -8,6 +8,7 @@
 Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(norm), Strike-slip.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicFaultType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--SeismicFaultType:1.0.1`](SeismicFaultType.1.0.1.md)

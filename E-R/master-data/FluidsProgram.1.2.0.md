@@ -8,6 +8,7 @@
 The planned or actual drilling fluid program per hole section or depth interval.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--FluidsProgram:1.2.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * **Migration Guide (M22)** [`osdu:wks:master-data--FluidsProgram:1.1.0` &rarr; `osdu:wks:master-data--FluidsProgram:1.2.0`](../../Guides/MigrationGuides/M22/master-data--FluidsProgram.1.1.0.md)
 * Link to &rarr; Proposal workbook [FluidsProgram.1.2.0.xlsx](../../Proposals/master-data/FluidsProgram.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

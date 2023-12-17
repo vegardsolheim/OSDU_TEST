@@ -8,6 +8,7 @@
 A liquid, solid or gaseous substance used to manipulate the function or properties of a fluid.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AdditiveType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M15, tag v0.18.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [AdditiveType.1.0.1.xlsx](../../ReferenceValues/Published/AdditiveType.1.0.1.xlsx)

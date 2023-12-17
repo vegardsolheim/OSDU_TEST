@@ -8,6 +8,7 @@
 A general category of an enterprise,  government or other industrial group.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--OrganisationType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [OrganisationType.1.0.0.xlsx](../../ReferenceValues/Published/OrganisationType.1.0.0.xlsx)

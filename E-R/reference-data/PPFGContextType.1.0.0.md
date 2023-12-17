@@ -8,6 +8,7 @@
 Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PPFGContextType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [PPFGContextType.1.0.0.xlsx](../../ReferenceValues/Published/PPFGContextType.1.0.0.xlsx)

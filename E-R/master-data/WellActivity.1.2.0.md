@@ -8,6 +8,7 @@
 A Well Activity is a operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellActivity:1.2.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * **Migration Guide (M19)** [`osdu:wks:master-data--WellActivity:1.1.0` &rarr; `osdu:wks:master-data--WellActivity:1.2.0`](../../Guides/MigrationGuides/M19/master-data--WellActivity.1.1.0.md)
 * Link to &rarr; Proposal workbook [WellActivity.1.2.0.xlsx](../../Proposals/master-data/WellActivity.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

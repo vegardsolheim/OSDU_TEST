@@ -8,6 +8,7 @@
 The kind of grain density measurement, which is applied in, e.g. routine core analysis.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1`](GrainDensityMeasurementType.1.0.1.md)

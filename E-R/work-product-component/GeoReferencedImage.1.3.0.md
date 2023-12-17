@@ -8,6 +8,7 @@
 An image representation which contains a coordinate reference system or relates the image map or aerial photo image to a coordinate reference system. With this reference it is possible to compute world coordinates for each image pixel position. The mapping from pixel to world coordinates is often provided by companion file, a so-called world file, see: https://en.wikipedia.org/wiki/World_file.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--GeoReferencedImage:1.3.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--GeoReferencedImage:1.2.0` &rarr; `osdu:wks:work-product-component--GeoReferencedImage:1.3.0`](../../Guides/MigrationGuides/M19/work-product-component--GeoReferencedImage.1.2.0.md)
 * Link to &rarr; Proposal workbook [GeoReferencedImage.1.3.0.xlsx](../../Proposals/work-product-component/GeoReferencedImage.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

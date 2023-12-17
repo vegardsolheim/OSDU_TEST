@@ -8,6 +8,7 @@
 A natural geographic area covering a single depositional system.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Basin:1.2.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * **Migration Guide (M20)** [`osdu:wks:master-data--Basin:1.1.0` &rarr; `osdu:wks:master-data--Basin:1.2.0`](../../Guides/MigrationGuides/M20/master-data--Basin.1.1.0.md)
 * Link to &rarr; Proposal workbook [Basin.1.2.0.xlsx](../../Proposals/master-data/Basin.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

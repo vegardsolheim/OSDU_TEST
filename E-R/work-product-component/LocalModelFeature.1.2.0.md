@@ -8,6 +8,7 @@
 A LocalModelFeature is an explicit description of the relationships between geologic features such as rock volume features (e.g. stratigraphic units, geobodies, phase unit) and boundary features (e.g., genetic, tectonic, and fluid boundaries).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--LocalModelFeature:1.2.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--LocalModelFeature:1.1.0` &rarr; `osdu:wks:work-product-component--LocalModelFeature:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--LocalModelFeature.1.1.0.md)
 * Link to &rarr; Proposal workbook [LocalModelFeature.1.2.0.xlsx](../../Proposals/work-product-component/LocalModelFeature.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

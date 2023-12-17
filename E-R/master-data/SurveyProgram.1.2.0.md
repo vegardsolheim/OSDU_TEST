@@ -8,6 +8,7 @@
 The plan for obtaining directional survey data by survey sections, acquired during a drilling campaign or later post-drilling work.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--SurveyProgram:1.2.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * **Migration Guide (M19)** [`osdu:wks:master-data--SurveyProgram:1.1.0` &rarr; `osdu:wks:master-data--SurveyProgram:1.2.0`](../../Guides/MigrationGuides/M19/master-data--SurveyProgram.1.1.0.md)
 * Link to &rarr; Proposal workbook [SurveyProgram.1.2.0.xlsx](../../Proposals/master-data/SurveyProgram.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

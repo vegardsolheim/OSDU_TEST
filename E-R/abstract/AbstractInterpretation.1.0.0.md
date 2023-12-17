@@ -8,6 +8,7 @@
 The group of properties shared by different kinds of interpretations
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractInterpretation:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * **Superseded by** &rarr; [`osdu:wks:AbstractInterpretation:1.1.0`](AbstractInterpretation.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:AbstractInterpretation:1.0.0` &rarr; `osdu:wks:AbstractInterpretation:1.1.0`](../../Guides/MigrationGuides/M19/abstract--AbstractInterpretation.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractInterpretation.1.0.0.xlsx](../../Proposals/abstract/AbstractInterpretation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

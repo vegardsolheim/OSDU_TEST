@@ -8,6 +8,7 @@
 The kind of elastic wave resulting from a seismic energy impulse.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicWaveType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M13, tag v0.16.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [SeismicWaveType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicWaveType.1.0.1.xlsx)

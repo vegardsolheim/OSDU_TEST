@@ -8,6 +8,7 @@
 This provides information about the project / job responsible for managing one or more sample acquisition events undertaken within a given period.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--SampleAcquisitionJob:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [SampleAcquisitionJob.1.0.0.xlsx](../../Proposals/master-data/SampleAcquisitionJob.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleAcquisitionJob.1.0.0.json](../../Authoring/master-data/SampleAcquisitionJob.1.0.0.json)

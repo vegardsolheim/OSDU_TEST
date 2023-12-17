@@ -8,6 +8,7 @@
 A generic facility, which is not one of the explicitly modelled 'facilities', like Well, Wellbore, StorageFacility , IsolatedInterval, Rig, etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--GenericFacility:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [GenericFacility.1.0.0.xlsx](../../Proposals/master-data/GenericFacility.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GenericFacility.1.0.0.json](../../Authoring/master-data/GenericFacility.1.0.0.json)

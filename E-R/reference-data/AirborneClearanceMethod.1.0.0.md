@@ -8,6 +8,7 @@
 The airborne survey ground clearance method, for example, constant or drape.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AirborneClearanceMethod:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [AirborneClearanceMethod.1.0.0.xlsx](../../ReferenceValues/Published/AirborneClearanceMethod.1.0.0.xlsx)

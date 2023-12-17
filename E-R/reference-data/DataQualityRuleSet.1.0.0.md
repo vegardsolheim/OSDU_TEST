@@ -8,6 +8,7 @@
 A set of data quality rules to assess a specific aspect in the trustworthiness of data. It can
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DataQualityRuleSet:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: SomeAuthority
 * Reference value type, governance model: LOCAL
 * Reference value workbook [DataQualityRuleSet.1.0.0.xlsx](../../ReferenceValues/Published/DataQualityRuleSet.1.0.0.xlsx)

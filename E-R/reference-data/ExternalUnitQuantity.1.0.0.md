@@ -8,6 +8,7 @@
 An external unit quantity definition to map to a platform standard UnitQuantity record. An ExternalUnitQuantity record can be seen as an 'alias' for the UnitQuantityID it refers to. Adding NameAliases to UnitQuantity is, however, not recommended because local overrides may be lost when new OSDU updates are shipped.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ExternalUnitQuantity:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M11, tag v0.14.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [ExternalUnitQuantity.1.0.0.xlsx](../../ReferenceValues/Published/ExternalUnitQuantity.1.0.0.xlsx)

@@ -8,6 +8,7 @@
 A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--WellLog:1.4.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `DLIS`, `LIS`, `LAS2`, `LAS3`, `csv`
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--WellLog:1.3.0` &rarr; `osdu:wks:work-product-component--WellLog:1.4.0`](../../Guides/MigrationGuides/M19/work-product-component--WellLog.1.3.0.md)
