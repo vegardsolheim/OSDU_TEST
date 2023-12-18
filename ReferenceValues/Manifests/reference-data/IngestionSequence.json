@@ -1941,7 +1941,7 @@
     "kind": "reference-data--SubjectiveAssessmentRating:1.0.0",
     "Key": "SubjectiveAssessmentRating.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SubjectiveAssessmentRating.1.0.0.json",
-    "LastCommitDate": "2023-12-15T11:42:28+00:00"
+    "LastCommitDate": "2023-12-18T15:42:25+00:00"
   },
   {
     "kind": "reference-data--SurveyToolType:1.0.0",

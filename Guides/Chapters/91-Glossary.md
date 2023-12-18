@@ -2682,7 +2682,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [AbstractGeoPlayContext](../../E-R/abstract/AbstractGeoPlayContext.1.0.0.md), [master-data--Play](../../E-R/master-data/Play.1.1.0.md)
 <a name="Subjective-Assessment-Rating"></a>
 * **Subjective Assessment Rating**<br>
-  (OSDU entity type **SubjectiveAssessmentRating** in group-type reference-data) Description: _A subjective rating in terms of coarse categories along quantity/size, quality/desirability and/or strength/intensity._<br>
+  (OSDU entity type **SubjectiveAssessmentRating** in group-type reference-data) Description: _A kind of rating that is subjective and context-dependent, often used to express relative degrees or qualities. Used to categorize ratings by their intended purpose of quantity/size, quality/desirability and/or strength/intensity. The meanings of the ratings can vary based on the context in which they are used._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SubjectiveAssessmentRating](../../E-R/reference-data/SubjectiveAssessmentRating.1.0.0.md)
 <a name="Subsalt"></a>
 * **Subsalt**<br>

@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0",
   "title": "SubjectiveAssessmentRating",
-  "description": "A subjective rating in terms of coarse categories along quantity/size, quality/desirability and/or strength/intensity.",
+  "description": "A kind of rating that is subjective and context-dependent, often used to express relative degrees or qualities. Used to categorize ratings by their intended purpose of quantity/size, quality/desirability and/or strength/intensity. The meanings of the ratings can vary based on the context in which they are used.",
   "type": "object",
   "properties": {
     "id": {
@@ -119,7 +119,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
     "OSDU"

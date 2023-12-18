@@ -8,6 +8,7 @@
 One GeoLabelType associated with a value. The value type (number, integer, boolean, string) is implied by the GeoLabelType (related via GeoLabelTypeID).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractLabelAndValue:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M23, tag v0.25.0
 * Link to &rarr; Proposal workbook [AbstractLabelAndValue.1.0.0.xlsx](../../Proposals/abstract/AbstractLabelAndValue.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractLabelAndValue.1.0.0.json](../../Authoring/abstract/AbstractLabelAndValue.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractLabelAndValue.1.0.0.json](../../Generated/abstract/AbstractLabelAndValue.1.0.0.json)

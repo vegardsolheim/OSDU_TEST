@@ -22,15 +22,10 @@
       },
       "data": {
         "Name": "Very High",
-        "NameAlias": [
-          {
-            "AliasName": "Size.VeryHigh"
-          }
-        ],
         "Description": "Refers to an attribute, property or quality assessed as being of an extremely elevated level, indicating a strong or intense presence. It emphasizes an extreme or exceptional level of the attribute. It can be used when underscoring that something is at the top end of the scale, indicating an extraordinary level. For example, very high temperatures, very high demand, or very high performance all suggest an exceptionally elevated level\n(Recommended general usage: quantity or size)",
         "Code": "Quantity.VeryHigh",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA b2d987ab.",
-        "CommitDate": "2023-12-15T11:42:28+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
+        "CommitDate": "2023-12-18T15:42:25+00:00"
       }
     },
     {
@@ -54,15 +49,10 @@
       },
       "data": {
         "Name": "High",
-        "NameAlias": [
-          {
-            "AliasName": "Size.High"
-          }
-        ],
         "Description": "Refers to an attribute, property or quality assessed as indicating a level that is above average or elevated. It suggests a considerable degree or a position toward the upper end of a scale. For example, high temperatures, high demand, or high performance all suggest a level that is more than usual or expected\n(Recommended general usage: quantity or size)",
         "Code": "Quantity.High",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA b2d987ab.",
-        "CommitDate": "2023-12-15T11:42:28+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
+        "CommitDate": "2023-12-18T15:42:25+00:00"
       }
     },
     {
@@ -86,15 +76,10 @@
       },
       "data": {
         "Name": "Medium",
-        "NameAlias": [
-          {
-            "AliasName": "Size.Medium"
-          }
-        ],
         "Description": "Refers to an attribute, property or quality assessed as being of middle size, degree, or quality; an intermediate level. It implies something that falls in the middle range on a scale. Often used to describe size, intensity, or quantity. For example, a medium-sized shirt, medium heat, or medium difficulty suggests something that is neither large nor small, intense nor mild, difficult nor easy\n(Recommended general usage: quantity or size)",
         "Code": "Quantity.Medium",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA b2d987ab.",
-        "CommitDate": "2023-12-15T11:42:28+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
+        "CommitDate": "2023-12-18T15:42:25+00:00"
       }
     },
     {
@@ -118,15 +103,10 @@
       },
       "data": {
         "Name": "Low",
-        "NameAlias": [
-          {
-            "AliasName": "Size.Low"
-          }
-        ],
         "Description": "Refers to an attribute, property or quality assessed as indicating a level that is below average or less than what is expected. It suggests a moderate degree or a position toward the lower end of a scale. For example, low temperatures, low income, or low performance all suggest a level that is less than usual or desired\n(Recommended general usage: quantity or size)",
         "Code": "Quantity.Low",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA b2d987ab.",
-        "CommitDate": "2023-12-15T11:42:28+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
+        "CommitDate": "2023-12-18T15:42:25+00:00"
       }
     },
     {
@@ -150,15 +130,10 @@
       },
       "data": {
         "Name": "Very Low",
-        "NameAlias": [
-          {
-            "AliasName": "Size.VeryLow"
-          }
-        ],
         "Description": "Refers to an attribute, property or quality assessed as being at an extremely low level, suggesting a minimal or almost negligible presence. It can be used when underscoring that something is at the bottom end of the scale, indicating an extreme level of deficiency. For example, very low temperatures, very low income, or very low performance all suggest an exceptionally low level\n(Recommended general usage: quantity or size)",
         "Code": "Quantity.VeryLow",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA b2d987ab.",
-        "CommitDate": "2023-12-15T11:42:28+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
+        "CommitDate": "2023-12-18T15:42:25+00:00"
       }
     },
     {
@@ -182,15 +157,10 @@
       },
       "data": {
         "Name": "Excellent",
-        "NameAlias": [
-          {
-            "AliasName": "Desirability.Excellent"
-          }
-        ],
         "Description": "Refers to an attribute, property or quality assessed as being of the highest quality or degree. Denotes a state of exceptional quality, surpassing the expected standard. It implies a high level of merit, superiority, or outstanding performance\n(Recommended general usage: quality or desirability)",
         "Code": "Quality.Excellent",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA b2d987ab.",
-        "CommitDate": "2023-12-15T11:42:28+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
+        "CommitDate": "2023-12-18T15:42:25+00:00"
       }
     },
     {
@@ -214,15 +184,10 @@
       },
       "data": {
         "Name": "Poor",
-        "NameAlias": [
-          {
-            "AliasName": "Desirability.Poor"
-          }
-        ],
         "Description": "Refers to an attribute, property or quality assessed as being below the expected standard, or not meeting a satisfactory level. It often implies a deficiency or inadequacy. It can be used to describe a condition, performance, quality, or state that falls short of what is considered acceptable or desirable\n(Recommended general usage: quality or desirability)",
         "Code": "Quality.Poor",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA b2d987ab.",
-        "CommitDate": "2023-12-15T11:42:28+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
+        "CommitDate": "2023-12-18T15:42:25+00:00"
       }
     },
     {
@@ -246,15 +211,10 @@
       },
       "data": {
         "Name": "Good",
-        "NameAlias": [
-          {
-            "AliasName": "Desirability.Good"
-          }
-        ],
         "Description": "Refers to an attribute, property or quality assessed as having positive qualities, quantity, or degree. It can be used to indicate a subjective judgment of positive quality or desirability\n(Recommended general usage: quality or desirability)",
         "Code": "Quality.Good",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA b2d987ab.",
-        "CommitDate": "2023-12-15T11:42:28+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
+        "CommitDate": "2023-12-18T15:42:25+00:00"
       }
     },
     {
@@ -278,15 +238,10 @@
       },
       "data": {
         "Name": "Satisfactory",
-        "NameAlias": [
-          {
-            "AliasName": "Desirability.Satisfactory"
-          }
-        ],
         "Description": "Refers to an attribute, property or quality assessed as having satisfactory qualities, quantity, or degree. It can be used to indicate a subjective judgment of satisfactory quality or desirability\n(Recommended general usage: quality or desirability)",
         "Code": "Quality.Satisfactory",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA b2d987ab.",
-        "CommitDate": "2023-12-15T11:42:28+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
+        "CommitDate": "2023-12-18T15:42:25+00:00"
       }
     },
     {
@@ -310,15 +265,10 @@
       },
       "data": {
         "Name": "Very Strong",
-        "NameAlias": [
-          {
-            "AliasName": "Intensity.VeryStrong"
-          }
-        ],
         "Description": "Refers to an attribute, property or quality assessed as having an extremely potent or exceptionally forceful presence. It suggests an outstanding high degree of strength, power, or effectiveness\n(Recommended general usage: strength or intensity)",
         "Code": "Strength.VeryStrong",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA b2d987ab.",
-        "CommitDate": "2023-12-15T11:42:28+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
+        "CommitDate": "2023-12-18T15:42:25+00:00"
       }
     },
     {
@@ -342,15 +292,10 @@
       },
       "data": {
         "Name": "Strong",
-        "NameAlias": [
-          {
-            "AliasName": "Intensity.Strong"
-          }
-        ],
         "Description": "Refers to an attribute, property or quality assessed as having a significant or powerful degree of the attribute, property or quality. Indicates a high degree of strength, power, or intensity\n(Recommended general usage: strength or intensity)",
         "Code": "Strength.Strong",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA b2d987ab.",
-        "CommitDate": "2023-12-15T11:42:28+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
+        "CommitDate": "2023-12-18T15:42:25+00:00"
       }
     },
     {
@@ -374,15 +319,10 @@
       },
       "data": {
         "Name": "Moderate",
-        "NameAlias": [
-          {
-            "AliasName": "Intensity.Moderate"
-          }
-        ],
         "Description": "Refers to an attribute, property or quality assessed as being kept within a certain limit; representing a balanced or average level. Average in intensity, amount, quality or degree\u00a0for example: We walked at a moderate pace\n(Recommended general usage: strength or intensity)",
         "Code": "Strength.Moderate",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA b2d987ab.",
-        "CommitDate": "2023-12-15T11:42:28+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
+        "CommitDate": "2023-12-18T15:42:25+00:00"
       }
     },
     {
@@ -406,15 +346,10 @@
       },
       "data": {
         "Name": "Weak",
-        "NameAlias": [
-          {
-            "AliasName": "Intensity.Weak"
-          }
-        ],
         "Description": "Refers to an attribute, property or quality assessed as being below average in strength or intensity. Indicates a lack of strength, power, or intensity. Something described as weak is typically not robust, sturdy, or forceful. \n(Recommended general usage: strength or intensity)",
         "Code": "Strength.Weak",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA b2d987ab.",
-        "CommitDate": "2023-12-15T11:42:28+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
+        "CommitDate": "2023-12-18T15:42:25+00:00"
       }
     },
     {
@@ -438,15 +373,10 @@
       },
       "data": {
         "Name": "Very Weak",
-        "NameAlias": [
-          {
-            "AliasName": "Intensity.VeryWeak"
-          }
-        ],
         "Description": "Refers to an attribute, property or quality assessed as being of an extremely low level of strength or intensity; it suggests a lack of strength, power, or intensity. It can be used to describe something that is notably deficient or feeble in terms of the specified quality\n(Recommended general usage: strength or intensity)",
         "Code": "Strength.VeryWeak",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA b2d987ab.",
-        "CommitDate": "2023-12-15T11:42:28+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
+        "CommitDate": "2023-12-18T15:42:25+00:00"
       }
     }
   ]
