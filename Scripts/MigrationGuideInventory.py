@@ -7,7 +7,7 @@ from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
 from Scripts.EntityDependencies import EntityDependencies
-
+from Scripts.CommunityRepo import CommunityRepo
 
 class MigrationGuideInventory(object):
     """This class is responsible to create an inventory of migration guide markdowns."""
@@ -156,6 +156,9 @@ class MigrationGuideInventory(object):
                 m_info = migration_infos[-1]  # only interested in the last one
                 kind_fr = m_info.get(MigrationGuideInventory.FROM_SCHEMA, 'from kind error')
                 kind_to = m_info.get(MigrationGuideInventory.TO_SCHEMA, 'to kind error')
+                new_in_milestone = CommunityRepo.new_in_current_milestone(kind_to)
+                if not new_in_milestone and Constants.REFERENCE_DATA_GROUP_TYPE in kind_to:
+                    kind_fr = kind_to  # reference-data content change
                 msg = MigrationGuideInventory.__check_group_type_migration(kind_fr, kind_to)
                 return f'Content change in {kind_fr}' \
                     if kind_fr == kind_to and Constants.REFERENCE_DATA_GROUP_TYPE in kind_fr \
