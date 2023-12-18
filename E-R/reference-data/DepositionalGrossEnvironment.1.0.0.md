@@ -8,6 +8,7 @@
 The super class of Depositional Environment, referred to by DepositionalEnvironment and DepositionalSubEnvironment, which further detail the environment.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DepositionalGrossEnvironment:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [DepositionalGrossEnvironment.1.0.0.xlsx](../../ReferenceValues/Published/DepositionalGrossEnvironment.1.0.0.xlsx)

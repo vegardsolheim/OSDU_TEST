@@ -8,6 +8,7 @@
 The type of vertical distance of a point in a well relative to a defined reference point.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--VerticalMeasurementPath:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--VerticalMeasurementPath:1.0.1`](VerticalMeasurementPath.1.0.1.md)

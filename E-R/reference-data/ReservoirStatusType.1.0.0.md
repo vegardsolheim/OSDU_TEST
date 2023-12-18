@@ -8,6 +8,7 @@
 List of reservoir status values, describing past and current state of the reservoir entity (Active / Abandoned / First Production / Discovery / First Injection).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReservoirStatusType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Reference value workbook [ReservoirStatusType.1.0.0.xlsx](../../ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx)

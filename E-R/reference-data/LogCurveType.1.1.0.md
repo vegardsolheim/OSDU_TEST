@@ -8,6 +8,7 @@
 LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LogCurveType:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: Energistics
 * Reference value type, governance model: LOCAL
 * Reference value workbook [LogCurveType.1.1.0.xlsx](../../ReferenceValues/Published/LogCurveType.1.1.0.xlsx)

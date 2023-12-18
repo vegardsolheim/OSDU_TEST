@@ -8,6 +8,7 @@
 A logical dataset containing seismic traces. The traces are the original recordings, prior to processing.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicFieldTraceData:1.1.0`](SeismicFieldTraceData.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0` &rarr; `osdu:wks:work-product-component--SeismicFieldTraceData:1.1.0`](../../Guides/MigrationGuides/M19/work-product-component--SeismicFieldTraceData.1.0.0.md)

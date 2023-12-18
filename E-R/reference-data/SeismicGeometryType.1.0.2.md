@@ -8,6 +8,7 @@
 The general geometrical layout of sources and receivers in a seismic acquisition survey.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicGeometryType:1.0.2`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [SeismicGeometryType.1.0.2.xlsx](../../ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx)

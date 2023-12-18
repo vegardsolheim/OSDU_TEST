@@ -8,6 +8,7 @@
 The list of different types of Formation Integrity Tests that can be performed.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FormationIntegrityTestType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [FormationIntegrityTestType.1.0.0.xlsx](../../ReferenceValues/Published/FormationIntegrityTestType.1.0.0.xlsx)

@@ -8,6 +8,7 @@
 The geological type of fault that creates a seismic reflection.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicFaultType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [SeismicFaultType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx)

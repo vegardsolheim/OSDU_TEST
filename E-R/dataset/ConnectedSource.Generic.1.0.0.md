@@ -8,6 +8,7 @@
 The dataset linked to a connected source.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--ConnectedSource.Generic:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M13, tag v0.16.0
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [ConnectedSource.Generic.1.0.0.xlsx](../../Proposals/dataset/ConnectedSource.Generic.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ConnectedSource.Generic.1.0.0.json](../../Authoring/dataset/ConnectedSource.Generic.1.0.0.json)

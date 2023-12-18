@@ -8,6 +8,7 @@
 Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractVectorHeaderMapping:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * **Migration Guide (M20)** [`osdu:wks:AbstractVectorHeaderMapping:1.0.0` &rarr; `osdu:wks:AbstractVectorHeaderMapping:1.1.0`](../../Guides/MigrationGuides/M20/abstract--AbstractVectorHeaderMapping.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractVectorHeaderMapping.1.1.0.xlsx](../../Proposals/abstract/AbstractVectorHeaderMapping.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractVectorHeaderMapping.1.1.0.json](../../Authoring/abstract/AbstractVectorHeaderMapping.1.1.0.json)

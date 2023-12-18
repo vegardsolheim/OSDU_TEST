@@ -8,6 +8,7 @@
 A set of activities in a workflow for processing seismic data in preparation for interpretation.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicProcessingStageType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [SeismicProcessingStageType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx)

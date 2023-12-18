@@ -8,6 +8,7 @@
 The level of confidence that the spatial feature is correctly located.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [QualitativeSpatialAccuracyType.1.0.0.xlsx](../../ReferenceValues/Published/QualitativeSpatialAccuracyType.1.0.0.xlsx)

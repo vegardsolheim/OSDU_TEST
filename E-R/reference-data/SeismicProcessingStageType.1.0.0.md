@@ -8,6 +8,7 @@
 Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired in the field, such as partial processing, migration, modeling result, synthetic model, inversion, phase rotation.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicProcessingStageType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--SeismicProcessingStageType:1.0.1`](SeismicProcessingStageType.1.0.1.md)

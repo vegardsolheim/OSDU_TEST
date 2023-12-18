@@ -8,6 +8,7 @@
 The kind of permeability measurement applied in, e.g., routine core analysis.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [PermeabilityMeasurementType.1.0.0.xlsx](../../ReferenceValues/Published/PermeabilityMeasurementType.1.0.1.xlsx)

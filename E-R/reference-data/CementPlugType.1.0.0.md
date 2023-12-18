@@ -8,6 +8,7 @@
 The type of stage Cement if of type 'plug'. Closely tied with the Cement plug objective.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementPlugType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [CementPlugType.1.0.0.xlsx](../../ReferenceValues/Published/CementPlugType.1.0.0.xlsx)

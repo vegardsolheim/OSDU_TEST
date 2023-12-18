@@ -8,6 +8,7 @@
 Reference data for header names of standard fields used in storage file formats, such as CDPX, INLINE in SEGY.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--HeaderKeyName:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [HeaderKeyName.1.0.0.xlsx](../../ReferenceValues/Published/HeaderKeyName.1.0.0.xlsx)

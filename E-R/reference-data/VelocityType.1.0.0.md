@@ -8,6 +8,7 @@
 Name describing the statistic represented by the velocity model such as RMS, Average, Interval, Instantaneous.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--VelocityType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [VelocityType.1.0.0.xlsx](../../ReferenceValues/Published/VelocityType.1.0.1.xlsx)

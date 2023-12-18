@@ -8,6 +8,7 @@
 Definition of a collection of polyhedra which are only organized by column. Only an abstract group type in order to be reused in GPGrid.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractUnstructuredColumnLayerGridPatch:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Link to &rarr; Proposal workbook [AbstractUnstructuredColumnLayerGridPatch.1.0.0.xlsx](../../Proposals/abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractUnstructuredColumnLayerGridPatch.1.0.0.json](../../Authoring/abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractUnstructuredColumnLayerGridPatch.1.0.0.json](../../Generated/abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.json)

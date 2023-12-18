@@ -8,6 +8,7 @@
 The base fluid type of the Mud/Drilling Fluid in well at time of the Formation Integrity test.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--MudBaseType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [MudBaseType.1.0.0.xlsx](../../ReferenceValues/Published/MudBaseType.1.0.0.xlsx)

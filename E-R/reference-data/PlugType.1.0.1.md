@@ -8,6 +8,7 @@
 Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PlugType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [PlugType.1.0.1.xlsx](../../ReferenceValues/Published/PlugType.1.0.1.xlsx)

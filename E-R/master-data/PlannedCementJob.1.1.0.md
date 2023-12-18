@@ -8,6 +8,7 @@
 A single cement job description for the purpose of planning.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--PlannedCementJob:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M15, tag v0.18.1
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--PlannedCementJob:1.2.0`](PlannedCementJob.1.2.0.md); **latest version**  &rarr; [`osdu:wks:master-data--PlannedCementJob:1.3.0`](PlannedCementJob.1.3.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--PlannedCementJob:1.1.0` &rarr; `osdu:wks:master-data--PlannedCementJob:1.2.0`](../../Guides/MigrationGuides/M19/master-data--PlannedCementJob.1.1.0.md)

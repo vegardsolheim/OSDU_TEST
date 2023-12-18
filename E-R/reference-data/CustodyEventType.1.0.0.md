@@ -8,6 +8,7 @@
 Type of Chain of Custody Action
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CustodyEventType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [CustodyEventType.1.0.0.xlsx](../../ReferenceValues/Published/CustodyEventType.1.0.0.xlsx)

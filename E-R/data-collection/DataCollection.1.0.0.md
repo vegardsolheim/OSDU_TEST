@@ -8,6 +8,7 @@
 Transient collection of object references used e.g. to exchange context between running applications. DataCollection is not intended to be persisted.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:DataCollection:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema DataCollection.1.0.0.json](../../Authoring/data-collection/DataCollection.1.0.0.json)
 * Link to &rarr; [Generated Schema DataCollection.1.0.0.json](../../Generated/data-collection/DataCollection.1.0.0.json)

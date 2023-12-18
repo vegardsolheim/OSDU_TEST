@@ -9,6 +9,7 @@ DEPRECATED: superseded by DataQualityRuleSet. A set of data quality rules to ass
 * **_Warning: Stop using this entity._**
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--QualityDataRuleSet:2.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * **Migration Guide (M19)** [`osdu:wks:reference-data--QualityDataRuleSet:2.0.0` &rarr; `osdu:wks:reference-data--QualityDataRuleSet:2.0.1`](../../Guides/MigrationGuides/M19/reference-data--QualityDataRuleSet.2.0.0.md)

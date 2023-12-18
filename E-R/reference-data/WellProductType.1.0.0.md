@@ -8,6 +8,7 @@
 Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellProductType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellProductType.1.0.0.xlsx](../../ReferenceValues/Published/WellProductType.1.0.0.xlsx)

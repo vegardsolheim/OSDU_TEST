@@ -8,6 +8,7 @@
 Well Business Interest [Well Interest Type] describes whether a company currently considers a well entity or its data to be a real or planned asset, and if so, the nature of and motivation for that company's interest.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellInterestType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellInterestType.1.0.0.xlsx](../../ReferenceValues/Published/WellInterestType.1.0.0.xlsx)

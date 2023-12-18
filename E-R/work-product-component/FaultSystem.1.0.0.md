@@ -8,6 +8,7 @@
 A set of picked faults.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--FaultSystem:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Supported formats:
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--FaultSystem:1.1.0`](FaultSystem.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--FaultSystem:1.4.0`](FaultSystem.1.4.0.md)
