@@ -8,6 +8,7 @@
 Condition [Well Condition] is the operational state of a well component relative to the Role [Well Role].
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellCondition:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellCondition.1.0.0.xlsx](../../ReferenceValues/Published/WellCondition.1.0.0.xlsx)

@@ -615,8 +615,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--DataQualityRule](../../E-R/reference-data/DataQualityRule.1.0.0.md)
 <a name="Data-Quality-Rule-Set"></a>
 * **Data Quality Rule Set**<br>
-  (OSDU entity type **DataQualityRuleSet** in group-type reference-data) Description: _A set of data quality rules to assess a specific aspect in the trustworthiness of data. It can_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--DataQualityRuleSet](../../E-R/reference-data/DataQualityRuleSet.1.0.0.md)
+  (OSDU entity type **DataQualityRuleSet** in group-type reference-data) Description: _A set of data quality rules to assess specific aspects of the trustworthiness of data. It can aggregate references to individual DataQualityRule records as well as other DataQualityRuleSet  records. It is not permitted to create cyclic references._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DataQualityRuleSet](../../E-R/reference-data/DataQualityRuleSet.1.0.1.md)
 <a name="Data-Quality-Rule-Status"></a>
 * **Data Quality Rule Status**<br>
   (OSDU entity type **DataQualityRuleStatus** in group-type reference-data) Description: _The status of a DataQualityRule in assessments controlling whether or not the rule is evaluated or under development._<br>

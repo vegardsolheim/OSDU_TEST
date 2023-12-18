@@ -8,6 +8,7 @@
 A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractAliasNames:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Link to &rarr; Proposal workbook [AbstractAliasNames.1.0.0.xlsx](../../Proposals/abstract/AbstractAliasNames.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractAliasNames.1.0.0.json](../../Authoring/abstract/AbstractAliasNames.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractAliasNames.1.0.0.json](../../Generated/abstract/AbstractAliasNames.1.0.0.json)

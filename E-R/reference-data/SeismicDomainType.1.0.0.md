@@ -8,6 +8,7 @@
 Nature of the vertical axis in the trace data set, usually Depth or Time.  Indicates which pair of start/end values in trace data is the reliable, precise pair.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicDomainType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [SeismicDomainType.1.0.0.xlsx](../../ReferenceValues/Published/SeismicDomainType.1.0.0.xlsx)

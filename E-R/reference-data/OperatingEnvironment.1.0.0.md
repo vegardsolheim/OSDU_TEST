@@ -8,6 +8,7 @@
 The geographic environment in which operations occur or data is collected.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--OperatingEnvironment:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [OperatingEnvironment.1.0.0.xlsx](../../ReferenceValues/Published/OperatingEnvironment.1.0.0.xlsx)

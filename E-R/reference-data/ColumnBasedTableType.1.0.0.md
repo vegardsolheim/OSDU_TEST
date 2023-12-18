@@ -8,6 +8,7 @@
 ColumnBasedTableType holds the values for the various possible and non exhaustive column based table types.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ColumnBasedTableType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [ColumnBasedTableType.1.0.0.xlsx](../../ReferenceValues/Published/ColumnBasedTableType.1.0.0.xlsx)

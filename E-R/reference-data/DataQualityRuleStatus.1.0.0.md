@@ -8,6 +8,7 @@
 The status of a DataQualityRule in assessments controlling whether or not the rule is evaluated or under development.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DataQualityRuleStatus:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [DataQualityRuleStatus.1.0.0.xlsx](../../ReferenceValues/Published/DataQualityRuleStatus.1.0.0.xlsx)

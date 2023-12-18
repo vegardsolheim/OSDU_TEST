@@ -8,6 +8,7 @@
 The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: Schlumberger
 * Supported formats: `OpenZGY`
 * **Superseded by** &rarr; [`osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0`](FileCollection.Slb.OpenZGY.1.1.0.md)

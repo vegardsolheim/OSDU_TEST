@@ -6406,10 +6406,10 @@
       },
       "data": {
         "Name": "DataQualityRuleSet",
-        "Description": "A set of data quality rules to assess a specific aspect in the trustworthiness of data. It can",
+        "Description": "A set of data quality rules to assess specific aspects of the trustworthiness of data. It can aggregate references to individual DataQualityRule records as well as other DataQualityRuleSet  records. It is not permitted to create cyclic references.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DataQualityRuleSet.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--DataQualityRuleSet:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DataQualityRuleSet.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--DataQualityRuleSet:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [

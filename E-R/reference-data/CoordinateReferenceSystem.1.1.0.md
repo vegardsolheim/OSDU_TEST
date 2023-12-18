@@ -8,6 +8,7 @@
 Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [CoordinateReferenceSystem.1.1.0.xlsx](../../ReferenceValues/Published/CoordinateReferenceSystem.1.1.0.xlsx)

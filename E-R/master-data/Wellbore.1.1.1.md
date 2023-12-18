@@ -8,6 +8,7 @@
 A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Wellbore:1.1.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--Wellbore:1.2.0`](Wellbore.1.2.0.md); **latest version**  &rarr; [`osdu:wks:master-data--Wellbore:1.5.0`](Wellbore.1.5.0.md)
 * **Migration Guide (M15)** [`osdu:wks:master-data--Wellbore:1.1.1` &rarr; `osdu:wks:master-data--Wellbore:1.2.0`](../../Guides/MigrationGuides/M15/Wellbore.1.1.1.md)

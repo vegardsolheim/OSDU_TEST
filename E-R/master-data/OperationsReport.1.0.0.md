@@ -8,6 +8,7 @@
 Information about a series of drilling activities.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--OperationsReport:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--OperationsReport:1.1.0`](OperationsReport.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--WellOperationsReport:2.0.0`](../work-product-component/WellOperationsReport.2.0.0.md)
 * **Migration Guide (M14)** [`osdu:wks:master-data--OperationsReport:1.0.0` &rarr; `osdu:wks:master-data--OperationsReport:1.1.0`](../../Guides/MigrationGuides/M14/OperationsReport.1.0.0.md)

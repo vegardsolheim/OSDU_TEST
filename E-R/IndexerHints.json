@@ -2389,6 +2389,10 @@
     "data.NameAlias[]": "nested",
     "data.DataRules[]": "nested"
   },
+  "osdu:wks:reference-data--DataQualityRuleSet:1.0.1": {
+    "data.NameAlias[]": "nested",
+    "data.DataRules[]": "nested"
+  },
   "osdu:wks:reference-data--DataQualityRuleStatus:1.0.0": {
     "data.NameAlias[]": "nested"
   },

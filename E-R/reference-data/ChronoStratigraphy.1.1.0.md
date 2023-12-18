@@ -8,6 +8,7 @@
 The reference value type for Chronostratigraphic classification. The purpose of chronostratigraphic classification is to organize systematically the rocks forming the Earth's crust into named units (chronostratigraphic units) that represent intervals of geologic time (geochronologic units) to serve as references in narratives about Earth history including the evolution of life. Records of this kind represent chronostratigraphic units, i.e., bodies of rocks that include all rocks representative of a specific interval of geologic time, and only this time span. Chronostratigraphic units are bounded by isochronous horizons which mark specific moments of geological time. The rank (via data.ChronostratigraphicHierarchy) and relative magnitude of the units in the chronostratigraphic hierarchy are a function of the durations they represent.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ChronoStratigraphy:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Reference value workbook [ChronoStratigraphy.1.1.0.xlsx](../../ReferenceValues/Published/ChronoStratigraphy.1.1.0.xlsx)

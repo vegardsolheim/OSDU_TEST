@@ -8,6 +8,7 @@
 List of higher level grouping terms for rock and fluid sample analyses that are often used within organisations to search for analysis types in addition to the formal SampleAnalysisType, but which are variable across organisations and therefore do not need to be governed strictly by the OSDU Forum. For example: SCAL, Static SCAL, Dynamic SCAL, Source Rock Analysis. We suggest you use a prefix, like the operators name, e.g., Shell.SCAL, BP.SCAL, Equinor.SCAL, Chevron.SCAL, Exxon.SCAL and so on.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SamplesAnalysisCategoryTag:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [SamplesAnalysisCategoryTag.1.0.0.xlsx](../../ReferenceValues/Published/SamplesAnalysisCategoryTag.1.0.0.xlsx)

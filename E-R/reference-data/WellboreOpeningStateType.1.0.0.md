@@ -8,6 +8,7 @@
 Wellbore Opening State Type describes the physical state history of the Wellbore Opening that is significant for monitoring the completion and inform regulators and/or business stakeholders. Values are Open, Closed and Squeezed.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellboreOpeningStateType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellboreOpeningStateType.1.0.0.xlsx](../../ReferenceValues/Published/WellboreOpeningStateType.1.0.0.xlsx)

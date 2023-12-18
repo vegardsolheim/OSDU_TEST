@@ -8,6 +8,7 @@
 The generic type entity.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:type--Type:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema Type.1.0.0.json](../../Authoring/type/Type.1.0.0.json)
 * Link to &rarr; [Generated Schema Type.1.0.0.json](../../Generated/type/Type.1.0.0.json)

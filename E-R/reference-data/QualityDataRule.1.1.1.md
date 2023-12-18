@@ -9,6 +9,7 @@ DEPRECATED: superseded by DataQualityRule. Generic reference object quality rule
 * **_Warning: Stop using this entity._**
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--QualityDataRule:1.1.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [QualityDataRule.1.1.1.xlsx](../../ReferenceValues/Published/QualityDataRule.1.1.1.xlsx)

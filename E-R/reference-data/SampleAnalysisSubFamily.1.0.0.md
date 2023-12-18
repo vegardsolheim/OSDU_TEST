@@ -8,6 +8,7 @@
 The lower level of the hierarchy in organising sample analysis data for the purpose of ingestion and discovery. SubFamily can represent the trait measured, the method by which a trait is measured, and/or highly relevant parameters for the analysis. The key considerations for adding to this list are (a) whether this information is relevant for searching and discovering the data record, and (b) keeping each combination of Family and SubFamily unique.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SampleAnalysisSubFamily.1.0.0.xlsx](../../ReferenceValues/Published/SampleAnalysisSubFamily.1.0.0.xlsx)

@@ -8,6 +8,7 @@
 Business Intention [Well Business Intention] is the general purpose for which resources are approved for drilling a new well or subsequent wellbore(s).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellBusinessIntention:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellBusinessIntention.1.0.0.xlsx](../../ReferenceValues/Published/WellBusinessIntention.1.0.0.xlsx)

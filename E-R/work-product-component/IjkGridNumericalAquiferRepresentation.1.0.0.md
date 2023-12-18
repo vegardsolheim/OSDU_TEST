@@ -8,6 +8,7 @@
 A numerical aquifer representation defines the geometry of the aquifer as IJK grid cell indices.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--IjkGridNumericalAquiferRepresentation:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M11, tag v0.14.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--IjkGridNumericalAquiferRepresentation:1.1.0`](IjkGridNumericalAquiferRepresentation.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--IjkGridNumericalAquiferRepresentation:1.2.0`](IjkGridNumericalAquiferRepresentation.1.2.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--IjkGridNumericalAquiferRepresentation:1.0.0` &rarr; `osdu:wks:work-product-component--IjkGridNumericalAquiferRepresentation:1.1.0`](../../Guides/MigrationGuides/M17/IjkGridNumericalAquiferRepresentation.1.0.0.md)

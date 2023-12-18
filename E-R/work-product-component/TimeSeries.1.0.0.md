@@ -8,6 +8,7 @@
 Stores an ordered list of times, for example used for time-dependent properties (saturation) or geometries (varying reservoir geometry through time).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--TimeSeries:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--TimeSeries:1.1.0`](TimeSeries.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--TimeSeries:1.2.0`](TimeSeries.1.2.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--TimeSeries:1.0.0` &rarr; `osdu:wks:work-product-component--TimeSeries:1.1.0`](../../Guides/MigrationGuides/M17/TimeSeries.1.0.0.md)

@@ -8,6 +8,7 @@
 A representation for a SEG Format B dataset represented as a set of files or tape reels containing seismic field trace recordings or processed traces. The format description is provided by the 1967 paper  https://seg.org/Portals/0/SEG/News%20and%20Resources/Technical%20Standards/seg_a_b_ex.pdf.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--FileCollection.SEGB:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: SEG
 * Supported formats: `SEGB`
 * Link to &rarr; Proposal workbook [FileCollection.SEGB.1.0.0.xlsx](../../Proposals/dataset/FileCollection.SEGB.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

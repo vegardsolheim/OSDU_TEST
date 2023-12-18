@@ -8,6 +8,7 @@
 The general type of drilling bit used to create a wellbore interval.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--BitType:1.0.2`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [BitType.1.0.2.xlsx](../../ReferenceValues/Published/BitType.1.0.2.xlsx)
