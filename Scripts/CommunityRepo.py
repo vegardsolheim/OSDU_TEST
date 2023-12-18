@@ -295,6 +295,13 @@ class CommunityRepo(object):
                 if kind not in result:
                     result[kind] = milestone_info
 
+    @staticmethod
+    def new_in_current_milestone(kind: str) -> bool:
+        ms, _ = CommunityRepo.milestone_for_kind(kind)
+        if ms:
+            return CommunityRepo.__NEXT_MILESTONE == ms
+        return True
+
 
 class TagComparator(object):
     def __init__(self, tag_key: str):
@@ -324,13 +331,3 @@ class TagComparator(object):
         for i, sv in enumerate(sv2):
             sv2[i] = int(sv)
         return Utility.compare_sem_ver_arrays(sv1, sv2)
-
-
-if __name__ == '__main__':
-    mls, ttt = CommunityRepo.milestone_for_kind('osdu:wks:work-product-component--WellboreTrajectory:1.1.0')
-    mls, ttt = CommunityRepo.milestone_for_kind('osdu:wks:reference-data--GeoLabelType:1.0.0')
-    cdd = '/Users/tomg/PycharmProjects/data-definitions'  # 'C:\\Users\\gehrmann\\git_repos\\PyCharm\\community_dd'
-    cr = CommunityRepo(cdd)
-    ss = cr.remote_schema_status()
-    change_reports = cr.remote_change_report_paths()
-    pass

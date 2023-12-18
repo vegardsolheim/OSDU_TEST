@@ -96,9 +96,11 @@ class MigrationGuide(object):
         new_er_md = pathlib.Path(os.path.relpath(new_er_md, self.milestone_folder)).as_posix()
         old_link = f'[{self.__old_kind}]({old_er_md})'
         new_link = f'[{self.__new_kind}]({new_er_md})'
+        change_message = f'Content changes (schema unchanged) {new_link}' if self.__old_kind == self.__new_kind else \
+            f'Changes between {old_link} and {new_link}'
         lines = ['<a name="TOC"></a>', '', '[[_TOC_]]', '',
                  f'# Migration to `{self.__new_kind}`', '',
-                 f'Changes between {old_link} and {new_link} are listed below.', '',
+                 f'{change_message} are listed below.', '',
                  f'{MigrationGuide.AUTO_UPDATE_SETTING} No"',
                  MigrationGuide.END_MANUAL_EDIT, '',
                  MigrationGuide.SCHEMA_CHANGES, *MigrationGuide.BACK_TO_TOC,
@@ -656,7 +658,7 @@ class ChangeReport(object):
     @staticmethod
     def get_change_report_path() -> str:
         path_parts = [Constants.ER_FOLDER[0], f'{Constants.CHANGE_REPORT_PREFIX}.md']
-        return os.path.join(Constants.SCHEMA_ROOT, *path_parts)
+        return str(os.path.join(Constants.SCHEMA_ROOT, *path_parts))
 
     @staticmethod
     def __get_change_report_path_with_date(last_upd: str):
