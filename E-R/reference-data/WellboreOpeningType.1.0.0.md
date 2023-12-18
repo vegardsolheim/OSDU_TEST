@@ -8,6 +8,7 @@
 The type of Opening constructed along a Wellbore depth interval to enable flow between the reservoir and production tubing.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellboreOpeningType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellboreOpeningType.1.0.0.xlsx](../../ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx)

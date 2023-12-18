@@ -8,6 +8,7 @@
 DepositionalSubEnvironment describes a DepositionalEnvironment or a subset thereof in more detail, such that specific features and related geobodies of relevance can be discriminated.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DepositionalSubEnvironment:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [DepositionalSubEnvironment.1.0.0.xlsx](../../ReferenceValues/Published/DepositionalSubEnvironment.1.0.0.xlsx)

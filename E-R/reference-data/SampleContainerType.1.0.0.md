@@ -8,6 +8,7 @@
 The type or kind of the sample container used.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleContainerType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SampleContainerType.1.0.0.xlsx](../../ReferenceValues/Published/SampleContainerType.1.0.0.xlsx)

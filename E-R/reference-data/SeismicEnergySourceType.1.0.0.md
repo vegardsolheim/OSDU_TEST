@@ -8,6 +8,7 @@
 Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicEnergySourceType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * **Superseded by** &rarr; [`osdu:wks:reference-data--SeismicEnergySourceType:1.0.1`](SeismicEnergySourceType.1.0.1.md)

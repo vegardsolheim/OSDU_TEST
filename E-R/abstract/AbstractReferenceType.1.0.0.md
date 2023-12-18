@@ -8,6 +8,7 @@
 Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractReferenceType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * **Migration Guide (M10)** [`osdu:wks:AbstractReferenceType:1.0.0`](../../Guides/MigrationGuides/M10/AbstractReferenceType.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractReferenceType.1.0.0.xlsx](../../Proposals/abstract/AbstractReferenceType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractReferenceType.1.0.0.json](../../Authoring/abstract/AbstractReferenceType.1.0.0.json)
@@ -170,6 +171,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [DataGovernanceRoleType.1.0.0](../reference-data/DataGovernanceRoleType.1.0.0.md) | allOf | one |  |
 | Included by | [DataQualityRule.1.0.0](../reference-data/DataQualityRule.1.0.0.md) | allOf | one |  |
 | Included by | [DataQualityRuleSet.1.0.0](../reference-data/DataQualityRuleSet.1.0.0.md) | allOf | one |  |
+| Included by | [DataQualityRuleSet.1.0.1](../reference-data/DataQualityRuleSet.1.0.1.md) | allOf | one |  |
 | Included by | [DataQualityRuleStatus.1.0.0](../reference-data/DataQualityRuleStatus.1.0.0.md) | allOf | one |  |
 | Included by | [DataRuleDimensionType.1.0.0](../reference-data/DataRuleDimensionType.1.0.0.md) | allOf | one |  |
 | Included by | [DataRulePurposeType.1.0.0](../reference-data/DataRulePurposeType.1.0.0.md) | allOf | one |  |

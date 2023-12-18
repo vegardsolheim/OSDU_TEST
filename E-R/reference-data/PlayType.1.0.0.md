@@ -8,6 +8,7 @@
 Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discovery and includes the related activities for the development and production of the reservoir.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PlayType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * **Migration Guide (M23)** [`osdu:wks:reference-data--PlayType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--PlayType.1.0.0.md)

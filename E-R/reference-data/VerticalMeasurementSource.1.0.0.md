@@ -8,6 +8,7 @@
 Used to describe the type of vertical measurement sources.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--VerticalMeasurementSource:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [VerticalMeasurementSource.1.0.0.xlsx](../../ReferenceValues/Published/VerticalMeasurementSource.1.0.0.xlsx)

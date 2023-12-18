@@ -8,6 +8,7 @@
 The type of lighting conditions captured in the image.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ImageLightingCondition:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * **Superseded by** &rarr; [`osdu:wks:reference-data--ImageLightingCondition:1.0.1`](ImageLightingCondition.1.0.1.md)

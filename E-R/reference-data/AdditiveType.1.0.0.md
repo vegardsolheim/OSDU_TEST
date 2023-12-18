@@ -8,6 +8,7 @@
 Items added to cement slurry or cement spacers, washes and fluids
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AdditiveType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * **Superseded by** &rarr; [`osdu:wks:reference-data--AdditiveType:1.0.1`](AdditiveType.1.0.1.md)

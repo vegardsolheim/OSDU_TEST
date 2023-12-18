@@ -8,6 +8,7 @@
 A general description of the technical or operational reason for drilling a wellbore.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellboreReason:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * **Migration Guide (M20)** [`osdu:wks:reference-data--WellboreReason:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--WellboreReason.1.0.1.md)

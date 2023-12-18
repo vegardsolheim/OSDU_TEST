@@ -8,6 +8,7 @@
 A traditional, commonly accepted, scheme to categorize wells by the general degree of risk assumed by the operator at the time of drilling.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LaheeClass:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M15, tag v0.18.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * **Migration Guide (M20)** [`osdu:wks:reference-data--LaheeClass:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--LaheeClass.1.0.0.md)

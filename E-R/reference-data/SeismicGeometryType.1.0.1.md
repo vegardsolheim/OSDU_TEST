@@ -8,6 +8,7 @@
 Standard values for the general geometrical layout of the seismic acquisition survey.  This can be a hierarchical value (via data.ParentID).  The top value is like 2D, 3D, Borehole, Passive.  More specific values are constructed like 3D.NarrowAzimuth, 3D.WideAzimuth.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicGeometryType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--SeismicGeometryType:1.0.2`](SeismicGeometryType.1.0.2.md)

@@ -8,6 +8,7 @@
 A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CollectionPurpose:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M8, tag v0.11.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [CollectionPurpose.1.0.0.xlsx](../../ReferenceValues/Published/CollectionPurpose.1.0.0.xlsx)

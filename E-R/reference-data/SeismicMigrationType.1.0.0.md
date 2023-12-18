@@ -8,6 +8,7 @@
 Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse Time. May be qualified with domain like depth|time and prestack|poststack.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicMigrationType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--SeismicMigrationType:1.0.1`](SeismicMigrationType.1.0.1.md)

@@ -8,6 +8,7 @@
 Definition of a collection of polyhedra which are not organized in any dimension. Only an abstract group type in order to be reused in GPGrid.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractUnstructuredGridPatch:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Link to &rarr; Proposal workbook [AbstractUnstructuredGridPatch.1.0.0.xlsx](../../Proposals/abstract/AbstractUnstructuredGridPatch.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractUnstructuredGridPatch.1.0.0.json](../../Authoring/abstract/AbstractUnstructuredGridPatch.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractUnstructuredGridPatch.1.0.0.json](../../Generated/abstract/AbstractUnstructuredGridPatch.1.0.0.json)

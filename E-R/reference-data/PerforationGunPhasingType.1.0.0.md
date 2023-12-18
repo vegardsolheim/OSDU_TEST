@@ -8,6 +8,7 @@
 The Perforating Gun Phasing (the angle between perforations), always measured in degrees of arc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PerforationGunPhasingType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M13, tag v0.16.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--PerforationGunPhasingType:1.0.1`](PerforationGunPhasingType.1.0.1.md)

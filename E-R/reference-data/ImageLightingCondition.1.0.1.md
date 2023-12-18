@@ -8,6 +8,7 @@
 The light used to illuminate a rock sample.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ImageLightingCondition:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * **Migration Guide (M20)** [`osdu:wks:reference-data--ImageLightingCondition:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--ImageLightingCondition.1.0.1.md)

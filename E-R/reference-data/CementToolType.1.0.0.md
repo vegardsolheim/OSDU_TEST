@@ -8,6 +8,7 @@
 Tool type used during Cementing.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementToolType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [CementToolType.1.0.0.xlsx](../../ReferenceValues/Published/CementToolType.1.0.0.xlsx)

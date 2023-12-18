@@ -8,6 +8,7 @@
 Mathematical model describing generation of nodes for a regular grid.  Either 4 corner points using perspective transformation or P6 for origin and direction using affine operation.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--BinGridDefinitionMethodType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [BinGridDefinitionMethodType.1.0.0.xlsx](../../ReferenceValues/Published/BinGridDefinitionMethodType.1.0.0.xlsx)

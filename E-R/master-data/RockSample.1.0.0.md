@@ -8,6 +8,7 @@
 A rock sample retrieved from an outcrop or Well.  It can be core, sample cut from core, cutting, outcrop, slide etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--RockSample:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--RockSample:1.1.0`](RockSample.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--RockSample:1.0.0` &rarr; `osdu:wks:master-data--RockSample:1.1.0`](../../Guides/MigrationGuides/M19/master-data--RockSample.1.0.0.md)

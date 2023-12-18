@@ -6,6 +6,7 @@
 
 ## reference-data Group Type
 
+* [Migration from osdu:wks:reference-data--DataQualityRuleSet:1.0.0 &rarr; osdu:wks:reference-data--DataQualityRuleSet:1.0.1](reference-data--DataQualityRuleSet.1.0.0.md)
 * [Content change in osdu:wks:reference-data--AgreementType:1.0.0](reference-data--AgreementType.1.0.0.md)
 * [Migration from osdu:wks:reference-data--BitType:1.0.1 &rarr; osdu:wks:reference-data--BitType:1.0.2](reference-data--BitType.1.0.2.md)
 * [Content change in osdu:wks:reference-data--CalculationMethodType:1.0.0](reference-data--CalculationMethodType.1.0.0.md)

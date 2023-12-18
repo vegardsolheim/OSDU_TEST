@@ -8,6 +8,7 @@
 System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0`](ConnectedSourceRegistryEntry.1.2.0.md); **latest version**  &rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0`](ConnectedSourceRegistryEntry.1.3.0.md)
 * **Migration Guide (M16)** [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0` &rarr; `osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0`](../../Guides/MigrationGuides/M16/ConnectedSourceRegistryEntry.1.1.0.md)

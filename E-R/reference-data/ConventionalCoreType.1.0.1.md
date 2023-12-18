@@ -8,6 +8,7 @@
 An interval of rock core extracted from the bottom of a wellbore.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ConventionalCoreType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * **Migration Guide (M23)** [`osdu:wks:reference-data--ConventionalCoreType:1.0.1`](../../Guides/MigrationGuides/M23/reference-data--ConventionalCoreType.1.0.1.md)

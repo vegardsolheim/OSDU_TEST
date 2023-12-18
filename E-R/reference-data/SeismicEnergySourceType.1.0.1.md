@@ -8,6 +8,7 @@
 The method of introducing seismic energy  into the earth. This list is about types of sources, not about types of seismic energy.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicEnergySourceType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M15, tag v0.18.1
 * Governance Authorities: None
 * Reference value type, governance model: OPEN
 * **Migration Guide (M23)** [`osdu:wks:reference-data--SeismicEnergySourceType:1.0.1`](../../Guides/MigrationGuides/M23/reference-data--SeismicEnergySourceType.1.0.1.md)

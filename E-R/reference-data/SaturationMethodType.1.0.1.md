@@ -8,6 +8,7 @@
 The method used to measure water saturation in routine core analysis.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SaturationMethodType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * **Migration Guide (M20)** [`osdu:wks:reference-data--SaturationMethodType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--SaturationMethodType.1.0.1.md)

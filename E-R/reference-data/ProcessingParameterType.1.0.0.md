@@ -8,6 +8,7 @@
 A variable that can be changed independently and often arbitrarily between calculations but which remains constant during any calculation. (SEG)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ProcessingParameterType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * **Migration Guide (M20)** [`osdu:wks:reference-data--ProcessingParameterType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--ProcessingParameterType.1.0.0.md)

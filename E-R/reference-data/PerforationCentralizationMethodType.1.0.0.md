@@ -8,6 +8,7 @@
 The Perforating Gun Centralization Method Type used in a perforation interval.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PerforationCentralizationMethodType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M13, tag v0.16.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [PerforationCentralizationMethodType.1.0.0.xlsx](../../ReferenceValues/Published/PerforationCentralizationMethodType.1.0.0.xlsx)

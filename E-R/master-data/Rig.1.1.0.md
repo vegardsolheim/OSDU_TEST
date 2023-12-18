@@ -8,6 +8,7 @@
 Definition of a drilling rig.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Rig:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M15, tag v0.18.1
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--Rig:1.2.0`](Rig.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--Rig:1.1.0` &rarr; `osdu:wks:master-data--Rig:1.2.0`](../../Guides/MigrationGuides/M19/master-data--Rig.1.1.0.md)

@@ -8,6 +8,7 @@
 Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M11, tag v0.14.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.2.0`](UnsealedSurfaceFramework.1.2.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0`](UnsealedSurfaceFramework.1.3.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0` &rarr; `osdu:wks:work-product-component--UnsealedSurfaceFramework:1.2.0`](../../Guides/MigrationGuides/M17/UnsealedSurfaceFramework.1.1.0.md)
