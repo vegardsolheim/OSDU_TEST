@@ -8,6 +8,7 @@
 The type of measurement used to calculate the mass of solid material within a sample relative to the volume of the sample.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GrainDensityMeasurementType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [GrainDensityMeasurementType.1.0.1.xlsx](../../ReferenceValues/Published/GrainDensityMeasurementType.1.0.1.xlsx)

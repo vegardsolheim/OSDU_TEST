@@ -8,6 +8,7 @@
 A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractRemark:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Link to &rarr; Proposal workbook [AbstractRemark.1.0.0.xlsx](../../Proposals/abstract/AbstractRemark.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractRemark.1.0.0.json](../../Authoring/abstract/AbstractRemark.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractRemark.1.0.0.json](../../Generated/abstract/AbstractRemark.1.0.0.json)

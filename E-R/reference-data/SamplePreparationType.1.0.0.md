@@ -8,6 +8,7 @@
 Provides extra details on any processes applied after the sample has been acquired.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SamplePreparationType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SamplePreparationType.1.0.0.xlsx](../../ReferenceValues/Published/SamplePreparationType.1.0.0.xlsx)

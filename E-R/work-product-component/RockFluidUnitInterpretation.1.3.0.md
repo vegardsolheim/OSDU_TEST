@@ -8,6 +8,7 @@
 A type of rock fluid feature-interpretation , this class identifies a rock fluid feature by its phase.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--RockFluidUnitInterpretation:1.3.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU, Energistics
 * Supported formats: `RESQML`
 * **Migration Guide (M22)** [`osdu:wks:work-product-component--RockFluidUnitInterpretation:1.2.0` &rarr; `osdu:wks:work-product-component--RockFluidUnitInterpretation:1.3.0`](../../Guides/MigrationGuides/M22/work-product-component--RockFluidUnitInterpretation.1.2.0.md)

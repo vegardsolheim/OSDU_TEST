@@ -8,6 +8,7 @@
 Attributes needed to find and retrieve the analysis of one particular rock or fluid sample analysis dataset, which generally contains one batch of analyses in one Analysis Family or SubFamily. For example, this could represent one table of data from a SamplesAnalysesReport,  or one dataset delivered as a work-product-component from a lab.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--SamplesAnalysis:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [SamplesAnalysis.1.0.0.xlsx](../../Proposals/work-product-component/SamplesAnalysis.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SamplesAnalysis.1.0.0.json](../../Authoring/work-product-component/SamplesAnalysis.1.0.0.json)

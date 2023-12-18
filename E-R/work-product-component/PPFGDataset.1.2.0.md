@@ -8,6 +8,7 @@
 Pore Pressure and Fracture (Pressure) Gradient (PPFG) data describes the predicted (Pre-drill) and actual (Post-drill) depth-related variations in overburden stress, pore pressure, fracture pressure and minimum principal stress within a wellbore and conveys the range of uncertainty in these values given various plausible geological scenarios. PPFG predictions are fundamental inputs for well design and construction and estimates of pore and fracture pressure are typically provided to the well planning and execution teams.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--PPFGDataset:1.2.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `LAS2`, `LAS3`, `csv`
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--PPFGDataset:1.1.0` &rarr; `osdu:wks:work-product-component--PPFGDataset:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--PPFGDataset.1.1.0.md)

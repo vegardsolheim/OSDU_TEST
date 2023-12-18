@@ -8,6 +8,7 @@
 A hydraulic/pressure isolated interval in one or more Wellbores that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--IsolatedInterval:1.2.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * **Migration Guide (M21)** [`osdu:wks:master-data--IsolatedInterval:1.1.0` &rarr; `osdu:wks:master-data--IsolatedInterval:1.2.0`](../../Guides/MigrationGuides/M21/master-data--IsolatedInterval.1.1.0.md)
 * Link to &rarr; Proposal workbook [IsolatedInterval.1.2.0.xlsx](../../Proposals/master-data/IsolatedInterval.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

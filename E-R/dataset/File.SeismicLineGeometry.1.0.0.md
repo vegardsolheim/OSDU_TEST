@@ -8,6 +8,7 @@
 A dedicated dataset type referring to seismic 2D line geometry. The associated file format is content--TraceNavigation.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.SeismicLineGeometry:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [File.SeismicLineGeometry.1.0.0.xlsx](../../Proposals/dataset/File.SeismicLineGeometry.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.SeismicLineGeometry.1.0.0.json](../../Authoring/dataset/File.SeismicLineGeometry.1.0.0.json)

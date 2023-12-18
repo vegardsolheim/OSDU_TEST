@@ -8,6 +8,7 @@
 Represents a comprehensive set of objects – aiming to represent a specific model hypothesis from a real studied reservoir context
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--ReservoirModelScenario:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [ReservoirModelScenario.1.0.0.xlsx](../../Proposals/work-product-component/ReservoirModelScenario.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirModelScenario.1.0.0.json](../../Authoring/work-product-component/ReservoirModelScenario.1.0.0.json)

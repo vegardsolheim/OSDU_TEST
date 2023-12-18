@@ -8,6 +8,7 @@
 A set of data quality rules to assess a specific aspect in the trustworthiness of data. It can
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DataQualityRuleSet:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: SomeAuthority
 * Reference value type, governance model: LOCAL
 * **Superseded by** &rarr; [`osdu:wks:reference-data--DataQualityRuleSet:1.0.1`](DataQualityRuleSet.1.0.1.md)
@@ -17,7 +18,6 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 * Link to &rarr; [Generated Schema DataQualityRuleSet.1.0.0.json](../../Generated/reference-data/DataQualityRuleSet.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource DataQualityRuleSet.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/DataQualityRuleSet.1.0.0.json)
 * Link to &rarr; [Example Record DataQualityRuleSet.1.0.0.json](../../Examples/reference-data/DataQualityRuleSet.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality2/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

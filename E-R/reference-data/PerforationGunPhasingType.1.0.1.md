@@ -8,6 +8,7 @@
 The angle between shots of a well perforation tool.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PerforationGunPhasingType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [PerforationGunPhasingType.1.0.1.xlsx](../../ReferenceValues/Published/PerforationGunPhasingType.1.0.1.xlsx)

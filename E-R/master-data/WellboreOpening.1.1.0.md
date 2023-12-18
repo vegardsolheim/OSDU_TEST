@@ -8,6 +8,7 @@
 A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellboreOpening:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--WellboreOpening:1.2.0`](WellboreOpening.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--WellboreOpening:1.1.0` &rarr; `osdu:wks:master-data--WellboreOpening:1.2.0`](../../Guides/MigrationGuides/M19/master-data--WellboreOpening.1.1.0.md)

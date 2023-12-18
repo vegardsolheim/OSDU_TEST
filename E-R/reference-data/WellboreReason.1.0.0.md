@@ -8,6 +8,7 @@
 The reason why a Wellbore has been drilled.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellboreReason:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--WellboreReason:1.0.1`](WellboreReason.1.0.1.md)

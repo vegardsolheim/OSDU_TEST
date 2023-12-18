@@ -8,6 +8,7 @@
 A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--ColumnBasedTable:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.1.0`](ColumnBasedTable.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.2.0`](ColumnBasedTable.1.2.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--ColumnBasedTable:1.0.0` &rarr; `osdu:wks:work-product-component--ColumnBasedTable:1.1.0`](../../Guides/MigrationGuides/M17/ColumnBasedTable.1.0.0.md)

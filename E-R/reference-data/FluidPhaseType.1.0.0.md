@@ -8,6 +8,7 @@
 The fluid phase present in a geological unit's pore space. Examples: aquifer, gas cap, oil column, etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidPhaseType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU, Energistics
 * Reference value type, governance model: OPEN
 * Reference value workbook [FluidPhaseType.1.0.0.xlsx](../../ReferenceValues/Published/FluidPhaseType.1.0.0.xlsx)

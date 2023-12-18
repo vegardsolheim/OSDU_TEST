@@ -8,6 +8,7 @@
 A representation of the surface positions for each subsurface node in a set of processed trace data work product components with common positions.  Different sampling (spacing) and extents (ranges) in the trace data may be handled by the same bin grid.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--SeismicBinGrid:1.3.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Supported formats: `P6/11`, `csv`
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--SeismicBinGrid:1.2.0` &rarr; `osdu:wks:work-product-component--SeismicBinGrid:1.3.0`](../../Guides/MigrationGuides/M19/work-product-component--SeismicBinGrid.1.2.0.md)

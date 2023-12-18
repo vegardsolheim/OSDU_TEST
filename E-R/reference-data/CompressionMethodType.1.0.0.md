@@ -8,6 +8,7 @@
 A scheme for packing data into a smaller digital space.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CompressionMethodType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [CompressionMethodType.1.0.0.xlsx](../../ReferenceValues/Published/CompressionMethodType.1.0.0.xlsx)

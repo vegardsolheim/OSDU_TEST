@@ -8,6 +8,7 @@
 A horizontal plane of reference for well depth and elevation measurements.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--VerticalMeasurementType:1.0.2`
 * Schema status: PUBLISHED
+* First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [VerticalMeasurementType.1.0.2.xlsx](../../ReferenceValues/Published/VerticalMeasurementType.1.0.2.xlsx)

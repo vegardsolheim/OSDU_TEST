@@ -8,6 +8,7 @@
 Methods to rearrange seismic information elements so that reflections and diffractions are plotted at their true locations.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicMigrationType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M13, tag v0.16.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [SeismicMigrationType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicMigrationType.1.0.1.xlsx)

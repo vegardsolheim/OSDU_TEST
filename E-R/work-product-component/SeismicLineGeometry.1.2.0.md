@@ -8,6 +8,7 @@
 The 2D processing geometry of a 2D seismic line.  This is not the navigation (acquisition surface geometry). The fully sampled geometry is contained in the work product component's file.  This shows the relationship between CMP, X, Y, and station label. The ends and bends version for mapping purposes is in the work product component's spatial area.  The Name universal property is essential for describing the Line Name.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--SeismicLineGeometry:1.2.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Supported formats: `P1/11`, `P1/90`, `csv`
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--SeismicLineGeometry:1.1.0` &rarr; `osdu:wks:work-product-component--SeismicLineGeometry:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--SeismicLineGeometry.1.1.0.md)

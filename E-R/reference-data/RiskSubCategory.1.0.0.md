@@ -8,6 +8,7 @@
 The reference values for risk sub-categories following the WITSML standard.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskSubCategory:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: WITSML
 * Reference value type, governance model: FIXED
 * **Superseded by** &rarr; [`osdu:wks:reference-data--RiskSubCategory:1.0.1`](RiskSubCategory.1.0.1.md)

@@ -8,6 +8,7 @@
 A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--Document:1.2.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Supported formats: `pdf`, `csv`, `txt`, `docx`, `xlsx`
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--Document:1.1.0` &rarr; `osdu:wks:work-product-component--Document:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--Document.1.1.0.md)

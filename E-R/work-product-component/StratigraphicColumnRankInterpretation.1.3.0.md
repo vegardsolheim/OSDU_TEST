@@ -8,6 +8,7 @@
 A global hierarchy containing an ordered list of stratigraphic unit interpretations
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.3.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.2.0` &rarr; `osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.3.0`](../../Guides/MigrationGuides/M19/work-product-component--StratigraphicColumnRankInterpretation.1.2.0.md)

@@ -8,6 +8,7 @@
 Used to describe the type of tubular sections.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularSectionType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: None
 * Reference value type, governance model: OPEN
 * Reference value workbook [TubularSectionType.1.0.0.xlsx](../../ReferenceValues/Published/TubularSectionType.1.0.0.xlsx)

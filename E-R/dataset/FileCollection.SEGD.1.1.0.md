@@ -8,6 +8,7 @@
 A generic representation for  SEGD dataset represented as set of files, e.g. representing original tape reels.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--FileCollection.SEGD:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * **Migration Guide (M19)** [`osdu:wks:dataset--FileCollection.SEGD:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.SEGD:1.1.0`](../../Guides/MigrationGuides/M19/dataset--FileCollection.SEGD.1.0.0.md)
 * Link to &rarr; Proposal workbook [FileCollection.SEGD.1.1.0.xlsx](../../Proposals/dataset/FileCollection.SEGD.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

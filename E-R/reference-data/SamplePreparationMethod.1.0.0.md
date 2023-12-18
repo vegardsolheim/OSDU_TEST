@@ -8,6 +8,7 @@
 Provide additional details on which industrial/lab method used to conduct the sample preparation.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SamplePreparationMethod:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SamplePreparationMethod.1.0.0.xlsx](../../ReferenceValues/Published/SamplePreparationMethod.1.0.0.xlsx)

@@ -8,6 +8,7 @@
 A two-level, hierarchical sample analysis classification combining a higher level SampleAnalysisFamily with a lower level SampleAnalysisSubFamily. Please see descriptions of those reference lists for detail. The dot-separated code combination, SampleAnalysisFamily.SampleAnalysisSubFamily is designed to ease choices during ingestion and aid the discovery of SamplesAnalysis or SamplesAnalysesReport records holding relevant content.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleAnalysisType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SampleAnalysisType.1.0.0.xlsx](../../ReferenceValues/Published/SampleAnalysisType.1.0.0.xlsx)

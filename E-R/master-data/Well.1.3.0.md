@@ -8,6 +8,7 @@
 The origin of a set of wellbores.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Well:1.3.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * **Migration Guide (M19)** [`osdu:wks:master-data--Well:1.2.0` &rarr; `osdu:wks:master-data--Well:1.3.0`](../../Guides/MigrationGuides/M19/master-data--Well.1.2.0.md)
 * Link to &rarr; Proposal workbook [Well.1.3.0.xlsx](../../Proposals/master-data/Well.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

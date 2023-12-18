@@ -8,6 +8,7 @@
 Purpose or intended use of a work product component, such as Stacking, Depth Migration, Time Migration, Time-depth Conversion.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ObjectiveType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [ObjectiveType.1.0.0.xlsx](../../ReferenceValues/Published/ObjectiveType.1.0.0.xlsx)

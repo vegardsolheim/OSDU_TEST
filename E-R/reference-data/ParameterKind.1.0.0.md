@@ -8,6 +8,7 @@
 ParameterKind describes the value type of the parameter. Known values are integer, double, string, timestamp, subActivity, dataObject.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ParameterKind:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M8, tag v0.11.0
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
 * Reference value workbook [ParameterKind.1.0.0.xlsx](../../ReferenceValues/Published/ParameterKind.1.0.0.xlsx)
