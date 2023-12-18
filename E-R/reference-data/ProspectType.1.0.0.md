@@ -8,6 +8,7 @@
 A kind of potential trap that must be evaluated by drilling to determine whether it contains commercial quantities of petroleum.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ProspectType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [ProspectType.1.0.0.xlsx](../../ReferenceValues/Published/ProspectType.1.0.0.xlsx)

@@ -8,6 +8,7 @@
 The reservoir property representation record, derived from the RESQML AbstractProperty. In RESQML, all subsurface or surface values tied to specific topological locations (or IndexableElements) in a model are carried by any concrete data object that derives from abstract property (contained in the properties package) attached to one or more representations. A representation can have several properties and provides the indexable elements for these lists of values (for more information see IndexableElement).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--GenericProperty:1.2.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--GenericProperty:1.1.0` &rarr; `osdu:wks:work-product-component--GenericProperty:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--GenericProperty.1.1.0.md)
 * Link to &rarr; Proposal workbook [GenericProperty.1.2.0.xlsx](../../Proposals/work-product-component/GenericProperty.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

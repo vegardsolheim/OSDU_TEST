@@ -13,6 +13,7 @@ It is typically based on a stratigraphic column rank but can include more units 
 An ordering criteria indicates the reason for the order (age, apparent depth or measured depth).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--GeologicUnitOccurrenceInterpretation:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--GeologicUnitOccurrenceInterpretation:1.1.0`](GeologicUnitOccurrenceInterpretation.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--GeologicUnitOccurrenceInterpretation:1.2.0`](GeologicUnitOccurrenceInterpretation.1.2.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--GeologicUnitOccurrenceInterpretation:1.0.0` &rarr; `osdu:wks:work-product-component--GeologicUnitOccurrenceInterpretation:1.1.0`](../../Guides/MigrationGuides/M17/GeologicUnitOccurrenceInterpretation.1.0.0.md)

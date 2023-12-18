@@ -8,6 +8,7 @@
 A Perforation Job describes an activity performed on a well for the purpose of firing perforation guns or puncher inside Casing, Liner or Tubing to create a flow path between the reservoir outside the pipe and the production annulus within the pipe. A Squeeze job is a remedial effort performed to create a temporary flow path to allow cement to be pumped outside the casing to repair the annular seal. Perf Intervals result in the creation of equivalent Wellbore Openings where they are managed as part of the Completion. A Squeeze job would not result in creation of Wellbore Openings as these are temporary to better seal that interval.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--PerforationJob:1.2.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * **Migration Guide (M22)** [`osdu:wks:master-data--PerforationJob:1.1.0` &rarr; `osdu:wks:master-data--PerforationJob:1.2.0`](../../Guides/MigrationGuides/M22/master-data--PerforationJob.1.1.0.md)
 * Link to &rarr; Proposal workbook [PerforationJob.1.2.0.xlsx](../../Proposals/master-data/PerforationJob.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

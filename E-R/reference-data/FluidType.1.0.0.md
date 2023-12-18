@@ -8,6 +8,7 @@
 Type of drilling or completions fluid
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * **Superseded by** &rarr; [`osdu:wks:reference-data--FluidType:1.0.1`](FluidType.1.0.1.md); **latest version**  &rarr; [`osdu:wks:reference-data--FluidType:1.0.2`](FluidType.1.0.2.md)

@@ -8,6 +8,7 @@
 So-called persistable reference strings carry a serialized JSON structure simply for convenience of transport; the carrier does not need to understand the internal details. This schema declares the structure of this self-contained reference value payload. PersistableReferences come in various specializations. All variants contain a property "type", which can be used to parse into a specific class. The JSON string-serialized structures are used e.g. in abstract/AbstractMetaItem and in some reference-data entities.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractPersistableReference:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Link to &rarr; [Authoring Schema AbstractPersistableReference.1.0.0.json](../../Authoring/abstract/AbstractPersistableReference.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractPersistableReference.1.0.0.json](../../Generated/abstract/AbstractPersistableReference.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractPersistableReference.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractPersistableReference.1.0.0.json)

@@ -8,6 +8,7 @@
 Used to capture an analysis of the drilling mud.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--FluidsReport:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--FluidsReport:1.1.0`](FluidsReport.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--WellFluidsReport:2.0.0`](../work-product-component/WellFluidsReport.2.0.0.md)
 * **Migration Guide (M11)** [`osdu:wks:master-data--FluidsReport:1.0.0` &rarr; `osdu:wks:master-data--FluidsReport:1.1.0`](../../Guides/MigrationGuides/M11/FluidsReport.1.0.0.md)

@@ -8,6 +8,7 @@
 A user profile for an individual using the OSDU data platform. This profile represents one given instance of the user activation.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--UserProfile:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [UserProfile.1.0.0.xlsx](../../Proposals/master-data/UserProfile.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema UserProfile.1.0.0.json](../../Authoring/master-data/UserProfile.1.0.0.json)

@@ -8,6 +8,7 @@
 A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Reservoir:1.2.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * **Migration Guide (M22)** [`osdu:wks:master-data--Reservoir:1.1.0` &rarr; `osdu:wks:master-data--Reservoir:1.2.0`](../../Guides/MigrationGuides/M22/master-data--Reservoir.1.1.0.md)
 * Link to &rarr; Proposal workbook [Reservoir.1.2.0.xlsx](../../Proposals/master-data/Reservoir.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

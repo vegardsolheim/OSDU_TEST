@@ -8,6 +8,7 @@
 An interpretation of a RockVolumeFeature as water-bearing rocks
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--AquiferInterpretation:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M11, tag v0.14.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--AquiferInterpretation:1.1.0`](AquiferInterpretation.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--AquiferInterpretation:1.2.0`](AquiferInterpretation.1.2.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--AquiferInterpretation:1.0.0` &rarr; `osdu:wks:work-product-component--AquiferInterpretation:1.1.0`](../../Guides/MigrationGuides/M17/AquiferInterpretation.1.0.0.md)

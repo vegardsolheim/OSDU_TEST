@@ -166,6 +166,7 @@ class Constants(object):
                                      "is defined by the 'kind', resolvable via the Schema Service."}
     DEPRECATED = 'DEPRECATED'
     SUPERSEDING = 'SupersedingKind'
+    AUTHORITY_VARIABLE = '{{schema-authority}}'
     # Manifest constants
     LEGAL_TAGS = ['{{LEGAL_TAG}}']
     OTHER_RELEVANT_COUNTRIES = [

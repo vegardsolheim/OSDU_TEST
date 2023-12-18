@@ -8,6 +8,7 @@
 A kind of document, record or other publication containing the terms of an agreed understanding, undertaking, contract or mutual consent between two or more parties.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AgreementType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [AgreementType.1.0.0.xlsx](../../ReferenceValues/Published/AgreementType.1.0.0.xlsx)

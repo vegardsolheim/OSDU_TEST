@@ -8,6 +8,7 @@
 Details on hydrocarbons estimated in place or estimated ultimate technical recoverables at some reservoir entity level. The scope is given by the related ParentObjectID, which is either a Field, Reservoir or ReservoirSegment.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [ReservoirEstimatedVolumes.1.0.0.xlsx](../../Proposals/work-product-component/ReservoirEstimatedVolumes.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirEstimatedVolumes.1.0.0.json](../../Authoring/work-product-component/ReservoirEstimatedVolumes.1.0.0.json)

@@ -8,6 +8,7 @@
 This provides information about the type of the origin of the sample. It can be used to determine if the sample was acquired from an original source location, result of recombination, subsampling or derived from some laboratory process.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleOriginType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SampleOriginType.1.0.0.xlsx](../../ReferenceValues/Published/SampleOriginType.1.0.0.xlsx)

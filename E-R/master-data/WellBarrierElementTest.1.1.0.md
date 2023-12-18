@@ -8,6 +8,7 @@
 Describes a complete sequence to test for the Well Integrity
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellBarrierElementTest:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--WellBarrierElementTest:1.2.0`](WellBarrierElementTest.1.2.0.md)
 * **Migration Guide (M22)** [`osdu:wks:master-data--WellBarrierElementTest:1.1.0` &rarr; `osdu:wks:master-data--WellBarrierElementTest:1.2.0`](../../Guides/MigrationGuides/M22/master-data--WellBarrierElementTest.1.1.0.md)

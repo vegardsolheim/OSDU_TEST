@@ -8,6 +8,7 @@
 FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Off Test, Extended Leak Off Test
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FormationPressureTestType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Reference value workbook [FormationPressureTestType.1.0.0.xlsx](../../ReferenceValues/Published/FormationPressureTestType.1.0.0.xlsx)

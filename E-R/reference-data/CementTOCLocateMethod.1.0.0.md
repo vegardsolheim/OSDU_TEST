@@ -8,6 +8,7 @@
 Method of determining/measuring or estimating/calculating the Top Of Cement (TOC). TOC is the top of the Cement column.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementTOCLocateMethod:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [CementTOCLocateMethod.1.0.0.xlsx](../../ReferenceValues/Published/CementTOCLocateMethod.1.0.0.xlsx)

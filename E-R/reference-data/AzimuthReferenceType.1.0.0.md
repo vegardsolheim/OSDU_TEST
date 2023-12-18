@@ -8,6 +8,7 @@
 The definition of north in a spatial reference survey. A reference table identifying valid north references used in surveying to define angular measurements
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AzimuthReferenceType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [AzimuthReferenceType.1.0.0.xlsx](../../ReferenceValues/Published/AzimuthReferenceType.1.0.0.xlsx)

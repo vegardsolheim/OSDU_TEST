@@ -8,6 +8,7 @@
 Phase of the value chain to which the referring item has been associated with, e.g., Exploration, Field Development, Production or Late Life.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ValueChainStatusType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [ValueChainStatusType.1.0.1.xlsx](../../ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx)

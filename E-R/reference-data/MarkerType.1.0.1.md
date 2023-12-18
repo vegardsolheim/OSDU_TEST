@@ -8,6 +8,7 @@
 Type of stratigraphic body for which a geologist picks a wellbore intersection depth.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--MarkerType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [MarkerType.1.0.1.xlsx](../../ReferenceValues/Published/MarkerType.1.0.1.xlsx)

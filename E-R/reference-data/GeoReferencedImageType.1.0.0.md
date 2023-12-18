@@ -8,6 +8,7 @@
 The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GeoReferencedImageType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [GeoReferencedImageType.1.0.0.xlsx](../../ReferenceValues/Published/GeoReferencedImageType.1.0.0.xlsx)

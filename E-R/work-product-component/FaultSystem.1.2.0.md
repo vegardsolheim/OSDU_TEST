@@ -8,6 +8,7 @@
 A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--FaultSystem:1.2.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M13, tag v0.16.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--FaultSystem:1.3.0`](FaultSystem.1.3.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--FaultSystem:1.4.0`](FaultSystem.1.4.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--FaultSystem:1.2.0` &rarr; `osdu:wks:work-product-component--FaultSystem:1.3.0`](../../Guides/MigrationGuides/M17/FaultSystem.1.2.0.md)

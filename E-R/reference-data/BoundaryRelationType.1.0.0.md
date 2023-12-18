@@ -8,6 +8,7 @@
 Describes the boundary relation of a body with surrounding stratigraphic units: unconformable, conformable
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--BoundaryRelationType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [BoundaryRelationType.1.0.0.xlsx](../../ReferenceValues/Published/BoundaryRelationType.1.0.0.xlsx)

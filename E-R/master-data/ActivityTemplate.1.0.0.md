@@ -8,6 +8,7 @@
 Description of one type of activity, e.g., a work-step in a workflow.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ActivityTemplate:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M8, tag v0.11.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--ActivityTemplate:1.1.0`](ActivityTemplate.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--ActivityTemplate:1.0.0` &rarr; `osdu:wks:master-data--ActivityTemplate:1.1.0`](../../Guides/MigrationGuides/M19/master-data--ActivityTemplate.1.0.0.md)

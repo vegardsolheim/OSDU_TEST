@@ -8,6 +8,7 @@
 The data governance role a persona in data management can play as defined by the data governance processes.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DataGovernanceRoleType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU/DAMA
 * Reference value type, governance model: FIXED
 * Reference value workbook [DataGovernanceRoleType.1.0.0.xlsx](../../ReferenceValues/Published/DataGovernanceRoleType.1.0.0.xlsx)

@@ -8,6 +8,7 @@
 A portion of a reservoir rock which is differentiated laterally from other portions of the same reservoir stratum. This differentiation could be due to being in a different fault block or a different channel or other stratigraphic or structural aspect. A reservoir compartment may or may not be in contact with other reservoir compartments.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * Supported formats: `ENERGISTICS RESQML2.2`
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.2.0`](ReservoirCompartmentInterpretation.1.2.0.md)

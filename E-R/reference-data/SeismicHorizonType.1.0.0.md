@@ -8,6 +8,7 @@
 Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plus to Minus Zero Crossing, Minus to Plus Zero Crossing, Envelope (env).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicHorizonType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--SeismicHorizonType:1.0.1`](SeismicHorizonType.1.0.1.md)

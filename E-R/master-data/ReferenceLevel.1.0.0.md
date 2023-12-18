@@ -8,6 +8,7 @@
 A reference level or horizontal reference surface, which can be re-used by many other entities. The area of use is indicated by data.SpatialLocation - as a polygon or as a point if used in context of a Well or Wellbore.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ReferenceLevel:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--ReferenceLevel:1.1.0`](ReferenceLevel.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--ReferenceLevel:1.0.0` &rarr; `osdu:wks:master-data--ReferenceLevel:1.1.0`](../../Guides/MigrationGuides/M19/master-data--ReferenceLevel.1.0.0.md)

@@ -12,6 +12,7 @@ FacetType: Enumeration of the type of additional context about the nature of a p
 FacetRole: Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as "maximum", "minimum" which apply to a lot of different property types.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacet:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Link to &rarr; Proposal workbook [AbstractFacet.1.0.0.xlsx](../../Proposals/abstract/AbstractFacet.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractFacet.1.0.0.json](../../Authoring/abstract/AbstractFacet.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFacet.1.0.0.json](../../Generated/abstract/AbstractFacet.1.0.0.json)

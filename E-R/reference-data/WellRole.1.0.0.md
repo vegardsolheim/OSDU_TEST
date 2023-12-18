@@ -8,6 +8,7 @@
 Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a well’s components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellRole:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellRole.1.0.0.xlsx](../../ReferenceValues/Published/WellRole.1.0.0.xlsx)
