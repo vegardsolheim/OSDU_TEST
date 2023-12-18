@@ -116,7 +116,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [work-product-component--AquiferInterpretation](../../E-R/work-product-component/AquiferInterpretation.1.2.0.md)
 <a name="Aquifer-Strength-Type"></a>
 * **Aquifer Strength Type**<br>
-  (OSDU entity type **AquiferStrengthType** in group-type reference-data) Description: _A classification of the strength of the water influx rate produced be an aquifer._<br>
+  (OSDU entity type **AquiferStrengthType** in group-type reference-data) Description: _A classification of how well an aquifer delivers recharge water to the reservoir. It also refers to how well the aquifer mitigates the reservoir's normal pressure decline._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--AquiferStrengthType](../../E-R/reference-data/AquiferStrengthType.1.0.0.md)
 <a name="Arc-Wrench-Ocean-Continent"></a>
 * **Arc Wrench Ocean-Continent**<br>

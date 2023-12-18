@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# AquiferStrengthType [Status: Pending]
-A classification of the strength of the water influx rate produced be an aquifer.
+# AquiferStrengthType [Status: Accepted]
+A classification of how well an aquifer delivers recharge water to the reservoir. It also refers to how well the aquifer mitigates the reservoir's normal pressure decline.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AquiferStrengthType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [AquiferStrengthType.1.0.0.xlsx](../../ReferenceValues/Authoring/AquiferStrengthType.1.0.0.xlsx)
