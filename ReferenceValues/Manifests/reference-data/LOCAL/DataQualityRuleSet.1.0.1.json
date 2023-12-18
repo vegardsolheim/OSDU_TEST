@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRuleSet:VendorNamespace.SourceRockScreening",
-      "kind": "osdu:wks:reference-data--DataQualityRuleSet:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRuleSet:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -71,8 +71,8 @@
             "Weight": "0.1"
           }
         ],
-        "Source": "Workbook ReferenceValues/Published/DataQualityRuleSet.1.0.0.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRuleSet.1.0.1.xlsx; commit SHA 178bb90f.",
+        "CommitDate": "2023-12-17T15:25:10+00:00"
       }
     }
   ]
