@@ -20,6 +20,10 @@ Changes between [osdu:wks:reference-data--PlayType:1.0.0](../../../E-R/reference
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
 | partition-id:reference-data--PlayType:CarbonCaptureStorage | Carbon Capture and Storage | DEPRECATED: Please use Code="CarbonCaptureAndStorage" with Name="Carbon Capture and Storage" instead. A Carbon Capture and Storage (CCS) Play Type describes an intention or development to sequester and/or store CO2 in the subsurface. | **DEPRECATED, superseded by Code: CarbonCaptureAndStorage**<br>Changes in Description |
+| partition-id:reference-data--PlayType:OilSands.InSitu | In Situ | Oil sands in situ describes using special technology to mobilize the oil with heat or solvent. | Changes in Name |
+| partition-id:reference-data--PlayType:OilSands.Mineable | Mineable | Oil sands mineable describes using surface mining techniques. | Changes in Name |
+| partition-id:reference-data--PlayType:Shale.ShaleGas | Shale gas | Shale gas plays primarily produce gas from shale formations. | Changes in Name |
+| partition-id:reference-data--PlayType:Shale.ShaleOil | Shale oil | Shale oil plays primarily produce oil from shale formations. | Changes in Name |
 
 # Value Spreadsheet and Manifest
 

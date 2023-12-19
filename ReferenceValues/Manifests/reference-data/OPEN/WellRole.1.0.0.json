@@ -21,7 +21,7 @@
         ]
       },
       "data": {
-        "Name": "Inject.Multiple Products",
+        "Name": "Multiple Products",
         "Code": "Inject.MultipleProducts",
         "Description": "In a Multiple Products injector, the injection alternates between products.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
@@ -50,7 +50,7 @@
         ]
       },
       "data": {
-        "Name": "Inject.Single Product",
+        "Name": "Single Product",
         "Code": "Inject.SingleProduct",
         "Description": "In a Single Product injector, the injection does not alternate between products.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
@@ -79,7 +79,7 @@
         ]
       },
       "data": {
-        "Name": "Produce/Inject.Cyclic",
+        "Name": "Cyclic",
         "Code": "ProduceInject.Cyclic",
         "Description": "Cyclic allows a well to alternate between the roles of Produce and Inject. A well with a qualifier of cyclic does not require regulatory approvals to change between producing and injecting.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
@@ -108,7 +108,7 @@
         ]
       },
       "data": {
-        "Name": "Produce/Inject.Simultaneous",
+        "Name": "Simultaneous",
         "Code": "ProduceInject.Simultaneous",
         "Description": "Simultaneous may be used when a well or a wellbore is simultaneously producing and injecting to and from the subsurface. This may be by a dual string installation, or by an annulus and production string combination.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
@@ -137,7 +137,7 @@
         ]
       },
       "data": {
-        "Name": "Service.Disposal",
+        "Name": "Disposal",
         "Code": "Service.Disposal",
         "Description": "Disposal is for the purpose of permanent injection of a waste fluid into a reservoir.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
@@ -166,7 +166,7 @@
         ]
       },
       "data": {
-        "Name": "Service.Observation",
+        "Name": "Observation",
         "Code": "Service.Observation",
         "Description": "Observation is for the purpose of monitoring subsurface conditions.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
@@ -195,7 +195,7 @@
         ]
       },
       "data": {
-        "Name": "Service.Relief",
+        "Name": "Relief",
         "Code": "Service.Relief",
         "Description": "Relief is for the purpose of intersecting another well where control has been or may be lost (e.g. blowout).",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
@@ -224,7 +224,7 @@
         ]
       },
       "data": {
-        "Name": "Service.Storage",
+        "Name": "Storage",
         "Code": "Service.Storage",
         "Description": "Storage is for the purpose of injection and subsequent recovery of a fluid into / out of a reservoir.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
@@ -253,7 +253,7 @@
         ]
       },
       "data": {
-        "Name": "Service.Supply",
+        "Name": "Supply",
         "Code": "Service.Supply",
         "Description": "Supply is for the purpose of obtaining fluids for operations.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",

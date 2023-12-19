@@ -151,7 +151,7 @@
         ]
       },
       "data": {
-        "Name": "Oil sands.In Situ",
+        "Name": "In Situ",
         "Code": "OilSands.InSitu",
         "Description": "Oil sands in situ describes using special technology to mobilize the oil with heat or solvent.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
@@ -180,7 +180,7 @@
         ]
       },
       "data": {
-        "Name": "Oil sands.Mineable",
+        "Name": "Mineable",
         "Code": "OilSands.Mineable",
         "Description": "Oil sands mineable describes using surface mining techniques.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
@@ -296,7 +296,7 @@
         ]
       },
       "data": {
-        "Name": "Shale.Shale gas",
+        "Name": "Shale gas",
         "Code": "Shale.ShaleGas",
         "Description": "Shale gas plays primarily produce gas from shale formations.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
@@ -325,7 +325,7 @@
         ]
       },
       "data": {
-        "Name": "Shale.Shale oil",
+        "Name": "Shale oil",
         "Code": "Shale.ShaleOil",
         "Description": "Shale oil plays primarily produce oil from shale formations.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",

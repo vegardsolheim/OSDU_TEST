@@ -21,7 +21,7 @@
         ]
       },
       "data": {
-        "Name": "Onshore.Desert",
+        "Name": "Desert",
         "Code": "Onshore.Desert",
         "Description": "A barren landscape of very little precipitation and vegetation.",
         "AttributionAuthority": "PPDM Association",
@@ -49,7 +49,7 @@
         ]
       },
       "data": {
-        "Name": "Onshore.Flowing Water",
+        "Name": "Flowing Water",
         "NameAlias": [
           {
             "AliasName": "River",
@@ -94,7 +94,7 @@
         ]
       },
       "data": {
-        "Name": "Onshore.Forest",
+        "Name": "Forest",
         "NameAlias": [
           {
             "AliasName": "Jungle",
@@ -139,7 +139,7 @@
         ]
       },
       "data": {
-        "Name": "Onshore.Grassland",
+        "Name": "Grassland",
         "NameAlias": [
           {
             "AliasName": "Prairie",
@@ -183,7 +183,7 @@
         ]
       },
       "data": {
-        "Name": "Onshore.Lake",
+        "Name": "Lake",
         "NameAlias": [
           {
             "AliasName": "Pond",
@@ -218,7 +218,7 @@
         ]
       },
       "data": {
-        "Name": "Onshore.Marsh",
+        "Name": "Marsh",
         "NameAlias": [
           {
             "AliasName": "Bog",
@@ -365,7 +365,7 @@
         ]
       },
       "data": {
-        "Name": "Onshore.Permafrost",
+        "Name": "Permafrost",
         "Code": "Onshore.Permafrost",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
@@ -392,7 +392,7 @@
         ]
       },
       "data": {
-        "Name": "Midshore.Transition",
+        "Name": "Transition",
         "NameAlias": [
           {
             "AliasName": "Tidal waters",
@@ -441,7 +441,7 @@
         ]
       },
       "data": {
-        "Name": "Onshore.Tundra",
+        "Name": "Tundra",
         "Code": "Onshore.Tundra",
         "Description": "A region where tree growth is hindered by cold climate.",
         "AttributionAuthority": "PPDM Association",

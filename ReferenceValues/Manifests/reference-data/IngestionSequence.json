@@ -465,7 +465,7 @@
     "kind": "reference-data--CompressionMethodType:1.0.0",
     "Key": "CompressionMethodType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/CompressionMethodType.1.0.0.json",
-    "LastCommitDate": "2023-10-19T08:44:04+00:00"
+    "LastCommitDate": "2023-12-15T22:25:43+00:00"
   },
   {
     "kind": "reference-data--ContactRoleType:1.0.0",
@@ -1647,7 +1647,7 @@
     "kind": "reference-data--SampleOrientationType:1.0.1",
     "Key": "SampleOrientationType.1.0.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/SampleOrientationType.1.0.1.json",
-    "LastCommitDate": "2023-11-29T11:26:05+00:00"
+    "LastCommitDate": "2023-12-15T22:25:43+00:00"
   },
   {
     "kind": "reference-data--SampleOriginType:1.0.0",
@@ -1869,7 +1869,7 @@
     "kind": "reference-data--SidewallCoreType:1.0.1",
     "Key": "SidewallCoreType.1.0.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.0.1.json",
-    "LastCommitDate": "2023-11-30T11:00:18+00:00"
+    "LastCommitDate": "2023-12-15T22:25:43+00:00"
   },
   {
     "kind": "reference-data--SiteType:1.0.0",
@@ -2079,13 +2079,13 @@
     "kind": "reference-data--VelocityDirectionType:1.0.1",
     "Key": "VelocityDirectionType.1.0.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VelocityDirectionType.1.0.1.json",
-    "LastCommitDate": "2023-11-09T08:32:32+00:00"
+    "LastCommitDate": "2023-12-18T13:52:33+00:00"
   },
   {
     "kind": "reference-data--VelocityType:1.0.1",
     "Key": "VelocityType.1.0.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VelocityType.1.0.1.json",
-    "LastCommitDate": "2023-11-09T08:25:40+00:00"
+    "LastCommitDate": "2023-12-18T13:51:44+00:00"
   },
   {
     "kind": "reference-data--VerticalMeasurementPath:1.0.1",
@@ -2151,7 +2151,7 @@
     "kind": "reference-data--WellFluidDirection:1.0.0",
     "Key": "WellFluidDirection.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellFluidDirection.1.0.0.json",
-    "LastCommitDate": "2023-11-30T10:26:56+00:00"
+    "LastCommitDate": "2023-12-15T22:25:43+00:00"
   },
   {
     "kind": "reference-data--WellFluidRole:1.0.0",
@@ -2253,7 +2253,7 @@
     "kind": "reference-data--WellProductType:1.0.0",
     "Key": "WellProductType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellProductType.1.0.0.json",
-    "LastCommitDate": "2023-10-19T09:03:12+00:00"
+    "LastCommitDate": "2023-12-15T22:25:43+00:00"
   },
   {
     "kind": "reference-data--WellRole:1.0.0",

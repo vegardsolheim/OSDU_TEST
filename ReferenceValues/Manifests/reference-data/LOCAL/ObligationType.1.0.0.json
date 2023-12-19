@@ -21,7 +21,7 @@
         ]
       },
       "data": {
-        "Name": "Data Confidentiality",
+        "Name": "Data confidentiality",
         "Code": "DataConfidentiality",
         "Description": "A requirement, specified in a data sale or data sharing agreement, or a joint venture agreement, to hold confidential all data obtained pursuant to the agreement.",
         "AttributionAuthority": "PPDM Association",
@@ -49,7 +49,7 @@
         ]
       },
       "data": {
-        "Name": "Data Security",
+        "Name": "Data security",
         "Code": "DataSecurity",
         "Description": "A specified duty to secure the data against unauthorized or unlawful access.",
         "AttributionAuthority": "PPDM Association",
@@ -77,7 +77,7 @@
         ]
       },
       "data": {
-        "Name": "Data Sharing",
+        "Name": "Data sharing",
         "Code": "DataSharing",
         "Description": "A duty, specified in a JOA or other agreement, to share with all parties the data obtained during the life the agreement.",
         "AttributionAuthority": "PPDM Association",
@@ -105,7 +105,7 @@
         ]
       },
       "data": {
-        "Name": "Delete Data",
+        "Name": "Delete data",
         "Code": "DeleteData",
         "Description": "A requirement to destroy all data, obtained through an agreement for data sharing or data subscription, after a specified period of time or other conditions.",
         "AttributionAuthority": "PPDM Association",
@@ -161,7 +161,7 @@
         ]
       },
       "data": {
-        "Name": "Export Restriction",
+        "Name": "Export restriction",
         "Code": "ExportRestriction",
         "Description": "A limitation on the quantity of product exported to a specific country or countries by a Government.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Export_restriction",
@@ -218,7 +218,7 @@
         ]
       },
       "data": {
-        "Name": "Intended Use of Data",
+        "Name": "Intended use of data",
         "Code": "IntendedUseOfData",
         "Description": "A requirement that data shared or delivered according to the agreement is used only for specified purposes.",
         "AttributionAuthority": "PPDM Association",
@@ -246,7 +246,7 @@
         ]
       },
       "data": {
-        "Name": "Lease Termination",
+        "Name": "Lease termination",
         "Code": "LeaseTermination",
         "Description": "A requirement to give advance notice to the lessor (permitter) or partners whereby the lessee (permittee) indicates the intention to terminate all or part of the lease.",
         "AttributionAuthority": "PPDM Association",
@@ -274,7 +274,7 @@
         ]
       },
       "data": {
-        "Name": "Limitation On Derivatives",
+        "Name": "Limitation on derivatives",
         "Code": "LimitationOnDerivatives",
         "Description": "A restriction on the use of certain products derived from data obtained through purchase or subscription from a third party.",
         "AttributionAuthority": "PPDM Association",
@@ -331,7 +331,7 @@
         ]
       },
       "data": {
-        "Name": "Operations Notice",
+        "Name": "Operations notice",
         "Code": "OperationsNotice",
         "Description": "[A requirement to issue advance notice] of a proposed operation by a party in writing (usually the Operator) pursuant to an operating agreement to participate or not in the joint operation. The notice has a date in which responses must be received.",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
@@ -417,7 +417,7 @@
         ]
       },
       "data": {
-        "Name": "Reporting Data",
+        "Name": "Reporting data",
         "Code": "ReportingData",
         "Description": "A requirement to submit data to another party to the agreement. The agreement may define the data types, formats, quality, timing of delivery, etc.",
         "AttributionAuthority": "PPDM Association",
@@ -445,7 +445,7 @@
         ]
       },
       "data": {
-        "Name": "Returning Data",
+        "Name": "Returning data",
         "Code": "ReturningData",
         "Description": "A requirement to return all data, obtained through an agreement for data sharing or data subscription, after a specified period of time or other conditions.",
         "AttributionAuthority": "PPDM Association",
@@ -501,7 +501,7 @@
         ]
       },
       "data": {
-        "Name": "Surrender Notice",
+        "Name": "Surrender notice",
         "Code": "SurrenderNotice",
         "Description": "An application to the lessor (permitter) whereby the lessee (permittee) indicates the intention to terminate all or part of the lease.",
         "AttributionAuthority": "PPDM Association",
@@ -529,7 +529,7 @@
         ]
       },
       "data": {
-        "Name": "Suspension Notice",
+        "Name": "Suspension notice",
         "Code": "SuspensionNotice",
         "Description": "Notice given to the lessor that a previously completed well is no longer being produced.",
         "AttributionAuthority": "PPDM Association",
@@ -557,7 +557,7 @@
         ]
       },
       "data": {
-        "Name": "Work Commitment",
+        "Name": "Work commitment",
         "Code": "WorkCommitment",
         "Description": "Activities and/or expenditures specified in an agreement. These are usually associated with start and/or end dates.",
         "AttributionAuthority": "PPDM Association",

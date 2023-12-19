@@ -105,7 +105,7 @@
         ]
       },
       "data": {
-        "Name": "3D.Parallel geometry",
+        "Name": "Parallel geometry",
         "Code": "3D.ParallelGeometry",
         "Description": "3D acquisition where the ship sails a series of parallel lines.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Acquisition",
@@ -134,7 +134,7 @@
         ]
       },
       "data": {
-        "Name": "3D.Narrow azimuth",
+        "Name": "Narrow azimuth",
         "Code": "3D.NarrowAzimuth",
         "Description": "3D acquisition where one ship tows streamers and deploys airguns.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Acquisition",
@@ -163,7 +163,7 @@
         ]
       },
       "data": {
-        "Name": "3D.Multi azimuth",
+        "Name": "Multi azimuth",
         "Code": "3D.MultiAzimuth",
         "Description": "3D acquisition with a design involving at least 3 narrow azimuth surveys that cover the same survey area. The data is then combined during processing.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Acquisition",
@@ -192,7 +192,7 @@
         ]
       },
       "data": {
-        "Name": "3D.Wide azimuth",
+        "Name": "Wide azimuth",
         "Code": "3D.WideAzimuth",
         "Description": "3D acquisition with at least two source ships and one receiver ship are used, where one will tow streamers and one deploys the airguns. The goal is to increase the range of offsets for each source-receiver pair. This technique is commonly used for sub-salt imaging.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Acquisition",

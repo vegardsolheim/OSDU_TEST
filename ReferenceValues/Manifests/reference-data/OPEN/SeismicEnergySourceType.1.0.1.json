@@ -50,7 +50,7 @@
         ]
       },
       "data": {
-        "Name": "Air gun.Cage",
+        "Name": "Cage",
         "Code": "AirGun.Cage",
         "Description": "An air gun in a perforated steel cage to reduce the bubble effect.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Cage",
@@ -79,7 +79,7 @@
         ]
       },
       "data": {
-        "Name": "Explosion.Cord",
+        "Name": "Cord",
         "NameAlias": [
           {
             "AliasName": "Detonating cord",
@@ -115,7 +115,7 @@
         ]
       },
       "data": {
-        "Name": "Explosion.Dynamite",
+        "Name": "Dynamite",
         "Code": "Explosion.Dynamite",
         "Description": "A high energy chemical explosive.",
         "AttributionAuthority": "PPDM Association",
@@ -143,7 +143,7 @@
         ]
       },
       "data": {
-        "Name": "Vibrator.Electromagnetic",
+        "Name": "Electromagnetic",
         "Code": "Vibrator.Electromagnetic",
         "Description": "Vibrations are created by a electromagnetic linear motor.",
         "AttributionAuthority": "PPDM Association",
@@ -171,7 +171,7 @@
         ]
       },
       "data": {
-        "Name": "Vibrator.Electromechanical",
+        "Name": "Electromechanical",
         "Code": "Vibrator.Electromechanical",
         "Description": "Vibrations are created by a electromechanical device.",
         "AttributionPublication": "https://seismic-mechatronics.com/seismic-sources/",
@@ -227,7 +227,7 @@
         ]
       },
       "data": {
-        "Name": "Air gun.Gas gun",
+        "Name": "Gas gun",
         "NameAlias": [
           {
             "AliasName": "Gas exploder",
@@ -290,7 +290,7 @@
         ]
       },
       "data": {
-        "Name": "Weight drop.Inclined impactor",
+        "Name": "Inclined impactor",
         "Code": "WeightDrop.InclinedImpactor",
         "Description": "A vehicle-transported surface seismic source wherein an impact mass is propelled along the shooting path to strike an earth-contacting base plate at a predetermined angle.",
         "AttributionPublication": "https://www.osti.gov/biblio/6264161-control-system-inclined-impact-type-surface-seismic-source",
@@ -319,7 +319,7 @@
         ]
       },
       "data": {
-        "Name": "Air gun.Mini-shallow air gun",
+        "Name": "Mini-shallow air gun",
         "Code": "AirGun.MiniShallowAirGun",
         "Description": "An air gun designed for shallow exploration.",
         "AttributionAuthority": "PPDM Association",
@@ -347,7 +347,7 @@
         ]
       },
       "data": {
-        "Name": "Weight drop.P shooter",
+        "Name": "P shooter",
         "NameAlias": [
           {
             "AliasName": "Shooter",
@@ -409,7 +409,7 @@
         ]
       },
       "data": {
-        "Name": "Plasma sound.Sparker",
+        "Name": "Sparker",
         "Code": "PlasmaSound.Sparker",
         "Description": "The discharge between two electrodes in salt water generates heat to vaporize the water (to plasma) which then condenses to create an implosion.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Sparker",
@@ -467,7 +467,7 @@
         ]
       },
       "data": {
-        "Name": "Vibrator.Vibroseis",
+        "Name": "Vibroseis",
         "Code": "Vibrator.Vibroseis",
         "Description": "A seismic method in which a vibrator is used as an energy source to generate a controlled wave train. Developed by Conoco, but the term Vibroseis is no longer a trademark.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Vibroseis_or_vibroseis",
@@ -496,7 +496,7 @@
         ]
       },
       "data": {
-        "Name": "Implosion.Water gun",
+        "Name": "Water gun",
         "Code": "Implosion.WaterGun",
         "Description": "A seismic source that propels a slug of water into the water mass, producing an implosive effect.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Watergun",
@@ -552,7 +552,7 @@
         ]
       },
       "data": {
-        "Name": "Weight drop.Whacker",
+        "Name": "Whacker",
         "Code": "WeightDrop.Whacker",
         "Description": "An earth impactor used as a seismic source for shallow-penetration studies.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Dictionary:Whacker",
@@ -613,7 +613,7 @@
         "Name": "Dynamite",
         "Code": "Dynamite",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"Explosion.Dynamite\" with Name=\"Explosion.Dynamite\" instead. A high energy chemical explosive.",
+        "Description": "DEPRECATED: Please use Code=\"Explosion.Dynamite\" with Name=\"Dynamite\" instead. A high energy chemical explosive.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-24T14:00:34+00:00"
@@ -642,7 +642,7 @@
         "Name": "Vibroseis",
         "Code": "Vibroseis",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"Vibrator.Vibroseis\" with Name=\"Vibrator.Vibroseis\" instead. Uses oscillating mass coupled to Earth's surface onshore.",
+        "Description": "DEPRECATED: Please use Code=\"Vibrator.Vibroseis\" with Name=\"Vibroseis\" instead. Uses oscillating mass coupled to Earth's surface onshore.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-24T14:00:34+00:00"
@@ -671,7 +671,7 @@
         "Name": "Water gun",
         "Code": "Watergun",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"Implosion.WaterGun\" with Name=\"Implosion.Water gun\" instead. A seismic source that propels a slug of water into the water mass, producing an implosive effect.",
+        "Description": "DEPRECATED: Please use Code=\"Implosion.WaterGun\" with Name=\"Water gun\" instead. A seismic source that propels a slug of water into the water mass, producing an implosive effect.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-24T14:00:34+00:00"

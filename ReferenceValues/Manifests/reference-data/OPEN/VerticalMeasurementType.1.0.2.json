@@ -332,6 +332,41 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:SeaLevel",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Local sea level",
+        "NameAlias": [
+          {
+            "AliasName": "SL",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "SeaLevel",
+        "Description": "A local sea level that may be an average of the ocean(s) or a local value that may not be explicitly declared.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:27:07+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:LowestAstronomicalTide",
       "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
       "acl": {
@@ -499,41 +534,6 @@
         ],
         "Code": "RotaryTable",
         "Description": "A device in the drilling rig floor that applies rotational force to the drill string.",
-        "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:27:07+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:SeaLevel",
-      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Local sea level",
-        "NameAlias": [
-          {
-            "AliasName": "SL",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
-        "Code": "SeaLevel",
-        "Description": "A local sea level that may be an average of the ocean(s) or a local value that may not be explicitly declared.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -840,7 +840,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CH",
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:AP",
       "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
       "acl": {
         "owners": [
@@ -859,53 +859,10 @@
         ]
       },
       "data": {
-        "Name": "Casing Head Spool",
-        "NameAlias": [
-          {
-            "AliasName": "CH",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
-        "Code": "CH",
+        "Name": "Arbitrary point",
+        "Code": "AP",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"CasingHeadFlange\" with Name=\"Casing head flange\" instead. The function of the installed casing head on a well serving as origin for position measurements along a wellbore.",
-        "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:27:07+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CF",
-      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Casing Flange",
-        "NameAlias": [
-          {
-            "AliasName": "CF",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
-        "Code": "CF",
-        "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"CasingHeadFlange\" with Name=\"Casing head flange\" instead. Position along wellbore corresponding to well head's casing flange.",
+        "Description": "DEPRECATED: Please use Code=\"ArbitraryPoint\" with Name=\"Arbitrary point\" instead. Any point in or above the well, designated for a specific purpose.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -948,6 +905,42 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:BR",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rig Bracing",
+        "NameAlias": [
+          {
+            "AliasName": "BR",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "BR",
+        "InactiveIndicator": true,
+        "Description": "Point in wellbore where the wellbore meets the rig bracing.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:27:07+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CB",
       "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
       "acl": {
@@ -978,6 +971,107 @@
         "Code": "CB",
         "InactiveIndicator": true,
         "Description": "Center line braden head outlet.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:27:07+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CF",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Casing Flange",
+        "NameAlias": [
+          {
+            "AliasName": "CF",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "CF",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"CasingHeadFlange\" with Name=\"Casing head flange\" instead. Position along wellbore corresponding to well head's casing flange.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:27:07+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CH",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Casing Head Spool",
+        "NameAlias": [
+          {
+            "AliasName": "CH",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "CH",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"CasingHeadFlange\" with Name=\"Casing head flange\" instead. The function of the installed casing head on a well serving as origin for position measurements along a wellbore.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:27:07+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CO",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Conductor",
+        "Code": "CO",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Conductor\" with Name=\"Conductor\" instead. The top of first string of casing to hold back unconsolidated ground and protect the groundwater; it is usually installed in an excavated cellar.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1020,7 +1114,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:MT",
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:DF",
       "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
       "acl": {
         "owners": [
@@ -1039,17 +1133,39 @@
         ]
       },
       "data": {
-        "Name": "Drilling Floor Mat",
-        "NameAlias": [
-          {
-            "AliasName": "MT",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
-        "Code": "MT",
+        "Name": "Drill floor",
+        "Code": "DF",
         "InactiveIndicator": true,
-        "Description": "The point where the wellbore meets the drilling floor mat.",
+        "Description": "DEPRECATED: Please use Code=\"DrillFloor\" with Name=\"Drill floor\" instead. The chief work area of a drilling rig where the crew handles the drill string.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:27:07+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:ES",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ellipsoid surface",
+        "Code": "ES",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"EllipsoidSurface\" with Name=\"Ellipsoid surface\" instead. Position along wellbore corresponding to geodetic vertical origin.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1092,6 +1208,35 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:FCS",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fluid contact surface",
+        "Code": "FCS",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"FluidContactSurface\" with Name=\"Fluid contact surface\" instead. The interface between two reservoir fluids: gas/oil, gas/water, oil/water.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:27:07+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:GM",
       "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
       "acl": {
@@ -1122,408 +1267,6 @@
         "Code": "GM",
         "InactiveIndicator": true,
         "Description": "The function of the installed ground mat for the drilling rig serving as origin for position measurements along a wellbore.",
-        "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:27:07+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:MLS",
-      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Mudline",
-        "NameAlias": [
-          {
-            "AliasName": "MLS",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
-        "Code": "MLS",
-        "InactiveIndicator": true,
-        "Description": "Position along wellbore corresponding to seabed.",
-        "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:27:07+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:PT",
-      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Pipe Top",
-        "NameAlias": [
-          {
-            "AliasName": "PT",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
-        "Code": "PT",
-        "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"CasingHeadFlange\" with Name=\"Casing head flange\" instead. The top of the wellbore pipe.",
-        "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:27:07+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:BR",
-      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Rig Bracing",
-        "NameAlias": [
-          {
-            "AliasName": "BR",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
-        "Code": "BR",
-        "InactiveIndicator": true,
-        "Description": "Point in wellbore where the wellbore meets the rig bracing.",
-        "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:27:07+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:RF",
-      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Rig Floor",
-        "NameAlias": [
-          {
-            "AliasName": "RF",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
-        "Code": "RF",
-        "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"DrillFloor\" with Name=\"Drill floor\" instead. The point where the wellbore meets the rig floor.",
-        "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:27:07+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:RB",
-      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Rotary Bushing",
-        "NameAlias": [
-          {
-            "AliasName": "RB",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
-        "Code": "RB",
-        "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"KellyBushing\" with Name=\"Kelly bushing\" instead. The point where the wellbore meets the rig bracing.",
-        "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:27:07+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:PBD",
-      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Plug back depth",
-        "Code": "PBD",
-        "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"PlugBackDepth\" with Name=\"Plug back depth\" instead. The depth to the top of the permanent plug at the deepest accessible point in a wellbore.",
-        "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:27:07+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TD",
-      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Total depth",
-        "Code": "TD",
-        "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"TotalDepth\" with Name=\"Total depth\" instead. The depth of farthest penetration of the drill bit in a wellbore.",
-        "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:27:07+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:KB",
-      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Kelly bushing",
-        "NameAlias": [
-          {
-            "AliasName": "RKB",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          },
-          {
-            "AliasName": "RB",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
-        "Code": "KB",
-        "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"KellyBushing\" with Name=\"Kelly bushing\" instead. A device on top of the rotary table, used to transmit torque to the kelly (a special section of the drill pipe.)",
-        "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:27:07+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:RT",
-      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Rotary table",
-        "Code": "RT",
-        "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"RotaryTable\" with Name=\"Rotary table\" instead. A device in the drilling rig floor that applies rotational force to the drill string.",
-        "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:27:07+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:DF",
-      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Drill floor",
-        "Code": "DF",
-        "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"DrillFloor\" with Name=\"Drill floor\" instead. The chief work area of a drilling rig where the crew handles the drill string.",
-        "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:27:07+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:MSL",
-      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Mean sea level",
-        "NameAlias": [
-          {
-            "AliasName": "Sea level",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
-        "Code": "MSL",
-        "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"MeanSeaLevel\" with Name=\"Mean sea level\" instead. An average level of the ocean(s), used as a datum for elevations, marine charts and/or atmospheric pressure.",
-        "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:27:07+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:LAT",
-      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Lowest astronomical tide",
-        "Code": "LAT",
-        "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"LowestAstronomicalTide\" with Name=\"Lowest astronomical tide\" instead. The lowest tide level for average meteorological and astronomical conditions, used as a datum for elevations and marine charts.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1571,7 +1314,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:ES",
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:KB",
       "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
       "acl": {
         "owners": [
@@ -1590,10 +1333,22 @@
         ]
       },
       "data": {
-        "Name": "Ellipsoid surface",
-        "Code": "ES",
+        "Name": "Kelly bushing",
+        "NameAlias": [
+          {
+            "AliasName": "RKB",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "RB",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "KB",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"EllipsoidSurface\" with Name=\"Ellipsoid surface\" instead. Position along wellbore corresponding to geodetic vertical origin.",
+        "Description": "DEPRECATED: Please use Code=\"KellyBushing\" with Name=\"Kelly bushing\" instead. A device on top of the rotary table, used to transmit torque to the kelly (a special section of the drill pipe.)",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1629,7 +1384,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:AP",
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:LAT",
       "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
       "acl": {
         "owners": [
@@ -1648,17 +1403,17 @@
         ]
       },
       "data": {
-        "Name": "Arbitrary point",
-        "Code": "AP",
+        "Name": "Lowest astronomical tide",
+        "Code": "LAT",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"ArbitraryPoint\" with Name=\"Arbitrary point\" instead. Any point in or above the well, designated for a specific purpose.",
+        "Description": "DEPRECATED: Please use Code=\"LowestAstronomicalTide\" with Name=\"Lowest astronomical tide\" instead. The lowest tide level for average meteorological and astronomical conditions, used as a datum for elevations and marine charts.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:SRD",
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:MSL",
       "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
       "acl": {
         "owners": [
@@ -1677,17 +1432,24 @@
         ]
       },
       "data": {
-        "Name": "Seismic reference datum",
-        "Code": "SRD",
+        "Name": "Mean sea level",
+        "NameAlias": [
+          {
+            "AliasName": "Sea level",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "MSL",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"SeismicReferenceDatum\" with Name=\"Seismic reference datum\" instead. A plane that is above the highest elevation in a seismic survey and is assigned a time of zero milliseconds. In marine surveys, the SRD is usually equal to mean sea level.",
+        "Description": "DEPRECATED: Please use Code=\"MeanSeaLevel\" with Name=\"Mean sea level\" instead. An average level of the ocean(s), used as a datum for elevations, marine charts and/or atmospheric pressure.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CO",
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:MLS",
       "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
       "acl": {
         "owners": [
@@ -1706,10 +1468,219 @@
         ]
       },
       "data": {
-        "Name": "Conductor",
-        "Code": "CO",
+        "Name": "Mudline",
+        "NameAlias": [
+          {
+            "AliasName": "MLS",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "MLS",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"Conductor\" with Name=\"Conductor\" instead. The top of first string of casing to hold back unconsolidated ground and protect the groundwater; it is usually installed in an excavated cellar.",
+        "Description": "Position along wellbore corresponding to seabed.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:27:07+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:MT",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Drilling Floor Mat",
+        "NameAlias": [
+          {
+            "AliasName": "MT",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "MT",
+        "InactiveIndicator": true,
+        "Description": "The point where the wellbore meets the drilling floor mat.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:27:07+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:PBD",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Plug back depth",
+        "Code": "PBD",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"PlugBackDepth\" with Name=\"Plug back depth\" instead. The depth to the top of the permanent plug at the deepest accessible point in a wellbore.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:27:07+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:PT",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pipe Top",
+        "NameAlias": [
+          {
+            "AliasName": "PT",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "PT",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"CasingHeadFlange\" with Name=\"Casing head flange\" instead. The top of the wellbore pipe.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:27:07+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:RB",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rotary Bushing",
+        "NameAlias": [
+          {
+            "AliasName": "RB",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "RB",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"KellyBushing\" with Name=\"Kelly bushing\" instead. The point where the wellbore meets the rig bracing.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:27:07+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:RF",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rig Floor",
+        "NameAlias": [
+          {
+            "AliasName": "RF",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "RF",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"DrillFloor\" with Name=\"Drill floor\" instead. The point where the wellbore meets the rig floor.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:27:07+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:RT",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rotary table",
+        "Code": "RT",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"RotaryTable\" with Name=\"Rotary table\" instead. A device in the drilling rig floor that applies rotational force to the drill string.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1746,6 +1717,76 @@
         "Code": "SF",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"Seafloor\" with Name=\"Seafloor\" instead. The seabed, usually a reference point for water depth.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:27:07+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:SRD",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Seismic reference datum",
+        "Code": "SRD",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"SeismicReferenceDatum\" with Name=\"Seismic reference datum\" instead. A plane that is above the highest elevation in a seismic survey and is assigned a time of zero milliseconds. In marine surveys, the SRD is usually equal to mean sea level.",
+        "AttributionAuthority": "PPDM Association",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:27:07+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TIP",
+      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tie in point",
+        "NameAlias": [
+          {
+            "AliasName": "Tie point",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Tie On Point",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "TIP",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"TieInPoint\" with Name=\"Tie in point\" instead. A point in an existing wellbore where another wellbore path connects.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1817,7 +1858,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TIP",
+      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TD",
       "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
       "acl": {
         "owners": [
@@ -1836,22 +1877,10 @@
         ]
       },
       "data": {
-        "Name": "Tie in point",
-        "NameAlias": [
-          {
-            "AliasName": "Tie point",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          },
-          {
-            "AliasName": "Tie On Point",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
-        "Code": "TIP",
+        "Name": "Total depth",
+        "Code": "TD",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"TieInPoint\" with Name=\"Tie in point\" instead. A point in an existing wellbore where another wellbore path connects.",
+        "Description": "DEPRECATED: Please use Code=\"TotalDepth\" with Name=\"Total depth\" instead. The depth of farthest penetration of the drill bit in a wellbore.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"
@@ -1881,35 +1910,6 @@
         "Code": "TH",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"TubingHeadFlange\" with Name=\"Tubing head flange\" instead. Position along wellbore corresponding to well head's tubing flange.",
-        "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:27:07+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:FCS",
-      "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Fluid contact surface",
-        "Code": "FCS",
-        "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"FluidContactSurface\" with Name=\"Fluid contact surface\" instead. The interface between two reservoir fluids: gas/oil, gas/water, oil/water.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-10-19T09:27:07+00:00"

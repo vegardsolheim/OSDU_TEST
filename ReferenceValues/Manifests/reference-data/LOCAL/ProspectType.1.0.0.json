@@ -21,7 +21,7 @@
         ]
       },
       "data": {
-        "Name": "Structural.Anticline",
+        "Name": "Anticline",
         "NameAlias": [
           {
             "AliasName": "Anticline",
@@ -56,7 +56,7 @@
         ]
       },
       "data": {
-        "Name": "Stratigraphic.Backreef",
+        "Name": "Backreef",
         "NameAlias": [
           {
             "AliasName": "Backreef",
@@ -91,7 +91,7 @@
         ]
       },
       "data": {
-        "Name": "Stratigraphic.Beach",
+        "Name": "Beach",
         "NameAlias": [
           {
             "AliasName": "Beach",
@@ -126,7 +126,7 @@
         ]
       },
       "data": {
-        "Name": "Stratigraphic.Channel",
+        "Name": "Channel",
         "NameAlias": [
           {
             "AliasName": "Channel",
@@ -161,7 +161,7 @@
         ]
       },
       "data": {
-        "Name": "Stratigraphic.Delta",
+        "Name": "Delta Sand",
         "NameAlias": [
           {
             "AliasName": "Delta",
@@ -196,7 +196,7 @@
         ]
       },
       "data": {
-        "Name": "Structural/Stratigraphic.Fault Imbricate",
+        "Name": "Fault Imbricate",
         "NameAlias": [
           {
             "AliasName": "Fault Imbricate",
@@ -232,7 +232,7 @@
         ]
       },
       "data": {
-        "Name": "Structural.Fault Plane",
+        "Name": "Fault Plane",
         "NameAlias": [
           {
             "AliasName": "Fault Plane",
@@ -267,7 +267,7 @@
         ]
       },
       "data": {
-        "Name": "Structural/Stratigraphic.Hybrid Trap",
+        "Name": "Hybrid Trap",
         "NameAlias": [
           {
             "AliasName": "Hybrid Trap",
@@ -302,7 +302,7 @@
         ]
       },
       "data": {
-        "Name": "Unconventional.Hydrodynamic Trap",
+        "Name": "Hydrodynamic",
         "NameAlias": [
           {
             "AliasName": "Hydrodynamic Trap",
@@ -337,7 +337,7 @@
         ]
       },
       "data": {
-        "Name": "Stratigraphic.Pinchout",
+        "Name": "Pinchout",
         "NameAlias": [
           {
             "AliasName": "Pinchout",
@@ -372,7 +372,7 @@
         ]
       },
       "data": {
-        "Name": "Stratigraphic.Pinnacle Reef",
+        "Name": "Pinnacle Reef",
         "NameAlias": [
           {
             "AliasName": "Pinnacle Reef",
@@ -407,7 +407,7 @@
         ]
       },
       "data": {
-        "Name": "Stratigraphic.Reef",
+        "Name": "Reef",
         "NameAlias": [
           {
             "AliasName": "Reef",
@@ -442,7 +442,7 @@
         ]
       },
       "data": {
-        "Name": "Stratigraphic.Reef Margin",
+        "Name": "Reef Margin",
         "NameAlias": [
           {
             "AliasName": "Reef Margin",
@@ -477,7 +477,7 @@
         ]
       },
       "data": {
-        "Name": "Structural.Salt Dome",
+        "Name": "Salt Dome",
         "NameAlias": [
           {
             "AliasName": "Salt Dome",
@@ -512,7 +512,7 @@
         ]
       },
       "data": {
-        "Name": "Stratigraphic.Sand Bar",
+        "Name": "Sand Bar",
         "NameAlias": [
           {
             "AliasName": "Sand Bar",
@@ -548,7 +548,7 @@
         ]
       },
       "data": {
-        "Name": "Unconventional.Shale",
+        "Name": "Shale",
         "NameAlias": [
           {
             "AliasName": "Shale",
@@ -583,7 +583,7 @@
         ]
       },
       "data": {
-        "Name": "Stratigraphic.Stacked Pay",
+        "Name": "Stacked Pay",
         "NameAlias": [
           {
             "AliasName": "Stacked Pay",
@@ -618,7 +618,7 @@
         ]
       },
       "data": {
-        "Name": "Structural.Subsalt",
+        "Name": "Subsalt",
         "NameAlias": [
           {
             "AliasName": "Subsalt",
@@ -653,7 +653,7 @@
         ]
       },
       "data": {
-        "Name": "Unconventional.Tight Sand",
+        "Name": "Tight Sand",
         "NameAlias": [
           {
             "AliasName": "Tight Sand",
@@ -688,7 +688,7 @@
         ]
       },
       "data": {
-        "Name": "Stratigraphic.Turbidite",
+        "Name": "Turbidite Sand",
         "NameAlias": [
           {
             "AliasName": "Turbidite",
@@ -723,7 +723,7 @@
         ]
       },
       "data": {
-        "Name": "Stratigraphic.Unconformity",
+        "Name": "Unconformity",
         "NameAlias": [
           {
             "AliasName": "Unconformity",
@@ -759,7 +759,7 @@
         ]
       },
       "data": {
-        "Name": "Structural/Stratigraphic.Hybrid Trap",
+        "Name": "Hybrid Trap",
         "NameAlias": [
           {
             "AliasName": "Hybrid Trap",
@@ -769,7 +769,7 @@
         ],
         "Code": "StructuralStratigraphic.Hybrid",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"StructuralStratigraphic.Hybrid\" with Name=\"Structural/Stratigraphic.Hybrid Trap\" instead. Prospect involves more than one trapping constraint.",
+        "Description": "DEPRECATED: Please use Code=\"StructuralStratigraphic.Hybrid\" with Name=\"Hybrid Trap\" instead. Prospect involves more than one trapping constraint.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-09-20T10:53:34+00:00"
@@ -795,7 +795,7 @@
         ]
       },
       "data": {
-        "Name": "Unconventional.Hydrodynamic Trap",
+        "Name": "Hydrodynamic",
         "NameAlias": [
           {
             "AliasName": "Hydrodynamic Trap",
@@ -805,7 +805,7 @@
         ],
         "Code": "Unconventional.Hydrodynamic",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"Unconventional.Hydrodynamic\" with Name=\"Unconventional.Hydrodynamic Trap\" instead. Hydrocarbons trapped by a flowing aquifer in reservoir.",
+        "Description": "DEPRECATED: Please use Code=\"Unconventional.Hydrodynamic\" with Name=\"Hydrodynamic\" instead. Hydrocarbons trapped by a flowing aquifer in reservoir.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
         "CommitDate": "2023-09-20T10:53:34+00:00"

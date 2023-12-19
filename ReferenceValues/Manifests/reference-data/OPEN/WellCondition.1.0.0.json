@@ -79,7 +79,7 @@
         ]
       },
       "data": {
-        "Name": "Inactive.Idle",
+        "Name": "Idle",
         "Code": "Inactive.Idle",
         "Description": "Idle is an intentional pause in operation that requires regulatory notification. Idle involves closing valves or shutting off pumps that are required to accomplish the Role.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
@@ -108,7 +108,7 @@
         ]
       },
       "data": {
-        "Name": "Inactive.Shut in",
+        "Name": "Shut in",
         "Code": "Inactive.Shutin",
         "Description": "Shut In is an intentional pause in operation that does not require regulatory notification. Shutting in involves closing valves or shutting off pumps that are required to accomplish the Role.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
@@ -137,7 +137,7 @@
         ]
       },
       "data": {
-        "Name": "Inactive.Abandoned",
+        "Name": "Abandoned",
         "Code": "Inactive.Abandoned",
         "Description": "The well or component is permanently incapable of fulfilling its Role.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",

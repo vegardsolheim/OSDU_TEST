@@ -34,7 +34,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -57,7 +57,7 @@
         ]
       },
       "data": {
-        "Name": "Gas.Methane",
+        "Name": "Methane",
         "NameAlias": [
           {
             "AliasName": "C1",
@@ -70,7 +70,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -93,7 +93,7 @@
         ]
       },
       "data": {
-        "Name": "Gas.Ethane",
+        "Name": "Ethane",
         "NameAlias": [
           {
             "AliasName": "C2",
@@ -106,7 +106,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -129,7 +129,7 @@
         ]
       },
       "data": {
-        "Name": "Gas.Ethane plus",
+        "Name": "Ethane plus",
         "NameAlias": [
           {
             "AliasName": "C2+",
@@ -142,7 +142,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -165,7 +165,7 @@
         ]
       },
       "data": {
-        "Name": "Gas.Propane",
+        "Name": "Propane",
         "NameAlias": [
           {
             "AliasName": "C3",
@@ -178,7 +178,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -201,7 +201,7 @@
         ]
       },
       "data": {
-        "Name": "Gas.Butane",
+        "Name": "Butane",
         "NameAlias": [
           {
             "AliasName": "C4",
@@ -214,7 +214,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -237,7 +237,7 @@
         ]
       },
       "data": {
-        "Name": "Gas.Pentane",
+        "Name": "Pentane",
         "NameAlias": [
           {
             "AliasName": "C5",
@@ -250,7 +250,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -273,7 +273,7 @@
         ]
       },
       "data": {
-        "Name": "Gas.Pentanes plus",
+        "Name": "Pentanes plus",
         "NameAlias": [
           {
             "AliasName": "C5+",
@@ -286,7 +286,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -309,7 +309,7 @@
         ]
       },
       "data": {
-        "Name": "Gas.Gas condensate",
+        "Name": "Condensate",
         "NameAlias": [
           {
             "AliasName": "Gas condensate",
@@ -322,7 +322,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -345,7 +345,7 @@
         ]
       },
       "data": {
-        "Name": "Gas.Liquid petroleum gas",
+        "Name": "Liquid petroleum gas",
         "NameAlias": [
           {
             "AliasName": "LPG",
@@ -358,7 +358,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -381,13 +381,13 @@
         ]
       },
       "data": {
-        "Name": "Gas.Acid gas",
+        "Name": "Acid gas",
         "Code": "Gas.AcidGas",
         "Description": "Acid Gas is a poisonous and corrosive gas mixture consisting of hydrogen sulfide and carbon dioxide in varying concentrations.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -416,7 +416,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -439,13 +439,13 @@
         ]
       },
       "data": {
-        "Name": "Non-hydrocarbon gas.Air",
+        "Name": "Air",
         "Code": "NonHydrocarbonGas.Air",
         "Description": "Air is a mixture of colourless, tasteless, invisible gases that surrounds the earth and are composed of mainly nitrogen and oxygen molecules.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -468,7 +468,7 @@
         ]
       },
       "data": {
-        "Name": "Non-hydrocarbon gas.Carbon dioxide",
+        "Name": "Carbon dioxide",
         "NameAlias": [
           {
             "AliasName": "CO2",
@@ -481,7 +481,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -504,13 +504,13 @@
         ]
       },
       "data": {
-        "Name": "Non-hydrocarbon gas.Helium",
+        "Name": "Helium",
         "Code": "NonHydrocarbonGas.Helium",
         "Description": "Helium (He) is a colorless, odorless, tasteless, non-toxic, inert monatomic gas produced as a by-product in certain oil and gas reservoirs.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -533,13 +533,13 @@
         ]
       },
       "data": {
-        "Name": "Non-hydrocarbon gas.Hydrogen",
+        "Name": "Hydrogen",
         "Code": "NonHydrocarbonGas.Hydrogen",
         "Description": "Hydrogen is the lightest and most abundant chemical element.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -562,7 +562,7 @@
         ]
       },
       "data": {
-        "Name": "Non-hydrocarbon gas.Hydrogen sulfide",
+        "Name": "Hydrogen sulfide",
         "NameAlias": [
           {
             "AliasName": "H2S",
@@ -580,7 +580,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -603,13 +603,13 @@
         ]
       },
       "data": {
-        "Name": "Non-hydrocarbon gas.Nitrogen",
+        "Name": "Nitrogen",
         "Code": "NonHydrocarbonGas.Nitrogen",
         "Description": "Nitrogen, used in various well treatments, is a colorless, odorless, tasteless and mostly inert diatomic gas at standard conditions.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -632,13 +632,13 @@
         ]
       },
       "data": {
-        "Name": "Non-hydrocarbon gas.Oxygen",
+        "Name": "Oxygen",
         "Code": "NonHydrocarbonGas.Oxygen",
         "Description": "Oxygen (O2) is a colorless, odorless, tasteless diatomic gas.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -674,7 +674,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -697,7 +697,7 @@
         ]
       },
       "data": {
-        "Name": "Oil.Fine light",
+        "Name": "Fine light oil",
         "NameAlias": [
           {
             "AliasName": "Fine light",
@@ -710,7 +710,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -733,7 +733,7 @@
         ]
       },
       "data": {
-        "Name": "Oil.Premium light",
+        "Name": "Premium light oil",
         "NameAlias": [
           {
             "AliasName": "Premium light",
@@ -746,7 +746,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -769,7 +769,7 @@
         ]
       },
       "data": {
-        "Name": "Oil.Light",
+        "Name": "Light oil",
         "NameAlias": [
           {
             "AliasName": "Light",
@@ -782,7 +782,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -805,7 +805,7 @@
         ]
       },
       "data": {
-        "Name": "Oil.Medium",
+        "Name": "Medium oil",
         "NameAlias": [
           {
             "AliasName": "Medium",
@@ -818,7 +818,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -841,7 +841,7 @@
         ]
       },
       "data": {
-        "Name": "Oil.Heavy",
+        "Name": "Heavy oil",
         "NameAlias": [
           {
             "AliasName": "Heavy",
@@ -854,7 +854,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -877,13 +877,13 @@
         ]
       },
       "data": {
-        "Name": "Oil.Bitumen",
+        "Name": "Bitumen",
         "Code": "Oil.Bitumen",
         "Description": "Bitumen oil is crude oil with an API gravity < 10.0.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -906,13 +906,13 @@
         ]
       },
       "data": {
-        "Name": "Oil.Naphtha",
+        "Name": "Naphtha",
         "Code": "Oil.Naphtha",
         "Description": "Naphtha is a colourless and highly volatile, flammable liquid hydrocarbon intermediate product between gasoline and benzene formed from the distillation of crude oil.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -941,7 +941,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -964,7 +964,7 @@
         ]
       },
       "data": {
-        "Name": "Mineral.Lithium",
+        "Name": "Lithium",
         "NameAlias": [
           {
             "AliasName": "Li",
@@ -977,7 +977,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -1000,7 +1000,7 @@
         ]
       },
       "data": {
-        "Name": "Mineral.Magnesium",
+        "Name": "Magnesium",
         "NameAlias": [
           {
             "AliasName": "Mg",
@@ -1013,7 +1013,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -1036,13 +1036,13 @@
         ]
       },
       "data": {
-        "Name": "Mineral.Potash",
+        "Name": "Potash",
         "Code": "Mineral.Potash",
         "Description": "Potash is a general name of potassium-bearing salts. Potash may be extracted by using hot water to dissolve the potash and bring it to the surface through wells.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -1065,13 +1065,13 @@
         ]
       },
       "data": {
-        "Name": "Mineral.Mineral salts",
+        "Name": "Mineral salts",
         "Code": "Mineral.MineralSalts",
         "Description": "Mineral Salts include a broad range of iconic compounds that are made up of two groups of oppositely charged ions. Salts may be soluble in oil well fluids and are extracted during processing.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -1094,13 +1094,13 @@
         ]
       },
       "data": {
-        "Name": "Mineral.Sulfur",
+        "Name": "Sulfur",
         "Code": "Mineral.Sulfur",
         "Description": "Sulfur is a non-metallic element that can be extracted from Hydrogen Sulfide gas (H2S).",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -1123,13 +1123,13 @@
         ]
       },
       "data": {
-        "Name": "Mineral.Uranium",
+        "Name": "Uranium",
         "Code": "Mineral.Uranium",
         "Description": "Uranium is the chemical element of atomic number 92 , a gray, dense radioactive metal.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -1158,7 +1158,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -1181,7 +1181,7 @@
         ]
       },
       "data": {
-        "Name": "Water.Alkaline",
+        "Name": "Alkaline water",
         "NameAlias": [
           {
             "AliasName": "Alkaline",
@@ -1194,7 +1194,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -1217,7 +1217,7 @@
         ]
       },
       "data": {
-        "Name": "Water.Brackish",
+        "Name": "Brackish water",
         "NameAlias": [
           {
             "AliasName": "Brackish",
@@ -1230,7 +1230,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -1253,13 +1253,13 @@
         ]
       },
       "data": {
-        "Name": "Water.Brine",
+        "Name": "Brine",
         "Code": "Water.Brine",
         "Description": "Brine Water has a salinity greater than (>) 50.0 parts per thousand (ppt).",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -1282,7 +1282,7 @@
         ]
       },
       "data": {
-        "Name": "Water.Salt",
+        "Name": "Salt water",
         "NameAlias": [
           {
             "AliasName": "Salt",
@@ -1295,7 +1295,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -1318,7 +1318,7 @@
         ]
       },
       "data": {
-        "Name": "Water.Combination",
+        "Name": "Combination water",
         "NameAlias": [
           {
             "AliasName": "Combination",
@@ -1331,7 +1331,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -1354,7 +1354,7 @@
         ]
       },
       "data": {
-        "Name": "Water.Fresh",
+        "Name": "Fresh water",
         "NameAlias": [
           {
             "AliasName": "Fresh",
@@ -1367,7 +1367,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -1403,7 +1403,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -1432,7 +1432,7 @@
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -1455,14 +1455,14 @@
         ]
       },
       "data": {
-        "Name": "Non-hydrocarbon gas.Air",
+        "Name": "Air",
         "Code": "NonHydrocarbon.Air",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"NonHydrocarbonGas.Air\" with Name=\"Non-hydrocarbon gas.Air\" instead. Air is a mixture of colourless, tasteless, invisible gases that surrounds the earth and are composed of mainly nitrogen and oxygen molecules.",
+        "Description": "DEPRECATED: Please use Code=\"NonHydrocarbonGas.Air\" with Name=\"Air\" instead. Air is a mixture of colourless, tasteless, invisible gases that surrounds the earth and are composed of mainly nitrogen and oxygen molecules.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -1485,7 +1485,7 @@
         ]
       },
       "data": {
-        "Name": "Non-hydrocarbon gas.Carbon dioxide",
+        "Name": "Carbon dioxide",
         "NameAlias": [
           {
             "AliasName": "CO2",
@@ -1495,11 +1495,11 @@
         ],
         "Code": "NonHydrocarbon.CarbonDioxide",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"NonHydrocarbonGas.CarbonDioxide\" with Name=\"Non-hydrocarbon gas.Carbon dioxide\" instead. Carbon Dioxide (C02) is a pure gaseous or liquid compound chemically composed of 1 carbon atom and 2 oxygen atoms.",
+        "Description": "DEPRECATED: Please use Code=\"NonHydrocarbonGas.CarbonDioxide\" with Name=\"Carbon dioxide\" instead. Carbon Dioxide (C02) is a pure gaseous or liquid compound chemically composed of 1 carbon atom and 2 oxygen atoms.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -1522,14 +1522,14 @@
         ]
       },
       "data": {
-        "Name": "Non-hydrocarbon gas.Helium",
+        "Name": "Helium",
         "Code": "NonHydrocarbon.Helium",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"NonHydrocarbonGas.Helium\" with Name=\"Non-hydrocarbon gas.Helium\" instead. Helium (He) is a colorless, odorless, tasteless, non-toxic, inert monatomic gas produced as a by-product in certain oil and gas reservoirs.",
+        "Description": "DEPRECATED: Please use Code=\"NonHydrocarbonGas.Helium\" with Name=\"Helium\" instead. Helium (He) is a colorless, odorless, tasteless, non-toxic, inert monatomic gas produced as a by-product in certain oil and gas reservoirs.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -1552,14 +1552,14 @@
         ]
       },
       "data": {
-        "Name": "Non-hydrocarbon gas.Hydrogen",
+        "Name": "Hydrogen",
         "Code": "NonHydrocarbon.Hydrogen",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"NonHydrocarbonGas.Hydrogen\" with Name=\"Non-hydrocarbon gas.Hydrogen\" instead. Hydrogen is the lightest and most abundant chemical element.",
+        "Description": "DEPRECATED: Please use Code=\"NonHydrocarbonGas.Hydrogen\" with Name=\"Hydrogen\" instead. Hydrogen is the lightest and most abundant chemical element.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -1582,7 +1582,7 @@
         ]
       },
       "data": {
-        "Name": "Non-hydrocarbon gas.Hydrogen sulfide",
+        "Name": "Hydrogen sulfide",
         "NameAlias": [
           {
             "AliasName": "H2S",
@@ -1597,11 +1597,11 @@
         ],
         "Code": "NonHydrocarbon.HydrogenSulfide",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"NonHydrocarbonGas.HydrogenSulfide\" with Name=\"Non-hydrocarbon gas.Hydrogen sulfide\" instead. Hydrogen Sulfide (H2S) is a colorless, transparent gas with a characteristic rotten-egg odor at low concentrations and not detectable by odor at higher concentrations. H2S is a toxic at very low concentration.",
+        "Description": "DEPRECATED: Please use Code=\"NonHydrocarbonGas.HydrogenSulfide\" with Name=\"Hydrogen sulfide\" instead. Hydrogen Sulfide (H2S) is a colorless, transparent gas with a characteristic rotten-egg odor at low concentrations and not detectable by odor at higher concentrations. H2S is a toxic at very low concentration.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -1624,14 +1624,14 @@
         ]
       },
       "data": {
-        "Name": "Non-hydrocarbon gas.Nitrogen",
+        "Name": "Nitrogen",
         "Code": "NonHydrocarbon.Nitrogen",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"NonHydrocarbonGas.Nitrogen\" with Name=\"Non-hydrocarbon gas.Nitrogen\" instead. Nitrogen, used in various well treatments, is a colorless, odorless, tasteless and mostly inert diatomic gas at standard conditions.",
+        "Description": "DEPRECATED: Please use Code=\"NonHydrocarbonGas.Nitrogen\" with Name=\"Nitrogen\" instead. Nitrogen, used in various well treatments, is a colorless, odorless, tasteless and mostly inert diatomic gas at standard conditions.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -1654,14 +1654,14 @@
         ]
       },
       "data": {
-        "Name": "Non-hydrocarbon gas.Oxygen",
+        "Name": "Oxygen",
         "Code": "NonHydrocarbon.Oxygen",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"NonHydrocarbonGas.Oxygen\" with Name=\"Non-hydrocarbon gas.Oxygen\" instead. Oxygen (O2) is a colorless, odorless, tasteless diatomic gas.",
+        "Description": "DEPRECATED: Please use Code=\"NonHydrocarbonGas.Oxygen\" with Name=\"Oxygen\" instead. Oxygen (O2) is a colorless, odorless, tasteless diatomic gas.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T09:03:12+00:00"
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     }
   ]

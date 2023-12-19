@@ -423,7 +423,7 @@
         ]
       },
       "data": {
-        "Name": "Foil-wrap and Wax-sealed",
+        "Name": "Foil-wrap and wax-sealed",
         "Code": "FoilWrapWaxSealed",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"FoilWrapAndWaxSeal\" with Name=\"Foil wrap and wax seal\" instead. Combination of foil-wrap and wax-sealed. Will be foil-wrapped first such as aluminum foil.",
