@@ -32,6 +32,7 @@ from Scripts.ManifestGenerator import ManifestGenerator, WorkbookReader
 from Scripts.SchemaServiceBootstrapper import SchemaServiceBootstrapper
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.DomainManagement import EntityDomainAssignments, DomainDescriptions
+from Scripts.OsduSpellChecker import OsduSpellChecker
 
 
 class PairedRepos(object):
@@ -758,6 +759,7 @@ class OsduApp(wx.Frame):
                     message.ShowModal()
 
     def __on_start(self, event):
+        OsduSpellChecker.reset()  # clear the word list
         Progress.reset()
         Logger.reset()
         self.__start_and_finish_logging(start=True)
