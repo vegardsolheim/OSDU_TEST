@@ -16,8 +16,6 @@ from typing import Union, Tuple, Any
 import git.exc
 import gitdb.exc
 from git import Repo
-# noinspection PyPackageRequirements
-from spellchecker import SpellChecker  # this is weird but the package is called pyspellchecker in requirements.txt
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
@@ -28,7 +26,7 @@ from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.WorkbookReader import WorkbookReader, PPDMUtility
 from Scripts.ChangeReport import MigrationGuide
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
-from Scripts.PPDMLists import PPDMLists, PPDMList
+from Scripts.PPDMLists import PPDMLists
 from Scripts.OsduSpellChecker import OsduSpellChecker
 
 
