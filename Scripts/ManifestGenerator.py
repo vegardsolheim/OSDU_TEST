@@ -29,6 +29,7 @@ from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.SchemaUpgradeConfiguration import CreateReferenceValueUpgradeResources
 from Scripts.ChangeReport import MigrationGuide
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
+from Scripts.OsduSpellChecker import OsduSpellChecker
 
 
 class RvConstants(object):
@@ -487,82 +488,6 @@ class OrderManifestForReferentialIntegrity(object):
         for value in data:
             OrderManifestForReferentialIntegrity.__get_all_relationship_ids_any(value, types_to_watch,
                                                                                 all_relationships)
-
-
-class OsduSpellChecker(object):
-    SYMBOLS = [',', '.', ';', '[', ']', '{', '}', '(', ')', '-', '_', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
-               "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '–', '~', '^', '’', '‘']
-    GUID = '[a-fA-F0-9]{8}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{12}'
-    KNOWN_MISTAKES = {'DataRuleDimensionType': ['dimentsions'],
-                      'ResourceLifecycleStatus': ['recieved'],
-                      'LogCurveType': ['reciever', 'receiverd'],
-                      'ImageLightingCondition': ['dpolarisation']  # part of a URL
-                      }
-
-    def __init__(self):
-        self.is_guid_f = re.compile(self.GUID)
-        for i in range(10):
-            self.SYMBOLS.append(str(i))
-        self.context = ''
-        self.spell = SpellChecker(language='en', case_sensitive=False)
-        self.word_list = set()
-        self.curated_word_list = set()
-        self.dictionary_path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                                            RvConstants.RESOURCES, RvConstants.DICTIONARY)
-        self.rx = '[' + re.escape(''.join(self.SYMBOLS)) + ']'
-        if os.path.exists(self.dictionary_path):
-            with open(self.dictionary_path, "r", encoding=Constants.UTF8) as text_file:
-                temp = text_file.read().splitlines()
-                self.word_list = set(temp)
-                self.curated_word_list = sorted(list(self.word_list))
-                self.spell.word_frequency.load_words(self.word_list)
-            with open(self.dictionary_path, "w", encoding=Constants.UTF8) as text_file:
-                text_file.write('\n'.join(self.curated_word_list))
-
-    def check_text(self, text):
-        errors = set()
-        if isinstance(text, str):
-            if self.__is_guid(text):
-                return errors
-            text = self.__remove_symbols(text)
-            words = text.split()
-            split_words = []
-            for word in words:
-                split_words.extend(OsduSpellChecker.__camel_case_split(word))
-            errors = self.spell.unknown(split_words)
-            errors = self.__filter_known_errors(errors)
-            self.word_list.update(errors)
-        return errors
-
-    def __filter_known_errors(self, errors: set) -> set:
-        if not errors:
-            return errors
-        for k, known_errors in self.KNOWN_MISTAKES.items():
-            if k in self.context:
-                for ke in known_errors:
-                    if ke in errors:
-                        errors.remove(ke)
-        return errors
-
-    def __is_guid(self, text: str) -> bool:
-        return self.is_guid_f.search(text) is not None
-
-    def __remove_symbols(self, text):
-        return re.sub(self.rx, ' ', text)
-
-    def export(self):
-        new_words = {
-            word for word in self.word_list if word not in self.curated_word_list
-        }
-        new_words = sorted(new_words)
-        new_path = self.dictionary_path.replace(RvConstants.DICTIONARY_EXT, RvConstants.DICTIONARY_NEW_WORDS_EXT)
-        with open(new_path, "w", encoding=Constants.UTF8) as text_file:
-            text_file.write('\n'.join(new_words))
-
-    @staticmethod
-    def __camel_case_split(text):
-        words = re.sub(r'((?<=[a-z])[A-Z]|(?<!\A)[A-Z](?=[a-z]))', r' \1', text)
-        return words.split()
 
 
 class TypeCatalog(object):
