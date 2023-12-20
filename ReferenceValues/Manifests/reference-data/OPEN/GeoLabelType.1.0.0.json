@@ -36,8 +36,8 @@
           "Name": "area"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:area:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 3a41822f.",
-        "CommitDate": "2023-12-16T08:49:01+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
           "Name": "permeability"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:permeability%20rock:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -130,8 +130,8 @@
           "Name": "hydrogen index"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -175,12 +175,12 @@
           }
         ],
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:AquiferStrengthType",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:AquiferStrengthTypeID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -199,19 +199,19 @@
         ]
       },
       "data": {
-        "Name": "Aquifer Strength Type",
+        "Name": "Aquifer Strength Type ID",
         "NameAlias": [
           {
-            "AliasName": "AquiferStrengthType",
+            "AliasName": "AquiferStrengthTypeID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "Represents the aquifer pressure support strength or behaviour to hydrocarbon recovery.",
-        "Code": "AquiferStrengthType",
+        "Code": "AquiferStrengthTypeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--AquiferStrengthType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -259,8 +259,8 @@
           "Name": "productivity index"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -312,8 +312,8 @@
           "Name": "temperature"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:thermodynamic%20temperature:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -357,8 +357,8 @@
           "Name": "dip angle"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -406,8 +406,8 @@
           "Name": "porosity"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -455,8 +455,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -503,10 +503,9 @@
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a403d622-68b1-48d7-8b84-1d4e3f54e9ba:",
           "Name": "permeability"
         },
-        "RelationshipTargetKind": "horizontal mean permeability",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:permeability%20rock:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -558,8 +557,8 @@
           "Name": "saturation"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -607,8 +606,8 @@
           "Name": "maturity"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -656,8 +655,8 @@
           "Name": "maturity"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -709,8 +708,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -758,8 +757,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -807,8 +806,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -856,8 +855,8 @@
           "Name": "viscosity"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dynamic%20viscosity:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -905,8 +904,8 @@
           "Name": "permeability"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:permeability%20rock:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -954,8 +953,8 @@
           "Name": "permeability"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:permeability%20rock:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -1003,8 +1002,8 @@
           "Name": "permeability"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:permeability%20rock:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -1047,10 +1046,9 @@
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:69698278-5ad1-4512-bddc-8afed34bc3d8:",
           "Name": "porosity"
         },
-        "RelationshipTargetKind": "Average Porosity",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -1097,10 +1095,9 @@
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:69698278-5ad1-4512-bddc-8afed34bc3d8:",
           "Name": "porosity"
         },
-        "RelationshipTargetKind": "net pay porosity",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -1147,10 +1144,9 @@
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:69698278-5ad1-4512-bddc-8afed34bc3d8:",
           "Name": "porosity"
         },
-        "RelationshipTargetKind": "net reservoir porosity",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -1198,8 +1194,8 @@
           "Name": "porosity"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -1246,10 +1242,9 @@
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e2ec683b-9cfe-4d86-93dc-afc3b175a444:",
           "Name": "compressibility"
         },
-        "RelationshipTargetKind": "rock compressibility",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -1297,8 +1292,8 @@
           "Name": "maturity"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -1350,8 +1345,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -1398,10 +1393,9 @@
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a403d622-68b1-48d7-8b84-1d4e3f54e9ba:",
           "Name": "permeability"
         },
-        "RelationshipTargetKind": "f0cc6a21-1c44-4093-8235-229287329f19",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:permeability%20rock:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -1449,8 +1443,8 @@
           "Name": "vitrinite reflectance"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -1494,8 +1488,8 @@
           "Name": "pressure"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -1539,8 +1533,8 @@
           "Name": "temperature"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:thermodynamic%20temperature:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -1574,8 +1568,8 @@
         "Code": "CarbonDioxideContent",
         "ValueType": "number",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -1619,8 +1613,8 @@
           "Name": "pressure"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -1668,8 +1662,8 @@
           "Name": "saturation"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -1717,12 +1711,12 @@
           "Name": "total organic carbon"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:ChronoStratigraphicHierarchyID",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:StratigraphicColumnRankUnitTypeID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -1741,23 +1735,23 @@
         ]
       },
       "data": {
-        "Name": "Chrono Stratigraphic Hierarchy ID",
+        "Name": "Stratigraphic Column Rank Unit Type ID",
         "NameAlias": [
           {
-            "AliasName": "ChronoStratigraphicHierarchyID",
+            "AliasName": "StratigraphicColumnRankUnitTypeID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "The reference value type defining a column position in a stratigraphic chart, which is ordered by rank. The rank and relative magnitudes of the units in the chronostratigraphic hierarchy are a function of the length of time interval that their rocks extend.",
-        "Code": "ChronoStratigraphicHierarchyID",
+        "Code": "StratigraphicColumnRankUnitTypeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:CompletionType",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:CompletionTypeID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -1776,23 +1770,23 @@
         ]
       },
       "data": {
-        "Name": "Completion Type",
+        "Name": "Completion Type ID",
         "NameAlias": [
           {
-            "AliasName": "CompletionType",
+            "AliasName": "CompletionTypeID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "Well completion is the process of making a well ready for production (or injection) after drilling operations. Completions can be divided into three categories: open hole completions, liner completions, and perforated casing completions.",
-        "Code": "CompletionType",
+        "Code": "CompletionTypeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--IsolatedIntervalType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DepositionMode",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DepositionModeID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -1811,23 +1805,23 @@
         ]
       },
       "data": {
-        "Name": "Deposition Mode",
+        "Name": "Deposition Mode ID",
         "NameAlias": [
           {
-            "AliasName": "DepositionMode",
+            "AliasName": "DepositionModeID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "in RESQML Deposition mode: proportional between top and bottom, parallel to bottom, parallel to top, parallel to another boundary.",
-        "Code": "DepositionMode",
+        "Code": "DepositionModeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--DepositionGeometryType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DevelopmentStage",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DevelopmentStageID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -1846,19 +1840,19 @@
         ]
       },
       "data": {
-        "Name": "Development Stage",
+        "Name": "Development Stage ID",
         "NameAlias": [
           {
-            "AliasName": "DevelopmentStage",
+            "AliasName": "DevelopmentStageID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "Phase of the value chain to which the referring item has been associated with, e.g., Exploration, Field Development, Production or Late Life.",
-        "Code": "DevelopmentStage",
+        "Code": "DevelopmentStageID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--ValueChainStatusType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -1896,12 +1890,12 @@
           "Name": "salinity"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DominantEnvironmentOfDeposition",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DominantEnvironmentOfDepositionID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -1920,19 +1914,19 @@
         ]
       },
       "data": {
-        "Name": "Dominant Environment Of Deposition",
+        "Name": "Dominant Environment Of Deposition ID",
         "NameAlias": [
           {
-            "AliasName": "DominantEnvironmentOfDeposition",
+            "AliasName": "DominantEnvironmentOfDepositionID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "A depositional environment is the accumulation of chemical, biological, and physical properties and processes associated with the deposition of sediments that lead to a distinctive suite of sedimentary rocks. When there are multiple environments of deposition, it is the most volumetrically abundant.",
-        "Code": "DominantEnvironmentOfDeposition",
+        "Code": "DominantEnvironmentOfDepositionID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--DepositionalEnvironment:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -1969,13 +1963,12 @@
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:838b1a9b-2fca-4e2e-aae3-323ef1bc59c7:",
           "Name": "facies type"
         },
-        "RelationshipTargetKind": "facies type",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DominantGeologicalFormation",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DominantGeologicalFormationName",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -1994,22 +1987,22 @@
         ]
       },
       "data": {
-        "Name": "Dominant Geological Formation",
+        "Name": "Dominant Geological Formation Name",
         "NameAlias": [
           {
-            "AliasName": "DominantGeologicalFormation",
+            "AliasName": "DominantGeologicalFormationName",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "Dominant or primary geological formation.",
-        "Code": "DominantGeologicalFormation",
+        "Code": "DominantGeologicalFormationName",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DominantGeologicFormationID",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DominantGeologicalFormationID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -2028,19 +2021,19 @@
         ]
       },
       "data": {
-        "Name": "Dominant Geologic Formation ID",
+        "Name": "Dominant Geological Formation ID",
         "NameAlias": [
           {
-            "AliasName": "DominantGeologicFormationID",
+            "AliasName": "DominantGeologicalFormationID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "Dominant or primary name given to a body of rock having a consistent set of physical (litho-stratigraphic), temporal (chrono-stratigraphic) or fossil (bio-stratigraphic) characteristics that distinguishes it from adjacent bodies of rock, and which occupies a particular position in the layers of rock in a geographical region.",
-        "Code": "DominantGeologicFormationID",
+        "Code": "DominantGeologicalFormationID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--GeologicalFormation:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -2073,9 +2066,9 @@
         "Description": "Description of its physical characteristics visible at outcrop, in hand or core samples, or with low magnification microscopy. Physical characteristics include colour, texture, grain size, and composition.",
         "Code": "DominantLithologyID",
         "ValueType": "string",
-        "RelationshipTargetKind": "litho type",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--LithologyType:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -2109,8 +2102,8 @@
         "Code": "DominantSealLithologyID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--LithologyType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -2144,8 +2137,8 @@
         "Code": "DominantSourceRockLithologyID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--LithologyType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -2178,8 +2171,8 @@
         "Description": "The natural and supplemental drive mechanisms for the recovery of reservoir fluids. The drive mechanism is determined by the sources of energy inherent in a reservoir which force reservoir fluids into a completion.",
         "Code": "DriveMechanism",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -2223,8 +2216,8 @@
           "Name": "height"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -2268,12 +2261,12 @@
           "Name": "formation volume factor"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:FaultCompartmentalization",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:FaultCompartmentalizationID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -2292,23 +2285,23 @@
         ]
       },
       "data": {
-        "Name": "Fault Compartmentalization",
+        "Name": "Fault Compartmentalization ID",
         "NameAlias": [
           {
-            "AliasName": "FaultCompartmentalization",
+            "AliasName": "FaultCompartmentalizationID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "It is an indicator of the degree of Fault Compartmentalization in the reservoir.",
-        "Code": "FaultCompartmentalization",
+        "Code": "FaultCompartmentalizationID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SampleAcquisitionType",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SampleAcquisitionTypeID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -2327,19 +2320,19 @@
         ]
       },
       "data": {
-        "Name": "Sample Acquisition Type",
+        "Name": "Sample Acquisition Type ID",
         "NameAlias": [
           {
-            "AliasName": "SampleAcquisitionType",
+            "AliasName": "SampleAcquisitionTypeID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "Refers to \"where/how\" the sample was captured. Several samples may be taken for the same reservoir at different times and for different purposes. It is to the operators to use this property to indicate the most commonly used method for the specific reservoir.",
-        "Code": "SampleAcquisitionType",
+        "Code": "SampleAcquisitionTypeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--SampleAcquisitionType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -2373,12 +2366,12 @@
         "Code": "GeologicalDuration",
         "ValueType": "number",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:FractureDensity",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:FractureDensityID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -2397,19 +2390,19 @@
         ]
       },
       "data": {
-        "Name": "Fracture Density",
+        "Name": "Fracture Density ID",
         "NameAlias": [
           {
-            "AliasName": "FractureDensity",
+            "AliasName": "FractureDensityID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "It is an indicator of the degree of Fracture density in the reservoir.",
-        "Code": "FractureDensity",
+        "Code": "FractureDensityID",
         "ValueType": "string",
-        "RelationshipTargetKind": "Fracture Density",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -2453,8 +2446,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -2488,8 +2481,8 @@
         "Code": "HydrogenSulphideContent",
         "ValueType": "number",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -2523,12 +2516,12 @@
         "Code": "DominantGasSourceType",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalAge",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalAgeName",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -2547,19 +2540,18 @@
         ]
       },
       "data": {
-        "Name": "Geological Age",
+        "Name": "Geological Age Name",
         "NameAlias": [
           {
-            "AliasName": "GeologicalAge",
+            "AliasName": "GeologicalAgeName",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "Human-friendly label referring to periods of marked change in the processes and events in the entire history of the earth during which a system of rocks formed. Points to specific units in the adopted geological time scale (GTS); for example, the  International Chronostratigraphic Chart.",
-        "Code": "GeologicalAge",
+        "Code": "GeologicalAgeName",
         "ValueType": "string",
-        "RelationshipTargetKind": "Reference Data Entity",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -2592,9 +2584,9 @@
         "Description": "Refers to periods of marked change in the processes and events in the entire history of the earth during which a system of rocks formed. Points to specific units in the adopted geological time scale (GTS); for example, the  International Chronostratigraphic Chart.",
         "Code": "GeologicalAgeID",
         "ValueType": "string",
-        "RelationshipTargetKind": "Reference Data Entity",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--ChronoStratigraphy:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -2646,8 +2638,8 @@
           "Name": "ratio"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -2680,8 +2672,8 @@
         "Description": "Structures in the Earth's crust that have geological causes",
         "Code": "GeologicalStructureID",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -2714,13 +2706,13 @@
         "Description": "Relates to three main type of structure as defined by ResQML caused by deformation in Earth's crust: unconformities, faults and fractures, and folds. We usually think of rocks as being very hard and brittle.",
         "Code": "GeologicalStructureTypeID",
         "ValueType": "string",
-        "RelationshipTargetKind": "tectonic feature type",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--GeologicUnitShapeType:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicConfidence",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicConfidenceID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -2739,19 +2731,19 @@
         ]
       },
       "data": {
-        "Name": "Geologic Confidence",
+        "Name": "Geologic Confidence ID",
         "NameAlias": [
           {
-            "AliasName": "GeologicConfidence",
+            "AliasName": "GeologicConfidenceID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "Confidence of the geological interpretation (based on log data, biostratigraphic data context), different from data quality to quantify the risk for an entire basin,  interval, reservoir segment, or field. Technical Assurance for values which do not have technical assurance defined at this time.",
-        "Code": "GeologicConfidence",
+        "Code": "GeologicConfidenceID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--TechnicalAssuranceType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -2803,12 +2795,12 @@
           "Name": "ratio"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:HCSubType",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:HCSubTypeID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -2827,23 +2819,23 @@
         ]
       },
       "data": {
-        "Name": "Hc Sub Type",
+        "Name": "Hc Sub Type ID",
         "NameAlias": [
           {
-            "AliasName": "HCSubType",
+            "AliasName": "HCSubTypeID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "The types of hydrocarbons present in the reservoir. When there is only one value specified, it represents the dominant hydrocarbon present. When multiple values are specified, the first value represents the dominant hydrocarbon, the next value represents the secondary, and so on.",
-        "Code": "HCSubType",
+        "Code": "HCSubTypeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--WellProductType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:HCType",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:HCTypeID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -2862,23 +2854,23 @@
         ]
       },
       "data": {
-        "Name": "Hc Type",
+        "Name": "Hc Type ID",
         "NameAlias": [
           {
-            "AliasName": "HCType",
+            "AliasName": "HCTypeID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "Use same definition as EstimatedTechnicalVolumes.",
-        "Code": "HCType",
+        "Code": "HCTypeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--WellProductType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:HorizontalHeterogeneity",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:HorizontalHeterogeneityID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -2897,19 +2889,19 @@
         ]
       },
       "data": {
-        "Name": "Horizontal Heterogeneity",
+        "Name": "Horizontal Heterogeneity ID",
         "NameAlias": [
           {
-            "AliasName": "HorizontalHeterogeneity",
+            "AliasName": "HorizontalHeterogeneityID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
-        "Description": "It is an indicator of the degree of Vertical Heterogeneity  across the horizontal section of the reservoir (Comment/question: it can be referred to a text/numerical reference list).",
-        "Code": "HorizontalHeterogeneity",
+        "Description": "It is an indicator of the degree of horizontal heterogeneity  across the horizontal section of the reservoir.",
+        "Code": "HorizontalHeterogeneityID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -2942,8 +2934,8 @@
         "Description": "An overall TRUE/FALSE indication of whether the reservoir is considered to be fractured.",
         "Code": "IsFractured",
         "ValueType": "boolean",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -2976,8 +2968,8 @@
         "Description": "When a fluid pressure is higher than estimated from the normal hydrostatic fluid gradient for a given depth, it is called overpressure (wiki.aapg.org).",
         "Code": "IsOverpressured",
         "ValueType": "boolean",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -3017,8 +3009,8 @@
           }
         ],
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -3052,8 +3044,8 @@
         "Code": "MethaneContent",
         "ValueType": "number",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -3086,8 +3078,8 @@
         "Description": "It is an indicator of the lateral continuity of the reservoir.",
         "Code": "LateralContinuity",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -3121,8 +3113,8 @@
         "Code": "LithoStratigraphicHierarchyID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -3174,8 +3166,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -3208,10 +3200,9 @@
         "Description": "The Net-to-Gross ratio is the total amount of aggregated net within a reservoir/zone/interval calculated by dividing the net by the total gross thickness.",
         "Code": "NetToGrossRatio",
         "ValueType": "number",
-        "RelationshipTargetKind": "net gross thickness ratio",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -3245,8 +3236,8 @@
         "Code": "NitrogenContent",
         "ValueType": "number",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -3290,8 +3281,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -3335,8 +3326,8 @@
           "Name": "api gravity"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20gravity:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -3380,8 +3371,8 @@
           "Name": "height"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -3425,8 +3416,8 @@
           "Name": "formation volume factor"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -3459,8 +3450,8 @@
         "Description": "Oilfield scaling is the\u00a0precipitation\u00a0and accumulation of insoluble crystals (salts) from a mixture of incompatible\u00a0aqueous\u00a0phases in oil processing systems.",
         "Code": "Oil",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -3504,8 +3495,8 @@
           "Name": "mobility"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mobility:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -3557,8 +3548,8 @@
           "Name": "depth"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -3609,10 +3600,9 @@
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4364b378-899a-403a-8401-b06abd4fc0cf:",
           "Name": "depth"
         },
-        "RelationshipTargetKind": "oil water contact depth",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -3655,10 +3645,9 @@
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:",
           "Name": "pressure"
         },
-        "RelationshipTargetKind": "overburden pressure",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -3695,10 +3684,9 @@
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a4f18ed7-fde3-4b91-a84b-ed92d0c0129a:",
           "Name": "pore volume"
         },
-        "RelationshipTargetKind": "pore volume",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -3742,8 +3730,8 @@
           "Name": "pressure"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -3787,8 +3775,8 @@
           "Name": "pressure"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -3822,8 +3810,8 @@
         "Code": "RecoveryFactor",
         "ValueType": "number",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -3867,12 +3855,12 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:ReservoirPlayName",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:ReservoirPlayTypeID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -3891,23 +3879,23 @@
         ]
       },
       "data": {
-        "Name": "Reservoir Play Name",
+        "Name": "Reservoir Play Type ID",
         "NameAlias": [
           {
-            "AliasName": "ReservoirPlayName",
+            "AliasName": "ReservoirPlayTypeID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "A named area that likely contains a combination of certain geological factors making it prospective for mineral exploration. It is often considered to be a set of prospects with a common set of characteristics.",
-        "Code": "ReservoirPlayName",
+        "Code": "ReservoirPlayTypeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--PlayType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:ReservoirQuality",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:ReservoirQualityID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -3926,23 +3914,23 @@
         ]
       },
       "data": {
-        "Name": "Reservoir Quality",
+        "Name": "Reservoir Quality ID",
         "NameAlias": [
           {
-            "AliasName": "ReservoirQuality",
+            "AliasName": "ReservoirQualityID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "The quality of a reservoir is defined by its hydrocarbon storage capacity and deliverability.",
-        "Code": "ReservoirQuality",
+        "Code": "ReservoirQualityID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:ReservoirTectonicSettingType",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:ReservoirTectonicSettingTypeID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -3961,23 +3949,23 @@
         ]
       },
       "data": {
-        "Name": "Reservoir Tectonic Setting Type",
+        "Name": "Reservoir Tectonic Setting Type ID",
         "NameAlias": [
           {
-            "AliasName": "ReservoirTectonicSettingType",
+            "AliasName": "ReservoirTectonicSettingTypeID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "Tectonic setting refers to the different tectonic conditions present at a particular location and time on Earth. It describes whether somewhere is near a tectonic plate boundary or in a more interior position on the plate.",
-        "Code": "ReservoirTectonicSettingType",
+        "Code": "ReservoirTectonicSettingTypeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--TectonicSettingType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:ReservoirTectonicStressRegime",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:ReservoirTectonicStressRegimeID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -3996,19 +3984,19 @@
         ]
       },
       "data": {
-        "Name": "Reservoir Tectonic Stress Regime",
+        "Name": "Reservoir Tectonic Stress Regime ID",
         "NameAlias": [
           {
-            "AliasName": "ReservoirTectonicStressRegime",
+            "AliasName": "ReservoirTectonicStressRegimeID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "The stress regime relates to tectonic kinematics and is an expression of the relative magnitudes of the stresses acting on the rocks, including reservoirs.",
-        "Code": "ReservoirTectonicStressRegime",
+        "Code": "ReservoirTectonicStressRegimeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--TectonicSettingType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -4052,8 +4040,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -4097,8 +4085,8 @@
           "Name": "pressure"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -4142,8 +4130,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -4177,12 +4165,12 @@
         "Code": "SealDepositionalTectonicSettingType",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--TectonicSettingType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SealGeologicalAge",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SealGeologicalAgeName",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -4201,18 +4189,18 @@
         ]
       },
       "data": {
-        "Name": "Seal Geological Age",
+        "Name": "Seal Geological Age Name",
         "NameAlias": [
           {
-            "AliasName": "SealGeologicalAge",
+            "AliasName": "SealGeologicalAgeName",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "Human friendly label for the geologic age of the seal.",
-        "Code": "SealGeologicalAge",
+        "Code": "SealGeologicalAgeName",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -4246,8 +4234,8 @@
         "Code": "SealGeologicalAgeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--ChronoStratigraphy:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -4281,12 +4269,12 @@
         "Code": "SedimentationRate",
         "ValueType": "number",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SealType",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SealTypeID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -4305,23 +4293,23 @@
         ]
       },
       "data": {
-        "Name": "Seal Type",
+        "Name": "Seal Type ID",
         "NameAlias": [
           {
-            "AliasName": "SealType",
+            "AliasName": "SealTypeID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "The type of the seal for the reservoir",
-        "Code": "SealType",
+        "Code": "SealTypeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--LithologyType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SecondaryEnvironmentOfDeposition",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SecondaryEnvironmentOfDepositionID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -4340,19 +4328,19 @@
         ]
       },
       "data": {
-        "Name": "Secondary Environment Of Deposition",
+        "Name": "Secondary Environment Of Deposition ID",
         "NameAlias": [
           {
-            "AliasName": "SecondaryEnvironmentOfDeposition",
+            "AliasName": "SecondaryEnvironmentOfDepositionID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "A depositional environment is the accumulation of chemical, biological, and physical properties and processes associated with the deposition of sediments that lead to a distinctive suite of sedimentary rocks. When there are multiple environments of deposition, it is the second most volumetrically abundant.",
-        "Code": "SecondaryEnvironmentOfDeposition",
+        "Code": "SecondaryEnvironmentOfDepositionID",
         "ValueType": "string",
-        "RelationshipTargetKind": "Reference Data Entity",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--DepositionalSubEnvironment:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -4385,10 +4373,9 @@
         "Description": "the average velocity of propagation of elastic waves in a particular rock.",
         "Code": "SeismicVelocity",
         "ValueType": "number",
-        "RelationshipTargetKind": "avg seismic velocity",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20time:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -4432,8 +4419,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -4466,8 +4453,8 @@
         "Description": "SEPM (Society for Sedimentary Geology) formalized hierarchy of scales.",
         "Code": "SequenceStratigraphicScale",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -4515,12 +4502,12 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SourceRockDepositionalTectonicSettingType",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SourceRockDepositionalTectonicSettingTypeID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -4539,23 +4526,23 @@
         ]
       },
       "data": {
-        "Name": "Source Rock Depositional Tectonic Setting Type",
+        "Name": "Source Rock Depositional Tectonic Setting Type ID",
         "NameAlias": [
           {
-            "AliasName": "SourceRockDepositionalTectonicSettingType",
+            "AliasName": "SourceRockDepositionalTectonicSettingTypeID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "Tectonic setting refers to the different tectonic conditions present at a particular location and time on Earth.",
-        "Code": "SourceRockDepositionalTectonicSettingType",
+        "Code": "SourceRockDepositionalTectonicSettingTypeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--TectonicSettingType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SourceRockGeologicalAge",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SourceRockGeologicalAgeName",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -4574,18 +4561,18 @@
         ]
       },
       "data": {
-        "Name": "Source Rock Geological Age",
+        "Name": "Source Rock Geological Age Name",
         "NameAlias": [
           {
-            "AliasName": "SourceRockGeologicalAge",
+            "AliasName": "SourceRockGeologicalAgeName",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "Human friendly label for the geologic age of the source rock.",
-        "Code": "SourceRockGeologicalAge",
+        "Code": "SourceRockGeologicalAgeName",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -4619,12 +4606,12 @@
         "Code": "SourceRockGeologicalAgeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--ChronoStratigraphy:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:PrimarySourceRockKerogenType",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:PrimarySourceRockKerogenTypeID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -4643,23 +4630,23 @@
         ]
       },
       "data": {
-        "Name": "Primary Source Rock Kerogen Type",
+        "Name": "Primary Source Rock Kerogen Type ID",
         "NameAlias": [
           {
-            "AliasName": "PrimarySourceRockKerogenType",
+            "AliasName": "PrimarySourceRockKerogenTypeID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "The main type of kerogen present in a particular rock formation. It depends of the type of organic material that was originally present and also on the degree of heat and pressure it has been subjected to, and the length of time the geological processes ran. Company can decide use if by average or as detailed as needed.",
-        "Code": "PrimarySourceRockKerogenType",
+        "Code": "PrimarySourceRockKerogenTypeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--KerogenType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SecondarySourceRockKerogenType",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SecondarySourceRockKerogenTypeID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -4678,19 +4665,19 @@
         ]
       },
       "data": {
-        "Name": "Secondary Source Rock Kerogen Type",
+        "Name": "Secondary Source Rock Kerogen Type ID",
         "NameAlias": [
           {
-            "AliasName": "SecondarySourceRockKerogenType",
+            "AliasName": "SecondarySourceRockKerogenTypeID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "The secondary type of kerogen present in a particular rock formation. It depends of the type of organic material that was originally present and also on the degree of heat and pressure it has been subjected to, and the length of time the geological processes ran. Company can decide use if by average or as detailed as needed.",
-        "Code": "SecondarySourceRockKerogenType",
+        "Code": "SecondarySourceRockKerogenTypeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--KerogenType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -4724,8 +4711,8 @@
         "Code": "SulphurContent",
         "ValueType": "number",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -4758,8 +4745,9 @@
         "Description": "includes Chrono, litho, bio classifications.",
         "Code": "StratigraphicUnitID",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "RelationshipTargetKind": "osdu:wks:work-product-component--StratigraphicUnitInterpretation:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -4803,8 +4791,8 @@
           "Name": "temperature"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:thermodynamic%20temperature:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -4847,14 +4835,13 @@
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:08260920-c22a-4000-af25-60a8f28e19f7:",
           "Name": "temperature"
         },
-        "RelationshipTargetKind": "formation temperature",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:thermodynamic%20temperature:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:TertiaryEnvironmentOfDeposition",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:TertiaryEnvironmentOfDepositionID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -4873,19 +4860,19 @@
         ]
       },
       "data": {
-        "Name": "Tertiary Environment Of Deposition",
+        "Name": "Tertiary Environment Of Deposition ID",
         "NameAlias": [
           {
-            "AliasName": "TertiaryEnvironmentOfDeposition",
+            "AliasName": "TertiaryEnvironmentOfDepositionID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "A depositional environment is the accumulation of chemical, biological, and physical properties and processes associated with the deposition of sediments that lead to a distinctive suite of sedimentary rocks. When there are multiple environments of deposition, it is the third most volumetrically abundant.",
-        "Code": "TertiaryEnvironmentOfDeposition",
+        "Code": "TertiaryEnvironmentOfDepositionID",
         "ValueType": "string",
-        "RelationshipTargetKind": "Reference Data Entity",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--DepositionalSubEnvironment:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -4933,8 +4920,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -4982,8 +4969,8 @@
           "Name": "volume"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -5027,8 +5014,8 @@
           }
         ],
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -5076,8 +5063,8 @@
           "Name": "pore volume"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -5110,8 +5097,8 @@
         "Description": "Trapping is the mechanism by which migration of oil and gas is stopped such that an accumulation of these fluids occurs. The different mechanisms prevent the upward migration of oil and natural gas up through the reservoir rock.",
         "Code": "TrappingMechanism",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -5155,8 +5142,8 @@
           "Name": "total organic carbon"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -5204,12 +5191,12 @@
           "Name": "depth"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:VerticalConnectivity",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:VerticalConnectivityID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -5228,23 +5215,23 @@
         ]
       },
       "data": {
-        "Name": "Vertical Connectivity",
+        "Name": "Vertical Connectivity ID",
         "NameAlias": [
           {
-            "AliasName": "VerticalConnectivity",
+            "AliasName": "VerticalConnectivityID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "It is an indicator of the  degree of vertical communication between reservoirs compartments.",
-        "Code": "VerticalConnectivity",
+        "Code": "VerticalConnectivityID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:VerticalHeterogeneity",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:VerticalHeterogeneityID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -5263,19 +5250,19 @@
         ]
       },
       "data": {
-        "Name": "Vertical Heterogeneity",
+        "Name": "Vertical Heterogeneity ID",
         "NameAlias": [
           {
-            "AliasName": "VerticalHeterogeneity",
+            "AliasName": "VerticalHeterogeneityID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
-        "Description": "It is an indicator of the degree of Vertical Heterogeneity across the vertical section of the reservoir. The P is used as a statistical measure of the Test of Homogeneity.",
-        "Code": "VerticalHeterogeneity",
+        "Description": "It is an indicator of the degree of Vertical Heterogeneity across the vertical section of the reservoir.",
+        "Code": "VerticalHeterogeneityID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -5323,8 +5310,8 @@
           "Name": "depth"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -5358,8 +5345,8 @@
         "Code": "WaxContent",
         "ValueType": "number",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 1a960411.",
-        "CommitDate": "2023-12-16T18:18:57+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     },
     {
@@ -5407,8 +5394,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA ece17e82.",
-        "CommitDate": "2023-12-08T17:43:47+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+        "CommitDate": "2023-12-20T11:19:49+00:00"
       }
     }
   ]
