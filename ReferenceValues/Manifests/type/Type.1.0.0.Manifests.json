@@ -8685,6 +8685,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:HydrocarbonSealType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "HydrocarbonSealType",
+        "Description": "A classification of hydrocarbon seals based on their geological characteristics and sealing mechanisms. A hydrocarbon seal is a geological barrier that prevents the upward migration of hydrocarbons (such as oil and gas) from a subsurface reservoir.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/HydrocarbonSealType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--HydrocarbonSealType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:IjkCellFace",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -12423,6 +12460,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:ReservoirDriveMechanismType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ReservoirDriveMechanismType",
+        "Description": "A reservoir drive mechanism refers to the energy source that helps displace hydrocarbons from a subsurface reservoir and push them toward the production well. The drive mechanism is crucial for designing effective reservoir management strategies and optimizing hydrocarbon recovery.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirDriveMechanismType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ReservoirDriveMechanismType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:ReservoirEstimatedVolumePropertyType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -12562,6 +12636,43 @@
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
           "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ReservoirTrappingMechanismType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ReservoirTrappingMechanismType",
+        "Description": "A reservoir trapping mechanism refers to the geological processes and conditions that lead to the retention of hydrocarbons (oil and gas) within a subsurface reservoir. The presence of an effective trapping mechanism enhances the chances of discovering and exploiting economically viable hydrocarbon reserves.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirTrappingMechanismType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ReservoirTrappingMechanismType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
