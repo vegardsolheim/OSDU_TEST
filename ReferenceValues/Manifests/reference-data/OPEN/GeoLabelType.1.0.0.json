@@ -2142,7 +2142,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DriveMechanism",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DriveMechanismID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -2161,18 +2161,19 @@
         ]
       },
       "data": {
-        "Name": "Drive Mechanism",
+        "Name": "Drive Mechanism ID",
         "NameAlias": [
           {
-            "AliasName": "DriveMechanism",
+            "AliasName": "DriveMechanismID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "The natural and supplemental drive mechanisms for the recovery of reservoir fluids. The drive mechanism is determined by the sources of energy inherent in a reservoir which force reservoir fluids into a completion.",
-        "Code": "DriveMechanism",
+        "Code": "DriveMechanismID",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--ReservoirDriveMechanismType:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5ebac952.",
+        "CommitDate": "2023-12-20T16:23:30+00:00"
       }
     },
     {
@@ -4135,7 +4136,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SealDepositionalTectonicSettingType",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SealDepositionalTectonicSettingTypeID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -4154,19 +4155,19 @@
         ]
       },
       "data": {
-        "Name": "Seal Depositional Tectonic Setting Type",
+        "Name": "Seal Depositional Tectonic Setting Type ID",
         "NameAlias": [
           {
-            "AliasName": "SealDepositionalTectonicSettingType",
+            "AliasName": "SealDepositionalTectonicSettingTypeID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "Tectonic setting refers to the different tectonic conditions present at a particular location and time on Earth.",
-        "Code": "SealDepositionalTectonicSettingType",
+        "Code": "SealDepositionalTectonicSettingTypeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--TectonicSettingType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5ebac952.",
+        "CommitDate": "2023-12-20T16:23:30+00:00"
       }
     },
     {
@@ -4303,9 +4304,9 @@
         "Description": "The type of the seal for the reservoir",
         "Code": "SealTypeID",
         "ValueType": "string",
-        "RelationshipTargetKind": "osdu:wks:reference-data--LithologyType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--HydrocarbonSealType:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5ebac952.",
+        "CommitDate": "2023-12-20T16:23:30+00:00"
       }
     },
     {
@@ -5000,7 +5001,7 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
-        "Description": "Hydrocarbon (HC) column height  is the vertical distance between the Hydrocarbon fluid contact and the crest of the reservoir (Question: which fluid contact).",
+        "Description": "Hydrocarbon (HC) column height  is the vertical distance between the Hydrocarbon fluid contact and the crest of the reservoir.",
         "Code": "HydroCarbon.ColumnHeight.Total",
         "ValueType": "number",
         "FacetIDs": [
@@ -5014,8 +5015,8 @@
           }
         ],
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5ebac952.",
+        "CommitDate": "2023-12-20T16:23:30+00:00"
       }
     },
     {
@@ -5068,7 +5069,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:TrappingMechanism",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:TrappingMechanismID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -5087,18 +5088,19 @@
         ]
       },
       "data": {
-        "Name": "Trapping Mechanism",
+        "Name": "Trapping Mechanism ID",
         "NameAlias": [
           {
-            "AliasName": "TrappingMechanism",
+            "AliasName": "TrappingMechanismID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "Trapping is the mechanism by which migration of oil and gas is stopped such that an accumulation of these fluids occurs. The different mechanisms prevent the upward migration of oil and natural gas up through the reservoir rock.",
-        "Code": "TrappingMechanism",
+        "Code": "TrappingMechanismID",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--ReservoirTrappingMechanismType:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5ebac952.",
+        "CommitDate": "2023-12-20T16:23:30+00:00"
       }
     },
     {

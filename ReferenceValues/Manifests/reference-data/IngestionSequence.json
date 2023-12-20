@@ -843,7 +843,7 @@
     "kind": "reference-data--GeoLabelType:1.0.0",
     "Key": "GeoLabelType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.0.0.json",
-    "LastCommitDate": "2023-12-20T11:19:49+00:00"
+    "LastCommitDate": "2023-12-20T16:23:30+00:00"
   },
   {
     "kind": "reference-data--GeoPoliticalEntityType:1.0.0",
@@ -910,6 +910,12 @@
     "Key": "HeaderKeyName.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/HeaderKeyName.1.0.0.json",
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
+  },
+  {
+    "kind": "reference-data--HydrocarbonSealType:1.0.0",
+    "Key": "HydrocarbonSealType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/HydrocarbonSealType.1.0.0.json",
+    "LastCommitDate": "2023-12-20T15:07:00+00:00"
   },
   {
     "kind": "reference-data--IjkCellFace:1.0.0",
@@ -1488,6 +1494,12 @@
     "LastCommitDate": "2022-11-25T07:57:06+01:00"
   },
   {
+    "kind": "reference-data--ReservoirDriveMechanismType:1.0.0",
+    "Key": "ReservoirDriveMechanismType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ReservoirDriveMechanismType.1.0.0.json",
+    "LastCommitDate": "2023-12-20T15:07:00+00:00"
+  },
+  {
     "kind": "reference-data--ReservoirEstimatedVolumePropertyType:1.0.0",
     "Key": "ReservoirEstimatedVolumePropertyType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ReservoirEstimatedVolumePropertyType.1.0.0.json",
@@ -1510,6 +1522,12 @@
     "Key": "ReservoirStatusType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ReservoirStatusType.1.0.0.json",
     "LastCommitDate": "2023-05-18T15:13:24+00:00"
+  },
+  {
+    "kind": "reference-data--ReservoirTrappingMechanismType:1.0.0",
+    "Key": "ReservoirTrappingMechanismType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ReservoirTrappingMechanismType.1.0.0.json",
+    "LastCommitDate": "2023-12-20T15:07:00+00:00"
   },
   {
     "kind": "reference-data--ReservoirType:1.0.0",
