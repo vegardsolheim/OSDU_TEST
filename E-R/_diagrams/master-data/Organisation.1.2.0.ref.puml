@@ -398,6 +398,7 @@ GrainSizeClassificationScheme  →  NameAlias[].DefinitionOrganisationID
 GravityMagneticAcquisitionPlatform  →  NameAlias[].DefinitionOrganisationID
 GravityMagneticDataAcquisitionType  →  NameAlias[].DefinitionOrganisationID
 HeaderKeyName  →  NameAlias[].DefinitionOrganisationID
+HydrocarbonSealType  →  NameAlias[].DefinitionOrganisationID
 IjkCellFace  →  NameAlias[].DefinitionOrganisationID
 ImageLightingCondition  →  NameAlias[].DefinitionOrganisationID
 InSARApplication  →  NameAlias[].DefinitionOrganisationID
@@ -498,10 +499,12 @@ ReasonTripType  →  NameAlias[].DefinitionOrganisationID
 ReferenceValueUpgradeLookUp  →  NameAlias[].DefinitionOrganisationID
 RepresentationRole  →  NameAlias[].DefinitionOrganisationID
 RepresentationType  →  NameAlias[].DefinitionOrganisationID
+ReservoirDriveMechanismType  →  NameAlias[].DefinitionOrganisationID
 ReservoirEstimatedVolumePropertyType  →  NameAlias[].DefinitionOrganisationID
 ReservoirEstimatedVolumeType  →  NameAlias[].DefinitionOrganisationID
 ReservoirSegmentType  →  NameAlias[].DefinitionOrganisationID
 ReservoirStatusType  →  NameAlias[].DefinitionOrganisationID
+ReservoirTrappingMechanismType  →  NameAlias[].DefinitionOrganisationID
 ReservoirType  →  NameAlias[].DefinitionOrganisationID
 ResourceCurationStatus  →  NameAlias[].DefinitionOrganisationID
 ResourceLifecycleStatus  →  NameAlias[].DefinitionOrganisationID

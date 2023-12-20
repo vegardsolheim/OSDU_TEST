@@ -2596,6 +2596,9 @@
   "osdu:wks:reference-data--HeaderKeyName:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--HydrocarbonSealType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--IjkCellFace:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -2950,6 +2953,9 @@
   "osdu:wks:reference-data--RepresentationType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--ReservoirDriveMechanismType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -2960,6 +2966,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ReservoirStatusType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ReservoirTrappingMechanismType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ReservoirType:1.0.0": {

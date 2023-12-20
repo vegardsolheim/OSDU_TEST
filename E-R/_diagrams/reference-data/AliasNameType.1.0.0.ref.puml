@@ -267,6 +267,7 @@ GrainSizeClassificationScheme  →  NameAlias[].AliasNameTypeID
 GravityMagneticAcquisitionPlatform  →  NameAlias[].AliasNameTypeID
 GravityMagneticDataAcquisitionType  →  NameAlias[].AliasNameTypeID
 HeaderKeyName  →  NameAlias[].AliasNameTypeID
+HydrocarbonSealType  →  NameAlias[].AliasNameTypeID
 IjkCellFace  →  NameAlias[].AliasNameTypeID
 ImageLightingCondition  →  NameAlias[].AliasNameTypeID
 InSARApplication  →  NameAlias[].AliasNameTypeID
@@ -367,10 +368,12 @@ ReasonTripType  →  NameAlias[].AliasNameTypeID
 ReferenceValueUpgradeLookUp  →  NameAlias[].AliasNameTypeID
 RepresentationRole  →  NameAlias[].AliasNameTypeID
 RepresentationType  →  NameAlias[].AliasNameTypeID
+ReservoirDriveMechanismType  →  NameAlias[].AliasNameTypeID
 ReservoirEstimatedVolumePropertyType  →  NameAlias[].AliasNameTypeID
 ReservoirEstimatedVolumeType  →  NameAlias[].AliasNameTypeID
 ReservoirSegmentType  →  NameAlias[].AliasNameTypeID
 ReservoirStatusType  →  NameAlias[].AliasNameTypeID
+ReservoirTrappingMechanismType  →  NameAlias[].AliasNameTypeID
 ReservoirType  →  NameAlias[].AliasNameTypeID
 ResourceCurationStatus  →  NameAlias[].AliasNameTypeID
 ResourceLifecycleStatus  →  NameAlias[].AliasNameTypeID
