@@ -25,8 +25,8 @@
         "Code": "Normal",
         "Description": "Dip-slip fault with hanging wall moving down relative to foot wall.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:55:03+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Code": "Oblique",
         "Description": "A fault with significant motion in strike and dip directions.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:55:03+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Code": "Reverse",
         "Description": "High angle dip-slip fault with hanging wall moving up relative to footwall.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:55:03+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Code": "StrikeSlip",
         "Description": "Fault with lateral slip.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:55:03+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Code": "Thrust",
         "Description": "Low angle dip-slip fault with hanging wall moving up relative to footwall.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:55:03+00:00"
       }
     },
     {
@@ -164,10 +164,10 @@
         "Name": "Strike-slip",
         "Code": "Strikeslip",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"StrikeSlip\" with Name=\"StrikeSlip\" instead. Fault with lateral slip.",
+        "Description": "DEPRECATED: Please use Code=\"StrikeSlip\" with Name=\"Strike-slip\" instead. Fault with lateral slip.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:55:03+00:00"
       }
     }
   ]

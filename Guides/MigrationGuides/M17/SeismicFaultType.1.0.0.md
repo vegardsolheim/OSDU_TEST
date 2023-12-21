@@ -30,7 +30,6 @@ is now governed by PPDM. The description has been changed to _The geological typ
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook SeismicFaultType.1.0.1.xlsx](../../../ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx)
 * [Manifest record SeismicFaultType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicFaultType.1.0.1.json)
 
 [Back to TOC](#TOC)

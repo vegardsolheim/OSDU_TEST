@@ -311,6 +311,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [PerforationIntervalWLSize.1.0.0](../reference-data/PerforationIntervalWLSize.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationPillType.1.0.0](../reference-data/PerforationPillType.1.0.0.md) | allOf | one |  |
 | Included by | [PermeabilityMeasurementType.1.0.0](../reference-data/PermeabilityMeasurementType.1.0.0.md) | allOf | one |  |
+| Included by | [PermeabilityMeasurementType.1.0.1](../reference-data/PermeabilityMeasurementType.1.0.1.md) | allOf | one |  |
 | Included by | [PersonnelOrganisationRole.1.0.0](../reference-data/PersonnelOrganisationRole.1.0.0.md) | allOf | one |  |
 | Included by | [PersonnelServiceType.1.0.0](../reference-data/PersonnelServiceType.1.0.0.md) | allOf | one |  |
 | Included by | [PetroleumSystemElementType.1.0.0](../reference-data/PetroleumSystemElementType.1.0.0.md) | allOf | one |  |
@@ -319,6 +320,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [PlugType.1.0.0](../reference-data/PlugType.1.0.0.md) | allOf | one |  |
 | Included by | [PlugType.1.0.1](../reference-data/PlugType.1.0.1.md) | allOf | one |  |
 | Included by | [PorosityMeasurementType.1.0.0](../reference-data/PorosityMeasurementType.1.0.0.md) | allOf | one |  |
+| Included by | [PorosityMeasurementType.1.0.1](../reference-data/PorosityMeasurementType.1.0.1.md) | allOf | one |  |
 | Included by | [PPFGContextType.1.0.0](../reference-data/PPFGContextType.1.0.0.md) | allOf | one |  |
 | Included by | [PPFGCurveFamily.1.0.0](../reference-data/PPFGCurveFamily.1.0.0.md) | allOf | one |  |
 | Included by | [PPFGCurveLithoType.1.0.0](../reference-data/PPFGCurveLithoType.1.0.0.md) | allOf | one |  |
@@ -383,6 +385,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SampleContainerServiceType.1.0.0](../reference-data/SampleContainerServiceType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleContainerType.1.0.0](../reference-data/SampleContainerType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleOrientationType.1.0.0](../reference-data/SampleOrientationType.1.0.0.md) | allOf | one |  |
+| Included by | [SampleOrientationType.1.0.1](../reference-data/SampleOrientationType.1.0.1.md) | allOf | one |  |
 | Included by | [SampleOriginType.1.0.0](../reference-data/SampleOriginType.1.0.0.md) | allOf | one |  |
 | Included by | [SamplePreparationMethod.1.0.0](../reference-data/SamplePreparationMethod.1.0.0.md) | allOf | one |  |
 | Included by | [SamplePreparationType.1.0.0](../reference-data/SamplePreparationType.1.0.0.md) | allOf | one |  |
@@ -479,6 +482,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [VelocityDirectionType.1.0.0](../reference-data/VelocityDirectionType.1.0.0.md) | allOf | one |  |
 | Included by | [VelocityDirectionType.1.0.1](../reference-data/VelocityDirectionType.1.0.1.md) | allOf | one |  |
 | Included by | [VelocityType.1.0.0](../reference-data/VelocityType.1.0.0.md) | allOf | one |  |
+| Included by | [VelocityType.1.0.1](../reference-data/VelocityType.1.0.1.md) | allOf | one |  |
 | Included by | [VerticalMeasurementPath.1.0.0](../reference-data/VerticalMeasurementPath.1.0.0.md) | allOf | one |  |
 | Included by | [VerticalMeasurementPath.1.0.1](../reference-data/VerticalMeasurementPath.1.0.1.md) | allOf | one |  |
 | Included by | [VerticalMeasurementSource.1.0.0](../reference-data/VerticalMeasurementSource.1.0.0.md) | allOf | one |  |

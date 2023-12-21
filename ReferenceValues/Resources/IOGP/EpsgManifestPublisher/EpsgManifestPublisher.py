@@ -67,7 +67,7 @@ class EpsgManifestPublisher(object):
                             help="if 'publish' then read input_manifests_file and publish new or updated manifests using airflow. "
                                  "if 'force_publish', then no check will be done whether Manifest is updated. "
                                  "if 'delete', the record id is read from file './Records/records.csv' for rows marked with 'delete'. "
-                                 "Use the -check method to create the records file in an initial run (showing all records in the OSDU instance).",
+                                 "Use the -check option to create the records file in an initial run (showing all records in the OSDU instance).",
                             default=None)
         parser.add_argument('-input_manifest_file', type=str, metavar='input_file',
                             help="JSON file with a list of CRS and/or CT manifests to be published. "
@@ -90,7 +90,9 @@ class EpsgManifestPublisher(object):
                                  "record ids to file './Records/records.csv'. "
                                  "To delete records from the osdu instance, first run EpsgManifestPublisher with arguments `-operation delete -check`. "
                                  "Then inspect the records file and ensure that all records to be deleted are marked with 'delete' in the csv file. "
-                                 "Then run EpsgManifestPublisher omitting the -check option to actually delete the identified records from the OSDU instance.")
+                                 "Then run EpsgManifestPublisher omitting the -check option to actually delete the identified records from the OSDU instance. "
+                                 "If -check is specified in combination with -operation publish then the Action indicated is None for records that have a newer or equal RevisionDate in OSDU, "
+                                 "Create for those that do not exist in OSDU or are older, and delete for records in OSDU but not in the input manifest file.")
         parser.add_argument('-SRN_NAMESPACE', type=str, metavar='partion_id',
                             help="mandatory for operation publish. "
                                  "Defaults to 'osdu' unless environment variable SRN_NAMESPACE is defined ('NAMESPACE' in the input Manifests). "
@@ -148,7 +150,7 @@ class EpsgManifestPublisher(object):
 
         # Start of main program
         logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
-        logging.info('Start EpsgManifestPublihser.')
+        logging.info('Start EpsgManifestPublisher.')
         logging.info('OSDU URL:        ' + self.url)
         logging.info('Operation:       ' + self.operation)
         logging.info('Check option:    ' + str(self.check))
@@ -164,6 +166,7 @@ class EpsgManifestPublisher(object):
         else:
             logging.error('Exiting. Invalid option for -operation.')
             exit()
+        logging.info('End EpsgManifestPublisher.')
 
     @staticmethod
     def get_kind_value(self):
@@ -268,6 +271,7 @@ class EpsgManifestPublisher(object):
         array_dict = [{}]
         if self.operation == 'force_publish':
             self.publish_crs_ct_data_osdu(self, list_from_ManifestInputFile)
+            logging.info('End EpsgManifestPublisher.')
             exit()
         logging.info('Comparing Input Manifest record_id and Revision Date with the data in OSDU.')
         id_list = []
@@ -321,6 +325,7 @@ class EpsgManifestPublisher(object):
                               'OSDU record has no RevisionDate'))
         for manifest in list_from_ManifestInputFile:
             manifest_from_EpsgManifestGenerator_id_list.append(manifest['id'])
+        # By default set action to "delete" if manifest is not in input list so that they can be removed easily to sync, followed by a force_publish workflow.
         for osdu_crs in osdu_crs_list:
             if osdu_crs.id not in manifest_from_EpsgManifestGenerator_id_list:
                 try:
@@ -330,7 +335,7 @@ class EpsgManifestPublisher(object):
                     osdu_date = datetime.strptime(osdu_date, '%Y-%m-%dT%H:%M:%S').date()
                 array_dict.append(
                     {'Record_Id': osdu_crs.id,
-                     'Action': 'None',
+                     'Action': 'delete',
                      'Name_In_Input_Manifest': '',
                      'Name_In_OSDU': osdu_crs.name,
                      'RevisionDate_In_Input_Manifest': '',
@@ -473,9 +478,9 @@ class EpsgManifestPublisher(object):
         payload = {}
         response = requests.request("POST", url, headers=headers, data=payload)
         if response.status_code == 204:
-            print("... Record deleted successfully: id = " + manifest_id + '\n')
+            print("... INFO: Record deleted successfully: id = " + manifest_id)
         else:
-            print('... Deletion failed :' + json.loads(response.text)['message'] + '\n')
+            print('... ERROR: Deletion failed :' + json.loads(response.text)['message'])
 
     @staticmethod
     def delete_manifest_in_parallel(self):

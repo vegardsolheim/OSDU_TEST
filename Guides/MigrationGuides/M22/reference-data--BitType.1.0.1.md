@@ -25,7 +25,6 @@ Changes between [osdu:wks:reference-data--BitType:1.0.1](../../../E-R/reference-
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook BitType.1.0.2.xlsx](../../../ReferenceValues/Published/BitType.1.0.2.xlsx)
 * [Manifest record BitType.1.0.2.json](../../../ReferenceValues/Manifests/reference-data/OPEN/BitType.1.0.2.json)
 
 [Back to TOC](#TOC)

@@ -11296,14 +11296,14 @@
       },
       "data": {
         "Name": "PermeabilityMeasurementType",
-        "Description": "The kind of permeability measurement applied in, e.g., routine core analysis.",
+        "Description": "The method used in routine core analysis to measure the ability of gas or fluid to flow through a sample.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PermeabilityMeasurementType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PermeabilityMeasurementType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -11555,14 +11555,14 @@
       },
       "data": {
         "Name": "PorosityMeasurementType",
-        "Description": "The kind of porosity measurement applied in, e.g., routine core analysis.",
+        "Description": "The method of porosity measurement used to determine basic rock properties by routine core analysis (RCA) and crushed rock analysis. Not for special core analysis.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PorosityMeasurementType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--PorosityMeasurementType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PorosityMeasurementType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--PorosityMeasurementType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -13368,14 +13368,14 @@
       },
       "data": {
         "Name": "SampleOrientationType",
-        "Description": "The sample orientation direction, which describes the core sample's relationship to the bedding or drilling direction.",
+        "Description": "The orientation of the long axis of a rock sample, relative to the bedding in the source or to the wellbore path.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleOrientationType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--SampleOrientationType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleOrientationType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--SampleOrientationType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -16255,14 +16255,14 @@
       },
       "data": {
         "Name": "VelocityType",
-        "Description": "Name describing the statistic represented by the velocity model such as RMS, Average, Interval, Instantaneous.",
+        "Description": "A descriptive term applied to a seismic velocity to indicate the type of calculation applied to the seismic data.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/VelocityType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--VelocityType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/VelocityType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--VelocityType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",

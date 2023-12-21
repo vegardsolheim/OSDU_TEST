@@ -42,7 +42,6 @@ Changes between [osdu:wks:reference-data--WellboreReason:1.0.0](../../../E-R/ref
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook WellboreReason.1.0.1.xlsx](../../../ReferenceValues/Published/WellboreReason.1.0.1.xlsx)
 * [Manifest record WellboreReason.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/WellboreReason.1.0.1.json)
 
 [Back to TOC](#TOC)
