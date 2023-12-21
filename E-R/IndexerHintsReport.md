@@ -1947,6 +1947,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--PerforationIntervalWLSize:1.0.0](reference-data/PerforationIntervalWLSize.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PerforationPillType:1.0.0](reference-data/PerforationPillType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0](reference-data/PermeabilityMeasurementType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1](reference-data/PermeabilityMeasurementType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PersonnelOrganisationRole:1.0.0](reference-data/PersonnelOrganisationRole.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PersonnelServiceType:1.0.0](reference-data/PersonnelServiceType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PetroleumSystemElementType:1.0.0](reference-data/PetroleumSystemElementType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -1955,6 +1956,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--PlugType:1.0.0](reference-data/PlugType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PlugType:1.0.1](reference-data/PlugType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PorosityMeasurementType:1.0.0](reference-data/PorosityMeasurementType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--PorosityMeasurementType:1.0.1](reference-data/PorosityMeasurementType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PPFGContextType:1.0.0](reference-data/PPFGContextType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PPFGCurveFamily:1.0.0](reference-data/PPFGCurveFamily.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PPFGCurveLithoType:1.0.0](reference-data/PPFGCurveLithoType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -2022,6 +2024,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--SampleContainerServiceType:1.0.0](reference-data/SampleContainerServiceType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SampleContainerType:1.0.0](reference-data/SampleContainerType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SampleOrientationType:1.0.0](reference-data/SampleOrientationType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--SampleOrientationType:1.0.1](reference-data/SampleOrientationType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SampleOriginType:1.0.0](reference-data/SampleOriginType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SamplePreparationMethod:1.0.0](reference-data/SamplePreparationMethod.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SamplePreparationType:1.0.0](reference-data/SamplePreparationType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -2122,6 +2125,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--VelocityDirectionType:1.0.0](reference-data/VelocityDirectionType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--VelocityDirectionType:1.0.1](reference-data/VelocityDirectionType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--VelocityType:1.0.0](reference-data/VelocityType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--VelocityType:1.0.1](reference-data/VelocityType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--VerticalMeasurementPath:1.0.0](reference-data/VerticalMeasurementPath.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--VerticalMeasurementPath:1.0.1](reference-data/VerticalMeasurementPath.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--VerticalMeasurementSource:1.0.0](reference-data/VerticalMeasurementSource.1.0.0.md)|data.NameAlias[]|nested|-|

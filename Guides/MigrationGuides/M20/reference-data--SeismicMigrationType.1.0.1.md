@@ -38,7 +38,6 @@ Changes between [osdu:wks:reference-data--SeismicMigrationType:1.0.1](../../../E
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook SeismicMigrationType.1.0.1.xlsx](../../../ReferenceValues/Published/SeismicMigrationType.1.0.1.xlsx)
 * [Manifest record SeismicMigrationType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicMigrationType.1.0.1.json)
 
 [Back to TOC](#TOC)

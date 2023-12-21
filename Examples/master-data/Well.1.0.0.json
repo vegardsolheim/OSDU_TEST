@@ -233,7 +233,7 @@
         "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
       }
     ],
-    "InterestTypeID": "namespace:reference-data--WellInterestType:Yes:",
+    "InterestTypeID": "namespace:reference-data--WellInterestType:Yes.FinancialNonOperated:",
     "ExtensionProperties": {}
   }
 }

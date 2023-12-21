@@ -26,8 +26,8 @@
         "Description": "A statement reduced to writing and sworn or affirmed before someone who is authorized to administer an oath.",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -55,8 +55,8 @@
         "Description": "A document outlining the transfer of interest between various parties.",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -91,8 +91,8 @@
         "Description": "Proposed expenses for a particular project.",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -126,8 +126,8 @@
         "Code": "CompletionReport",
         "Description": "A completion report is written at the conclusion of specified operations in constructing a well. Regulatory and regional differences impact the details included, but often describe the lithology of the well, the steps taken to construct a wellbore, the results of various analysis and the outcome of the operation.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -154,8 +154,8 @@
         "Code": "Contract",
         "Description": "Documentation agreement between parties",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -182,8 +182,8 @@
         "Code": "CorePhotograph",
         "Description": "High resolution photographs are used as pictorial evidence of the rock structure in a core section.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -210,8 +210,8 @@
         "Code": "Correspondence",
         "Description": "Communications between two parties, emails, written documents",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -238,8 +238,8 @@
         "Code": "DataDump",
         "Description": "Typically logs from tapes, job runs, and other necessary printouts",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -278,8 +278,8 @@
         "Code": "DrillingReport",
         "Description": "Drilling reports are created by field operatives while a well is being drilled. They usually contain details about the equipment in use, the crew on duty, the lithology encountered, and materials used.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -313,8 +313,8 @@
         "Code": "EmergencyResponsePlan",
         "Description": "A document that lays out the plans for emergency response to an physical or environmental incident.  Usually lays out communications, activities, notifications and lines of authority.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -341,8 +341,8 @@
         "Code": "EquipmentSpecifications",
         "Description": "Equipment specifications are written documents or manuals that describe of production capacity, mechanical tolerances, sizes, power requirement, fabrication methods and other details of the equipment.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -369,8 +369,8 @@
         "Code": "FieldNotes",
         "Description": "Field notes are usually organized by time and may be taken during any field operations, and often provide informal descriptions about activities, materials and events.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -397,8 +397,8 @@
         "Code": "FinancialReport",
         "Description": "Report of financial activities of particular projects, entities, or businesses",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -426,8 +426,8 @@
         "Description": "A legal term for any formally executed written document that...expresses a legally enforceable act, process, or contractual duty, obligation, or right...Examples include deed, lease, contract, legislative act.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Legal_instrument",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -454,8 +454,8 @@
         "Code": "Invoice",
         "Description": "A request for payment for a product or service.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -482,8 +482,8 @@
         "Code": "Legislation",
         "Description": "Legislation, often called Acts, are passed by governments to describe what must or must not be done.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -517,8 +517,8 @@
         "Code": "ObserverLog",
         "Description": "The observers log is a document completed during seismic field work.  It records conditions for each energy source (shot point), the recording(s) made and other pertinent information.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -545,8 +545,8 @@
         "Code": "ProductCatalog",
         "Description": "A list and description of products, usually from a specific vendor.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -574,8 +574,8 @@
         "Description": "Document or notice under an agreement that relinquishes to other parties any rights or interests that a party may have in a property. No monetary compensation is involved.",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -602,8 +602,8 @@
         "Code": "Regulations",
         "Description": "Regulations are laws that control the way that a business can operate, or a group of laws considered together. Regulations specify how legislation or Acts are enacted.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -630,8 +630,8 @@
         "Code": "RegulatoryGuide",
         "Description": "Regulatory guides are developed by regulators to assist in consistent fulfillment of regulations using structured or organized methods.  Regulatory guides usually provide the most detailed descriptions of regulatory requirements.  These are based on current legislation and are subject to change.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -658,8 +658,8 @@
         "Code": "Report",
         "Description": "Processing, interpretation, geological reports",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -686,8 +686,8 @@
         "Code": "SafetyMeetingReport",
         "Description": "A report about a daily or weekly safety meeting that covers attendance, schedules, current events or incidents, and action items.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -714,8 +714,8 @@
         "Code": "SampleAnalysisReport",
         "Description": "Laboratory analysis of solid, liquid or gaseous materials are provided in a report describing methods and results. The data may be presented as lists or charts and may be in proprietary format or PDF.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -742,8 +742,8 @@
         "Code": "ServiceCatalog",
         "Description": "A list and description of services, usually from a specific vendor.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -770,8 +770,8 @@
         "Code": "ShippingRecord",
         "Description": "Shipping transmittal, courier documents",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     },
     {
@@ -798,8 +798,8 @@
         "Code": "Workflow",
         "Description": "Processing workflow",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/DocumentType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:56:50+00:00"
       }
     }
   ]

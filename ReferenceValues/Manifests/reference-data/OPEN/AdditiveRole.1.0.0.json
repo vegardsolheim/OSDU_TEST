@@ -25,8 +25,8 @@
         "Code": "Accelerator",
         "Description": "A chemical that speeds up the rate of a reaction, especially in cement.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Code": "AcidCrosslinker",
         "Description": "An acid that promotes a connection between polymer resin chains.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Code": "AcidEmulsifier",
         "Description": "An acid that encourages the suspension of one liquid in another.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -110,8 +110,8 @@
         "Description": "An acid that increases the viscosity of a liquid.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -139,8 +139,8 @@
         "Description": "An acid that slows a reaction between a reactive fluid and a material.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -168,8 +168,8 @@
         "Description": "A substance that starts or accelerates a chemical reaction.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -196,8 +196,8 @@
         "Code": "AnionicSurfactant",
         "Description": "A chemical that modifies the surface tension of a liquid.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -224,8 +224,8 @@
         "Code": "AntiGelation",
         "Description": "A substance that prevents or retards the formation of a gel.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -252,8 +252,8 @@
         "Code": "Antistatic",
         "Description": "A substance that reduces or eliminates the buildup of static electricity.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -280,8 +280,8 @@
         "Code": "Antifoam",
         "Description": "A material that destabilizes a foam.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -309,8 +309,8 @@
         "Description": "A material that lowers the freezing point of a liquid.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -345,8 +345,8 @@
         "Description": "A material that prevents the movement of gas during the setting of cement.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -373,8 +373,8 @@
         "Code": "AntiGelling",
         "Description": "A material that stabilizes the viscosity of a liquid by preventing the formation of a gel.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -401,8 +401,8 @@
         "Code": "AntiSettling",
         "Description": "A substance that prevents or retards the gravity separation of a solid from a liquid.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -430,8 +430,8 @@
         "Description": "A surfactant used to prevent the formation of sludge, an emulsion very high in solids.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -465,8 +465,8 @@
         "Code": "Biocide",
         "Description": "A chemical or treatment that kills bacteria.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -493,8 +493,8 @@
         "Code": "BlendedSurfactant",
         "Description": "A combination of additives to change the surface tension of a liquid.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -521,8 +521,8 @@
         "Code": "BondAccelerator",
         "Description": "A substance that reduces the reaction time for materials to bond together, especially in cement.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -549,8 +549,8 @@
         "Code": "BondingAgent",
         "Description": "A substance that induces materials to bond together, especially in cement.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -578,8 +578,8 @@
         "Description": "A substance that stimulates the breakdown of the structure of a gel.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -606,8 +606,8 @@
         "Code": "CationicSurfactant",
         "Description": "A substance with a positive charge that changes the surface tension of a liquid.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -642,8 +642,8 @@
         "Description": "A substance that prevents or slows the precipitation of iron. In the oil field, chelating agents are used in stimulation treatments and for cleaning surface facilities.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -671,8 +671,8 @@
         "Description": "A substance used to track the flow path of a fluid.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -699,8 +699,8 @@
         "Code": "ClayDispersant",
         "Description": "A substance that aids in breaking up a mass of clay particles.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -735,8 +735,8 @@
         "Description": "A substance to inhibit the movement or swelling of clay minerals.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -764,8 +764,8 @@
         "Description": "A substance to increase the conductivity of fractures in the reservoir.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -792,8 +792,8 @@
         "Code": "CorrosionInhibitor",
         "Description": "A substance to prevent or slow down the reaction of a metal with a fluid.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -821,8 +821,8 @@
         "Description": "A substance to increase the viscosity of a polymer gel.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -849,8 +849,8 @@
         "Code": "Defoamer",
         "Description": "A chemical that reduces the stability of the bubble skin in a foam and cause the foam to break.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -878,8 +878,8 @@
         "Description": "A substance that causes the separation of oil from water.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -907,8 +907,8 @@
         "Description": "A substance added to a fluid to enable the remote detection of the fluid location or flow path.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -936,8 +936,8 @@
         "Description": "A substance that aids in breaking up a mass of particles, bubbles or droplets.",
         "AttributionPublication": "https://petrowiki.spe.org/Glossary:Dispersant",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -965,8 +965,8 @@
         "Description": "A material that forces acid to enter another zone by having a higher viscosity or building a filter cake.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -993,8 +993,8 @@
         "Code": "Emulsifier",
         "Description": "A substance that creates or stabilizes an emulsion.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1029,8 +1029,8 @@
         "Description": "A substance in pill form that stays with the polymer and helps break the mud cake.",
         "AttributionPublication": "https://petrowiki.spe.org/Glossary:Encapsulated_breaker",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1057,8 +1057,8 @@
         "Code": "Energizer",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1092,8 +1092,8 @@
         "Code": "Expansion",
         "Description": "developed to reduce and compensate the hydraulic shrinkage of cement",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1120,8 +1120,8 @@
         "Code": "Extender",
         "Description": "A substance that decreasing the density of a cement slurry.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1149,8 +1149,8 @@
         "Description": "A chemical that keeps fine particles in suspension in a liquid.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1177,8 +1177,8 @@
         "Code": "FlowEnhancer",
         "Description": "A substance that improves the rate of flow of a liquid.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1205,8 +1205,8 @@
         "Code": "FluidLoss",
         "Description": "A substance that reduces the transfer of drilling fluid into the rock.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1233,8 +1233,8 @@
         "Code": "FoamingAgent",
         "Description": "A substance that encourages an emulsion, being the suspension of a gas in a liquid.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1261,8 +1261,8 @@
         "Code": "FormationSealer",
         "Description": "A substance that improves the ability of a fluid to close a formation zone, thereby preventing lost circulation or improving zone abandonment.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1289,8 +1289,8 @@
         "Code": "FreeWaterControl",
         "Description": "An additive to the cement slurry to address the potential problem of particle sedimentation.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1318,8 +1318,8 @@
         "Description": "Dispersants, also known as friction reducers, are used extensively in cement slurries to improve the rheological properties that relate to the flow behavior of the slurry",
         "AttributionPublication": "https://petrowiki.spe.org/Glossary:Friction_reducer",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1346,8 +1346,8 @@
         "Code": "GasHydrateControl",
         "Description": "A substance to reduce or prevent the occurrence of gas hydrates in a flow line.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1374,8 +1374,8 @@
         "Code": "GasMigration",
         "Description": "Primarily used as an additive in a cement slurry",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1402,8 +1402,8 @@
         "Code": "GelStabilizer",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1430,8 +1430,8 @@
         "Code": "Gellant",
         "Description": "A substance that increases the viscosity of a liquid.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1459,8 +1459,8 @@
         "Description": "A material that takes H2S out of solution or the flow stream.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1488,8 +1488,8 @@
         "Description": "A chemical that control the precipitation of iron from solution.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1516,8 +1516,8 @@
         "Code": "Lightweight",
         "Description": "A substance that decreasing the density of a cement slurry.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1544,8 +1544,8 @@
         "Code": "LiquidExtender",
         "Description": "A substance that decreasing the density of a liquid.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1571,8 +1571,8 @@
         "Name": "Lost circulation",
         "Code": "LostCirculation",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1600,8 +1600,8 @@
         "Description": "A material that reduces torque and drag.",
         "AttributionPublication": "https://petrowiki.spe.org/Glossary:Lubricants",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1627,8 +1627,8 @@
         "Name": "Mixing Fluid",
         "Code": "MixingFluid",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1656,8 +1656,8 @@
         "Description": "A substance that changes the compressibility of a liquid.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1685,8 +1685,8 @@
         "Description": "Is this about naphthalene balls or \"mothballing\" as in preserving equipment for future reactivation?",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1720,8 +1720,8 @@
         "Code": "MudAcid",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1748,8 +1748,8 @@
         "Code": "NonemulsifiedIronControl",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1777,8 +1777,8 @@
         "Description": "A surfactant to inhibit the emulsion tendency of a treatment fluid with residual oil in the formation.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1806,8 +1806,8 @@
         "Description": "A chemical that modifies the surface tension of a liquid.",
         "AttributionPublication": "https://petrowiki.spe.org/Glossary:Nonionic_surfactant",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1835,8 +1835,8 @@
         "Description": "A substance that imparts an odor to natural gas.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1863,8 +1863,8 @@
         "Code": "Oxidizer",
         "Description": "A water treatment reactant to oxidize or release oxygen.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1899,8 +1899,8 @@
         "Description": "A chemical to remove dissolved oxygen from water-flow streams.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1935,8 +1935,8 @@
         "Description": "A substance to keep the pH of a liquid within the desired range.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1963,8 +1963,8 @@
         "Code": "Preflush",
         "Description": "A substance to dissolve carbonate or to displace and isolate incompatible formation fluids.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -1991,8 +1991,8 @@
         "Code": "ProppantTransport",
         "Description": "A proppant transport additive is used to adjust the viscosity or other property of the transport fluid.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -2020,8 +2020,8 @@
         "Description": "A radioactive substance added to a fluid to enable the remote detection of the fluid location or flow path.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -2049,8 +2049,8 @@
         "Description": "A catalyst for setting resin.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -2077,8 +2077,8 @@
         "Code": "Retarder",
         "Description": "A chemical that slows a reaction, such as the set time of cement.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -2105,8 +2105,8 @@
         "Code": "ScaleInhibitor",
         "Description": "A substance that prevents the formation of iron scale.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -2134,8 +2134,8 @@
         "Description": "A substance that encourages the setting of cement.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -2163,8 +2163,8 @@
         "Description": "In the context of pumping, a spacer is a fluid used between two fluids to prevent contamination.",
         "AttributionPublication": "https://petrowiki.spe.org/Glossary:Spacer",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -2192,8 +2192,8 @@
         "Description": "A chemical or physical effect that prevents separation of two or more, normally immiscible phases.",
         "AttributionPublication": "https://petrowiki.spe.org/Glossary:Emulsion_stabilizer",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -2220,8 +2220,8 @@
         "Code": "SulfideInhibitor",
         "Description": "A chemical that reduces or prevents the formation of iron sulfide scale.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -2255,8 +2255,8 @@
         "Code": "Surfactant",
         "Description": "A chemical that modifies the surface tension of a liquid.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -2283,8 +2283,8 @@
         "Code": "SuspendingAgent",
         "Description": "A surfactant used in acid-treating solutions and fracturing fluids to suspend insoluble fines.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -2312,8 +2312,8 @@
         "Description": "A substance that reduces the degradation of polymers at higher thermal conditions. It stabilizes the polymer not the temperature.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -2341,8 +2341,8 @@
         "Description": "A substance to increase the tensile strength of a fluid.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -2369,8 +2369,8 @@
         "Code": "Thixotropic",
         "Description": "A substance that changes the thixotropic property of a fluid.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -2397,8 +2397,8 @@
         "Code": "Viscosifier",
         "Description": "A substance that increases the viscosity of a fluid.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -2433,8 +2433,8 @@
         "Description": "A chemical that prevents wax from being deposited in pipes.",
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     },
     {
@@ -2461,8 +2461,8 @@
         "Code": "WeightingAgent",
         "Description": "A substance that increases the density of a fluid.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AdditiveRole.1.0.0.xlsx; commit SHA 0b8d9350.",
-        "CommitDate": "2023-02-08T12:04:16+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T14:02:29+00:00"
       }
     }
   ]

@@ -77,7 +77,6 @@ Changes between [osdu:wks:reference-data--VerticalMeasurementType:1.0.2](../../.
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook VerticalMeasurementType.1.0.2.xlsx](../../../ReferenceValues/Published/VerticalMeasurementType.1.0.2.xlsx)
 * [Manifest record VerticalMeasurementType.1.0.2.json](../../../ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementType.1.0.2.json)
 
 [Back to TOC](#TOC)

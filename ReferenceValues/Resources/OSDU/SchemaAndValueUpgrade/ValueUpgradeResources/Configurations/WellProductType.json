@@ -1,0 +1,23 @@
+{
+  "{{NAMESPACE}}:reference-data--WellProductType:NonHydrocarbon.Air:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellProductType:NonHydrocarbonGas.Air:"
+  },
+  "{{NAMESPACE}}:reference-data--WellProductType:NonHydrocarbon.CarbonDioxide:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellProductType:NonHydrocarbonGas.CarbonDioxide:"
+  },
+  "{{NAMESPACE}}:reference-data--WellProductType:NonHydrocarbon.Helium:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellProductType:NonHydrocarbonGas.Helium:"
+  },
+  "{{NAMESPACE}}:reference-data--WellProductType:NonHydrocarbon.Hydrogen:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellProductType:NonHydrocarbonGas.Hydrogen:"
+  },
+  "{{NAMESPACE}}:reference-data--WellProductType:NonHydrocarbon.HydrogenSulfide:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellProductType:NonHydrocarbonGas.HydrogenSulfide:"
+  },
+  "{{NAMESPACE}}:reference-data--WellProductType:NonHydrocarbon.Nitrogen:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellProductType:NonHydrocarbonGas.Nitrogen:"
+  },
+  "{{NAMESPACE}}:reference-data--WellProductType:NonHydrocarbon.Oxygen:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellProductType:NonHydrocarbonGas.Oxygen:"
+  }
+}

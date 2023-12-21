@@ -1,0 +1,8 @@
+{
+  "{{NAMESPACE}}:reference-data--VelocityType:NMO:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VelocityType:NormalMoveout:"
+  },
+  "{{NAMESPACE}}:reference-data--VelocityType:RMS:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VelocityType:RootMeanSquare:"
+  }
+}
