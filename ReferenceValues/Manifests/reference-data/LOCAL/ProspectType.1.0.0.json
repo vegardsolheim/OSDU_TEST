@@ -33,7 +33,7 @@
         "Description": "Reservoir is convex-upward sequence of porous rocks capped by a seal (impermeable rock).",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -68,7 +68,7 @@
         "Description": "Porous carbonate reservoir behind a reef margin.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -103,7 +103,7 @@
         "Description": "Reservoir is sand beach on a marine margin.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -138,7 +138,7 @@
         "Description": "Reservoir is sand fill in a river channel.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -161,7 +161,7 @@
         ]
       },
       "data": {
-        "Name": "Delta Sand",
+        "Name": "Delta sand",
         "NameAlias": [
           {
             "AliasName": "Delta",
@@ -173,7 +173,7 @@
         "Description": "Reservoir is river deposits at the marine margin.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -196,20 +196,13 @@
         ]
       },
       "data": {
-        "Name": "Fault Imbricate",
-        "NameAlias": [
-          {
-            "AliasName": "Fault Imbricate",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
+        "Name": "Fault imbricate",
         "Code": "StructuralStratigraphic.FaultImbricate",
         "Description": "Porous reservoir capped by top seal and laterally truncated by sealing fault.",
         "AttributionPublication": "https://project.geo.msu.edu/geogmich/pinnacle_reefs_II.html",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -232,19 +225,12 @@
         ]
       },
       "data": {
-        "Name": "Fault Plane",
-        "NameAlias": [
-          {
-            "AliasName": "Fault Plane",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
+        "Name": "Fault plane",
         "Code": "Structural.FaultPlane",
         "Description": "Reservoir is porous rock abutting a sealing fault or non-permeable rock across the fault.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -267,19 +253,12 @@
         ]
       },
       "data": {
-        "Name": "Hybrid Trap",
-        "NameAlias": [
-          {
-            "AliasName": "Hybrid Trap",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
+        "Name": "Hybrid trap",
         "Code": "StructuralStratigraphic.HybridTrap",
         "Description": "Prospect involves more than one trapping constraint.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -305,7 +284,7 @@
         "Name": "Hydrodynamic",
         "NameAlias": [
           {
-            "AliasName": "Hydrodynamic Trap",
+            "AliasName": "Hydrodynamic trap",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
@@ -314,7 +293,7 @@
         "Description": "Hydrocarbons trapped by a flowing aquifer in reservoir.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -349,7 +328,7 @@
         "Description": "Reservoir is porous sand tapering updip into shale.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -372,19 +351,12 @@
         ]
       },
       "data": {
-        "Name": "Pinnacle Reef",
-        "NameAlias": [
-          {
-            "AliasName": "Pinnacle Reef",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
+        "Name": "Pinnacle reef",
         "Code": "Stratigraphic.PinnacleReef",
         "Description": "Isolated carbonate reef in marine shale.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -419,7 +391,7 @@
         "Description": "Porous carbonate reef",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -442,19 +414,12 @@
         ]
       },
       "data": {
-        "Name": "Reef Margin",
-        "NameAlias": [
-          {
-            "AliasName": "Reef Margin",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
+        "Name": "Reef margin",
         "Code": "Stratigraphic.ReefMargin",
         "Description": "Carbonate reef margin with updip and top seals of marine shale",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -477,19 +442,12 @@
         ]
       },
       "data": {
-        "Name": "Salt Dome",
-        "NameAlias": [
-          {
-            "AliasName": "Salt Dome",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
+        "Name": "Salt dome",
         "Code": "Structural.SaltDome",
         "Description": "Porous rocks deformed and sealed by a salt diapir moving upward through the strata.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -512,20 +470,13 @@
         ]
       },
       "data": {
-        "Name": "Sand Bar",
-        "NameAlias": [
-          {
-            "AliasName": "Sand Bar",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
+        "Name": "Sand bar",
         "Code": "Stratigraphic.SandBar",
         "Description": "Reservoir is sand bar deposited in a river.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Petroleum_trap#Stratigraphic_trap",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -560,7 +511,7 @@
         "Description": "Hydrocarbon-bearing shale requiring specialized unconventional completion methods.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -583,19 +534,12 @@
         ]
       },
       "data": {
-        "Name": "Stacked Pay",
-        "NameAlias": [
-          {
-            "AliasName": "Stacked Pay",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
+        "Name": "Stacked pay",
         "Code": "Stratigraphic.StackedPay",
         "Description": "Multiple hydrocarbon reservoir zones in a thick vertical section.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -630,7 +574,7 @@
         "Description": "Reservoir is tilted or deformed porous sediments beneath a salt layer.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -653,19 +597,12 @@
         ]
       },
       "data": {
-        "Name": "Tight Sand",
-        "NameAlias": [
-          {
-            "AliasName": "Tight Sand",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
-          }
-        ],
+        "Name": "Tight sand",
         "Code": "Unconventional.TightSand",
         "Description": "Very low porosity sand requiring specialized unconventional completion methods.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -688,7 +625,7 @@
         ]
       },
       "data": {
-        "Name": "Turbidite Sand",
+        "Name": "Turbidite sand",
         "NameAlias": [
           {
             "AliasName": "Turbidite",
@@ -700,7 +637,7 @@
         "Description": "Reservoir is sand moved by gravity flow down the continental margin and deposited as a sand lens in the basin.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -736,7 +673,7 @@
         "AttributionPublication": "https://en.wikipedia.org/wiki/Petroleum_trap#Salt_dome_trap",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -759,20 +696,20 @@
         ]
       },
       "data": {
-        "Name": "Hybrid Trap",
+        "Name": "Hybrid trap",
         "NameAlias": [
           {
-            "AliasName": "Hybrid Trap",
+            "AliasName": "Hybrid trap",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
         "Code": "StructuralStratigraphic.Hybrid",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"StructuralStratigraphic.Hybrid\" with Name=\"Hybrid Trap\" instead. Prospect involves more than one trapping constraint.",
+        "Description": "DEPRECATED: Please use Code=\"StructuralStratigraphic.HybridTrap\" with Name=\"Hybrid trap\" instead. Prospect involves more than one trapping constraint.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     },
     {
@@ -798,17 +735,17 @@
         "Name": "Hydrodynamic",
         "NameAlias": [
           {
-            "AliasName": "Hydrodynamic Trap",
+            "AliasName": "Hydrodynamic trap",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
         "Code": "Unconventional.Hydrodynamic",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"Unconventional.Hydrodynamic\" with Name=\"Hydrodynamic\" instead. Hydrocarbons trapped by a flowing aquifer in reservoir.",
+        "Description": "DEPRECATED: Please use Code=\"Unconventional.HydrodynamicTrap\" with Name=\"Hydrodynamic\" instead. Hydrocarbons trapped by a flowing aquifer in reservoir.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-09-20T10:53:34+00:00"
+        "CommitDate": "2023-12-20T14:05:30+00:00"
       }
     }
   ]
