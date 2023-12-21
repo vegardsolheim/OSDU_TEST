@@ -25,8 +25,8 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook ReferenceValueUpgradeLookUp.1.0.0.xlsx](../../../ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx)
-* [Manifest record ReferenceValueUpgradeLookUp.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json)
+* &rarr; [Reference value workbook ReferenceValueUpgradeLookUp.1.0.0.xlsx](../../../ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx)
+* &rarr; [Manifest record ReferenceValueUpgradeLookUp.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json)
 
 [Back to TOC](#TOC)
 

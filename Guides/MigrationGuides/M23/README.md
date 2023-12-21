@@ -23,6 +23,7 @@
 * [Content change in osdu:wks:reference-data--PorosityMeasurementType:1.0.0](reference-data--PorosityMeasurementType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ProspectType:1.0.0](reference-data--ProspectType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0](reference-data--QuantitativeAccuracyBand.1.0.0.md)
+* [Content change in osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](reference-data--ReferenceValueUpgradeLookUp.1.0.0.md)
 * [Content change in osdu:wks:reference-data--SampleOrientationType:1.0.0](reference-data--SampleOrientationType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--SeismicEnergySourceType:1.0.1](reference-data--SeismicEnergySourceType.1.0.1.md)
 * [Content change in osdu:wks:reference-data--SeismicFaultType:1.0.1](reference-data--SeismicFaultType.1.0.1.md)
