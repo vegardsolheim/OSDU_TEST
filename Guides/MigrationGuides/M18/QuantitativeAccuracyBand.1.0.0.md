@@ -68,7 +68,6 @@ Changes between [osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0](../../
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook QuantitativeAccuracyBand.1.0.0.xlsx](../../../ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx)
 * [Manifest record QuantitativeAccuracyBand.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/QuantitativeAccuracyBand.1.0.0.json)
 
 [Back to TOC](#TOC)

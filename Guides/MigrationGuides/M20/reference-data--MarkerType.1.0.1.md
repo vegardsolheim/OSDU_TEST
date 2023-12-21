@@ -34,7 +34,6 @@ Changes between [osdu:wks:reference-data--MarkerType:1.0.1](../../../E-R/referen
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook MarkerType.1.0.1.xlsx](../../../ReferenceValues/Published/MarkerType.1.0.1.xlsx)
 * [Manifest record MarkerType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/MarkerType.1.0.1.json)
 
 [Back to TOC](#TOC)

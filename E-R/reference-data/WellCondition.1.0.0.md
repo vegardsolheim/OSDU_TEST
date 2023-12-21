@@ -11,7 +11,7 @@ Condition [Well Condition] is the operational state of a well component relative
 * First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellCondition.1.0.0.xlsx](../../ReferenceValues/Published/WellCondition.1.0.0.xlsx)
+* **Migration Guide (M23)** [`osdu:wks:reference-data--WellCondition:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--WellCondition.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--WellCondition:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--WellCondition.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellCondition.1.0.0.xlsx](../../Proposals/reference-data/schema-WellCondition.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellCondition.1.0.0.json](../../Authoring/reference-data/WellCondition.1.0.0.json)
@@ -131,22 +131,21 @@ Condition [Well Condition] is the operational state of a well component relative
 
 # Reference Values for WellCondition.1.0.0
 
-* Status: Published
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Condition**", PPDM List Name "**Well Condition**", PPDM Table Name "**R_WELL_STATUS**"
   * [PPDM Association "Well_Condition" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Condition)
   * [PPDM Association "Well_Status_Classification" URL _(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellCondition](../../ReferenceValues/Manifests/reference-data/OPEN/WellCondition.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WellCondition.1.0.0.xlsx](../../ReferenceValues/Published/WellCondition.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellCondition:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Active|Active|Active|-|The Active Condition describes a well or component that is fulfilling its Role.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook ReferenceValues/Published/WellCondition.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
-|Inactive.Abandoned|Inactive.Abandoned|Inactive.Abandoned|-|The well or component is permanently incapable of fulfilling its Role.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook ReferenceValues/Published/WellCondition.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
-|Inactive.Idle|Inactive.Idle|Inactive.Idle|-|Idle is an intentional pause in operation that requires regulatory notification. Idle involves closing valves or shutting off pumps that are required to accomplish the Role.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook ReferenceValues/Published/WellCondition.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
-|Inactive.Shutin|Inactive.Shutin|Inactive.Shut in|-|Shut In is an intentional pause in operation that does not require regulatory notification. Shutting in involves closing valves or shutting off pumps that are required to accomplish the Role.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook ReferenceValues/Published/WellCondition.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
-|Inactive|Inactive|Inactive|-|The Inactive Condition describes a well or component that is not fulfilling its Role.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook ReferenceValues/Published/WellCondition.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
+|Active|Active|Active|-|The Active Condition describes a well or component that is fulfilling its Role.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:52:32+00:00|
+|Inactive.Abandoned|Inactive.Abandoned|Abandoned|-|The well or component is permanently incapable of fulfilling its Role.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:52:32+00:00|
+|Inactive.Idle|Inactive.Idle|Idle|-|Idle is an intentional pause in operation that requires regulatory notification. Idle involves closing valves or shutting off pumps that are required to accomplish the Role.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:52:32+00:00|
+|Inactive.Shutin|Inactive.Shutin|Shut in|-|Shut In is an intentional pause in operation that does not require regulatory notification. Shutting in involves closing valves or shutting off pumps that are required to accomplish the Role.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:52:32+00:00|
+|Inactive|Inactive|Inactive|-|The Inactive Condition describes a well or component that is not fulfilling its Role.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:52:32+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -32,8 +32,8 @@
         "Code": "AgencyTrust",
         "Description": "Broker company holds beneficial interest in an agreement acquired for Beneficiary until transfer occurs to Beneficiary.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -67,8 +67,8 @@
         "Code": "AmendingWorkingInterestClarification",
         "Description": "Used to clarify working interests when the chain of title interests in an agreement (e.g. JOA) cannot be accurately determined.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -108,8 +108,8 @@
         "Description": "An assignment of all or part of a person\u2019s interest in a granting instrument relating to an oil or gas concession or part thereof. It is typically used with respect to projects that are in the development and production stage.",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -149,8 +149,8 @@
         "Description": "A party (assignor) assigns all or a portion of its interest, rights and obligations under an agreement to another party (assignee). The remaining parties (commonly referred to as \u2018third parties\u2019) agree to recognize the assignee in place of the assignor and are required to execute the A&N Agreement.",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -184,8 +184,8 @@
         "Code": "AssignmentNovationAmending",
         "Description": "Assigns and novates the interest of the Assignor to the Assignee with all other partners (Third Parties) consenting to the disposition of Assignor's interest to Assignee. Third Party(s) are signatories to this agreement.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -220,8 +220,8 @@
         "Description": "An agreement to support the role of a Common Stream Operator in managing the Product Owner's interest in the streams feeding into and through a production facility like a gas plant.",
         "AttributionPublication": "https://pjva.ca/agreements/summaries/commonstream.php",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -256,8 +256,8 @@
         "Description": "A contract that gives a company the right to operate a specific business within a government's jurisdiction or on another firm's property, subject to particular terms.",
         "AttributionPublication": "https://www.investopedia.com/terms/c/concessionagreement.asp",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -297,8 +297,8 @@
         "Description": "A legal contract or part of a contract between at least two parties that outlines confidential material, knowledge, or information that the parties wish to share with one another for certain purposes, but wish to restrict access to.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Non-disclosure_agreement",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -333,8 +333,8 @@
         "Description": "A contract through which the parties agree not to disclose information covered by the agreement.",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -374,8 +374,8 @@
         "Description": "An agreement that provides for the construction, ownership, and operation of a broad range of facilities.",
         "AttributionPublication": "https://pjva.ca/agreements/summaries/coo.php",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -410,8 +410,8 @@
         "Description": "An agreement covering advisory services for business development, often in a region where the operator is not familiar with the local legislation and business practices.",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -445,8 +445,8 @@
         "Code": "ContractWellOperating",
         "Description": "A contract between a party who has a few producing wells in an area with an operator who is very active in the same area.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -480,8 +480,8 @@
         "Code": "CrossConveyedPooling",
         "Description": "An agreement to combine land to complete a spacing unit for drilling and production whereby each party assigns an interest in its portion of the DSU to the other party.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -516,8 +516,8 @@
         "Description": "An agreement for the exchanges of seismic and well data, including provisions for use and protection of cores/samples. [It may]...provide for partner and NOC rights, and transfer provisions for data following farm-in/outs.",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -551,8 +551,8 @@
         "Code": "DataPurchase",
         "Description": "A type of purchase and sale agreement for data (such as related to wells) in which the buyer is granted non-exclusive use of data delivered by the seller.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -586,8 +586,8 @@
         "Code": "DataRoom",
         "Description": "A company offering an asset for sale grants to potential buyers access to the relevant data subject to terms including confidentiality and time. The data may not be copied or removed from the premises of the offering company.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -621,8 +621,8 @@
         "Code": "DataSubscription",
         "Description": "A type of purchase and sale agreement for data (such as related to wells) in which the buyer is granted non-exclusive use of data delivered periodically by subscription.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -656,8 +656,8 @@
         "Code": "DataTrade",
         "Description": "A type of confidentiality agreement governing the mutual sharing of confidential data between parties.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -696,8 +696,8 @@
         "Code": "DataTransfer",
         "Description": "A type of confidentiality agreement governing the sharing of confidential data.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -736,8 +736,8 @@
         "Code": "DataUse",
         "Description": "A type of confidentiality agreement governing the sharing of confidential data.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -771,8 +771,8 @@
         "Code": "EmulsionWaterHandling",
         "Description": "An arrangement with a Provider to handle/dispose of emulsions and water from the production of oil/gas from well(s) for a fee.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -806,8 +806,8 @@
         "Code": "ExplorationLicense",
         "Description": "A type of tenure agreement whereby a government give private developers certain rights to petroleum and natural gas resources for a period of time and subject to conditions.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -841,8 +841,8 @@
         "Code": "ExplorationPermit",
         "Description": "A type of  tenure agreement whereby a government give private developers certain rights to petroleum and natural gas resources for a period of time and subject to conditions.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -882,8 +882,8 @@
         "Description": "An arrangement whereby an Operator acquires an interest in a lease owned by another Operator.",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -923,8 +923,8 @@
         "Description": "A contract where one party agrees to perform work, usually on the other party\u2019s land holdings, in exchange for an interest in those land holdings.",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -958,8 +958,8 @@
         "Code": "GasHandling",
         "Description": "The operator of facility agrees to accept Substances at the Facility Inlet, handle them and deliver Producer Outlet Substances to the Facility Outlet according to conditions and fees.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -993,8 +993,8 @@
         "Code": "GasProcessing",
         "Description": "A contract for processing raw gas at a facility. The facility operator is paid for it services by the owners of the gas.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1033,8 +1033,8 @@
         "Code": "GasSales",
         "Description": "An exchange of natural gas at a delivery point for a sum of money. GSAs can also occur along multiple points in the value stream.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1068,8 +1068,8 @@
         "Code": "GasStorage",
         "Description": "A gas storage agreement is an exchange of money for the right to store natural gas in a storage facility (typically a depleted salt dome reservoir or water aquifer) over a period of time. It includes payments to the gas storage operator for gas storage services.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1108,8 +1108,8 @@
         "Code": "GasTransportation",
         "Description": "An exchange of pipeline capacity or pipeline transporting services for money. The transporter will typically charge a tariff.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1143,8 +1143,8 @@
         "Code": "HorizontalWellPooling",
         "Description": "An  arrangement for common working interests in a drill spacing unit for a single well with no conveyance. A Production Allocation Unit Agreement (PAUA) or Royalty Allocation Agreement (RAA) may be needed.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1179,8 +1179,8 @@
         "Description": "An enforceable agreement to arbitrate...and a multi-step dispute resolution process that would culminate with arbitration for a binding decision.",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1220,8 +1220,8 @@
         "Description": "An agreement for unitizing two blocks under two separate contracts from the same host government.",
         "AttributionPublication": "https://www.aipn.org/forms/store/ProductFormPublic/unitization-and-unit-operating-agreement-2006",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1261,8 +1261,8 @@
         "Description": "A contract between two or more parties which identifies each party\u2019s interest percentage, appoints an Operator and states how maintenance and future operations will be conducted on the jointly-held lands.",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1297,8 +1297,8 @@
         "Description": "A business arrangement among parties to maximize and enhance the value of jointly-owned assets.",
         "AttributionPublication": "www.pjva.ca",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1332,8 +1332,8 @@
         "Code": "LandLease",
         "Description": "A lease agreement concerned rights to access and use of surface lands.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1367,8 +1367,8 @@
         "Code": "LeaseSharing",
         "Description": "Sharing use of an existing surface lease area to conduct drill, completion, abandonment operations",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1403,8 +1403,8 @@
         "Description": "A supplement to the JOA that sets out rights, obligations and procedures frequently used by companies in the international petroleum industry for discrete lifting of liquid petroleum produced under a granting instrument.",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1444,8 +1444,8 @@
         "Description": "Used for spot sales of LNG and will accommodate transportation by the Buyer or by the Seller.",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1485,8 +1485,8 @@
         "Description": "A non-exclusive License to use the Data solely for the purposes of the Licensee's own business operations and not for any other purpose and not for or on behalf of any third party.",
         "AttributionPublication": "https://cseg.ca/resources/mla",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1520,8 +1520,8 @@
         "Code": "MasterRoadUse",
         "Description": "Grants right to Grantee to use roads owned by the Grantor.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1561,8 +1561,8 @@
         "Description": "The consent given by one company to allow another company access to drive on its roads for the purpose of drilling a well, constructing a pipeline, etc.",
         "AttributionPublication": "https://caplacanada.org/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1602,8 +1602,8 @@
         "Description": "A contract... in which the parties agree to most of the terms that will govern future transactions or future agreements. A master agreement permits the parties to quickly enact future transactions or agreements, negotiating only the points specific to the new transactions.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Master_service_agreement",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1643,8 +1643,8 @@
         "Description": "A type of agreement between two or more parties, indicating an intended common line of action.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Memorandum_of_understanding",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1679,8 +1679,8 @@
         "Description": "An instrument which sets out the terms by which one party leases the right to explore and produce certain minerals within a specific tract or tracts of land.",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1714,8 +1714,8 @@
         "Code": "NaturalGasLease",
         "Description": "Tenure agreements with a government or private mineral right owners (Lessor) give private developers (Lessee) rights to natural gas resources. The agreement is for a period of time (term, usually renewable) and requires exploration or development, and payment of rents and royalties.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1750,8 +1750,8 @@
         "Description": "An agreement to combine land to complete a spacing unit for the drilling and production of petroleum without the ownership of those rights changing in any way.",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1791,8 +1791,8 @@
         "Description": "A legal contract or part of a contract between at least two parties that outlines confidential material, knowledge, or information that the parties wish to share with one another for certain purposes, but wish to restrict access to.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Non-disclosure_agreement",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1832,8 +1832,8 @@
         "Description": "A notice issued by two or more parties where a party assigns all or a portion of its interest, rights and obligations to another party (assignee). The third parties are required to accept such assignment and do not execute the agreement.",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1868,8 +1868,8 @@
         "Description": "A legal contract between two parties whereby, in exchange for a fee, one of the parties has the right but not the obligation to buy or sell a specified item at a specified price, at a specified date.",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1903,8 +1903,8 @@
         "Code": "PadSiteSharing",
         "Description": "An arrangement to share well pads where wells and facilities are not held in common interests, usually to mitigate the environmental footprint and to optimize operating efficiencies.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1938,8 +1938,8 @@
         "Code": "PetroleumNaturalGasLease",
         "Description": "Tenure agreements with a government or private mineral right owners (Lessor) give private developers (Lessee) rights to natural gas resources. The agreement is for a period of time (term, usually renewable) and requires exploration or development, and payment of rents and royalties.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -1973,8 +1973,8 @@
         "Code": "Pooling",
         "Description": "Brings together two or more oil and gas leases covering separately-owned land.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2008,8 +2008,8 @@
         "Code": "ProductionAdministration",
         "Description": "An agreement to allow one company to do the Production Accounting for another company.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2048,8 +2048,8 @@
         "Code": "ProductionSharing",
         "Description": "An agreement between an operator and a government or government agency on how to allocate production.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2089,8 +2089,8 @@
         "Description": "A legal contract or part of a contract between at least two parties that outlines confidential material, knowledge, or information that the parties wish to share with one another for certain purposes, but wish to restrict access to.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Non-disclosure_agreement",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2130,8 +2130,8 @@
         "Description": "The primary legal contract by which companies exchange oil and gas assets (including stock in an oil and gas business entity) for cash, debt, stock, or other assets.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Purchase_and_sale_agreement",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2165,8 +2165,8 @@
         "Code": "RoyaltyAllocationLeaseAmending",
         "Description": "An agreement to divide the production from a particular well among the mineral leases in which it resides.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2206,8 +2206,8 @@
         "Description": "A legal contract between two parties that obligates a transaction between a buyer and a seller... The agreement finalizes the terms and conditions of the sale.",
         "AttributionPublication": "https://www.investopedia.com/terms/s/salesandpurchase.asp",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2242,8 +2242,8 @@
         "Description": "An attachment to the JOA that sets out rights, obligations and procedures frequently used by companies in the international petroleum industry for non-operating parties to second persons with special expertise to the operator, and to charge the joint account for such secondment.",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2277,8 +2277,8 @@
         "Code": "SeismicOption",
         "Description": "Seismic option agreements result from a party obtaining the right to purchase oil and gas interests, conditioned upon the results of a new seismic survey and/or evaluation of existing seismic. Sometimes a cash consideration must be paid for the option.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2312,8 +2312,8 @@
         "Code": "Service",
         "Description": "An agreement covering the provision of services such as advice, information, analysis, maintenance or specialized capability.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2347,8 +2347,8 @@
         "Code": "SharedRightWay",
         "Description": "Provides shared access to a pipeline right of way to conduct operations",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2382,8 +2382,8 @@
         "Code": "SiteSurfaceLease",
         "Description": "Surface owner (Lessor) grants Lessee access to lands required (outlined in red on an attached survey plan) for the purpose of operations",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2417,8 +2417,8 @@
         "Code": "StandAloneRoadUse",
         "Description": "Grants the exclusive right to use all or a portion of Grantor's road as specified.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2453,8 +2453,8 @@
         "Description": "Used by parties that wish to agree to do a study and form a bidding group for the purpose of jointly making a bid for a license or contract in response to the opening of a bidding round.",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2489,8 +2489,8 @@
         "Description": "Addresses the activities associated with the connection of a production source, such as a well, to a third party facility.",
         "AttributionPublication": "https://caplacanada.org/resources/resource-materials/contract",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2525,8 +2525,8 @@
         "Description": "A trust is a right to hold the interest by one party for the benefit of another party.",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2561,8 +2561,8 @@
         "Description": "An operating agreement covering joint operations in shale oil and gas, tight oil and gas, coalbed methane, and any other unconventional production methodologies involving wellbore operations.",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2597,8 +2597,8 @@
         "Description": "An agreement, usually part of an overall joint operating agreement, on the rights of a Non-Operator to obtain Joint Account information from the Operator [including]...the audit procedures [and]...the direct charges the Operator may make to the Joint Account.",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2638,8 +2638,8 @@
         "Description": "An agreement made between the working-interest owners and the Unit Operator providing for the apportionment of costs and liabilities incurred in conducting operations and...such other rights and obligations as they deem appropriate.",
         "AttributionPublication": "https://www.bsee.gov/sites/bsee.gov/files/research-guidance-manuals-or-best-practices/safety/model-unit-agreement-for-exploration.pdf",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2679,8 +2679,8 @@
         "Description": "Unitization conditions and unit operating conditions addressed in one agreement.",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2715,8 +2715,8 @@
         "Description": "Each Party, proportionate to its Working Interest in the Well, acknowledges and agrees that it is liable and responsible for the Well in accordance with the provisions of the Operating Procedure.",
         "AttributionPublication": "https://caplacanada.org/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2754,11 +2754,11 @@
         ],
         "Code": "AssetSalePurchase",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"AssetSaleAndPurchase\" with Name=\"AssetSaleAndPurchase\" instead. An assignment of all or part of a person\u2019s interest in a granting instrument relating to an oil or gas concession or part thereof. It is typically used with respect to projects that are in the development and production stage.",
+        "Description": "DEPRECATED: Please use Code=\"AssetSaleAndPurchase\" with Name=\"Asset Sale and Purchase Agreement\" instead. An assignment of all or part of a person\u2019s interest in a granting instrument relating to an oil or gas concession or part thereof. It is typically used with respect to projects that are in the development and production stage.",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2791,10 +2791,10 @@
         ],
         "Code": "CrossconveyedPooling",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"CrossConveyedPooling\" with Name=\"CrossConveyedPooling\" instead. An agreement to combine land to complete a spacing unit for drilling and production whereby each party assigns an interest in its portion of the DSU to the other party.",
+        "Description": "DEPRECATED: Please use Code=\"CrossConveyedPooling\" with Name=\"Cross-conveyed Pooling Agreement\" instead. An agreement to combine land to complete a spacing unit for drilling and production whereby each party assigns an interest in its portion of the DSU to the other party.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2832,11 +2832,11 @@
         ],
         "Code": "DataLicence",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"MasterDataLicense\" with Name=\"MasterDataLicense\" instead. A non-exclusive License to use the Data solely for the purposes of the Licensee's own business operations and not for any other purpose and not for or on behalf of any third party.",
+        "Description": "DEPRECATED: Please use Code=\"MasterDataLicense\" with Name=\"Master Data License Agreement\" instead. A non-exclusive License to use the Data solely for the purposes of the Licensee's own business operations and not for any other purpose and not for or on behalf of any third party.",
         "AttributionPublication": "https://cseg.ca/resources/mla",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2874,11 +2874,11 @@
         ],
         "Code": "InternationalUnitizationUnitOperating",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"InternationalUnitizationAndUnitOperating\" with Name=\"InternationalUnitizationAndUnitOperating\" instead. An agreement for unitizing two blocks under two separate contracts from the same host government.",
+        "Description": "DEPRECATED: Please use Code=\"InternationalUnitizationAndUnitOperating\" with Name=\"International Unitization and Unit Operating Agreement\" instead. An agreement for unitizing two blocks under two separate contracts from the same host government.",
         "AttributionPublication": "https://www.aipn.org/forms/store/ProductFormPublic/unitization-and-unit-operating-agreement-2006",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2911,11 +2911,11 @@
         ],
         "Code": "NonCrossconveyedPoolingAgreement",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"NonCrossConveyedPooling\" with Name=\"NonCrossConveyedPooling\" instead. An agreement to combine land to complete a spacing unit for the drilling and production of petroleum without the ownership of those rights changing in any way.",
+        "Description": "DEPRECATED: Please use Code=\"NonCrossConveyedPooling\" with Name=\"Non Cross-conveyed Pooling Agreement\" instead. An agreement to combine land to complete a spacing unit for the drilling and production of petroleum without the ownership of those rights changing in any way.",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2948,11 +2948,11 @@
         ],
         "Code": "StudyBidGroup",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"StudyAndBidGroup\" with Name=\"StudyAndBidGroup\" instead. Used by parties that wish to agree to do a study and form a bidding group for the purpose of jointly making a bid for a license or contract in response to the opening of a bidding round.",
+        "Description": "DEPRECATED: Please use Code=\"StudyAndBidGroup\" with Name=\"Study and Bid Group Agreement\" instead. Used by parties that wish to agree to do a study and form a bidding group for the purpose of jointly making a bid for a license or contract in response to the opening of a bidding round.",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     },
     {
@@ -2990,11 +2990,11 @@
         ],
         "Code": "UnitizationUnitOperating",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"UnitizationAndOperating\" with Name=\"UnitizationAndOperating\" instead. Unitization conditions and unit operating conditions addressed in one agreement.",
+        "Description": "DEPRECATED: Please use Code=\"UnitizationAndOperating\" with Name=\"Unitization and Unit Operating Agreement\" instead. Unitization conditions and unit operating conditions addressed in one agreement.",
         "AttributionPublication": "https://www.aipn.org/model-contracts/",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/AgreementType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T07:23:54+00:00"
       }
     }
   ]

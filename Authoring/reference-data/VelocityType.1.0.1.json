@@ -1,0 +1,16 @@
+{
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/VelocityType.1.0.1.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "VelocityType",
+  "description": "A descriptive term applied to a seismic velocity to indicate the type of calculation applied to the seismic data.",
+  "x-osdu-governance-authorities": [
+    "PPDM"
+  ],
+  "x-osdu-governance-model": "OPEN",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    }
+  ]
+}
