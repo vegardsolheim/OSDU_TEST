@@ -21,9 +21,11 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 | ----- | ----- | ----- | ----- |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:CompressionMethodType | CompressionMethodType | Reference value upgrade look-up table and usage references for CompressionMethodType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:DataQualityRule | DataQualityRule | Reference value upgrade look-up table and usage references for DataQualityRule. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:GeoPoliticalEntityType | GeoPoliticalEntityType | Reference value upgrade look-up table and usage references for GeoPoliticalEntityType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:OrganisationType | OrganisationType | Reference value upgrade look-up table and usage references for OrganisationType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:PlayType | PlayType | Reference value upgrade look-up table and usage references for PlayType. | Value added. |
-| partition-id:reference-data--ReferenceValueUpgradeLookUp:ProspectType | ProspectType | Reference value upgrade look-up table and usage references for ProspectType. | Changes in LookUp |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:ProspectType | ProspectType | Reference value upgrade look-up table and usage references for ProspectType. | Changes in LookUp, UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:QuantitativeAccuracyBand | QuantitativeAccuracyBand | Reference value upgrade look-up table and usage references for QuantitativeAccuracyBand. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:SampleOrientationType | SampleOrientationType | Reference value upgrade look-up table and usage references for SampleOrientationType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:VelocityType | VelocityType | Reference value upgrade look-up table and usage references for VelocityType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:WellboreTrajectoryType | WellboreTrajectoryType | Reference value upgrade look-up table and usage references for WellboreTrajectoryType. | Value added. |

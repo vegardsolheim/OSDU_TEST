@@ -1994,11 +1994,11 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
-        "Description": "Dominant or primary geological formation.",
+        "Description": "Dominant or primary geological formation. Operators may set up a DataQualityRule to demand that the DominantGeologicalFormationName value must match a reference-data--GeologicFormation record's Name property.",
         "Code": "DominantGeologicalFormationName",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA a0dffe9f.",
+        "CommitDate": "2023-12-22T12:17:53+00:00"
       }
     },
     {
@@ -2548,11 +2548,11 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
-        "Description": "Human-friendly label referring to periods of marked change in the processes and events in the entire history of the earth during which a system of rocks formed. Points to specific units in the adopted geological time scale (GTS); for example, the  International Chronostratigraphic Chart.",
+        "Description": "Human-friendly label referring to periods of marked change in the processes and events in the entire history of the earth during which a system of rocks formed. Points to specific units in the adopted geological time scale (GTS); for example, the  International Chronostratigraphic Chart. Operators may set up a DataQualityRule to demand that the GeologicAgeName value must match a reference-data--ChronoStratigraphy record's Name property.",
         "Code": "GeologicalAgeName",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA a0dffe9f.",
+        "CommitDate": "2023-12-22T12:17:53+00:00"
       }
     },
     {
@@ -4197,11 +4197,11 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
-        "Description": "Human friendly label for the geologic age of the seal.",
+        "Description": "Human friendly label for the geologic age of the seal. Operators may set up a DataQualityRule to demand that the SealGeologicalAgeName value must match a reference-data--ChronoStratigraphy record's Name property.",
         "Code": "SealGeologicalAgeName",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA a0dffe9f.",
+        "CommitDate": "2023-12-22T12:17:53+00:00"
       }
     },
     {
@@ -4569,11 +4569,11 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
-        "Description": "Human friendly label for the geologic age of the source rock.",
+        "Description": "Human friendly label for the geologic age of the source rock. Operators may set up a DataQualityRule to demand that the SourceRockGeologicalAgeName value must match a reference-data--ChronoStratigraphy record's Name property.",
         "Code": "SourceRockGeologicalAgeName",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA a0dffe9f.",
+        "CommitDate": "2023-12-22T12:17:53+00:00"
       }
     },
     {
