@@ -79,7 +79,7 @@ class MigrationGuide(object):
 
     @staticmethod
     def __kind_to_md_path(kind: str) -> str:
-        en = kind.split(':')[2]   # from M19 on we prefix with group-type as in the full entity-name
+        en = kind.split(':')[2]  # from M19 on we prefix with group-type as in the full entity-name
         if Constants.SEPARATOR_UNESCAPED not in en:
             en = f'{Constants.ABSTRACT}{Constants.SEPARATOR_UNESCAPED}{en}'  # add abstract pseudo-group-type
         vn = kind.split(':')[-1]
@@ -270,7 +270,7 @@ class MigrationGuide(object):
     def __deprecated_superseded_by(new_property_doc_row: str) -> str:
         status = ''
         cells = new_property_doc_row.split('|')
-        idx_description = MigrationGuide.HEADER_IDS[3]+1
+        idx_description = MigrationGuide.HEADER_IDS[3] + 1
         if len(cells) > idx_description:
             if MigrationGuide.SUPERSEDED_BY in cells[idx_description]:
                 ssb = cells[idx_description].split('superseded by')[-1]
@@ -394,7 +394,7 @@ class MigrationGuide(object):
                                       MigrationGuide.END_SCHEMA_CHANGES])
                 started = True
             elif started and line.startswith(MigrationGuide.END_SCHEMA_CHANGES):
-                new_mig_lines.extend(mig_lines[i+1:])
+                new_mig_lines.extend(mig_lines[i + 1:])
                 break  # done with the merge
             else:
                 continue
@@ -640,7 +640,6 @@ class ReferenceValueChanges(object):
             spreadsheet = self.__spreadsheet_path(wb_name)
             rel_path = pathlib.Path(os.path.relpath(spreadsheet, os.path.dirname(mig_md_path))).as_posix()
             return [self.__FMT.format(f'Reference value workbook {os.path.basename(spreadsheet)}', rel_path)]
-
 
 
 class ChangeReport(object):
