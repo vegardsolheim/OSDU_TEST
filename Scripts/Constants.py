@@ -404,6 +404,16 @@ class Constants(object):
         return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, 'SupersededREADME.md')
 
     @staticmethod
+    def get_ppdm_lists_report_path():
+        return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, 'PPDM_Lists_Report.md')
+
+    @staticmethod
+    def get_manifest_report():
+        return  os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, *Constants.MANIFESTS_FOLDER,
+                             'README.md')
+
+
+    @staticmethod
     def formatted_comma_separated_list(schema: dict) -> str:
         if Constants.X_SUPPORTED_FORMATS in schema:
             formats = [f'`{fmt}`' for fmt in schema[Constants.X_SUPPORTED_FORMATS]]
