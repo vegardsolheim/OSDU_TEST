@@ -1861,6 +1861,12 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Postrift Sag Inversion**<br>
   (BasinType) Redeposition of post-rift sag deposits on margins of uplift caused by later reverse motion on one or more rift-bounding extension faults. Postrift Sag Inversion is represented as BasinType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
+<a name="PPDM"></a>
+* **PPDM**<br>
+  (Standards Organisation) The PPDM Association is the not for profit, global society that enables the development of data professionals, engages them in community, and endorses a collective body of knowledge for data capability across the energy and natural resources industry. [PPDM Homepage](https://ppdm.org/ppdm).
+<a name="PPDM-Reference-Data"></a>
+* **PPDM Reference Data**<br>
+  (OSDU reference-data Records) PPDM curates and governs a number of reference value lists for OSDU. [The PPDM curated/governed lists are summarized here.](../../E-R/PPDM_Lists_Report.md)
 <a name="PPFG-Context-Type"></a>
 * **PPFG Context Type**<br>
   (OSDU entity type **PPFGContextType** in group-type reference-data) Description: _Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)_<br>
