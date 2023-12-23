@@ -122,7 +122,7 @@ class MigrationGuide(object):
         if MigrationGuide.CURRENT_MILESTONE:
             return MigrationGuide.CURRENT_MILESTONE
         m_dict = {}
-        read_mes = Utility.find_files(Constants.MIGRATION_FOLDER, Constants.SCHEMA_ROOT, 'README.md')
+        read_mes = Utility.find_files(Constants.MIGRATION_FOLDER, Constants.SCHEMA_ROOT, Constants.README_MD)
         for read_me in read_mes:
             folder = os.path.basename(os.path.dirname(read_me))
             with contextlib.suppress(ValueError):

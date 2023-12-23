@@ -54,7 +54,6 @@ class RvConstants(object):
     ROOT = Constants.SCHEMA_ROOT
     MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'  # the schema version of the Manifest
     REFERENCE_DATA = 'ReferenceData'
-    README = 'README.md'
     JSON = '.json'
     UNPACK_JSON = 'UNPACK_JSON:'
     DEPENDENCIES = 'ReferenceValueTypeDependencies'
@@ -529,7 +528,7 @@ class ChangesSince(object):
     @staticmethod
     def __changes_since() -> Tuple[datetime.date, str, str]:
         read_mes = ReferenceCatalogs.find_files([Constants.REFERENCE_VALUES_REPO, RvConstants.CHANGE_LOGS],
-                                                search_expression=RvConstants.README)
+                                                search_expression=Constants.README_MD)
         prev_dt = datetime.date.min
         path = ''
         changes_since_path = ''
@@ -686,7 +685,7 @@ class MigrationResources(object):
 
     def __save(self):
         md_path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                               self.RESOURCES_PATH, RvConstants.README)
+                               self.RESOURCES_PATH, Constants.README_MD)
         lines = []
         for source_kind, configuration in self.__migration_resources.items():
             file_name = f'{source_kind.split(Constants.SEPARATOR_UNESCAPED)[1]}{RvConstants.JSON}'
@@ -1581,7 +1580,7 @@ class ManifestGenerator(object):
                 RvConstants.prn(f'Reporting {versioned_type}')
                 lines.append(tbl.format('|'.join(parts)))
         path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                            *Constants.MANIFESTS_FOLDER, RvConstants.README)
+                            *Constants.MANIFESTS_FOLDER, Constants.README_MD)
         Utility.save_md(lines, path)
         Logger.stage_info_pop()
 
