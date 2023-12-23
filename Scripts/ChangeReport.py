@@ -90,10 +90,10 @@ class MigrationGuide(object):
         new_group_type = new_md.split(Constants.SEPARATOR_UNESCAPED)[0]
         old_md = old_md.split(Constants.SEPARATOR_UNESCAPED)[-1]  # incoming value has embedded group-type, strip
         new_md = new_md.split(Constants.SEPARATOR_UNESCAPED)[-1]  # incoming value has embedded group-type, strip
-        old_er_md = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, self.__group_type, old_md)
-        new_er_md = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, new_group_type, new_md)
-        old_er_md = pathlib.Path(os.path.relpath(old_er_md, self.milestone_folder)).as_posix()
-        new_er_md = pathlib.Path(os.path.relpath(new_er_md, self.milestone_folder)).as_posix()
+        old_er_md = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, self.__group_type, old_md))
+        new_er_md = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, new_group_type, new_md))
+        old_er_md = pathlib.Path(str(os.path.relpath(old_er_md, self.milestone_folder))).as_posix()
+        new_er_md = pathlib.Path(str(os.path.relpath(new_er_md, self.milestone_folder))).as_posix()
         old_link = f'[{self.__old_kind}]({old_er_md})'
         new_link = f'[{self.__new_kind}]({new_er_md})'
         change_message = f'Content changes (schema unchanged) {new_link}' if self.__old_kind == self.__new_kind else \
@@ -451,11 +451,23 @@ class MigrationGuide(object):
 
     @staticmethod
     def prepare_milestone_folder(next_milestone: str):
-        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.MIGRATION_FOLDER, next_milestone, 'README.md')
+        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.MIGRATION_FOLDER, next_milestone, Constants.README_MD)
         if not os.path.isfile(path):
             lines = MigrationGuide.__milestone_readme_header(next_milestone)
             lines.extend(MigrationGuide.__milestone_readme_footer())
             Utility.save_md(lines, path)
+        milestone_readmes = Utility.find_files(Constants.MIGRATION_FOLDER, Constants.SCHEMA_ROOT, Constants.README_MD)
+        lines = ['[//]: # "This page is automatically generated and overwritten during schema generation."',
+                 '# Migration Guides', '',
+                 'This section presents schema changes and reference value list content changes to aid data migration '
+                 'per OSDU milestone release.', '']
+        for rm in sorted(milestone_readmes):
+            milestone_folder = os.path.basename(os.path.dirname(rm))
+            if milestone_folder != Constants.MIGRATION_FOLDER[-1]:
+                lines.append(f'* [Milestone {milestone_folder}](./{milestone_folder}/README.md)')
+        lines.extend((['', '---', '', '* [Back to Schema Guide](../README.md)']))
+        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.MIGRATION_FOLDER, Constants.README_MD)
+        Utility.save_md(lines, path)
 
     @staticmethod
     def __milestone_readme_header(milestone: str) -> list[str]:
@@ -493,7 +505,7 @@ class MigrationGuide(object):
             lines.extend(['', '---', '', '[Back to TOC](#TOC)'])
         lines.extend(MigrationGuide.__milestone_readme_footer())
         path = os.path.join(Constants.SCHEMA_ROOT, *Constants.MIGRATION_FOLDER, MigrationGuide.CURRENT_MILESTONE,
-                            'README.md')
+                            Constants.README_MD)
         Utility.save_md(lines, path)
 
     @staticmethod
@@ -626,12 +638,12 @@ class ReferenceValueChanges(object):
         wb_name = os.path.basename(os.path.splitext(superseded_md_path)[0])
         if wb_name.startswith('CoordinateReferenceSystem') or wb_name.startswith('CoordinateTransformation'):
             wb_name = os.path.splitext(Constants.OSDU_CRS_CT_CATALOG_XLS)[0]
-        result.extend(self.__speadsheet_link(wb_name, mig_md_path))
+        result.extend(self.__spreadsheet_link(wb_name, mig_md_path))
         rel_path = pathlib.Path(os.path.relpath(self.__manifest_path, os.path.dirname(mig_md_path))).as_posix()
         result.append(self.__FMT.format(f'Manifest record {os.path.basename(self.__manifest_path)}', rel_path))
         return result
 
-    def __speadsheet_link(self, wb_name: str, mig_md_path: str) -> list[str]:
+    def __spreadsheet_link(self, wb_name: str, mig_md_path: str) -> list[str]:
         if links := PPDMUtility.url_links_by_wb_name(wb_name):
             for i, link in enumerate(links):
                 links[i] = '* ' + link
@@ -821,13 +833,14 @@ class ChangeReport(object):
             xls = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{xls}'
         xls = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, gt, xls)
         if os.path.isfile(xls):
-            return xls
+            return str(xls)
         js = os.path.splitext(os.path.basename(generated_path))[0] + Constants.JSON_EXTENSION
-        return os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, gt, js)
+        return str(os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, gt, js))
 
     def __save_report(self, community_repo: CommunityRepo):
         if not self.last_upd:
             return
+        MigrationGuide.prepare_milestone_folder(self.next_milestone)
         path = self.__get_change_report_path_with_date(self.last_upd)
         dirname = os.path.dirname(path)
         os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -847,7 +860,6 @@ class ChangeReport(object):
             ['\n', '\n', f'{search_hdr} (towards {self.next_milestone})' + '\n',
              '\n', search_lnk + '\n'])  # add a header and link to the new change report
         Utility.save_md(content, path)
-        MigrationGuide.prepare_milestone_folder(self.next_milestone)
         change_report_paths = community_repo.remote_change_report_paths()
         for file_name, community_path in change_report_paths.items():
             if os.path.isfile(community_path):
@@ -965,7 +977,7 @@ class ChangeReport(object):
         path_dir = os.path.dirname(path)
         if not os.path.isfile(path):
             return  # too early yet, file does not exist yet, nothing to update.
-        lines = Utility.load_md(path)
+        lines = Utility.load_md(str(path))
         e_to_md = EntityTypeToMarkdown()
         for i, line in enumerate(lines):
             if line.startswith(ChangeReport.__MISSING_LINK):
@@ -990,7 +1002,7 @@ class ChangeReport(object):
                 en = f'{key.split(Constants.SEPARATOR_UNESCAPED)[-1]}{Constants.JSON_EXTENSION}'
                 file = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, gt, en)
                 if os.path.isfile(file):
-                    return file
+                    return str(file)
                 else:
                     return ''
         return ''
