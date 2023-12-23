@@ -13,7 +13,6 @@ from Scripts.EntityDependencies import EntityDependencies
 class WorkedExamples(object):
     """This class is responsible to create an inventory of example records and README.md.
     The records are then subject to validation"""
-    README = 'README.md'
     RECORDS = 'records'
     READMES = 'readmes'
     INVENTORY = None
@@ -36,7 +35,7 @@ class WorkedExamples(object):
 
     def __get_all_mds(self):
         ignore = os.path.join(*Constants.WORKED_EXAMPLES_GUIDE_FOLDER)
-        files = Utility.find_files(Constants.WORKED_EXAMPLES_FOLDER, Constants.SCHEMA_ROOT, self.README)  # all README
+        files = Utility.find_files(Constants.WORKED_EXAMPLES_FOLDER, Constants.SCHEMA_ROOT, Constants.README_MD)  # all README
         self.mds = files
         for file in files:
             if ignore in file:
@@ -88,7 +87,7 @@ class WorkedExamples(object):
     def __find_md_for_file(self, file: str) -> Union[str, None]:
         path = os.path.dirname(file)
         while path is not None:
-            md = os.path.join(path, self.README)
+            md = os.path.join(path, Constants.README_MD)
             if md in self.mds:
                 return md
             path = os.path.dirname(path)

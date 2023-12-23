@@ -754,7 +754,7 @@ class OsduApp(wx.Frame):
                 try:
                     repo = LocalRepo(path=pathname)
                     os.environ['COMMUNITY_SCHEMA_REPO'] = pathname
-                    readme = os.path.join('E-R', 'README.md')
+                    readme = os.path.join('E-R', Constants.README_MD)
                     sha, time = repo.last_commit(readme)
                     if sha is None:
                         msg = "The repository doesn't seem to be correct."

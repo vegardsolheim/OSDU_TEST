@@ -234,6 +234,7 @@ class Constants(object):
     JOLT_CONFIGURATIONS = 'JoltConfigurations'
     EXPECTED = 'ExpectedResults'
     # frequently used
+    README_MD = 'README.md'
     TOC_ANCHOR = '<a name="TOC"></a>'
     BACK_TO_TOC = '[Back to TOC](#TOC)'
     ARROW_LINK = '&rarr; [{}]({})'
@@ -397,11 +398,21 @@ class Constants(object):
 
     @staticmethod
     def get_overview_readme_path():
-        return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, 'README.md')
+        return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.README_MD)
 
     @staticmethod
     def get_superseded_readme_path():
         return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, 'SupersededREADME.md')
+
+    @staticmethod
+    def get_ppdm_lists_report_path():
+        return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, 'PPDM_Lists_Report.md')
+
+    @staticmethod
+    def get_manifest_report():
+        return  os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, *Constants.MANIFESTS_FOLDER,
+                             Constants.README_MD)
+
 
     @staticmethod
     def formatted_comma_separated_list(schema: dict) -> str:
