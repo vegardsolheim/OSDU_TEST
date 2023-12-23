@@ -46,7 +46,6 @@ class RvConstants(object):
     AUTHORING = 'Authoring'
     PUBLISHED = 'Published'
     CACHE = 'Cache'
-    MANIFESTS = 'Manifests'
     RESOURCES = 'Resources'
     IOGP = 'IOGP'
     CRS_CT = 'CRS_CT'
@@ -55,22 +54,14 @@ class RvConstants(object):
     ROOT = Constants.SCHEMA_ROOT
     MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'  # the schema version of the Manifest
     REFERENCE_DATA = 'ReferenceData'
-    REF_DATA = 'reference-data'
-    README = 'README.md'
     JSON = '.json'
     UNPACK_JSON = 'UNPACK_JSON:'
     DEPENDENCIES = 'ReferenceValueTypeDependencies'
     INGESTION = 'IngestionSequence'
     TO_ORDER = 'ManifestsToBeInternallyOrdered'
-    # dictionary
-    DICTIONARY_EXT = '.dictionary'
-    DICTIONARY = 'osdu-spelling' + DICTIONARY_EXT
-    DICTIONARY_NEW_WORDS_EXT = '.new' + DICTIONARY_EXT
-    SPELLING_ERROR_REPORT = 'osdu-spelling-error-report.txt'
     # schema symbols
     ARRAY = '[]'
     NESTED = '.'
-    GROUP_TYPE_SEPARATOR = '--'
     ARRAY_LIST_SEPARATOR = '|'
     GOV_CODES = ['FIXED', 'OPEN', 'LOCAL']
     # constants to be replaced
@@ -110,9 +101,6 @@ class RvConstants(object):
     DESCRIPTION = 'Description'
     UNIT = 'Unit'
     ID = 'ID'
-    SYS_ID = 'id'
-    SYS_KIND = 'kind'
-    SYS_DATA = 'data'
     SYMBOLS = [',', ';', '[', ']', '{', '}', '(', ')', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
                "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '~']
     RX = '[' + re.escape(''.join(SYMBOLS)) + ']'
@@ -254,7 +242,8 @@ class RvConstants(object):
 class ReferenceValueTypeDependencies(object):
     def __init__(self):
         Logger.stage_info_push('ReferenceValueTypeDependencies')
-        path = os.path.join(RvConstants.ROOT, Constants.REFERENCE_VALUES, RvConstants.MANIFESTS, RvConstants.REF_DATA,
+        path = os.path.join(RvConstants.ROOT, Constants.REFERENCE_VALUES, *Constants.MANIFESTS_FOLDER,
+                            Constants.REFERENCE_DATA_GROUP_TYPE,
                             RvConstants.DEPENDENCIES + RvConstants.JSON)
         self.__dependencies = Utility.load_json(path)
         self.__merged_manifests = self.__dependencies.get(Constants.MERGED_MANIFESTS, {})
@@ -295,7 +284,7 @@ class JsonManifests(object):
         self.preferred = {}
         gov_dicts = [self.fixed, self.open, self.local]
         if repo:
-            ref_values_manifests = f'{Constants.REFERENCE_VALUES}/{RvConstants.MANIFESTS}'
+            ref_values_manifests = f'{Constants.REFERENCE_VALUES}/{Constants.MANIFESTS_FOLDER[0]}'
             for (_path, _stage) in repo.index.entries.keys():
                 if _path.startswith(ref_values_manifests):
                     for i, gov in enumerate(RvConstants.GOV_CODES):
@@ -312,7 +301,7 @@ class JsonManifests(object):
                     self.preferred[vt] = fn
 
     def manifests_per_kind(self, kind: str) -> list[str]:
-        kind_as_file = kind.split(RvConstants.GROUP_TYPE_SEPARATOR)[-1].replace(':', '.')
+        kind_as_file = kind.split(Constants.SEPARATOR_UNESCAPED)[-1].replace(':', '.')
         scratch = {len(fn): fn for key, fn in self.all.items() if key.startswith(kind_as_file)}
         return [scratch[key] for key in sorted(scratch.keys())]
 
@@ -324,8 +313,8 @@ class JsonManifests(object):
                RvConstants.GOV_CODES[2]: self.local}
         for gov in RvConstants.GOV_CODES:
             target = lut[gov]
-            paths = Utility.find_files([Constants.REFERENCE_VALUES, RvConstants.MANIFESTS,
-                                        RvConstants.REF_DATA, gov],
+            paths = Utility.find_files([Constants.REFERENCE_VALUES, *Constants.MANIFESTS_FOLDER,
+                                        Constants.REFERENCE_DATA_GROUP_TYPE, gov],
                                        Constants.SCHEMA_ROOT)
             for path in paths:
                 rel_path = RvConstants.get_relative_path(path, Constants.SCHEMA_ROOT)
@@ -338,7 +327,7 @@ class JsonManifests(object):
         n = -3
         parts = file_name.split('.')
         if len(parts) > -n:
-            return f"{RvConstants.REF_DATA}--{'.'.join(parts[:n])}:{'.'.join(parts[n:])}"
+            return f"{Constants.REFERENCE_DATA_GROUP_TYPE}--{'.'.join(parts[:n])}:{'.'.join(parts[n:])}"
         return file_name
 
     @staticmethod
@@ -360,7 +349,7 @@ class OrderManifestForReferentialIntegrity(object):
             records = manifest.get(RvConstants.REFERENCE_DATA, [])
             rewrite, values = self.__sort_manifest(records, types_to_watch)
             if rewrite:
-                jm = {RvConstants.SYS_KIND: RvConstants.MANIFEST_KIND, RvConstants.REFERENCE_DATA: values}
+                jm = {Constants.SYS_KIND: RvConstants.MANIFEST_KIND, RvConstants.REFERENCE_DATA: values}
                 path = fn
                 if len(values) != len(records):
                     path = f'{fn}.truncated{RvConstants.JSON}'
@@ -403,7 +392,7 @@ class OrderManifestForReferentialIntegrity(object):
             msg = []
             rid = record['id']
             all_referenced_ids = []
-            self.__get_all_relationship_ids(record[RvConstants.SYS_DATA], types_to_watch, all_referenced_ids)
+            self.__get_all_relationship_ids(record[Constants.SYS_DATA], types_to_watch, all_referenced_ids)
             ok = True
             for ref_id in all_referenced_ids:
                 if ref_id[:-1] == rid:
@@ -450,7 +439,7 @@ class TypeCatalog(object):
     FILE_MANIFEST = 'Type.1.0.0.Manifests'
 
     def __init__(self):
-        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, RvConstants.MANIFESTS,
+        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, *Constants.MANIFESTS_FOLDER,
                             self.TYPE, self.FILE_MANIFEST + RvConstants.JSON)
         types = Utility.load_json(path)
         self.__types = self.__read(types.get(RvConstants.REFERENCE_DATA, []))
@@ -459,11 +448,11 @@ class TypeCatalog(object):
     def __read(types: list) -> dict:
         result = {}
         for t in types:
-            data = t.get(RvConstants.SYS_DATA)
+            data = t.get(Constants.SYS_DATA)
             if data and data.get('IsReferenceValueType', False):
                 kind_parts = data['SchemaKind'].split(':')[2:]  # strip osdu:wks
                 kind = ':'.join(kind_parts)
-                result[kind] = {RvConstants.SYS_KIND: kind,
+                result[kind] = {Constants.SYS_KIND: kind,
                                 'GovernanceModel': data.get('GovernanceModel', 'Missing'),
                                 'EntityDescription': data.get('Description', '')}
                 un_versioned_kind = ':'.join(kind.split(':')[:-1])
@@ -476,11 +465,11 @@ class TypeCatalog(object):
 
     @property
     def reference_type_names(self) -> list[str]:
-        return [kind.split(':')[0].split(RvConstants.GROUP_TYPE_SEPARATOR)[-1] for kind in self.__types.keys()]
+        return [kind.split(':')[0].split(Constants.SEPARATOR_UNESCAPED)[-1] for kind in self.__types.keys()]
 
     def governance_model(self, kind: str) -> str:
         if Constants.OSDU_CRS_CT_CATALOG_XLS.replace('.xlsx', '') in kind:
-            t = self.__types.get(RvConstants.REF_DATA + RvConstants.GROUP_TYPE_SEPARATOR + 'CoordinateReferenceSystem')
+            t = self.__types.get(Constants.REFERENCE_DATA_GROUP_TYPE + Constants.SEPARATOR_UNESCAPED + 'CoordinateReferenceSystem')
         else:
             t = self.__types.get(kind)
         if t:
@@ -517,15 +506,15 @@ class ChangesSince(object):
                 if not kind:
                     continue
                 if change := self.__change_log_record(line.strip()):
-                    rid = f'{RvConstants.kind_to_id_prefix(kind)}:{change[RvConstants.SYS_ID]}'
-                    change[RvConstants.SYS_ID] = rid  # update the id
+                    rid = f'{RvConstants.kind_to_id_prefix(kind)}:{change[Constants.SYS_ID]}'
+                    change[Constants.SYS_ID] = rid  # update the id
                     self.change_dict[kind][rid] = change
 
     @staticmethod
     def __change_log_record(line: str) -> Union[dict, None]:
         parts = line.split('|')
         if len(parts) > 4 and 'Record `id`' not in parts[1] and '---' not in parts[1]:
-            return {RvConstants.SYS_ID: parts[1],
+            return {Constants.SYS_ID: parts[1],
                     RvConstants.SYS_LAST_UPDATED: parts[2],
                     RvConstants.SYS_UPDATE_MESSAGE: parts[3],
                     RvConstants.SYS_SUPERSEDED_BY: parts[4]}
@@ -539,7 +528,7 @@ class ChangesSince(object):
     @staticmethod
     def __changes_since() -> Tuple[datetime.date, str, str]:
         read_mes = ReferenceCatalogs.find_files([Constants.REFERENCE_VALUES_REPO, RvConstants.CHANGE_LOGS],
-                                                search_expression=RvConstants.README)
+                                                search_expression=Constants.README_MD)
         prev_dt = datetime.date.min
         path = ''
         changes_since_path = ''
@@ -637,7 +626,8 @@ class MigrationResources(object):
         self.__migration_resources = {}
         for folder in ['FIXED', 'OPEN', 'LOCAL']:
             files = ReferenceCatalogs.find_files([Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                                                  RvConstants.MANIFESTS, RvConstants.REF_DATA, folder],
+                                                  *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE,
+                                                  folder],
                                                  RvConstants.ROOT,
                                                  search_expression='*.json')
             for file in files:
@@ -647,8 +637,8 @@ class MigrationResources(object):
         self.__save()
 
     def __scan(self, record: dict):
-        rid = record.get(RvConstants.SYS_ID)
-        description = record.get(RvConstants.SYS_DATA, {}).get(RvConstants.DESCRIPTION)
+        rid = record.get(Constants.SYS_ID)
+        description = record.get(Constants.SYS_DATA, {}).get(RvConstants.DESCRIPTION)
         if rid and description:
             if result := self.DEPRECATED_RE.findall(description):
                 code, _ = result[0]
@@ -678,7 +668,7 @@ class MigrationResources(object):
         if ':' in code:
             target_type = code.split(':')[0]
             if target_type in self.__type_inventory:
-                target_type = f'{RvConstants.REF_DATA}{RvConstants.GROUP_TYPE_SEPARATOR}{target_type}'
+                target_type = f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{target_type}'
                 code_out = code.split(':', 1)[-1]
             else:
                 target_type = None
@@ -695,10 +685,10 @@ class MigrationResources(object):
 
     def __save(self):
         md_path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                               self.RESOURCES_PATH, RvConstants.README)
+                               self.RESOURCES_PATH, Constants.README_MD)
         lines = []
         for source_kind, configuration in self.__migration_resources.items():
-            file_name = f'{source_kind.split(RvConstants.GROUP_TYPE_SEPARATOR)[1]}{RvConstants.JSON}'
+            file_name = f'{source_kind.split(Constants.SEPARATOR_UNESCAPED)[1]}{RvConstants.JSON}'
             path = os.path.join(self.CONFIGURATION_PATH, file_name)
             rel_path = RvConstants.get_relative_path(path, os.path.dirname(md_path))
             Utility.save_json(configuration, path, sort_keys=True)
@@ -731,7 +721,7 @@ class IntegrityTest(object):
             vt = item.get('Key')
             Logger.stage_info_push(vt)
             rp = os.path.join(Constants.SCHEMA_ROOT, item.get('FileName'))
-            self.current_kind = item.get(RvConstants.SYS_KIND, 'Error in kind')
+            self.current_kind = item.get(Constants.SYS_KIND, 'Error in kind')
             if vt is not None and os.path.isfile(rp):
                 if rp == 'Missing':
                     continue
@@ -739,7 +729,7 @@ class IntegrityTest(object):
                 catalog = Utility.load_json(rp)
                 unique_ids = []
                 for n, member in enumerate(catalog.get(RvConstants.REFERENCE_DATA, [])):
-                    mid = member.get(RvConstants.SYS_ID)
+                    mid = member.get(Constants.SYS_ID)
                     self.current_record_id = mid
                     if mid is None:
                         Logger.log_error_or_warning(f'Error: missing record id in {rp}')
@@ -761,7 +751,7 @@ class IntegrityTest(object):
 
     def __check_referential_integrity_dict(self, record: dict):
         for key, value in record.items():
-            if key not in [RvConstants.SYS_ID, RvConstants.SYS_KIND, RvConstants.DESCRIPTION, 'RelationshipTargetKind']:
+            if key not in [Constants.SYS_ID, Constants.SYS_KIND, RvConstants.DESCRIPTION, 'RelationshipTargetKind']:
                 self.__scan_external_references(value)
 
     def __scan_external_references(self, value):
@@ -769,7 +759,8 @@ class IntegrityTest(object):
             self.__check_referential_integrity_dict(value)
         elif isinstance(value, list):
             self.__check_referential_integrity_list(value)
-        elif (isinstance(value, str) and RvConstants.REF_DATA in value and RvConstants.GROUP_TYPE_SEPARATOR in value
+        elif (isinstance(value, str) and Constants.REFERENCE_DATA_GROUP_TYPE in value
+              and Constants.SEPARATOR_UNESCAPED in value
               and not value.startswith(RvConstants.SCHEMA_AUTHORITY_SOURCE) and value.endswith(':')):
             sid = value[:-1]  # strip the colon
             if sid not in self.known_ids:
@@ -796,7 +787,7 @@ class ReferenceCatalogs(object):
         self.__dependencies = ReferenceValueTypeDependencies()
         Logger.stage_info_push('Loading ReferenceCatalogs')
         self.community = {}
-        all_files = self.find_files(['Manifests', RvConstants.REF_DATA], root)
+        all_files = self.find_files([*Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE], root)
         file_dict = {}
         for one in reversed(all_files):
             bn = os.path.basename(os.path.splitext(one)[0])
@@ -900,7 +891,7 @@ class ReferenceCatalogs(object):
     @staticmethod
     def __look_up(records: list, value: str, identifier: str) -> str:
         for item in records:
-            the_id = item.get(RvConstants.SYS_DATA, {}).get(identifier, '')
+            the_id = item.get(Constants.SYS_DATA, {}).get(identifier, '')
             if the_id == value:
                 return item.get('id', '')
         return ''
@@ -923,7 +914,7 @@ class ReferenceCatalogs(object):
                 if j_obj is None or not isinstance(j_obj, dict) or RvConstants.REFERENCE_DATA not in j_obj:
                     return {}  # not a manifest
                 return {
-                    record.get(RvConstants.SYS_ID): record
+                    record.get(Constants.SYS_ID): record
                     for record in j_obj.get(RvConstants.REFERENCE_DATA)
                 }
             except json.decoder.JSONDecodeError as err:
@@ -956,7 +947,7 @@ class ManifestGenerator(object):
     def __init__(self, arguments=None):
         arguments = self.__cli_arguments() if arguments is None else arguments
         self.ingestion_seq_path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                                               RvConstants.MANIFESTS, RvConstants.REF_DATA,
+                                               *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE,
                                                RvConstants.INGESTION + RvConstants.JSON)
         self.n = self.__count_workbooks()
         ItemsRequiringUpdates.clear_required_update_category(ItemsRequiringUpdates.REFERENCE_VALUES_SPELLING)
@@ -1154,12 +1145,12 @@ class ManifestGenerator(object):
 
         versioned_type = self.__kind_fragment_from_file_name(versioned_entity)
         full_type = (
-            f'{RvConstants.REF_DATA}{RvConstants.GROUP_TYPE_SEPARATOR}{versioned_type}'
+            f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{versioned_type}'
         )
 
         gov = self.type_catalog.governance_model(full_type)
         return os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                            RvConstants.MANIFESTS, RvConstants.REF_DATA, gov, fn)
+                            *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE, gov, fn)
 
     @staticmethod
     def __handle_exceptions(ref_value_workbook: str):
@@ -1176,11 +1167,12 @@ class ManifestGenerator(object):
         fn = f'{self.entity}{RvConstants.JSON}'
         versioned_type = self.__kind_fragment_from_file_name(fn)
         full_type = (
-            f'{RvConstants.REF_DATA}{RvConstants.GROUP_TYPE_SEPARATOR}{versioned_type}'
+            f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{versioned_type}'
         )
 
         gov = self.type_catalog.governance_model(full_type)
-        m_file = os.path.join(Constants.REFERENCE_VALUES, RvConstants.MANIFESTS, RvConstants.REF_DATA, gov, fn)
+        m_file = os.path.join(Constants.REFERENCE_VALUES, *Constants.MANIFESTS_FOLDER,
+                              Constants.REFERENCE_DATA_GROUP_TYPE, gov, fn)
         d[RvConstants.MANIFEST] = m_file
         return m_file
 
@@ -1189,8 +1181,8 @@ class ManifestGenerator(object):
             return
         fn = os.path.basename(path)
         src = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                           RvConstants.RESOURCES, RvConstants.IOGP, RvConstants.MANIFESTS, RvConstants.REF_DATA,
-                           fn)
+                           RvConstants.RESOURCES, RvConstants.IOGP, *Constants.MANIFESTS_FOLDER,
+                           Constants.REFERENCE_DATA_GROUP_TYPE, fn)
         trg = os.path.join(RvConstants.ROOT, path)
         if os.path.exists(src) and os.path.exists(trg):
             self.__copy_and_update_crs_manifests(src, trg)
@@ -1205,7 +1197,7 @@ class ManifestGenerator(object):
         for item in src_m.get(RvConstants.REFERENCE_DATA):
             record = self.__check_record_for_change(look_up, previous_records, item, src, src_sha, False)
             all_records.append(record)
-        manifest = {RvConstants.SYS_KIND: RvConstants.MANIFEST_KIND, RvConstants.REFERENCE_DATA: all_records}
+        manifest = {Constants.SYS_KIND: RvConstants.MANIFEST_KIND, RvConstants.REFERENCE_DATA: all_records}
         Utility.save_json(manifest, trg)
 
     def __process_this_one(self, ref_value_workbook: str) -> bool:
@@ -1247,7 +1239,7 @@ class ManifestGenerator(object):
                 f'Error (likely): the current workbook {wbn} produced less records ({len(records)}) '
                 f'than earlier {previous_count}.'
             )
-        wrote = Utility.save_json({RvConstants.SYS_KIND: RvConstants.MANIFEST_KIND,
+        wrote = Utility.save_json({Constants.SYS_KIND: RvConstants.MANIFEST_KIND,
                                    RvConstants.REFERENCE_DATA: records},
                                   file_path)
         if wrote or sha == GitScanner.NO_SHA or ManifestGenerator.__has_spelling_issues(reader.path):
@@ -1277,7 +1269,7 @@ class ManifestGenerator(object):
         records = ReferenceCatalogs.load_manifest_records(file_path)
         look_up = {}
         for i, record in enumerate(records):
-            record_id = record.get(RvConstants.SYS_ID)
+            record_id = record.get(Constants.SYS_ID)
             if record_id is not None:
                 look_up[record_id] = i
         return look_up, records
@@ -1369,11 +1361,11 @@ class ManifestGenerator(object):
             alias = aliases[i]
             if key == 'AliasNameTypeID':
                 alias[key] = (f'{RvConstants.SRN_NAMESPACE_PREFIX}:reference-data'
-                              f'{RvConstants.GROUP_TYPE_SEPARATOR}AliasNameType:{val}:')
+                              f'{Constants.SEPARATOR_UNESCAPED}AliasNameType:{val}:')
 
             elif key == 'DefinitionOrganisationID':
                 alias[key] = (f'{RvConstants.SRN_NAMESPACE_PREFIX}:reference-data'
-                              f'{RvConstants.GROUP_TYPE_SEPARATOR}StandardsOrganisation:{val}:')
+                              f'{Constants.SEPARATOR_UNESCAPED}StandardsOrganisation:{val}:')
             else:
                 alias[key] = v
         return aliases
@@ -1436,10 +1428,10 @@ class ManifestGenerator(object):
         if RvConstants.CHANGE_LOG in data_block:
             del data_block[RvConstants.CHANGE_LOG]
         data_block[RvConstants.DATA_SOURCE] = f'Workbook {rel_path}; commit SHA {sha}.'
-        return {RvConstants.SYS_ID: identity,
-                RvConstants.SYS_KIND:
-                    f'{RvConstants.SCHEMA_AUTHORITY_SOURCE}:reference-data{RvConstants.GROUP_TYPE_SEPARATOR}{kind}',
-                'acl': RvConstants.ACL, 'legal': RvConstants.LEGAL, RvConstants.SYS_DATA: data_block}
+        return {Constants.SYS_ID: identity,
+                Constants.SYS_KIND:
+                    f'{RvConstants.SCHEMA_AUTHORITY_SOURCE}:reference-data{Constants.SEPARATOR_UNESCAPED}{kind}',
+                'acl': RvConstants.ACL, 'legal': RvConstants.LEGAL, Constants.SYS_DATA: data_block}
 
     @staticmethod
     def __make_id(reader: WorkbookReader, row: dict, n: int) -> Union[str, None]:
@@ -1468,8 +1460,8 @@ class ManifestGenerator(object):
                     f'Error: Entity: {reader.entity} invalid id; code: "{proposed}"  generated id: "{id_candidate}"')
                 exit(-1)
         en = ManifestGenerator.__strip_version_from_entity_version(reader.entity)
-        return (f'{RvConstants.SRN_NAMESPACE_PREFIX}:{RvConstants.REF_DATA}'
-                f'{RvConstants.GROUP_TYPE_SEPARATOR}{en}:{id_candidate}')
+        return (f'{RvConstants.SRN_NAMESPACE_PREFIX}:{Constants.REFERENCE_DATA_GROUP_TYPE}'
+                f'{Constants.SEPARATOR_UNESCAPED}{en}:{id_candidate}')
 
     @staticmethod
     def __strip_version_from_entity_version(entity_version: str) -> str:
@@ -1551,7 +1543,7 @@ class ManifestGenerator(object):
                 continue
             data = self.data.get(key)
             versioned_type = self.__kind_fragment_from_file_name(key)
-            full_type = f'{RvConstants.REF_DATA}{RvConstants.GROUP_TYPE_SEPARATOR}{versioned_type}'
+            full_type = f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{versioned_type}'
 
             gov_model = self.type_catalog.governance_model(full_type)
             description = self.type_catalog.entity_description(full_type)
@@ -1588,7 +1580,7 @@ class ManifestGenerator(object):
                 RvConstants.prn(f'Reporting {versioned_type}')
                 lines.append(tbl.format('|'.join(parts)))
         path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                            RvConstants.MANIFESTS, RvConstants.README)
+                            *Constants.MANIFESTS_FOLDER, Constants.README_MD)
         Utility.save_md(lines, path)
         Logger.stage_info_pop()
 
@@ -1642,7 +1634,7 @@ class ManifestGenerator(object):
         found = []
         if Constants.OSDU_CRS_CT_CATALOG_XLS in search:
             return ['See CoordinateReferenceSystem,<br>see CoordinateTransformation']
-        path = os.path.join(Constants.REFERENCE_VALUES_REPO, RvConstants.MANIFESTS)
+        path = os.path.join(Constants.REFERENCE_VALUES_REPO, *Constants.MANIFESTS_FOLDER)
         search_for = os.path.basename(search)
         search_for = search_for.rsplit(Constants.EXCEL_EXTENSION, 1)[0] + RvConstants.JSON
         for root, dirs, files in os.walk(path):
@@ -1655,12 +1647,12 @@ class ManifestGenerator(object):
     @staticmethod
     def __kind_fragment_from_file_name(file_name: str) -> str:
         kind = RvConstants.file_to_kind(file_name)
-        return kind.split(RvConstants.GROUP_TYPE_SEPARATOR)[-1]
+        return kind.split(Constants.SEPARATOR_UNESCAPED)[-1]
 
     @staticmethod
     def __get_relative_path(path: str, root=None) -> str:
-        root = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, RvConstants.MANIFESTS) if root is None \
-            else root
+        root = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, *Constants.MANIFESTS_FOLDER) \
+            if root is None else root
         base_path = os.path.abspath(root)
         rel_path = os.path.relpath(path, base_path)
         return pathlib.Path(rel_path).as_posix()
@@ -1707,7 +1699,7 @@ class ManifestGenerator(object):
         if d is not None:  # overwrite the date by the CRS_CT.json last change
             seq = Utility.load_json(self.ingestion_seq_path)
             for one_type in seq:
-                if one_type.get(RvConstants.SYS_KIND, '') == RvConstants.CRS_CT:
+                if one_type.get(Constants.SYS_KIND, '') == RvConstants.CRS_CT:
                     if lcd := one_type.get('LastCommitDate'):
                         d['date'] = datetime.datetime.fromisoformat(lcd).astimezone(pytz.utc).isoformat()
         return exceptional, d, folder
@@ -1749,24 +1741,24 @@ class ManifestGenerator(object):
         return ManifestGenerator.__compare_records(new_record, old_record)
 
     def __patch_commit_date(self, record: dict, current_path: str, workbook_sha: str, always_set_source: bool):
-        src = record.get(RvConstants.SYS_DATA, {}).get(RvConstants.DATA_SOURCE, f'{GitScanner.NO_SHA}.')
+        src = record.get(Constants.SYS_DATA, {}).get(RvConstants.DATA_SOURCE, f'{GitScanner.NO_SHA}.')
         if src.startswith(GitScanner.NO_SHA):
             always_set_source = True
         committed_path = src.split(';')[0].split(' ')[-1]
         cdt = None
         old_rel_path, new_rel_path = self.__get_relative_paths(current_path)
         if new_rel_path.startswith(PPDMLists.PPDM_CACHE_PATH):  # special handling for PPDM cached workbooks
-            record[RvConstants.SYS_DATA][RvConstants.DATA_SOURCE] = RvConstants.DATA_SOURCE_FMT.format(
+            record[Constants.SYS_DATA][RvConstants.DATA_SOURCE] = RvConstants.DATA_SOURCE_FMT.format(
                 'curated by PPDM', '- No SHA (Workbook not committed)')
             xlsx_name = os.path.basename(new_rel_path)
-            record[RvConstants.SYS_DATA][RvConstants.COMMIT_DATE] = PPDMLists.get_last_update_date(xlsx_name)
+            record[Constants.SYS_DATA][RvConstants.COMMIT_DATE] = PPDMLists.get_last_update_date(xlsx_name)
         elif not src[:-1].endswith(GitScanner.NO_SHA) or always_set_source:
             if self.__moving_authoring_to_published(committed_path, old_rel_path, new_rel_path):
                 sha = workbook_sha  # take workbook sha, update RvConstants.DATA_SOURCE
-                record[RvConstants.SYS_DATA][RvConstants.DATA_SOURCE] = RvConstants.DATA_SOURCE_FMT.format(old_rel_path,
+                record[Constants.SYS_DATA][RvConstants.DATA_SOURCE] = RvConstants.DATA_SOURCE_FMT.format(old_rel_path,
                                                                                                            workbook_sha)
             elif always_set_source:
-                record[RvConstants.SYS_DATA][RvConstants.DATA_SOURCE] = RvConstants.DATA_SOURCE_FMT.format(old_rel_path,
+                record[Constants.SYS_DATA][RvConstants.DATA_SOURCE] = RvConstants.DATA_SOURCE_FMT.format(old_rel_path,
                                                                                                            workbook_sha)
                 sha = workbook_sha
             else:
@@ -1777,7 +1769,7 @@ class ManifestGenerator(object):
                     if commit := self.scanner.repo.commit(sha):
                         cdt = commit.committed_datetime.astimezone(pytz.UTC)
         if cdt is not None:
-            record[RvConstants.SYS_DATA][RvConstants.COMMIT_DATE] = cdt.isoformat()
+            record[Constants.SYS_DATA][RvConstants.COMMIT_DATE] = cdt.isoformat()
 
     @staticmethod
     def __get_relative_paths(current_path: str) -> Tuple[str, str]:
@@ -1838,7 +1830,7 @@ class ManifestGenerator(object):
                 else:
                     last_commit_date = self.__get_last_commit_from_manifest(fn)
                 lcd = max(last_commit_date, lcd)
-                result.append({RvConstants.SYS_KIND: kind, 'Key': key, 'FileName': fn,
+                result.append({Constants.SYS_KIND: kind, 'Key': key, 'FileName': fn,
                                'LastCommitDate': last_commit_date.isoformat()})
                 key_fn = os.path.basename(os.path.splitext(fn)[0])
                 look_up[key_fn] = i
@@ -1855,7 +1847,7 @@ class ManifestGenerator(object):
         if os.path.isfile(full_path):
             records = Utility.load_json(full_path).get(RvConstants.REFERENCE_DATA, [])
             for record in records:
-                if cdt_string := record.get(RvConstants.SYS_DATA, {}).get(RvConstants.COMMIT_DATE):
+                if cdt_string := record.get(Constants.SYS_DATA, {}).get(RvConstants.COMMIT_DATE):
                     cdt = datetime.datetime.fromisoformat(cdt_string)
                     if cdt > last_commit:
                         last_commit = cdt
@@ -1874,7 +1866,8 @@ class ManifestGenerator(object):
                         counts[i] += 1
             gov = self.__determine_merged_governance(counts)
             m_file = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                                  RvConstants.MANIFESTS, RvConstants.REF_DATA, gov, manifest + RvConstants.JSON)
+                                  *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE, gov,
+                                  manifest + RvConstants.JSON)
             records = []
             for one in to_merge:
                 for look_up in look_ups:
@@ -1883,7 +1876,7 @@ class ManifestGenerator(object):
                         to_merge_manifest = Utility.load_json(os.path.join(Constants.SCHEMA_ROOT, m_path))
                         records.extend(to_merge_manifest.get(RvConstants.REFERENCE_DATA, []))
                         break
-            Utility.save_json({RvConstants.SYS_KIND: RvConstants.MANIFEST_KIND, RvConstants.REFERENCE_DATA: records},
+            Utility.save_json({Constants.SYS_KIND: RvConstants.MANIFEST_KIND, RvConstants.REFERENCE_DATA: records},
                               m_file)
         Logger.stage_info_pop()
 
@@ -1918,8 +1911,8 @@ class ManifestGenerator(object):
 
     def __report_changes(self, record: dict, data: dict):
         change = data.get(RvConstants.CHANGE_LOG)
-        kind = record.get(RvConstants.SYS_KIND)
-        rid = record.get(RvConstants.SYS_ID)
+        kind = record.get(Constants.SYS_KIND)
+        rid = record.get(Constants.SYS_ID)
         if change and kind and rid:
             self.change_report_dict.add_one_change_log_record(kind, rid, change)
 
@@ -2057,7 +2050,7 @@ class GitScanner(object):
         commit_dict = {}
         last_modified = {}
         for file in ReferenceCatalogs.find_files([Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                                                  RvConstants.MANIFESTS, RvConstants.REF_DATA]):
+                                                  *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE]):
             if records := ReferenceCatalogs.load_manifest_records(file):
                 for record in records:
                     src = record.get(Constants.SYS_DATA, {}).get(RvConstants.DATA_SOURCE)

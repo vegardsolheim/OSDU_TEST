@@ -8,6 +8,8 @@
 # Other Reports
 
 * List of the Latest Entity Versions: [Latest Entity Version Documentation](README.md)
+* Reference Value Lists Manifests: [Report of all reference value list manifests and, if available, source workbooks.](../ReferenceValues/Manifests/README.md)
+* PPDM Reference Value Lists: [PPDM Governed List Report](PPDM_Lists_Report.md)
 * Example File Formats: [`work-product-component` types with example bulk file formats](work-product-component/README.md)
 * Indexer Hints Summary: [schemas with arrays of objects and hints for the indexer](IndexerHintsReport.md)
 * Summary of Virtual Properties: [Schemas and their selected default map location priority and default name](VirtualPropertiesReport.md)
