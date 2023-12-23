@@ -1791,5 +1791,6 @@ Detailed report of changes _after_ [2023-11-24](./_ChangeReports/ChangeReport-20
     3. Patched description for [DataQualityRuleSet](../Guides/MigrationGuides/M23/reference-data--DataQualityRuleSet.1.0.0.md).
     4. Reference values for 
        [CementConstantGasMethod](../Guides/MigrationGuides/M23/reference-data--CementConstantGasMethod.1.0.0.md).
-    5. **Full revision of all PPDM curated and governed reference value lists.** PPDM resources are not replicated in OSDU's
-       GitLab. The procedure is explained in [Member GitLab resource](../ReferenceValues/Resources/PPDM/README.md).
+    5. **Full revision of all PPDM curated and governed reference value lists.** PPDM resources are not replicated in 
+       OSDU's GitLab. The procedure is explained in [Member GitLab resource](../ReferenceValues/Resources/PPDM/README.md). 
+       [All PPDM curated reference value lists.](PPDM_Lists_Report.md)
