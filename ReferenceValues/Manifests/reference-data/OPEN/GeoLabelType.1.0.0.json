@@ -2739,12 +2739,12 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
-        "Description": "Confidence of the geological interpretation (based on log data, biostratigraphic data context), different from data quality to quantify the risk for an entire basin,  interval, reservoir segment, or field. Technical Assurance for values which do not have technical assurance defined at this time.",
+        "Description": "Confidence of the geological interpretation (based on log data, biostratigraphic data context), different from data quality to quantify the risk for an entire basin,  interval, reservoir segment, or field. Technical Assurance for values which do not have technical assurance defined at this time. \nInitially suggested to refer to TechnicalAssuranceType but proposed changed to SubjectiveAssessmentRating.",
         "Code": "GeologicConfidenceID",
         "ValueType": "string",
-        "RelationshipTargetKind": "osdu:wks:reference-data--TechnicalAssuranceType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA cb1fddf1.",
+        "CommitDate": "2023-12-29T08:30:54+00:00"
       }
     },
     {
@@ -5398,6 +5398,41 @@
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
         "CommitDate": "2023-12-20T11:19:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:OperatingEnvironmentID",
+      "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Operating Environment ID",
+        "NameAlias": [
+          {
+            "AliasName": "OperatingEnvironmentID",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
+          }
+        ],
+        "Description": "The operational, geographic environment for the GeoLabelSet.",
+        "Code": "OperatingEnvironmentID",
+        "ValueType": "string",
+        "RelationshipTargetKind": "osdu:wks:reference-data--OperatingEnvironment:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA cb1fddf1.",
+        "CommitDate": "2023-12-29T08:30:54+00:00"
       }
     }
   ]
