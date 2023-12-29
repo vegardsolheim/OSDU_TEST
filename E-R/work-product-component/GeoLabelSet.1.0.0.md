@@ -15,6 +15,7 @@ Missing description for GeoLabelSet
 * Link to &rarr; [Generated Schema GeoLabelSet.1.0.0.json](../../Generated/work-product-component/GeoLabelSet.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource GeoLabelSet.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/GeoLabelSet.1.0.0.json)
 * Link to &rarr; [Example Record GeoLabelSet.1.0.0.json](../../Examples/work-product-component/GeoLabelSet.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Geo Labels](../../Examples/WorkedExamples/ReservoirManagement/GeoLabels/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -6,10 +6,54 @@
 
 We need a narrative here.
 
-## Example GeologLabels Heavy Oil
+## Example for Heavy Oil GeoLabels
+
+### 1. Simple, Numeric Value Label
+
+The label metadata are defined by the [GeoLabelType](../../../../E-R/reference-data/GeoLabelType.1.0.0.md), in this case the "Area":
 
 <details>
-<summary markdown="span">GeoLabelSet Label "Area"</summary>
+<summary markdown="span">GeoLabelType manifest record for Label "Area" <code>data</code> block</summary>
+
+<OsduImportJSON>[Open the full manifest.](../../../../ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.0.0.json#only.ReferenceData[0].data)</OsduImportJSON>
+
+```json
+{
+  "ReferenceData": {
+    "data": {
+      "Name": "Area",
+      "NameAlias": [
+        {
+          "AliasName": "Area",
+          "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
+        }
+      ],
+      "Description": "Represents the 2D area delineated by the lateral extent of the reservoir or  stratigraphic interval containing fluids of interest.",
+      "Code": "Area",
+      "ValueType": "number",
+      "PropertyType": {
+        "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:9202511e-5250-4716-b1d5-6fc13307b59d:",
+        "Name": "area"
+      },
+      "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:area:",
+      "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+      "CommitDate": "2023-12-20T11:19:49+00:00"
+    }
+  }
+}
+```
+</details>
+
+Notice the following in the expandable section above:
+
+1. `ValueType` is declared as `number`, which means the GeoLabelSet's `LabelAndValues` element will have
+   the `ValueAsNumber` populated.
+2. `PropertyType` refers to an Energistics PWLS 3 property type definition standing for area.
+3. `UnitQuantityID` declares that the unit of measure must belong to the area dimension (L2). Normalized values will be
+   returned as `"m2"` as defined in UnitQuantity's `data.BaseForConversion`.
+
+<details>
+<summary markdown="span">GeoLabelSet with Label "Area"</summary>
 
 <OsduImportJSON>[Open the full example record.](records/GeoLabelSet.SAND-1.json#only.data.LabelAndValues[0])</OsduImportJSON>
 
@@ -28,7 +72,7 @@ We need a narrative here.
 </details>
 
 <details>
-<summary markdown="span">GeoLabelSet, Label "Area", Unit specification km2</summary>
+<summary markdown="span">GeoLabelSet with Label "Area", Unit specification km2</summary>
 
 <OsduImportJSON>[Open the full example record.](records/GeoLabelSet.SAND-1.json#only.meta[0])</OsduImportJSON>
 
@@ -48,3 +92,342 @@ We need a narrative here.
 }
 ```
 </details>
+
+There are also exceptions, where the numerical values are not subject to a unit context or normalization. In such cases the `PropertyType` object can be absent and the `UnitQuantityID` can be set to `"partition-id:reference-data--UnitQuantity:none:"`.
+
+<details>
+<summary markdown="span">GeoLabelType manifest record for Label "GeologicalDuration" <code>data</code> block</summary>
+
+<OsduImportJSON>[Open the full manifest.](../../../../ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.0.0.json#only.ReferenceData[53].data)</OsduImportJSON>
+
+```json
+{
+  "ReferenceData": {
+    "data": {
+      "Name": "Geological Duration",
+      "NameAlias": [
+        {
+          "AliasName": "GeologicalDuration",
+          "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
+        }
+      ],
+      "Description": "The amount of geologic time (in millions of years) that has passed in any given event for a measured interval.",
+      "Code": "GeologicalDuration",
+      "ValueType": "number",
+      "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
+      "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+      "CommitDate": "2023-12-20T11:19:49+00:00"
+    }
+  }
+}
+```
+</details>
+
+In this case the Description defines the unit as fixed to millions of years (Ma); the value will **not** be normalized to the `BaseForConversion` unit for Time `"s"`.
+
+<details>
+<summary markdown="span">GeoLabelSet with Label "GeologicalDuration"</summary>
+
+<OsduImportJSON>[Open the full example record.](records/GeoLabelSet.SAND-1.json#only.data.LabelAndValues[3])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "LabelAndValues": [
+      {
+        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalDuration:",
+        "ValueAsNumber": 65.3
+      }
+    ]
+  }
+}
+```
+</details>
+
+
+
+[Back to TOC](#TOC)
+
+### 2. Faceted Numeric Value Label
+
+<details>
+<summary markdown="span">GeoLabelType manifest record for Label "Water.Saturation.Initial.Average" <code>data</code> block</summary>
+
+<OsduImportJSON>[Open the full manifest.](../../../../ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.0.0.json#only.ReferenceData[11].data)</OsduImportJSON>
+
+```json
+{
+  "ReferenceData": {
+    "data": {
+      "Name": "Water Saturation Initial Average",
+      "NameAlias": [
+        {
+          "AliasName": "AverageInitialWaterSaturation",
+          "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
+        }
+      ],
+      "Description": "The initial water saturation (SWi) is the fraction of formation water in an undisturbed reservoir with no prior production from any earlier well. The saturation is known as the total water saturation if the pore space is the total porosity, but is known as effective water saturation if the pore space is the effective porosity.",
+      "Code": "Water.Saturation.Initial.Average",
+      "ValueType": "number",
+      "FacetIDs": [
+        {
+          "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
+          "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Water:"
+        },
+        {
+          "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:qualifier:",
+          "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Initial:"
+        },
+        {
+          "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:statistics:",
+          "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Average:"
+        }
+      ],
+      "PropertyType": {
+        "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:cfe9293f-d5a9-486d-815a-a957cace90b6:",
+        "Name": "saturation"
+      },
+      "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+      "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+      "CommitDate": "2023-12-20T11:19:49+00:00"
+    }
+  }
+}
+```
+</details>
+
+Notice the following in the expandable section above:
+
+1. `ValueType` is declared as `number`, which means the GeoLabelSet's `LabelAndValues` element will have
+   the `ValueAsNumber` populated.
+2. `PropertyType` refers to an Energistics PWLS 3 property type definition standing for saturation.
+3. `UnitQuantityID` declares that the unit of measure must belong to dimensionless (1). Normalized values will be
+   returned as `Euc` as defined in UnitQuantity's `data.BaseForConversion`.
+4. The saturation measurement is further scoped by the `FacetIDs` pairs of FacetType and FacetRole values:
+   1. FacetType `what` pairs with FacetRole `Water` defining the type of material, for which saturation is estimated.
+   2. FacetType `qualifier` pairs with FacetRole `Initial` expressing that the label captures the initial water
+      saturation (and not, e.g., `Current`).
+   3. FacetType `statistics` pairs with FacetRole `Average` indicating that the value is averaged (and not,
+      e.g., `Maximum`)
+
+<details>
+<summary markdown="span">GeoLabelSet with Label "Water.Saturation.Initial.Average"</summary>
+
+<OsduImportJSON>[Open the full example record.](records/GeoLabelSet.SAND-1.json#only.data.LabelAndValues[31])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "LabelAndValues": [
+      {
+        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Water.Saturation.Initial.Average:",
+        "ValueAsNumber": 40
+      }
+    ]
+  }
+}
+```
+</details>
+
+<details>
+<summary markdown="span">GeoLabelSet with Label "Water.Saturation.Initial.Average", Unit specification %</summary>
+
+<OsduImportJSON>[Open the full example record.](records/GeoLabelSet.SAND-1.json#only.meta[5])</OsduImportJSON>
+
+```json
+{
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "%",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.01,\"c\":1.0,\"d\":0.0},\"symbol\":\"%\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "osdu:reference-data--UnitOfMeasure:%:",
+      "propertyNames": [
+        "LabelAndValues[24].ValueAsNumber",
+        "LabelAndValues[29].ValueAsNumber",
+        "LabelAndValues[30].ValueAsNumber",
+        "LabelAndValues[31].ValueAsNumber",
+        "LabelAndValues[32].ValueAsNumber",
+        "LabelAndValues[33].ValueAsNumber"
+      ]
+    }
+  ]
+}
+```
+</details>
+
+Notice that the unit definition for % is shared with 6 other LabelAndValues elements. Element 31 is
+"Water.Saturation.Initial.Average".
+
+[Back to TOC](#TOC)
+
+### 3. Reference Value Controlled Label
+
+This GeoLabel carries a relationship to another record, in most cases record id references to reference-data or
+reference value lists. The GeoLabelType sets the expectations and constraints.
+
+<details>
+<summary markdown="span">GeoLabelType manifest record for Label "GeologicalAgeID" <code>data</code> block</summary>
+
+<OsduImportJSON>[Open the full manifest.](../../../../ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.0.0.json#only.ReferenceData[59].data)</OsduImportJSON>
+
+```json
+{
+  "ReferenceData": {
+    "data": {
+      "Name": "Geological Age ID",
+      "NameAlias": [
+        {
+          "AliasName": "GeologicalAgeID",
+          "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
+        }
+      ],
+      "Description": "Refers to periods of marked change in the processes and events in the entire history of the earth during which a system of rocks formed. Points to specific units in the adopted geological time scale (GTS); for example, the  International Chronostratigraphic Chart.",
+      "Code": "GeologicalAgeID",
+      "ValueType": "string",
+      "RelationshipTargetKind": "osdu:wks:reference-data--ChronoStratigraphy:",
+      "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+      "CommitDate": "2023-12-20T11:19:49+00:00"
+    }
+  }
+}
+```
+</details>
+Notice the following in the expandable section above:
+
+1. `ValueType` is declared as `string`, and
+2. `RelationshipTargetKind` is declared, meaning that the GeoLabelSet's `LabelAndValues` element will have
+   the `ValueAsRelatedID` populated.
+3. `ValueAsRelatedID` must refer to a record of `kind` equal to `osdu:wks:reference-data--ChronoStratigraphy:` , where the schema version is not constrained
+
+<details>
+<summary markdown="span">GeoLabelSet with Label "GeologicalAgeID"</summary>
+
+<OsduImportJSON>[Open the full example record.](records/GeoLabelSet.SAND-1.json#only.data.LabelAndValues[2])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "LabelAndValues": [
+      {
+        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalAgeID:",
+        "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-Chronostratigraphy:Phanerozoic.Mesozoic.Cretaceous.LowerCretaceous:"
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Back to TOC](#TOC)
+
+### 4. Simple String Value Label
+
+Sometimes GeoLabels can carry free text - in this case a human-friendly name for the `GeologicalAgeID` above
+
+<details>
+<summary markdown="span">GeoLabelType manifest record for Label "GeologicalAgeName" <code>data</code> block</summary>
+
+<OsduImportJSON>[Open the full manifest.](../../../../ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.0.0.json#only.ReferenceData[58].data)</OsduImportJSON>
+
+```json
+{
+  "ReferenceData": {
+    "data": {
+      "Name": "Geological Age Name",
+      "NameAlias": [
+        {
+          "AliasName": "GeologicalAgeName",
+          "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
+        }
+      ],
+      "Description": "Human-friendly label referring to periods of marked change in the processes and events in the entire history of the earth during which a system of rocks formed. Points to specific units in the adopted geological time scale (GTS); for example, the  International Chronostratigraphic Chart. Operators may set up a DataQualityRule to demand that the GeologicAgeName value must match a reference-data--ChronoStratigraphy record's Name property.",
+      "Code": "GeologicalAgeName",
+      "ValueType": "string",
+      "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA a0dffe9f.",
+      "CommitDate": "2023-12-22T12:17:53+00:00"
+    }
+  }
+}
+```
+</details>
+
+Notice the following in the expandable section above:
+
+* `ValueType` is declared as `string`, no `RelationshipTargetKind` constraint is set. This means that `ValueAsString`
+  is populated in the GeoLabelSet's `LabelAndValues` element.
+
+<details>
+<summary markdown="span">GeoLabelSet with Label "GeologicalAgeName"</summary>
+
+<OsduImportJSON>[Open the full example record.](records/GeoLabelSet.SAND-1.json#only.data.LabelAndValues[1])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "LabelAndValues": [
+      {
+        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalAgeName:",
+        "ValueAsString": "Lower Cretaceous"
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Back to TOC](#TOC)
+
+### 5. Boolean Value Label
+
+<details>
+<summary markdown="span">GeoLabelType manifest record for Label "IsFractured" <code>data</code> block</summary>
+
+<OsduImportJSON>[Open the full manifest.](../../../../ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.0.0.json#only.ReferenceData[68].data)</OsduImportJSON>
+
+```json
+{
+  "ReferenceData": {
+    "data": {
+      "Name": "Is Fractured",
+      "NameAlias": [
+        {
+          "AliasName": "IsFractured",
+          "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
+        }
+      ],
+      "Description": "An overall TRUE/FALSE indication of whether the reservoir is considered to be fractured.",
+      "Code": "IsFractured",
+      "ValueType": "boolean",
+      "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
+      "CommitDate": "2023-12-20T11:19:49+00:00"
+    }
+  }
+}
+```
+</details>
+
+Notice the following in the expandable section above:
+
+* `ValueType` is declared as `boolean`, which means the `ValueAsBoolean` is populated in the GeoLabelSet's `LabelAndValues` element.
+
+<details>
+<summary markdown="span">GeoLabelSet with Label "IsFractured"</summary>
+
+<OsduImportJSON>[Open the full example record.](records/GeoLabelSet.SAND-1.json#only.data.LabelAndValues[27])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "LabelAndValues": [
+      {
+        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:IsFractured:",
+        "ValueAsBoolean": true
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Back to TOC](#TOC)
