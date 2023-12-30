@@ -102,7 +102,7 @@
     }
   ],
   "data": {
-    "Name": "BLOK-F-SAND-1 Properties",
+    "Name": "BLOK-F-SAND-1 GeoLabelSet",
     "Description": "Example GeoLabelSet for BLOK-F-SAND-1",
     "LabelledEntityID": "{{NAMESPACE}}:master-data--ReservoirSegment:BLOCK-F-SAND-1:",
     "LabelAndValues": [
@@ -123,24 +123,24 @@
         "ValueAsNumber": 65.3
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:ReservoirTectonicSetting:",
+        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:ReservoirTectonicSettingTypeID:",
         "ValueAsString": "{{NAMESPACE}}:reference-data--TectonicSettingType:ForelandThrustBelt:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:SealDepositionalTectonicSetting:",
+        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:SealDepositionalTectonicSettingTypeID:",
         "ValueAsString": "{{NAMESPACE}}:reference-data--TectonicSettingType:PassiveMargin:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:SourceRockDepositionalTectonicSetting:",
+        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:SourceRockDepositionalTectonicSettingTypeID:",
         "ValueAsString": "{{NAMESPACE}}:reference-data--TectonicSettingType:PassiveMargin:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:TrappingMechanism:",
-        "ValueAsString": "{{NAMESPACE}}:reference-data--ReservoirTrappingMechanismType:Stratigraphic:"
+        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:TrappingMechanismTypeID:",
+        "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-ReservoirTrappingMechanismType:Stratigraphic:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:ReservoirTectonicStressRegime:",
-        "ValueAsString": "{{NAMESPACE}}:reference-data--TectonicSettingType:Extensional:"
+        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:ReservoirTectonicStressRegimeID:",
+        "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-TectonicSettingType:Extensional:"
       },
       {
         "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:DominantLithologyID:",
@@ -155,23 +155,23 @@
         "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-LithologyType:Sedimentite.Coal:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:DominantEnvironmentOfDeposition:",
-        "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-DepositionalEnvironment:ClasticDeepMarine:"
+        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:PrimaryEnvironmentOfDepositionID:",
+        "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-DepositionalGrossEnvironment:ClasticDeepMarine:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:SecondaryEnvironmentOfDeposition:",
-        "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-DepositionalSubEnvironment:SubmarineFan:"
+        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:SecondaryEnvironmentOfDepositionID:",
+        "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-DepositionalSubEnvironment:LowerSlope:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:TertiaryEnvironmentOfDeposition:",
-        "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-DepositionalSubEnvironment:ReefPinnacle:"
+        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:TertiaryEnvironmentOfDepositionID:",
+        "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-DepositionalSubEnvironment:StructurallyConfinedChannelComplex:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:HCType:",
+        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:HCTypeID:",
         "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-WellProductType:Oil:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:HCSubType:",
+        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:HCSubTypeID:",
         "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-WellProductType:Oil.Heavy:"
       },
       {
@@ -183,7 +183,7 @@
         "ValueAsNumber": 365.76
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:HydroCarbon.ColumnHeight.Total:",
+        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Hydrocarbon.Height.Total:",
         "ValueAsNumber": 150
       },
       {
@@ -223,7 +223,7 @@
         "ValueAsBoolean": false
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.APIGravity:",
+        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.ApiGravity:",
         "ValueAsNumber": 9.00
       },
       {
