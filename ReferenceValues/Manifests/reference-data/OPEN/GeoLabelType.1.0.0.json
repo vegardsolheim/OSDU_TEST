@@ -63,7 +63,7 @@
         "Name": "Permeability Average",
         "NameAlias": [
           {
-            "AliasName": "Average Permeability",
+            "AliasName": "AveragePermeability",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
@@ -81,8 +81,8 @@
           "Name": "permeability"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:permeability%20rock:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -411,7 +411,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Thickness.Average.Gross",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Thickness.TrueVertical.Average.Gross",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -430,7 +430,7 @@
         ]
       },
       "data": {
-        "Name": "Thickness Average Gross",
+        "Name": "Thickness True Vertical Average Gross",
         "NameAlias": [
           {
             "AliasName": "AverageGrossThickness",
@@ -438,9 +438,13 @@
           }
         ],
         "Description": "The average gross thickness is the average true vertical gross thickness of the hydrocarbon-bearing reservoir rock within the reservoir including net and non-net reservoir rock.\nThe average gross thickness of the interval of interest (zone, geobody, reservoir, field, basin, etc.), including rock that does not meet the cut-off criteria.",
-        "Code": "Thickness.Average.Gross",
+        "Code": "Thickness.TrueVertical.Average.Gross",
         "ValueType": "number",
         "FacetIDs": [
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:TrueVertical:"
+          },
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:statistics:",
             "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Average:"
@@ -455,8 +459,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -605,9 +609,9 @@
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:dc5747a6-5b7a-4892-83eb-57f507ce5c11:",
           "Name": "maturity"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -654,13 +658,13 @@
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:dc5747a6-5b7a-4892-83eb-57f507ce5c11:",
           "Name": "maturity"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Pay.Thickness.Average.Net",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Pay.Thickness.TrueVertical.Average.Net",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -679,7 +683,7 @@
         ]
       },
       "data": {
-        "Name": "Pay Thickness Average Net",
+        "Name": "Pay Thickness True Vertical Average Net",
         "NameAlias": [
           {
             "AliasName": "AverageNetPayThickness",
@@ -687,7 +691,7 @@
           }
         ],
         "Description": "Represents the net hydrocarbon thickness in the reservoir. Usually calculated by multiplying ReservoirGrossThickness * NetToGrossRatio * Porosity * HydrocarbonSaturation.",
-        "Code": "Pay.Thickness.Average.Net",
+        "Code": "Pay.Thickness.TrueVertical.Average.Net",
         "ValueType": "number",
         "FacetIDs": [
           {
@@ -695,6 +699,10 @@
             "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Pay:"
           },
           {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:TrueVertical:"
+          },
+          {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:statistics:",
             "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Average:"
           },
@@ -708,12 +716,12 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Thickness.Average.Net",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Thickness.TrueVertical.Average.Net",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -732,7 +740,7 @@
         ]
       },
       "data": {
-        "Name": "Thickness Average Net",
+        "Name": "Thickness True Vertical Average Net",
         "NameAlias": [
           {
             "AliasName": "AverageNetThickness",
@@ -740,9 +748,13 @@
           }
         ],
         "Description": "The average net thickness is the average true vertical net thickness of the hydrocarbon-bearing (sand) reservoir rock within the reservoir segment. The avg. net thick = avg. gross thick * net gross ratio.",
-        "Code": "Thickness.Average.Net",
+        "Code": "Thickness.TrueVertical.Average.Net",
         "ValueType": "number",
         "FacetIDs": [
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:TrueVertical:"
+          },
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:statistics:",
             "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Average:"
@@ -757,12 +769,12 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:OilRim.Thickness.Average",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:OilRim.Thickness.TrueVertical.Average",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -781,7 +793,7 @@
         ]
       },
       "data": {
-        "Name": "Oil Rim Thickness Average",
+        "Name": "Oil Rim Thickness True Vertical Average",
         "NameAlias": [
           {
             "AliasName": "AverageOilRimThickness",
@@ -789,12 +801,16 @@
           }
         ],
         "Description": "It is the average true vertical thickness of the oil part of gas/oil or oil/gas/condensate deposit, the size and geological reserves of which are significantly smaller than of the gas part of the two-phase deposits.",
-        "Code": "OilRim.Thickness.Average",
+        "Code": "OilRim.Thickness.TrueVertical.Average",
         "ValueType": "number",
         "FacetIDs": [
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
             "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:OilRim:"
+          },
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:TrueVertical:"
           },
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:statistics:",
@@ -806,8 +822,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -1291,13 +1307,13 @@
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:dc5747a6-5b7a-4892-83eb-57f507ce5c11:",
           "Name": "maturity"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Thickness.Vertical.Average.Gross",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Thickness.TrueVertical.Average.Gross",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -1316,7 +1332,7 @@
         ]
       },
       "data": {
-        "Name": "Thickness Vertical Average Gross",
+        "Name": "Thickness True Vertical Average Gross",
         "NameAlias": [
           {
             "AliasName": "AverageVerticalGrossThickness",
@@ -1324,12 +1340,12 @@
           }
         ],
         "Description": "The average gross thickness is the average true vertical gross thickness of the hydrocarbon-bearing reservoir rock within the reservoir including net and non-net reservoir rock.",
-        "Code": "Thickness.Vertical.Average.Gross",
+        "Code": "Thickness.TrueVertical.Average.Gross",
         "ValueType": "number",
         "FacetIDs": [
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
-            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Vertical:"
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:TrueVertical:"
           },
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:statistics:",
@@ -1345,8 +1361,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -1895,7 +1911,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DominantEnvironmentOfDepositionID",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:PrimaryEnvironmentOfDepositionID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -1914,19 +1930,19 @@
         ]
       },
       "data": {
-        "Name": "Dominant Environment Of Deposition ID",
+        "Name": "Primary Environment Of Deposition ID",
         "NameAlias": [
           {
-            "AliasName": "DominantEnvironmentOfDepositionID",
+            "AliasName": "PrimaryEnvironmentOfDepositionID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "A depositional environment is the accumulation of chemical, biological, and physical properties and processes associated with the deposition of sediments that lead to a distinctive suite of sedimentary rocks. When there are multiple environments of deposition, it is the most volumetrically abundant.",
-        "Code": "DominantEnvironmentOfDepositionID",
+        "Code": "PrimaryEnvironmentOfDepositionID",
         "ValueType": "string",
-        "RelationshipTargetKind": "osdu:wks:reference-data--DepositionalEnvironment:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--DepositionalGrossEnvironment:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -2142,7 +2158,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DriveMechanismID",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:DriveMechanismTypeID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -2161,19 +2177,19 @@
         ]
       },
       "data": {
-        "Name": "Drive Mechanism ID",
+        "Name": "Drive Mechanism Type ID",
         "NameAlias": [
           {
-            "AliasName": "DriveMechanismID",
+            "AliasName": "DriveMechanismTypeID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "The natural and supplemental drive mechanisms for the recovery of reservoir fluids. The drive mechanism is determined by the sources of energy inherent in a reservoir which force reservoir fluids into a completion.",
-        "Code": "DriveMechanismID",
+        "Code": "DriveMechanismTypeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--ReservoirDriveMechanismType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5ebac952.",
-        "CommitDate": "2023-12-20T16:23:30+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -2261,9 +2277,9 @@
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:7f3fecf2-a1d8-41cb-80db-9fc19ef17864:",
           "Name": "formation volume factor"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -2407,7 +2423,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Thickness.Gross",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Thickness.TrueVertical.Gross",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -2426,7 +2442,7 @@
         ]
       },
       "data": {
-        "Name": "Thickness Gross",
+        "Name": "Thickness True Vertical Gross",
         "NameAlias": [
           {
             "AliasName": "GrossThickness",
@@ -2434,9 +2450,13 @@
           }
         ],
         "Description": "The true vertical total thickness of the interval, including rock that does not meet the cut-off criteria.",
-        "Code": "Thickness.Gross",
+        "Code": "Thickness.TrueVertical.Gross",
         "ValueType": "number",
         "FacetIDs": [
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:TrueVertical:"
+          },
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:netgross:",
             "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Gross:"
@@ -2447,8 +2467,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -2673,8 +2693,9 @@
         "Description": "Structures in the Earth's crust that have geological causes",
         "Code": "GeologicalStructureID",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--PlayType:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -2739,12 +2760,12 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
-        "Description": "Confidence of the geological interpretation (based on log data, biostratigraphic data context), different from data quality to quantify the risk for an entire basin,  interval, reservoir segment, or field. Technical Assurance for values which do not have technical assurance defined at this time. \nInitially suggested to refer to TechnicalAssuranceType but proposed changed to SubjectiveAssessmentRating.",
+        "Description": "Confidence of the geological interpretation (based on log data, biostratigraphic data context), different from data quality to quantify the risk for an entire basin,  interval, reservoir segment, or field. Technical Assurance for values which do not have technical assurance defined at this time.",
         "Code": "GeologicConfidenceID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA cb1fddf1.",
-        "CommitDate": "2023-12-29T08:30:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -2974,7 +2995,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:MercuryInjectionCapillaryEntryPressure.Maximum",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:MercuryInjectionCapillary.Pressure.Entry.Maximum",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -2993,7 +3014,7 @@
         ]
       },
       "data": {
-        "Name": "Mercury Injection Capillary Entry Pressure Maximum",
+        "Name": "Mercury Injection Capillary Pressure Entry Maximum",
         "NameAlias": [
           {
             "AliasName": "MercuryInjectionCapillaryEntryPressureMax",
@@ -3001,17 +3022,29 @@
           }
         ],
         "Description": "Refers to the analysis to identify the maximum capillary entry pressure measured by MICP in the basin, model, or area indicating sealing capabilities of the rocks.",
-        "Code": "MercuryInjectionCapillaryEntryPressure.Maximum",
+        "Code": "MercuryInjectionCapillary.Pressure.Entry.Maximum",
         "ValueType": "number",
         "FacetIDs": [
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:MercuryInjectionCapillary:"
+          },
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:qualifier:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Entry:"
+          },
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:statistics:",
             "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Maximum:"
           }
         ],
+        "PropertyType": {
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:",
+          "Name": "pressure"
+        },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -3079,8 +3112,9 @@
         "Description": "It is an indicator of the lateral continuity of the reservoir.",
         "Code": "LateralContinuity",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -3119,7 +3153,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Rock.Thickness.Source.Net",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Rock.Thickness.Source.TrueStratigraphic.Net",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -3138,7 +3172,7 @@
         ]
       },
       "data": {
-        "Name": "Rock Thickness Source Net",
+        "Name": "Rock Thickness Source True Stratigraphic Net",
         "NameAlias": [
           {
             "AliasName": "NetSourceRockThickness",
@@ -3146,7 +3180,7 @@
           }
         ],
         "Description": "Average true vertical thickness of the stratigraphic thickness of the total source facies within this lithofacies unit that meets the cut-off criteria.",
-        "Code": "Rock.Thickness.Source.Net",
+        "Code": "Rock.Thickness.Source.TrueStratigraphic.Net",
         "ValueType": "number",
         "FacetIDs": [
           {
@@ -3158,6 +3192,10 @@
             "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Source:"
           },
           {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:TrueStratigraphic:"
+          },
+          {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:netgross:",
             "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Net:"
           }
@@ -3167,8 +3205,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -3242,7 +3280,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:NonReservoir.Thickness",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:NonReservoir.Thickness.TrueVertical",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -3261,7 +3299,7 @@
         ]
       },
       "data": {
-        "Name": "Non Reservoir Thickness",
+        "Name": "Non Reservoir Thickness True Vertical",
         "NameAlias": [
           {
             "AliasName": "NonReservoirThickness",
@@ -3269,12 +3307,16 @@
           }
         ],
         "Description": "True vertical - same as Non-net Reservoir Thickness in PWLS.",
-        "Code": "NonReservoir.Thickness",
+        "Code": "NonReservoir.Thickness.TrueVertical",
         "ValueType": "number",
         "FacetIDs": [
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
             "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:NonReservoir:"
+          },
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:TrueVertical:"
           }
         ],
         "PropertyType": {
@@ -3282,8 +3324,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -3416,9 +3458,9 @@
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:7f3fecf2-a1d8-41cb-80db-9fc19ef17864:",
           "Name": "formation volume factor"
         },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -3523,7 +3565,7 @@
         "Name": "Gas Oil Contact Depth Initial True Vertical",
         "NameAlias": [
           {
-            "AliasName": "OriginalGasOilContactDepth",
+            "AliasName": "InitialGasOilContactDepth",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
@@ -3549,8 +3591,8 @@
           "Name": "depth"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -3576,7 +3618,7 @@
         "Name": "Oil Water Contact Depth Initial True Vertical",
         "NameAlias": [
           {
-            "AliasName": "OriginalWaterOilContactDepth",
+            "AliasName": "InitialWaterOilContactDepth",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
@@ -3602,8 +3644,8 @@
           "Name": "depth"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -3816,7 +3858,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Reservoir.Thickness",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Reservoir.Thickness.TrueVertical",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -3835,7 +3877,7 @@
         ]
       },
       "data": {
-        "Name": "Reservoir Thickness",
+        "Name": "Reservoir Thickness True Vertical",
         "NameAlias": [
           {
             "AliasName": "ReservoirThickness",
@@ -3843,12 +3885,16 @@
           }
         ],
         "Description": "The true vertical total thickness of the interval, including rock that meets the cut-off criteria.",
-        "Code": "Reservoir.Thickness",
+        "Code": "Reservoir.Thickness.TrueVertical",
         "ValueType": "number",
         "FacetIDs": [
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
             "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Reservoir:"
+          },
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:TrueVertical:"
           }
         ],
         "PropertyType": {
@@ -3856,8 +3902,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -4001,7 +4047,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Sand.Thickness",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Sand.Thickness.TrueVertical",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -4020,7 +4066,7 @@
         ]
       },
       "data": {
-        "Name": "Sand Thickness",
+        "Name": "Sand Thickness True Vertical",
         "NameAlias": [
           {
             "AliasName": "SandThickness",
@@ -4028,12 +4074,16 @@
           }
         ],
         "Description": "The true vertical total thickness of the sand interval.",
-        "Code": "Sand.Thickness",
+        "Code": "Sand.Thickness.TrueVertical",
         "ValueType": "number",
         "FacetIDs": [
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
             "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Sand:"
+          },
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:TrueVertical:"
           }
         ],
         "PropertyType": {
@@ -4041,8 +4091,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -4091,7 +4141,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Seal.Thickness",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Seal.Thickness.TrueVertical",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -4110,7 +4160,7 @@
         ]
       },
       "data": {
-        "Name": "Seal Thickness",
+        "Name": "Seal Thickness True Vertical",
         "NameAlias": [
           {
             "AliasName": "SealThickness",
@@ -4118,12 +4168,16 @@
           }
         ],
         "Description": "The true vertical total thickness of the seal interval.",
-        "Code": "Seal.Thickness",
+        "Code": "Seal.Thickness.TrueVertical",
         "ValueType": "number",
         "FacetIDs": [
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
             "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Seal:"
+          },
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:TrueVertical:"
           }
         ],
         "PropertyType": {
@@ -4131,8 +4185,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -4339,13 +4393,13 @@
         "Description": "A depositional environment is the accumulation of chemical, biological, and physical properties and processes associated with the deposition of sediments that lead to a distinctive suite of sedimentary rocks. When there are multiple environments of deposition, it is the second most volumetrically abundant.",
         "Code": "SecondaryEnvironmentOfDepositionID",
         "ValueType": "string",
-        "RelationshipTargetKind": "osdu:wks:reference-data--DepositionalSubEnvironment:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--DepositionalEnvironment:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SeismicVelocity",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Seismic.Velocity.Average",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -4364,23 +4418,37 @@
         ]
       },
       "data": {
-        "Name": "Seismic Velocity",
+        "Name": "Seismic Velocity Average",
         "NameAlias": [
           {
-            "AliasName": "SeismicVelocity",
+            "AliasName": "AverageSeismicVelocity",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
-        "Description": "the average velocity of propagation of elastic waves in a particular rock.",
-        "Code": "SeismicVelocity",
+        "Description": "The average velocity of propagation of elastic waves in a particular rock.",
+        "Code": "Seismic.Velocity.Average",
         "ValueType": "number",
+        "FacetIDs": [
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Seismic:"
+          },
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:statistics:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Average:"
+          }
+        ],
+        "PropertyType": {
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d80b7b4d-f51d-4821-b1db-c595f18c51db:",
+          "Name": "velocity"
+        },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20time:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Shale.Thickness",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Shale.Thickness.TrueVertical",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -4399,7 +4467,7 @@
         ]
       },
       "data": {
-        "Name": "Shale Thickness",
+        "Name": "Shale Thickness True Vertical",
         "NameAlias": [
           {
             "AliasName": "ShaleThickness",
@@ -4407,12 +4475,16 @@
           }
         ],
         "Description": "The true vertical total thickness of the shale interval.",
-        "Code": "Shale.Thickness",
+        "Code": "Shale.Thickness.TrueVertical",
         "ValueType": "number",
         "FacetIDs": [
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
             "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Shale:"
+          },
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:TrueVertical:"
           }
         ],
         "PropertyType": {
@@ -4420,8 +4492,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -4459,7 +4531,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Rock.Thickness.Source",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Rock.Thickness.Source.TrueStratigraphic",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -4478,7 +4550,7 @@
         ]
       },
       "data": {
-        "Name": "Rock Thickness Source",
+        "Name": "Rock Thickness Source True Stratigraphic",
         "NameAlias": [
           {
             "AliasName": "SourceRockThickness",
@@ -4486,7 +4558,7 @@
           }
         ],
         "Description": "Average true vertical thickness of the stratigraphic thickness of the total source facies within this lithofacies unit.",
-        "Code": "Rock.Thickness.Source",
+        "Code": "Rock.Thickness.Source.TrueStratigraphic",
         "ValueType": "number",
         "FacetIDs": [
           {
@@ -4496,6 +4568,10 @@
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:qualifier:",
             "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Source:"
+          },
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:TrueStratigraphic:"
           }
         ],
         "PropertyType": {
@@ -4503,8 +4579,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -4711,9 +4787,9 @@
         "Description": "Average Sulphur (S mole % in Gas) content in a reservoir or field.",
         "Code": "SulphurContent",
         "ValueType": "number",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -4877,7 +4953,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Rock.Thickness.Tight",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Rock.Thickness.Tight.TrueVertical",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -4896,7 +4972,7 @@
         ]
       },
       "data": {
-        "Name": "Rock Thickness Tight",
+        "Name": "Rock Thickness Tight True Vertical",
         "NameAlias": [
           {
             "AliasName": "TightReservoirThickness",
@@ -4904,7 +4980,7 @@
           }
         ],
         "Description": "The true vertical thickness of the tight or non-permeable rocks.",
-        "Code": "Rock.Thickness.Tight",
+        "Code": "Rock.Thickness.Tight.TrueVertical",
         "ValueType": "number",
         "FacetIDs": [
           {
@@ -4914,6 +4990,10 @@
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:qualifier:",
             "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Tight:"
+          },
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:TrueVertical:"
           }
         ],
         "PropertyType": {
@@ -4921,8 +5001,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -4975,7 +5055,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:HydroCarbon.ColumnHeight.Total",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Hydrocarbon.Height.Total",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -4994,7 +5074,7 @@
         ]
       },
       "data": {
-        "Name": "Hydro Carbon Column Height Total",
+        "Name": "Hydrocarbon Height Total",
         "NameAlias": [
           {
             "AliasName": "TotalHCColumnHeight",
@@ -5002,21 +5082,25 @@
           }
         ],
         "Description": "Hydrocarbon (HC) column height  is the vertical distance between the Hydrocarbon fluid contact and the crest of the reservoir.",
-        "Code": "HydroCarbon.ColumnHeight.Total",
+        "Code": "Hydrocarbon.Height.Total",
         "ValueType": "number",
         "FacetIDs": [
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
-            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:HydroCarbon:"
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Hydrocarbon:"
           },
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:qualifier:",
             "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Total:"
           }
         ],
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5ebac952.",
-        "CommitDate": "2023-12-20T16:23:30+00:00"
+        "PropertyType": {
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:714f7bcb-434e-43a0-baa7-081da8c06347:",
+          "Name": "height"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -5069,7 +5153,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:TrappingMechanismID",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:TrappingMechanismTypeID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -5088,19 +5172,19 @@
         ]
       },
       "data": {
-        "Name": "Trapping Mechanism ID",
+        "Name": "Trapping Mechanism Type ID",
         "NameAlias": [
           {
-            "AliasName": "TrappingMechanismID",
+            "AliasName": "TrappingMechanismTypeID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "Trapping is the mechanism by which migration of oil and gas is stopped such that an accumulation of these fluids occurs. The different mechanisms prevent the upward migration of oil and natural gas up through the reservoir rock.",
-        "Code": "TrappingMechanismID",
+        "Code": "TrappingMechanismTypeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--ReservoirTrappingMechanismType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5ebac952.",
-        "CommitDate": "2023-12-20T16:23:30+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -5149,7 +5233,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:UnitTop.Depth.TrueVertical",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Unit.Depth.Bottom.TrueVertical",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -5168,7 +5252,7 @@
         ]
       },
       "data": {
-        "Name": "Unit Top Depth True Vertical",
+        "Name": "Unit Depth Bottom True Vertical",
         "NameAlias": [
           {
             "AliasName": "UnitBottomDepthTVD",
@@ -5176,12 +5260,16 @@
           }
         ],
         "Description": "Reflects the (averaged) True Vertical Depth to the bottom of the unit",
-        "Code": "UnitTop.Depth.TrueVertical",
+        "Code": "Unit.Depth.Bottom.TrueVertical",
         "ValueType": "number",
         "FacetIDs": [
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
-            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:UnitTop:"
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Unit:"
+          },
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:qualifier:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Bottom:"
           },
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
@@ -5193,8 +5281,8 @@
           "Name": "depth"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -5268,7 +5356,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:UnitBottom.Depth.TrueVertical",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Unit.Depth.Top.TrueVertical",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -5287,20 +5375,24 @@
         ]
       },
       "data": {
-        "Name": "Unit Bottom Depth True Vertical",
+        "Name": "Unit Depth Top True Vertical",
         "NameAlias": [
           {
-            "AliasName": "UnitTopDepth",
+            "AliasName": "UnitTopDepthTVD",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "Reflects the (averaged) True Vertical Depth to the top of the unit.",
-        "Code": "UnitBottom.Depth.TrueVertical",
+        "Code": "Unit.Depth.Top.TrueVertical",
         "ValueType": "number",
         "FacetIDs": [
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
-            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:UnitBottom:"
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Unit:"
+          },
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:qualifier:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Top:"
           },
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
@@ -5312,8 +5404,8 @@
           "Name": "depth"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
@@ -5352,7 +5444,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Reservoir.Thickness.Wet",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Reservoir.Thickness.Wet.TrueVertical",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -5371,7 +5463,7 @@
         ]
       },
       "data": {
-        "Name": "Reservoir Thickness Wet",
+        "Name": "Reservoir Thickness Wet True Vertical",
         "NameAlias": [
           {
             "AliasName": "WetReservoirThickness",
@@ -5379,7 +5471,7 @@
           }
         ],
         "Description": "The true vertical thickness of reservoir rocks that are filled with brine or water, not filled with hydrocarbons or pay.",
-        "Code": "Reservoir.Thickness.Wet",
+        "Code": "Reservoir.Thickness.Wet.TrueVertical",
         "ValueType": "number",
         "FacetIDs": [
           {
@@ -5389,6 +5481,10 @@
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:qualifier:",
             "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Wet:"
+          },
+          {
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:TrueVertical:"
           }
         ],
         "PropertyType": {
@@ -5396,8 +5492,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
+        "CommitDate": "2023-12-30T16:26:10+00:00"
       }
     },
     {
