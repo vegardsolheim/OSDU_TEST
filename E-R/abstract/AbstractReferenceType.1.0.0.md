@@ -520,6 +520,9 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [WellLicenseViolationResolutionMethodClass.1.0.0](../reference-data/WellLicenseViolationResolutionMethodClass.1.0.0.md) | allOf | one |  |
 | Included by | [WellLicenseViolationResolutionMethodType.1.0.0](../reference-data/WellLicenseViolationResolutionMethodType.1.0.0.md) | allOf | one |  |
 | Included by | [WellLicenseViolationType.1.0.0](../reference-data/WellLicenseViolationType.1.0.0.md) | allOf | one |  |
+| Included by | [WellLoggingMethod.1.0.0](../reference-data/WellLoggingMethod.1.0.0.md) | allOf | one |  |
+| Included by | [WellLoggingToolClass.1.0.0](../reference-data/WellLoggingToolClass.1.0.0.md) | allOf | one |  |
+| Included by | [WellLoggingToolType.1.0.0](../reference-data/WellLoggingToolType.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogSamplingDomainType.1.0.0](../reference-data/WellLogSamplingDomainType.1.0.0.md) | allOf | one |  |
 | Included by | [WellProductType.1.0.0](../reference-data/WellProductType.1.0.0.md) | allOf | one |  |
 | Included by | [WellRole.1.0.0](../reference-data/WellRole.1.0.0.md) | allOf | one |  |

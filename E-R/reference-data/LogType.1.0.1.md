@@ -8,6 +8,7 @@
 Used to describe the type of logs, like raw acquired, processed or interpreted.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LogType:1.0.1`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M23, tag v0.25.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [LogType.1.0.1.xlsx](../../ReferenceValues/Published/LogType.1.0.1.xlsx)

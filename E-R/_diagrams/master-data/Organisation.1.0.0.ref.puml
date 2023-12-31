@@ -629,6 +629,9 @@ WellLicenseViolationResolutionMethodClass  →  NameAlias[].DefinitionOrganisati
 WellLicenseViolationResolutionMethodType  →  NameAlias[].DefinitionOrganisationID
 WellLicenseViolationType  →  NameAlias[].DefinitionOrganisationID
 WellLogSamplingDomainType  →  NameAlias[].DefinitionOrganisationID
+WellLoggingMethod  →  NameAlias[].DefinitionOrganisationID
+WellLoggingToolClass  →  NameAlias[].DefinitionOrganisationID
+WellLoggingToolType  →  NameAlias[].DefinitionOrganisationID
 WellProductType  →  NameAlias[].DefinitionOrganisationID
 WellRole  →  NameAlias[].DefinitionOrganisationID
 WellSiteProductType  →  NameAlias[].DefinitionOrganisationID

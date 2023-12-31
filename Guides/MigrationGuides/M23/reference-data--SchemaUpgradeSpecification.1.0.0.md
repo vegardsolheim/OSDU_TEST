@@ -6,10 +6,10 @@
 
 Content changes (schema unchanged) [osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0](../../../E-R/reference-data/SchemaUpgradeSpecification.1.0.0.md) are listed below.
 
-The removed schema upgrade resources for the group-type migrated types were incorrectly referring to a 1.0.0 version of 
-the new group-type schemas. After the initial migration definitions the new target versions were change to 2.0.0 but 
-the already created resources were still referring to the previous version number. This caused integrity errors for the 
-generated reference data. 
+The removed schema upgrade resources for the group-type migrated types were incorrectly referring to a 1.0.0 version of
+the new group-type schemas. After the initial migration definitions the new target versions were change to 2.0.0 but
+the already created resources were still referring to the previous version number. This caused integrity errors for the
+generated reference data.
 
 [//]: # "The Schema property change table contains manual comments, which must be protected? (Yes/No): No"
 [//]: # "Please do not add any comments below this line. The following lines are auto-generated."
@@ -33,6 +33,7 @@ generated reference data.
 | partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--TubularUmbilical:1.0.0 | ~~osdu:wks:master-data--TubularUmbilical:1.0.0~~ | ~~Schema upgrade instructions for Storage records from kind osdu:wks:work-product-component--TubularUmbilical:1.2.0 to osdu:wks:master-data--TubularUmbilical:1.0.0~~ | **_Removed_** |
 | partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--TubularUmbilical:2.0.0 | osdu:wks:master-data--TubularUmbilical:2.0.0 | Schema upgrade instructions for Storage records from kind osdu:wks:work-product-component--TubularUmbilical:1.2.0 to osdu:wks:master-data--TubularUmbilical:2.0.0 | Value added. |
 | partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--DataQualityRuleSet:1.0.1 | osdu:wks:reference-data--DataQualityRuleSet:1.0.1 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--DataQualityRuleSet:1.0.0 to osdu:wks:reference-data--DataQualityRuleSet:1.0.1 | Value added. |
+| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--LogType:1.0.1 | osdu:wks:reference-data--LogType:1.0.1 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--LogType:1.0.0 to osdu:wks:reference-data--LogType:1.0.1 | Value added. |
 | partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1 | osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0 to osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1 | Value added. |
 | partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--PorosityMeasurementType:1.0.1 | osdu:wks:reference-data--PorosityMeasurementType:1.0.1 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--PorosityMeasurementType:1.0.0 to osdu:wks:reference-data--PorosityMeasurementType:1.0.1 | Value added. |
 | partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--SampleOrientationType:1.0.1 | osdu:wks:reference-data--SampleOrientationType:1.0.1 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--SampleOrientationType:1.0.0 to osdu:wks:reference-data--SampleOrientationType:1.0.1 | Value added. |

@@ -35,8 +35,8 @@ Changes between [osdu:wks:reference-data--LogType:1.0.0](../../../E-R/reference-
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook LogType.1.0.1.xlsx](../../../ReferenceValues/Published/LogType.1.0.1.xlsx)
-* [Manifest record LogType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/LogType.1.0.1.json)
+* &rarr; [Reference value workbook LogType.1.0.1.xlsx](../../../ReferenceValues/Published/LogType.1.0.1.xlsx)
+* &rarr; [Manifest record LogType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/LogType.1.0.1.json)
 
 [Back to TOC](#TOC)
 

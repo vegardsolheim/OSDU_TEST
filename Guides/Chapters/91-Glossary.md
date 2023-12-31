@@ -3118,6 +3118,18 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Log Sampling Domain Type**<br>
   (OSDU entity type **WellLogSamplingDomainType** in group-type reference-data) Description: _The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellLogSamplingDomainType](../../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md)
+<a name="Well-Logging-Method"></a>
+* **Well Logging Method**<br>
+  (OSDU entity type **WellLoggingMethod** in group-type reference-data) Description: _A reference value list for well logging methods as defined by the Energistics Practical Well Log Standard (PWLS), which is referred to by  WellLoggingTool._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLoggingMethod](../../E-R/reference-data/WellLoggingMethod.1.0.0.md)
+<a name="Well-Logging-Tool-Class"></a>
+* **Well Logging Tool Class**<br>
+  (OSDU entity type **WellLoggingToolClass** in group-type reference-data) Description: _A list of well log tool class codes and a description of each code. It is used for classifications in context of the Energistics Practical Well Log Standard (PWLS)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLoggingToolClass](../../E-R/reference-data/WellLoggingToolClass.1.0.0.md)
+<a name="Well-Logging-Tool-Type"></a>
+* **Well Logging Tool Type**<br>
+  (OSDU entity type **WellLoggingToolType** in group-type reference-data) Description: _A reference value list of well logging tool codes and associated information, including LogCurveType references typically expected to be present._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLoggingToolType](../../E-R/reference-data/WellLoggingToolType.1.0.0.md)
 <a name="Well-Operations-Report"></a>
 * **Well Operations Report**<br>
   (OSDU entity type **WellOperationsReport** in group-type work-product-component) Description: _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone._<br>

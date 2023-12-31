@@ -3436,6 +3436,15 @@
   "osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--WellLoggingMethod:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLoggingToolClass:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLoggingToolType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--WellProductType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
