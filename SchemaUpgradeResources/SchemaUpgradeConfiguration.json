@@ -429,6 +429,9 @@
   "osdu:wks:reference-data--CorePreservationType:1.0.1": [
     "osdu:wks:reference-data--CorePreservationType:1.0.0"
   ],
+  "osdu:wks:reference-data--DataQualityRuleSet:1.0.1": [
+    "osdu:wks:reference-data--DataQualityRuleSet:1.0.0"
+  ],
   "osdu:wks:reference-data--FacetRole:1.1.0": [
     "osdu:wks:reference-data--FacetRole:1.0.0"
   ],
@@ -476,8 +479,14 @@
   "osdu:wks:reference-data--PerforationGunPhasingType:1.0.1": [
     "osdu:wks:reference-data--PerforationGunPhasingType:1.0.0"
   ],
+  "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1": [
+    "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0"
+  ],
   "osdu:wks:reference-data--PlugType:1.0.1": [
     "osdu:wks:reference-data--PlugType:1.0.0"
+  ],
+  "osdu:wks:reference-data--PorosityMeasurementType:1.0.1": [
+    "osdu:wks:reference-data--PorosityMeasurementType:1.0.0"
   ],
   "osdu:wks:reference-data--QualityDataRule:1.1.0": [
     "osdu:wks:reference-data--QualityDataRule:1.0.0"
@@ -507,6 +516,9 @@
   ],
   "osdu:wks:reference-data--RiskSubCategory:1.0.1": [
     "osdu:wks:reference-data--RiskSubCategory:1.0.0"
+  ],
+  "osdu:wks:reference-data--SampleOrientationType:1.0.1": [
+    "osdu:wks:reference-data--SampleOrientationType:1.0.0"
   ],
   "osdu:wks:reference-data--SaturationMethodType:1.0.1": [
     "osdu:wks:reference-data--SaturationMethodType:1.0.0"
@@ -559,6 +571,9 @@
   ],
   "osdu:wks:reference-data--VelocityDirectionType:1.0.1": [
     "osdu:wks:reference-data--VelocityDirectionType:1.0.0"
+  ],
+  "osdu:wks:reference-data--VelocityType:1.0.1": [
+    "osdu:wks:reference-data--VelocityType:1.0.0"
   ],
   "osdu:wks:reference-data--VerticalMeasurementPath:1.0.1": [
     "osdu:wks:reference-data--VerticalMeasurementPath:1.0.0"

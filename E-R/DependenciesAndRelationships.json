@@ -21470,7 +21470,54 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--DataQualityRuleSet.1.0.1",
+    "superseded_by_latest": "reference-data--DataQualityRuleSet.1.0.1"
+  },
+  "reference-data--DataQualityRuleSet.1.0.1": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DataQualityRuleSet",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DataQualityRuleSet:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "DataRuleSetIDs[]",
+        "targetEntity": "DataQualityRuleSet",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DataRules[].DataRuleID",
+        "targetEntity": "DataQualityRule",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DataRules[].DataRulePurposeTypeID",
+        "targetEntity": "DataRulePurposeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "reference-data--DataQualityRuleSet.1.0.1"
   },
   "reference-data--DataQualityRuleStatus.1.0.0": {
     "dependencies": [
@@ -25150,7 +25197,33 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--PermeabilityMeasurementType.1.0.1",
+    "superseded_by_latest": "reference-data--PermeabilityMeasurementType.1.0.1"
+  },
+  "reference-data--PermeabilityMeasurementType.1.0.1": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "PermeabilityMeasurementType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--PermeabilityMeasurementType.1.0.1"
   },
   "reference-data--PersonnelOrganisationRole.1.0.0": {
     "dependencies": [
@@ -25337,7 +25410,33 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--PorosityMeasurementType.1.0.1",
+    "superseded_by_latest": "reference-data--PorosityMeasurementType.1.0.1"
+  },
+  "reference-data--PorosityMeasurementType.1.0.1": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "PorosityMeasurementType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--PorosityMeasurementType:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--PorosityMeasurementType.1.0.1"
   },
   "reference-data--PreferredSchemaVersion.1.0.0": {
     "dependencies": [
@@ -26809,7 +26908,33 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--SampleOrientationType.1.0.1",
+    "superseded_by_latest": "reference-data--SampleOrientationType.1.0.1"
+  },
+  "reference-data--SampleOrientationType.1.0.1": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SampleOrientationType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SampleOrientationType:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--SampleOrientationType.1.0.1"
   },
   "reference-data--SampleOriginType.1.0.0": {
     "dependencies": [
@@ -29153,7 +29278,33 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--VelocityType.1.0.1",
+    "superseded_by_latest": "reference-data--VelocityType.1.0.1"
+  },
+  "reference-data--VelocityType.1.0.1": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "VelocityType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--VelocityType:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--VelocityType.1.0.1"
   },
   "reference-data--VerticalMeasurementPath.1.0.0": {
     "dependencies": [

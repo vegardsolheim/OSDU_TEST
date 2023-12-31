@@ -8,6 +8,7 @@
 A compact BinGrid corner point annotation, which is used to validate orthogonality and linearity of a BinGrid. It associates the BinGrid corner coordinates to the inline and crossline number.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M15, tag v0.18.1
 * Link to &rarr; Proposal workbook [AbstractGeoJson.PropertiesBinGridCorners.1.0.0.xlsx](../../Proposals/abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractGeoJson.PropertiesBinGridCorners.1.0.0.json](../../Authoring/abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractGeoJson.PropertiesBinGridCorners.1.0.0.json](../../Generated/abstract/AbstractGeoJson.PropertiesBinGridCorners.1.0.0.json)

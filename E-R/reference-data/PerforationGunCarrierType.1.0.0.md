@@ -8,6 +8,7 @@
 The Perforating Gun Carrier Type  used in a perforation interval.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PerforationGunCarrierType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M13, tag v0.16.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [PerforationGunCarrierType.1.0.0.xlsx](../../ReferenceValues/Published/PerforationGunCarrierType.1.0.0.xlsx)

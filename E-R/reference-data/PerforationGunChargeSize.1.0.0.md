@@ -8,6 +8,7 @@
 The Perforating Gun Charge Size used in a perforation interval. The value is a number as string, always measured in grams (g = 0.001 kg).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PerforationGunChargeSize:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M13, tag v0.16.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [PerforationGunChargeSize.1.0.0.xlsx](../../ReferenceValues/Published/PerforationGunChargeSize.1.0.0.xlsx)

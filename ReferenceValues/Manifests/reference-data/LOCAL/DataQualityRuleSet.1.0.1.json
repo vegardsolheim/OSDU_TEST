@@ -1,0 +1,79 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--DataQualityRuleSet:VendorNamespace.SourceRockScreening",
+      "kind": "osdu:wks:reference-data--DataQualityRuleSet:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Source Rock Screening",
+        "Description": "Rule set for SourceRockScreening including DDMS content.",
+        "Code": "VendorNamespace.SourceRockScreening",
+        "DataRules": [
+          {
+            "DataRuleID": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConsistencySourcePotential:",
+            "DataRulePurposeTypeID": "{{NAMESPACE}}:reference-data--DataRulePurposeType:Warning:",
+            "Weight": "0.2"
+          },
+          {
+            "DataRuleID": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformanceHI:",
+            "DataRulePurposeTypeID": "{{NAMESPACE}}:reference-data--DataRulePurposeType:Warning:",
+            "Weight": "0.1"
+          },
+          {
+            "DataRuleID": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformanceOI:",
+            "DataRulePurposeTypeID": "{{NAMESPACE}}:reference-data--DataRulePurposeType:Warning:",
+            "Weight": "0.1"
+          },
+          {
+            "DataRuleID": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformancePI:",
+            "DataRulePurposeTypeID": "{{NAMESPACE}}:reference-data--DataRulePurposeType:Warning:",
+            "Weight": "0.1"
+          },
+          {
+            "DataRuleID": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformanceS1:",
+            "DataRulePurposeTypeID": "{{NAMESPACE}}:reference-data--DataRulePurposeType:Warning:",
+            "Weight": "0.1"
+          },
+          {
+            "DataRuleID": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformanceS2:",
+            "DataRulePurposeTypeID": "{{NAMESPACE}}:reference-data--DataRulePurposeType:Warning:",
+            "Weight": "0.1"
+          },
+          {
+            "DataRuleID": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformanceS3:",
+            "DataRulePurposeTypeID": "{{NAMESPACE}}:reference-data--DataRulePurposeType:Warning:",
+            "Weight": "0.1"
+          },
+          {
+            "DataRuleID": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformanceTMax:",
+            "DataRulePurposeTypeID": "{{NAMESPACE}}:reference-data--DataRulePurposeType:Warning:",
+            "Weight": "0.1"
+          },
+          {
+            "DataRuleID": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformanceTOC:",
+            "DataRulePurposeTypeID": "{{NAMESPACE}}:reference-data--DataRulePurposeType:Warning:",
+            "Weight": "0.1"
+          }
+        ],
+        "Source": "Workbook ReferenceValues/Published/DataQualityRuleSet.1.0.1.xlsx; commit SHA 178bb90f.",
+        "CommitDate": "2023-12-17T15:25:10+00:00"
+      }
+    }
+  ]
+}

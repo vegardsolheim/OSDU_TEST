@@ -8,6 +8,7 @@
 Current wellhead connection
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellheadConnection:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellheadConnection.1.0.0.xlsx](../../ReferenceValues/Published/WellheadConnection.1.0.0.xlsx)

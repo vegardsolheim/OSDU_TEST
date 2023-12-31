@@ -8,6 +8,7 @@
 This is a reference list of the different types of sample acquisition events used in acquiring samples. i.e. downhole sample acquisition type, outcrop, coring, non-facility site, etc
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleAcquisitionType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SampleAcquisitionType.1.0.0.xlsx](../../ReferenceValues/Published/SampleAcquisitionType.1.0.0.xlsx)

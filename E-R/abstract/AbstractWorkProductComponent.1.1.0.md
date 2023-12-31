@@ -8,6 +8,7 @@
 Generic reference object containing the universal properties of a Work Product Component for inclusion in data type specific Work Product Component objects
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWorkProductComponent:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * **Migration Guide (M12)** [`osdu:wks:AbstractWorkProductComponent:1.0.0` &rarr; `osdu:wks:AbstractWorkProductComponent:1.1.0`](../../Guides/MigrationGuides/M12/AbstractWorkProductComponent.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractWorkProductComponent.1.1.0.xlsx](../../Proposals/abstract/AbstractWorkProductComponent.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractWorkProductComponent.1.1.0.json](../../Authoring/abstract/AbstractWorkProductComponent.1.1.0.json)

@@ -2386,6 +2386,10 @@
     "data.NameAlias[]": "nested",
     "data.DataRules[]": "nested"
   },
+  "osdu:wks:reference-data--DataQualityRuleSet:1.0.1": {
+    "data.NameAlias[]": "nested",
+    "data.DataRules[]": "nested"
+  },
   "osdu:wks:reference-data--DataQualityRuleStatus:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -2841,6 +2845,9 @@
   "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--PersonnelOrganisationRole:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -2863,6 +2870,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--PorosityMeasurementType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--PorosityMeasurementType:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0": {
@@ -3040,6 +3050,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--SampleOrientationType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--SampleOrientationType:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--SampleOriginType:1.0.0": {
@@ -3328,6 +3341,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--VelocityType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--VelocityType:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--VerticalMeasurementPath:1.0.0": {

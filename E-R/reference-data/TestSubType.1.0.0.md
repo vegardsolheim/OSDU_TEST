@@ -8,6 +8,7 @@
 Well Barrier Element test sub-types for the barrier component being tested such as Subsea BOP interval test, Surface BOP test, Surface PCE test, Wireline PCE Test
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TestSubType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Reference value workbook [TestSubType.1.0.0.xlsx](../../ReferenceValues/Published/TestSubType.1.0.0.xlsx)

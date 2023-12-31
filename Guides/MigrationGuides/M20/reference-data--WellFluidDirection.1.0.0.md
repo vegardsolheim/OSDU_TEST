@@ -26,7 +26,6 @@ Changes between [osdu:wks:reference-data--WellFluidDirection:1.0.0](../../../E-R
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook WellFluidDirection.1.0.0.xlsx](../../../ReferenceValues/Published/WellFluidDirection.1.0.0.xlsx)
 * [Manifest record WellFluidDirection.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/WellFluidDirection.1.0.0.json)
 
 [Back to TOC](#TOC)

@@ -8,6 +8,7 @@
 A group of several reservoir compartments which can be associated to RockFluidOrganisationInterpretations and/or to GeologicUnitOrganizationInterpretations.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--VoidageGroupInterpretation:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: Energistics RESQML2.2
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--VoidageGroupInterpretation:1.2.0`](VoidageGroupInterpretation.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--VoidageGroupInterpretation:1.1.0` &rarr; `osdu:wks:work-product-component--VoidageGroupInterpretation:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--VoidageGroupInterpretation.1.1.0.md)

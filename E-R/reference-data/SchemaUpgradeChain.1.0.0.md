@@ -8,6 +8,7 @@
 Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to which upgrade specifications exist and list the source kinds, which can ultimately be upgraded to the current (target) kind.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SchemaUpgradeChain:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M15, tag v0.18.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [SchemaUpgradeChain.1.0.0.xlsx](../../ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx)
@@ -139,7 +140,7 @@ Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to whic
 
 * Status: Authoring
 * Governance: LOCAL
-* The table below **is truncated** and shows only 100 of total 495 values in the reference-values repository's manifest.
+* The table below **is truncated** and shows only 100 of total 503 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SchemaUpgradeChain](../../ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json).
 * Link to the reference value workbook for &rarr; [SchemaUpgradeChain.1.0.0.xlsx](../../ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx).
 

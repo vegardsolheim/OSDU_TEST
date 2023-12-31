@@ -8,6 +8,7 @@
 The type of condition applied to the well license, such as flaring rate, venting rate, production rate, H2S content limit, emissions etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLicenseConditionType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellLicenseConditionType.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseConditionType.1.0.0.xlsx)

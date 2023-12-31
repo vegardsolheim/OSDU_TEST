@@ -8,6 +8,7 @@
 A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--OperationsReport:1.2.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M15, tag v0.18.1
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--OperationsReport:1.3.0`](OperationsReport.1.3.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--WellOperationsReport:2.0.0`](../work-product-component/WellOperationsReport.2.0.0.md)
 * **Migration Guide (M18)** [`osdu:wks:master-data--OperationsReport:1.2.0` &rarr; `osdu:wks:master-data--OperationsReport:1.3.0`](../../Guides/MigrationGuides/M18/OperationsReport.1.2.0.md)

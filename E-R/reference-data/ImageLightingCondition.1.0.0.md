@@ -8,6 +8,7 @@
 The type of lighting conditions captured in the image.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ImageLightingCondition:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * **Superseded by** &rarr; [`osdu:wks:reference-data--ImageLightingCondition:1.0.1`](ImageLightingCondition.1.0.1.md)
@@ -131,20 +132,19 @@ The type of lighting conditions captured in the image.
 # Reference Values for ImageLightingCondition.1.0.1
 
 * **Note:** The example records refer to a newer schema version ImageLightingCondition.1.0.1.
-* Status: Published
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Image Lighting Condition**", PPDM List Name "**Image Lighting Type**"
   * [PPDM Association "Image_Lighting_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Image_Lighting_Type)
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ImageLightingCondition](../../ReferenceValues/Manifests/reference-data/OPEN/ImageLightingCondition.1.0.1.json).
-* Link to the reference value workbook for &rarr; [ImageLightingCondition.1.0.1.xlsx](../../ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ImageLightingCondition:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CrossPolar|CrossPolar|Cross-polar|-|A process wherein two polarisers with perpendicular orientation to one another are used on the incident and reflected lights.|PPDM Association|Workbook ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx; commit SHA 5934185f.|2023-03-09T09:47:25+00:00|https://pubmed.ncbi.nlm.nih.gov/29318893/#:~:text=Cross%2Dpolarisation%2C%20with%20regard%20to,are%20otherwise%20invisible%20become%20apparent.|
-|Natural|Natural|Natural|-|Image collected in natural light.|PPDM Association|Workbook ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx; commit SHA 5934185f.|2023-03-09T09:47:25+00:00|-|
-|UltraViolet|UltraViolet|Ultraviolet|-|Image collected in ultraviolet light, of wavelengths from 10 to 400 nm.|PPDM Association|Workbook ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx; commit SHA 5934185f.|2023-03-09T09:47:25+00:00|-|
-|White|White|White|-|Image collected in artificial white light.|PPDM Association|Workbook ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx; commit SHA 5934185f.|2023-03-09T09:47:25+00:00|-|
+|CrossPolar|CrossPolar|Cross-polar|-|A process wherein two polarisers with perpendicular orientation to one another are used on the incident and reflected lights.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:19:51+00:00|https://pubmed.ncbi.nlm.nih.gov/29318893/#:~:text=Cross%2Dpolarisation%2C%20with%20regard%20to,are%20otherwise%20invisible%20become%20apparent.|
+|Natural|Natural|Natural|-|Image collected in natural light.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:19:51+00:00|-|
+|UltraViolet|UltraViolet|Ultraviolet|-|Image collected in ultraviolet light, of wavelengths from 10 to 400 nm.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:19:51+00:00|-|
+|White|White|White|-|Image collected in artificial white light.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:19:51+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

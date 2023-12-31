@@ -8,6 +8,7 @@
 Enter a meaningful description for AbstractSampleProperties.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractSampleProperties:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone Initial R3, tag v0.5.0
 * Link to &rarr; Proposal workbook [AbstractSampleProperties.1.0.0.xlsx](../../Proposals/abstract/AbstractSampleProperties.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractSampleProperties.1.0.0.json](../../Authoring/abstract/AbstractSampleProperties.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractSampleProperties.1.0.0.json](../../Generated/abstract/AbstractSampleProperties.1.0.0.json)

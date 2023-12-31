@@ -8,6 +8,7 @@
 A property, characteristic, or attribute about a facility that is not described explicitly elsewhere.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacilitySpecification:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Link to &rarr; [Authoring Schema AbstractFacilitySpecification.1.0.0.json](../../Authoring/abstract/AbstractFacilitySpecification.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFacilitySpecification.1.0.0.json](../../Generated/abstract/AbstractFacilitySpecification.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractFacilitySpecification.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractFacilitySpecification.1.0.0.json)

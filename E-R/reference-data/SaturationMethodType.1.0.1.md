@@ -8,9 +8,9 @@
 The method used to measure water saturation in routine core analysis.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SaturationMethodType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [SaturationMethodType.1.0.1.xlsx](../../ReferenceValues/Published/SaturationMethodType.1.0.1.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--SaturationMethodType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--SaturationMethodType.1.0.1.md)
 * **Migration Guide (M19)** [`osdu:wks:reference-data--SaturationMethodType:1.0.0` &rarr; `osdu:wks:reference-data--SaturationMethodType:1.0.1`](../../Guides/MigrationGuides/M19/reference-data--SaturationMethodType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SaturationMethodType.1.0.1.xlsx](../../Proposals/reference-data/schema-SaturationMethodType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -131,19 +131,18 @@ The method used to measure water saturation in routine core analysis.
 
 # Reference Values for SaturationMethodType.1.0.1
 
-* Status: Published
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Saturation Method**"
   * [PPDM Association "Saturation_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Saturation_Method)
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SaturationMethodType](../../ReferenceValues/Manifests/reference-data/OPEN/SaturationMethodType.1.0.1.json).
-* Link to the reference value workbook for &rarr; [SaturationMethodType.1.0.1.xlsx](../../ReferenceValues/Published/SaturationMethodType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SaturationMethodType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|DeanStark|DeanStark|Dean-Stark extraction|-|The sample is weighed before and after distillation extraction of the water.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Dean&nbsp;Stark",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook ReferenceValues/Published/SaturationMethodType.1.0.1.xlsx; commit SHA 480ab722.|2023-05-07T13:02:18+00:00|
-|KarlFischer|KarlFischer|Karl Fischer titration|-|Water saturation is determined by titration using solvents.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Karl&nbsp;Fischer",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook ReferenceValues/Published/SaturationMethodType.1.0.1.xlsx; commit SHA 480ab722.|2023-05-07T13:02:18+00:00|
-|Retort|Retort|Retort distillation|-|The sample is heated and the volume of evaporated water is measured.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Retort",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook ReferenceValues/Published/SaturationMethodType.1.0.1.xlsx; commit SHA 480ab722.|2023-05-07T13:02:18+00:00|
+|DeanStark|DeanStark|Dean-Stark extraction|-|The sample is weighed before and after distillation extraction of the water.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Dean&nbsp;Stark",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:22:08+00:00|
+|KarlFischer|KarlFischer|Karl Fischer titration|-|Water saturation is determined by titration using solvents.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Karl&nbsp;Fischer",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:22:08+00:00|
+|Retort|Retort|Retort distillation|-|The sample is heated and the volume of evaporated water is measured.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Retort",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:22:08+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

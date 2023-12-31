@@ -32,6 +32,7 @@ from Scripts.ManifestGenerator import ManifestGenerator, WorkbookReader
 from Scripts.SchemaServiceBootstrapper import SchemaServiceBootstrapper
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.DomainManagement import EntityDomainAssignments, DomainDescriptions
+from Scripts.OsduSpellChecker import OsduSpellChecker
 
 
 class PairedRepos(object):
@@ -566,6 +567,16 @@ class OsduApp(wx.Frame):
         self._schema_repo_sid = combo.GetId()
         self.schema_repo_branch = self.schema_repo.branch_name
 
+    def __update_branch_name(self):
+        if isinstance(self.schema_branch_combo, wx.ComboBox):
+            previous_branch = self.schema_repo.branch_name
+            self.schema_repo = LocalRepo()
+            self.schema_branch_combo.ChangeValue(self.schema_repo.branch_name)
+            if previous_branch != self.schema_repo.branch_name:
+                print(f'Changed branch from {previous_branch} to {self.schema_repo.branch_name}')
+                self.schema_branch_combo.SetValue(self.schema_repo.branch_name)
+                ItemsRequiringUpdates.change_branch(self.schema_repo.branch_name)
+
     def __community_repo(self):
         bs = wx.BoxSizer(wx.HORIZONTAL)
         btn = wx.Button(self.panel, label='Local OSDU Community Mirror Repository...')
@@ -743,7 +754,7 @@ class OsduApp(wx.Frame):
                 try:
                     repo = LocalRepo(path=pathname)
                     os.environ['COMMUNITY_SCHEMA_REPO'] = pathname
-                    readme = os.path.join('E-R', 'README.md')
+                    readme = os.path.join('E-R', Constants.README_MD)
                     sha, time = repo.last_commit(readme)
                     if sha is None:
                         msg = "The repository doesn't seem to be correct."
@@ -758,8 +769,10 @@ class OsduApp(wx.Frame):
                     message.ShowModal()
 
     def __on_start(self, event):
+        OsduSpellChecker.reset()  # clear the word list
         Progress.reset()
         Logger.reset()
+        self.__update_branch_name()
         self.__start_and_finish_logging(start=True)
         if isinstance(Logger.WIDGET, wx.TextCtrl):
             Logger.WIDGET.Clear()
