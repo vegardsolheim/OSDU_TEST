@@ -1,0 +1,5 @@
+{
+  "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerAtlas%28formerlyDresserAtlas%29:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerAtlas-formerlyDresserAtlas:"
+  }
+}
