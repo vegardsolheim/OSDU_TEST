@@ -96,7 +96,3 @@ class GenerateProposedReferenceValueWorkbooks(object):
             if is_ref := GenerateProposedReferenceValueWorkbooks.__process(value):
                 return is_ref
         return False
-
-
-if __name__ == '__main__':
-    GenerateProposedReferenceValueWorkbooks()
