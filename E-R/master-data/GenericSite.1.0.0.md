@@ -218,6 +218,7 @@ A location of interest classified by a site type, for example an outcrop, where 
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | SiteID | one |  |
+| Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | SiteID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
