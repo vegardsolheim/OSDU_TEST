@@ -110,6 +110,8 @@ class GeneratorOptions(object):
                             action='store_true', default=False)
         parser.add_argument('-p', help='PropertyType parsing (PWLS 3)',
                             action='store_true', default=False)
+        parser.add_argument('-tools', help='Logging tool  codes, methods, classes (PWLS 3)',
+                            action='store_true', default=False)
         parser.add_argument('-uq', help='UnitQuantity V1 parsing and workbook generation',
                             action='store_true', default=False)
         parser.add_argument('-uom', help='UnitOfMeasure V1 parsing and workbook generation',
@@ -128,6 +130,7 @@ class GeneratorOptions(object):
         self.unit_of_measure = arguments.uom
         self.unit_symbol_mapping = False
         self.lis = arguments.lis
+        self.tools = arguments.tools
         if arguments.uom_symbols:
             self.unit_of_measure = True
             self.unit_symbol_mapping = True
@@ -547,12 +550,18 @@ class LogCurvesConverter(object):
     SRN_NAMESPACE_PREFIX = '{{NAMESPACE}}'
     DATE = '2021-02-25T12:00:00Z'
     WARN = Constants.XLS_ERROR
+    SYMBOLS = [',', '.', ';', '[', ']', '{', '}', '_', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
+               "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '–', '~', '^', '’', '‘', '`']
+    BRACKETS = ['(', ')']
 
-    def __init__(self):
+    def __init__(self, tools: bool):
+        self.rx = '[' + re.escape(''.join(self.SYMBOLS)) + ']'
+        self.bracket_rx = '[' + re.escape(''.join(self.BRACKETS)) + ']'
         self.property_type_lookup = PublishedPropertyType()
         self.company_lookup = PublishedStandardsOrganisation()
         self.unit_quantity_look_up = UnitQuantityFromManifest().unit_quantities
         self.wb, self.ws_property = self.__read_pwls_logs_properties()
+        self.company_lut = self.__read_company_codes_dict('Company Codes')
         self.properties = Catalog(self.ws_property, self.PROPERTY_KEY)
         if self.wb:
             self.wb.close()
@@ -638,6 +647,33 @@ class LogCurvesConverter(object):
         wb = openpyxl.load_workbook(filename=path, data_only=True)
         print('Loaded {}'.format(self.LOGS_XLSX))
         return wb, wb['Curves']
+
+    def __read_company_codes_dict(self, sheet_name: str) -> dict[str, str]:
+        result = {}
+        if sheet_name in self.wb:
+            ws = self.wb[sheet_name]
+            for row in ws:
+                for cell in row:
+                    if(isinstance(cell.value, int)):
+                        name = str(ws.cell(cell.row, cell.column+1).value)
+                        result[str(cell.value)] = self.__codify_name(name)
+        for k, v in result.items():
+            print(f'{k}     {v}')
+        return result
+
+    def __codify_name(self, name: str) -> str:
+        code = re.sub(self.bracket_rx, '-', name)
+        parts = re.sub(self.rx, ' ', code).split()
+        for i, part in enumerate(parts):
+            if part.lower() in ['added', 'changed', '-added', '-changed', 'updated', '-updated']:
+                break
+            if part[0].islower():
+                np = part[0].upper()
+                if len(part) > 1:
+                    np += part[1:]
+                parts[i] = np
+            code = ''.join(parts[:i+1])
+        return code[:-1] if code.endswith('-') else code
 
     def __save_to_workbook(self):
         translate = {
@@ -1551,6 +1587,6 @@ if __name__ == '__main__':
     if generator_options.families:
         MainFamiliesAndFamilies(pc)
     if generator_options.curve_type:
-        LogCurvesConverter()
+        LogCurvesConverter(generator_options.tools)
     if generator_options.unit_quantity or generator_options.unit_of_measure:
         UnitOfMeasureConverter(generator_options)
