@@ -3,7 +3,7 @@
     "kind": "ANT_ANTC_SO",
     "Key": "ANT_ANTC_SO",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ANT_ANTC_SO.json",
-    "LastCommitDate": "2024-01-01T15:48:52+00:00"
+    "LastCommitDate": "2024-01-02T16:10:43+00:00"
   },
   {
     "kind": "reference-data--ActivityLevel:1.0.0",
@@ -2337,6 +2337,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-12-22T05:33:59+00:00"
+    "LastCommitDate": "2024-01-01T17:50:26+00:00"
   }
 ]

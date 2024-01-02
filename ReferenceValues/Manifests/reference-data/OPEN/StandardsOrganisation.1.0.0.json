@@ -425,8 +425,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 07163a28.",
-        "CommitDate": "2024-01-01T15:48:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c58baa46.",
+        "CommitDate": "2024-01-02T16:10:43+00:00"
       }
     },
     {
@@ -450,25 +450,13 @@
       },
       "data": {
         "Name": "Baker Atlas",
-        "NameAlias": [
-          {
-            "AliasName": "150",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%203:"
-          },
-          {
-            "AliasName": "Dresser Atlas",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%203:"
-          }
-        ],
         "Description": "DEPRECATED: Please use Code=\"BakerAtlas-formerlyDresserAtlas\" with Name=\"Baker Atlas\" instead. Baker Atlas (formerly Dresser Atlas). Company code used by PWLS 3.0 Logs.",
         "Code": "BakerAtlas(formerlyDresserAtlas)",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 07163a28.",
-        "CommitDate": "2024-01-01T15:48:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c58baa46.",
+        "CommitDate": "2024-01-02T16:10:43+00:00"
       }
     },
     {
