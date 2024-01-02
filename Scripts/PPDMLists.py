@@ -78,9 +78,10 @@ class PPDMLists(object):
     __PPDM_INVENTORY = {}
     VERY_OLD = '2020-01-01T00:00:00+00:00'
     PPDM_CACHE_PATH = str(os.path.join(Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,
-                                       __PPDM, __CACHE))
-    PPDM_LIST_JSON_PATH = str(os.path.join(Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,
-                                           __PPDM, __URLS, __PPDM_LISTS))
+                                       __PPDM, __CACHE))  # relative path
+    PPDM_CACHE_PATH_POSIX = pathlib.Path(PPDM_CACHE_PATH).as_posix()
+    PPDM_LIST_JSON_PATH = str(os.path.join(Constants.REFERENCE_VALUES,  # absolute path
+                                           Constants.REFERENCE_VALUES_RESOURCES, __PPDM, __URLS, __PPDM_LISTS))
 
     def __init__(self, force: bool):
         self.__ok = False
