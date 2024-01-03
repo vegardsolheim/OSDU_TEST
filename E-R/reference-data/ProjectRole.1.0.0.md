@@ -8,6 +8,7 @@
 The role of an individual supporting a Project, such as Project Manager, Party Chief, Client Representative, Senior Observer.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ProjectRole:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [ProjectRole.1.0.0.xlsx](../../ReferenceValues/Published/ProjectRole.1.0.0.xlsx)

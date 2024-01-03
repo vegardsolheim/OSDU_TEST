@@ -8,6 +8,7 @@
 Describes the workflows that the technical assurance value is valid or not valid for.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WorkflowUsageType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [WorkflowUsageType.1.0.1.xlsx](../../ReferenceValues/Published/WorkflowUsageType.1.0.1.xlsx)

@@ -8,9 +8,9 @@
 A set of activities in a workflow for processing seismic data in preparation for interpretation.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicProcessingStageType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [SeismicProcessingStageType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--SeismicProcessingStageType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--SeismicProcessingStageType.1.0.1.md)
 * **Migration Guide (M14)** [`osdu:wks:reference-data--SeismicProcessingStageType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicProcessingStageType:1.0.1`](../../Guides/MigrationGuides/M14/SeismicProcessingStageType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicProcessingStageType.1.0.1.json](../../Authoring/reference-data/SeismicProcessingStageType.1.0.1.json)
@@ -121,27 +121,26 @@ A set of activities in a workflow for processing seismic data in preparation for
 
 # Reference Values for SeismicProcessingStageType.1.0.1
 
-* Status: Published
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Processing Stage Method**", PPDM Table Name "**R_SEIS_PROC_STEP_TYPE**"
   * [PPDM Association "Seismic_Processing_Stage_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Processing_Stage_Method)
 * The table below shows all 11 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicProcessingStageType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicProcessingStageType.1.0.1.json).
-* Link to the reference value workbook for &rarr; [SeismicProcessingStageType.1.0.1.xlsx](../../ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicProcessingStageType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Deconvolution|Deconvolution|Deconvolution|-|A process designed to restore a waveshape to the form it had before it underwent a linear filtering action (convolution)|SEG Wiki|PPDM Association|Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|Demultiplex|Demultiplex|Demultiplex|-|Corrections applied to seismic data to compensate for the effects of variations in elevation, near-surface low-velocity-layer (weathering) thickness, weathering velocity, and/or reference to a datumTo separate the individual component channels that have been multiplexed.|SEG Wiki|PPDM Association|Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|Demultiple|Demultiple|Demultiple|-|Corrections applied to seismic data to compensate for the effects of multiple reflections|-|PPDM Association|Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|Field|Field|Field|-|Processing performed at the time of data acquisition site.|SEG Wiki|PPDM Association|Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|Inversion|Inversion|Inversion|-|Deriving from field data a model to describe the subsurface that is consistent with the data; determining the cause from observation of effects.|SEG Wiki|PPDM Association|Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|Migration|Migration|Migration|-|An inversion operation involving rearrangement of seismic information elements so that reflections and diffractions are plotted at their true locations.|SEG Wiki|PPDM Association|Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|ModelingResult|~~ModelingResult~~|~~Modeling result~~|~~-~~|~~Indicates that the Seismic processing is at the Modeling Result stage~~|~~-~~|~~PPDM Association~~|~~Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
-|PhaseRotation|PhaseRotation|Phase rotation|-|Phase distortion imposed on the received seismic signal by the data-acquisition system must be accounted for and corrected.|SEG Wiki|PPDM Association|Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|Stack|Stack|Stack|-|A composite record made by combining traces from different records.|SEG Wiki|PPDM Association|Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|Statics|Statics|Statics|-|Often called statics, a bulk shift of a seismic trace in time during seismic processing. A common static correction is the weathering correction, which compensates for a layer of low seismic velocity material near the surface of the Earth.|-|PPDM Association|Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|SyntheticModel|~~SyntheticModel~~|~~Synthetic model~~|~~-~~|~~Indicates that the Seismic processing is at the Synthetic modeling stage~~|~~-~~|~~PPDM Association~~|~~Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
+|Deconvolution|Deconvolution|Deconvolution|-|A process designed to restore a waveshape to the form it had before it underwent a linear filtering action (convolution)|SEG Wiki|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:58:52+00:00|-|
+|Demultiplex|Demultiplex|Demultiplex|-|Corrections applied to seismic data to compensate for the effects of variations in elevation, near-surface low-velocity-layer (weathering) thickness, weathering velocity, and/or reference to a datumTo separate the individual component channels that have been multiplexed.|SEG Wiki|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:58:52+00:00|-|
+|Demultiple|Demultiple|Demultiple|-|Corrections applied to seismic data to compensate for the effects of multiple reflections|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:58:52+00:00|-|
+|Field|Field|Field|-|Processing performed at the time of data acquisition site.|SEG Wiki|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:58:52+00:00|-|
+|Inversion|Inversion|Inversion|-|Deriving from field data a model to describe the subsurface that is consistent with the data; determining the cause from observation of effects.|SEG Wiki|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:58:52+00:00|-|
+|Migration|Migration|Migration|-|An inversion operation involving rearrangement of seismic information elements so that reflections and diffractions are plotted at their true locations.|SEG Wiki|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:58:52+00:00|-|
+|ModelingResult|~~ModelingResult~~|~~Modeling result~~|~~-~~|~~Indicates that the Seismic processing is at the Modeling Result stage~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T13:58:52+00:00~~|~~True~~|
+|PhaseRotation|PhaseRotation|Phase rotation|-|Phase distortion imposed on the received seismic signal by the data-acquisition system must be accounted for and corrected.|SEG Wiki|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:58:52+00:00|-|
+|Stack|Stack|Stack|-|A composite record made by combining traces from different records.|SEG Wiki|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:58:52+00:00|-|
+|Statics|Statics|Statics|-|Often called statics, a bulk shift of a seismic trace in time during seismic processing. A common static correction is the weathering correction, which compensates for a layer of low seismic velocity material near the surface of the Earth.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:58:52+00:00|-|
+|SyntheticModel|~~SyntheticModel~~|~~Synthetic model~~|~~-~~|~~Indicates that the Seismic processing is at the Synthetic modeling stage~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T13:58:52+00:00~~|~~True~~|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

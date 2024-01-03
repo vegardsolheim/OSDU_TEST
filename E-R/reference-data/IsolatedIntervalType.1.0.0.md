@@ -8,6 +8,7 @@
 The classification of an IsolatedInterval (aka. Completion). Values are CasedHole.FullString, CaseHole.ProductionLiner and OpenHole.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--IsolatedIntervalType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [IsolatedIntervalType.1.0.0.xlsx](../../ReferenceValues/Published/IsolatedIntervalType.1.0.0.xlsx)

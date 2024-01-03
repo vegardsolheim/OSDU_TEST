@@ -8,6 +8,7 @@
 The textual label of a grain size classification interval. GrainSizeClassification codes are referred to by GrainSizeClassificationSchemes, which will associate an actual grain size range and optionally ASTM sieve number to a GrainSizeClassification.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GrainSizeClassification:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [GrainSizeClassification.1.0.0.xlsx](../../ReferenceValues/Published/GrainSizeClassification.1.0.0.xlsx)

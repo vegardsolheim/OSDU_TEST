@@ -8,6 +8,7 @@
 The identify of any substance that escapes or spills, particularly when unintended.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLicenseSubstanceLoss:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellLicenseSubstanceLoss.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseSubstanceLoss.1.0.0.xlsx)

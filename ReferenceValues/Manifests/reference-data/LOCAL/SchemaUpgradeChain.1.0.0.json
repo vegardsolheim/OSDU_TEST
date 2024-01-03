@@ -3809,6 +3809,37 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:reference-data--DataQualityRuleSet:1.0.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--DataQualityRuleSet:1.0.1",
+        "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:reference-data--DataQualityRuleSet:1.0.1. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
+        "Code": "osdu:wks:reference-data--DataQualityRuleSet:1.0.1",
+        "SchemaUpgradeSpecificationIDs": [],
+        "SourceKinds": [
+          "osdu:wks:reference-data--DataQualityRuleSet:1.0.0"
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA f7eb5ad5.",
+        "CommitDate": "2023-12-22T05:33:59+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:reference-data--FacetRole:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
       "acl": {
@@ -4249,6 +4280,37 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1",
+        "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
+        "Code": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1",
+        "SchemaUpgradeSpecificationIDs": [],
+        "SourceKinds": [
+          "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0"
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA f7eb5ad5.",
+        "CommitDate": "2023-12-22T05:33:59+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:reference-data--PlugType:1.0.1",
       "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
       "acl": {
@@ -4277,6 +4339,37 @@
         ],
         "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 82367f04.",
         "CommitDate": "2023-03-11T11:15:16+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:reference-data--PorosityMeasurementType:1.0.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--PorosityMeasurementType:1.0.1",
+        "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:reference-data--PorosityMeasurementType:1.0.1. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
+        "Code": "osdu:wks:reference-data--PorosityMeasurementType:1.0.1",
+        "SchemaUpgradeSpecificationIDs": [],
+        "SourceKinds": [
+          "osdu:wks:reference-data--PorosityMeasurementType:1.0.0"
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA f7eb5ad5.",
+        "CommitDate": "2023-12-22T05:33:59+00:00"
       }
     },
     {
@@ -4562,6 +4655,37 @@
         ],
         "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 82367f04.",
         "CommitDate": "2023-03-11T11:15:16+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:reference-data--SampleOrientationType:1.0.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--SampleOrientationType:1.0.1",
+        "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:reference-data--SampleOrientationType:1.0.1. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
+        "Code": "osdu:wks:reference-data--SampleOrientationType:1.0.1",
+        "SchemaUpgradeSpecificationIDs": [],
+        "SourceKinds": [
+          "osdu:wks:reference-data--SampleOrientationType:1.0.0"
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA f7eb5ad5.",
+        "CommitDate": "2023-12-22T05:33:59+00:00"
       }
     },
     {
@@ -5092,6 +5216,37 @@
         ],
         "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 28f17a3c.",
         "CommitDate": "2023-01-28T09:49:07+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:reference-data--VelocityType:1.0.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--VelocityType:1.0.1",
+        "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:reference-data--VelocityType:1.0.1. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
+        "Code": "osdu:wks:reference-data--VelocityType:1.0.1",
+        "SchemaUpgradeSpecificationIDs": [],
+        "SourceKinds": [
+          "osdu:wks:reference-data--VelocityType:1.0.0"
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA f7eb5ad5.",
+        "CommitDate": "2023-12-22T05:33:59+00:00"
       }
     },
     {
@@ -12690,6 +12845,36 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:reference-data--DataQualityRuleSet:1.0.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--DataQualityRuleSet:1.0.0",
+        "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:reference-data--DataQualityRuleSet:1.0.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
+        "Code": "osdu:wks:reference-data--DataQualityRuleSet:1.0.0",
+        "SchemaUpgradeSpecificationIDs": [
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--DataQualityRuleSet:1.0.1:"
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA f7eb5ad5.",
+        "CommitDate": "2023-12-22T05:33:59+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:reference-data--FacetRole:1.0.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
       "acl": {
@@ -13052,6 +13237,36 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
+        "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
+        "Code": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
+        "SchemaUpgradeSpecificationIDs": [
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1:"
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA f7eb5ad5.",
+        "CommitDate": "2023-12-22T05:33:59+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:reference-data--PlugType:1.0.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
       "acl": {
@@ -13079,6 +13294,36 @@
         ],
         "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 82367f04.",
         "CommitDate": "2023-03-11T11:15:16+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:reference-data--PorosityMeasurementType:1.0.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--PorosityMeasurementType:1.0.0",
+        "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:reference-data--PorosityMeasurementType:1.0.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
+        "Code": "osdu:wks:reference-data--PorosityMeasurementType:1.0.0",
+        "SchemaUpgradeSpecificationIDs": [
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--PorosityMeasurementType:1.0.1:"
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA f7eb5ad5.",
+        "CommitDate": "2023-12-22T05:33:59+00:00"
       }
     },
     {
@@ -13291,6 +13536,36 @@
         ],
         "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 82367f04.",
         "CommitDate": "2023-03-11T11:15:16+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:reference-data--SampleOrientationType:1.0.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--SampleOrientationType:1.0.0",
+        "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:reference-data--SampleOrientationType:1.0.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
+        "Code": "osdu:wks:reference-data--SampleOrientationType:1.0.0",
+        "SchemaUpgradeSpecificationIDs": [
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--SampleOrientationType:1.0.1:"
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA f7eb5ad5.",
+        "CommitDate": "2023-12-22T05:33:59+00:00"
       }
     },
     {
@@ -13772,6 +14047,36 @@
         ],
         "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 28f17a3c.",
         "CommitDate": "2023-01-28T09:49:07+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:reference-data--VelocityType:1.0.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--VelocityType:1.0.0",
+        "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:reference-data--VelocityType:1.0.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
+        "Code": "osdu:wks:reference-data--VelocityType:1.0.0",
+        "SchemaUpgradeSpecificationIDs": [
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--VelocityType:1.0.1:"
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA f7eb5ad5.",
+        "CommitDate": "2023-12-22T05:33:59+00:00"
       }
     },
     {

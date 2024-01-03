@@ -8,6 +8,7 @@
 Fluid Additive Concentration Unit of Measure - Unit of measurement for the selected Additive concentration.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidAdditiveConcUnitOfMeasure:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx](../../ReferenceValues/Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx)

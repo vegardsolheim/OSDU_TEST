@@ -8,6 +8,7 @@
 Enter a meaningful description for MudTracerType.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--MudTracerType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [MudTracerType.1.0.0.xlsx](../../ReferenceValues/Published/MudTracerType.1.0.0.xlsx)
@@ -230,6 +231,7 @@ Enter a meaningful description for MudTracerType.
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | MudTracerTypeID | one |  |
+| Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | MudTracerTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

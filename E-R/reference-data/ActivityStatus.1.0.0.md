@@ -8,6 +8,7 @@
 Workflow status for the state of the Activity, e.g., Planned, InProgress, Completed and more. This is a OPEN value list. State transitions follow the activity's life cycle.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ActivityStatus:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [ActivityStatus.1.0.0.xlsx](../../ReferenceValues/Published/ActivityStatus.1.0.0.xlsx)

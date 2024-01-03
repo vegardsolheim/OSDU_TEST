@@ -8,6 +8,7 @@
 The Project life cycle state from planning to completion.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ProjectStateType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [ProjectStateType.1.0.0.xlsx](../../ReferenceValues/Published/ProjectStateType.1.0.0.xlsx)

@@ -8,6 +8,7 @@
 Instance of a given activity
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--Activity:1.3.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--Activity:1.4.0`](Activity.1.4.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--Activity:1.3.0` &rarr; `osdu:wks:work-product-component--Activity:1.4.0`](../../Guides/MigrationGuides/M19/work-product-component--Activity.1.3.0.md)

@@ -8,6 +8,7 @@
 The shared properties for a bin grid.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractBinGrid:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M15, tag v0.18.1
 * **Migration Guide (M15)** [`osdu:wks:AbstractBinGrid:1.0.0` &rarr; `osdu:wks:AbstractBinGrid:1.1.0`](../../Guides/MigrationGuides/M15/AbstractBinGrid.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractBinGrid.1.1.0.xlsx](../../Proposals/abstract/AbstractBinGrid.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractBinGrid.1.1.0.json](../../Authoring/abstract/AbstractBinGrid.1.1.0.json)

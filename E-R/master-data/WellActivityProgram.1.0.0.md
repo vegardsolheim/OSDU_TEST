@@ -8,6 +8,7 @@
 A complete description of an Activity Program for a unique or a set of Well(s) and/or Wellbore(s)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellActivityProgram:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--WellActivityProgram:1.1.0`](WellActivityProgram.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--WellActivityProgram:1.0.0` &rarr; `osdu:wks:master-data--WellActivityProgram:1.1.0`](../../Guides/MigrationGuides/M19/master-data--WellActivityProgram.1.0.0.md)

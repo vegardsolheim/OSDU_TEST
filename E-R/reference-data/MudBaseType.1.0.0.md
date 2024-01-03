@@ -8,6 +8,7 @@
 The base fluid type of the Mud/Drilling Fluid in well at time of the Formation Integrity test.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--MudBaseType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [MudBaseType.1.0.0.xlsx](../../ReferenceValues/Published/MudBaseType.1.0.0.xlsx)
@@ -169,6 +170,7 @@ The base fluid type of the Mud/Drilling Fluid in well at time of the Formation I
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | MudBaseTypeID | one |  |
+| Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | MudBaseTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

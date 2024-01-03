@@ -8,6 +8,7 @@
 The reference value type defining the radar imaging mode utilised for image acquisition
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--InSARImageMode:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [InSARImageMode.1.0.0.xlsx](../../ReferenceValues/Published/InSARImageMode.1.0.0.xlsx)

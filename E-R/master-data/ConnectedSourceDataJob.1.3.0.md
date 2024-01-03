@@ -8,6 +8,7 @@
 Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ConnectedSourceDataJob:1.3.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.4.0`](ConnectedSourceDataJob.1.4.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--ConnectedSourceDataJob:1.3.0` &rarr; `osdu:wks:master-data--ConnectedSourceDataJob:1.4.0`](../../Guides/MigrationGuides/M19/master-data--ConnectedSourceDataJob.1.3.0.md)

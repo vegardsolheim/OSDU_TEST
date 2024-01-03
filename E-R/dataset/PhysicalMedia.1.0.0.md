@@ -8,6 +8,7 @@
 A dataset record representing physical (non-digital) media, for example tape reels, tape cassettes, paper hard copies, prints, which are located in some warehouse represented by a StorageFacility.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--PhysicalMedia:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [PhysicalMedia.1.0.0.xlsx](../../Proposals/dataset/PhysicalMedia.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PhysicalMedia.1.0.0.json](../../Authoring/dataset/PhysicalMedia.1.0.0.json)

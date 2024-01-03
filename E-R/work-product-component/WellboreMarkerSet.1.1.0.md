@@ -8,6 +8,7 @@
 Wellbore Markers identify the depth in a wellbore, measured below a reference elevation, at which a person or an automated process identifies a noteworthy observation, which is usually a change in the rock that intersects that wellbore. Formation Marker data includes attributes/properties that put these depths in context. Formation Markers are sometimes known as picks or formation tops.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M9, tag v0.12.1
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `RESQML`, `csv`
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.0`](WellboreMarkerSet.1.2.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.4.0`](WellboreMarkerSet.1.4.0.md)

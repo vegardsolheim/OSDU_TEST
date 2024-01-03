@@ -190,10 +190,11 @@ relationships explicitly.
 ## Spell Checking
 
 The generator also performs spell checking. Please pay attention to the warnings about potential spelling mistakes. when
-running the generator the suspicious words and acronyms are reported in
-[./Resources/osdu-spelling.new.dictionary](./Resources/osdu-spelling.new.dictionary); this file is not uploaded to
+running the generator the suspicious words and acronyms are reported, in combination with schema spell checking,
+[./Resources/osdu-spelling.new.dictionary](../Proposals/osdu-spelling.new.dictionary); this file is not uploaded to
 GitLab. Correct words can be added to the dictionary located
-in [./Resources/osdu-spelling.dictionary](Resources/osdu-spelling.dictionary). The dictionary is part of the repository.
+in [./Resources/osdu-spelling.dictionary](../Proposals/osdu-spelling.dictionary). The dictionary is part of the 
+repository.
 
 [Back to TOC](#TOC)
 

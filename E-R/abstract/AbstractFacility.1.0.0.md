@@ -8,6 +8,7 @@
 The schema fragment included by facilities. A facility is a grouping of equipment that is located within a specific geographic boundary or site and that is used in the context of energy-related activities such as exploration, extraction, generation, storage, processing, disposal, supply, or transfer. Clarifications: (1) A facility may be surface or subsurface located. (2) Usually facility equipment is commonly owned or operated. (3) Industry definitions may vary and differ from this one. This schema fragment is included by Well, Wellbore, Rig, as well as Tank Batteries, Compression Stations, Storage Facilities, Wind Farms, Wind Turbines, Mining Facilities, etc., once these types are included in to the OSDU.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacility:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * **Superseded by** &rarr; [`osdu:wks:AbstractFacility:1.1.0`](AbstractFacility.1.1.0.md)
 * **Migration Guide (M10)** [`osdu:wks:AbstractFacility:1.0.0`](../../Guides/MigrationGuides/M10/AbstractFacility.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractFacility.1.0.0.xlsx](../../Proposals/abstract/AbstractFacility.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

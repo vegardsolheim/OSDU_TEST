@@ -8,6 +8,7 @@
 Biostratigraphically defined type of WellboreIntervalSet defined by marker bio-events. Reference list of published biozones with defined age per zone. Various biozone schemas can be assigned per region.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--Biozone:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [Biozone.1.0.0.xlsx](../../ReferenceValues/Published/Biozone.1.0.0.xlsx)
