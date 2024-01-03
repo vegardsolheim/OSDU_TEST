@@ -2260,7 +2260,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Sample"></a>
 * **Sample**<br>
   (OSDU entity type **Sample** in group-type master-data) Description: _This object captures attributes of a sample/ specimen (rock or fluid) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples /specimens or derived through the application of some laboratory process on the parent sample._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--Sample](../../E-R/master-data/Sample.2.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--Sample](../../E-R/master-data/Sample.2.1.0.md)
 <a name="Sample-Acquisition-Job"></a>
 * **Sample Acquisition Job**<br>
   (OSDU entity type **SampleAcquisitionJob** in group-type master-data) Description: _This provides information about the project / job responsible for managing one or more sample acquisition events undertaken within a given period._<br>

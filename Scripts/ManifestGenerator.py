@@ -1120,7 +1120,7 @@ class ManifestGenerator(object):
         path = os.path.join(Constants.SCHEMA_ROOT, d[RvConstants.PATH]).replace('/', os.sep)
         manifest_date = self.__manifest_last_modified(key)
         source_date = self.__source_file_date(d)
-        is_ppdm = d.get(RvConstants.PATH, '').startswith(PPDMLists.PPDM_CACHE_PATH)  # for the time being, always parse
+        is_ppdm = d.get(RvConstants.PATH, '').startswith(PPDMLists.PPDM_CACHE_PATH_POSIX)  # for the time being, always parse
         stale = source_date > manifest_date
         issue = path in ItemsRequiringUpdates.get_required_updates(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS)
         return self.force or stale or issue or is_ppdm
@@ -1586,7 +1586,7 @@ class ManifestGenerator(object):
 
     def __get_workbook_link_and_urls(self, d: dict, wb_name: str, url_lookup: dict):
         path = os.path.join(Constants.SCHEMA_ROOT, d[RvConstants.PATH])
-        is_cache = (d[RvConstants.PATH]).startswith(PPDMLists.PPDM_CACHE_PATH)
+        is_cache = (d[RvConstants.PATH]).startswith(PPDMLists.PPDM_CACHE_PATH_POSIX)
         r_p = self.__get_relative_path(path)
         wb_link = [] if is_cache else [Constants.ARROW_LINK.format(wb_name, r_p)]
         key = wb_name.replace(Constants.EXCEL_EXTENSION, '')
@@ -1667,7 +1667,7 @@ class ManifestGenerator(object):
         elif RvConstants.AUTHORING in data:
             d = data[RvConstants.AUTHORING]
             folder = RvConstants.AUTHORING
-        if folder.startswith(PPDMLists.PPDM_CACHE_PATH):
+        if folder.startswith(PPDMLists.PPDM_CACHE_PATH_POSIX):
             folder = '-'
         return d, folder
 
@@ -1747,7 +1747,7 @@ class ManifestGenerator(object):
         committed_path = src.split(';')[0].split(' ')[-1]
         cdt = None
         old_rel_path, new_rel_path = self.__get_relative_paths(current_path)
-        if new_rel_path.startswith(PPDMLists.PPDM_CACHE_PATH):  # special handling for PPDM cached workbooks
+        if new_rel_path.startswith(PPDMLists.PPDM_CACHE_PATH_POSIX):  # special handling for PPDM cached workbooks
             record[Constants.SYS_DATA][RvConstants.DATA_SOURCE] = RvConstants.DATA_SOURCE_FMT.format(
                 'curated by PPDM', '- No SHA (Workbook not committed)')
             xlsx_name = os.path.basename(new_rel_path)
