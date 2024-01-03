@@ -11,7 +11,7 @@ DEPRECATED: Empty placeholder schema superseded by osdu:wks:master-data--Sample:
 * Schema status: DEVELOPMENT
 * First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:master-data--Sample:2.0.0`](Sample.2.0.0.md)
+* **Superseded by** &rarr; [`osdu:wks:master-data--Sample:2.0.0`](Sample.2.0.0.md); **latest version**  &rarr; [`osdu:wks:master-data--Sample:2.1.0`](Sample.2.1.0.md)
 * **Migration Guide (M22)** [`osdu:wks:master-data--Sample:1.0.0` &rarr; `osdu:wks:master-data--Sample:2.0.0`](../../Guides/MigrationGuides/M22/master-data--Sample.1.0.0.md)
 * Link to &rarr; Proposal workbook [Sample.1.0.0.xlsx](../../Proposals/master-data/Sample.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Sample.1.0.0.json](../../Authoring/master-data/Sample.1.0.0.json)
@@ -214,6 +214,7 @@ DEPRECATED: Empty placeholder schema superseded by osdu:wks:master-data--Sample:
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | ParentSampleIDs[] | many (as array) |  |
+| Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | ParentSampleIDs[] | many (as array) |  |
 | Referred to by | [SampleChainOfCustodyEvent.1.0.0](SampleChainOfCustodyEvent.1.0.0.md) | SampleID | one |  |
 | Referred to by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | SampleIDs[] | many (as array) |  |
 | Referred to by | [SamplesAnalysis.1.0.0](../work-product-component/SamplesAnalysis.1.0.0.md) | SampleIDs[] | many (as array) |  |

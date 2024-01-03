@@ -1,0 +1,56 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractSampleProperties.1.1.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractSampleProperties",
+  "description": "A nested object definition for ordinary sample properties.",
+  "type": "object",
+  "properties": {
+    "SampleWeight": {
+      "type": "number",
+      "title": "Sample Weight",
+      "description": "This captures the weight or mass of the sample.",
+      "x-osdu-frame-of-reference": "UOM:mass",
+      "x-osdu-attribution-authority": "OpenGroup",
+      "x-osdu-attribution-publication": "OSDU",
+      "x-osdu-attribution-revision": "Evergreen"
+    },
+    "SampleDiameter": {
+      "type": "number",
+      "title": "Sample Diameter",
+      "description": "This captures the diameter of the sample. This is mostly applicable in core samples.",
+      "x-osdu-frame-of-reference": "UOM:length",
+      "x-osdu-attribution-authority": "OpenGroup",
+      "x-osdu-attribution-publication": "OSDU",
+      "x-osdu-attribution-revision": "Evergreen"
+    },
+    "SampleVolume": {
+      "type": "number",
+      "title": "Sample Volume",
+      "description": "This refers to the volume of the sample acquired. It is applicable to both rock and fluid samples.",
+      "x-osdu-frame-of-reference": "UOM:volume",
+      "x-osdu-attribution-authority": "OpenGroup",
+      "x-osdu-attribution-publication": "OSDU",
+      "x-osdu-attribution-revision": "Evergreen"
+    },
+    "SampleLength": {
+      "type": "number",
+      "title": "Sample Length",
+      "description": "This refers to the length of the sample. Applicable to rock / core samples.",
+      "x-osdu-frame-of-reference": "UOM:length",
+      "x-osdu-attribution-authority": "OpenGroup",
+      "x-osdu-attribution-publication": "OSDU",
+      "x-osdu-attribution-revision": "Evergreen"
+    },
+    "SampleOrientationTypeID": {
+      "type": "string",
+      "title": "Sample Orientation Type ID",
+      "description": "The kind of orientation of the rock sample with respect to the bedding or drilling direction. Typical values are Horizontal, Vertical, Axial.",
+      "example": "namespace:reference-data--SampleOrientationType:Axial:",
+      "x-osdu-attribution-authority": "OpenGroup",
+      "x-osdu-attribution-publication": "OSDU",
+      "x-osdu-attribution-revision": "Evergreen",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleOrientationType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    }
+  }
+}
