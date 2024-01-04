@@ -179,6 +179,7 @@ Properties shared with all master-data schema instances.
 | Included by | [RockVolumeFeature.1.1.0](../master-data/RockVolumeFeature.1.1.0.md) | allOf | one |  |
 | Included by | [Sample.1.0.0](../master-data/Sample.1.0.0.md) | allOf | one | Deprecated |
 | Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | allOf | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | allOf | one |  |
 | Included by | [SampleAcquisitionJob.1.0.0](../master-data/SampleAcquisitionJob.1.0.0.md) | allOf | one |  |
 | Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | allOf | one |  |
 | Included by | [SampleContainer.1.0.0](../master-data/SampleContainer.1.0.0.md) | allOf | one |  |

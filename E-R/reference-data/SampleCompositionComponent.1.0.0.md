@@ -247,6 +247,8 @@ The list of sample components that make up a sample.
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | TargetSampleComposition[].SampleCompositionComponentID | many (as array) |  |
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | RecombinedSampleFraction[].SampleCompositionComponentID | many (as array) |  |
+| Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | TargetSampleComposition[].SampleCompositionComponentID | many (as array) |  |
+| Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | RecombinedSampleFraction[].SampleCompositionComponentID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
