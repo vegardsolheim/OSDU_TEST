@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2023-12-30T16:26:10+00:00 UTC**
+**Youngest commit date for all manifests: 2024-01-04T18:21:00+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -118,7 +118,7 @@ There are some interdependencies between different reference value types, which 
 |ExternalReferenceValueMapping:1.0.0|LOCAL|Published|17|`ad1bf0bf`|Committed|&rarr; [ExternalReferenceValueMapping.1.0.0.xlsx](../Published/ExternalReferenceValueMapping.1.0.0.xlsx)|&rarr; [ExternalReferenceValueMapping.1.0.0.json](reference-data/LOCAL/ExternalReferenceValueMapping.1.0.0.json) [395]|<tt>2022&#8209;11&#8209;30T13:34:44</tt>|
 |ExternalUnitOfMeasure:1.0.0|LOCAL|Published|589|`ad1bf0bf`|Committed|&rarr; [ExternalUnitOfMeasure.1.0.0.xlsx](../Published/ExternalUnitOfMeasure.1.0.0.xlsx)|&rarr; [ExternalUnitOfMeasure.1.0.0.json](reference-data/LOCAL/ExternalUnitOfMeasure.1.0.0.json) [112]|<tt>2022&#8209;02&#8209;05T14:50:17</tt>|
 |ExternalUnitQuantity:1.0.0|LOCAL|Published|164|`ad1bf0bf`|Committed|&rarr; [ExternalUnitQuantity.1.0.0.xlsx](../Published/ExternalUnitQuantity.1.0.0.xlsx)|&rarr; [ExternalUnitQuantity.1.0.0.json](reference-data/LOCAL/ExternalUnitQuantity.1.0.0.json) [111]|<tt>2022&#8209;02&#8209;05T14:50:17</tt>|
-|FacetRole:1.1.0|OPEN|Published|34|`efce1658`|Committed|&rarr; [FacetRole.1.1.0.xlsx](../Published/FacetRole.1.1.0.xlsx)|&rarr; [FacetRole.1.1.0.json](reference-data/OPEN/FacetRole.1.1.0.json) [72]|<tt>2023&#8209;10&#8209;03T05:18:01</tt>|
+|FacetRole:1.1.0|OPEN|Published|80|`c42e8a79`|Committed|&rarr; [FacetRole.1.1.0.xlsx](../Published/FacetRole.1.1.0.xlsx)|&rarr; [FacetRole.1.1.0.json](reference-data/OPEN/FacetRole.1.1.0.json) [72]|<tt>2024&#8209;01&#8209;04T18:21:00</tt>|
 |FacetType:1.0.0|FIXED|Published|6|`ad1bf0bf`|Committed|&rarr; [FacetType.1.0.0.xlsx](../Published/FacetType.1.0.0.xlsx)|&rarr; [FacetType.1.0.0.json](reference-data/FIXED/FacetType.1.0.0.json) [71]|<tt>2022&#8209;01&#8209;14T07:01:38</tt>|
 |FacilityEventType:1.0.0|OPEN|Published|27|`ad1bf0bf`|Committed|&rarr; [FacilityEventType.1.0.0.xlsx](../Published/FacilityEventType.1.0.0.xlsx)|&rarr; [FacilityEventType.1.0.0.json](reference-data/OPEN/FacilityEventType.1.0.0.json) [113]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
 |FacilityStateType:1.0.0|OPEN|-|5|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Life_Cycle)|&rarr; [FacilityStateType.1.0.0.json](reference-data/OPEN/FacilityStateType.1.0.0.json) [114]|<tt>2023&#8209;10&#8209;19T08:57:39</tt>|
