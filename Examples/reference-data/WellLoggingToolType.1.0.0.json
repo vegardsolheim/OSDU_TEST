@@ -58,10 +58,13 @@
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
     "CommitDate": "2021-02-08T21:36:40-05:00",
-    "ToolClassID": "namespace:reference-data--WellLoggingToolClass:SomeUniqueWellLoggingToolClassID:",
+    "ToolClassID": "namespace:reference-data--WellLoggingToolClass:AAC:",
     "ToolGroupName": "Example Tool Group Name",
     "MarketingName": "Example Marketing Name",
-    "LoggingMethodID": "namespace:reference-data--WellLoggingMethod:SomeUniqueWellLoggingMethodID:",
+    "LoggingMethodID": "namespace:reference-data--WellLoggingMethod:CoiledTubing:",
+    "LogCurveTypeIDs": [
+      "namespace:reference-data--LogCurveType:BakerHughesInteq:A08A:"
+    ],
     "ExtensionProperties": {}
   }
 }

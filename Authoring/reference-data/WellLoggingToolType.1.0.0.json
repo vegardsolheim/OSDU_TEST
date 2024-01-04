@@ -47,6 +47,15 @@
           "title": "Logging Method ID",
           "description": "The relationship to the WellLoggingMethod reference value list.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLoggingMethod:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "LogCurveTypeIDs": {
+          "type": "array",
+          "title": "Log Curve Type Ids",
+          "description": "The log curves typically acquired with this tool type.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LogCurveType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
         }
       }
     }
