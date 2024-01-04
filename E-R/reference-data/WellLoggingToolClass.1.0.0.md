@@ -128,6 +128,48 @@ A list of well log tool class codes and a description of each code. It is used f
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for WellLoggingToolClass.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 27 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WellLoggingToolClass](../../ReferenceValues/Manifests/reference-data/OPEN/WellLoggingToolClass.1.0.0.json).
+* Link to the reference value workbook for &rarr; [WellLoggingToolClass.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--WellLoggingToolClass:`|Code|Name|Alias|Description|AttributionAuthority|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|AAC|AAC|AAC|-|Array Acoustic|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|AC|AC|AC|-|Acoustic|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|ADEN|ADEN|ADEN|-|Measures an array of density measurements around the wellbore|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|AGR|AGR|AGR|-|Array gamma ray tool. Measures array of gamma ray measurements around the wellbore|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|ARIN|ARIN|ARIN|-|Array Induction Resistivity|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|ARLL|ARLL|ARLL|-|Array Laterolog Resistivity|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|AUX|AUX|AUX|-|Auxiliary|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|DEN|DEN|DEN|-|Density|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|DIP|DIP|DIP|-|Dipmeter|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|DIR|DIR|DIR|-|Directional measurements, including gravity, magnetic and gyro tools|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|DYN|DYN|DYN|-|Drill string dynamics measurements. Includes downhole WOB, Torque, bending and various vibration modes|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|FPR|FPR|FPR|-|Formation Pressure|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|GR|GR|GR|-|Gamma Ray|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|HDIA|HDIA|HDIA|-|Hole Diameter (Caliper)|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|INTERP|INTERP|INTERP|-|Petrophysical Well Log Interpretation|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|JOINED_GEOPH|JOINED_GEOPH|JOINED_GEOPH|-|Joined Geophysical Well Logs|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|JOINED_PETRO|JOINED_PETRO|JOINED_PETRO|-|Joined Petrophysical Well Logs|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|NEU|NEU|NEU|-|Neutron|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|NMR|NMR|NMR|-|Nuclear Magnetic Resonance|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|REMP|REMP|REMP|-|Electromagnetic Propagation Resistivity|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|RIN|RIN|RIN|-|Induction Resistivity|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|RLL|RLL|RLL|-|Laterolog Resistivity|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|RMIC|RMIC|RMIC|-|Micro Resistivity|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|SAMP|SAMP|SAMP|-|Formation sampling tool. Could be wireline or LWD. Measures flows, and fluid composition|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|SGR|SGR|SGR|-|Spectral Gamma Ray|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|SP|SP|SP|-|Spontaneous Potential|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|SURF|SURF|SURF|-|Measurements made from surface sensors. Could be split out into many different sub-categories (Rig, Gas, BOP, Environmental) but probably not worth it.|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # WellLoggingToolClass.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

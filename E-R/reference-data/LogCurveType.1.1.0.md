@@ -12,6 +12,7 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
 * Governance Authorities: Energistics
 * Reference value type, governance model: LOCAL
 * Reference value workbook [LogCurveType.1.1.0.xlsx](../../ReferenceValues/Published/LogCurveType.1.1.0.xlsx)
+* **Migration Guide (M23)** [`osdu:wks:reference-data--LogCurveType:1.1.0`](../../Guides/MigrationGuides/M23/reference-data--LogCurveType.1.1.0.md)
 * **Migration Guide (M10)** [`osdu:wks:reference-data--LogCurveType:1.0.0` &rarr; `osdu:wks:reference-data--LogCurveType:1.1.0`](../../Guides/MigrationGuides/M10/LogCurveType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-LogCurveType.1.1.0.xlsx](../../Proposals/reference-data/schema-LogCurveType.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema LogCurveType.1.1.0.json](../../Authoring/reference-data/LogCurveType.1.1.0.json)
@@ -274,6 +275,7 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
 | Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | Curves[].LogCurveTypeID | many (as array) |  |
 | Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | Curves[].LogCurveTypeID | many (as array) |  |
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | Curves[].LogCurveTypeID | many (as array) |  |
+| Referred to by | [WellLoggingToolType.1.0.0](WellLoggingToolType.1.0.0.md) | LogCurveTypeIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

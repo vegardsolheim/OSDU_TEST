@@ -128,6 +128,27 @@ A reference value list for well logging methods as defined by the Energistics Pr
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for WellLoggingMethod.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WellLoggingMethod](../../ReferenceValues/Manifests/reference-data/OPEN/WellLoggingMethod.1.0.0.json).
+* Link to the reference value workbook for &rarr; [WellLoggingMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLoggingMethod.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--WellLoggingMethod:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|CoiledTubing|CoiledTubing|Coiled Tubing|-|A logging method during workover/intervention|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Coiled_Tubing",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics:"<br>&nbsp;&nbsp;}<br>]|Energistics/OSDU|PWLS-3|2021-02-25|Workbook ReferenceValues/Authoring/WellLoggingMethod.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|DistributedMeasurement|DistributedMeasurement|Distributed Measurement|-|Any measurement continuously taken along the wellbore|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Distributed_Measurement",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics:"<br>&nbsp;&nbsp;}<br>]|Energistics/OSDU|PWLS-3|2021-02-25|Workbook ReferenceValues/Authoring/WellLoggingMethod.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|LoggingWhileDrilling|LoggingWhileDrilling|Logging While Drilling|-|The measurement of formation properties during the excavation of the hole, or shortly thereafter, through the use of tools integrated into the bottomhole assembly.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"LWD",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"MWD",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Measurement&nbsp;While&nbsp;Drilling",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:"<br>&nbsp;&nbsp;}<br>]|Energistics/OSDU|PWLS-3|2021-02-25|Workbook ReferenceValues/Authoring/WellLoggingMethod.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|SubseaSensor|SubseaSensor|Subsea Sensor|-|Any data collected from subsea sensors|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Subsea_Sensor",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics:"<br>&nbsp;&nbsp;}<br>]|Energistics/OSDU|PWLS-3|2021-02-25|Workbook ReferenceValues/Authoring/WellLoggingMethod.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|SurfaceSensor|SurfaceSensor|Surface Sensor|-|Any data collected from sensors at the surface|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Surface_Sensor",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics:"<br>&nbsp;&nbsp;}<br>]|Energistics/OSDU|PWLS-3|2021-02-25|Workbook ReferenceValues/Authoring/WellLoggingMethod.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+|Wireline|Wireline|Wireline|-|Related to any aspect of logging that employs an electrical cable to lower tools into the borehole and to transmit data. Wireline logging is distinct from measurements-while-drilling (MWD) and mud logging.|-|Energistics/OSDU|PWLS-3|2021-02-25|Workbook ReferenceValues/Authoring/WellLoggingMethod.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # WellLoggingMethod.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

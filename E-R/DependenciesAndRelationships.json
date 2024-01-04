@@ -30098,6 +30098,13 @@
         "targetEntity": "WellLoggingMethod",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "LogCurveTypeIDs[]",
+        "targetEntity": "LogCurveType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },
