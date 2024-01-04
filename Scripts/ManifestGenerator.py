@@ -676,9 +676,12 @@ class MigrationResources(object):
 
     def __add_one_mapping(self, source_kind: str, target_kind: Union[str, None], deprecated: str, superseded: str):
         source_kind_config = self.__migration_resources.get(source_kind, {})
-        if deprecated in source_kind_config:
-            Logger.log_error_or_warning(f'Warning: duplicate deprecation for {deprecated}')
-        source_kind_config[deprecated] = {RvConstants.SYS_SUPERSEDED_BY: superseded}
+        if deprecated not in source_kind_config:
+            source_kind_config[deprecated] = {}
+        else:  # we have expected duplicate deprecations for merged reference value lists; only warn if different
+            if source_kind_config[deprecated].get(RvConstants.SYS_SUPERSEDED_BY, '') != superseded:
+                Logger.log_error_or_warning(f'Warning: duplicate deprecation for {deprecated}')
+        source_kind_config[deprecated][RvConstants.SYS_SUPERSEDED_BY] = superseded
         if target_kind:
             source_kind_config[deprecated][RvConstants.SYS_MIGRATE_TO] = target_kind
         self.__migration_resources[source_kind] = source_kind_config
