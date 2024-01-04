@@ -1059,7 +1059,7 @@
     "kind": "reference-data--LogCurveType:1.1.0",
     "Key": "LogCurveType.1.1.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/LogCurveType.1.1.0.json",
-    "LastCommitDate": "2021-11-22T16:45:54+01:00"
+    "LastCommitDate": "2024-01-04T09:55:17+00:00"
   },
   {
     "kind": "reference-data--LogType:1.0.1",
@@ -2248,6 +2248,24 @@
     "Key": "WellLogSamplingDomainType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLogSamplingDomainType.1.0.0.json",
     "LastCommitDate": "2021-05-14T06:41:10+00:00"
+  },
+  {
+    "kind": "reference-data--WellLoggingMethod:1.0.0",
+    "Key": "WellLoggingMethod.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLoggingMethod.1.0.0.json",
+    "LastCommitDate": "2024-01-04T09:55:17+00:00"
+  },
+  {
+    "kind": "reference-data--WellLoggingToolClass:1.0.0",
+    "Key": "WellLoggingToolClass.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLoggingToolClass.1.0.0.json",
+    "LastCommitDate": "2024-01-04T09:55:17+00:00"
+  },
+  {
+    "kind": "reference-data--WellLoggingToolType:1.0.0",
+    "Key": "WellLoggingToolType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/WellLoggingToolType.1.0.0.json",
+    "LastCommitDate": "2024-01-04T09:55:17+00:00"
   },
   {
     "kind": "reference-data--WellProductType:1.0.0",

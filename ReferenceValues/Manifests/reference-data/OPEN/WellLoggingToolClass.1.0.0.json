@@ -1,0 +1,788 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:AAC",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AAC",
+        "Description": "Array Acoustic",
+        "Code": "AAC",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:AC",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AC",
+        "Description": "Acoustic",
+        "Code": "AC",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:ADEN",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ADEN",
+        "Description": "Measures an array of density measurements around the wellbore",
+        "Code": "ADEN",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:AGR",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AGR",
+        "Description": "Array gamma ray tool. Measures array of gamma ray measurements around the wellbore",
+        "Code": "AGR",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:ARIN",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ARIN",
+        "Description": "Array Induction Resistivity",
+        "Code": "ARIN",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:ARLL",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ARLL",
+        "Description": "Array Laterolog Resistivity",
+        "Code": "ARLL",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:AUX",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AUX",
+        "Description": "Auxiliary",
+        "Code": "AUX",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:DEN",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DEN",
+        "Description": "Density",
+        "Code": "DEN",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:DIP",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DIP",
+        "Description": "Dipmeter",
+        "Code": "DIP",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:DIR",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DIR",
+        "Description": "Directional measurements, including gravity, magnetic and gyro tools",
+        "Code": "DIR",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:DYN",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DYN",
+        "Description": "Drill string dynamics measurements. Includes downhole WOB, Torque, bending and various vibration modes",
+        "Code": "DYN",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:FPR",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FPR",
+        "Description": "Formation Pressure",
+        "Code": "FPR",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:GR",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GR",
+        "Description": "Gamma Ray",
+        "Code": "GR",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:HDIA",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "HDIA",
+        "Description": "Hole Diameter (Caliper)",
+        "Code": "HDIA",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:INTERP",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "INTERP",
+        "Description": "Petrophysical Well Log Interpretation",
+        "Code": "INTERP",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:JOINED_GEOPH",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "JOINED_GEOPH",
+        "Description": "Joined Geophysical Well Logs",
+        "Code": "JOINED_GEOPH",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:JOINED_PETRO",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "JOINED_PETRO",
+        "Description": "Joined Petrophysical Well Logs",
+        "Code": "JOINED_PETRO",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:NEU",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NEU",
+        "Description": "Neutron",
+        "Code": "NEU",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:NMR",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NMR",
+        "Description": "Nuclear Magnetic Resonance",
+        "Code": "NMR",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:REMP",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "REMP",
+        "Description": "Electromagnetic Propagation Resistivity",
+        "Code": "REMP",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:RIN",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RIN",
+        "Description": "Induction Resistivity",
+        "Code": "RIN",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:RLL",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RLL",
+        "Description": "Laterolog Resistivity",
+        "Code": "RLL",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:RMIC",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RMIC",
+        "Description": "Micro Resistivity",
+        "Code": "RMIC",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:SAMP",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SAMP",
+        "Description": "Formation sampling tool. Could be wireline or LWD. Measures flows, and fluid composition",
+        "Code": "SAMP",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:SGR",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SGR",
+        "Description": "Spectral Gamma Ray",
+        "Code": "SGR",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:SP",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SP",
+        "Description": "Spontaneous Potential",
+        "Code": "SP",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingToolClass:SURF",
+      "kind": "osdu:wks:reference-data--WellLoggingToolClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SURF",
+        "Description": "Measurements made from surface sensors. Could be split out into many different sub-categories (Rig, Gas, BOP, Environmental) but probably not worth it.",
+        "Code": "SURF",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    }
+  ]
+}

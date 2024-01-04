@@ -1,0 +1,228 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingMethod:CoiledTubing",
+      "kind": "osdu:wks:reference-data--WellLoggingMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Coiled Tubing",
+        "NameAlias": [
+          {
+            "AliasName": "Coiled_Tubing",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics:"
+          }
+        ],
+        "Description": "A logging method during workover/intervention",
+        "Code": "CoiledTubing",
+        "AttributionAuthority": "Energistics/OSDU",
+        "AttributionPublication": "PWLS-3",
+        "AttributionRevision": "2021-02-25",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingMethod.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingMethod:DistributedMeasurement",
+      "kind": "osdu:wks:reference-data--WellLoggingMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Distributed Measurement",
+        "NameAlias": [
+          {
+            "AliasName": "Distributed_Measurement",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics:"
+          }
+        ],
+        "Description": "Any measurement continuously taken along the wellbore",
+        "Code": "DistributedMeasurement",
+        "AttributionAuthority": "Energistics/OSDU",
+        "AttributionPublication": "PWLS-3",
+        "AttributionRevision": "2021-02-25",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingMethod.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingMethod:LoggingWhileDrilling",
+      "kind": "osdu:wks:reference-data--WellLoggingMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Logging While Drilling",
+        "NameAlias": [
+          {
+            "AliasName": "LWD",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics:"
+          },
+          {
+            "AliasName": "MWD",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+          },
+          {
+            "AliasName": "Measurement While Drilling",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          }
+        ],
+        "Description": "The measurement of formation properties during the excavation of the hole, or shortly thereafter, through the use of tools integrated into the bottomhole assembly.",
+        "Code": "LoggingWhileDrilling",
+        "AttributionAuthority": "Energistics/OSDU",
+        "AttributionPublication": "PWLS-3",
+        "AttributionRevision": "2021-02-25",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingMethod.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingMethod:SubseaSensor",
+      "kind": "osdu:wks:reference-data--WellLoggingMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Subsea Sensor",
+        "NameAlias": [
+          {
+            "AliasName": "Subsea_Sensor",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics:"
+          }
+        ],
+        "Description": "Any data collected from subsea sensors",
+        "Code": "SubseaSensor",
+        "AttributionAuthority": "Energistics/OSDU",
+        "AttributionPublication": "PWLS-3",
+        "AttributionRevision": "2021-02-25",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingMethod.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingMethod:SurfaceSensor",
+      "kind": "osdu:wks:reference-data--WellLoggingMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Surface Sensor",
+        "NameAlias": [
+          {
+            "AliasName": "Surface_Sensor",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics:"
+          }
+        ],
+        "Description": "Any data collected from sensors at the surface",
+        "Code": "SurfaceSensor",
+        "AttributionAuthority": "Energistics/OSDU",
+        "AttributionPublication": "PWLS-3",
+        "AttributionRevision": "2021-02-25",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingMethod.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLoggingMethod:Wireline",
+      "kind": "osdu:wks:reference-data--WellLoggingMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wireline",
+        "Description": "Related to any aspect of logging that employs an electrical cable to lower tools into the borehole and to transmit data. Wireline logging is distinct from measurements-while-drilling (MWD) and mud logging.",
+        "Code": "Wireline",
+        "AttributionAuthority": "Energistics/OSDU",
+        "AttributionPublication": "PWLS-3",
+        "AttributionRevision": "2021-02-25",
+        "Source": "Workbook ReferenceValues/Authoring/WellLoggingMethod.1.0.0.xlsx; commit SHA 7f6020d2.",
+        "CommitDate": "2024-01-04T09:55:17+00:00"
+      }
+    }
+  ]
+}
