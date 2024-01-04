@@ -93,6 +93,19 @@ class Constants(object):
     DATA = 'data'
     REFERENCE_DATA = 'ReferenceData'
     WARN = 'Error: no permission to write {} - file opened in Excel?'
+    COMPANY_CODE_LUT = {}
+    COMPANY_NAME_LUT = {}
+    LOGGING_METHOD_LUT = {
+        'Coiled_Tubing': 'CoiledTubing',
+        'Distributed_Measurement': 'DistributedMeasurement',
+        'Logging While Drilling': 'LoggingWhileDrilling',
+        'Measurement While Drilling': 'LoggingWhileDrilling',
+        'Measurement While Drilling / Logging While Drilling': 'LoggingWhileDrilling',
+        'MWD': 'LoggingWhileDrilling',
+        'Subsea_Sensor': 'SubseaSensor',
+        'Surface_Sensor': 'SurfaceSensor',
+        'Wireline': 'Wireline'
+    }
 
     @staticmethod
     def create_id(fmt: str, codes: list):
@@ -104,13 +117,11 @@ class GeneratorOptions(object):
         parser = argparse.ArgumentParser(
             description="Convert Energistics resources into OSDU reference-value workbooks.")
         parser.add_argument('-c',
-                            help='LogCurveType parsing (PWLS 3), default false',
+                            help='LogCurveType, ToolType, ToolClass parsing (PWLS 3), default false',
                             action='store_true', default=False)
         parser.add_argument('-f', help='MainFamilies and Families',
                             action='store_true', default=False)
         parser.add_argument('-p', help='PropertyType parsing (PWLS 3)',
-                            action='store_true', default=False)
-        parser.add_argument('-tools', help='Logging tool  codes, methods, classes (PWLS 3)',
                             action='store_true', default=False)
         parser.add_argument('-uq', help='UnitQuantity V1 parsing and workbook generation',
                             action='store_true', default=False)
@@ -130,7 +141,6 @@ class GeneratorOptions(object):
         self.unit_of_measure = arguments.uom
         self.unit_symbol_mapping = False
         self.lis = arguments.lis
-        self.tools = arguments.tools
         if arguments.uom_symbols:
             self.unit_of_measure = True
             self.unit_symbol_mapping = True
@@ -538,6 +548,12 @@ class LogCurvesConverter(object):
     CURVE_DESCRIPTION = 'Curve Description'
     DESCRIPTION = 'Description'
     COMPANY_CODE = 'Company Code'
+    TOOL_CODE = 'Tool Code or Tool Model'
+    TOOLS_SHEET = 'Tools'
+    CURVES_IN_TOOLS = 'Curves Within Tools'
+    TOOL_DESCRIPTION = 'Tool Description'
+    LOGGING_METHOD = 'Tool Logging Method'
+    GEN_TOOL_TYPE = 'Generic Tool Type'
     COMPANY_NAME = 'Company'
     LIS_CODE = 'LIS Curve Mnemonic'
     NAME = 'Name'
@@ -554,22 +570,81 @@ class LogCurvesConverter(object):
                "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '–', '~', '^', '’', '‘', '`']
     BRACKETS = ['(', ')']
 
-    def __init__(self, tools: bool):
+    def __init__(self):
+        self.curves_catalog = {}
+        self.tools_catalog = {}
+        self.tool_class_catalog = {}
         self.rx = '[' + re.escape(''.join(self.SYMBOLS)) + ']'
         self.bracket_rx = '[' + re.escape(''.join(self.BRACKETS)) + ']'
         self.property_type_lookup = PublishedPropertyType()
         self.company_lookup = PublishedStandardsOrganisation()
         self.unit_quantity_look_up = UnitQuantityFromManifest().unit_quantities
         self.wb, self.ws_property = self.__read_pwls_logs_properties()
-        self.company_lut = self.__read_company_codes_dict('Company Codes')
-        self.properties = Catalog(self.ws_property, self.PROPERTY_KEY)
+        Constants.COMPANY_CODE_LUT, Constants.COMPANY_NAME_LUT = self.__read_company_codes_dict('Company Codes')
+        self.log_classes = Catalog(self.wb['Well Log Tool Class'], [self.NAME])
+        self.tools = Catalog(self.wb[self.TOOLS_SHEET], [self.COMPANY_CODE, self.TOOL_CODE])
+        cit = Catalog(self.wb[self.CURVES_IN_TOOLS], [self.COMPANY_CODE, self.TOOL_CODE])
+        self.properties = Catalog(self.ws_property, [self.COMPANY_CODE, self.CURVE_MNEMONIC])
+        self.__make_tool_class_catalog()
+        self.__make_curves_in_tools(cit)
         if self.wb:
             self.wb.close()
-        self.properties_catalog = {}
-        self.__augment_catalog()
-        self.__save_to_workbook()
+        self.__augment_curve_catalog()
+        self.__save_to_log_tool_class_workbook()
+        self.__save_to_log_tool_type_workbook()
+        self.__save_to_log_curve_type_workbook()
 
-    def __augment_catalog(self):
+    def __make_tool_class_catalog(self):
+        for key, tool_class in self.log_classes.catalog_items.items():
+            record = {self.NAME: key, self.CODE: key}
+            for i, t_class in enumerate(tool_class):
+                for k, v in t_class.record.items():
+                    record[k] = v
+            self.tool_class_catalog[key] = record
+
+    def __make_curves_in_tools(self, cit):
+        if isinstance(cit, Catalog):
+            for key, cit_records in cit.catalog_items.items():
+                cc = key.split(':')[0]
+                if tool_items := self.tools.catalog_items.get(key):
+                    if len(tool_items) != 1:
+                        print(f'Warning: duplicate tool code {key}: {len(tool_items)}.')
+                    tool_item = tool_items[0]
+                    cit_array = tool_item.record.get(self.CURVES_IN_TOOLS, [])
+                    for cit_record in cit_records:
+                        if cuc := cit_record.record.get(self.CURVE_MNEMONIC):
+                            curve_key = f'{cc}:{cuc}'
+                            if curve_key not in self.properties.catalog_items:
+                                print(f'Error: {curve_key} is missing in LogCurveType')
+                            else:
+                                if len(self.properties.catalog_items[curve_key]) > 1:
+                                    for i, _ in enumerate(self.properties.catalog_items[curve_key]):
+                                        cit_array.append(f'{curve_key}:{i+1}')
+                                else:
+                                   cit_array.append(curve_key)
+                    tool_item.record[self.CURVES_IN_TOOLS] = cit_array
+        for key, tool_records in self.tools.catalog_items.items():
+            record = {self.NAME: key, self.CODE: key}
+            for i, tool_record in enumerate(tool_records):
+                if i == 0:
+                    for k, v in tool_record.record.items():
+                        if k == self.LOGGING_METHOD:
+                            if nv := Constants.LOGGING_METHOD_LUT.get(v):
+                                record[k] = nv
+                                continue
+                            else:
+                                print(f'Error: {self.LOGGING_METHOD} code {v} '
+                                      f'not found in Constants.LOGGING_METHOD_LUT.')
+                        elif k == self.GEN_TOOL_TYPE:
+                            if v not in self.log_classes.catalog_items:
+                                continue  # broken link, keep empty
+                        record[k] = v
+                elif self.TOOL_DESCRIPTION in tool_record.record:
+                    record[self.TOOL_DESCRIPTION] = \
+                        f'{record[self.TOOL_DESCRIPTION]}; {tool_record.record[self.TOOL_DESCRIPTION]}'
+            self.tools_catalog[key] = record
+
+    def __augment_curve_catalog(self):
         pt_cnt = 0
         uq_cnt = 0
         al_cnt = 0
@@ -586,16 +661,15 @@ class LogCurvesConverter(object):
                     n += 1
                 in_record = c.record
                 record = {}
-                company = in_record.get(self.COMPANY_NAME)
                 parts = []
                 if self.CURVE_DESCRIPTION in in_record:
                     parts.append(in_record[self.CURVE_DESCRIPTION])
-                cc = in_record.get(self.COMPANY_CODE)
-                if cc:
-                    cc_id = self.company_lookup.look_up([cc, company])
-                    if cc_id:
-                        record[self.ACQUISITION_COMPANY_ID] = cc_id + ':'
-                    parts.append('Company: {} ({})'.format(company, cc))
+                if cc := in_record.get(self.COMPANY_CODE):
+                    company_name = Constants.COMPANY_NAME_LUT.get(cc, 'No name')
+                    company_code = Constants.COMPANY_CODE_LUT.get(cc, 'No code')
+                    record[self.ACQUISITION_COMPANY_ID] = \
+                        f'{Constants.PARTITION}:reference-data--StandardsOrganisation:{company_code}:'
+                    parts.append(f'Company: {company_name} ({cc})')
                 pn = in_record.get(self.PROPERTY_NAME)
                 if pn:
                     parts.append('PropertyTypeName: {}'.format(pn))
@@ -635,7 +709,7 @@ class LogCurvesConverter(object):
                 record['AliasName_1'] = '|'.join(ana)
                 record['AliasNameTypeID_1'] = '|'.join(ata)
                 record['DefinitionOrganisationID_1'] = '|'.join(doa)
-                self.properties_catalog[n_key] = record
+                self.curves_catalog[n_key] = record
         print('Summary {} of {} have UnitQuantity unassigned, {} of {} have unassigned PropertyType.'.format(uq_cnt,
                                                                                                              al_cnt,
                                                                                                              pt_cnt,
@@ -648,18 +722,18 @@ class LogCurvesConverter(object):
         print('Loaded {}'.format(self.LOGS_XLSX))
         return wb, wb['Curves']
 
-    def __read_company_codes_dict(self, sheet_name: str) -> dict[str, str]:
-        result = {}
+    def __read_company_codes_dict(self, sheet_name: str) -> Tuple[dict[int, str], dict[int, str]]:
+        codes = {}
+        names = {}
         if sheet_name in self.wb:
             ws = self.wb[sheet_name]
             for row in ws:
                 for cell in row:
-                    if(isinstance(cell.value, int)):
+                    if isinstance(cell.value, int):
                         name = str(ws.cell(cell.row, cell.column+1).value)
-                        result[str(cell.value)] = self.__codify_name(name)
-        for k, v in result.items():
-            print(f'{k}     {v}')
-        return result
+                        names[int(cell.value)] = name
+                        codes[int(cell.value)] = self.__codify_name(name)
+        return codes, names
 
     def __codify_name(self, name: str) -> str:
         code = re.sub(self.bracket_rx, '-', name)
@@ -675,7 +749,7 @@ class LogCurvesConverter(object):
             code = ''.join(parts[:i+1])
         return code[:-1] if code.endswith('-') else code
 
-    def __save_to_workbook(self):
+    def __save_to_log_curve_type_workbook(self):
         translate = {
             self.NAME: 'Name',
             self.CODE: self.CODE,
@@ -689,15 +763,77 @@ class LogCurvesConverter(object):
             'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1',
         }
         root = Utility.get_repo_root()
-        target = os.path.join(root, 'Authoring', 'LogCurveType.1.1.0.xlsx')
+        ref_type = 'LogCurveType'
+        target = os.path.join(root, 'Published', f'{ref_type}.1.1.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
-            ws = wb['LogCurveType']
+            ws = wb[ref_type]
             fixed = {
                 'Authority': 'Energistics PWLS-3',
                 'Revision': EnergisticsPropertyConverter.DATE
             }
-            ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.properties_catalog)
+            ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.curves_catalog)
+            try:
+                wb.save(target)
+                print(Constants.SUCCESS.format(target))
+            except PermissionError:
+                print(EnergisticsPropertyConverter.WARN.format(target))
+        else:
+            print(f'Template workbook {target} not pre-created.')
+
+    def __save_to_log_tool_type_workbook(self):
+        translate = {
+            self.NAME: 'Name',
+            self.CODE: self.CODE,
+            self.TOOL_DESCRIPTION: self.DESCRIPTION,
+            self.CURVES_IN_TOOLS: 'LogCurveTypeIDs[]',
+            self.GEN_TOOL_TYPE: 'ToolClassID',
+            'Tool Group or Tool Series': 'ToolGroupName',
+            'Tool Marketing Name': 'MarketingName',
+            self.LOGGING_METHOD: 'LoggingMethodID',
+            'AliasName_1': 'AliasName_1',
+            'AliasNameTypeID_1': 'AliasNameTypeID_1',
+            'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1',
+        }
+        root = Utility.get_repo_root()
+        ref_type = 'WellLoggingToolType'
+        target = os.path.join(root, 'Authoring', f'{ref_type}.1.0.0.xlsx')
+        if os.path.exists(target):
+            wb = openpyxl.load_workbook(filename=target, data_only=True)
+            ws = wb[ref_type]
+            fixed = {
+                'Authority': 'Energistics PWLS-3',
+                'Revision': EnergisticsPropertyConverter.DATE
+            }
+            ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.tools_catalog)
+            try:
+                wb.save(target)
+                print(Constants.SUCCESS.format(target))
+            except PermissionError:
+                print(EnergisticsPropertyConverter.WARN.format(target))
+        else:
+            print(f'Template workbook {target} not pre-created.')
+
+    def __save_to_log_tool_class_workbook(self):
+        translate = {
+            self.NAME: 'Name',
+            self.CODE: self.CODE,
+            self.DESCRIPTION: self.DESCRIPTION,
+            'AliasName_1': 'AliasName_1',
+            'AliasNameTypeID_1': 'AliasNameTypeID_1',
+            'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1',
+        }
+        root = Utility.get_repo_root()
+        ref_type = 'WellLoggingToolClass'
+        target = os.path.join(root, 'Authoring', f'{ref_type}.1.0.0.xlsx')
+        if os.path.exists(target):
+            wb = openpyxl.load_workbook(filename=target, data_only=True)
+            ws = wb[ref_type]
+            fixed = {
+                'Authority': 'Energistics PWLS-3',
+                'Revision': EnergisticsPropertyConverter.DATE
+            }
+            ReferenceDataWorkBook.populate_worksheet(ws, translate, fixed, self.tool_class_catalog)
             try:
                 wb.save(target)
                 print(Constants.SUCCESS.format(target))
@@ -729,7 +865,7 @@ class EnergisticsPropertyConverter(object):
         self.ws_property = self.read_properties()
         self.title = self.ws_property.cell(row=1, column=1).value
         self.uom = EnergisticsUoM()
-        self.properties = Catalog(self.ws_property, self.PROPERTY_KEY)
+        self.properties = Catalog(self.ws_property, [self.PROPERTY_KEY])
         self.properties_catalog = {}
         self.__augment_properties_catalog()
         self.__unitless_treatment()
@@ -853,6 +989,7 @@ class EnergisticsPropertyConverter(object):
 
 
 class ReferenceDataWorkBook(object):
+    NAME = 'Name'
     def __init__(self):
         pass  # all static here
 
@@ -862,8 +999,8 @@ class ReferenceDataWorkBook(object):
         #   'TerminationDateTime_1', 'ID', 'InactiveIndicator', 'Description', 'Code', 'Authority', 'Publication',
         #   'Revision', ParentName	ParentPropertyTypeID	UnitQuantityID 'Action', 'Comment',
         #   '(COMPANY: insert comment)', 'State']
-        look_up = ReferenceDataWorkBook.__get_workbook_look_up(ws)
-        for row, (code, item) in enumerate(catalog.items(), start=2):
+        look_up, start_row = ReferenceDataWorkBook.__get_workbook_look_up(ws)
+        for row, (code, item) in enumerate(catalog.items(), start=start_row):
             for k, v in item.items():
                 key = translate.get(k, '')
                 column = look_up.get(key)
@@ -876,9 +1013,11 @@ class ReferenceDataWorkBook(object):
                     ws.cell(row, column, v)
 
     @staticmethod
-    def __handle_relationships(column_name: str, raw_value: str) -> str:
+    def __handle_relationships(column_name: str, raw_value: Union[str, list[str]]) -> str:
         if isinstance(raw_value, str) and raw_value.startswith(Constants.PARTITION):
             return raw_value
+        elif isinstance(raw_value, list):
+            return '|'.join(raw_value)
         if column_name == 'ParentPropertyTypeID':
             value = '{}:reference-data--PropertyType:{}:'.format(EnergisticsPropertyConverter.SRN_NAMESPACE_PREFIX,
                                                                  raw_value)
@@ -894,16 +1033,19 @@ class ReferenceDataWorkBook(object):
         return value
 
     @staticmethod
-    def __get_workbook_look_up(ws: Worksheet) -> dict:
+    def __get_workbook_look_up(ws: Worksheet) -> Tuple[dict, int]:
         look_up = {}
+        data_row = 0
         for row in ws.rows:
-            for cell in row:
-                if cell.value is not None:
-                    value = cell.value
-                    look_up[value] = cell.column
-                    look_up[cell.column] = value
-            break
-        return look_up
+            if row[0] and str(row[0].value) == ReferenceDataWorkBook.NAME:
+                data_row = row[0].row + 1
+                for cell in row:
+                    if cell.value is not None:
+                        value = cell.value
+                        look_up[value] = cell.column
+                        look_up[cell.column] = value
+                break
+        return look_up, data_row
 
 
 class UnitQuantityFromManifest(object):
@@ -969,6 +1111,7 @@ class PublishedStandardsOrganisation(object):
                     if isinstance(a_n, str) and a_n.isnumeric():
                         a_n = int(a_n)
                     self.c_look_up[a_n] = rid
+        pass
 
     def look_up(self, keys: list) -> Union[str, None]:
         for key in keys:
@@ -1016,7 +1159,7 @@ class PublishedPropertyType(object):
 
 
 class Catalog(object):
-    def __init__(self, work_sheet: Worksheet, key: str):
+    def __init__(self, work_sheet: Worksheet, keys: list[str]):
         self.ws = work_sheet
         self.catalog_item_records = []
         self.catalog_items = {}
@@ -1028,11 +1171,11 @@ class Catalog(object):
             for cell in row:
                 self.__process_header_or_record_cell(cell, record)
             if self.past_header:
-                self.__add_record_to_catalog(key, record)
+                self.__add_record_to_catalog(keys, record)
 
     def __process_header_or_record_cell(self, cell, record):
         if cell.value is not None:
-            value = cell.value
+            value = cell.value.strip() if isinstance(cell.value, str) else cell.value
             self.past_header = self.past_header or cell.row >= self.freeze_row
             if not self.past_header:
                 self.look_up[value] = cell.column
@@ -1040,10 +1183,10 @@ class Catalog(object):
             else:
                 record[self.look_up[cell.column]] = cell.value
 
-    def __add_record_to_catalog(self, key, record):
+    def __add_record_to_catalog(self, keys: list[str], record: dict):
         if record is None or len(record) == 0:
             return  # empty, don't bother
-        item = CatalogItem(record, key)
+        item = CatalogItem(record, keys)
         self.catalog_item_records.append(item)
         cs = self.catalog_items.get(item.get_key(), list())
         cs.append(item)
@@ -1051,12 +1194,19 @@ class Catalog(object):
 
 
 class CatalogItem(object):
-    def __init__(self, record_dict: dict, key: str):
-        self.__key = key
+    def __init__(self, record_dict: dict, keys: list[str]):
+        self.__keys = keys
         self.record = record_dict
 
     def get_key(self):
-        return self.record.get(self.__key, 'None').strip()
+        parts = []
+        for key in self.__keys:
+            kv = self.record.get(key, 'None')
+            if isinstance(kv, int) and kv in Constants.COMPANY_CODE_LUT:
+                parts.append(Constants.COMPANY_CODE_LUT[kv])
+            else:
+                parts.append(str(kv).strip())
+        return ':'.join(parts)
 
 
 class MainFamiliesAndFamilies(object):
@@ -1587,6 +1737,6 @@ if __name__ == '__main__':
     if generator_options.families:
         MainFamiliesAndFamilies(pc)
     if generator_options.curve_type:
-        LogCurvesConverter(generator_options.tools)
+        LogCurvesConverter()
     if generator_options.unit_quantity or generator_options.unit_of_measure:
         UnitOfMeasureConverter(generator_options)
