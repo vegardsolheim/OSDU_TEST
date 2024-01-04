@@ -221,6 +221,7 @@ A measured depth range within a Wellbore that is constructed to put the Wellbore
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | ContributingWellboreOpeningIDs[] | many (as array) |  |
+| Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | ContributingWellboreOpeningIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

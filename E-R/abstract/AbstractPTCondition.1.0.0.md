@@ -69,6 +69,15 @@ The pair of absolute pressure and temperature values describing the condition fo
 | Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | VolumeReferenceConditionGas | one |  |
 | Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | VolumeReferenceConditionOil | one |  |
 | Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SamplePreparation[].SamplePreparationCondition | many (as array) |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | WellheadOperatingCondition | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SeparatorOperatingCondition | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | FormationCondition | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | FacilityEquipmentOperatingCondition | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | AcquisitionCondition | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | RecombinationCondition | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | VolumeReferenceConditionGas | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | VolumeReferenceConditionOil | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SamplePreparation[].SamplePreparationCondition | many (as array) |  |
 | Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | TransferCondition | one |  |
 | Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | OpeningCondition | one |  |
 | Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | ClosingCondition | one |  |

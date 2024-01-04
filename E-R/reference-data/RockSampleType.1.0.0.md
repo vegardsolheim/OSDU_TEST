@@ -187,6 +187,7 @@ The classification of rock samples.
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | SampleTypeID | one |  |
 | Referred to by | [RockSample.1.1.0](../master-data/RockSample.1.1.0.md) | SampleTypeID | one |  |
+| Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -4,6 +4,22 @@
 
 # Milestone 23 Migration
 
+## abstract Group Type
+
+* [Migration from osdu:wks:AbstractSampleProperties:1.0.0 &rarr; osdu:wks:AbstractSampleProperties:1.1.0](abstract--AbstractSampleProperties.1.0.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
+## master-data Group Type
+
+* [Migration from osdu:wks:master-data--Sample:2.0.0 &rarr; osdu:wks:master-data--Sample:2.1.0](master-data--Sample.2.0.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
 ## reference-data Group Type
 
 * [Content change in osdu:wks:reference-data--AgreementType:1.0.0](reference-data--AgreementType.1.0.0.md)
