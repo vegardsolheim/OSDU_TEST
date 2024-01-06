@@ -20,7 +20,7 @@ The Generic File template.
 * Link to worked examples in context &rarr; [Topic: Seismic Line Geometry 'Content'](../../Examples/WorkedExamples/Seismic2DLineNavigation/README.md)
 * Link to worked examples in context &rarr; [Topic: Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellboreMarkerSet`](../../Examples/WorkedExamples/WellboreMarkerSet/README.md)
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellLog`](../../Examples/WorkedExamples/WellLog/README.md)
+* Link to worked examples in context &rarr; [Topic: WellLogs, Acquisition, Processing and Interpretation](../../Examples/WorkedExamples/WellLog/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

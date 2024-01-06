@@ -608,7 +608,7 @@ class LogCurvesConverter(object):
                 cc = key.split(':')[0]
                 if tool_items := self.tools.catalog_items.get(key):
                     if len(tool_items) != 1:
-                        print(f'Warning: duplicate tool code {key}: {len(tool_items)}.')
+                        print(f'Warning: ambiguous tool code {key}: defined {len(tool_items)} times.')
                     tool_item = tool_items[0]
                     cit_array = tool_item.record.get(self.CURVES_IN_TOOLS, [])
                     for cit_record in cit_records:
@@ -790,7 +790,7 @@ class LogCurvesConverter(object):
             self.GEN_TOOL_TYPE: 'ToolClassID',
             'Tool Group or Tool Series': 'ToolGroupName',
             'Tool Marketing Name': 'MarketingName',
-            self.LOGGING_METHOD: 'LoggingMethodID',
+            self.LOGGING_METHOD: 'MethodID',
             'AliasName_1': 'AliasName_1',
             'AliasNameTypeID_1': 'AliasNameTypeID_1',
             'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1',

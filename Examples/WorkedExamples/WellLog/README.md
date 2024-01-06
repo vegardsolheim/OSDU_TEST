@@ -2,6 +2,28 @@
 
 [[_TOC_]]
 
+# WellLogs, Acquisition, Processing and Interpretation
+
+The initial WellLog schema has been extended a number of times.
+
+* Simple reference lists, like LogCurveType inspired by Energistics PWLS 3, have been extended to link to Energistics
+  PropertyType and UnitQuantity.
+* Logging tool and method catalogs have been added.
+* WellLogAcquisitionActivity was added to capture acquisition specific context, which is relevant for later log
+  processing and interpretation. This activity contains details about log runs and paths. Some WellLog properties, which
+  belong to acquisition are deprecated and moved to the WellLogAcquisitionActivity.
+* WellLogProcessingActivity - TODO
+* WellLogInterpretationActivity - TODO
+
+# WellLog Reference Data
+
+The following diagram shows the current relationships between individual WellLog relevant reference value lists:
+
+![Illustrations/WellLogReferenceData](Illustrations/WellLogReferenceData.drawio.png)
+
+The reference value lists are populated with Energistics PWLS 3 Standard values. While providing great value, some 
+referential integrity issues have been found, which are summarised in [PWLS 3 Issues](#pwls-3-issues).
+
 # Usage of `work-product-component--WellLog`
 
 ## `WellLog:1.2.0`
@@ -799,5 +821,103 @@ See `NumberOfColumns` in context of the auto-generated example record:
 
 1. `data.VerticalMeasurementID` duplicate of data.VerticalMeasurement.VerticalReferenceID
 1. `data.Curves[].DepthCoding` - moved out of Curves into boolean `data.IsRegular`
+
+[Back to TOC](#TOC)
+
+# PWLS 3 Issues
+
+## 1. LogCurveTypes &rarr; UnitQuantity
+
+```text
+Schlumberger:DOC Depth of Cut per Revolution; Company: Schlumberger (440); PropertyTypeName: penetration per rotation; UnitQuantity: pwls:length per plane angle
+Schlumberger:EAG Attenuation Gain; Company: Schlumberger (440); PropertyTypeName: attenuation gain; UnitQuantity: potential difference per power drop
+```
+
+### Workaround Issue 1
+
+The `data.UnitQuantityID` and `data.PropertyType.PropertyTypeID` have been omitted for the two codes in question.
+The `length per angle` UnitQuantity code with UnitOfMeasures are added in the Energistics Unit of Measure Standard
+Version 1.0.1.
+
+---
+
+[Back to TOC](#TOC)
+
+## 2. WellLoggingToolType &rarr; LogCurveType
+
+Some WellLoggingToolType records refer to non-existing LogCurveType codes:
+
+```text
+Error: Schlumberger:VPVS is missing in LogCurveType
+Error: HalliburtonLogging:XDP_PL_FREQ is missing in LogCurveType
+```
+
+### Workaround Issue 2
+
+These 'broken' LogCurveType references have been removed from the `data.LogCurveTypeIDs[]` array.
+
+----
+
+[Back to TOC](#TOC)
+
+## 3. WellLoggingToolType Ambiguous Tool Codes
+
+Some codes are defined multiple times. The PWLS 3 'Curves Within Tools' sheet does not/cannot resolve this ambiguity. 
+
+```text
+Warning: ambiguous tool code HalliburtonLogging:ACRt: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:ACRt-UHP: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:BHPT: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:BSAT: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:D4TG: defined 3 times.
+Warning: ambiguous tool code HalliburtonLogging:DLLT: defined 4 times.
+Warning: ambiguous tool code HalliburtonLogging:DLLTA: defined 4 times.
+Warning: ambiguous tool code HalliburtonLogging:DLLTB: defined 4 times.
+Warning: ambiguous tool code HalliburtonLogging:DPS: defined 6 times.
+Warning: ambiguous tool code HalliburtonLogging:DPS1: defined 6 times.
+Warning: ambiguous tool code HalliburtonLogging:EPS: defined 5 times.
+Warning: ambiguous tool code HalliburtonLogging:EPS1: defined 3 times.
+Warning: ambiguous tool code HalliburtonLogging:EPS2: defined 4 times.
+Warning: ambiguous tool code HalliburtonLogging:EPS3: defined 4 times.
+Warning: ambiguous tool code HalliburtonLogging:FACT: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:GEM-IF: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:GEMT: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:GEMT-XHP: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:HDIL: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:HFDT: defined 4 times.
+Warning: ambiguous tool code HalliburtonLogging:HFWS: defined 11 times.
+Warning: ambiguous tool code HalliburtonLogging:HSFT: defined 5 times.
+Warning: ambiguous tool code HalliburtonLogging:HSP: defined 3 times.
+Warning: ambiguous tool code HalliburtonLogging:HWST: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:ICT: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:MCGC: defined 4 times.
+Warning: ambiguous tool code HalliburtonLogging:MCS: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:MCS1: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:MCS2: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:MRILD: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:MRIL-E: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:MRIL-XL: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:NGRT: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:OMI: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:OMI_M: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:OMI_M-2: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:OMI_MUHP: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:OMI-2: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:SACRT: defined 2 times.
+Warning: ambiguous tool code HalliburtonLogging:SFT_4: defined 3 times.
+Warning: ambiguous tool code HalliburtonLogging:SP: defined 3 times.
+Warning: ambiguous tool code HalliburtonLogging:WSTT: defined 8 times.
+Warning: ambiguous tool code HalliburtonLogging:WSXD: defined 5 times.
+Warning: ambiguous tool code HalliburtonLogging:XRMI: defined 2 times.
+```
+
+
+### Workaround Issue 3
+
+Only one single record is created. 
+* The descriptions from the ambiguous PWLS 3 rows were concatenated.
+* The other properties are taken from the first row occurring in the 'Tools' sheet. 
+
+---
 
 [Back to TOC](#TOC)

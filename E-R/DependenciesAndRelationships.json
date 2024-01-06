@@ -30424,7 +30424,7 @@
       },
       {
         "cardinality": "1",
-        "name": "LoggingMethodID",
+        "name": "MethodID",
         "targetEntity": "WellLoggingMethod",
         "targetGroup": "reference-data",
         "type": "relation"

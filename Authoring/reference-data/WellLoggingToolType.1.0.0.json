@@ -42,9 +42,9 @@
           "title": "Marketing Name",
           "description": "An optional tool name used in marketing."
         },
-        "LoggingMethodID": {
+        "MethodID": {
           "type": "string",
-          "title": "Logging Method ID",
+          "title": "Method ID",
           "description": "The relationship to the WellLoggingMethod reference value list.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLoggingMethod:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },

@@ -61,7 +61,7 @@
     "ToolClassID": "namespace:reference-data--WellLoggingToolClass:AAC:",
     "ToolGroupName": "Example Tool Group Name",
     "MarketingName": "Example Marketing Name",
-    "LoggingMethodID": "namespace:reference-data--WellLoggingMethod:CoiledTubing:",
+    "MethodID": "namespace:reference-data--WellLoggingMethod:CoiledTubing:",
     "LogCurveTypeIDs": [
       "namespace:reference-data--LogCurveType:BakerHughesInteq:A08A:"
     ],

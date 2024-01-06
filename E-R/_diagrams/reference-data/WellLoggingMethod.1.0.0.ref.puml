@@ -30,7 +30,7 @@ class "WellLoggingMethod" <<reference-data>>
 package "reference-data Entities" as ReferenceData <<frame>>
 {
 class "WellLoggingToolType" <<reference-data>> {
-LoggingMethodID
+MethodID
 }
 }
 "ReferenceData" -->  "WellLoggingMethod"

@@ -166,7 +166,7 @@ A reference value list for well logging methods as defined by the Energistics Pr
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [WellLoggingToolType.1.0.0](WellLoggingToolType.1.0.0.md) | LoggingMethodID | one |  |
+| Referred to by | [WellLoggingToolType.1.0.0](WellLoggingToolType.1.0.0.md) | MethodID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
