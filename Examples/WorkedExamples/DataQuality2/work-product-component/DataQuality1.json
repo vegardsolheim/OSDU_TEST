@@ -164,7 +164,7 @@
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Fail:",
             "ExtensionProperties": {}
           }
         ]

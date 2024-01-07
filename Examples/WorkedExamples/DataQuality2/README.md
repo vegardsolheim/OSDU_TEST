@@ -192,14 +192,14 @@ The above different data quality rules can then be aggregated into a rule-set fo
 
 </details>
 
-### 6. `work-product-component--DataQuality` 
+### 6. `work-product-component--DataQuality`
 
 A record generated with `data.DataRules`, `data.AssessmentResults` and `data.DimenstionMetrics`  from aggregating multiple data rules into a single data rule-set.
 
 When the above rules are executed for the DDMSDatasets with TOC Pyrolysis Analysis data,
 a `work-product-component--DataQuality` record is generated, which contains the details about the rules executed, the score of each rule, the aggregation rule-set and the
-overall quality score for the record as per the aggregation of those rules. 
-In this example of TOC Pyrolysis Data, let us say the following rules of validity have passed ("ValidityHI", "ValidityOI", "ValidityPI", "ValidityS1", "ValidityS2", "ValidityS3"), while the remaining rules have failed ("ValidityTMax", "ValidityTOC"). Let us also say that the consistency rule has failed ("ConsistencySourcePotential"). The weight attribute for each data rule is here important to the overall score calculations as data would have a lower quality score if S2 and TMax values are misleading, hence they were assigned higher weights. 
+overall quality score for the record as per the aggregation of those rules.
+In this example of TOC Pyrolysis Data, let us say the following rules of validity have passed ("ValidityHI", "ValidityOI", "ValidityPI", "ValidityS1", "ValidityS2", "ValidityS3"), while the remaining rules have failed ("ValidityTMax", "ValidityTOC"). Let us also say that the consistency rule has failed ("ConsistencySourcePotential"). The weight attribute for each data rule is here important to the overall score calculations as data would have a lower quality score if S2 and TMax values are misleading, hence they were assigned higher weights.
 Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePotential" that failed have a higher weight, the source rock screening `data.Score` can be then calculated with `WeightedAverageAssessment` as the `data.MethodID` to be 57.5%. The `data.DimensionMetrics.Score` for each `DataRuleDimensionTypeID` can be calculated the same way to be 0% with a weight of 0.15 for Consistency and 67.65% with a weight of 0.85 for Validity.
 
 <details>
@@ -344,7 +344,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Fail:",
             "ExtensionProperties": {}
           }
         ]
@@ -431,4 +431,3 @@ example Technical Assurance results using the Source Rock Screening data rule-se
 ```
 
 </details>
-
