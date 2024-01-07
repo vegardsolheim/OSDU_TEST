@@ -918,6 +918,39 @@ Only one single record is created.
 * The descriptions from the ambiguous PWLS 3 rows were concatenated.
 * The other properties are taken from the first row occurring in the 'Tools' sheet. 
 
+--- 
+
+[Back to TOC](#TOC)
+
+## 4. WellLoggingToolType &rarr; WellLoggingToolClass
+
+1. The codes used in the PWLS 3 **_Tools_** sheet, column **Generic Tool Type** only partially match the codes in the 
+**Well Log Tool Class** sheet
+2. Not all **Well Log Tool Class** Name records are actually used.
+
+### Workaround Issue 4
+
+1. **Generic Tool Type** codes not matching any **Generic Tool Type** Name are discarded.
+2. All PWLS 3 **Well Log Tool Class** values are published - whether referenced by a WellLoggingToolType or not.
+
+---
+
+[Back to TOC](#TOC)
+
+## 5. WellLoggingToolType &rarr; WellLoggingMethod 
+
+1. The codes used in the PWLS 3 **_Tools_** sheet, column **Tool Logging Method** do not match the codes in the *
+   *Logging Method** sheet (Name column), although there are semantically matching codes defined.
+2. **_Tools_** sheet, column **Tool Logging Method** uses sometimes aliases instead of official names in the **Logging
+   Method** sheet
+
+### Workaround Issue 5
+
+1. The WellLoggingMethod definitions are not read from PWLS v3.0 Logs, instead hand-defined (using copy and paste from
+   PWLS 3) and augmented with the alias definitions used in the **Tools** sheet.
+2. A hard-coded **Tool Logging Method** to WellLoggingMethod Code mapping, including the alias names, is added to the
+   script generation the standard, raw OSDU workbooks, which are the basis for the manifest content.
+
 ---
 
 [Back to TOC](#TOC)
