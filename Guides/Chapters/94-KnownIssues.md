@@ -13,8 +13,11 @@ declared as optional (OSDU default).
 
 > * **_Issue_**: The schema must permit the `null` explicitly. Generally OSDU does not permit `null` as value.
     Records with null values will fail schema validation.<br>
-> * **_Pitfall/Potential Confusion_**: Search results never conform to OSDU Storage record schemas: absent values come
+> * **_Pitfall/Potential Confusion_**: [Search service responses](https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/SearchService.md?ref_type=heads)
+    never conform to OSDU Storage record schemas: absent values come
     as `null` value. Property names are typically concatenated with `.` as separator like `RootName.NestedName`.
+
+Consequently:
 
 > * **_Recommendation_**: Omit single properties in the record.
 
@@ -24,8 +27,11 @@ OSDU tags properties representing date and/or date time with the following metad
 
 ```json
 {
-  "format": "date-time",
-  "x-osdu-frame-of-reference": "DateTime"
+  "SomeDateTimeProperty": {
+    "type": "string",
+    "format": "date-time",
+    "x-osdu-frame-of-reference": "DateTime",
+  }
 }
 ```
 
@@ -55,7 +61,7 @@ of [AbstractGeoContext](../../E-R/abstract/AbstractGeoContext.1.0.0.md). This st
 'geographical' context of the master-data or work-product-component records and allows to relate to master-data of type
 GeoPoliticalEntity, Basin, Field, Play or Prospect.
 
-> * **_Issue_**: Schema validation is easy to fail is the elements are sparsely populated, which is permitted
+> * **_Issue_**: Schema validation is easy to fail if the elements are too sparsely populated, which is permitted
     (properties of the `oneOf` schema fragment members are all optional and the fragments themselves are by default
     extensible).
 
@@ -66,9 +72,9 @@ The schema fragments
 *  [AbstractGeoPlayContext](../../E-R/abstract/AbstractGeoPlayContext.1.0.0.md)
 *  [AbstractGeoProspectContext](../../E-R/abstract/AbstractGeoProspectContext.1.0.0.md)
 
-_**should**_ all have the two defined properties declared as required.
+_**should**_ all have the two defined properties declared as required - but haven't.
 
-> * **_Recommendation_**: Treat the schema fragment properties as if they were defined as **_required_**.<br>
+> * **_Recommendation_**: Treat the schema fragment properties **_as if_** they were defined as **_required_**.<br>
     In particular, do not omit the constant string value `"GeoTypeID": "Field"` in AbstractGeoFieldContext, even if
     the value is seemingly redundant due to the `master-data--Field` string fragment in the related `FieldID` value.
 
@@ -81,6 +87,35 @@ specific relationship to e.g. a country are desired. For successful searches it 
 treat `GeoTypeID` and the master-data relationships to either `GeoPoliticalEntityID`, `BasinID`, `FieldID`, `PlayID`
 or `ProspectID`.
 
+## Appendix E.2 Relationships
+
+Relationships in OSDU are defined as string properties. The values are constrained by a `pattern`. OSDU relationships
+support
+
+* versioned target records, and
+* target records implicitly referring to the _latest_ record version (generally recommended default)
+
+The value is composed of the two components [6.1.1 Record `id`](06-LifecycleProperties.md#611-record-id) (system property
+`id`) and record [6.1.3 Record `version`](06-LifecycleProperties.md#613-record-version) (system property `version`), joined by a
+colon `:` symbol, i.e.:
+
+```json
+{"RelatedObjectID": "{{record-id}}:{{record-version}}"}
+```
+
+> * **_Pitfall_**: The colon `:` separator is also permitted as part of the record `id`. In addition, the colon `:` is
+    used as separators in the record-id itself, that is between the data-partition-id and the entity type identifier and
+    the unique object identifier.
+> * **_Issue_**: When navigating relationships, the value must be split by the last colon `:` to extract
+    the `{{record-id}}` for Search queries or Storage GET records requests. If a version is specified, a retrieval of
+    that record version requires a different Storage Service endpoint,
+    see [Storage Tutorial](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/tutorial/StorageService.md?ref_type=heads#get-record-version)
+
+Consequently:
+
+> * **_Recommendation 1_**: Never use a trailing colon `:` in the record `id`.
+> * **_Recommendation 2_**: Never use a record-id, which ends with an integer number that may alias with a record
+    version number, i.e., a UNIX microsecond timestamp.
 
 ---
 

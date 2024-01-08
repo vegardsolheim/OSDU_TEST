@@ -244,6 +244,7 @@
     * [Appendix E.1.1 Absent Values, `null`](Chapters/94-KnownIssues.md#appendix-e11-absent-values-null)
     * [Appendix E.1.2 `date-time` Validation](Chapters/94-KnownIssues.md#appendix-e12-date-time-validation)
     * [Appendix E.1.3 GeoContexts](Chapters/94-KnownIssues.md#appendix-e13-geocontexts)
+  * [Appendix E.2 Relationships](Chapters/94-KnownIssues.md#appendix-e2-relationships)
 
 # Appendix
 
