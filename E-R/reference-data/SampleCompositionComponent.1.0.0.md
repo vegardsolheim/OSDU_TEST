@@ -8,7 +8,7 @@
 The list of sample components that make up a sample.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleCompositionComponent:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone Initial R3, tag v0.5.0
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SampleCompositionComponent.1.0.0.xlsx](../../ReferenceValues/Published/SampleCompositionComponent.1.0.0.xlsx)
