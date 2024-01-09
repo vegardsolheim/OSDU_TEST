@@ -13,6 +13,8 @@ Changes between [osdu:wks:master-data--TubularComponent:2.0.0](../../../E-R/mast
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
+|data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID<br> &rarr; [DataQualityRuleSet](../../../E-R/reference-data/DataQualityRuleSet.1.0.0.md)|string|Data Quality Rule Set ID|The DataQualityRuleSet, which had to pass successfully to achieve this level of technical assurance.|Changes in: Relationship Targets, Pattern|
+|data.TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID<br> &rarr; [DataQualityRuleSet](../../../E-R/reference-data/DataQualityRuleSet.1.0.0.md)|string|Data Quality Rule Set ID|The DataQualityRuleSet, which did not pass successfully to achieve this level of technical assurance.|Changes in: Relationship Targets, Pattern|
 |data.Name|string|Name|The name of this tubular component.|Changes in: Example|
 |data.ParentWellboreID<br> &rarr; [Wellbore](../../../E-R/master-data/Wellbore.1.5.0.md)|string|Parent Wellbore Identifier|Identifier of the wellbore the Component is standing in.|Changes in: Title, Example|
 |data.ParentAssemblyID<br> &rarr; [TubularAssembly](../../../E-R/master-data/TubularAssembly.2.1.0.md)|string|Parent Assembly Identifier|Identifier of the Assembly the component is taking part on.|Changes in: Title, Example|
