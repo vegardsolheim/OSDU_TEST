@@ -301,7 +301,7 @@ class BranchStatusReport(object):
         lines.extend(['', ''])
         issues = IssuesReport('schema')
         lines.extend(ref_values_repo.report_remote_branches(responsibilities, issues))
-        md_path = os.path.join(Constants.SCHEMA_ROOT, '_doc', 'GitLabBranches', 'README.md')
+        md_path = os.path.join(Constants.SCHEMA_ROOT, '_doc', 'GitLabBranches', Constants.README_MD)
         Utility.save_md(lines, md_path)
 
 

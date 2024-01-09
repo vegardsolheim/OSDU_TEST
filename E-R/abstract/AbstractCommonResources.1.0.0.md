@@ -8,6 +8,7 @@
 Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractCommonResources:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * **Superseded by** &rarr; [`osdu:wks:AbstractCommonResources:1.0.1`](AbstractCommonResources.1.0.1.md)
 * **Migration Guide (M20)** [`osdu:wks:AbstractCommonResources:1.0.0` &rarr; `osdu:wks:AbstractCommonResources:1.0.1`](../../Guides/MigrationGuides/M20/abstract--AbstractCommonResources.1.0.0.md)
 * **Migration Guide (M12)** [`osdu:wks:AbstractCommonResources:1.0.0`](../../Guides/MigrationGuides/M12/AbstractCommonResources.1.0.0.md)

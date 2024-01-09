@@ -8,6 +8,7 @@
 A Perforation Interval is associated to a Perforation Job. An interval is the Top & Base depth range that a specific Perforating Gun suite was fired in unison to produce Openings. An interval should be created for each Gun suite fired. A interval should also be created for a specific Tubing Punch firing also.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--PerforationInterval:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M13, tag v0.16.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--PerforationInterval:1.1.0`](PerforationInterval.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--PerforationInterval:1.0.0` &rarr; `osdu:wks:master-data--PerforationInterval:1.1.0`](../../Guides/MigrationGuides/M19/master-data--PerforationInterval.1.0.0.md)

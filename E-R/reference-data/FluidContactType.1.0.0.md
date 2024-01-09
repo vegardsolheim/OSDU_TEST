@@ -8,6 +8,7 @@
 Describes the kind of contact of this boundary.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidContactType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [FluidContactType.1.0.0.xlsx](../../ReferenceValues/Published/FluidContactType.1.0.0.xlsx)

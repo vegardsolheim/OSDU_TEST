@@ -25,7 +25,6 @@ Changes between [osdu:wks:reference-data--VelocityDirectionType:1.0.1](../../../
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook VelocityDirectionType.1.0.1.xlsx](../../../ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx)
 * [Manifest record VelocityDirectionType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/VelocityDirectionType.1.0.1.json)
 
 [Back to TOC](#TOC)

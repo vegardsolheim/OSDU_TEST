@@ -26,8 +26,8 @@
         "Description": "Closed is the phase of the Life Cycle when the well  or component [or other facility] is permanently incapable of performing any Role.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/FacilityStateType.1.0.0.xlsx; commit SHA 788bdcfd.",
-        "CommitDate": "2023-02-09T15:51:32+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:57:39+00:00"
       }
     },
     {
@@ -55,8 +55,8 @@
         "Description": "Closing is the set of activities of the Life Cycle to make the well or component [or other facility] permanently incapable of any Role.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/FacilityStateType.1.0.0.xlsx; commit SHA 788bdcfd.",
-        "CommitDate": "2023-02-09T15:51:32+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:57:39+00:00"
       }
     },
     {
@@ -84,8 +84,8 @@
         "Description": "Constructing is the approved activities of the Life Cycle prior to operation.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/FacilityStateType.1.0.0.xlsx; commit SHA 788bdcfd.",
-        "CommitDate": "2023-02-09T15:51:32+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:57:39+00:00"
       }
     },
     {
@@ -113,8 +113,8 @@
         "Description": "Operating is the activities of the Life Cycle while the well or component [or other facility] is capable of performing its intended Role. It includes periods where the well is temporarily shut in.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/FacilityStateType.1.0.0.xlsx; commit SHA 788bdcfd.",
-        "CommitDate": "2023-02-09T15:51:32+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:57:39+00:00"
       }
     },
     {
@@ -142,8 +142,8 @@
         "Description": "Planning is all the activities of the Life Cycle before construction has commenced. It includes designing a well [or other facility] and obtaining management and regulatory approvals.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/FacilityStateType.1.0.0.xlsx; commit SHA 788bdcfd.",
-        "CommitDate": "2023-02-09T15:51:32+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:57:39+00:00"
       }
     }
   ]

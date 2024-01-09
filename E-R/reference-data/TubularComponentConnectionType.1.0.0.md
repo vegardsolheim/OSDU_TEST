@@ -8,6 +8,7 @@
 Used to describe the type of tubular component connections.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularComponentConnectionType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [TubularComponentConnectionType.1.0.0.xlsx](../../ReferenceValues/Published/TubularComponentConnectionType.1.0.0.xlsx)

@@ -8,6 +8,7 @@
 ActivityCode for Well Construction and Intervention (for L1), Construct well (for L2), Intervene well (for L2), …
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ActivityCode:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * **Superseded by** &rarr; [`osdu:wks:reference-data--ActivityCode:1.0.1`](ActivityCode.1.0.1.md)

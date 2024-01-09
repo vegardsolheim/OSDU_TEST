@@ -8,6 +8,7 @@
 General Purpose Grid. This Grid is the only one to be able to mix different grid representations (ijk, unstructured column layer, unstructured) into a single one without having to use grid refinement.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--GpGridRepresentation:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--GpGridRepresentation:1.2.0`](GpGridRepresentation.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--GpGridRepresentation:1.1.0` &rarr; `osdu:wks:work-product-component--GpGridRepresentation:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--GpGridRepresentation.1.1.0.md)

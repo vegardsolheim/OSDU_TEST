@@ -8,6 +8,7 @@
 Generic reference object quality rule
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--QualityDataRule:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * **Superseded by** &rarr; [`osdu:wks:reference-data--QualityDataRule:1.1.1`](QualityDataRule.1.1.1.md)

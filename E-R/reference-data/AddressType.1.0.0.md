@@ -8,6 +8,7 @@
 Descriptive phrase that classifies the address type (HomeAddress, BusinessAddress, BillingAddress, ShippingAddress).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AddressType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [AddressType.1.0.0.xlsx](../../ReferenceValues/Authoring/AddressType.1.0.0.xlsx)

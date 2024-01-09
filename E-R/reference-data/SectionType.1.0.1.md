@@ -9,6 +9,7 @@ DEPRECATED: Please use TubularSectionType instead. Used to describe the type of 
 * **_Warning: Stop using this entity._**
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SectionType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [SectionType.1.0.1.xlsx](../../ReferenceValues/Published/SectionType.1.0.1.xlsx)

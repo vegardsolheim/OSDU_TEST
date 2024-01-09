@@ -8,6 +8,7 @@
 High-level definition of the Cement slurry mixing fluid type.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementMixFluidType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [CementMixFluidType.1.0.0.xlsx](../../ReferenceValues/Published/CementMixFluidType.1.0.0.xlsx)

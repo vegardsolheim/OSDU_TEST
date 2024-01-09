@@ -8,6 +8,7 @@
 Geological description for the type of lithology.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LithologyType:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [LithologyType.1.1.0.xlsx](../../ReferenceValues/Published/LithologyType.1.1.0.xlsx)

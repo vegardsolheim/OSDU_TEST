@@ -8,6 +8,7 @@
 Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.....
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [TubularAssemblyStatusType.1.0.0.xlsx](../../ReferenceValues/Published/TubularAssemblyStatusType.1.0.0.xlsx)

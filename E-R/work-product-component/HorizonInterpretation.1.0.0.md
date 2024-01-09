@@ -8,6 +8,7 @@
 Geologic information associated to horizon-related object types (marker, seismic picks, modeled objects etc…)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--HorizonInterpretation:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--HorizonInterpretation:1.1.0`](HorizonInterpretation.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--HorizonInterpretation:1.2.0`](HorizonInterpretation.1.2.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--HorizonInterpretation:1.0.0` &rarr; `osdu:wks:work-product-component--HorizonInterpretation:1.1.0`](../../Guides/MigrationGuides/M17/HorizonInterpretation.1.0.0.md)

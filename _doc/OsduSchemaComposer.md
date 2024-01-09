@@ -94,6 +94,8 @@ The next controls are checkboxes regarding the proposal parsing, example record 
 
 5. **Re-parse Reference Value Workbooks**
     1. If checked, all reference value workbooks are re-parsed, otherwise, only changed workbooks are parsed.
+    2. The local cache of PPDM curated reference value workbooks is emptied (required if, e.g., governance or
+       descriptions change and patch versions are required).
 6. **Run Integrity Tests on Reference Value Manifests**
     1. If checked, run integrity tests on all records in all manifests. This includes checking that no list refers to
        not-yet-existing records, duplicate record ids and checking the manifests against the schema kinds.

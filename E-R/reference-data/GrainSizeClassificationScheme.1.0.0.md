@@ -8,6 +8,7 @@
 GrainSizeClassificationScheme contains a table of particle size to GrainSizeClassification associations as well as optionally ASTM sieve numbers.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GrainSizeClassificationScheme:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [GrainSizeClassificationScheme.1.0.0.xlsx](../../ReferenceValues/Published/GrainSizeClassificationScheme.1.0.0.xlsx)

@@ -27,7 +27,6 @@ Changes between [osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0](
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook QualitativeSpatialAccuracyType.1.0.0.xlsx](../../../ReferenceValues/Published/QualitativeSpatialAccuracyType.1.0.0.xlsx)
 * [Manifest record QualitativeSpatialAccuracyType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/QualitativeSpatialAccuracyType.1.0.0.json)
 
 [Back to TOC](#TOC)

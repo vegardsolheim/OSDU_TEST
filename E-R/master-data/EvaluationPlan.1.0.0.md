@@ -8,6 +8,7 @@
 A planned evaluation on a drilling operation
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--EvaluationPlan:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--EvaluationPlan:1.1.0`](EvaluationPlan.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--EvaluationPlan:1.0.0` &rarr; `osdu:wks:master-data--EvaluationPlan:1.1.0`](../../Guides/MigrationGuides/M19/master-data--EvaluationPlan.1.0.0.md)

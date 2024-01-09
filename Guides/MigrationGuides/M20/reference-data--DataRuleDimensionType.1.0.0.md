@@ -31,7 +31,6 @@ Changes between [osdu:wks:reference-data--DataRuleDimensionType:1.0.0](../../../
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook DataRuleDimensionType.1.0.0.xlsx](../../../ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx)
 * [Manifest record DataRuleDimensionType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/DataRuleDimensionType.1.0.0.json)
 
 [Back to TOC](#TOC)

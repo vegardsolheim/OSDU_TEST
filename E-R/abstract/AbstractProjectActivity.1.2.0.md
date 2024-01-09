@@ -8,6 +8,7 @@
 The activity abstraction for projects and surveys (master-data).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractProjectActivity:1.2.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * **Migration Guide (M18)** [`osdu:wks:AbstractProjectActivity:1.1.0` &rarr; `osdu:wks:AbstractProjectActivity:1.2.0`](../../Guides/MigrationGuides/M18/AbstractProjectActivity.1.1.0.md)
 * Link to &rarr; Proposal workbook [AbstractProjectActivity.1.2.0.xlsx](../../Proposals/abstract/AbstractProjectActivity.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractProjectActivity.1.2.0.json](../../Authoring/abstract/AbstractProjectActivity.1.2.0.json)

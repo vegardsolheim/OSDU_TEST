@@ -8,6 +8,7 @@
 The list of estimated in-place or technical recoverable volume property types. Used by ReservoirEstimatedVolume.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [ReservoirEstimatedVolumePropertyType.1.0.0.xlsx](../../ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx)

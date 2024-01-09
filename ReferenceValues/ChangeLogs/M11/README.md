@@ -10,16 +10,12 @@ Changes since: 2021-11-16 (first changes by PPDM)
 
 ## AzimuthReferenceType
 
-The values are now sourced from PPDM, see
-[AzimuthReferenceType.1.0.0.xlsx](../../Published/AzimuthReferenceType.1.0.0.xlsx). The workbook format follows PPDM
-standard.
+The values are now sourced from PPDM. 
 
 ## OperatingEnvironment
 
-The values are now sourced from PPDM, see
-[OperatingEnvironment.1.0.0.xlsx](../../Published/OperatingEnvironment.1.0.0.xlsx). The workbook format follows PPDM
-standard. The reference values are organized hierarchically, but the hierarchy is not expressed in the schema (no
-self-reference). This is per design and agreement with PPDM.
+The values are now sourced from PPDM. The reference values are organized hierarchically, but the hierarchy is not
+expressed in the schema (no self-reference). This is per design and agreement with PPDM.
 
 ## UnitOfMeasureConfiguration
 

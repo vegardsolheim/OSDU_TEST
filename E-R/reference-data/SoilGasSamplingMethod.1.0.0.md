@@ -8,6 +8,7 @@
 Methodology detailing how the soil gas sample was acquired
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SoilGasSamplingMethod:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SoilGasSamplingMethod.1.0.0.xlsx](../../ReferenceValues/Published/SoilGasSamplingMethod.1.0.0.xlsx)
