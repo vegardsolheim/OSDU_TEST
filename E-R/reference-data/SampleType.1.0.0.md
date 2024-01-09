@@ -8,7 +8,7 @@
 The reference list of the type of rock or fluid sample e.g. Fluid, Core, Cuttings, Core Slab, Core Plug, Core Chip, Slides.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleType:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone Initial R3, tag v0.5.0
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SampleType.1.0.0.xlsx](../../ReferenceValues/Published/SampleType.1.0.0.xlsx)

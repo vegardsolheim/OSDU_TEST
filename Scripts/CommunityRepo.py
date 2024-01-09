@@ -225,6 +225,9 @@ class CommunityRepo(object):
             for tag_info in tag_infos.values():
                 if tag_info.tag_name == tag:
                     return tag_info
+            for tag_info in tag_infos.values():
+                if tag_info.short_key in tag:
+                    return tag_info
         return None
 
     def copy_load_sequences(self, dir_path: str) -> list[TagInfo]:

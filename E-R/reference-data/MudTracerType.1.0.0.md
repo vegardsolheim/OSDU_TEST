@@ -8,7 +8,7 @@
 Enter a meaningful description for MudTracerType.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--MudTracerType:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone Initial R3, tag v0.5.0
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [MudTracerType.1.0.0.xlsx](../../ReferenceValues/Published/MudTracerType.1.0.0.xlsx)
