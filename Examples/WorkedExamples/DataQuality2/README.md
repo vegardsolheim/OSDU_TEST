@@ -35,7 +35,7 @@ for TOC Pyrolysis Analysis measurements having expected values and overall suita
     "DataRuleCreatedBy": "Example DataRuleCreatedBy",
     "DataRulePublishedOn": "2020-02-13T09:13:15.55Z",
     "DataRuleUpdatedOn": "2020-02-13T09:13:15.55Z",
-    "DataRuleDimensionTypeID": "partition_id:reference-data--DataRuleDimensionType:Validity:",
+    "DataRuleDimensionTypeID": "partition_id:reference-data--DataRuleDimensionType:Conformance:",
     "ExtensionProperties": {}
   }
 }
@@ -63,7 +63,7 @@ for TOC Pyrolysis Analysis measurements having expected values and overall suita
     "DataRuleCreatedBy": "Example DataRuleCreatedBy",
     "DataRulePublishedOn": "2020-02-13T09:13:15.55Z",
     "DataRuleUpdatedOn": "2020-02-13T09:13:15.55Z",
-    "DataRuleDimensionTypeID": "partition_id:reference-data--DataRuleDimensionType:Validity:",
+    "DataRuleDimensionTypeID": "partition_id:reference-data--DataRuleDimensionType:Conformance:",
     "ExtensionProperties": {}
   }
 }
@@ -91,7 +91,7 @@ for TOC Pyrolysis Analysis measurements having expected values and overall suita
     "DataRuleCreatedBy": "Example DataRuleCreatedBy",
     "DataRulePublishedOn": "2020-02-13T09:13:15.55Z",
     "DataRuleUpdatedOn": "2020-02-13T09:13:15.55Z",
-    "DataRuleDimensionTypeID": "partition_id:reference-data--DataRuleDimensionType:Validity:",
+    "DataRuleDimensionTypeID": "partition_id:reference-data--DataRuleDimensionType:Conformance:",
     "ExtensionProperties": {}
   }
 }
@@ -236,7 +236,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "HydrogenIndex should not be negative",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -250,7 +250,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "OxygenIndex should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -264,7 +264,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "ProductionIndex should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -278,7 +278,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S1 should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -292,7 +292,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S2 should not be outside allowed range",
         "Weight": 0.2,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 22.0,
         "AssessmentResults": [
           {
@@ -312,7 +312,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S3 should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -326,7 +326,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TMax should not be outside allowed range",
         "Weight": 0.2,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -340,7 +340,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TOC should not be negative and TOC should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -368,7 +368,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
     "TotalScore": 57.5,
     "DimensionMetrics": [
       {
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "Score": 67.65,
         "Weight": 0.85
       },

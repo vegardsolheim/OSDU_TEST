@@ -56,7 +56,7 @@
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "HydrogenIndex should not be negative",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -70,7 +70,7 @@
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "OxygenIndex should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -84,7 +84,7 @@
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "ProductionIndex should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -98,7 +98,7 @@
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S1 should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -112,7 +112,7 @@
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S2 should not be outside allowed range",
         "Weight": 0.2,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 22.0,
         "AssessmentResults": [
           {
@@ -132,7 +132,7 @@
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S3 should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -146,7 +146,7 @@
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TMax should not be outside allowed range",
         "Weight": 0.2,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -160,7 +160,7 @@
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TOC should not be negative and TOC should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -188,7 +188,7 @@
     "TotalScore": 57.5,
     "DimensionMetrics": [
       {
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "Score": 67.65,
         "Weight": 0.85
       },
