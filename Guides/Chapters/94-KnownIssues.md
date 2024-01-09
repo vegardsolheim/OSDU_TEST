@@ -117,6 +117,15 @@ Consequently:
 > * **_Recommendation 2_**: Never use a record-id, which ends with an integer number that may alias with a record
     version number, i.e., a UNIX microsecond timestamp.
 
+Examples for versioned and un-versioned relationships in OSDU records:
+
+```json
+{
+  "UnVersionedRelatedObjectID": "partition-id:group-type--EntityTypeName:78577d30-dda7-4ad3-a5ca-5cb1c1c56354:",
+  "VersionedRelatedObjectID":   "partition-id:group-type--EntityTypeName:78577d30-dda7-4ad3-a5ca-5cb1c1c56354:1704779151123456"
+}
+```
+
 ---
 
 ## Links
