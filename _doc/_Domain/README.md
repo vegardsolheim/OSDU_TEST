@@ -4,7 +4,7 @@
 
 # Domain Definitions
 
-Domains and domain descriptions (definitions) are define in the
+Domains and domain descriptions (definitions) are defined in the
 [Domains-and-datatypes-Registry.xlsx](Domains-and-datatypes-Registry.xlsx) workbook, sheet name "CategoriesDefinition".
 The description texts here represent the original definitions by the Documentation work-stream:
 
