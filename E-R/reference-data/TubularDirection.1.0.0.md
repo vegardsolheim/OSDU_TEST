@@ -8,7 +8,7 @@
 The direction of the TubularAssembly/TubularComponent sequence.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularDirection:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone Initial R3, tag v0.5.0
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [TubularDirection.1.0.0.xlsx](../../ReferenceValues/Published/TubularDirection.1.0.0.xlsx)
