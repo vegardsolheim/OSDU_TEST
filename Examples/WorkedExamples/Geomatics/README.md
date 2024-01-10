@@ -136,10 +136,15 @@ The alterations are:
 
 # Geodesy API (Engine)
 
-The Geodesy API (powered by [Apache SIS](https://sis.apache.org/)) consumes
-the [`persistableReference`](../../../E-R/abstract/AbstractPersistableReference.1.0.0.md)
-strings - today. It is independent of the content delivered by the
-`CoordinateReferenceSystem` catalog.
+The Geodesy API (powered by [Apache SIS](https://sis.apache.org/)) accepts coordinate reference system definitions as
+
+1. reference to the CoordinateReferenceSystem catalog (by value of a related, un-versioned CRS record id, i.e., id with
+   trailing colon), or
+2. via a self-contained [`persistableReference`](../../../E-R/abstract/AbstractPersistableReference.1.0.0.md)
+   strings.
+
+Option 1 is the preferred usage (with milestone 13 and later). In this case the converter looks up the
+PersistableReference string via the related CoordinateReferenceSystem `id`.
 
 The "complete, self-contained, persistable reference strings"
 contain ESRI WKT. It is independent of the CRS catalog until the WKT translation issues are resolved,
@@ -148,15 +153,15 @@ see [Coupling to Geodetic API](#coupling-to-geodetic-api).
 ## Capabilities
 
 The [CRS Conversion Service](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service) offers a number of API versions:
-* [v2 spec](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service/-/blob/master/docs/v2/api_spec/crs_converter_openapi.json)
+* [v2 spec](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service/-/blob/master/docs/v2/api_spec/crs_converter_openapi.json) (deprecated)
 * [v3 spec](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service/-/blob/master/docs/v3/api_spec/crs_converter_openapi.json)
-* [v4 spec](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service/-/blob/master/docs/v4/api_spec/crs_converter_openapi.json)
+* [v4 spec](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service/-/blob/master/docs/v4/api_spec/crs_converter_openapi.json) (enhanced convertTrajectory)
 
-1. Point conversion `/convert`
+1. Point conversion `/convert` (v3)
 2. GeoJSON `AbstractAnyCrsFeatureCollection` &harr; `AbstractFeatureCollection`
-   using `/convertGeoJson`
+   using `/convertGeoJson` (v3)
 3. MD, Inclination, Azimuth Trajectory computations, including azimuth, scale and optionally coning correction (LMP)
-   using `/convertTrajectory`
+   using `/convertTrajectory` (v3, v4)
 4. BinGrid `/convertBinGrid` (v3)
 
 There is an excellent [tutorial for the v3 spec available](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service/-/blob/master/docs/v3/tutorial/CRS_Convert_Service_howto.md).
