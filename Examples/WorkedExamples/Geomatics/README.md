@@ -138,16 +138,16 @@ The alterations are:
 
 The Geodesy API (powered by [Apache SIS](https://sis.apache.org/)) accepts coordinate reference system definitions as
 
-1. reference to the CoordinateReferenceSystem catalog (by value of a related, un-versioned CRS record id, i.e., id with
-   trailing colon), or
+1. references to records of the CoordinateReferenceSystem catalog (by value of a related, un-versioned CRS record `id`,
+   i.e., `id` with trailing colon), or
 2. via a self-contained [`persistableReference`](../../../E-R/abstract/AbstractPersistableReference.1.0.0.md)
    strings.
 
-Option 1 is the preferred usage (with milestone 13 and later). In this case the converter looks up the
+Option 1, using an `id`, is the preferred usage (with milestone 13 and later). In this case the converter looks up the
 PersistableReference string via the related CoordinateReferenceSystem `id`.
 
-The "complete, self-contained, persistable reference strings"
-contain ESRI WKT. It is independent of the CRS catalog until the WKT translation issues are resolved,
+The "complete, self-contained, persistable reference strings" contain ESRI WKT. They can be independent of the CRS
+catalog; CRS Catalog records also contain PersistableReference strings to be used by the engine,
 see [Coupling to Geodetic API](#coupling-to-geodetic-api).
 
 ## Capabilities
