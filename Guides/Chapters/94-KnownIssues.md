@@ -30,7 +30,7 @@ OSDU tags properties representing date and/or date time with the following metad
   "SomeDateTimeProperty": {
     "type": "string",
     "format": "date-time",
-    "x-osdu-frame-of-reference": "DateTime",
+    "x-osdu-frame-of-reference": "DateTime"
   }
 }
 ```
@@ -68,7 +68,7 @@ GeoPoliticalEntity, Basin, Field, Play or Prospect.
 The schema fragments
 *  [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md)
 *  [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md)
-*  [AbstractGeoFieldContext](../../E-R/abstract/AbstractGeoFieldContext.1.0.0.md)
+*  [AbstractGeoFieldContext](../../E-R/abstract/AbstractGeoFieldContext.1.0.0.md) (with constant `"GeoTypeID": "Field"`)
 *  [AbstractGeoPlayContext](../../E-R/abstract/AbstractGeoPlayContext.1.0.0.md)
 *  [AbstractGeoProspectContext](../../E-R/abstract/AbstractGeoProspectContext.1.0.0.md)
 
@@ -82,10 +82,10 @@ If the two declared properties are not populated schema validators will report t
 more than one of the fragments allowed in the `oneOf`
 in [AbstractGeoContext](../../E-R/abstract/AbstractGeoContext.1.0.0.md).
 
-`GeoContexts[]` is supposed to support geographical search use cases, for which searches by `GeoTypeID` and/or the
-specific relationship to e.g. a country are desired. For successful searches it is therefore a **_good idea_** to
-treat `GeoTypeID` and the master-data relationships to either `GeoPoliticalEntityID`, `BasinID`, `FieldID`, `PlayID`
-or `ProspectID`.
+`GeoContexts[]` was designed to support geographical search use cases, for which searches by the kind od `GeoTypeID` 
+and/or the specific relationship to, e.g. a given country, are desired. For successful searches it is therefore a 
+**_good idea_** to treat `GeoTypeID` and the master-data relationships to either `GeoPoliticalEntityID`, `BasinID`, 
+`FieldID`, `PlayID` or `ProspectID`. 
 
 ## Appendix E.2 Relationships
 
