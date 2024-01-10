@@ -178,7 +178,7 @@ selected transformation to one of the source or target CRSs.
 ## Usage Examples
 
 The worked examples for [WellboreTrajectory](../WellboreTrajectory/README.md)
-represents a realistic use case. there are worked our examples for request/response payloads for the CRS Converter.
+represent a realistic use case. there are worked our examples for request/response payloads for the CRS Converter.
 
 ### ED50 / UTM zone 31N * DMA-mean [23031,1133] &rarr; WGS 84
 
