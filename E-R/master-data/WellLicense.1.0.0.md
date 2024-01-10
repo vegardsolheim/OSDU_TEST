@@ -8,7 +8,7 @@
 The relationship between a well license and the geographic or geopolitical areas that contain this license provides useful insight into which legislation may be relevant, what environmental controls may be in place, what citizens require notification and more.  This subset primarily provides a place to describe the intersections between the license and areas.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellLicense:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone Initial R3, tag v0.5.0
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [WellLicense.1.0.0.xlsx](../../Proposals/master-data/WellLicense.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLicense.1.0.0.json](../../Authoring/master-data/WellLicense.1.0.0.json)

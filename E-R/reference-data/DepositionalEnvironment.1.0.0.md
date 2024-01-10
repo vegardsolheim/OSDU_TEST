@@ -8,7 +8,7 @@
 DepositionalEnvironment describes the combination of physical, chemical, and biological processes associated with the deposition of a particular type of sediment and, therefore, the rock types that will be formed after lithification, if the sediment is preserved in the rock record. Depositional environments in ancient sediments are recognised using a combination of sedimentary facies, facies associations, sedimentary structures and fossils, particularly trace fossil assemblages.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DepositionalEnvironment:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone Initial R3, tag v0.5.0
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [DepositionalEnvironment.1.0.0.xlsx](../../ReferenceValues/Published/DepositionalEnvironment.1.0.0.xlsx)

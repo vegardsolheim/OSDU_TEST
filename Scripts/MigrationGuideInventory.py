@@ -9,6 +9,7 @@ from Scripts.Logger import Logger
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.CommunityRepo import CommunityRepo
 
+
 class MigrationGuideInventory(object):
     """This class is responsible to create an inventory of migration guide markdowns."""
     README = '*.md'
@@ -133,9 +134,17 @@ class MigrationGuideInventory(object):
             self.__add_to_readme_to_dictionary(to_kind, kinds_n_md)
 
     def __add_to_readme_to_dictionary(self, to_kind: str, kinds_n_md: Union[dict, None]):
-        lst = self.kinds.get(to_kind, [])
-        lst.append(kinds_n_md)
-        self.kinds[to_kind] = lst
+        list_of_migrations = self.kinds.get(to_kind, [])
+        list_of_migrations.append(kinds_n_md)
+        if len(list_of_migrations) > 1:  # we need to sort by Milestone number, bluntly by the migration guide file name
+            temp_dict = {}
+            for item in list_of_migrations:
+                k = item.get(self.MIGRATION_MD, 'None')
+                temp_dict[k] = item
+            list_of_migrations = []
+            for k in sorted(temp_dict.keys()):
+                list_of_migrations.append(temp_dict[k])
+        self.kinds[to_kind] = list_of_migrations
 
     @staticmethod
     def __milestone_from_md(path: str) -> int:
