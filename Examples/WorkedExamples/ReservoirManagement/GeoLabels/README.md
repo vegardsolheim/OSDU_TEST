@@ -55,7 +55,7 @@ Notice the following in the expandable section above:
 <details>
 <summary markdown="span">GeoLabelSet with Label "Area"</summary>
 
-<OsduImportJSON>[Open the full example record.](records/GeoLabelSet.SAND-1.json#only.data.LabelAndValues[0])</OsduImportJSON>
+<OsduImportJSON>[Open the full example record.](records/GeoLabelSet-BLOK-F-SAND-1.json#only.data.LabelAndValues[0])</OsduImportJSON>
 
 ```json
 {
@@ -74,7 +74,7 @@ Notice the following in the expandable section above:
 <details>
 <summary markdown="span">GeoLabelSet with Label "Area", Unit specification km2</summary>
 
-<OsduImportJSON>[Open the full example record.](records/GeoLabelSet.SAND-1.json#only.meta[0])</OsduImportJSON>
+<OsduImportJSON>[Open the full example record.](records/GeoLabelSet-BLOK-F-SAND-1.json#only.meta[0])</OsduImportJSON>
 
 ```json
 {
@@ -128,7 +128,7 @@ In this case the Description defines the unit as fixed to millions of years (Ma)
 <details>
 <summary markdown="span">GeoLabelSet with Label "GeologicalDuration"</summary>
 
-<OsduImportJSON>[Open the full example record.](records/GeoLabelSet.SAND-1.json#only.data.LabelAndValues[3])</OsduImportJSON>
+<OsduImportJSON>[Open the full example record.](records/GeoLabelSet-BLOK-F-SAND-1.json#only.data.LabelAndValues[3])</OsduImportJSON>
 
 ```json
 {
@@ -213,7 +213,7 @@ Notice the following in the expandable section above:
 <details>
 <summary markdown="span">GeoLabelSet with Label "Water.Saturation.Initial.Average"</summary>
 
-<OsduImportJSON>[Open the full example record.](records/GeoLabelSet.SAND-1.json#only.data.LabelAndValues[31])</OsduImportJSON>
+<OsduImportJSON>[Open the full example record.](records/GeoLabelSet-BLOK-F-SAND-1.json#only.data.LabelAndValues[31])</OsduImportJSON>
 
 ```json
 {
@@ -232,7 +232,7 @@ Notice the following in the expandable section above:
 <details>
 <summary markdown="span">GeoLabelSet with Label "Water.Saturation.Initial.Average", Unit specification %</summary>
 
-<OsduImportJSON>[Open the full example record.](records/GeoLabelSet.SAND-1.json#only.meta[5])</OsduImportJSON>
+<OsduImportJSON>[Open the full example record.](records/GeoLabelSet-BLOK-F-SAND-1.json#only.meta[5])</OsduImportJSON>
 
 ```json
 {
@@ -303,7 +303,7 @@ Notice the following in the expandable section above:
 <details>
 <summary markdown="span">GeoLabelSet with Label "GeologicalAgeID"</summary>
 
-<OsduImportJSON>[Open the full example record.](records/GeoLabelSet.SAND-1.json#only.data.LabelAndValues[2])</OsduImportJSON>
+<OsduImportJSON>[Open the full example record.](records/GeoLabelSet-BLOK-F-SAND-1.json#only.data.LabelAndValues[2])</OsduImportJSON>
 
 ```json
 {
@@ -360,7 +360,7 @@ Notice the following in the expandable section above:
 <details>
 <summary markdown="span">GeoLabelSet with Label "GeologicalAgeName"</summary>
 
-<OsduImportJSON>[Open the full example record.](records/GeoLabelSet.SAND-1.json#only.data.LabelAndValues[1])</OsduImportJSON>
+<OsduImportJSON>[Open the full example record.](records/GeoLabelSet-BLOK-F-SAND-1.json#only.data.LabelAndValues[1])</OsduImportJSON>
 
 ```json
 {
@@ -414,7 +414,7 @@ Notice the following in the expandable section above:
 <details>
 <summary markdown="span">GeoLabelSet with Label "IsFractured"</summary>
 
-<OsduImportJSON>[Open the full example record.](records/GeoLabelSet.SAND-1.json#only.data.LabelAndValues[27])</OsduImportJSON>
+<OsduImportJSON>[Open the full example record.](records/GeoLabelSet-BLOK-F-SAND-1.json#only.data.LabelAndValues[27])</OsduImportJSON>
 
 ```json
 {
