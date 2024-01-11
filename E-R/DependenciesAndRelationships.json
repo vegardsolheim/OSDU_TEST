@@ -28893,11 +28893,11 @@
       }
     ]
   },
-  "reference-data--SubjectiveAssessmentRating.1.0.0": {
+  "reference-data--SubjectiveClassificationRating.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
     ],
-    "entity_name": "SubjectiveAssessmentRating",
+    "entity_name": "SubjectiveClassificationRating",
     "group": "reference-data",
     "inherited_from": [
       {
@@ -28905,7 +28905,7 @@
         "name": "ReferenceType"
       }
     ],
-    "kind": "osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0",
+    "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
     "relations": [
       {
         "cardinality": "1",

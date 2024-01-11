@@ -734,7 +734,7 @@
 |&rarr; [`osdu:wks:reference-data--StratigraphicColumnValidityAreaType:1.0.0`](../reference-data/StratigraphicColumnValidityAreaType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--StratigraphicRoleType:1.0.0`](../reference-data/StratigraphicRoleType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--StringClass:1.0.0`](../reference-data/StringClass.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0`](../reference-data/SubjectiveAssessmentRating.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0`](../reference-data/SubjectiveClassificationRating.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SurveyToolType:1.0.0`](../reference-data/SurveyToolType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--TargetShape:1.0.0`](../reference-data/TargetShape.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--TargetType:1.0.0`](../reference-data/TargetType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1091,6 +1091,6 @@
 |&rarr; [`osdu:wks:reference-data--ReservoirDriveMechanismType:1.0.0`](../reference-data/ReservoirDriveMechanismType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ReservoirTrappingMechanismType:1.0.0`](../reference-data/ReservoirTrappingMechanismType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SampleOrientationType:1.0.1`](../reference-data/SampleOrientationType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0`](../reference-data/SubjectiveAssessmentRating.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0`](../reference-data/SubjectiveClassificationRating.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--VelocityType:1.0.1`](../reference-data/VelocityType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--GeoLabelSet:1.0.0`](../work-product-component/GeoLabelSet.1.0.0.md)|**New schema**|DEVELOPMENT|-|

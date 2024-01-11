@@ -15383,7 +15383,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:SubjectiveAssessmentRating",
+      "id": "{{NAMESPACE}}:type--Type:SubjectiveClassificationRating",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -15402,11 +15402,11 @@
         ]
       },
       "data": {
-        "Name": "SubjectiveAssessmentRating",
+        "Name": "SubjectiveClassificationRating",
         "Description": "A kind of rating that is subjective and context-dependent, often used to express relative degrees or qualities. Used to categorize ratings by their intended purpose of quantity/size, quality/desirability and/or strength/intensity. The meanings of the ratings can vary based on the context in which they are used.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SubjectiveAssessmentRating.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SubjectiveClassificationRating.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [

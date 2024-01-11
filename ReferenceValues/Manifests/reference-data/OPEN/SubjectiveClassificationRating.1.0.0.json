@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--SubjectiveAssessmentRating:Quantity.VeryHigh",
-      "kind": "osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SubjectiveClassificationRating:Quantity.VeryHigh",
+      "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -24,13 +24,13 @@
         "Name": "Very High",
         "Description": "Refers to an attribute, property or quality assessed as being of an extremely elevated level, indicating a strong or intense presence. It emphasizes an extreme or exceptional level of the attribute. It can be used when underscoring that something is at the top end of the scale, indicating an extraordinary level. For example, very high temperatures, very high demand, or very high performance all suggest an exceptionally elevated level\n(Recommended general usage: quantity or size)",
         "Code": "Quantity.VeryHigh",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
-        "CommitDate": "2023-12-18T15:42:25+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.",
+        "CommitDate": "2024-01-11T14:31:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SubjectiveAssessmentRating:Quantity.High",
-      "kind": "osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SubjectiveClassificationRating:Quantity.High",
+      "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -51,13 +51,13 @@
         "Name": "High",
         "Description": "Refers to an attribute, property or quality assessed as indicating a level that is above average or elevated. It suggests a considerable degree or a position toward the upper end of a scale. For example, high temperatures, high demand, or high performance all suggest a level that is more than usual or expected\n(Recommended general usage: quantity or size)",
         "Code": "Quantity.High",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
-        "CommitDate": "2023-12-18T15:42:25+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.",
+        "CommitDate": "2024-01-11T14:31:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SubjectiveAssessmentRating:Quantity.Medium",
-      "kind": "osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SubjectiveClassificationRating:Quantity.Medium",
+      "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -78,13 +78,13 @@
         "Name": "Medium",
         "Description": "Refers to an attribute, property or quality assessed as being of middle size, degree, or quality; an intermediate level. It implies something that falls in the middle range on a scale. Often used to describe size, intensity, or quantity. For example, a medium-sized shirt, medium heat, or medium difficulty suggests something that is neither large nor small, intense nor mild, difficult nor easy\n(Recommended general usage: quantity or size)",
         "Code": "Quantity.Medium",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
-        "CommitDate": "2023-12-18T15:42:25+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.",
+        "CommitDate": "2024-01-11T14:31:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SubjectiveAssessmentRating:Quantity.Low",
-      "kind": "osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SubjectiveClassificationRating:Quantity.Low",
+      "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -105,13 +105,13 @@
         "Name": "Low",
         "Description": "Refers to an attribute, property or quality assessed as indicating a level that is below average or less than what is expected. It suggests a moderate degree or a position toward the lower end of a scale. For example, low temperatures, low income, or low performance all suggest a level that is less than usual or desired\n(Recommended general usage: quantity or size)",
         "Code": "Quantity.Low",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
-        "CommitDate": "2023-12-18T15:42:25+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.",
+        "CommitDate": "2024-01-11T14:31:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SubjectiveAssessmentRating:Quantity.VeryLow",
-      "kind": "osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SubjectiveClassificationRating:Quantity.VeryLow",
+      "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -132,13 +132,13 @@
         "Name": "Very Low",
         "Description": "Refers to an attribute, property or quality assessed as being at an extremely low level, suggesting a minimal or almost negligible presence. It can be used when underscoring that something is at the bottom end of the scale, indicating an extreme level of deficiency. For example, very low temperatures, very low income, or very low performance all suggest an exceptionally low level\n(Recommended general usage: quantity or size)",
         "Code": "Quantity.VeryLow",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
-        "CommitDate": "2023-12-18T15:42:25+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.",
+        "CommitDate": "2024-01-11T14:31:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SubjectiveAssessmentRating:Quality.Excellent",
-      "kind": "osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SubjectiveClassificationRating:Quality.Excellent",
+      "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -159,13 +159,13 @@
         "Name": "Excellent",
         "Description": "Refers to an attribute, property or quality assessed as being of the highest quality or degree. Denotes a state of exceptional quality, surpassing the expected standard. It implies a high level of merit, superiority, or outstanding performance\n(Recommended general usage: quality or desirability)",
         "Code": "Quality.Excellent",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
-        "CommitDate": "2023-12-18T15:42:25+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.",
+        "CommitDate": "2024-01-11T14:31:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SubjectiveAssessmentRating:Quality.Poor",
-      "kind": "osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SubjectiveClassificationRating:Quality.Poor",
+      "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -186,13 +186,13 @@
         "Name": "Poor",
         "Description": "Refers to an attribute, property or quality assessed as being below the expected standard, or not meeting a satisfactory level. It often implies a deficiency or inadequacy. It can be used to describe a condition, performance, quality, or state that falls short of what is considered acceptable or desirable\n(Recommended general usage: quality or desirability)",
         "Code": "Quality.Poor",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
-        "CommitDate": "2023-12-18T15:42:25+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.",
+        "CommitDate": "2024-01-11T14:31:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SubjectiveAssessmentRating:Quality.Good",
-      "kind": "osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SubjectiveClassificationRating:Quality.Good",
+      "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -213,13 +213,13 @@
         "Name": "Good",
         "Description": "Refers to an attribute, property or quality assessed as having positive qualities, quantity, or degree. It can be used to indicate a subjective judgment of positive quality or desirability\n(Recommended general usage: quality or desirability)",
         "Code": "Quality.Good",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
-        "CommitDate": "2023-12-18T15:42:25+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.",
+        "CommitDate": "2024-01-11T14:31:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SubjectiveAssessmentRating:Quality.Satisfactory",
-      "kind": "osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SubjectiveClassificationRating:Quality.Satisfactory",
+      "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -240,13 +240,13 @@
         "Name": "Satisfactory",
         "Description": "Refers to an attribute, property or quality assessed as having satisfactory qualities, quantity, or degree. It can be used to indicate a subjective judgment of satisfactory quality or desirability\n(Recommended general usage: quality or desirability)",
         "Code": "Quality.Satisfactory",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
-        "CommitDate": "2023-12-18T15:42:25+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.",
+        "CommitDate": "2024-01-11T14:31:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SubjectiveAssessmentRating:Strength.VeryStrong",
-      "kind": "osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SubjectiveClassificationRating:Strength.VeryStrong",
+      "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -267,13 +267,13 @@
         "Name": "Very Strong",
         "Description": "Refers to an attribute, property or quality assessed as having an extremely potent or exceptionally forceful presence. It suggests an outstanding high degree of strength, power, or effectiveness\n(Recommended general usage: strength or intensity)",
         "Code": "Strength.VeryStrong",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
-        "CommitDate": "2023-12-18T15:42:25+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.",
+        "CommitDate": "2024-01-11T14:31:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SubjectiveAssessmentRating:Strength.Strong",
-      "kind": "osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SubjectiveClassificationRating:Strength.Strong",
+      "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -294,13 +294,13 @@
         "Name": "Strong",
         "Description": "Refers to an attribute, property or quality assessed as having a significant or powerful degree of the attribute, property or quality. Indicates a high degree of strength, power, or intensity\n(Recommended general usage: strength or intensity)",
         "Code": "Strength.Strong",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
-        "CommitDate": "2023-12-18T15:42:25+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.",
+        "CommitDate": "2024-01-11T14:31:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SubjectiveAssessmentRating:Strength.Moderate",
-      "kind": "osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SubjectiveClassificationRating:Strength.Moderate",
+      "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -321,13 +321,13 @@
         "Name": "Moderate",
         "Description": "Refers to an attribute, property or quality assessed as being kept within a certain limit; representing a balanced or average level. Average in intensity, amount, quality or degree\u00a0for example: We walked at a moderate pace\n(Recommended general usage: strength or intensity)",
         "Code": "Strength.Moderate",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
-        "CommitDate": "2023-12-18T15:42:25+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.",
+        "CommitDate": "2024-01-11T14:31:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SubjectiveAssessmentRating:Strength.Weak",
-      "kind": "osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SubjectiveClassificationRating:Strength.Weak",
+      "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -348,13 +348,13 @@
         "Name": "Weak",
         "Description": "Refers to an attribute, property or quality assessed as being below average in strength or intensity. Indicates a lack of strength, power, or intensity. Something described as weak is typically not robust, sturdy, or forceful. \n(Recommended general usage: strength or intensity)",
         "Code": "Strength.Weak",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
-        "CommitDate": "2023-12-18T15:42:25+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.",
+        "CommitDate": "2024-01-11T14:31:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SubjectiveAssessmentRating:Strength.VeryWeak",
-      "kind": "osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SubjectiveClassificationRating:Strength.VeryWeak",
+      "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -375,8 +375,8 @@
         "Name": "Very Weak",
         "Description": "Refers to an attribute, property or quality assessed as being of an extremely low level of strength or intensity; it suggests a lack of strength, power, or intensity. It can be used to describe something that is notably deficient or feeble in terms of the specified quality\n(Recommended general usage: strength or intensity)",
         "Code": "Strength.VeryWeak",
-        "Source": "Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.",
-        "CommitDate": "2023-12-18T15:42:25+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.",
+        "CommitDate": "2024-01-11T14:31:50+00:00"
       }
     }
   ]

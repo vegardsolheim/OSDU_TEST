@@ -4,37 +4,37 @@
 
 [[_TOC_]]
 
-# SubjectiveAssessmentRating [Status: Accepted]
+# SubjectiveClassificationRating [Status: Accepted]
 A kind of rating that is subjective and context-dependent, often used to express relative degrees or qualities. Used to categorize ratings by their intended purpose of quantity/size, quality/desirability and/or strength/intensity. The meanings of the ratings can vary based on the context in which they are used.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0`
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0`
 * Schema status: PUBLISHED
 * First deployed with milestone M23, tag v0.25.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SubjectiveAssessmentRating.1.0.0.xlsx](../../ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx)
-* Link to &rarr; Proposal workbook [schema-SubjectiveAssessmentRating.1.0.0.xlsx](../../Proposals/reference-data/schema-SubjectiveAssessmentRating.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema SubjectiveAssessmentRating.1.0.0.json](../../Authoring/reference-data/SubjectiveAssessmentRating.1.0.0.json)
-* Link to &rarr; [Generated Schema SubjectiveAssessmentRating.1.0.0.json](../../Generated/reference-data/SubjectiveAssessmentRating.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource SubjectiveAssessmentRating.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SubjectiveAssessmentRating.1.0.0.json)
-* Link to &rarr; [Example Record SubjectiveAssessmentRating.1.0.0.json](../../Examples/reference-data/SubjectiveAssessmentRating.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Reference value workbook [SubjectiveClassificationRating.1.0.0.xlsx](../../ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx)
+* Link to &rarr; Proposal workbook [schema-SubjectiveClassificationRating.1.0.0.xlsx](../../Proposals/reference-data/schema-SubjectiveClassificationRating.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema SubjectiveClassificationRating.1.0.0.json](../../Authoring/reference-data/SubjectiveClassificationRating.1.0.0.json)
+* Link to &rarr; [Generated Schema SubjectiveClassificationRating.1.0.0.json](../../Generated/reference-data/SubjectiveClassificationRating.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SubjectiveClassificationRating.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SubjectiveClassificationRating.1.0.0.json)
+* Link to &rarr; [Example Record SubjectiveClassificationRating.1.0.0.json](../../Examples/reference-data/SubjectiveClassificationRating.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# E-R Diagrams SubjectiveAssessmentRating
+# E-R Diagrams SubjectiveClassificationRating
 
 
-## Outgoing Relationships for SubjectiveAssessmentRating
+## Outgoing Relationships for SubjectiveClassificationRating
 
-![SubjectiveAssessmentRating](../_diagrams/reference-data/SubjectiveAssessmentRating.1.0.0.png)
+![SubjectiveClassificationRating](../_diagrams/reference-data/SubjectiveClassificationRating.1.0.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## SubjectiveAssessmentRating Referenced by other Entities
+## SubjectiveClassificationRating Referenced by other Entities
 
-![SubjectiveAssessmentRating](../_diagrams/reference-data/SubjectiveAssessmentRating.1.0.0.ref.png)
+![SubjectiveClassificationRating](../_diagrams/reference-data/SubjectiveClassificationRating.1.0.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -48,14 +48,14 @@ A kind of rating that is subjective and context-dependent, often used to express
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# SubjectiveAssessmentRating Properties
+# SubjectiveClassificationRating Properties
 
-## 1. Table of SubjectiveAssessmentRating System Properties (Version 1.0.0)
+## 1. Table of SubjectiveClassificationRating System Properties (Version 1.0.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-SubjectiveAssessmentRating:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--SubjectiveAssessmentRating:86603616-56bc-54e7-a8ce-dece225fc3e9|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-SubjectiveClassificationRating:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--SubjectiveClassificationRating:443318d4-be14-5b6a-81ae-ad5cfec386f8|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -77,7 +77,7 @@ A kind of rating that is subjective and context-dependent, often used to express
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of SubjectiveAssessmentRating Data Properties, Section AbstractCommonResources
+## 2. Table of SubjectiveClassificationRating Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -86,7 +86,7 @@ A kind of rating that is subjective and context-dependent, often used to express
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 3. Table of SubjectiveAssessmentRating Data Properties, Section AbstractReferenceType
+## 3. Table of SubjectiveClassificationRating Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -110,7 +110,7 @@ A kind of rating that is subjective and context-dependent, often used to express
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 4. Table of SubjectiveAssessmentRating Data Properties, Section IndividualProperties
+## 4. Table of SubjectiveClassificationRating Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -119,7 +119,7 @@ A kind of rating that is subjective and context-dependent, often used to express
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of SubjectiveAssessmentRating Data Properties, Section ExtensionProperties
+## 5. Table of SubjectiveClassificationRating Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -128,36 +128,36 @@ A kind of rating that is subjective and context-dependent, often used to express
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SubjectiveAssessmentRating.1.0.0
+# Reference Values for SubjectiveClassificationRating.1.0.0
 
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 14 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SubjectiveAssessmentRating](../../ReferenceValues/Manifests/reference-data/OPEN/SubjectiveAssessmentRating.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SubjectiveAssessmentRating.1.0.0.xlsx](../../ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SubjectiveClassificationRating](../../ReferenceValues/Manifests/reference-data/OPEN/SubjectiveClassificationRating.1.0.0.json).
+* Link to the reference value workbook for &rarr; [SubjectiveClassificationRating.1.0.0.xlsx](../../ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx).
 
-|`id` with prefix `namespace:reference-data--SubjectiveAssessmentRating:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SubjectiveClassificationRating:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Quality.Excellent|Quality.Excellent|Excellent|-|Refers to an attribute, property or quality assessed as being of the highest quality or degree. Denotes a state of exceptional quality, surpassing the expected standard. It implies a high level of merit, superiority, or outstanding performance (Recommended general usage: quality or desirability)|Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.|2023-12-18T15:42:25+00:00|
-|Quality.Good|Quality.Good|Good|-|Refers to an attribute, property or quality assessed as having positive qualities, quantity, or degree. It can be used to indicate a subjective judgment of positive quality or desirability (Recommended general usage: quality or desirability)|Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.|2023-12-18T15:42:25+00:00|
-|Quality.Poor|Quality.Poor|Poor|-|Refers to an attribute, property or quality assessed as being below the expected standard, or not meeting a satisfactory level. It often implies a deficiency or inadequacy. It can be used to describe a condition, performance, quality, or state that falls short of what is considered acceptable or desirable (Recommended general usage: quality or desirability)|Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.|2023-12-18T15:42:25+00:00|
-|Quality.Satisfactory|Quality.Satisfactory|Satisfactory|-|Refers to an attribute, property or quality assessed as having satisfactory qualities, quantity, or degree. It can be used to indicate a subjective judgment of satisfactory quality or desirability (Recommended general usage: quality or desirability)|Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.|2023-12-18T15:42:25+00:00|
-|Quantity.High|Quantity.High|High|-|Refers to an attribute, property or quality assessed as indicating a level that is above average or elevated. It suggests a considerable degree or a position toward the upper end of a scale. For example, high temperatures, high demand, or high performance all suggest a level that is more than usual or expected (Recommended general usage: quantity or size)|Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.|2023-12-18T15:42:25+00:00|
-|Quantity.Low|Quantity.Low|Low|-|Refers to an attribute, property or quality assessed as indicating a level that is below average or less than what is expected. It suggests a moderate degree or a position toward the lower end of a scale. For example, low temperatures, low income, or low performance all suggest a level that is less than usual or desired (Recommended general usage: quantity or size)|Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.|2023-12-18T15:42:25+00:00|
-|Quantity.Medium|Quantity.Medium|Medium|-|Refers to an attribute, property or quality assessed as being of middle size, degree, or quality; an intermediate level. It implies something that falls in the middle range on a scale. Often used to describe size, intensity, or quantity. For example, a medium-sized shirt, medium heat, or medium difficulty suggests something that is neither large nor small, intense nor mild, difficult nor easy (Recommended general usage: quantity or size)|Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.|2023-12-18T15:42:25+00:00|
-|Quantity.VeryHigh|Quantity.VeryHigh|Very High|-|Refers to an attribute, property or quality assessed as being of an extremely elevated level, indicating a strong or intense presence. It emphasizes an extreme or exceptional level of the attribute. It can be used when underscoring that something is at the top end of the scale, indicating an extraordinary level. For example, very high temperatures, very high demand, or very high performance all suggest an exceptionally elevated level (Recommended general usage: quantity or size)|Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.|2023-12-18T15:42:25+00:00|
-|Quantity.VeryLow|Quantity.VeryLow|Very Low|-|Refers to an attribute, property or quality assessed as being at an extremely low level, suggesting a minimal or almost negligible presence. It can be used when underscoring that something is at the bottom end of the scale, indicating an extreme level of deficiency. For example, very low temperatures, very low income, or very low performance all suggest an exceptionally low level (Recommended general usage: quantity or size)|Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.|2023-12-18T15:42:25+00:00|
-|Strength.Moderate|Strength.Moderate|Moderate|-|Refers to an attribute, property or quality assessed as being kept within a certain limit; representing a balanced or average level. Average in intensity, amount, quality or degree for example: We walked at a moderate pace (Recommended general usage: strength or intensity)|Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.|2023-12-18T15:42:25+00:00|
-|Strength.Strong|Strength.Strong|Strong|-|Refers to an attribute, property or quality assessed as having a significant or powerful degree of the attribute, property or quality. Indicates a high degree of strength, power, or intensity (Recommended general usage: strength or intensity)|Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.|2023-12-18T15:42:25+00:00|
-|Strength.VeryStrong|Strength.VeryStrong|Very Strong|-|Refers to an attribute, property or quality assessed as having an extremely potent or exceptionally forceful presence. It suggests an outstanding high degree of strength, power, or effectiveness (Recommended general usage: strength or intensity)|Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.|2023-12-18T15:42:25+00:00|
-|Strength.VeryWeak|Strength.VeryWeak|Very Weak|-|Refers to an attribute, property or quality assessed as being of an extremely low level of strength or intensity; it suggests a lack of strength, power, or intensity. It can be used to describe something that is notably deficient or feeble in terms of the specified quality (Recommended general usage: strength or intensity)|Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.|2023-12-18T15:42:25+00:00|
-|Strength.Weak|Strength.Weak|Weak|-|Refers to an attribute, property or quality assessed as being below average in strength or intensity. Indicates a lack of strength, power, or intensity. Something described as weak is typically not robust, sturdy, or forceful.  (Recommended general usage: strength or intensity)|Workbook ReferenceValues/Authoring/SubjectiveAssessmentRating.1.0.0.xlsx; commit SHA 5a710f44.|2023-12-18T15:42:25+00:00|
+|Quality.Excellent|Quality.Excellent|Excellent|-|Refers to an attribute, property or quality assessed as being of the highest quality or degree. Denotes a state of exceptional quality, surpassing the expected standard. It implies a high level of merit, superiority, or outstanding performance (Recommended general usage: quality or desirability)|Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.|2024-01-11T14:31:50+00:00|
+|Quality.Good|Quality.Good|Good|-|Refers to an attribute, property or quality assessed as having positive qualities, quantity, or degree. It can be used to indicate a subjective judgment of positive quality or desirability (Recommended general usage: quality or desirability)|Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.|2024-01-11T14:31:50+00:00|
+|Quality.Poor|Quality.Poor|Poor|-|Refers to an attribute, property or quality assessed as being below the expected standard, or not meeting a satisfactory level. It often implies a deficiency or inadequacy. It can be used to describe a condition, performance, quality, or state that falls short of what is considered acceptable or desirable (Recommended general usage: quality or desirability)|Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.|2024-01-11T14:31:50+00:00|
+|Quality.Satisfactory|Quality.Satisfactory|Satisfactory|-|Refers to an attribute, property or quality assessed as having satisfactory qualities, quantity, or degree. It can be used to indicate a subjective judgment of satisfactory quality or desirability (Recommended general usage: quality or desirability)|Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.|2024-01-11T14:31:50+00:00|
+|Quantity.High|Quantity.High|High|-|Refers to an attribute, property or quality assessed as indicating a level that is above average or elevated. It suggests a considerable degree or a position toward the upper end of a scale. For example, high temperatures, high demand, or high performance all suggest a level that is more than usual or expected (Recommended general usage: quantity or size)|Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.|2024-01-11T14:31:50+00:00|
+|Quantity.Low|Quantity.Low|Low|-|Refers to an attribute, property or quality assessed as indicating a level that is below average or less than what is expected. It suggests a moderate degree or a position toward the lower end of a scale. For example, low temperatures, low income, or low performance all suggest a level that is less than usual or desired (Recommended general usage: quantity or size)|Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.|2024-01-11T14:31:50+00:00|
+|Quantity.Medium|Quantity.Medium|Medium|-|Refers to an attribute, property or quality assessed as being of middle size, degree, or quality; an intermediate level. It implies something that falls in the middle range on a scale. Often used to describe size, intensity, or quantity. For example, a medium-sized shirt, medium heat, or medium difficulty suggests something that is neither large nor small, intense nor mild, difficult nor easy (Recommended general usage: quantity or size)|Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.|2024-01-11T14:31:50+00:00|
+|Quantity.VeryHigh|Quantity.VeryHigh|Very High|-|Refers to an attribute, property or quality assessed as being of an extremely elevated level, indicating a strong or intense presence. It emphasizes an extreme or exceptional level of the attribute. It can be used when underscoring that something is at the top end of the scale, indicating an extraordinary level. For example, very high temperatures, very high demand, or very high performance all suggest an exceptionally elevated level (Recommended general usage: quantity or size)|Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.|2024-01-11T14:31:50+00:00|
+|Quantity.VeryLow|Quantity.VeryLow|Very Low|-|Refers to an attribute, property or quality assessed as being at an extremely low level, suggesting a minimal or almost negligible presence. It can be used when underscoring that something is at the bottom end of the scale, indicating an extreme level of deficiency. For example, very low temperatures, very low income, or very low performance all suggest an exceptionally low level (Recommended general usage: quantity or size)|Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.|2024-01-11T14:31:50+00:00|
+|Strength.Moderate|Strength.Moderate|Moderate|-|Refers to an attribute, property or quality assessed as being kept within a certain limit; representing a balanced or average level. Average in intensity, amount, quality or degree for example: We walked at a moderate pace (Recommended general usage: strength or intensity)|Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.|2024-01-11T14:31:50+00:00|
+|Strength.Strong|Strength.Strong|Strong|-|Refers to an attribute, property or quality assessed as having a significant or powerful degree of the attribute, property or quality. Indicates a high degree of strength, power, or intensity (Recommended general usage: strength or intensity)|Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.|2024-01-11T14:31:50+00:00|
+|Strength.VeryStrong|Strength.VeryStrong|Very Strong|-|Refers to an attribute, property or quality assessed as having an extremely potent or exceptionally forceful presence. It suggests an outstanding high degree of strength, power, or effectiveness (Recommended general usage: strength or intensity)|Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.|2024-01-11T14:31:50+00:00|
+|Strength.VeryWeak|Strength.VeryWeak|Very Weak|-|Refers to an attribute, property or quality assessed as being of an extremely low level of strength or intensity; it suggests a lack of strength, power, or intensity. It can be used to describe something that is notably deficient or feeble in terms of the specified quality (Recommended general usage: strength or intensity)|Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.|2024-01-11T14:31:50+00:00|
+|Strength.Weak|Strength.Weak|Weak|-|Refers to an attribute, property or quality assessed as being below average in strength or intensity. Indicates a lack of strength, power, or intensity. Something described as weak is typically not robust, sturdy, or forceful.  (Recommended general usage: strength or intensity)|Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.|2024-01-11T14:31:50+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# SubjectiveAssessmentRating.1.0.0 Usage
+# SubjectiveClassificationRating.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
@@ -201,5 +201,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 # Copyright Notice
-_**Copyright 2023, The Open Group**_ <br/>
+_**Copyright 2024, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

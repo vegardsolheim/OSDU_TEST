@@ -538,10 +538,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Coordinate-Reference-System-CRS"></a>
 * **Coordinate Reference System (CRS)**
   * **Coordinate Reference System (CRS)**<br>
-    (IOGP/EPSG) Coordinate system that is related to an object by a datum.
-      1. Note: for 'geodetic datum' and 'vertical datum', the object will be the Earth.
-      2. Note: 'coordinate reference system' is normally abbreviated to CRS.
-      3. Note: types of CRS distinguished in ISO 19111 are: 'geodetic CRS', 'projected CRS', 'vertical CRS', and 'engineering CRS'. In the EPSG Dataset 'geodetic CRS' is sub-divided into 'geocentric CRS', 'geographic 3D CRS', and 'geographic 2D CRS'.
+    (IOGP/EPSG) Coordinate system that is related to an object by a datum.      1. Note: for 'geodetic datum' and 'vertical datum', the object will be the Earth.      2. Note: 'coordinate reference system' is normally abbreviated to CRS.      3. Note: types of CRS distinguished in ISO 19111 are: 'geodetic CRS', 'projected CRS', 'vertical CRS', and 'engineering CRS'. In the EPSG Dataset 'geodetic CRS' is sub-divided into 'geocentric CRS', 'geographic 3D CRS', and 'geographic 2D CRS'.
   * **Coordinate Reference System (CRS)**<br>
     (OSDU) Along the IOGP/EPSG definition of Coordinate Reference System, in OSDU represented as a reference-data schema and their values or records.<br>
       &rarr; _Schema Usage Guide:_ [4.3.3 Conventions for CoordinateReferenceSystem and CoordinateTransformation](04-FrameOfReference.md#433-conventions-for-coordinatereferencesystem-and-coordinatetransformation)   <br>&rarr; _OSDU types/schemas:_ [reference-data--CoordinateReferenceSystem](../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md)
@@ -1135,6 +1132,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Geo Context**<br>
   (OSDU) A standardised mechanism to associate master-data and work-product-component data records with one or many GeoPoliticalEntity, Basin, Field, Play and Prospect records.<br>
     &rarr; _Schema Usage Guide:_ [8.3 GeoContexts](08-GeographicEntities.md#83-geocontexts), [Appendix E.1.3 GeoContexts](94-KnownIssues.md#appendix-e13-geocontexts)   <br>&rarr; _OSDU types/schemas:_ [AbstractGeoContext](../../E-R/abstract/AbstractGeoContext.1.0.0.md), [AbstractMaster](../../E-R/abstract/AbstractMaster.1.2.0.md), [AbstractWorkProductComponent](../../E-R/abstract/AbstractWorkProductComponent.1.1.0.md)
+<a name="Geo-Label-Set"></a>
+* **Geo Label Set**<br>
+  (OSDU entity type **GeoLabelSet** in group-type work-product-component) Description: _Missing description for GeoLabelSet_<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--GeoLabelSet](../../E-R/work-product-component/GeoLabelSet.1.0.0.md)
+<a name="Geo-Label-Type"></a>
+* **Geo Label Type**<br>
+  (OSDU entity type **GeoLabelType** in group-type reference-data) Description: _A reference value list to categorize GeoLabels (used by work-product-component--GeoLabelSet). Labels can be numerical, Boolean, textual or relational. Numerical labels can be associated with physical properties (via PWLS3 codes via PropertyType). Labels holding relationships to other reference-data can also be defined. GeoLabels are further classified by facets, which narrow the scope of the labels._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--GeoLabelType](../../E-R/reference-data/GeoLabelType.1.0.0.md)
 <a name="Geo-Political-Entity"></a>
 * **Geo Political Entity**<br>
   (OSDU entity type **GeoPoliticalEntity** in group-type master-data) Description: _A named geographical area which is defined and administered by an official entity._<br>
@@ -2708,10 +2713,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Sub-salt**<br>
   (PlayType) An intention or development to produce hydrocarbons from beneath a salt layer. Sub-salt is represented as PlayType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPlayContext](../../E-R/abstract/AbstractGeoPlayContext.1.0.0.md), [master-data--Play](../../E-R/master-data/Play.1.1.0.md)
-<a name="Subjective-Assessment-Rating"></a>
-* **Subjective Assessment Rating**<br>
-  (OSDU entity type **SubjectiveAssessmentRating** in group-type reference-data) Description: _A kind of rating that is subjective and context-dependent, often used to express relative degrees or qualities. Used to categorize ratings by their intended purpose of quantity/size, quality/desirability and/or strength/intensity. The meanings of the ratings can vary based on the context in which they are used._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--SubjectiveAssessmentRating](../../E-R/reference-data/SubjectiveAssessmentRating.1.0.0.md)
+<a name="Subjective-Classification-Rating"></a>
+* **Subjective Classification Rating**<br>
+  (OSDU entity type **SubjectiveClassificationRating** in group-type reference-data) Description: _A kind of rating that is subjective and context-dependent, often used to express relative degrees or qualities. Used to categorize ratings by their intended purpose of quantity/size, quality/desirability and/or strength/intensity. The meanings of the ratings can vary based on the context in which they are used._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SubjectiveClassificationRating](../../E-R/reference-data/SubjectiveClassificationRating.1.0.0.md)
 <a name="Subsalt"></a>
 * **Subsalt**<br>
   (ProspectType) Reservoir is tilted or deformed porous sediments beneath a salt layer. Subsalt is represented as ProspectType in OSDU<br>

@@ -454,7 +454,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [StratigraphicColumnValidityAreaType.1.0.0](../reference-data/StratigraphicColumnValidityAreaType.1.0.0.md) | allOf | one |  |
 | Included by | [StratigraphicRoleType.1.0.0](../reference-data/StratigraphicRoleType.1.0.0.md) | allOf | one |  |
 | Included by | [StringClass.1.0.0](../reference-data/StringClass.1.0.0.md) | allOf | one |  |
-| Included by | [SubjectiveAssessmentRating.1.0.0](../reference-data/SubjectiveAssessmentRating.1.0.0.md) | allOf | one |  |
+| Included by | [SubjectiveClassificationRating.1.0.0](../reference-data/SubjectiveClassificationRating.1.0.0.md) | allOf | one |  |
 | Included by | [SurveyToolType.1.0.0](../reference-data/SurveyToolType.1.0.0.md) | allOf | one |  |
 | Included by | [TargetShape.1.0.0](../reference-data/TargetShape.1.0.0.md) | allOf | one |  |
 | Included by | [TargetType.1.0.0](../reference-data/TargetType.1.0.0.md) | allOf | one |  |

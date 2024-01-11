@@ -1,6 +1,6 @@
 {
-  "id": "namespace:reference-data--SubjectiveAssessmentRating:86603616-56bc-54e7-a8ce-dece225fc3e9",
-  "kind": "osdu:wks:reference-data--SubjectiveAssessmentRating:1.0.0",
+  "id": "namespace:reference-data--SubjectiveClassificationRating:443318d4-be14-5b6a-81ae-ad5cfec386f8",
+  "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
