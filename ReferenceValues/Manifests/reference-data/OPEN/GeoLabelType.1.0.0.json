@@ -459,8 +459,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
-        "CommitDate": "2023-12-30T16:26:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 28ebe8ca.",
+        "CommitDate": "2024-01-11T15:24:43+00:00"
       }
     },
     {
@@ -2312,9 +2312,9 @@
         "Description": "It is an indicator of the degree of Fault Compartmentalization in the reservoir.",
         "Code": "FaultCompartmentalizationID",
         "ValueType": "string",
-        "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveClassificationRating:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 28ebe8ca.",
+        "CommitDate": "2024-01-11T15:24:43+00:00"
       }
     },
     {
@@ -2417,9 +2417,9 @@
         "Description": "It is an indicator of the degree of Fracture density in the reservoir.",
         "Code": "FractureDensityID",
         "ValueType": "string",
-        "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveClassificationRating:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 28ebe8ca.",
+        "CommitDate": "2024-01-11T15:24:43+00:00"
       }
     },
     {
@@ -2763,9 +2763,9 @@
         "Description": "Confidence of the geological interpretation (based on log data, biostratigraphic data context), different from data quality to quantify the risk for an entire basin,  interval, reservoir segment, or field. Technical Assurance for values which do not have technical assurance defined at this time.",
         "Code": "GeologicConfidenceID",
         "ValueType": "string",
-        "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
-        "CommitDate": "2023-12-30T16:26:10+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveClassificationRating:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 28ebe8ca.",
+        "CommitDate": "2024-01-11T15:24:43+00:00"
       }
     },
     {
@@ -2921,9 +2921,9 @@
         "Description": "It is an indicator of the degree of horizontal heterogeneity  across the horizontal section of the reservoir.",
         "Code": "HorizontalHeterogeneityID",
         "ValueType": "string",
-        "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveClassificationRating:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 28ebe8ca.",
+        "CommitDate": "2024-01-11T15:24:43+00:00"
       }
     },
     {
@@ -3112,9 +3112,9 @@
         "Description": "It is an indicator of the lateral continuity of the reservoir.",
         "Code": "LateralContinuity",
         "ValueType": "string",
-        "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
-        "CommitDate": "2023-12-30T16:26:10+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveClassificationRating:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 28ebe8ca.",
+        "CommitDate": "2024-01-11T15:24:43+00:00"
       }
     },
     {
@@ -3971,9 +3971,9 @@
         "Description": "The quality of a reservoir is defined by its hydrocarbon storage capacity and deliverability.",
         "Code": "ReservoirQualityID",
         "ValueType": "string",
-        "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveClassificationRating:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 28ebe8ca.",
+        "CommitDate": "2024-01-11T15:24:43+00:00"
       }
     },
     {
@@ -5315,9 +5315,9 @@
         "Description": "It is an indicator of the  degree of vertical communication between reservoirs compartments.",
         "Code": "VerticalConnectivityID",
         "ValueType": "string",
-        "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveClassificationRating:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 28ebe8ca.",
+        "CommitDate": "2024-01-11T15:24:43+00:00"
       }
     },
     {
@@ -5350,9 +5350,9 @@
         "Description": "It is an indicator of the degree of Vertical Heterogeneity across the vertical section of the reservoir.",
         "Code": "VerticalHeterogeneityID",
         "ValueType": "string",
-        "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveAssessmentRating:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveClassificationRating:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 28ebe8ca.",
+        "CommitDate": "2024-01-11T15:24:43+00:00"
       }
     },
     {

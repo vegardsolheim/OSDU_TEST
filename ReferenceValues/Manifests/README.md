@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2024-01-11T14:31:50+00:00 UTC**
+**Youngest commit date for all manifests: 2024-01-11T15:24:43+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -147,7 +147,7 @@ There are some interdependencies between different reference value types, which 
 |FossilPreservation:1.0.0|OPEN|Published|5|`2401b4be`|Committed|&rarr; [FossilPreservation.1.0.0.xlsx](../Published/FossilPreservation.1.0.0.xlsx)|&rarr; [FossilPreservation.1.0.0.json](reference-data/OPEN/FossilPreservation.1.0.0.json) [137]|<tt>2023&#8209;08&#8209;17T16:32:20</tt>|
 |FossilRecovery:1.0.0|OPEN|Published|5|`2401b4be`|Committed|&rarr; [FossilRecovery.1.0.0.xlsx](../Published/FossilRecovery.1.0.0.xlsx)|&rarr; [FossilRecovery.1.0.0.json](reference-data/OPEN/FossilRecovery.1.0.0.json) [138]|<tt>2023&#8209;08&#8209;17T16:32:20</tt>|
 |GasReadingType:1.0.0|FIXED|Published|8|`ad1bf0bf`|Committed|&rarr; [GasReadingType.1.0.0.xlsx](../Published/GasReadingType.1.0.0.xlsx)|&rarr; [GasReadingType.1.0.0.json](reference-data/FIXED/GasReadingType.1.0.0.json) [139]|<tt>2022&#8209;01&#8209;10T16:09:39</tt>|
-|GeoLabelType:1.0.0|OPEN|Authoring|131|`d2ab7643`|Committed|&rarr; [GeoLabelType.1.0.0.xlsx](../Authoring/GeoLabelType.1.0.0.xlsx)|&rarr; [GeoLabelType.1.0.0.json](reference-data/OPEN/GeoLabelType.1.0.0.json) [140]|<tt>2023&#8209;12&#8209;30T16:26:10</tt>|
+|GeoLabelType:1.0.0|OPEN|Authoring|131|`28ebe8ca`|Committed|&rarr; [GeoLabelType.1.0.0.xlsx](../Authoring/GeoLabelType.1.0.0.xlsx)|&rarr; [GeoLabelType.1.0.0.json](reference-data/OPEN/GeoLabelType.1.0.0.json) [140]|<tt>2024&#8209;01&#8209;11T15:24:43</tt>|
 |GeoPoliticalEntityType:1.0.0|OPEN|Published|52|`77192403`|Committed|&rarr; [GeoPoliticalEntityType.1.0.0.xlsx](../Published/GeoPoliticalEntityType.1.0.0.xlsx)|&rarr; [GeoPoliticalEntityType.1.0.0.json](reference-data/OPEN/GeoPoliticalEntityType.1.0.0.json) [141]|<tt>2023&#8209;08&#8209;15T16:34:59</tt>|
 |GeoReferencedImageType:1.0.0|FIXED|Published|4|`ad1bf0bf`|Committed|&rarr; [GeoReferencedImageType.1.0.0.xlsx](../Published/GeoReferencedImageType.1.0.0.xlsx)|&rarr; [GeoReferencedImageType.1.0.0.json](reference-data/FIXED/GeoReferencedImageType.1.0.0.json) [142]|<tt>2021&#8209;12&#8209;10T07:42:03</tt>|
 |GeologicUnitShapeType:1.0.0|OPEN|Published|10|`ad1bf0bf`|Committed|&rarr; [GeologicUnitShapeType.1.0.0.xlsx](../Published/GeologicUnitShapeType.1.0.0.xlsx)|&rarr; [GeologicUnitShapeType.1.0.0.json](reference-data/OPEN/GeologicUnitShapeType.1.0.0.json) [143]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
