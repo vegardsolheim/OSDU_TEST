@@ -557,7 +557,7 @@ class ReferenceValueChanges(object):
                 result.append(MigrationGuide.NO_REFERENCE_VALUE_CHANGES)
             result.extend([*self.__manifests, *MigrationGuide.BACK_TO_TOC])
         else:
-            result.extend([MigrationGuide.REFERENCE_VALUE_CHANGES, '', '**_Error obtaining change data._**', ''])
+            result.extend(['**_No manifest available to compare to._**', ''])
         return result
 
     def __differences(self):
