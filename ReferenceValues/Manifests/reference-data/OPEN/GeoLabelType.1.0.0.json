@@ -459,8 +459,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 28ebe8ca.",
-        "CommitDate": "2024-01-11T15:24:43+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 171c8f76.",
+        "CommitDate": "2024-01-12T07:05:52+00:00"
       }
     },
     {
@@ -5233,7 +5233,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Unit.Depth.Bottom.TrueVertical",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:StratigraphicUnit.Depth.Bottom.TrueVertical",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -5252,7 +5252,7 @@
         ]
       },
       "data": {
-        "Name": "Unit Depth Bottom True Vertical",
+        "Name": "Stratigraphic Unit Depth Bottom True Vertical",
         "NameAlias": [
           {
             "AliasName": "UnitBottomDepthTVD",
@@ -5260,12 +5260,12 @@
           }
         ],
         "Description": "Reflects the (averaged) True Vertical Depth to the bottom of the unit",
-        "Code": "Unit.Depth.Bottom.TrueVertical",
+        "Code": "StratigraphicUnit.Depth.Bottom.TrueVertical",
         "ValueType": "number",
         "FacetIDs": [
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
-            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Unit:"
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:StratigraphicUnit:"
           },
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:qualifier:",
@@ -5281,8 +5281,8 @@
           "Name": "depth"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
-        "CommitDate": "2023-12-30T16:26:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 171c8f76.",
+        "CommitDate": "2024-01-12T07:05:52+00:00"
       }
     },
     {
@@ -5356,7 +5356,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Unit.Depth.Top.TrueVertical",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:StratigraphicUnit.Depth.Top.TrueVertical",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -5375,7 +5375,7 @@
         ]
       },
       "data": {
-        "Name": "Unit Depth Top True Vertical",
+        "Name": "Stratigraphic Unit Depth Top True Vertical",
         "NameAlias": [
           {
             "AliasName": "UnitTopDepthTVD",
@@ -5383,12 +5383,12 @@
           }
         ],
         "Description": "Reflects the (averaged) True Vertical Depth to the top of the unit.",
-        "Code": "Unit.Depth.Top.TrueVertical",
+        "Code": "StratigraphicUnit.Depth.Top.TrueVertical",
         "ValueType": "number",
         "FacetIDs": [
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
-            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Unit:"
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:StratigraphicUnit:"
           },
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:qualifier:",
@@ -5404,8 +5404,8 @@
           "Name": "depth"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
-        "CommitDate": "2023-12-30T16:26:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 171c8f76.",
+        "CommitDate": "2024-01-12T07:05:52+00:00"
       }
     },
     {

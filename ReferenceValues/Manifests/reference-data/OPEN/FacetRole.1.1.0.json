@@ -2496,7 +2496,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FacetRole:Unit",
+      "id": "{{NAMESPACE}}:reference-data--FacetRole:StratigraphicUnit",
       "kind": "osdu:wks:reference-data--FacetRole:1.1.0",
       "acl": {
         "owners": [
@@ -2515,13 +2515,13 @@
         ]
       },
       "data": {
-        "Name": "Unit",
-        "Description": "Linked to FacetType what: Indicates that Unit is the element a measure is based on.",
-        "Code": "Unit",
+        "Name": "StratigraphicUnit",
+        "Description": "Linked to FacetType what: Indicates that StratigraphicUnit is the element a measure is based on.",
+        "Code": "StratigraphicUnit",
         "AttributionAuthority": "OSDU",
         "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
-        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA c42e8a79.",
-        "CommitDate": "2024-01-04T18:21:00+00:00"
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 01e96393.",
+        "CommitDate": "2024-01-12T07:11:43+00:00"
       }
     },
     {
