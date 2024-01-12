@@ -2,15 +2,180 @@
 
 [[_TOC_]]
 
-# Geo Labels
+# Geo Label Sets
 
-We need a narrative here.
+# 1. GeoLabelSet Use Case License Round
 
-## Example for Heavy Oil GeoLabels
+There is an upcoming offshore license round in a new exploration frontier area; the national regulatory agency has made
+a “data package” available with summarized/average reservoir properties for several reservoirs in the area. The data
+entitlement and obligations allow this data to be loaded to the interested parties’ databases for an unlimited period.
 
-### 1. Simple, Numeric Value Label
+Most of the reservoir properties have been estimated using 2D seismic studies and basin modelling. Limited calibration
+has taken place against data from wells in adjacent blocks.
 
-The label metadata are defined by the [GeoLabelType](../../../../E-R/reference-data/GeoLabelType.1.0.0.md), in this case the "Area":
+| ![LicenseRoundMap.png](Illustrations/LicenseRoundMap.png) | ![LicenseRoundBenchmark.png](Illustrations/LicenseRoundBenchmark.png) |
+|:---------------------------------------------------------:|:---------------------------------------------------------------------:|
+|                       Location Map                        |                          Benchmarking Graph                           |
+
+A company “A”, looking for new exploration opportunities, is interested in a particular offered lease with code name
+“BLOK-F”, which is covered by a reservoir “SAND-1”, represented by sandstones of Late Cretaceous age and “Heavy Oil”
+prone.
+
+The Data Management team will ingest this data, as summarized reservoir properties using the GeoLabels schema and
+related Facets, to the local OSDU environment.
+
+The company intends to evaluate this opportunity by carrying out a “reservoir quality” benchmarking exercise against
+similar proprietary reservoir analogs, followed by a “hydrocarbon in place volumes calculation”. If the outcome is
+positive, the company may consider bidding for the offered lease.
+
+## 1.1. GeoLabelSet as Table
+
+Below a human-readable version of the GeoLabelSet, the content shows a variety of different value types like numbers -
+
+some with unit context, Booleans, strings - ome of them references to reference value lists. The table is translated
+into an [OSDU GeoLabelSet record](./records/GeoLabelSet-BLOK-F-SAND-1.json).
+
+| Reservoir Property                    | Value                | UoM  |
+|---------------------------------------|----------------------|------|
+| ReservoirSegment                      | BLOK-F-SAND-1        |      |
+| Location                              | Offshore             |      |
+| Area                                  | 60.97                | km2  |
+| ---                                   | ---                  | ---  |
+| GeologicalAge                         | Cretaceous Late      |      |
+| GeologicalDuration                    | 65.3                 |      |
+| ReservoirTectonic Setting             | Foreland thrust belt |      |
+| SealDepositionalTectonicSetting       | Passive margin       |      |
+| SourceRockDepositionalTectonicSetting | Passive margin       |      |
+| TrappingMechanism                     | Stratigraphic        |      |
+| ReservoirTectonic Stress Regime       | Extension            |      |
+| ---                                   | ---                  | ---  |
+| DominantLithologyID                   | sandstone            |      |
+| DominantSealLithologyID               | salt                 |      |
+| DominantSourceRockLithologyID         | coal                 |      |
+| ---                                   | ---                  | ---  |
+| DominantEnvironmentOfDeposition       | Clastic deep marine  |      |
+| SecondaryEnvironmentOfDeposition      | Lower Slope          |      |
+| TertiaryEnvironmentOfDeposition       | Confined Channel     |      |
+| ---                                   | ---                  | ---  |
+| HCType                                | Oil                  |      |
+| HCSubType                             | Oil.Heavy            |      |
+| ---                                   | ---                  | ---  |
+| UnitTopDepth                          | 1500                 | m    |
+| AverageGrossThickness                 | 365.76               | m    |
+| TotalHCColumnHeight                   | 150                  | m    |
+| GasColumnHeight                       | 100                  | m    |
+| OilColumnHeight                       | 50                   | m    |
+| NetToGrossRatio                       | 0.67                 | Euc  |
+| ---                                   | ---                  | ---  |
+| Temperature Max                       | 160                  | degC |
+| AverageMaturityOil                    | 55.48                | Euc  |
+| AveragePermeability                   | 0.6                  | mD   |
+| AveragePorosity                       | 25                   | %    |
+| IsFractured                           | TRUE                 |      |
+| IsOverpressured                       | FALSE                |      |
+| OilAPI                                | 9                    | API  |
+| PressureOriginal                      | 10800                | psi  |
+| AverageInitialWaterSaturation         | 40                   | %    |
+| ---                                   | ---                  | ---  |
+| Hydrogen Sulphide                     | 8                    | %    |
+| Methane                               | 0.01                 | %    |
+| Nitrogen                              | 5                    | %    |
+| Carbon Dioxide                        | 13.4                 | %    |
+
+## 1.2 Example Record
+
+The table above is translated into an OSDU GeoLabelSet record
+[GeoLabelSet-BLOK-F-SAND-1.json](./records/GeoLabelSet-BLOK-F-SAND-1.json). It is recommended, though, to study the
+principles as explained in section [How GeoLabelSets Work](#3-how-geolabelsets-work), which offers focussed 
+explanations.
+
+[Back to TOC](#TOC)
+
+# 2. GeoLabelSet with Uncertainty
+
+Continuing from the previous use case but using a shallower reservoir with code name “234”, which has been intersected
+by multiple wells in adjacent blocks.
+
+The knowledge about this reservoir is better and is based on in-house and 3rd party studies. The reservoir’s vertical
+and horizontal heterogeneity is mainly driven by a different depositional environment setting. Reservoir permeability
+and porosity vary significantly depending on the dominant facies.
+
+| ![LicenseRoundMap.png](Illustrations/LicenseRoundMap.png) | ![LicenseRoundBenchmark.png](Illustrations/LicenseRoundBenchmarkUncertainty.png) |
+|:---------------------------------------------------------:|:--------------------------------------------------------------------------------:|
+|                       Location Map                        |                                Benchmarking Graph                                |
+
+The reservoir properties, provided by the national agency, have been extended with company “A” own analogs, covering a
+range of possible values (low/mid/high cases) and providing a better opportunity evaluation and de-risking.
+
+The Data Management team will ingest this data, as summarized reservoir properties using the GeoLabels schema and
+related Facets, to the local OSDU environment. In this case the “statistics” facets (minimum, average and maximum) will
+be used.
+
+As in the previous example, the company intends to evaluate this opportunity by carrying out a “reservoir quality”
+benchmarking exercise against similar proprietary reservoir analogs, followed by a “hydrocarbon in place volumes
+calculation”. The output of the in-place-estimated-volumes will be represented as a P10/P50/P90 estimate.
+
+## 2.1 GeoLabelSet with Uncertainty as Table
+
+| Reservoir Property                 | Value               | UoM    |
+|------------------------------------|---------------------|--------|
+| ReservoirSegment                   | BLOK-F-234          |        |
+| Area                               | 100                 | km2    |
+|                                    |                     |        |
+| Geological Structure Type          | Anticline           |        |
+| Drive Mechanism                    | Gas Cap             |        |
+| Depositional Environment           | Clastic deep marine |        |
+|                                    |                     |        |
+| HCType                             | Oil                 |        |
+|                                    |                     |        |
+| Initial Hydrocarbon Column (oil)   | 50                  | m      |
+| Net pay to Gross pay ratio         | 0.67                | Euc    |
+| Gross sand thickness               | 0.67                | ft     |
+| **Average Net pay thickness**      | **25**              | **ft** |
+| **Net pay (low case)**             | **20**              | **ft** |
+| **Net pay (high case)**            | **30**              | **ft** |
+| Initial Gas/Oil Ratio              | 60                  | Euc    |
+| Reservoir Average Depth            | 1500                | ft     |
+|                                    |                     |        |
+| **Permeability**                   | **0.6**             | **mD** |
+| **Permeability (low case)**        | **0.1**             | **mD** |
+| **Permeability (high case)**       | **1.5**             | **mD** |
+| **Porosity**                       | **25**              | **%**  |
+| **Porosity (low case)**            | **12**              | **%**  |
+| **Porosity (high case)**           | **30**              | **%**  |
+| Oil Gravity API                    | 9                   | API    |
+| Initial Hydrocarbon Saturation oil | 25                  | %      |
+| Reservoir Average Temperature      | 200                 | degF   |
+| In-situ oil viscosity              | 0.02                | cP     |
+| Bubble Point                       | 1900                | psi    |
+| Reservoir Initial Average Pressure | 8000                | psi    |
+| Current Reservoir Pressure         | 6000                | psi    |
+
+## 2.2 Example Record
+
+The table above is translated into an OSDU GeoLabelSet record
+[GeoLabelSet-BLOK-F-234-2.json](./records/GeoLabelSet-BLOK-F-234-2.json). It is recommended, though, to study the
+principles as explained in section [How GeoLabelSets Work](#3-how-geolabelsets-work) below, which offers focussed 
+explanations.
+
+Please note that 7 of the geo-labels used are extensions to the OSDU delivered reference values. As a demonstration, the
+load manifest of the extended GeoLabelType elements are
+offered [here in the records sub-folder](./records/GeoLabelType.Extensions.json).
+
+[Back to TOC](#TOC)
+
+# 3. How GeoLabelSets Work
+
+The OSDU GeoLabelSets [record BLOK-F-SAND-1](./records/GeoLabelSet-BLOK-F-SAND-1.json) and 
+[BLOK-F-234-2](./records/GeoLabelSet-BLOK-F-234-2.json) don't easily explain all the features and
+interplay between [work-product-component--GeoLabelSet](../../../../E-R/work-product-component/GeoLabelSet.1.0.0.md)
+and [reference-data--GeoLabelType](../../../../E-R/reference-data/GeoLabelType.1.0.0.md). The following sections
+highlight some of the important details.
+
+### 3.1. Simple, Numeric Value Label
+
+The label metadata are defined by the [GeoLabelType](../../../../E-R/reference-data/GeoLabelType.1.0.0.md), in this case
+the "Area":
 
 <details>
 <summary markdown="span">GeoLabelType manifest record for Label "Area" <code>data</code> block</summary>
@@ -42,6 +207,7 @@ The label metadata are defined by the [GeoLabelType](../../../../E-R/reference-d
   }
 }
 ```
+
 </details>
 
 Notice the following in the expandable section above:
@@ -69,6 +235,7 @@ Notice the following in the expandable section above:
   }
 }
 ```
+
 </details>
 
 <details>
@@ -91,9 +258,12 @@ Notice the following in the expandable section above:
   ]
 }
 ```
+
 </details>
 
-There are also exceptions, where the numerical values are not subject to a unit context or normalization. In such cases the `PropertyType` object can be absent and the `UnitQuantityID` can be set to `"partition-id:reference-data--UnitQuantity:none:"`.
+There are also exceptions, where the numerical values are not subject to a unit context or normalization. In such cases
+the `PropertyType` object can be absent and the `UnitQuantityID` can be set
+to `"partition-id:reference-data--UnitQuantity:none:"`.
 
 <details>
 <summary markdown="span">GeoLabelType manifest record for Label "GeologicalDuration" <code>data</code> block</summary>
@@ -121,9 +291,11 @@ There are also exceptions, where the numerical values are not subject to a unit 
   }
 }
 ```
+
 </details>
 
-In this case the Description defines the unit as fixed to millions of years (Ma); the value will **not** be normalized to the `BaseForConversion` unit for Time `"s"`.
+In this case the Description defines the unit as fixed to millions of years (Ma); the value will **not** be normalized
+to the `BaseForConversion` unit for Time `"s"`.
 
 <details>
 <summary markdown="span">GeoLabelSet with Label "GeologicalDuration"</summary>
@@ -142,13 +314,14 @@ In this case the Description defines the unit as fixed to millions of years (Ma)
   }
 }
 ```
+
 </details>
 
 
 
 [Back to TOC](#TOC)
 
-### 2. Faceted Numeric Value Label
+### 3.2. Faceted Numeric Value Label
 
 <details>
 <summary markdown="span">GeoLabelType manifest record for Label "Water.Saturation.Initial.Average" <code>data</code> block</summary>
@@ -194,6 +367,7 @@ In this case the Description defines the unit as fixed to millions of years (Ma)
   }
 }
 ```
+
 </details>
 
 Notice the following in the expandable section above:
@@ -204,11 +378,11 @@ Notice the following in the expandable section above:
 3. `UnitQuantityID` declares that the unit of measure must belong to dimensionless (1). Normalized values will be
    returned as `Euc` as defined in UnitQuantity's `data.BaseForConversion`.
 4. The saturation measurement is further scoped by the `FacetIDs` pairs of FacetType and FacetRole values:
-   1. FacetType `what` pairs with FacetRole `Water` defining the type of material, for which saturation is estimated.
-   2. FacetType `qualifier` pairs with FacetRole `Initial` expressing that the label captures the initial water
-      saturation (and not, e.g., `Current`).
-   3. FacetType `statistics` pairs with FacetRole `Average` indicating that the value is averaged (and not,
-      e.g., `Maximum`)
+    1. FacetType `what` pairs with FacetRole `Water` defining the type of material, for which saturation is estimated.
+    2. FacetType `qualifier` pairs with FacetRole `Initial` expressing that the label captures the initial water
+       saturation (and not, e.g., `Current`).
+    3. FacetType `statistics` pairs with FacetRole `Average` indicating that the value is averaged (and not,
+       e.g., `Maximum`)
 
 <details>
 <summary markdown="span">GeoLabelSet with Label "Water.Saturation.Initial.Average"</summary>
@@ -227,6 +401,7 @@ Notice the following in the expandable section above:
   }
 }
 ```
+
 </details>
 
 <details>
@@ -254,6 +429,7 @@ Notice the following in the expandable section above:
   ]
 }
 ```
+
 </details>
 
 Notice that the unit definition for % is shared with 6 other LabelAndValues elements. Element 31 is
@@ -261,7 +437,7 @@ Notice that the unit definition for % is shared with 6 other LabelAndValues elem
 
 [Back to TOC](#TOC)
 
-### 3. Reference Value Controlled Label
+### 3.3. Reference Value Controlled Label
 
 This GeoLabel carries a relationship to another record, in most cases record id references to reference-data or
 reference value lists. The GeoLabelType sets the expectations and constraints.
@@ -292,13 +468,15 @@ reference value lists. The GeoLabelType sets the expectations and constraints.
   }
 }
 ```
+
 </details>
 Notice the following in the expandable section above:
 
 1. `ValueType` is declared as `string`, and
 2. `RelationshipTargetKind` is declared, meaning that the GeoLabelSet's `LabelAndValues` element will have
    the `ValueAsRelatedID` populated.
-3. `ValueAsRelatedID` must refer to a record of `kind` equal to `osdu:wks:reference-data--ChronoStratigraphy:` , where the schema version is not constrained
+3. `ValueAsRelatedID` must refer to a record of `kind` equal to `osdu:wks:reference-data--ChronoStratigraphy:` , where
+   the schema version is not constrained
 
 <details>
 <summary markdown="span">GeoLabelSet with Label "GeologicalAgeID"</summary>
@@ -317,11 +495,12 @@ Notice the following in the expandable section above:
   }
 }
 ```
+
 </details>
 
 [Back to TOC](#TOC)
 
-### 4. Simple String Value Label
+### 3.4. Simple String Value Label
 
 Sometimes GeoLabels can carry free text - in this case a human-friendly name for the `GeologicalAgeID` above
 
@@ -350,6 +529,7 @@ Sometimes GeoLabels can carry free text - in this case a human-friendly name for
   }
 }
 ```
+
 </details>
 
 Notice the following in the expandable section above:
@@ -374,11 +554,12 @@ Notice the following in the expandable section above:
   }
 }
 ```
+
 </details>
 
 [Back to TOC](#TOC)
 
-### 5. Boolean Value Label
+### 3.5. Boolean Value Label
 
 <details>
 <summary markdown="span">GeoLabelType manifest record for Label "IsFractured" <code>data</code> block</summary>
@@ -405,11 +586,13 @@ Notice the following in the expandable section above:
   }
 }
 ```
+
 </details>
 
 Notice the following in the expandable section above:
 
-* `ValueType` is declared as `boolean`, which means the `ValueAsBoolean` is populated in the GeoLabelSet's `LabelAndValues` element.
+* `ValueType` is declared as `boolean`, which means the `ValueAsBoolean` is populated in the
+  GeoLabelSet's `LabelAndValues` element.
 
 <details>
 <summary markdown="span">GeoLabelSet with Label "IsFractured"</summary>
@@ -428,6 +611,37 @@ Notice the following in the expandable section above:
   }
 }
 ```
+
 </details>
 
 [Back to TOC](#TOC)
+
+# 4. GeoLabelType Governance
+
+It is desirable to aim for interoperability such that GeoLabelSets can be shared across platform instances. Therefore, 
+the governance is set to [OPEN](../../../../Guides/Chapters/02-GroupType.md#22-reference-data), i.e., extensible. The
+record example [GeoLabelSet-BLOK-F-234-2.json](./records/GeoLabelSet-BLOK-F-234-2.json) refers to 7 reference value 
+records, which are not shipped by OSDU. These are found in the 
+[records/GeoLabelType.Extensions.json](./records/GeoLabelType.Extensions.json).
+
+It is good practice to share the reference values with OSDU by requesting an augmentation of the 
+[GeoLabelType reference value definition workbook](../../../../ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx).
+
+## 4.1 Conventions for Code/Name
+
+Quite a number of GeoLabelType reference values use scoping by facets, i.e. by pairs
+of [FacetType](../../../../E-R/reference-data/FacetType.1.0.0.md)
+and [FacetRole](../../../../E-R/reference-data/FacetRole.1.1.0.md). In such cases `data.Code`, consequently record `id`,
+and `data.Name` are composed by convention (in sequence of priority):
+
+1. `data.FacetIDs[].FacetTypeID` value `what` (Example: "Rock")
+2. `data.PropertyType.Name` (Example: "Thickness")<br>De-normalized from the record Name in `data.PropertyType.PropertyTypeID`, transformed into
+   a PascalCased string, e.g., if `data.PropertyType.Name` is "formation volume factor" the PascalCase version becomes 
+   "FormationVolumeFactor".
+3. `data.FacetIDs[].FacetTypeID` value `qualifier` (Example: "Source")
+4. `data.FacetIDs[].FacetTypeID` value `direction` (Example: "TrueStratigraphic")
+5. `data.FacetIDs[].FacetTypeID` value `statistics` (not used/present)
+6. `data.FacetIDs[].FacetTypeID` value `netgross` (Example: "Net")
+7. `data.FacetIDs[].FacetTypeID` value `conditions` (not used/present)
+
+This results in `"Code": "Rock.Thickness.Source.TrueStratigraphic.Net"`.
