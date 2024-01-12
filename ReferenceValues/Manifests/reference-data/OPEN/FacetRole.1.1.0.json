@@ -2515,13 +2515,13 @@
         ]
       },
       "data": {
-        "Name": "StratigraphicUnit",
-        "Description": "Linked to FacetType what: Indicates that StratigraphicUnit is the element a measure is based on.",
+        "Name": "Stratigraphic Unit",
+        "Description": "Linked to FacetType what: Indicates that Stratigraphic Unit is the element a measure is based on.",
         "Code": "StratigraphicUnit",
         "AttributionAuthority": "OSDU",
         "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
-        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 01e96393.",
-        "CommitDate": "2024-01-12T07:11:43+00:00"
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA a440c3b7.",
+        "CommitDate": "2024-01-12T10:16:35+00:00"
       }
     },
     {

@@ -76,7 +76,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--FacetRole:1.1.0](..
 | partition-id:reference-data--FacetRole:Seismic | Seismic | Linked to FacetType what: Indicates that Seismic is the element a measure is based on. | Value added. |
 | partition-id:reference-data--FacetRole:Shale | Shale | Linked to FacetType what: Indicates that Shale is the element a measure is based on. | Value added. |
 | partition-id:reference-data--FacetRole:Source | Source | Linked to FacetType qualifier: The property value is further qualified by Source. | Value added. |
-| partition-id:reference-data--FacetRole:StratigraphicUnit | StratigraphicUnit | Linked to FacetType what: Indicates that StratigraphicUnit is the element a measure is based on. | Value added. |
+| partition-id:reference-data--FacetRole:StratigraphicUnit | Stratigraphic Unit | Linked to FacetType what: Indicates that Stratigraphic Unit is the element a measure is based on. | Value added. |
 | partition-id:reference-data--FacetRole:surface%20condition | surface condition | DEPRECATED: Please use Code="SurfaceCondition" with Name="Surface Condition" instead. Linked to FacetType conditions: Indicates condition of how the property was acquired, e.g., surface conditions | **DEPRECATED, superseded by Code: SurfaceCondition**<br>Changes in InactiveIndicator, Description |
 | partition-id:reference-data--FacetRole:SurfaceCondition | Surface Condition | Linked to FacetType conditions: Indicates condition of how the property was acquired, i.e., SurfaceCondition. | Value added. |
 | partition-id:reference-data--FacetRole:Tight | Tight | Linked to FacetType qualifier: The property value is further qualified by Tight. | Value added. |
