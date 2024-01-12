@@ -459,8 +459,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 171c8f76.",
-        "CommitDate": "2024-01-12T07:05:52+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 15a524a6.",
+        "CommitDate": "2024-01-12T18:34:40+00:00"
       }
     },
     {
@@ -4557,7 +4557,7 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
-        "Description": "Average true vertical thickness of the stratigraphic thickness of the total source facies within this lithofacies unit.",
+        "Description": "Average true vertical thickness of the total source facies within this lithofacies unit.",
         "Code": "Rock.Thickness.Source.TrueStratigraphic",
         "ValueType": "number",
         "FacetIDs": [
@@ -4579,8 +4579,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
-        "CommitDate": "2023-12-30T16:26:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 15a524a6.",
+        "CommitDate": "2024-01-12T18:34:40+00:00"
       }
     },
     {
@@ -5006,7 +5006,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Bulk.Volume.Total",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Volume.Total.Bulk",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -5025,7 +5025,7 @@
         ]
       },
       "data": {
-        "Name": "Bulk Volume Total",
+        "Name": "Volume Total Bulk",
         "NameAlias": [
           {
             "AliasName": "TotalBulkVolume",
@@ -5033,16 +5033,16 @@
           }
         ],
         "Description": "The total volume of rock and pore space within the reservoir.",
-        "Code": "Bulk.Volume.Total",
+        "Code": "Volume.Total.Bulk",
         "ValueType": "number",
         "FacetIDs": [
           {
-            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
-            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Bulk:"
+            "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:qualifier:",
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Total:"
           },
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:qualifier:",
-            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Total:"
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:Bulk:"
           }
         ],
         "PropertyType": {
@@ -5050,8 +5050,8 @@
           "Name": "volume"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 4b0d79dc.",
+        "CommitDate": "2024-01-12T18:25:27+00:00"
       }
     },
     {
@@ -5255,7 +5255,7 @@
         "Name": "Stratigraphic Unit Depth Bottom True Vertical",
         "NameAlias": [
           {
-            "AliasName": "UnitBottomDepthTVD",
+            "AliasName": "StratigraphicUnitBottomDepthTVD",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
@@ -5281,8 +5281,8 @@
           "Name": "depth"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 171c8f76.",
-        "CommitDate": "2024-01-12T07:05:52+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 15a524a6.",
+        "CommitDate": "2024-01-12T18:34:40+00:00"
       }
     },
     {
@@ -5378,7 +5378,7 @@
         "Name": "Stratigraphic Unit Depth Top True Vertical",
         "NameAlias": [
           {
-            "AliasName": "UnitTopDepthTVD",
+            "AliasName": "StratigraphicUnitTopDepthTVD",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
@@ -5404,8 +5404,8 @@
           "Name": "depth"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 171c8f76.",
-        "CommitDate": "2024-01-12T07:05:52+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 15a524a6.",
+        "CommitDate": "2024-01-12T18:34:40+00:00"
       }
     },
     {

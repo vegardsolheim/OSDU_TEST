@@ -1326,13 +1326,13 @@
         ]
       },
       "data": {
-        "Name": "Pyrolysis. Bulk",
+        "Name": "Pyrolysis Bulk",
         "Description": "Linked to FacetType what: Indicates that Pyrolysis.Bulk is the element a measure is based on.",
         "Code": "Pyrolysis.Bulk",
         "AttributionAuthority": "OSDU",
         "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:what:",
-        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA c42e8a79.",
-        "CommitDate": "2024-01-04T18:21:00+00:00"
+        "Source": "Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 4b0d79dc.",
+        "CommitDate": "2024-01-12T18:25:27+00:00"
       }
     },
     {
