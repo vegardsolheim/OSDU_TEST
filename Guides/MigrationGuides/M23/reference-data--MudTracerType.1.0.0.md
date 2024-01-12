@@ -21,9 +21,7 @@ Changes between [osdu:wks:reference-data--MudTracerType:1.0.0](../../../E-R/refe
 
 # Reference Data Changes
 
-# Reference Data Changes
-
-**_Error obtaining change data._**
+**_No manifest available to compare to._**
 
 [//]: # "End of section Reference Data Changes"
 
