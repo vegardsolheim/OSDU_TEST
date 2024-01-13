@@ -10,8 +10,11 @@ The Chance of Validity (COV) is the percent chance that something has for being 
 
 <details>
 
-<summary markdown="span">DHICOV<br>DHICOV Example Output</summary>
+<summary markdown="span">DHICOV Example Output</summary>
 So the DHICOV outcome might be as simple as a 35% chance the DHI is valid as shown below, but that result is only one part of what is truely needed to capture the context of a decision. In order to trust the decision, the input data, the people involved, the method, and any other insights should be captured in each signifiant state leading up to a business decision and business outcome. This is why we have chosen to capture information for each state in the DHICOV business workflow.
+
+While the DHI COV result is a percentage between 0% and 100% - 100% being the highest likelyhood and 0 being the lowest that the DHI is real and represents hydrocarbons in the subsuface expressed through the contrast of amplitudes across seismic traces and depth.
+
 
 ```mermaid
 pie
@@ -21,17 +24,14 @@ pie
 ```
 </details>
 
-The OSDU business use case for DHI COV captures 4 general activity states in a workflow succession:
+The business use case for a DHICOV captures 4 generic activity states in a workflow succession:
 
 ```mermaid
   flowchart LR
 
      A["Initial Case"] --> B[Technical Decision] --> C[Business Decision] --> D[Business Outcome]
 ```
-Each captures different information during a phase of the decision process. Each activity could represent a single scenario, but more often each activity may have multiple scenarios or states of that activity associated with it. It is common to produce a high side, most likely, and low side scenarios to express options and represent different possible outcomes.
-
-While the DHI COV result is a percentage between 0% and 100% - 100% being the highest likelyhood and 0 being the lowest that the DHI is real and represents hydrocarbons in the subsuface expressed through the contrast of amplitudes across seismic traces and depth.
-
+Each activity state captures different information during a phase of the decision process. Each activity could represent a single scenario, but more often each activity may have multiple scenarios or states of that activity associated with it. It is common to produce a high side, most likely, and low side scenarios to express options and represent different possible outcomes.
 
 
 ## 1. Initial Case
