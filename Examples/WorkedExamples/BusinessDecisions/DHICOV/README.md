@@ -18,8 +18,9 @@ The business use case for DHI COV captures 4 activity states in a workflow succe
 ```
 
 ```mermaid
-  graph LR
-   A[Initial Case] -->|peer review| B[Technical Decision] B --> |peer review| C[Business Decision] -->|drill| D[Business Outcome]
+  flowchart LR
+
+     A["Initial Case"] --> B[Technical Decision] --> C[Business Decision] --> D[Business Outcome]
 ```
 , which each captures different information during a phase of the decision process. Each activity could represent a single scenario, but more often each activity may have multiple scenarios associated with it. It is common to produce a high side, most likely, and low side volumetric scenarios to properly represent to possible outcomes.
 
