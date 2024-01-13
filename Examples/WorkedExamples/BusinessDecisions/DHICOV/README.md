@@ -12,13 +12,6 @@ The business use case for DHI COV captures 4 activity states in a workflow succe
 
 ```mermaid
   flowchart LR
-  
-    Data --meaning--> Information --context--> Knowledge --insight--> Wisdom
-
-```
-
-```mermaid
-  flowchart LR
 
      A["Initial Case"] --> B[Technical Decision] --> C[Business Decision] --> D[Business Outcome]
 ```
@@ -26,7 +19,14 @@ The business use case for DHI COV captures 4 activity states in a workflow succe
 
 While the DHI COV result is a single number between 0 and 1 - 1 being the highest likelyhood and 0 being the lowest that the DHI is real and represents hydrocarbons in the subsuface expressed through the contrast of amplitudes across seismic traces and depth.
 
-
+```mermaid
+pie
+  title Key elements in Product X
+  "Calcium" : 42.96
+  "Potassium" : 50.05
+  "Magnesium" : 10.01
+  "Iron" :  5
+```
 
 
 ## 1. Initial Case
