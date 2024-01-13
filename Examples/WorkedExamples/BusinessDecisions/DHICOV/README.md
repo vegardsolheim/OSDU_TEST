@@ -24,7 +24,7 @@ pie
   title % DHI COV
   "COV" : 90
   "Invalid" : 10
-  classDef green fill:#9f6,stroke:#333,stroke-width:2px
+  
 ```
 
 
