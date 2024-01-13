@@ -19,8 +19,10 @@ Each captures different information during a phase of the decision process. Each
 
 While the DHI COV result is a percentage between 0% and 100% - 100% being the highest likelyhood and 0 being the lowest that the DHI is real and represents hydrocarbons in the subsuface expressed through the contrast of amplitudes across seismic traces and depth.
 
-<DHICOV>
-So the DHI COV outcome might be 35% as shown below, but the result is only a part of what is needed to be captured for a trusted business decision. 
+<details>
+
+<summary markdown="span">Example DHICOV Result,<br>Parameter Example, Initial Case, "Predicted Reservoir Age</summary>
+So the DHI COV outcome might be 35% as shown below, but the result is only a part of what is needed to capture a trusted technical or business decision as well as any states leading up to and business outcome as a result of. 
 
 ```mermaid
 pie
@@ -28,7 +30,7 @@ pie
   "Invalid" : 65
   "COV" : 35
 ```
-</DHICOV>
+</details>
 
 ## 1. Initial Case
 
