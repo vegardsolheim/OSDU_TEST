@@ -21,7 +21,7 @@ While the DHI COV result is a percentage between 0% and 100% - 100% being the hi
 
 <details>
 
-<summary markdown="span">Example DHICOV Result,<br>Parameter Example, Initial Case, "Predicted Reservoir Age</summary>
+<summary markdown="span">DHICOV<br>DHICOV Example Output</summary>
 So the DHI COV outcome might be 35% as shown below, but the result is only a part of what is needed to capture a trusted technical or business decision as well as any states leading up to and business outcome as a result of. 
 
 ```mermaid
