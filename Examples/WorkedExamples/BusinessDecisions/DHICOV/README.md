@@ -21,9 +21,9 @@ While the DHI COV result is a single number between 0 and 1 - 1 being the highes
 
 ```mermaid
 pie
-  title DHI COV
-  "COV" : .9
-  "Unlikely" : .1
+  title % DHI COV
+  "COV" : 90
+  "Unlikely" : 10
 ```
 
 
