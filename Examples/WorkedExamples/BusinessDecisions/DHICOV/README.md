@@ -4,6 +4,17 @@
 
 # Direct Hydrocarbon Indicator Chance of Validity (DHI COV) 
 
+A direct hydrocarbon indicator (DHI) is a seismic anomaly that suggests the presence of hydrocarbons in an oil or gas reservoir. It is caused by a change in the acoustic properties of the rock due to the displacement of water by oil or gas in the pore space and the seismic response can differ depending on the density of the fluids, pressure, and porosity of the rock. DHIs are useful for geologically de-risking the potential drilling program for exploration wells.
+
+The Chance of Validity (COV) is the percent chance that something has for being valid or realistic. In this case, the DHI COV is a percent chance that the seismic response is able to depict accurately the trapped hydrocarbons in the subsurface rocks. 
+
+The business use case for DHI COV captures 4 activities in a workflow succession (Initial Case --> Technical Decision --> Business Decision --> Business Outcome), which each captures different information during a phase of the decision process. Each activity could represent a single scenario, but more often each activity may have multiple scenarios associated with it. It is common to produce a high side, most likely, and low side volumetric scenarios to properly represent to possible outcomes.
+
+While the DHI COV result is a single number between 0 and 1 - 1 being the highest likelyhood and 0 being the lowest that the DHI is real and represents hydrocarbons in the subsuface expressed through the contrast of amplitudes across seismic traces and depth.
+
+
+
+
 ## 1. Initial Case
 
 Some narrative?
