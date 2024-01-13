@@ -78,7 +78,7 @@ The activity template parameter definition will look like:
 </details>
 
 
-## 2. TechnicalDecision
+## 2. Technical Decision
 
 ## 3. Business Decision
 
