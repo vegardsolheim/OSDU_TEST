@@ -19,7 +19,7 @@ The role of a facet, e.g. maximum threshold, cumulative, surface condition, rese
 * Link to &rarr; [Generated Schema FacetRole.1.1.0.json](../../Generated/reference-data/FacetRole.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource FacetRole.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/FacetRole.1.1.0.json)
 * Link to &rarr; [Example Record FacetRole.1.1.0.json](../../Examples/reference-data/FacetRole.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Geo Label Sets](../../Examples/WorkedExamples/ReservoirManagement/GeoLabels/README.md)
+* Link to worked examples in context &rarr; [Topic: GeoLabelSet Usage](../../Examples/WorkedExamples/ReservoirManagement/GeoLabels/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

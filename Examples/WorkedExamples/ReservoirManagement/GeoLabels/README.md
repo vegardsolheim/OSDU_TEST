@@ -2,9 +2,38 @@
 
 [[_TOC_]]
 
-# Geo Label Sets
+# GeoLabelSet Usage
 
-# 1. GeoLabelSet Use Case License Round
+The following diagram shows the main relationships specific to
+[GeoLabelSet](../../../../E-R/work-product-component/GeoLabelSet.1.0.0.md):
+
+| ![](./Illustrations/GeoLabelSet.drawio.png) |
+|:-------------------------------------------:|
+|    Entity Relationships for GeoLabelSet     |
+
+* A GeoLabelSet 'labels' master-data entities of type Basin, Field, Reservoir, ReservoirSegment, Well, Wellbore
+  via `LabelledEntityID`.
+* A GeoLabelSet aggregates labels by means of the embedded array of
+  [AbstractLabelAndValue](../../../../E-R/abstract/AbstractLabelAndValue.1.0.0.md).
+  * An individual label is identified by the `GeoLabelTypeID`.
+  * Given the metadata in the associated
+    [GeoLabelType `data.ValueType`](../../../../E-R/reference-data/GeoLabelType.1.0.0.md), one for the value types is populated:
+    * `ValueAsNumber` — a floating point number
+    * `ValueAsInteger`
+    * `ValueAsBoolean` — true or false
+    * `ValueAsString` - text
+    * `ValueAsRelatedID` — a reference to a related record, the expected type is given by the GeoLabelType `data.RelationshipTargetKind`
+    * `ValueAsDateTime` — a date or date-time string
+* A GeoLabelSet can be associated to geographical or geopolitical contexts as all work-product-component types via
+  the `data.GeoContexts[]`.
+* A GeoLabelSet can contain its own SpatialArea (as all work-product-component types) and participate in geographic
+  search, provided the `data.SpatialArea.Wgs84Coordinates` is populated with a GeoJSON structure.
+
+The UnitQuantity (for numerical values) is indicated in the GeoLabelType `data.UnitQuantityID`. The actual unit for the
+value (in this case `ValueAsNumber`) is declared in the `meta[]` block. (The GeoLabelType
+property `data.UnitOfMeasureID` does **_not_** apply as it would constrain the unit for all GeoLabelSet instances.)
+
+# 1. Use Case License Round
 
 There is an upcoming offshore license round in a new exploration frontier area; the national regulatory agency has made
 a “data package” available with summarized/average reservoir properties for several reservoirs in the area. The data
@@ -86,7 +115,7 @@ into an [OSDU GeoLabelSet record](./records/GeoLabelSet-BLOK-F-SAND-1.json).
 
 The table above is translated into an OSDU GeoLabelSet record
 [GeoLabelSet-BLOK-F-SAND-1.json](./records/GeoLabelSet-BLOK-F-SAND-1.json). It is recommended, though, to study the
-principles as explained in section [How GeoLabelSets Work](#3-how-geolabelsets-work), which offers focussed 
+principles as explained in section [How GeoLabelSets Work](#3-how-geolabelsets-work), which offers focussed
 explanations.
 
 [Back to TOC](#TOC)
@@ -155,24 +184,94 @@ calculation”. The output of the in-place-estimated-volumes will be represented
 
 The table above is translated into an OSDU GeoLabelSet record
 [GeoLabelSet-BLOK-F-234-2.json](./records/GeoLabelSet-BLOK-F-234-2.json). It is recommended, though, to study the
-principles as explained in section [How GeoLabelSets Work](#3-how-geolabelsets-work) below, which offers focussed 
+principles as explained in section [How GeoLabelSets Work](#3-how-geolabelsets-work) below, which offers focussed
 explanations.
 
 Please note that 7 of the geo-labels used are extensions to the OSDU delivered reference values. As a demonstration, the
 load manifest of the extended GeoLabelType elements are
 offered [here in the records sub-folder](./records/GeoLabelType.Extensions.json).
 
+### 2.3 Uncertainty Labels
+
+The example record contains uncertainty ranges for Net Pay, Permeability and Porosity. The Permeability example is
+demonstrated below.
+
+#### 2.3.1 Permeability Average
+
+<details>
+<summary markdown="span">GeoLabelSet Label Value for "Permeability"</summary>
+
+<OsduImportJSON>[Open the full manifest.](./records/GeoLabelSet-BLOK-F-234-2.json#only.data.LabelAndValues[13])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "LabelAndValues": [
+      {
+        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Average:",
+        "ValueAsNumber": 0.6
+      }
+    ]
+  }
+}
+```
+</details>
+
+#### 2.3.2 Permeability (Low Case)
+
+<details>
+<summary markdown="span">GeoLabelSet Label Value for "Permeability (low case)"</summary>
+
+<OsduImportJSON>[Open the full manifest.](./records/GeoLabelSet-BLOK-F-234-2.json#only.data.LabelAndValues[14])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "LabelAndValues": [
+      {
+        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Minimum:",
+        "ValueAsNumber": 0.1
+      }
+    ]
+  }
+}
+```
+</details>
+
+#### 2.3.3 Permeability (High Case)
+
+<details>
+<summary markdown="span">GeoLabelSet Label Value for "Permeability (high case)"</summary>
+
+<OsduImportJSON>[Open the full manifest.](./records/GeoLabelSet-BLOK-F-234-2.json#only.data.LabelAndValues[15])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "LabelAndValues": [
+      {
+        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Maximum:",
+        "ValueAsNumber": 1.5
+      }
+    ]
+  }
+}
+```
+</details>
+
 [Back to TOC](#TOC)
 
 # 3. How GeoLabelSets Work
 
-The OSDU GeoLabelSets [record BLOK-F-SAND-1](./records/GeoLabelSet-BLOK-F-SAND-1.json) and 
+The OSDU GeoLabelSets [record BLOK-F-SAND-1](./records/GeoLabelSet-BLOK-F-SAND-1.json) and
 [BLOK-F-234-2](./records/GeoLabelSet-BLOK-F-234-2.json) don't easily explain all the features and
 interplay between [work-product-component--GeoLabelSet](../../../../E-R/work-product-component/GeoLabelSet.1.0.0.md)
 and [reference-data--GeoLabelType](../../../../E-R/reference-data/GeoLabelType.1.0.0.md). The following sections
 highlight some of the important details.
 
 ### 3.1. Simple, Numeric Value Label
+
+#### 3.1.1 GeoLabelType Metadata
 
 The label metadata are defined by the [GeoLabelType](../../../../E-R/reference-data/GeoLabelType.1.0.0.md), in this case
 the "Area":
@@ -218,6 +317,8 @@ Notice the following in the expandable section above:
 3. `UnitQuantityID` declares that the unit of measure must belong to the area dimension (L2). Normalized values will be
    returned as `"m2"` as defined in UnitQuantity's `data.BaseForConversion`.
 
+#### 3.1.2 GeoLabelSet with Numeric Value Label
+
 <details>
 <summary markdown="span">GeoLabelSet with Label "Area"</summary>
 
@@ -237,6 +338,8 @@ Notice the following in the expandable section above:
 ```
 
 </details>
+
+#### 3.1.3 Unit Context for a Numeric Value Label Value
 
 <details>
 <summary markdown="span">GeoLabelSet with Label "Area", Unit specification km2</summary>
@@ -260,6 +363,8 @@ Notice the following in the expandable section above:
 ```
 
 </details>
+
+#### 3.1.4 Numeric Value Label without Unit Context
 
 There are also exceptions, where the numerical values are not subject to a unit context or normalization. In such cases
 the `PropertyType` object can be absent and the `UnitQuantityID` can be set
@@ -317,11 +422,11 @@ to the `BaseForConversion` unit for Time `"s"`.
 
 </details>
 
-
-
 [Back to TOC](#TOC)
 
 ### 3.2. Faceted Numeric Value Label
+
+#### 3.2.1 GeoLabelType Metadata
 
 <details>
 <summary markdown="span">GeoLabelType manifest record for Label "Water.Saturation.Initial.Average" <code>data</code> block</summary>
@@ -384,6 +489,8 @@ Notice the following in the expandable section above:
     3. FacetType `statistics` pairs with FacetRole `Average` indicating that the value is averaged (and not,
        e.g., `Maximum`)
 
+#### 3.2.2 GeoLabelSet with Faceted Numeric Value
+
 <details>
 <summary markdown="span">GeoLabelSet with Label "Water.Saturation.Initial.Average"</summary>
 
@@ -403,6 +510,8 @@ Notice the following in the expandable section above:
 ```
 
 </details>
+
+#### 3.2.3 Unit Context for a Faceted Numeric Value Label Value
 
 <details>
 <summary markdown="span">GeoLabelSet with Label "Water.Saturation.Initial.Average", Unit specification %</summary>
@@ -438,6 +547,8 @@ Notice that the unit definition for % is shared with 6 other LabelAndValues elem
 [Back to TOC](#TOC)
 
 ### 3.3. Reference Value Controlled Label
+
+#### 3.3.1 GeoLabelType Metadata
 
 This GeoLabel carries a relationship to another record, in most cases record id references to reference-data or
 reference value lists. The GeoLabelType sets the expectations and constraints.
@@ -478,6 +589,8 @@ Notice the following in the expandable section above:
 3. `ValueAsRelatedID` must refer to a record of `kind` equal to `osdu:wks:reference-data--ChronoStratigraphy:` , where
    the schema version is not constrained
 
+#### 3.3.2 GeoLabelSet with Reference Value Controlled Label Value
+
 <details>
 <summary markdown="span">GeoLabelSet with Label "GeologicalAgeID"</summary>
 
@@ -501,6 +614,8 @@ Notice the following in the expandable section above:
 [Back to TOC](#TOC)
 
 ### 3.4. Simple String Value Label
+
+#### 3.4.1 GeoLabelType Metadata
 
 Sometimes GeoLabels can carry free text - in this case a human-friendly name for the `GeologicalAgeID` above
 
@@ -537,6 +652,8 @@ Notice the following in the expandable section above:
 * `ValueType` is declared as `string`, no `RelationshipTargetKind` constraint is set. This means that `ValueAsString`
   is populated in the GeoLabelSet's `LabelAndValues` element.
 
+#### 3.4.2 GeoLabelSet with String Label Value
+
 <details>
 <summary markdown="span">GeoLabelSet with Label "GeologicalAgeName"</summary>
 
@@ -560,6 +677,8 @@ Notice the following in the expandable section above:
 [Back to TOC](#TOC)
 
 ### 3.5. Boolean Value Label
+
+#### 3.5.1 GeoLabelType Metadata
 
 <details>
 <summary markdown="span">GeoLabelType manifest record for Label "IsFractured" <code>data</code> block</summary>
@@ -594,6 +713,8 @@ Notice the following in the expandable section above:
 * `ValueType` is declared as `boolean`, which means the `ValueAsBoolean` is populated in the
   GeoLabelSet's `LabelAndValues` element.
 
+#### 3.5.2 GeoLabelSet with Boolean Label Value
+
 <details>
 <summary markdown="span">GeoLabelSet with Label "IsFractured"</summary>
 
@@ -618,16 +739,16 @@ Notice the following in the expandable section above:
 
 # 4. GeoLabelType Governance
 
-It is desirable to aim for interoperability such that GeoLabelSets can be shared across platform instances. Therefore, 
+It is desirable to aim for interoperability such that GeoLabelSets can be shared across platform instances. Therefore,
 the governance is set to [OPEN](../../../../Guides/Chapters/02-GroupType.md#22-reference-data), i.e., extensible. The
-record example [GeoLabelSet-BLOK-F-234-2.json](./records/GeoLabelSet-BLOK-F-234-2.json) refers to 7 reference value 
-records, which are not shipped by OSDU. These are found in the 
+record example [GeoLabelSet-BLOK-F-234-2.json](./records/GeoLabelSet-BLOK-F-234-2.json) refers to 7 reference value
+records, which are not shipped by OSDU. These are found in the
 [records/GeoLabelType.Extensions.json](./records/GeoLabelType.Extensions.json).
 
-It is good practice to share the reference values with OSDU by requesting an augmentation of the 
+It is good practice to share the reference values with OSDU by requesting an augmentation of the
 [GeoLabelType reference value definition workbook](../../../../ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx).
 
-## 4.1 Conventions for Code/Name
+## 4.1 Conventions for Code/Name for Facets
 
 Quite a number of GeoLabelType reference values use scoping by facets, i.e. by pairs
 of [FacetType](../../../../E-R/reference-data/FacetType.1.0.0.md)
@@ -636,7 +757,7 @@ and `data.Name` are composed by convention (in sequence of priority):
 
 1. `data.FacetIDs[].FacetTypeID` value `what` (Example: "Rock")
 2. `data.PropertyType.Name` (Example: "Thickness")<br>De-normalized from the record Name in `data.PropertyType.PropertyTypeID`, transformed into
-   a PascalCased string, e.g., if `data.PropertyType.Name` is "formation volume factor" the PascalCase version becomes 
+   a PascalCased string, e.g., if `data.PropertyType.Name` is "formation volume factor" the PascalCase version becomes
    "FormationVolumeFactor".
 3. `data.FacetIDs[].FacetTypeID` value `qualifier` (Example: "Source")
 4. `data.FacetIDs[].FacetTypeID` value `direction` (Example: "TrueStratigraphic")
@@ -645,3 +766,17 @@ and `data.Name` are composed by convention (in sequence of priority):
 7. `data.FacetIDs[].FacetTypeID` value `conditions` (not used/present)
 
 This results in `"Code": "Rock.Thickness.Source.TrueStratigraphic.Net"`.
+
+## 4.2 Code/Name Conventions for GeoLabelType without Facets
+
+Some GeoLabelTypes do not have Facets, typically references to other reference-data types. In this case the Code should
+follow the OSDU standard CamelCase. An example for this is the GeoLabelType with code `DominantLithologyID` declaring
+expected values as reference to `osdu:wks:reference-data--LithologyType:` (semantic version number is unspecified).
+
+## 4.3 Common Industry Names
+
+The [convention above](#41-conventions-for-codename-for-facets) may introduce unfamiliar 'terms'. To support general
+user-friendliness it is recommended to add alternative names in `data.AliasName[]` elements — multiple alternative names
+can be specified. Searching for commonly used names or terms should resolve to the relevant GeoLabelType record.
+
+[Back to TOC](#TOC)
