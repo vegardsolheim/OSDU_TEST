@@ -17,14 +17,13 @@ The business use case for DHI COV captures 4 activity states in a workflow succe
 ```
 , which each captures different information during a phase of the decision process. Each activity could represent a single scenario, but more often each activity may have multiple scenarios associated with it. It is common to produce a high side, most likely, and low side volumetric scenarios to properly represent to possible outcomes.
 
-While the DHI COV result is a single number between 0 and 1 - 1 being the highest likelyhood and 0 being the lowest that the DHI is real and represents hydrocarbons in the subsuface expressed through the contrast of amplitudes across seismic traces and depth.
+While the DHI COV result is a percentage between 0 and 100 - 100 being the highest likelyhood and 0 being the lowest that the DHI is real and represents hydrocarbons in the subsuface expressed through the contrast of amplitudes across seismic traces and depth.
 
 ```mermaid
 pie
   title % DHI COV
-  "COV" : 90
-  "Invalid" : 10
-  
+  "COV" : 35
+  "Invalid" : 65
 ```
 
 
