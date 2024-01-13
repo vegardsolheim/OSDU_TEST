@@ -22,8 +22,8 @@ While the DHI COV result is a percentage between 0 and 100 - 100 being the highe
 ```mermaid
 pie
   title % DHI COV
-  "COV" : 35
   "Invalid" : 65
+  "COV" : 35
 ```
 
 
