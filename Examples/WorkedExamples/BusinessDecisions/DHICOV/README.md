@@ -15,7 +15,7 @@ The DHICOV outcome might be as simple as a 35% chance the DHI is valid as shown 
 <br>
 In order to trust the decision, the input data, the people involved, the method, and any other insights should be captured in each signifiant state leading up to a business decision and business outcome. This is why we have chosen to capture information for each state in the DHICOV business workflow.
 
-
+<br>
 While the DHI COV result is a percentage between 0% and 100% - 100% being the highest likelyhood and 0 being the lowest that the DHI is real and represents hydrocarbons in the subsuface expressed through the contrast of amplitudes across seismic traces and depth.
 
 
