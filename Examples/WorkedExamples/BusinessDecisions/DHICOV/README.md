@@ -8,7 +8,20 @@ A direct hydrocarbon indicator (DHI) is a seismic anomaly that suggests the pres
 
 The Chance of Validity (COV) is the percent chance that something has for being valid or realistic. In this case, the DHI COV is a percent chance that the seismic response is able to depict accurately the trapped hydrocarbons in the subsurface rocks. 
 
-The business use case for DHI COV captures 4 activity states in a workflow succession:
+<details>
+
+<summary markdown="span">DHICOV<br>DHICOV Example Output</summary>
+So the DHICOV outcome might be as simple as a 35% chance the DHI is valid as shown below, but that result is only one part of what is truely needed to capture the context of a decision. In order to trust the decision, the input data, the people involved, the method, and any other insights should be captured in each signifiant state leading up to a business decision and business outcome. This is why we have chosen to capture information for each state in the DHICOV business workflow.
+
+```mermaid
+pie
+  title % DHI COV
+  "Invalid" : 65
+  "COV" : 35
+```
+</details>
+
+The OSDU business use case for DHI COV captures 4 general activity states in a workflow succession:
 
 ```mermaid
   flowchart LR
@@ -19,18 +32,7 @@ Each captures different information during a phase of the decision process. Each
 
 While the DHI COV result is a percentage between 0% and 100% - 100% being the highest likelyhood and 0 being the lowest that the DHI is real and represents hydrocarbons in the subsuface expressed through the contrast of amplitudes across seismic traces and depth.
 
-<details>
 
-<summary markdown="span">DHICOV<br>DHICOV Example Output</summary>
-So the DHI COV outcome might be 35% as shown below, but the result is only a part of what is needed to capture a trusted technical or business decision as well as any states leading up to and business outcome as a result of. 
-
-```mermaid
-pie
-  title % DHI COV
-  "Invalid" : 65
-  "COV" : 35
-```
-</details>
 
 ## 1. Initial Case
 
