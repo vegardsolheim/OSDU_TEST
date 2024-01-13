@@ -310,11 +310,11 @@
         "Name": "Temperature Average",
         "NameAlias": [
           {
-            "AliasName": "TemperatureMax",
+            "AliasName": "TemperatureAvg",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
-        "Description": "Refers to the agerave temperature observed in the fluids or substances within an underground geological formation or reservoir. It can be determined through a combination of data, including downhole temperature measurements, rock properties, and modeling techniques.",
+        "Description": "Refers to the average temperature observed in the fluids or substances within an underground geological formation or reservoir. It can be determined through a combination of data, including downhole temperature measurements, rock properties, and modeling techniques.",
         "Code": "Temperature.Average",
         "ValueType": "number",
         "FacetIDs": [
