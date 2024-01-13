@@ -23,7 +23,6 @@ While the DHI COV result is a single number between 0 and 1 - 1 being the highes
 pie
   title % DHI COV
   "COV" : 90
-  "Unlikely" : 10
 ```
 
 
