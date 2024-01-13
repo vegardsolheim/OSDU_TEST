@@ -1,11 +1,14 @@
+<a name="TOC"><b>Table of Contents</b></a>
+
+[[_TOC_]]
+
 # Trajectory Usage
 
 This usage guide describes a typical enrichment from raw and sometimes incomplete data to a wellbore trajectory
 consumable by downstream, high level apps.
 
-## `work-product-component--WellboreTrajectory:1.3.0`
+## `work-product-component--WellboreTrajectory:1.*`
 
-[[_TOC_]]
 
 ## Context, Data Source
 

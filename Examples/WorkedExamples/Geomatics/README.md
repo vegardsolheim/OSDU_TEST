@@ -1,4 +1,4 @@
-<a name="TOC">Table of Contents</a>
+<a name="TOC"><b>Table of Contents</b></a>
 
 [[_TOC_]]
 
@@ -15,11 +15,11 @@ the [EPSG GeoRepository](https://apps.epsg.org/api/swagger/ui/index#):
 
 * [`CoordinateReferenceSystem`](../../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md)
   is capable of holding the most important spatial reference information and supports simple search functionality. This
-  entity describes any of the following subtypes:
+  entity describes any of the following sub-types:
     * `BoundCRS`
     * `CompoundCRS` (no example shipped with OSDU default content)
     * `DerivedCRS` (no example shipped with OSDU default content)
-    * `EngineeringCRS` (no example shipped with OSDU default content; bin grid coordinate systems are handled via `P6` 
+    * `EngineeringCRS` (no example shipped with OSDU default content; bin grid coordinate systems are handled via `P6`
        properties in [AbstractBinGrid](../../../E-R/abstract/AbstractBinGrid.1.1.0.md))
     * `GeodeticCRS`
     * `ProjectedCRS`
@@ -29,7 +29,7 @@ the [EPSG GeoRepository](https://apps.epsg.org/api/swagger/ui/index#):
 
 * [`CoordinateTransformation`](../../../E-R/reference-data/CoordinateTransformation.1.1.0.md)
   allows referencing transformations from BoundCRS and creates the prerequisites for a transformation selection. The
-  entity describes the following subtypes:
+  entity describes the following sub-types:
   * `Transformation` aka single coordinate operations
   * `ConcatenatedOperation`, i.e. a chained sequence of single transformations. (Beware of limitations in the converter
     implementation)
@@ -81,7 +81,7 @@ record `id`s do however follow an OSDU standard, which is defined in the Schema 
 
 # Geo-Spatial Representation
 
-OSDU's standard representation of geospatial data is
+OSDU's standard representation of geo-spatial data is
 [`AbstractSpatialLocation`](../../../E-R/abstract/AbstractSpatialLocation.1.0.0.md). It relies on GeoJSON and
 GeoJSON-like schemas capable of holding
 
@@ -100,7 +100,8 @@ geometries. The contract comes with additional rules
 2. The optional third coordinate refers by GeoJSON standard to EGM2008, EPSG::3855, (See
    also [GeoJSON errata 7261](https://www.rfc-editor.org/errata/eid7261)). This is practically within 1.5 m of MSL Height,
    EPSG::5714, a very common vertical reference. Any explicit VerticalCoordinateReferenceSystemID overrides this
-   implicit definition for [AbstractAnyCrsFeatureCollection](../../../E-R/abstract/AbstractAnyCrsFeatureCollection.1.1.0.md).
+   implicit definition for [AbstractAnyCrsFeatureCollection](../../../E-R/abstract/AbstractAnyCrsFeatureCollection.1.1.0.md). See also
+   [White Paper State of CRS Services](https://gitlab.opengroup.org/osdu/subcommittees/ea/projects/geomatics/home/-/issues/66#21-status).
 
 ## FeatureCollection
 
@@ -195,6 +196,7 @@ represent a realistic use case. there are worked our examples for request/respon
     "type": "AnyCrsFeatureCollection",
     "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::23031_EPSG::1133:",
     "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031001\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * DMA-mean / UTM zone 31N [23031,1133]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1133\"},\"name\":\"ED_1950_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-87.0],PARAMETER[\\\"Y_Axis_Translation\\\",-98.0],PARAMETER[\\\"Z_Axis_Translation\\\",-121.0],OPERATIONACCURACY[10.0],AUTHORITY[\\\"EPSG\\\",1133]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
+    "VerticalUnitID": "partition-id:reference-data--UnitOfMeasure:m:",
     "persistableReferenceUnitZ": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
     "features": [
       {
@@ -3083,7 +3085,7 @@ Here examples for a trajectory computation (MD, INCL, AZIM) &rarr; Cartesian coo
 ```
 </details>
 
-For up-to-date API information, please refer to 
+For up-to-date API information, please refer to
 [the latest API version documentation and tutorials](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service/-/tree/master/docs).
 
 [&rarr; Back to Table of Contents](#TOC)
