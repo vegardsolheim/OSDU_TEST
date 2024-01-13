@@ -203,12 +203,12 @@ Please note that 7 of the geo-labels used are extensions to the OSDU delivered r
 load manifest of the extended GeoLabelType elements are
 offered [here in the records sub-folder](./records/GeoLabelType.Extensions.json).
 
-### 2.3 Uncertainty Labels
+## 2.3 Uncertainty Labels
 
 The example record contains uncertainty ranges for Net Pay, Permeability and Porosity. The Permeability example is
 demonstrated below.
 
-#### 2.3.1 Permeability Average
+### 2.3.1 Permeability Average
 
 <details>
 <summary markdown="span">GeoLabelSet Label Value for "Permeability"</summary>
@@ -229,7 +229,7 @@ demonstrated below.
 ```
 </details>
 
-#### 2.3.2 Permeability (Low Case)
+### 2.3.2 Permeability (Low Case)
 
 <details>
 <summary markdown="span">GeoLabelSet Label Value for "Permeability (low case)"</summary>
@@ -250,7 +250,7 @@ demonstrated below.
 ```
 </details>
 
-#### 2.3.3 Permeability (High Case)
+### 2.3.3 Permeability (High Case)
 
 <details>
 <summary markdown="span">GeoLabelSet Label Value for "Permeability (high case)"</summary>
