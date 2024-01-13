@@ -24,7 +24,6 @@ pie
   title DHI COV
   "COV" : .9
   "Unlikely" : .1
-  colors = ["#627c62", "#11819b", "#ef7f1a", "#4e1154"] # chart colors
 ```
 
 
