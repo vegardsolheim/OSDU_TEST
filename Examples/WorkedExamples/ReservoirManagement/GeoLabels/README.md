@@ -1,5 +1,7 @@
 <a name="TOC"></a>
 
+**Table of Contents**
+
 [[_TOC_]]
 
 # GeoLabelSet Usage
@@ -33,6 +35,8 @@ The UnitQuantity (for numerical values) is indicated in the GeoLabelType `data.U
 value (in this case `ValueAsNumber`) is declared in the `meta[]` block. (The GeoLabelType
 property `data.UnitOfMeasureID` does **_not_** apply as it would constrain the unit for all GeoLabelSet instances.)
 
+[Back to TOC](#TOC)
+
 # 1. Use Case License Round
 
 There is an upcoming offshore license round in a new exploration frontier area; the national regulatory agency has made
@@ -56,6 +60,8 @@ related Facets, to the local OSDU environment.
 The company intends to evaluate this opportunity by carrying out a “reservoir quality” benchmarking exercise against
 similar proprietary reservoir analogs, followed by a “hydrocarbon in place volumes calculation”. If the outcome is
 positive, the company may consider bidding for the offered lease.
+
+[Back to TOC](#TOC)
 
 ## 1.1. GeoLabelSet as Table
 
@@ -111,6 +117,8 @@ into an [OSDU GeoLabelSet record](./records/GeoLabelSet-BLOK-F-SAND-1.json).
 | Nitrogen                              | 5                    | %    |
 | Carbon Dioxide                        | 13.4                 | %    |
 
+[Back to TOC](#TOC)
+
 ## 1.2 Example Record
 
 The table above is translated into an OSDU GeoLabelSet record
@@ -143,6 +151,8 @@ be used.
 As in the previous example, the company intends to evaluate this opportunity by carrying out a “reservoir quality”
 benchmarking exercise against similar proprietary reservoir analogs, followed by a “hydrocarbon in place volumes
 calculation”. The output of the in-place-estimated-volumes will be represented as a P10/P50/P90 estimate.
+
+[Back to TOC](#TOC)
 
 ## 2.1 GeoLabelSet with Uncertainty as Table
 
@@ -179,6 +189,8 @@ calculation”. The output of the in-place-estimated-volumes will be represented
 | Bubble Point                       | 1900                | psi    |
 | Reservoir Initial Average Pressure | 8000                | psi    |
 | Current Reservoir Pressure         | 6000                | psi    |
+
+[Back to TOC](#TOC)
 
 ## 2.2 Example Record
 
@@ -748,6 +760,8 @@ records, which are not shipped by OSDU. These are found in the
 It is good practice to share the reference values with OSDU by requesting an augmentation of the
 [GeoLabelType reference value definition workbook](../../../../ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx).
 
+[Back to TOC](#TOC)
+
 ## 4.1 Conventions for Code/Name for Facets
 
 Quite a number of GeoLabelType reference values use scoping by facets, i.e. by pairs
@@ -767,11 +781,15 @@ and `data.Name` are composed by convention (in sequence of priority):
 
 This results in `"Code": "Rock.Thickness.Source.TrueStratigraphic.Net"`.
 
+[Back to TOC](#TOC)
+
 ## 4.2 Code/Name Conventions for GeoLabelType without Facets
 
 Some GeoLabelTypes do not have Facets, typically references to other reference-data types. In this case the Code should
 follow the OSDU standard CamelCase. An example for this is the GeoLabelType with code `DominantLithologyID` declaring
 expected values as reference to `osdu:wks:reference-data--LithologyType:` (semantic version number is unspecified).
+
+[Back to TOC](#TOC)
 
 ## 4.3 Common Industry Names
 
