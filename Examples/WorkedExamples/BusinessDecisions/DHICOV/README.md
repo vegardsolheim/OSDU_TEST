@@ -22,10 +22,8 @@ While the DHI COV result is a single number between 0 and 1 - 1 being the highes
 ```mermaid
 pie
   title Key elements in Product X
-  "Calcium" : 42.96
-  "Potassium" : 50.05
-  "Magnesium" : 10.01
-  "Iron" :  5
+  "Likely" : 90
+  "Unlikely" : 10
 ```
 
 
