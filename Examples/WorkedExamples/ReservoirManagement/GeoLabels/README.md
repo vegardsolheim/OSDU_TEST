@@ -211,7 +211,7 @@ demonstrated below.
 ### 2.3.1 Permeability Average
 
 <details>
-<summary markdown="span">GeoLabelSet Label Value for "Permeability"</summary>
+<summary markdown="span">GeoLabelSet Label Value for "Permeability" LabelAndValues[13]</summary>
 
 <OsduImportJSON>[Open the full manifest.](./records/GeoLabelSet-BLOK-F-234-2.json#only.data.LabelAndValues[13])</OsduImportJSON>
 
@@ -232,7 +232,7 @@ demonstrated below.
 ### 2.3.2 Permeability (Low Case)
 
 <details>
-<summary markdown="span">GeoLabelSet Label Value for "Permeability (low case)"</summary>
+<summary markdown="span">GeoLabelSet Label Value for "Permeability (low case) LabelAndValues[14]"</summary>
 
 <OsduImportJSON>[Open the full manifest.](./records/GeoLabelSet-BLOK-F-234-2.json#only.data.LabelAndValues[14])</OsduImportJSON>
 
@@ -253,7 +253,7 @@ demonstrated below.
 ### 2.3.3 Permeability (High Case)
 
 <details>
-<summary markdown="span">GeoLabelSet Label Value for "Permeability (high case)"</summary>
+<summary markdown="span">GeoLabelSet Label Value for "Permeability (high case) LabelAndValues[15]"</summary>
 
 <OsduImportJSON>[Open the full manifest.](./records/GeoLabelSet-BLOK-F-234-2.json#only.data.LabelAndValues[15])</OsduImportJSON>
 
@@ -267,6 +267,32 @@ demonstrated below.
       }
     ]
   }
+}
+```
+</details>
+
+### 2.3.4 Permeability Unit Context
+
+<details>
+<summary markdown="span">GeoLabelSet Permeability Frame of Reference <code>mD</code> </summary>
+
+<OsduImportJSON>[Open the full manifest.](./records/GeoLabelSet-BLOK-F-234-2.json#only.meta[4])</OsduImportJSON>
+
+```json
+{
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "mD",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.000000000000001,\"c\":1.01325,\"d\":0.0},\"symbol\":\"mD\",\"baseMeasurement\":{\"ancestry\":\"L2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "osdu:reference-data--UnitOfMeasure:mD:",
+      "propertyNames": [
+        "LabelAndValues[13].ValueAsNumber",
+        "LabelAndValues[14].ValueAsNumber",
+        "LabelAndValues[15].ValueAsNumber"
+      ]
+    }
+  ]
 }
 ```
 </details>
