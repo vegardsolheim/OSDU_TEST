@@ -23,6 +23,8 @@ While the DHI COV result is a single number between 0 and 1 - 1 being the highes
 pie
   title % DHI COV
   "COV" : 90
+  "Invalid" : 10
+  classDef green fill:#9f6,stroke:#333,stroke-width:2px
 ```
 
 
