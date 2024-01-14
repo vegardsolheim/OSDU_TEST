@@ -36,6 +36,7 @@ The business use case for a DHICOV captures 4 generic activity states in a workf
 <br>
 There is a common set metadata we can capture for any decision which gets rolled up into the business decision schema and reused. For a specific business case, there may be common metadata that we want to capture for each state. This additional metadata, because for the business case it will be reused, we capture using activity templates with key parameters. That enables us to standardize at different levels. Outside of the activity template, you can add adhoc attributes and values as well, but they may not be shared or in common with others who are using the schema and activity template. 
 <br>
+<br>
 Each activity state will necessarily capture different information during a phase of the decision process. Each activity represents a single scenario, and more often than not in practice, we may have multiple scenarios to capture for each activity. It is common to produce a high side, most likely, and low side scenarios to express options and represent different possible outcomes.
 
 
