@@ -250,8 +250,18 @@ Gather data and observations; Create a baseline with parameters.
 ![DHICOV Initial Case Item](./images/InitialCaseWorkflowItem.png)
 <br>
 
-In the expandable section below, please find one of the DHICOV specific parameters called out. This may be an ad-hoc
-parameter recording, or, as in this case, a parameter also declared in the activity template.
+Here are a list of unique metadata for the initial case:
+  Seismic Interpreter
+  Expected AVO Class
+  Prospect Type
+  Predicted Reservoir Age
+  Pre-drill column height
+  Reservoir Thickness
+  Reservoir Top Depth
+  Reservoir Base Depth
+  Water Depth 
+
+In the expandable section below, you can see what the Predicted Reservoir Age looks like as a key parameter declared in the activity template. 
 
 <details>
 
