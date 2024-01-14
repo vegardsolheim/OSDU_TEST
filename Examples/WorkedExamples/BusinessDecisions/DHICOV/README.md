@@ -8,6 +8,22 @@ A direct hydrocarbon indicator (DHI) is a seismic anomaly that suggests the pres
 
 The Chance of Validity (COV) is the percent chance that something has for being valid or realistic. In this case, the DHI COV is a percent chance that the seismic response is able to depict accurately the trapped hydrocarbons in the subsurface. 
 
+
+<details>
+
+<summary markdown="span">DHICOV Example Output</summary>
+The DHICOV outcome might be as simple as a 35% chance the DHI is valid as shown below, but that result is only one part of what is truely needed to capture the context of a decision. 
+<br><br>
+    While the DHI COV result is a percentage between 0% and 100% - 100% being the highest likelyhood and 0 being the lowest that the DHI is real and represents hydrocarbons in the subsuface expressed through the contrast of amplitudes across seismic traces and depth.
+
+```mermaid
+pie
+  title % DHI COV
+  "Invalid" : 65
+  "COV" : 35
+```
+</details>
+
 ## 1. Background
 
 >_In order to trust a decision, we need to understand what went into it. This requires that we capture the input data, the people involved, the methods used, and any other parameters or insights at each state leading up to a business decision and ultimately the business outcome with any learnings._ <br>
@@ -217,21 +233,6 @@ Each activity state will necessarily capture different information during a phas
 
 Each activity can also represent a single scenario, but more often than not in practice, we will need to capture multiple scenarios for each activity. For Example, It is common to produce a high side, most likely, and low side scenarios to express options and represent different possible outcomes.
 
-
-<details>
-
-<summary markdown="span">DHICOV Example Output</summary>
-The DHICOV outcome might be as simple as a 35% chance the DHI is valid as shown below, but that result is only one part of what is truely needed to capture the context of a decision. 
-<br><br>
-    While the DHI COV result is a percentage between 0% and 100% - 100% being the highest likelyhood and 0 being the lowest that the DHI is real and represents hydrocarbons in the subsuface expressed through the contrast of amplitudes across seismic traces and depth.
-
-```mermaid
-pie
-  title % DHI COV
-  "Invalid" : 65
-  "COV" : 35
-```
-</details>
 
 ## 2. Initial Case
 
