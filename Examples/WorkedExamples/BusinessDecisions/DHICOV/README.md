@@ -331,6 +331,22 @@ The activity template parameter definition will look like:
 
 ## 3. Technical Decision
 
+As the workflow for DHI COV contiues, there are certain steps that need to be taken in order to make a technical decision. The technical decision is what score to give the data for DHICOV.
+
+<br>
+![DHICOV Initial Case Item](./images/StepsTowardTechnicalDecision.png)
+<br>
+
+Here are a list of unique metadata for the technical decision:
+- Pre-Drill Interpreters
+- Geophysical Analyst
+- Rating Meeting Attendees
+- Rock Physics Expectations
+- Seismic Confidence
+- DHI COV
+- GCOS
+
+
 ## 4. Business Decision
 
 ## 5. Business Outcome
