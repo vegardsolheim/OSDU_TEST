@@ -333,8 +333,13 @@ The activity template parameter definition will look like:
 
 As the workflow for DHI COV contiues, there are certain steps that need to be taken in order to make be prepared for a technical decision. One of the critical pieces of the technical decision is deciding as a group what DHICOV score or rating to give the prospect.
 
+- Generate Alternatives: Identify both success and failure cases
+- Characterize Likelihood: Analogs, Capture Observations
+- Score: Rate DHI attributes, Expectations, Confidence 
+
 <br>
 ![DHICOV Initial Case Item](./images/StepsTowardTechnicalDecision.png)
+<br>
 <br>
 
 Here are a list of some unique metadata for the technical decision:
