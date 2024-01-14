@@ -163,6 +163,7 @@ class ErAnalyzer(object):
                 Progress.DOCUMENTATIONS_RANGE += len(entities)
                 count += 1  # emergency break
         Report.create_e_r_readme()
+        Report.check_missing_domain_assignments()
         ChangeReport.update_change_report_links()  # now that we have the md files, make the missing links
 
     def __do_reporting(self, entity_version: str) -> bool:
