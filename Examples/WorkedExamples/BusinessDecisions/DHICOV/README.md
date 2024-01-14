@@ -29,7 +29,7 @@ The DHICOV outcome might be as simple as a 35% chance the DHI is valid as shown 
 ```mermaid
 pie
   title % DHI COV
-  "Invalid" : 65
+  "COF" : 65
   "COV" : 35
 ```
 </details>
