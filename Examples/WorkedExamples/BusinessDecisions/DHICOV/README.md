@@ -8,7 +8,9 @@ A direct hydrocarbon indicator (DHI) is a seismic anomaly that suggests the pres
 
 The Chance of Validity (COV) is the percent chance that something has for being valid or realistic. In this case, the DHI COV is a percent chance that the seismic response is able to depict accurately the trapped hydrocarbons in the subsurface rocks. 
 
->_In order to trust a decision, we need to understand it. This requires that we capture the input data, the people involved, the methods used, and any other parameters or insights at each state leading up to a business decision and ultimately the business outcome with any learnings._ <br>
+## 1. Business Decision Background
+
+>_In order to trust a decision, we need to understand what went into it. This requires that we capture the input data, the people involved, the methods used, and any other parameters or insights at each state leading up to a business decision and ultimately the business outcome with any learnings._ <br>
 >_-Ryan Jarvis_
 
 <details>
@@ -30,7 +32,6 @@ The business use case for a DHICOV captures 4 generic activity states in a workf
 <br>
 ```mermaid
   flowchart LR
-
      A["Initial Case"] --> B[Technical Decision] --> C[Business Decision] --> D[Business Outcome]
 ```
 <br>
@@ -41,7 +42,7 @@ There is a common set metadata we can capture for any decision which gets rolled
 Each activity state will necessarily capture different information during a phase of the decision process. Each activity can also represent a single scenario, but more often than not in practice, we will need to capture multiple scenarios for each activity. For Example, It is common to produce a high side, most likely, and low side scenarios to express options and represent different possible outcomes.
 
 
-## 1. Initial Case
+## 2. Initial Case
 
 Some narrative?
 
@@ -104,11 +105,11 @@ The activity template parameter definition will look like:
 </details>
 
 
-## 2. Technical Decision
+## 3. Technical Decision
 
-## 3. Business Decision
+## 4. Business Decision
 
-## 4. Business Outcome
+## 5. Business Outcome
 
 ---
 
