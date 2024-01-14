@@ -2732,7 +2732,7 @@
           "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
           "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": [
@@ -3828,8 +3828,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 43575ce0.",
-        "CommitDate": "2024-01-14T08:31:18+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 52d66912.",
+        "CommitDate": "2024-01-14T12:56:27+00:00"
       }
     },
     {
@@ -5385,7 +5385,7 @@
           "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
           "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": [
@@ -6481,8 +6481,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 43575ce0.",
-        "CommitDate": "2024-01-14T08:31:18+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 52d66912.",
+        "CommitDate": "2024-01-14T12:56:27+00:00"
       }
     },
     {
@@ -7771,7 +7771,7 @@
           "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
-              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
           "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": [
@@ -8867,8 +8867,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 43575ce0.",
-        "CommitDate": "2024-01-14T08:31:18+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 52d66912.",
+        "CommitDate": "2024-01-14T12:56:27+00:00"
       }
     },
     {
