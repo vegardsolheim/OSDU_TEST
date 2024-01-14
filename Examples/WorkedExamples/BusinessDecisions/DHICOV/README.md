@@ -13,6 +13,20 @@ The Chance of Validity (COV) is the percent chance that something has for being 
 >_In order to trust a decision, we need to understand what went into it. This requires that we capture the input data, the people involved, the methods used, and any other parameters or insights at each state leading up to a business decision and ultimately the business outcome with any learnings._ <br>
 >_-Ryan Jarvis_
 
+The business use case for a DHICOV highlights the use of 4 general activity states in a simple workflow succession:
+<br>
+```mermaid
+  flowchart LR
+     A["Initial Case"] --> B[Technical Decision] --> C[Business Decision] --> D[Business Outcome]
+```
+<br>
+There is a common set metadata we can capture for any decision which gets rolled up into the business decision schema and reused. For a specific business case, there may be common metadata that we want to capture for each state. This additional metadata, because for the business case it will be reused, we capture using activity templates with key parameters. That enables us to standardize at different levels. Outside of the activity template, you can add adhoc attributes and values as well, but they may not be shared or in common with others who are using the schema and activity template. 
+<br>
+![DHICOV Activity States](./images/DHICOV_ActivityStates.png)
+<br>
+Each activity state will necessarily capture different information during a phase of the decision process. Each activity can also represent a single scenario, but more often than not in practice, we will need to capture multiple scenarios for each activity. For Example, It is common to produce a high side, most likely, and low side scenarios to express options and represent different possible outcomes.
+
+
 <details>
 
 <summary markdown="span">DHICOV Example Output</summary>
@@ -27,20 +41,6 @@ pie
   "COV" : 35
 ```
 </details>
-
-The business use case for a DHICOV captures 4 generic activity states in a workflow succession:
-<br>
-```mermaid
-  flowchart LR
-     A["Initial Case"] --> B[Technical Decision] --> C[Business Decision] --> D[Business Outcome]
-```
-<br>
-There is a common set metadata we can capture for any decision which gets rolled up into the business decision schema and reused. For a specific business case, there may be common metadata that we want to capture for each state. This additional metadata, because for the business case it will be reused, we capture using activity templates with key parameters. That enables us to standardize at different levels. Outside of the activity template, you can add adhoc attributes and values as well, but they may not be shared or in common with others who are using the schema and activity template. 
-<br>
-![DHICOV Activity States](./images/DHICOV_ActivityStates.png)
-<br>
-Each activity state will necessarily capture different information during a phase of the decision process. Each activity can also represent a single scenario, but more often than not in practice, we will need to capture multiple scenarios for each activity. For Example, It is common to produce a high side, most likely, and low side scenarios to express options and represent different possible outcomes.
-
 
 ## 2. Initial Case
 
