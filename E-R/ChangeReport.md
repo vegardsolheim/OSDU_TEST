@@ -1794,3 +1794,9 @@ Detailed report of changes _after_ [2023-11-24](./_ChangeReports/ChangeReport-20
     5. **Full revision of all PPDM curated and governed reference value lists.** PPDM resources are not replicated in 
        OSDU's GitLab. The procedure is explained in [Member GitLab resource](../ReferenceValues/Resources/PPDM/README.md). 
        [All PPDM curated reference value lists.](PPDM_Lists_Report.md)
+2. **Rock and Fluid Analysis**
+    1. [AbstractSampleProperties](./abstract/AbstractSampleProperties.1.1.0.md) - correcting an accidentally empty
+       fragment to the original intent.
+    2. [master-data--Sample](./master-data/Sample.2.1.0.md) including the corrected AbstractSampleProperties and
+       permitting [RockSampleType](./reference-data/RockSampleType.1.0.0.md) as `SampleTypeID`. For all details, see
+       the [migration document](../Guides/MigrationGuides/M23/master-data--Sample.2.0.0.md).
