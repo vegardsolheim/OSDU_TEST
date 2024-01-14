@@ -26,12 +26,25 @@ Using the business decision schema, we can capture the common set of metadata fo
 
 <summary markdown="span">Business Decision Schema Metadata <br>View an example of the common metadata used to capture a decision</summary>
 
-#Common Business Decision Schema 
 <OsduImportJSON>[Full example record for DHI COV Initial case ActivityTemplate](master-data/DHICOV_InitialCase.json#only.data.ActivityTemplateID|Parameters[3])</OsduImportJSON>
 
 ```json
-
+{
+  "data": {
+    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:DHICOV_InitialCase_Template:",
+    "Parameters": [
+      {
+        "Title": "Predicted Reservoir Age",
+        "Index": 4,
+        "Selection": "Required Project Activity Element for DHICOV",
+        "DataObjectParameter": "namespace:reference-data-ChronoStratigraphy:GTS2020.Phanerozoic.Mesozoic.Cretaceous.LateCretaceous:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:"
+      }
+    ]
+  }
+}
 ```
+</details>
 
 For specific business use cases such as the DHICOV, there tends to be additional metadata that we want to capture for each activity state. The business decisions framework utilizes the activity template to give us the flexibility to standardize any additional metadata within an array of key parameters without having to modify the common business decisions schema. 
 
