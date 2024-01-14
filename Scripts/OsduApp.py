@@ -804,7 +804,6 @@ class OsduApp(wx.Frame):
             Logger.stage_info_push('Reference Value Manifests')
             arguments = self.__manifest_generator_arguments()
             ManifestGenerator(arguments)
-            self.__manifest_generator_community_compare(self.__manifest_generator_option_widgets['CommunityCompare'])
             Logger.stage_info_pop()
         if self.example_to_run.GetValue():
             Logger.stage_info_push('Examples')
@@ -1016,7 +1015,7 @@ class OsduApp(wx.Frame):
             args = ManifestGenerator.external_arguments()
             args.report_community = path
             ManifestGenerator(args)
-            result = f'Output to the following JSON file:\n{ManifestGenerator.CHANGE_DETAILS_PATH}.'
+            result = ManifestGenerator.CHANGE_REPORT
             Logger.stage_info_pop()
         else:
             result = 'No comparison possible. No path to the "Local OSDU Community Mirror Repository" selected.'
