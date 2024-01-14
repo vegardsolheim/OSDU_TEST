@@ -245,8 +245,13 @@ Each activity can also represent a single scenario, but more often than not in p
 
 
 ## 2. Initial Case
+Gather data and observations; Create a baseline with parameters.
 
-Some narrative?
+
+<br>
+![DHICOV Initial Case Item](./images/InitialCaseWorkflowItem.png)
+<br>
+
 
 In the expandable section below, please find one of the DHICOV specific parameters called out. This may be an ad-hoc
 parameter recording, or, as in this case, a parameter also declared in the activity template.
