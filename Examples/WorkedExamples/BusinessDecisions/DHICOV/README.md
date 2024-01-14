@@ -338,7 +338,7 @@ As the workflow for DHI COV contiues, there are certain steps that need to be ta
 - Score: Rate DHI attributes, Expectations, Confidence 
 
 <br>
-![DHICOV Initial Case Item](./images/StepsTowardTechnicalDecision.png)
+![DHICOV Technical Steps](./images/StepsTowardTechnicalDecision.png)
 <br>
 <br>
 
@@ -354,8 +354,7 @@ Here are a list of some unique metadata for the technical decision:
 After we have all the data necessary for a decision, we integrate it and decide, and share the results.
 
 <br>
-![DHICOV Initial Case Item](./images/IntegrateResultsDecide.png
-)
+![DHICOV Integrate Results](./images/IntegrateResultsDecide.png)
 <br>
 
 ## 4. Business Decision
