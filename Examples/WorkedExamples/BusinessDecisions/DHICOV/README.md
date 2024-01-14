@@ -20,11 +20,45 @@ The business use case for a DHICOV highlights the use of 4 general activity stat
      A["Initial Case"] --> B[Technical Decision] --> C[Business Decision] --> D[Business Outcome]
 ```
 <br>
-There is a common set metadata we can capture for any decision which gets rolled up into the business decision schema and reused. For a specific business case, there may be common metadata that we want to capture for each state. This additional metadata, because for the business case it will be reused, we capture using activity templates with key parameters. That enables us to standardize at different levels. Outside of the activity template, you can add adhoc attributes and values as well, but they may not be shared or in common with others who are using the schema and activity template. 
+Using the business decision schema, we can capture the common set metadata for any decision. 
+
+<details>
+
+<summary markdown="span">Business Decision Schema Metadata <br>View an example of the common metadata used to capture a decision</summary>
+
+#Common Business Decision Schema 
+<OsduImportJSON>[Full example record for DHI COV Initial case ActivityTemplate](master-data/DHICOV_InitialCase.json#only.data.ActivityTemplateID|Parameters[3])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:DHICOV_InitialCase_Template:",
+    "Parameters": [
+      {
+        "Title": "Predicted Reservoir Age",
+        "Index": 4,
+        "Selection": "Required Project Activity Element for DHICOV",
+        "DataObjectParameter": "namespace:reference-data-ChronoStratigraphy:GTS2020.Phanerozoic.Mesozoic.Cretaceous.LateCretaceous:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:"
+      }
+    ]
+  }
+}
+```
+
+For specific business use cases such as the DHICOV, there tends to be additional metadata that we want to capture for each activity state. The business decisions framework utilizes the activity template to give us the flexibility to standardize any additional metadata within an array of key parameters without having to modify the common business decisions schema. 
+
+
+
+Below is an example of how each activity state of the DHICOV contains a common set of standard metadata available in the schema, as well as a custom list of key parameters unique to each activity state.
+ 
 <br>
 ![DHICOV Activity States](./images/DHICOV_ActivityStates.png)
 <br>
-Each activity state will necessarily capture different information during a phase of the decision process. Each activity can also represent a single scenario, but more often than not in practice, we will need to capture multiple scenarios for each activity. For Example, It is common to produce a high side, most likely, and low side scenarios to express options and represent different possible outcomes.
+
+Each activity state will necessarily capture different information during a phase of the decision process stored as seperate JSON files. 
+
+Each activity can also represent a single scenario, but more often than not in practice, we will need to capture multiple scenarios for each activity. For Example, It is common to produce a high side, most likely, and low side scenarios to express options and represent different possible outcomes.
 
 
 <details>
