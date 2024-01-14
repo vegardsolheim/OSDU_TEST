@@ -1057,6 +1057,7 @@ class Report(object):
         Report.ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
         Report.__DOMAIN_ASSOC = EntityDomainAssignments()
 
-
-if __name__ == '__main__':
-    Report.create_e_r_readme()
+    @staticmethod
+    def check_missing_domain_assignments():
+        if message := Report.__DOMAIN_ASSOC.report_entities_missing_domain_assignments():
+            Logger.log_error_or_warning(message)
