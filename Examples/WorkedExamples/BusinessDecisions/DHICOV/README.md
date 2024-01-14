@@ -261,15 +261,15 @@ Gather data and observations; Create a baseline with parameters.
 <br>
 
 Here are a list of unique metadata for the initial case:
-  Seismic Interpreter
-  Expected AVO Class
-  Prospect Type
-  Predicted Reservoir Age
-  Pre-drill column height
-  Reservoir Thickness
-  Reservoir Top Depth
-  Reservoir Base Depth
-  Water Depth 
+  - Seismic Interpreter
+  - Expected AVO Class
+  - Prospect Type
+  - Predicted Reservoir Age
+  - Pre-drill column height
+  - Reservoir Thickness
+  - Reservoir Top Depth
+  - Reservoir Base Depth
+  - Water Depth 
 
 In the expandable section below, you can see what the Predicted Reservoir Age looks like as a key parameter declared in the activity template. 
 
