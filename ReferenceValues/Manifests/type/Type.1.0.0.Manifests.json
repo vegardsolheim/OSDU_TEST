@@ -10038,10 +10038,10 @@
       },
       "data": {
         "Name": "MudTracerType",
-        "Description": "Enter a meaningful description for MudTracerType.",
+        "Description": "A mud-additive with a unique signature or traceability to help understand mud-movement and/or contamination in subsequent rock, fluid, and subsurface tests.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/MudTracerType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--MudTracerType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/MudTracerType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--MudTracerType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
