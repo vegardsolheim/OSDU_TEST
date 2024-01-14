@@ -39,6 +39,15 @@ pie
 >_In order to trust a decision, we need to understand what went into it. This requires that we capture the input data, the people involved, the methods used, and any other parameters or insights at each state leading up to a business decision and ultimately the business outcome with any learnings._ <br>
 >_-Ryan Jarvis_
 
+<details>
+
+<summary markdown="span">Trusted Business Decisions</summary>
+Only when we tie collections of trusted data to business decisions and capture that context historically do we get what we need to make better decisions." 
+<br>
+![DHICOV Activity States](./images/TrustedBusinessDecisions.png)
+<br>
+</details>
+
 The business use case for a DHICOV highlights the use of 4 general activity states in a simple workflow succession:
 <br>
 ```mermaid
@@ -265,9 +274,9 @@ In the expandable section below, you can see what the Predicted Reservoir Age lo
 
 <details>
 
-<summary markdown="span">Relationship to ActivityTemplate,<br>Parameter Example, Initial Case, "Predicted Reservoir Age</summary>
+<summary markdown="span">Relationship to Activity,<br>Parameter Example, Initial Case, "Predicted Reservoir Age" </summary>
 
-<OsduImportJSON>[Full example record for DHI COV Initial case ActivityTemplate](master-data/DHICOV_InitialCase.json#only.data.ActivityTemplateID|Parameters[3])</OsduImportJSON>
+<OsduImportJSON>[Full example record for DHI COV Initial case](master-data/DHICOV_InitialCase.json#only.data.ActivityTemplateID|Parameters[3])</OsduImportJSON>
 
 ```json
 {
