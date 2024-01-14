@@ -1098,6 +1098,12 @@
     "LastCommitDate": "2022-01-13T17:47:11+01:00"
   },
   {
+    "kind": "reference-data--MudTracerType:1.0.1",
+    "Key": "MudTracerType.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/MudTracerType.1.0.1.json",
+    "LastCommitDate": "2024-01-11T09:22:27+00:00"
+  },
+  {
     "kind": "reference-data--OAuth2FlowType:1.0.0",
     "Key": "OAuth2FlowType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/OAuth2FlowType.1.0.0.json",
@@ -1713,13 +1719,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2023-12-22T05:33:59+00:00"
+    "LastCommitDate": "2024-01-11T09:22:27+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2023-12-22T05:33:59+00:00"
+    "LastCommitDate": "2024-01-11T09:22:27+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2337,6 +2343,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2023-12-22T05:33:59+00:00"
+    "LastCommitDate": "2024-01-03T12:25:42+00:00"
   }
 ]
