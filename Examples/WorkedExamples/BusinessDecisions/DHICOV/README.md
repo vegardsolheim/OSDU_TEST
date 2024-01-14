@@ -8,7 +8,7 @@ A direct hydrocarbon indicator (DHI) is a seismic anomaly that suggests the pres
 
 The Chance of Validity (COV) is the percent chance that something has for being valid or realistic. In this case, the DHI COV is a percent chance that the seismic response is able to depict accurately the trapped hydrocarbons in the subsurface rocks. 
 
->_In order to trust a decision, the input data, the people involved, the methods used, and any other parameters or insights should be captured at each signifiant state leading up to a business decision and ultimately until we capture the business outcome with any potential learnings._ <br>
+>_In order to trust a decision, we need to understand it. This requires that we capture the input data, the people involved, the methods used, and any other parameters or insights at each state leading up to a business decision and ultimately the business outcome with any learnings._ <br>
 >_-Ryan Jarvis_
 
 <details>
@@ -33,7 +33,9 @@ The business use case for a DHICOV captures 4 generic activity states in a workf
 
      A["Initial Case"] --> B[Technical Decision] --> C[Business Decision] --> D[Business Outcome]
 ```
-Each activity state captures different information during a phase of the decision process. Each activity could represent a single scenario, but more often each activity may have multiple scenarios or states of that activity associated with it. It is common to produce a high side, most likely, and low side scenarios to express options and represent different possible outcomes.
+There is a common set metadata we can capture for any decision which gets rolled up into the business decision schema and reused. For a specific business case, there may be common metadata that we want to capture for each state. This additional metadata, because for the business case it will be reused, we capture using activity templates with key parameters. That enables us to standardize at different levels. Outside of the activity template, you can add adhoc attributes and values as well, but they may not be shared or in common with others who are using the schema and activity template. 
+
+Each activity state will necessarily capture different information during a phase of the decision process. Each activity represents a single scenario, and more often than not in practice, we may have multiple scenarios to capture for each activity. It is common to produce a high side, most likely, and low side scenarios to express options and represent different possible outcomes.
 
 
 ## 1. Initial Case
