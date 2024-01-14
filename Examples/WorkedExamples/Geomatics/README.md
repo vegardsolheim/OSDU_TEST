@@ -81,7 +81,7 @@ record `id`s do however follow an OSDU standard, which is defined in the Schema 
 
 # Geo-Spatial Representation
 
-OSDU's standard representation of geo-spatial data is
+OSDU's standard representation of geospatial data is
 [`AbstractSpatialLocation`](../../../E-R/abstract/AbstractSpatialLocation.1.0.0.md). It relies on GeoJSON and
 GeoJSON-like schemas capable of holding
 
@@ -114,18 +114,21 @@ published [GeoJSON schema](https://geojson.org/schema/FeatureCollection.json).
 GeoJSON is WGS 84 _**only**_. To overcome this limitation and disambiguate the data structure from GeoJSON a copy of
 GeoJSON has been defined as
 [`AbstractAnyCrsFeatureCollection`](../../../E-R/abstract/AbstractAnyCrsFeatureCollection.1.0.0.md).
-The alterations are:
+The additional properties, critical to the CRS converter are:
 
-1. `AbstractAnyCrsFeatureCollection.persistableReferenceCRS` contains the complete, self-contained, engine-consumable
-   CRS. There is a sibling
-   `CoordinateReferenceSystemID`, which represents the catalog reference.
-2. optional `AbstractAnyCrsFeatureCollection.persistableReferenceVerticalCRS`
-   referring to an explicit vertical CRS avoiding the creating of CompoundCRS. There is a
-   sibling `VerticalCoordinateReferenceSystemID`, which represents the catalog reference for the optional VerticalCRS
-   ID.
-3. `AbstractAnyCrsFeatureCollection.persistableReferenceUnitZ` for an optional definition of the third coordinate's unit
-   if only a 2D CRS is provided.
-4. Disambiguated values for the geometry types:
+1. `CoordinateReferenceSystemID` contains the CRS catalog reference, which determines the context of the numbers in
+   the `AnyCrsFeature` type elements.
+2. `persistableReferenceCRS` contains the complete, self-contained, engine-consumable
+   CRS description. It is a sibling to `CoordinateReferenceSystemID` If both properties are populated, 
+   `CoordinateReferenceSystemID` is preferred by the CRS converter.
+3. optional `VerticalCoordinateReferenceSystemID`, strongly recommended for 3D coordinates, a reference to a VerticalCRS
+   in the CRS catalog.
+4. optional `persistableReferenceVerticalCRS` referring to an explicit, self-contained vertical CRS description. It is a
+   sibling to `VerticalCoordinateReferenceSystemID`.
+5. optional `persistableReferenceUnitZ` for an optional definition of the third coordinate's unit. It is required for 
+   3D coordinates **not** associated with a vertical CRS. In that case the vertical reference is assumed to be mean sea 
+   level (MSL).
+6. Disambiguated values for the geometry types:
     * `AnyCrsPoint`
     * `AnyCrsMultiPoint`
     * `AnyCrsLineString`
@@ -135,9 +138,10 @@ The alterations are:
 
 [&rarr; Back to Table of Contents](#TOC)
 
-# Geodesy API (Engine)
+# CRS Conversion API (Engine)
 
-The Geodesy API (powered by [Apache SIS](https://sis.apache.org/)) accepts coordinate reference system definitions as
+The CRS Conversion API (powered by [Apache SIS](https://sis.apache.org/)) accepts coordinate reference system 
+definitions as either
 
 1. references to records of the CoordinateReferenceSystem catalog (by value of a related, un-versioned CRS record `id`,
    i.e., `id` with trailing colon), or
@@ -157,6 +161,9 @@ The [CRS Conversion Service](https://community.opengroup.org/osdu/platform/syste
 * [v2 spec](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service/-/blob/master/docs/v2/api_spec/crs_converter_openapi.json) (deprecated)
 * [v3 spec](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service/-/blob/master/docs/v3/api_spec/crs_converter_openapi.json)
 * [v4 spec](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service/-/blob/master/docs/v4/api_spec/crs_converter_openapi.json) (enhanced convertTrajectory)
+
+The CRS Converter API links are provided for convenience. Please check the latest published version in the 
+[CRS Conversion repository](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service).
 
 1. Point conversion `/convert` (v3)
 2. GeoJSON `AbstractAnyCrsFeatureCollection` &harr; `AbstractFeatureCollection`
