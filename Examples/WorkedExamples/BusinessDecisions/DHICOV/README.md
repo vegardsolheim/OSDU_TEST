@@ -260,7 +260,7 @@ Gather data and observations; Create a baseline with parameters.
 ![DHICOV Initial Case Item](./images/InitialCaseWorkflowItem.png)
 <br>
 
-Here are a list of unique metadata for the initial case:
+Here are a list of some unique metadata for the initial case:
   - Seismic Interpreter
   - Expected AVO Class
   - Prospect Type
@@ -331,13 +331,13 @@ The activity template parameter definition will look like:
 
 ## 3. Technical Decision
 
-As the workflow for DHI COV contiues, there are certain steps that need to be taken in order to make a technical decision. The technical decision is what score to give the data for DHICOV.
+As the workflow for DHI COV contiues, there are certain steps that need to be taken in order to make be prepared for a technical decision. One of the critical pieces of the technical decision is deciding as a group what DHICOV score or rating to give the prospect.
 
 <br>
 ![DHICOV Initial Case Item](./images/StepsTowardTechnicalDecision.png)
 <br>
 
-Here are a list of unique metadata for the technical decision:
+Here are a list of some unique metadata for the technical decision:
 - Pre-Drill Interpreters
 - Geophysical Analyst
 - Rating Meeting Attendees
@@ -346,8 +346,32 @@ Here are a list of unique metadata for the technical decision:
 - DHI COV
 - GCOS
 
+After we have all the data necessary for a decision, we integrate it and decide, and share the results.
+
+<br>
+![DHICOV Initial Case Item](./images/IntegrateResultsDecide.png
+)
+<br>
 
 ## 4. Business Decision
+
+Here are a list of some unique metadata for the business decision:
+
+- Lead Geologist
+- Lead Engineer
+- Decision to Drill
+- Drill Meeting Attendees
+- Management Decision
+- ECOS
+
+
+After we have all the data necessary for a decision, we integrate it and decide, and share the results.
+
+<br>
+![DHICOV Initial Case Item](./images/IntegrateResultsDecide.png
+)
+<br>
+
 
 ## 5. Business Outcome
 
