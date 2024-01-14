@@ -27,7 +27,7 @@ pie
 </details>
 
 The business use case for a DHICOV captures 4 generic activity states in a workflow succession:
-
+<br>
 ```mermaid
   flowchart LR
 
