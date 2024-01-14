@@ -56,7 +56,7 @@ The business use case for a DHICOV highlights the use of 4 general activity stat
 ```
 <br>
 Using the business decision schema, we can capture the common set of metadata for any decision. 
-
+<br>
 <details>
 
 <summary markdown="span">Business Decision Schema Metadata <br>View an example of the common metadata used to capture a decision</summary>
