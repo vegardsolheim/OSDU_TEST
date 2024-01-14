@@ -26,8 +26,181 @@ Using the business decision schema, we can capture the common set of metadata fo
 
 <summary markdown="span">Business Decision Schema Metadata <br>View an example of the common metadata used to capture a decision</summary>
 
-<OsduImportJSON>[Full example record for DHI COV Initial case ActivityTemplate](master-data/DHICOV_InitialCase.json#only.data.ActivityTemplateID|Parameters[3])</OsduImportJSON>
+<OsduImportJSON>[Full example record for DHI COV Initial case](master-data/DHICOV_InitialCase.json)</OsduImportJSON>
 
+```json
+{
+  "data": {
+    "Name": "DHICOV_NorthAmericaGOM_InitialCase",
+     "DecisionOwners": [
+      {
+        "UserProfileID": "namespace:master-data--UserProfile:MikeTheManager:"
+      }
+    ],
+    "DecisionMakers": [
+      {
+        "EmailAddress": "decisionmaker@company.com",
+        "PhoneNumber": "1-555-281-5555",
+        "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
+        "DataGovernanceRoleTypeID": "namespace:reference-data--DataGovernanceRoleType:ExecutiveSponsor:",
+        "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:All:",
+        "Comment": "I make the best decisions because they are data driven!",
+        "OrganisationID": "namespace:master-data--Organisation:SomeAmazingOrganisationID:",
+        "Name": "Example Name",
+        "UserProfileID": "namespace:master-data--UserProfile:EricaExecutiveSponsor:"
+      }
+    ],
+    "Contributors": [
+      {
+        "UserProfileID": "namespace:master-data--UserProfile:JohnyPrincipal:"
+      },
+      {
+        "UserProfileID": "namespace:master-data--UserProfile:PattyChief:"
+      },
+      {
+        "UserProfileID": "namespace:master-data--UserProfile:LindaSeniorPrincipal:"
+      },
+      {
+        "UserProfileID": "namespace:master-data--UserProfile:GaryGeophysicsSME:"
+      }
+    ],
+ "DecisionQualities": {
+      "AppropriateFrame": {
+        "EvidenceAsText": "The most up to date trusted Seismic Volumes for Country X that should be used for DHI Analysis",
+        "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "Remarks": [
+          {
+            "RemarkSequenceNumber": 1,
+            "Remark": "Example Remark",
+            "RemarkSource": "Example Remark Source",
+            "RemarkDate": "2020-02-13"
+          }
+        ],
+        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
+      },
+      "DoableAlternatives": [
+        {
+          "SequenceNumber": 2,
+          "Triggers": [
+            {
+              "Condition": "Example Condition",
+              "Remarks": [
+                {
+                  "RemarkSequenceNumber": 1,
+                  "Remark": "Example Remark",
+                  "RemarkSource": "Example Remark Source",
+                  "RemarkDate": "2020-02-13"
+                }
+              ],
+              "WorkflowIDs": [
+                "namespace:master-data--ActivityTemplate:SomeUniqueActivityTemplateID:"
+              ]
+            }
+          ],
+          "EvidenceAsText": "Example Evidence as Text",
+          "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+          "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+          "Remarks": [
+            {
+              "RemarkSequenceNumber": 1,
+              "Remark": "Example Remark",
+              "RemarkSource": "Example Remark Source",
+              "RemarkDate": "2020-02-13"
+            }
+          ],
+          "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
+        }
+      ],
+      "InformationReliability": {
+        "EvidenceAsText": "Example Evidence as Text",
+        "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "Remarks": [
+          {
+            "RemarkSequenceNumber": 1,
+            "Remark": "Example Remark",
+            "RemarkSource": "Example Remark Source",
+            "RemarkDate": "2020-02-13"
+          }
+        ],
+        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
+      },
+      "TradeOffAnalysis": {
+        "EvidenceAsText": "Example Evidence as Text",
+        "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "Remarks": [
+          {
+            "RemarkSequenceNumber": 1,
+            "Remark": "Example Remark",
+            "RemarkSource": "Example Remark Source",
+            "RemarkDate": "2020-02-13"
+          }
+        ],
+        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
+      },
+      "ReasoningCorrectness": {
+        "EvidenceAsText": "Criteria as TEXT (FILL ME OUT)",
+        "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "Remarks": [
+          {
+            "RemarkSequenceNumber": 1,
+            "Remark": "Example Remark",
+            "RemarkSource": "Example Remark Source",
+            "RemarkDate": "2020-02-13"
+          }
+        ],
+        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
+      },
+      "CommitmentToAction": {
+        "EvidenceAsText": "Example Evidence as Text",
+        "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "Remarks": [
+          {
+            "RemarkSequenceNumber": 1,
+            "Remark": "Example Remark",
+            "RemarkSource": "Example Remark Source",
+            "RemarkDate": "2020-02-13"
+          }
+        ],
+        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
+      }
+    },
+    "Remarks": [
+      {
+        "RemarkSequenceNumber": 1,
+        "Remark": "Example Remark",
+        "RemarkSource": "Example Remark Source",
+        "RemarkDate": "2020-02-13"
+      }
+    ],
+    "Triggers": [
+      {
+        "Condition": "Example Condition",
+        "Remarks": [
+          {
+            "RemarkSequenceNumber": 1,
+            "Remark": "Example Remark",
+            "RemarkSource": "Example Remark Source",
+            "RemarkDate": "2020-02-13"
+          }
+        ],
+        "WorkflowIDs": [
+          "namespace:master-data--ActivityTemplate:SomeUniqueActivityTemplateID:"
+        ]
+      }
+    ],
+    "SelectedAlternativeSequenceNumber": 2,
+    "PriorActivityIDs": [
+      "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:"
+    ],
+    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:DHICOV_InitialCase_Template:",
+  }
+}
+```
 </details>
 
 For specific business use cases such as the DHICOV, there tends to be additional metadata that we want to capture for each activity state. The business decisions framework utilizes the activity template to give us the flexibility to standardize any additional metadata within an array of key parameters without having to modify the common business decisions schema. 
