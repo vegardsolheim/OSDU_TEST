@@ -782,6 +782,23 @@ class ReferenceCatalogs(object):
     IGNORE_PS = ['ID', 'AliasNameTypeID']
     #         "Source": "Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.",
     SOURCE_RE = re.compile('Workbook ([^\]]+); commit SHA ([^\]]+).')
+    VALUES = 'Values'
+    DROPPED = 'Dropped Items'
+    CHANGED = "Changed Items"
+    NEW_ONE = 'New Items'
+    COUNT = 'Count'
+    __KNOWN_ISSUES = {
+        'SchemaUpgradeSpecification': {
+            VALUES: [
+                "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--TubularAssembly:1.0.0",
+                "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--TubularComponent:1.0.0",
+                "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--TubularExternalComponent:1.0.0",
+                "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--TubularUmbilical:1.0.0",
+                "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--WellFluidsReport:1.0.0",
+                "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--WellOperationsReport:1.0.0"
+            ]
+        }
+    }
 
     def __init__(self, root=os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES)):
         self.__dependencies = ReferenceValueTypeDependencies()
@@ -803,7 +820,7 @@ class ReferenceCatalogs(object):
     def __extract_name(name_version: str) -> str:
         if matching := SemanticVersionComparison.PATTERN_RE.findall(name_version):
             matches = list(matching[0])
-            return matches[0][:-1]
+            return matches[0]
         result = [part for part in name_version.split('.') if not part.isnumeric()]
         return '.'.join(result)
 
@@ -819,11 +836,7 @@ class ReferenceCatalogs(object):
     def scan_and_compare(self):
         MigrationGuide.reset()
         merged = self.__dependencies.all_merged_manifests()
-        count = 'Count'
         values = 'Values'
-        changed = "Changed Items"
-        dropped = 'Dropped Items'
-        new_one = 'New Items'
         changes = {}
         for catalog, c_path in self.community.items():
             if catalog in merged:
@@ -836,26 +849,50 @@ class ReferenceCatalogs(object):
                 one_catalog = {}
                 for sys_id, c_record in c_records.items():
                     if sys_id not in l_records:
-                        missing = one_catalog.get(dropped, {count: 0, values: []})
-                        missing[count] += 1
+                        missing = one_catalog.get(self.DROPPED, {self.COUNT: 0, values: []})
+                        missing[self.COUNT] += 1
                         missing[values].append(sys_id)
-                        one_catalog[dropped] = missing
+                        one_catalog[self.DROPPED] = missing
                     elif not ManifestGenerator.compare_records(l_records[sys_id], c_record):
-                        chg = one_catalog.get(changed, {count: 0, values: []})
-                        chg[count] += 1
+                        chg = one_catalog.get(self.DROPPED, {self.COUNT: 0, values: []})
+                        chg[self.COUNT] += 1
                         chg[values].append(sys_id)
-                        one_catalog[changed] = chg
+                        one_catalog[self.CHANGED] = chg
                 for sys_id, l_record in l_records.items():
                     if sys_id not in c_records:
-                        added = one_catalog.get(new_one, {count: 0, values: []})
-                        added[count] += 1
+                        added = one_catalog.get(self.NEW_ONE, {self.COUNT: 0, values: []})
+                        added[self.COUNT] += 1
                         added[values].append(sys_id)
-                        one_catalog[new_one] = added
+                        one_catalog[self.NEW_ONE] = added
                 if catalog and one_catalog:
                     changes[catalog] = one_catalog
                     self.__update_migration_guides(l_path, c_path)
                 Logger.stage_info_pop()
+        self.__report(changes)
         Utility.save_json(changes, ManifestGenerator.CHANGE_DETAILS_PATH, sort_keys=True)
+
+    def __report(self, changes: dict[str, dict]):
+        lines = []
+        for key in sorted((list(changes.keys()))):
+            value = changes[key]
+            if self.DROPPED in value and value[self.DROPPED].get(self.COUNT, 0) > 0 and self.__not_known(key, value):
+                lines.append(f'   {key}, {value[self.DROPPED][self.COUNT]} dropped items')
+        if lines:
+            msg = 'Warning: Dropped reference values (consider deprecations)\n' + '\n'.join(lines) + \
+                   f'\nDetails in {ManifestGenerator.CHANGE_DETAILS_PATH}'
+            Logger.log_error_or_warning(msg)
+
+    def __not_known(self, key: str, value: dict[str, dict]) -> bool:
+        if key in self.__KNOWN_ISSUES:
+            known = self.__KNOWN_ISSUES[key]
+            if value[self.DROPPED][self.COUNT] == len(known.get(self.VALUES, [])):
+                current = value[self.DROPPED].get(self.VALUES, [])
+                community = known.get(self.VALUES, [])
+                ok = True
+                for i, _ in enumerate(current):
+                    ok = ok and current[i] == community[i]
+                return not ok
+        return True
 
     @staticmethod
     def __update_migration_guides(local_path: str, community_path: str):
@@ -998,6 +1035,11 @@ class ManifestGenerator(object):
                    f'Then check "Reference Values", run "Schema Generation"\n' \
                    f'- and commit the updated manifests and ReferenceValues/Manifests/README.md.'
             Logger.log_error_or_warning(warn)
+        community_ref_path = os.getenv('COMMUNITY_SCHEMA_REPO')
+        community_ref_path = os.path.join(community_ref_path, Constants.REFERENCE_VALUES) if community_ref_path \
+            else None
+        community = ReferenceCatalogs(community_ref_path)
+        community.scan_and_compare()
         Logger.report()
         RvConstants.SPELL.export()
         RvConstants.prn('Reference Value Manifest Generation Completed')
