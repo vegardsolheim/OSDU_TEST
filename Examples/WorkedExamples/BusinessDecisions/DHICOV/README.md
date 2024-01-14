@@ -351,7 +351,7 @@ Here are a list of some unique metadata for the technical decision:
 - DHI COV
 - GCOS
 
-After we have all the data necessary for a decision, we integrate it and decide, and share the results.
+After we integrate the data, we make the technical decision and share the results.
 
 <br>
 ![DHICOV Integrate Results](./images/IntegrateResultsDecide.png)
@@ -369,15 +369,27 @@ Here are a list of some unique metadata for the business decision:
 - ECOS
 
 
-After we have all the data necessary for a decision, we integrate it and decide, and share the results.
+After we integrate the financial data, we make the business decision and share the results.
 
 <br>
-![DHICOV Initial Case Item](./images/IntegrateResultsDecide.png
-)
+![DHICOV Integrate Results](./images/IntegrateResultsDecide.png)
 <br>
 
 
 ## 5. Business Outcome
+
+After the well is drilled, we need to make sure we see how we did. Did we have a geologic success? Did we have a commercial success? How well did our DHI COV workflow help us predict?
+
+Here are a list of some unique metadata for the business outcome:
+
+- Post-Drill Interpreters
+- Well Name
+- Well Operator
+- HC Present
+- DHI Validity
+- Post Drill Reservoir Age
+- Post Drill Res Thickness
+- Success
 
 ---
 
