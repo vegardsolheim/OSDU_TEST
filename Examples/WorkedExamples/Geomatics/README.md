@@ -79,10 +79,11 @@ record `id`s do however follow an OSDU standard, which is defined in the Schema 
 
 [&rarr; Back to Table of Contents](#TOC)
 
-# Geo-Spatial Representation
+# Geospatial Representation
 
 OSDU's standard representation of geospatial data is
-[`AbstractSpatialLocation`](../../../E-R/abstract/AbstractSpatialLocation.1.0.0.md). It relies on GeoJSON and
+[`AbstractSpatialLocation`](../../../E-R/abstract/AbstractSpatialLocation.1.0.0.md). It relies on 
+[**GeoJSON (IETF RFC 7946 The GeoJSON Format)**](https://www.rfc-editor.org/info/rfc7946) and
 GeoJSON-like schemas capable of holding
 
 * `Point`
