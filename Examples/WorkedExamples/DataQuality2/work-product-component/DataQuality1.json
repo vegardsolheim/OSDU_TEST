@@ -41,6 +41,12 @@
         "ResourceID": "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
       }
     ],
+    "LineageAssertions": [
+      {
+        "ID": "namespace:any-group-type--work-product-component--Activity:XxxAssessmentEnginRun-bcab6f05-d832-4b52-942e-91e508bf7053:",
+        "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
+      }
+    ],
     "IsExtendedLoad": true,
     "IsDiscoverable": true,
     "EvaluatedRecordID": "namespace:work-product-component--SampleAnalyses:53cf0bae-355b-461b-9d60-a6800d451315:",
