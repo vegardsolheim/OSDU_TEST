@@ -237,6 +237,10 @@
   "osdu:wks:master-data--Sample:2.0.0": [
     "osdu:wks:master-data--Sample:1.0.0"
   ],
+  "osdu:wks:master-data--Sample:2.1.0": [
+    "osdu:wks:master-data--Sample:1.0.0",
+    "osdu:wks:master-data--Sample:2.0.0"
+  ],
   "osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0": [
     "osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0"
   ],
@@ -465,6 +469,9 @@
   ],
   "osdu:wks:reference-data--MarkerType:1.0.1": [
     "osdu:wks:reference-data--MarkerType:1.0.0"
+  ],
+  "osdu:wks:reference-data--MudTracerType:1.0.1": [
+    "osdu:wks:reference-data--MudTracerType:1.0.0"
   ],
   "osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0": [
     "osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0"

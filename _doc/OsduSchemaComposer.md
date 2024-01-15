@@ -123,29 +123,32 @@ There are 6 phases, which can be enabled or disabled individually by checkboxes.
 
 is a button, which starts the processing. If the checkbox next to the button is
 
-1. enabled, the proposal workbooks are parsed and converted to JSON schemas or schema fragments. Serious errors cause
+1. **enabled**, the proposal workbooks are parsed and converted to JSON schemas or schema fragments. Serious errors cause
    the generation to stop. After fixing the root cause of the error, the Run Schema Generation can be restarted.
    Suspected spelling errors are reported, but also saved
    in [`osdu-spelling-error-report.txt`](../osdu-spelling-error-report.txt).
    This file excluded from `git`.
-2. disabled, the schema generation is skipped (to be used when Worked Examples are created/worked on).
+2. **disabled**, the schema generation is skipped (to be used when Worked Examples are created/worked on).
 
 ### 2. Reference Values
 
 If the checkbox next to the label is
 
-1. enabled, then the [controls](#3-reference-values-controls) determine whether only changed or all workbooks are
-   parsed, converted into manifests, and whether an integrity test is executed.
-2. disabled, then no manifests are updated or tested.
+1. **enabled**, then the [controls](#3-reference-values-controls) determine whether only changed or all workbooks are
+   parsed, converted into manifests, and whether an integrity test is executed.<br>
+   In any case, if a valid local community repo clone is specified, the current reference values are checked for
+   changes. The script reports reference value types with dropped values as warning. Details about added and changed
+   values are available in [ChangeDetails.json](../ReferenceValues/CompareToArea/ChangeDetails.json).
+2. **disabled**, then no manifests are updated or tested.
 
 ### 3. Examples
 
 If the checkbox next to the label is
 
-1. enabled, then the worked examples are validated against the schema defined in the `kind` and the auto-generated
+1. **enabled**, then the worked examples are validated against the schema defined in the `kind` and the auto-generated
    examples are produced. Detailed documentation in [Examples.md](Examples.md), which can also be run from the command
    line.
-2. disabled, then the example validation/creation is skipped. This is useful in the early phases of the schema
+2. **disabled**, then the example validation/creation is skipped. This is useful in the early phases of the schema
    proposal work.
 
 Two additional checkboxes control whether to
@@ -160,26 +163,27 @@ created for new schemas, which have not been published to the OSDU mirror site (
 
 If the checkbox next to the label is
 
-1. enabled, then the individual schema documentation pages, the links to examples, worked examples and migration
-   guides are updated. More details in [ErAnalyzer.md](ErAnalyzer.md), which can also be run via command line.
-2. disabled, then this step is skipped.
+1. **enabled**, then the individual schema documentation pages, the links to examples, worked examples and migration
+   guides are updated. More details in [ErAnalyzer.md](ErAnalyzer.md), which can also be run via command line.<br>
+   Missing entity-domain associations are reported as warning.
+2. **disabled**, then this step is skipped.
 
 ### 5. Guides/JSON Injection
 
 If the checkbox next to the label is
 
-1. enabled, then the Schema Usage Guide is updated (potentially renumbering chapters), the glossary is re-built and
+1. **enabled**, then the Schema Usage Guide is updated (potentially renumbering chapters), the glossary is re-built and
    JSON schema or record fragments are inserted from example records (which have been validated(!) in step 2).
-2. disabled, then this step is skipped (This is appropriate if no changes occur in the examples or Usage Guide).
+2. **disabled**, then this step is skipped (This is appropriate if no changes occur in the examples or Usage Guide).
 
 ### 6. Schema Upgrades
 
-1. If the checkbox is enabled then
+1. If the checkbox is **enabled** then
     1. default schema upgrade resources are created if they do not exist (JOLT instructions to change the record kind to
        the next version). Manually overwritten JOLT instructions are kept;
     2. the schema update resources are tested and the resulting upgraded record is validated against the (new) schema.
     3. Reference-value look-up tables are created for lists, which contain deprecated values and superseded values.
-2. If disabled, then this step is skipped.
+2. If **disabled**, then this step is skipped.
 
 ---
 
@@ -190,6 +194,7 @@ run `python Examples.py -v <file-to-validate.json>`.
 Back to the [TOC](#TOC)
 
 # Menubar 
+
 ## Functions
 
 ![OsduSchemaComposer App Functions](_illustrations/OsduSchemaComposer-Functions.png)

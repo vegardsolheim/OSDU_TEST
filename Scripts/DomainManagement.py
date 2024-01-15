@@ -119,6 +119,7 @@ class DomainAssignment(object):
 
 
 class EntityDomainAssignments(object):
+    DOMAIN_REGISTRY = os.path.join('_doc', '_Domain', 'Domains-and-datatypes-Registry.csv')
     __GT = 'group-type'
     __NM = 'EntityType'
     __ST = 'Status'
@@ -137,7 +138,7 @@ class EntityDomainAssignments(object):
     __BACK_TO_TOC = ['', '[Back to TOC](#TOC)', '', '---']
 
     def __init__(self):
-        path = os.path.join(Constants.SCHEMA_ROOT, '_doc', '_Domain', 'Domains-and-datatypes-Registry.csv')
+        path = os.path.join(Constants.SCHEMA_ROOT, self.DOMAIN_REGISTRY)
         self.__path = path
         self.ok = os.path.isfile(self.__path)
         self.__extensions = []
@@ -357,6 +358,18 @@ class EntityDomainAssignments(object):
             if key in self.__active_entities_list:
                 n_da[key] = domain_assignment
         self.__domain_assignments = n_da
+
+    def report_entities_missing_domain_assignments(self) -> str:
+        self.__augment_entity_list()
+        missing = []
+        for key, domain_assignment in self.__domain_assignments.items():
+            what = domain_assignment.data_domain()
+            if not domain_assignment.data_domain():
+                missing.append(key)
+        if missing:
+            lbr = '\n'
+            return f"Warning: Missing Domain Assignment in {self.DOMAIN_REGISTRY} for{lbr}{lbr.join(missing)}"
+        return ''
 
 
 class DomainDescriptions(object):
