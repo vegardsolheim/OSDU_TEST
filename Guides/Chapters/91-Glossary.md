@@ -1134,7 +1134,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _Schema Usage Guide:_ [8.3 GeoContexts](08-GeographicEntities.md#83-geocontexts), [Appendix E.1.3 GeoContexts](94-KnownIssues.md#appendix-e13-geocontexts)   <br>&rarr; _OSDU types/schemas:_ [AbstractGeoContext](../../E-R/abstract/AbstractGeoContext.1.0.0.md), [AbstractMaster](../../E-R/abstract/AbstractMaster.1.2.0.md), [AbstractWorkProductComponent](../../E-R/abstract/AbstractWorkProductComponent.1.1.0.md)
 <a name="Geo-Label-Set"></a>
 * **Geo Label Set**<br>
-  (OSDU entity type **GeoLabelSet** in group-type work-product-component) Description: _Missing description for GeoLabelSet_<br>
+  (OSDU entity type **GeoLabelSet** in group-type work-product-component) Description: _This WPC serves as a placeholder for consolidating summarised geological information related to a master entity, which could be a reservoir, reservoir segment, stratigraphic unit, prospect, etc. Instances of this may include specifying characteristics like the average porosity of reservoir "A" at 20%, the average initial reservoir pressure for reservoir segment "B-20" at 8000 psi, or identifying the predominant deposition environment of the stratigraphic unit "Chalk Group" as marine shallow. These properties may have been identified through various methods, including measurement, interpretation, estimation, and the collection of data from reports or received data packages._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--GeoLabelSet](../../E-R/work-product-component/GeoLabelSet.1.0.0.md)
 <a name="Geo-Label-Type"></a>
 * **Geo Label Type**<br>
