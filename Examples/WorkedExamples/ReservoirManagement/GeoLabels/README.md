@@ -13,8 +13,8 @@ The following diagram shows the main relationships specific to
 |:-------------------------------------------:|
 |    Entity Relationships for GeoLabelSet     |
 
-* A GeoLabelSet 'labels' master-data entities of type Basin, Field, Reservoir, ReservoirSegment, Well, Wellbore
-  via `LabelledEntityID`.
+* A GeoLabelSet 'labels' master-data entities of type Basin, Field, Prospect, Reservoir, ReservoirSegment, Well, 
+  Wellbore via `LabelledEntityID`.
 * A GeoLabelSet aggregates labels by means of the embedded array of
   [AbstractLabelAndValue](../../../../E-R/abstract/AbstractLabelAndValue.1.0.0.md).
   * An individual label is identified by the `GeoLabelTypeID`.
