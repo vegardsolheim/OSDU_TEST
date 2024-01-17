@@ -8,7 +8,7 @@ A direct hydrocarbon indicator (DHI) is a seismic anomaly that suggests the pres
 
 The Chance of Validity (COV) is the percent chance that something has for being valid or realistic. In this case, the DHI COV is a percent chance that the seismic response is able to depict accurately the trapped hydrocarbons in the subsurface. 
 
-The DHICOV is a standard process that many operators go through to help the business decision process to drill a prospect. The general workflow is depicted below in general and begins with forming an initial case with the available data and observations.
+The DHICOV is a standard process that many operators go through to help the business make the decision to drill a prospect or not. The general workflow is depicted below in general and begins with forming an initial case with the available data and observations.
 
 <details>
 
