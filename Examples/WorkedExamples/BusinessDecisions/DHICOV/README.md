@@ -275,7 +275,7 @@ For specific business use cases such as the DHICOV, there tends to be additional
 
 
 
-Below is an example of how each activity state of the DHICOV contains a common set of standard metadata available in the schema, as well as a custom list of key parameters unique to each activity state.
+Below is an example of how each activity state of the DHICOV contains a common set of standard metadata available in the schema, as well as a custom list of key parameters unique to each activity state. [View the DHICOV Spreadsheet](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/core-concepts/docs/-/blob/master/Design%20Documents/BusinessDecisions/SeismicDHICOV_BusinessDecisionV2.xlsx)
  
 <br>
 ![DHICOV Activity States](./images/DHICOV_ActivityStates.png)
