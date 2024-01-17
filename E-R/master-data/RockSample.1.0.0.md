@@ -8,6 +8,7 @@
 A rock sample retrieved from an outcrop or Well.  It can be core, sample cut from core, cutting, outcrop, slide etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--RockSample:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--RockSample:1.1.0`](RockSample.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--RockSample:1.0.0` &rarr; `osdu:wks:master-data--RockSample:1.1.0`](../../Guides/MigrationGuides/M19/master-data--RockSample.1.0.0.md)
@@ -190,7 +191,7 @@ A rock sample retrieved from an outcrop or Well.  It can be core, sample cut fro
 |data.IsPlugCleaned| |boolean|optional|Is Plug Cleaned|For sample plugs: a flag indicating whether the plug has been cleaned. More details in the associated RockSampleAnalysis.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AreCuttingsWashedAndDried| |boolean|optional|Are Cuttings Washed and Dried|For cuttings: a flag indication whether the cuttings were washed and dried. More details in the associated RockSampleAnalysis.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.PreservationTypeID<br> &rarr; [CorePreservationType](../reference-data/CorePreservationType.1.0.1.md)| |string|optional|Preservation Type ID|The kind of preservation applied to this sample.|<code>^[\w\-\.]+:reference-data\-\-CorePreservationType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CorePreservationType](../reference-data/CorePreservationType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SampleOrientationID<br> &rarr; [SampleOrientationType](../reference-data/SampleOrientationType.1.0.0.md)| |string|optional|Sample Orientation ID|The kind of orientation of this sample with respect to the bedding or drilling direction. Typical values are Horizontal, Vertical, Axial.|<code>^[\w\-\.]+:reference-data\-\-SampleOrientationType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SampleOrientationType](../reference-data/SampleOrientationType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--SampleOrientationType:Horizontal:|
+|data.SampleOrientationID<br> &rarr; [SampleOrientationType](../reference-data/SampleOrientationType.1.0.1.md)| |string|optional|Sample Orientation ID|The kind of orientation of this sample with respect to the bedding or drilling direction. Typical values are Horizontal, Vertical, Axial.|<code>^[\w\-\.]+:reference-data\-\-SampleOrientationType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SampleOrientationType](../reference-data/SampleOrientationType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--SampleOrientationType:Horizontal:|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

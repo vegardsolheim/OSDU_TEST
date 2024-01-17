@@ -8,6 +8,7 @@
 Violations of license conditions may have serious consequences, including penalties or suspension or revocation of the license.  Any condition may be violated, and the regulator may provide notice to the address for service that the violation must be remedied. These processes are complex, but this simplified subset of attributes allows basic information to be captured.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWellLicenseViolation:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M22, tag v0.25.1
 * Link to &rarr; Proposal workbook [AbstractWellLicenseViolation.1.0.0.xlsx](../../Proposals/abstract/AbstractWellLicenseViolation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractWellLicenseViolation.1.0.0.json](../../Authoring/abstract/AbstractWellLicenseViolation.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractWellLicenseViolation.1.0.0.json](../../Generated/abstract/AbstractWellLicenseViolation.1.0.0.json)

@@ -8,6 +8,7 @@
 This entity is used to provide a mapping of external reference values to the current platform instance reference values. The scope can be global or specific to an external entity type. It can provide simple mappings or complex mappings, which maps the source value to multiple property values — well status and classification is an example for such complex mappings.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [ExternalReferenceValueMapping.1.0.0.xlsx](../../ReferenceValues/Published/ExternalReferenceValueMapping.1.0.0.xlsx)

@@ -26,8 +26,8 @@
         "Description": "The Active Condition describes a well or component that is fulfilling its Role.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellCondition.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:52:32+00:00"
       }
     },
     {
@@ -55,8 +55,8 @@
         "Description": "The Inactive Condition describes a well or component that is not fulfilling its Role.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellCondition.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:52:32+00:00"
       }
     },
     {
@@ -79,13 +79,13 @@
         ]
       },
       "data": {
-        "Name": "Inactive.Idle",
+        "Name": "Idle",
         "Code": "Inactive.Idle",
         "Description": "Idle is an intentional pause in operation that requires regulatory notification. Idle involves closing valves or shutting off pumps that are required to accomplish the Role.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellCondition.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:52:32+00:00"
       }
     },
     {
@@ -108,13 +108,13 @@
         ]
       },
       "data": {
-        "Name": "Inactive.Shut in",
+        "Name": "Shut in",
         "Code": "Inactive.Shutin",
         "Description": "Shut In is an intentional pause in operation that does not require regulatory notification. Shutting in involves closing valves or shutting off pumps that are required to accomplish the Role.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellCondition.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:52:32+00:00"
       }
     },
     {
@@ -137,13 +137,13 @@
         ]
       },
       "data": {
-        "Name": "Inactive.Abandoned",
+        "Name": "Abandoned",
         "Code": "Inactive.Abandoned",
         "Description": "The well or component is permanently incapable of fulfilling its Role.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellCondition.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:52:32+00:00"
       }
     }
   ]

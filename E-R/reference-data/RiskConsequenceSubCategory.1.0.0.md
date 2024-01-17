@@ -8,6 +8,7 @@
 References the consequence sub-category of the risk. Possible effects arising were a risk event to occur.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [RiskConsequenceSubCategory.1.0.0.xlsx](../../ReferenceValues/Published/RiskConsequenceSubCategory.1.0.0.xlsx)

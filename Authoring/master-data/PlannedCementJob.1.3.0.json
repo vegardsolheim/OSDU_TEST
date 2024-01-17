@@ -699,7 +699,8 @@
         "JobTypeID",
         "NameCementedString",
         "TubularAssemblyID",
-        "WellboreArchitectureID"
+        "WellboreArchitectureID",
+        "CementToolTubularComponentID"
       ]
     }
   ]

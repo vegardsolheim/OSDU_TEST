@@ -8,6 +8,7 @@
 Status often serves as a shortcut to summarize information derived from one or more data systems. They may also imply legal or regulatory conditions or stipulations or serve as triggers for certain kinds of obligations.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLicenseStatusClass:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellLicenseStatusClass.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseStatusClass.1.0.0.xlsx)

@@ -61,7 +61,8 @@
             "unitOfMeasureID": "osdu:reference-data--UnitOfMeasure:m:",
             "propertyNames": [
               "StartDepth",
-              "EndDepth"
+              "EndDepth",
+              "TraceLength"
             ]
           },
           {

@@ -33,7 +33,6 @@ Changes between [osdu:wks:reference-data--WellboreTrajectoryType:1.0.0](../../..
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook WellboreTrajectoryType.1.0.0.xlsx](../../../ReferenceValues/Published/WellboreTrajectoryType.1.0.0.xlsx)
 * [Manifest record WellboreTrajectoryType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/WellboreTrajectoryType.1.0.0.json)
 
 [Back to TOC](#TOC)

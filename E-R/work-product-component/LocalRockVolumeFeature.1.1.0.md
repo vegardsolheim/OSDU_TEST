@@ -8,6 +8,7 @@
 A volume of rock that is identified based on some specific attribute, like its mineral content or other physical characteristic. It exists typically in the scope of a model, can be associated with a master-data--RockVolumeFeature for regional correlations.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--LocalRockVolumeFeature:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--LocalRockVolumeFeature:1.2.0`](LocalRockVolumeFeature.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--LocalRockVolumeFeature:1.1.0` &rarr; `osdu:wks:work-product-component--LocalRockVolumeFeature:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--LocalRockVolumeFeature.1.1.0.md)

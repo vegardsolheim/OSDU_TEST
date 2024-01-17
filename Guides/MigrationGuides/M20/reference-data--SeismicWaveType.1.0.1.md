@@ -33,7 +33,6 @@ Changes between [osdu:wks:reference-data--SeismicWaveType:1.0.1](../../../E-R/re
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook SeismicWaveType.1.0.1.xlsx](../../../ReferenceValues/Published/SeismicWaveType.1.0.1.xlsx)
 * [Manifest record SeismicWaveType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicWaveType.1.0.1.json)
 
 [Back to TOC](#TOC)

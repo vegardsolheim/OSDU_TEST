@@ -8,6 +8,7 @@
 A configuration record to identify a minimum, maximum and a preferred schema version for a given schema kind fragment defined by major version number, e.g., `osdu:wks:group-type--EntityType:2.`. This kind fragment is the `data.Code` and part of the `id`  of the reference-data--PreferredSchemaVersion record.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [PreferredSchemaVersion.1.0.0.xlsx](../../ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx)

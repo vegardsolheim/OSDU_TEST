@@ -8,6 +8,7 @@
 Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractReferenceType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * **Migration Guide (M10)** [`osdu:wks:AbstractReferenceType:1.0.0`](../../Guides/MigrationGuides/M10/AbstractReferenceType.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractReferenceType.1.0.0.xlsx](../../Proposals/abstract/AbstractReferenceType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractReferenceType.1.0.0.json](../../Authoring/abstract/AbstractReferenceType.1.0.0.json)
@@ -170,6 +171,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [DataGovernanceRoleType.1.0.0](../reference-data/DataGovernanceRoleType.1.0.0.md) | allOf | one |  |
 | Included by | [DataQualityRule.1.0.0](../reference-data/DataQualityRule.1.0.0.md) | allOf | one |  |
 | Included by | [DataQualityRuleSet.1.0.0](../reference-data/DataQualityRuleSet.1.0.0.md) | allOf | one |  |
+| Included by | [DataQualityRuleSet.1.0.1](../reference-data/DataQualityRuleSet.1.0.1.md) | allOf | one |  |
 | Included by | [DataQualityRuleStatus.1.0.0](../reference-data/DataQualityRuleStatus.1.0.0.md) | allOf | one |  |
 | Included by | [DataRuleDimensionType.1.0.0](../reference-data/DataRuleDimensionType.1.0.0.md) | allOf | one |  |
 | Included by | [DataRulePurposeType.1.0.0](../reference-data/DataRulePurposeType.1.0.0.md) | allOf | one |  |
@@ -276,6 +278,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [MudBaseType.1.0.0](../reference-data/MudBaseType.1.0.0.md) | allOf | one |  |
 | Included by | [MudClass.1.0.0](../reference-data/MudClass.1.0.0.md) | allOf | one |  |
 | Included by | [MudTracerType.1.0.0](../reference-data/MudTracerType.1.0.0.md) | allOf | one |  |
+| Included by | [MudTracerType.1.0.1](../reference-data/MudTracerType.1.0.1.md) | allOf | one |  |
 | Included by | [OAuth2FlowType.1.0.0](../reference-data/OAuth2FlowType.1.0.0.md) | allOf | one |  |
 | Included by | [ObjectiveType.1.0.0](../reference-data/ObjectiveType.1.0.0.md) | allOf | one |  |
 | Included by | [ObligationType.1.0.0](../reference-data/ObligationType.1.0.0.md) | allOf | one |  |
@@ -309,6 +312,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [PerforationIntervalWLSize.1.0.0](../reference-data/PerforationIntervalWLSize.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationPillType.1.0.0](../reference-data/PerforationPillType.1.0.0.md) | allOf | one |  |
 | Included by | [PermeabilityMeasurementType.1.0.0](../reference-data/PermeabilityMeasurementType.1.0.0.md) | allOf | one |  |
+| Included by | [PermeabilityMeasurementType.1.0.1](../reference-data/PermeabilityMeasurementType.1.0.1.md) | allOf | one |  |
 | Included by | [PersonnelOrganisationRole.1.0.0](../reference-data/PersonnelOrganisationRole.1.0.0.md) | allOf | one |  |
 | Included by | [PersonnelServiceType.1.0.0](../reference-data/PersonnelServiceType.1.0.0.md) | allOf | one |  |
 | Included by | [PetroleumSystemElementType.1.0.0](../reference-data/PetroleumSystemElementType.1.0.0.md) | allOf | one |  |
@@ -317,6 +321,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [PlugType.1.0.0](../reference-data/PlugType.1.0.0.md) | allOf | one |  |
 | Included by | [PlugType.1.0.1](../reference-data/PlugType.1.0.1.md) | allOf | one |  |
 | Included by | [PorosityMeasurementType.1.0.0](../reference-data/PorosityMeasurementType.1.0.0.md) | allOf | one |  |
+| Included by | [PorosityMeasurementType.1.0.1](../reference-data/PorosityMeasurementType.1.0.1.md) | allOf | one |  |
 | Included by | [PPFGContextType.1.0.0](../reference-data/PPFGContextType.1.0.0.md) | allOf | one |  |
 | Included by | [PPFGCurveFamily.1.0.0](../reference-data/PPFGCurveFamily.1.0.0.md) | allOf | one |  |
 | Included by | [PPFGCurveLithoType.1.0.0](../reference-data/PPFGCurveLithoType.1.0.0.md) | allOf | one |  |
@@ -381,6 +386,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SampleContainerServiceType.1.0.0](../reference-data/SampleContainerServiceType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleContainerType.1.0.0](../reference-data/SampleContainerType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleOrientationType.1.0.0](../reference-data/SampleOrientationType.1.0.0.md) | allOf | one |  |
+| Included by | [SampleOrientationType.1.0.1](../reference-data/SampleOrientationType.1.0.1.md) | allOf | one |  |
 | Included by | [SampleOriginType.1.0.0](../reference-data/SampleOriginType.1.0.0.md) | allOf | one |  |
 | Included by | [SamplePreparationMethod.1.0.0](../reference-data/SamplePreparationMethod.1.0.0.md) | allOf | one |  |
 | Included by | [SamplePreparationType.1.0.0](../reference-data/SamplePreparationType.1.0.0.md) | allOf | one |  |
@@ -477,6 +483,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [VelocityDirectionType.1.0.0](../reference-data/VelocityDirectionType.1.0.0.md) | allOf | one |  |
 | Included by | [VelocityDirectionType.1.0.1](../reference-data/VelocityDirectionType.1.0.1.md) | allOf | one |  |
 | Included by | [VelocityType.1.0.0](../reference-data/VelocityType.1.0.0.md) | allOf | one |  |
+| Included by | [VelocityType.1.0.1](../reference-data/VelocityType.1.0.1.md) | allOf | one |  |
 | Included by | [VerticalMeasurementPath.1.0.0](../reference-data/VerticalMeasurementPath.1.0.0.md) | allOf | one |  |
 | Included by | [VerticalMeasurementPath.1.0.1](../reference-data/VerticalMeasurementPath.1.0.1.md) | allOf | one |  |
 | Included by | [VerticalMeasurementSource.1.0.0](../reference-data/VerticalMeasurementSource.1.0.0.md) | allOf | one |  |

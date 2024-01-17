@@ -611,8 +611,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--DataQualityRule](../../E-R/reference-data/DataQualityRule.1.0.0.md)
 <a name="Data-Quality-Rule-Set"></a>
 * **Data Quality Rule Set**<br>
-  (OSDU entity type **DataQualityRuleSet** in group-type reference-data) Description: _A set of data quality rules to assess a specific aspect in the trustworthiness of data. It can_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--DataQualityRuleSet](../../E-R/reference-data/DataQualityRuleSet.1.0.0.md)
+  (OSDU entity type **DataQualityRuleSet** in group-type reference-data) Description: _A set of data quality rules to assess specific aspects of the trustworthiness of data. It can aggregate references to individual DataQualityRule records as well as other DataQualityRuleSet  records. It is not permitted to create cyclic references._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DataQualityRuleSet](../../E-R/reference-data/DataQualityRuleSet.1.0.1.md)
 <a name="Data-Quality-Rule-Status"></a>
 * **Data Quality Rule Status**<br>
   (OSDU entity type **DataQualityRuleStatus** in group-type reference-data) Description: _The status of a DataQualityRule in assessments controlling whether or not the rule is evaluated or under development._<br>
@@ -1124,6 +1124,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Generic Site**<br>
   (OSDU entity type **GenericSite** in group-type master-data) Description: _A location of interest classified by a site type, for example an outcrop, where a sample has been acquired._<br>
     &rarr; _OSDU types/schemas:_ [master-data--GenericSite](../../E-R/master-data/GenericSite.1.0.0.md)
+<a name="Geo-Context"></a>
+* **Geo Context**<br>
+  (OSDU) A standardised mechanism to associate master-data and work-product-component data records with one or many GeoPoliticalEntity, Basin, Field, Play and Prospect records.<br>
+    &rarr; _Schema Usage Guide:_ [8.3 GeoContexts](08-GeographicEntities.md#83-geocontexts), [Appendix E.1.3 GeoContexts](94-KnownIssues.md#appendix-e13-geocontexts)   <br>&rarr; _OSDU types/schemas:_ [AbstractGeoContext](../../E-R/abstract/AbstractGeoContext.1.0.0.md), [AbstractMaster](../../E-R/abstract/AbstractMaster.1.2.0.md), [AbstractWorkProductComponent](../../E-R/abstract/AbstractWorkProductComponent.1.1.0.md)
 <a name="Geo-Political-Entity"></a>
 * **Geo Political Entity**<br>
   (OSDU entity type **GeoPoliticalEntity** in group-type master-data) Description: _A named geographical area which is defined and administered by an official entity._<br>
@@ -1387,6 +1391,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Kingdom**<br>
   (GeoPoliticalEntityType) Area governed by a Kingdom-like related system. Kingdom is represented as GeoPoliticalEntityType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.1.0.md)
+<a name="Known-Issues"></a>
+* **Known Issues**<br>
+  (OSDU) Known Issues is a chapter in the appendix of the Schema Usage Guide <br>
+    &rarr; _Schema Usage Guide:_ [Appendix E Known Issues](94-KnownIssues.md#appendix-e-known-issues)
 
 Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
@@ -1566,8 +1574,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--MudClass](../../E-R/reference-data/MudClass.1.0.0.md)
 <a name="Mud-Tracer-Type"></a>
 * **Mud Tracer Type**<br>
-  (OSDU entity type **MudTracerType** in group-type reference-data) Description: _Enter a meaningful description for MudTracerType._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--MudTracerType](../../E-R/reference-data/MudTracerType.1.0.0.md)
+  (OSDU entity type **MudTracerType** in group-type reference-data) Description: _A mud-additive with a unique signature or traceability to help understand mud-movement and/or contamination in subsequent rock, fluid, and subsurface tests._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--MudTracerType](../../E-R/reference-data/MudTracerType.1.0.1.md)
 <a name="Municipality"></a>
 * **Municipality**<br>
   (GeoPoliticalEntityType) Area governed by a Municipality-like related system. Municipality is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -1779,8 +1787,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
 <a name="Permeability-Measurement-Type"></a>
 * **Permeability Measurement Type**<br>
-  (OSDU entity type **PermeabilityMeasurementType** in group-type reference-data) Description: _The kind of permeability measurement applied in, e.g., routine core analysis._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--PermeabilityMeasurementType](../../E-R/reference-data/PermeabilityMeasurementType.1.0.0.md)
+  (OSDU entity type **PermeabilityMeasurementType** in group-type reference-data) Description: _The method used in routine core analysis to measure the ability of gas or fluid to flow through a sample._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PermeabilityMeasurementType](../../E-R/reference-data/PermeabilityMeasurementType.1.0.1.md)
 <a name="Persistable-Reference"></a>
 * **Persistable Reference**<br>
   (OSDU) A string-serialized JSON structure, which is a self-contained description of a UnitOfMeasure, CoordinateReferenceSystem, DateTime frame of reference definition. It is used in the meta[] array members. In the platform it is slowly replaced by references to UoM, CRS catalog members (reference data entity types). These in turn hold the persistable reference string once.<br>
@@ -1821,6 +1829,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Pinnacle Reef**<br>
   (ProspectType) Isolated carbonate reef in marine shale. Pinnacle Reef is represented as ProspectType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoProspectContext](../../E-R/abstract/AbstractGeoProspectContext.1.0.0.md), [master-data--Prospect](../../E-R/master-data/Prospect.1.1.0.md)
+<a name="Pitfalls"></a>
+* **Pitfalls**<br>
+  (OSDU) See the Known Issues chapter in the appendix of the Schema Usage Guide <br>
+    &rarr; _Schema Usage Guide:_ [Appendix E Known Issues](94-KnownIssues.md#appendix-e-known-issues)
 <a name="Planned-Cement-Job"></a>
 * **Planned Cement Job**<br>
   (OSDU entity type **PlannedCementJob** in group-type master-data) Description: _A single cement job description for the purpose of planning._<br>
@@ -1848,8 +1860,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--PlugType](../../E-R/reference-data/PlugType.1.0.1.md)
 <a name="Porosity-Measurement-Type"></a>
 * **Porosity Measurement Type**<br>
-  (OSDU entity type **PorosityMeasurementType** in group-type reference-data) Description: _The kind of porosity measurement applied in, e.g., routine core analysis._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--PorosityMeasurementType](../../E-R/reference-data/PorosityMeasurementType.1.0.0.md)
+  (OSDU entity type **PorosityMeasurementType** in group-type reference-data) Description: _The method of porosity measurement used to determine basic rock properties by routine core analysis (RCA) and crushed rock analysis. Not for special core analysis._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PorosityMeasurementType](../../E-R/reference-data/PorosityMeasurementType.1.0.1.md)
 <a name="Position-Order"></a>
 * **Position (Order)**<br>
   (PPDM) Position indicates the rank, sequence or order of an entity relative to other entities.
@@ -1861,6 +1873,12 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Postrift Sag Inversion**<br>
   (BasinType) Redeposition of post-rift sag deposits on margins of uplift caused by later reverse motion on one or more rift-bounding extension faults. Postrift Sag Inversion is represented as BasinType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.2.0.md)
+<a name="PPDM"></a>
+* **PPDM**<br>
+  (Standards Organisation) The PPDM Association is the not for profit, global society that enables the development of data professionals, engages them in community, and endorses a collective body of knowledge for data capability across the energy and natural resources industry. [PPDM Homepage](https://ppdm.org/ppdm).
+<a name="PPDM-Reference-Data"></a>
+* **PPDM Reference Data**<br>
+  (OSDU reference-data Records) PPDM curates and governs a number of reference value lists for OSDU. [The PPDM curated/governed lists are summarized here.](../../E-R/PPDM_Lists_Report.md)
 <a name="PPFG-Context-Type"></a>
 * **PPFG Context Type**<br>
   (OSDU entity type **PPFGContextType** in group-type reference-data) Description: _Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)_<br>
@@ -2023,6 +2041,9 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Reference Level**<br>
   (OSDU entity type **ReferenceLevel** in group-type master-data) Description: _A reference level or horizontal reference surface, which can be re-used by many other entities. The area of use is indicated by data.SpatialLocation - as a polygon or as a point if used in context of a Well or Wellbore._<br>
     &rarr; _OSDU types/schemas:_ [master-data--ReferenceLevel](../../E-R/master-data/ReferenceLevel.1.1.0.md)
+<a name="Reference-Value-Lists"></a>
+* **Reference Value Lists**<br>
+  (OSDU, PPDM) Also called pick lists - OSDU assigns many specific value lists or catalog as reference value controlled lists. All such lists belong to the reference-data group type. Some codes appear in multiple reference value lists. OSDU delivers an overview of all published reference value Code and Name for each reference-data types. The result is available in [AllReferenceValues.xlsx](../../ReferenceValues/Manifests/AllReferenceValues.xlsx). Links to the source spreadsheets and manifest resources are available in ths [README](../../ReferenceValues/Manifests/README.md).
 <a name="Reference-Value-Upgrade-Look-Up"></a>
 * **Reference Value Upgrade Look Up**<br>
   (OSDU entity type **ReferenceValueUpgradeLookUp** in group-type reference-data) Description: _ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated to a look-up table from deprecated to superseded reference values._<br>
@@ -2254,7 +2275,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Sample"></a>
 * **Sample**<br>
   (OSDU entity type **Sample** in group-type master-data) Description: _This object captures attributes of a sample/ specimen (rock or fluid) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples /specimens or derived through the application of some laboratory process on the parent sample._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--Sample](../../E-R/master-data/Sample.2.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--Sample](../../E-R/master-data/Sample.2.1.0.md)
 <a name="Sample-Acquisition-Job"></a>
 * **Sample Acquisition Job**<br>
   (OSDU entity type **SampleAcquisitionJob** in group-type master-data) Description: _This provides information about the project / job responsible for managing one or more sample acquisition events undertaken within a given period._<br>
@@ -2297,8 +2318,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--SampleContainerType](../../E-R/reference-data/SampleContainerType.1.0.0.md)
 <a name="Sample-Orientation-Type"></a>
 * **Sample Orientation Type**<br>
-  (OSDU entity type **SampleOrientationType** in group-type reference-data) Description: _The sample orientation direction, which describes the core sample's relationship to the bedding or drilling direction._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--SampleOrientationType](../../E-R/reference-data/SampleOrientationType.1.0.0.md)
+  (OSDU entity type **SampleOrientationType** in group-type reference-data) Description: _The orientation of the long axis of a rock sample, relative to the bedding in the source or to the wellbore path._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SampleOrientationType](../../E-R/reference-data/SampleOrientationType.1.0.1.md)
 <a name="Sample-Origin-Type"></a>
 * **Sample Origin Type**<br>
   (OSDU entity type **SampleOriginType** in group-type reference-data) Description: _This provides information about the type of the origin of the sample. It can be used to determine if the sample was acquired from an original source location, result of recombination, subsampling or derived from some laboratory process._<br>
@@ -2937,8 +2958,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [work-product-component--VelocityModeling](../../E-R/work-product-component/VelocityModeling.1.3.0.md)
 <a name="Velocity-Type"></a>
 * **Velocity Type**<br>
-  (OSDU entity type **VelocityType** in group-type reference-data) Description: _Name describing the statistic represented by the velocity model such as RMS, Average, Interval, Instantaneous._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--VelocityType](../../E-R/reference-data/VelocityType.1.0.0.md)
+  (OSDU entity type **VelocityType** in group-type reference-data) Description: _A descriptive term applied to a seismic velocity to indicate the type of calculation applied to the seismic data._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--VelocityType](../../E-R/reference-data/VelocityType.1.0.1.md)
 <a name="Vertical-Measurement-Path"></a>
 * **Vertical Measurement Path**<br>
   (OSDU entity type **VerticalMeasurementPath** in group-type reference-data) Description: _The type of distance of a point relative to a defined reference point._<br>

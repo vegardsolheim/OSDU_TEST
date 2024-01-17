@@ -8,6 +8,7 @@
 An additional qualifier, further detailing the LithologyType.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LithologyQualifier:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [LithologyQualifier.1.0.0.xlsx](../../ReferenceValues/Published/LithologyQualifier.1.0.0.xlsx)

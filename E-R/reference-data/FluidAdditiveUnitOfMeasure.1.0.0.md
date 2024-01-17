@@ -8,6 +8,7 @@
 Fluid Additive Unit Of Measure - Definition of the additive unit of measure.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidAdditiveUnitOfMeasure:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [FluidAdditiveUnitOfMeasure.1.0.0.xlsx](../../ReferenceValues/Published/FluidAdditiveUnitOfMeasure.1.0.0.xlsx)

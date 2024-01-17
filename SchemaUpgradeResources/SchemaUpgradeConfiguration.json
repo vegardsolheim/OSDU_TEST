@@ -237,6 +237,10 @@
   "osdu:wks:master-data--Sample:2.0.0": [
     "osdu:wks:master-data--Sample:1.0.0"
   ],
+  "osdu:wks:master-data--Sample:2.1.0": [
+    "osdu:wks:master-data--Sample:1.0.0",
+    "osdu:wks:master-data--Sample:2.0.0"
+  ],
   "osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0": [
     "osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0"
   ],
@@ -429,6 +433,9 @@
   "osdu:wks:reference-data--CorePreservationType:1.0.1": [
     "osdu:wks:reference-data--CorePreservationType:1.0.0"
   ],
+  "osdu:wks:reference-data--DataQualityRuleSet:1.0.1": [
+    "osdu:wks:reference-data--DataQualityRuleSet:1.0.0"
+  ],
   "osdu:wks:reference-data--FacetRole:1.1.0": [
     "osdu:wks:reference-data--FacetRole:1.0.0"
   ],
@@ -463,6 +470,9 @@
   "osdu:wks:reference-data--MarkerType:1.0.1": [
     "osdu:wks:reference-data--MarkerType:1.0.0"
   ],
+  "osdu:wks:reference-data--MudTracerType:1.0.1": [
+    "osdu:wks:reference-data--MudTracerType:1.0.0"
+  ],
   "osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0": [
     "osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0"
   ],
@@ -473,8 +483,14 @@
   "osdu:wks:reference-data--PerforationGunPhasingType:1.0.1": [
     "osdu:wks:reference-data--PerforationGunPhasingType:1.0.0"
   ],
+  "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1": [
+    "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0"
+  ],
   "osdu:wks:reference-data--PlugType:1.0.1": [
     "osdu:wks:reference-data--PlugType:1.0.0"
+  ],
+  "osdu:wks:reference-data--PorosityMeasurementType:1.0.1": [
+    "osdu:wks:reference-data--PorosityMeasurementType:1.0.0"
   ],
   "osdu:wks:reference-data--QualityDataRule:1.1.0": [
     "osdu:wks:reference-data--QualityDataRule:1.0.0"
@@ -504,6 +520,9 @@
   ],
   "osdu:wks:reference-data--RiskSubCategory:1.0.1": [
     "osdu:wks:reference-data--RiskSubCategory:1.0.0"
+  ],
+  "osdu:wks:reference-data--SampleOrientationType:1.0.1": [
+    "osdu:wks:reference-data--SampleOrientationType:1.0.0"
   ],
   "osdu:wks:reference-data--SaturationMethodType:1.0.1": [
     "osdu:wks:reference-data--SaturationMethodType:1.0.0"
@@ -556,6 +575,9 @@
   ],
   "osdu:wks:reference-data--VelocityDirectionType:1.0.1": [
     "osdu:wks:reference-data--VelocityDirectionType:1.0.0"
+  ],
+  "osdu:wks:reference-data--VelocityType:1.0.1": [
+    "osdu:wks:reference-data--VelocityType:1.0.0"
   ],
   "osdu:wks:reference-data--VerticalMeasurementPath:1.0.1": [
     "osdu:wks:reference-data--VerticalMeasurementPath:1.0.0"

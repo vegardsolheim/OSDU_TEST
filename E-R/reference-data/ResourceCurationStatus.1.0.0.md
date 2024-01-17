@@ -8,6 +8,7 @@
 Used to describe the resource curation statuses.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ResourceCurationStatus:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [ResourceCurationStatus.1.0.0.xlsx](../../ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx)

@@ -8,6 +8,7 @@
 The role of a facet, e.g. maximum threshold, cumulative, surface condition, reservoir condition, oil, water, gas, condensate.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FacetRole:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: Energistics, OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [FacetRole.1.1.0.xlsx](../../ReferenceValues/Published/FacetRole.1.1.0.xlsx)

@@ -8,6 +8,7 @@
 The wellbore marker property catalog for e.g. WellboreMarkerSet data.AvailableMarkerProperties. Similar to LogCurveType and the TrajectoryStationPropertyType which describes well-known properties (or curves or channels in an array view), which can be accessed via the Wellbore Domain Data Management Services.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--MarkerPropertyType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M9, tag v0.12.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [MarkerPropertyType.1.0.0.xlsx](../../ReferenceValues/Published/MarkerPropertyType.1.0.0.xlsx)

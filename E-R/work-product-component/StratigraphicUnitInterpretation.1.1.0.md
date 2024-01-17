@@ -8,6 +8,7 @@
 One of potentially many boundary interpretations as a single consistent description of a local boundary feature. An interpretation is subjective and very strongly tied to the intellectual activity of the project team members.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.2.0`](StratigraphicUnitInterpretation.1.2.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.3.0`](StratigraphicUnitInterpretation.1.3.0.md)

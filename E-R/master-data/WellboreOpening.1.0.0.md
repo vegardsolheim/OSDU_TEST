@@ -8,6 +8,7 @@
 A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellboreOpening:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--WellboreOpening:1.1.0`](WellboreOpening.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--WellboreOpening:1.2.0`](WellboreOpening.1.2.0.md)
 * **Migration Guide (M17)** [`osdu:wks:master-data--WellboreOpening:1.0.0` &rarr; `osdu:wks:master-data--WellboreOpening:1.1.0`](../../Guides/MigrationGuides/M17/WellboreOpening.1.0.0.md)
@@ -218,6 +219,7 @@ A measured depth range within a Wellbore that is constructed to put the Wellbore
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | ContributingWellboreOpeningIDs[] | many (as array) |  |
+| Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | ContributingWellboreOpeningIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

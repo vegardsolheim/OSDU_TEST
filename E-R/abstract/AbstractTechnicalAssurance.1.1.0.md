@@ -8,6 +8,7 @@
 Describes a record's overall suitability for general business consumption based on level of trust.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractTechnicalAssurance:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * **Superseded by** &rarr; [`osdu:wks:AbstractTechnicalAssurance:1.2.0`](AbstractTechnicalAssurance.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:AbstractTechnicalAssurance:1.1.0` &rarr; `osdu:wks:AbstractTechnicalAssurance:1.2.0`](../../Guides/MigrationGuides/M19/abstract--AbstractTechnicalAssurance.1.1.0.md)
 * **Migration Guide (M17)** [`osdu:wks:AbstractTechnicalAssurance:1.0.0` &rarr; `osdu:wks:AbstractTechnicalAssurance:1.1.0`](../../Guides/MigrationGuides/M17/AbstractTechnicalAssurance.1.0.0.md)

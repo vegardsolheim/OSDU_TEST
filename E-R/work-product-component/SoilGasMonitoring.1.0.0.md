@@ -8,6 +8,7 @@
 Soil Gas Monitoring is a type of environmental monitoring. Environment monitoring consists of tools, techniques and processes designed to observe an environment and characterise its quality for the purpose of accurately quantifying the impact an activity has on an environment. Other environmental monitoring types or techniques include air, water, contamination and erosion monitoring. And data is typically comprised of baseline and subsequent temporal data sets.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--SoilGasMonitoring:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: OSDU
 * Supported formats: `csv`, `pdf`
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--SoilGasMonitoring:1.1.0`](SoilGasMonitoring.1.1.0.md)

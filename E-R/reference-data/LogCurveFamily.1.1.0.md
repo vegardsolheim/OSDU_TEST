@@ -8,6 +8,7 @@
 LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LogCurveFamily:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [LogCurveFamily.1.1.0.xlsx](../../ReferenceValues/Published/LogCurveFamily.1.1.0.xlsx)

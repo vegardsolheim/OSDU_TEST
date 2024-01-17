@@ -8,6 +8,7 @@
 The activity abstraction included by work-product-component group-type entities, which want to expose generic 'Activity' behaviour.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWPCActivity:1.2.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * **Migration Guide (M20)** [`osdu:wks:AbstractWPCActivity:1.2.0` &rarr; `osdu:wks:AbstractWPCActivity:1.2.1`](../../Guides/MigrationGuides/M20/abstract--AbstractWPCActivity.1.2.0.md)
 * Link to &rarr; Proposal workbook [AbstractWPCActivity.1.2.1.xlsx](../../Proposals/abstract/AbstractWPCActivity.1.2.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractWPCActivity.1.2.1.json](../../Authoring/abstract/AbstractWPCActivity.1.2.1.json)

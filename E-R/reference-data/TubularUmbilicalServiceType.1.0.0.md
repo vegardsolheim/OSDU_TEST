@@ -8,6 +8,7 @@
 Used to describe the service the umbilical is designed for (such as "Standard", "H2S Sour Service",...).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularUmbilicalServiceType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [TubularUmbilicalServiceType.1.0.0.xlsx](../../ReferenceValues/Published/TubularUmbilicalServiceType.1.0.0.xlsx)
