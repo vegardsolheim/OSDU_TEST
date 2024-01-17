@@ -243,7 +243,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
     ],
     "LineageAssertions": [
       {
-        "ID": "namespace:any-group-type--work-product-component--Activity:XxxAssessmentEnginRun-bcab6f05-d832-4b52-942e-91e508bf7053:",
+        "ID": "namespace:any-group-type--work-product-component--Activity:XxxAssessmentEngineRun-bcab6f05-d832-4b52-942e-91e508bf7053:",
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
@@ -518,7 +518,7 @@ Recording activities, which last updated work-product-components is always a goo
   "data": {
     "LineageAssertions": [
       {
-        "ID": "namespace:any-group-type--work-product-component--Activity:XxxAssessmentEnginRun-bcab6f05-d832-4b52-942e-91e508bf7053:",
+        "ID": "namespace:any-group-type--work-product-component--Activity:XxxAssessmentEngineRun-bcab6f05-d832-4b52-942e-91e508bf7053:",
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ]
