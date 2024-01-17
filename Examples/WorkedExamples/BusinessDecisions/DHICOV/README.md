@@ -8,6 +8,8 @@ A direct hydrocarbon indicator (DHI) is a seismic anomaly that suggests the pres
 
 The Chance of Validity (COV) is the percent chance that something has for being valid or realistic. In this case, the DHI COV is a percent chance that the seismic response is able to depict accurately the trapped hydrocarbons in the subsurface. 
 
+The DHICOV is a standard process that many operators go through to help the business decision process to drill a prospect. The general workflow is depicted below in general and begins with forming an initial case with the available data and observations.
+
 <details>
 
 <summary markdown="span">DHICOV Workflow</summary>
@@ -234,6 +236,36 @@ Using the business decision schema, we can capture the common set of metadata fo
       "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:"
     ],
     "ActivityTemplateID": "namespace:master-data--ActivityTemplate:DHICOV_InitialCase_Template:",
+  }
+}
+```
+</details>
+
+
+<details>
+
+<summary markdown="span">DHICOV Seismic Volumes<br>For this DHICOV worked example, the main dataset is 5 seismic trace volumes with different offsets that we refer to through a persisted collection as shown below in the JSON code snippit.</summary>
+
+<OsduImportJSON>[Full example record for DHI COV Initial case](master-data/DHICOV_InitialCase.json)</OsduImportJSON>
+
+```json
+{
+ "data": {
+  "DecisionQualities": {
+      "AppropriateFrame": {
+        "EvidenceAsText": "The most up to date trusted Seismic Volumes for Country X that should be used for DHI Analysis",
+        "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "Remarks": [
+          {
+            "RemarkSequenceNumber": 1,
+            "Remark": "Example Remark",
+            "RemarkSource": "Example Remark Source",
+            "RemarkDate": "2020-02-13"
+          }
+        ],
+        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
+      },
   }
 }
 ```
