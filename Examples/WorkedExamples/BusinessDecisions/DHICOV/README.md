@@ -41,6 +41,8 @@ pie
 >_In order to trust a decision, we need to understand what went into it. This requires that we capture the input data, the people involved, the methods used, and any other parameters or insights at each state leading up to a business decision and ultimately the business outcome with any learnings._ <br>
 >_-Ryan Jarvis_
 
+
+
 <details>
 
 <summary markdown="span">Trusted Business Decisions</summary>
@@ -49,6 +51,10 @@ Only when we tie collections of trusted data to business decisions and capture t
 ![DHICOV Activity States](./images/TrustedBusinessDecisions.png)
 <br>
 </details>
+
+
+- [Technical Assurance and Business Decisions PPT](https://gitlab.opengroup.org/osdu/presentations/-/blob/master/2023%20October%20Houston%20Presentations/2023%20October%2031%20presentations/DataGovernance_TechAssurance_Oct-Nov_Houston_F2F_XOM_EPAM_ROI_FINAL.pptx?ref_type=heads)
+- [DHICOV and Technical Assurance PPT](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/core-concepts/docs/-/blob/master/Design%20Documents/BusinessDecisions/TechAssurance_into_BusinessDecisionsPart2.pptx)
 
 The business use case for a DHICOV highlights the use of 4 general activity states in a simple workflow succession:
 <br>
