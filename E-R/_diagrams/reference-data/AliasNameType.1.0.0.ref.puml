@@ -447,7 +447,7 @@ StratigraphicColumnRankUnitType  →  NameAlias[].AliasNameTypeID
 StratigraphicColumnValidityAreaType  →  NameAlias[].AliasNameTypeID
 StratigraphicRoleType  →  NameAlias[].AliasNameTypeID
 StringClass  →  NameAlias[].AliasNameTypeID
-SubjectiveAssessmentRating  →  NameAlias[].AliasNameTypeID
+SubjectiveClassificationRating  →  NameAlias[].AliasNameTypeID
 SurveyToolType  →  NameAlias[].AliasNameTypeID
 TargetShape  →  NameAlias[].AliasNameTypeID
 TargetType  →  NameAlias[].AliasNameTypeID

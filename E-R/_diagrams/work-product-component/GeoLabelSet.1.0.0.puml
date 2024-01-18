@@ -29,6 +29,7 @@ class "AnyGroupTypeObject" <<any-group-type>>
 abstract "LabelAndValues[]" <<nested array>>
 "GeoLabelSet" *-- "*" "LabelAndValues[]"
 "LabelAndValues[]" --> "1" "AnyGroupTypeObject" : "ValueAsRelatedID"
+"LabelAndValues[]" --> "*" "AnyGroupTypeObject" : "ValueAsRelatedIDs[]"
 abstract "LineageAssertions[]" <<nested array>>
 "GeoLabelSet" *-- "*" "LineageAssertions[]"
 "LineageAssertions[]" --> "1" "AnyGroupTypeObject" : "ID"
@@ -86,7 +87,7 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.GeoContexts[].GeoTypeID" → PlayType
 "data.GeoContexts[].GeoTypeID" → ProspectType
 ==
-"data.LabelAndValues[].GeoLabelTypeID" → GeoLabelType
+"data.LabelAndValues[].LabelTypeID" → GeoLabelType
 ==
 "data.LineageAssertions[].LineageRelationshipType" → LineageRelationshipType
 ==

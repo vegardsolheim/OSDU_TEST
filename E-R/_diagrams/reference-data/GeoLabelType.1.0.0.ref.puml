@@ -30,7 +30,7 @@ class "GeoLabelType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractLabelAndValue" <<abstract>> {
-GeoLabelSet  →  LabelAndValues[].GeoLabelTypeID
+GeoLabelSet  →  LabelAndValues[].LabelTypeID
 }
 }
 "Abstract" -->  "GeoLabelType"

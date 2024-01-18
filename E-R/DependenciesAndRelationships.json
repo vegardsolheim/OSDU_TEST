@@ -1756,7 +1756,7 @@
     "relations": [
       {
         "cardinality": "1",
-        "name": "GeoLabelTypeID",
+        "name": "LabelTypeID",
         "targetEntity": "GeoLabelType",
         "targetGroup": "reference-data",
         "type": "relation"
@@ -1764,6 +1764,13 @@
       {
         "cardinality": "1",
         "name": "ValueAsRelatedID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "any-group-type",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ValueAsRelatedIDs[]",
         "targetEntity": "AnyObject",
         "targetGroup": "any-group-type",
         "type": "relation"

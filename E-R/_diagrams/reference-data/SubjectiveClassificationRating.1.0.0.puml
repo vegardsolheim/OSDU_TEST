@@ -22,12 +22,12 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "SubjectiveAssessmentRating Outgoing Relationships View" <<rectangle>>
+package "SubjectiveClassificationRating Outgoing Relationships View" <<rectangle>>
 {
-class "<size:16>SubjectiveAssessmentRating</size>" as SubjectiveAssessmentRating <<reference-data>>
+class "<size:16>SubjectiveClassificationRating</size>" as SubjectiveClassificationRating <<reference-data>>
 class "Organisation" <<master-data>>
 abstract "NameAlias[]" <<nested array>>
-"SubjectiveAssessmentRating" *-- "*" "NameAlias[]"
+"SubjectiveClassificationRating" *-- "*" "NameAlias[]"
 "NameAlias[]" --> "1" "Organisation" : "DefinitionOrganisationID"
 
 class "Reference Data Relationships" <<reference-data>> {
@@ -35,8 +35,8 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.NameAlias[].AliasNameTypeID" → AliasNameType
 "data.NameAlias[].DefinitionOrganisationID" → StandardsOrganisation
 }
-"SubjectiveAssessmentRating" .up.> "Reference Data Relationships"
+"SubjectiveClassificationRating" .up.> "Reference Data Relationships"
 abstract "AbstractReferenceType" <<Abstraction>>
-"SubjectiveAssessmentRating" -right-|>  "AbstractReferenceType"
+"SubjectiveClassificationRating" -right-|>  "AbstractReferenceType"
 }
 @enduml

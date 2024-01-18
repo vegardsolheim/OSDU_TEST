@@ -107,147 +107,147 @@
     "LabelledEntityID": "{{NAMESPACE}}:master-data--ReservoirSegment:BLOCK-F-SAND-1:",
     "LabelAndValues": [
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Area:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Area:",
         "ValueAsNumber": 60.97
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalAgeName:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalAgeName:",
         "ValueAsString": "Lower Cretaceous"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalAgeID:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalAgeID:",
         "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-Chronostratigraphy:Phanerozoic.Mesozoic.Cretaceous.LowerCretaceous:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalDuration:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalDuration:",
         "ValueAsNumber": 65.3
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:ReservoirTectonicSettingTypeID:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:ReservoirTectonicSettingTypeID:",
         "ValueAsString": "{{NAMESPACE}}:reference-data--TectonicSettingType:ForelandThrustBelt:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:SealDepositionalTectonicSettingTypeID:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:SealDepositionalTectonicSettingTypeID:",
         "ValueAsString": "{{NAMESPACE}}:reference-data--TectonicSettingType:PassiveMargin:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:SourceRockDepositionalTectonicSettingTypeID:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:SourceRockDepositionalTectonicSettingTypeID:",
         "ValueAsString": "{{NAMESPACE}}:reference-data--TectonicSettingType:PassiveMargin:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:TrappingMechanismTypeID:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:TrappingMechanismTypeID:",
         "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-ReservoirTrappingMechanismType:Stratigraphic:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:ReservoirTectonicStressRegimeID:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:ReservoirTectonicStressRegimeID:",
         "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-TectonicSettingType:Extensional:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:DominantLithologyID:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:DominantLithologyID:",
         "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-LithologyType:Sedimentite.Clastic.Sandstone:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:DominantSealLithologyID:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:DominantSealLithologyID:",
         "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-LithologyType:Sedimentite.Evaporite.Salt:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:DominantSourceRockLithologyID:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:DominantSourceRockLithologyID:",
         "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-LithologyType:Sedimentite.Coal:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:PrimaryEnvironmentOfDepositionID:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:PrimaryEnvironmentOfDepositionID:",
         "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-DepositionalGrossEnvironment:ClasticDeepMarine:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:SecondaryEnvironmentOfDepositionID:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:SecondaryEnvironmentOfDepositionID:",
         "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-DepositionalSubEnvironment:LowerSlope:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:TertiaryEnvironmentOfDepositionID:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:TertiaryEnvironmentOfDepositionID:",
         "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-DepositionalSubEnvironment:StructurallyConfinedChannelComplex:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:HCTypeID:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:HCTypeID:",
         "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-WellProductType:Oil:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:HCSubTypeID:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:HCSubTypeID:",
         "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-WellProductType:Oil.Heavy:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:UnitTop.Depth.TrueVertical:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:UnitTop.Depth.TrueVertical:",
         "ValueAsNumber": 1500.0
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Thickness.Average.Gross:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Thickness.Average.Gross:",
         "ValueAsNumber": 365.76
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Hydrocarbon.Height.Total:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Hydrocarbon.Height.Total:",
         "ValueAsNumber": 150
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Gas.Height:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Gas.Height:",
         "ValueAsNumber": 100
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.Height:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.Height:",
         "ValueAsNumber": 50
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:NetToGrossRatio:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:NetToGrossRatio:",
         "ValueAsNumber": 0.67
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Temperature.Maximum:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Temperature.Maximum:",
         "ValueAsNumber": 160
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.Maturity.Average:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.Maturity.Average:",
         "ValueAsNumber": 55.48
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Average:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Average:",
         "ValueAsNumber": 0.6
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Porosity.Average:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Porosity.Average:",
         "ValueAsNumber": 25.00
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:IsFractured:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:IsFractured:",
         "ValueAsBoolean": true
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:IsOverpressured:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:IsOverpressured:",
         "ValueAsBoolean": false
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.ApiGravity:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.ApiGravity:",
         "ValueAsNumber": 9.00
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Pressure.Initial:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Pressure.Initial:",
         "ValueAsNumber": 10800
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Water.Saturation.Initial.Average:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Water.Saturation.Initial.Average:",
         "ValueAsNumber": 40
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:HydrogenSulphideContent:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:HydrogenSulphideContent:",
         "ValueAsNumber": 8.00
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:MethaneContent:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:MethaneContent:",
         "ValueAsNumber": 0.01
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:NitrogenContent:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:NitrogenContent:",
         "ValueAsNumber": 5
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:CarbonDioxideContent:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:CarbonDioxideContent:",
         "ValueAsNumber": 13.4
       }
     ]

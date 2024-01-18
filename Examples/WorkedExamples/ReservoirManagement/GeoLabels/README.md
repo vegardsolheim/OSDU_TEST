@@ -13,7 +13,7 @@ The following diagram shows the main relationships specific to
 |:-------------------------------------------:|
 |    Entity Relationships for GeoLabelSet     |
 
-* A GeoLabelSet 'labels' master-data entities of type Basin, Field, Prospect, Reservoir, ReservoirSegment, Well, 
+* A GeoLabelSet 'labels' master-data entities of type Basin, Field, Prospect, Reservoir, ReservoirSegment, Well,
   Wellbore via `LabelledEntityID`.
 * A GeoLabelSet aggregates labels by means of the embedded array of
   [AbstractLabelAndValue](../../../../E-R/abstract/AbstractLabelAndValue.1.0.0.md).
@@ -220,7 +220,7 @@ demonstrated below.
   "data": {
     "LabelAndValues": [
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Average:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Average:",
         "ValueAsNumber": 0.6
       }
     ]
@@ -241,7 +241,7 @@ demonstrated below.
   "data": {
     "LabelAndValues": [
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Minimum:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Minimum:",
         "ValueAsNumber": 0.1
       }
     ]
@@ -262,7 +262,7 @@ demonstrated below.
   "data": {
     "LabelAndValues": [
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Maximum:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Maximum:",
         "ValueAsNumber": 1.5
       }
     ]
@@ -367,7 +367,7 @@ Notice the following in the expandable section above:
   "data": {
     "LabelAndValues": [
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Area:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Area:",
         "ValueAsNumber": 60.97
       }
     ]
@@ -450,7 +450,7 @@ to the `BaseForConversion` unit for Time `"s"`.
   "data": {
     "LabelAndValues": [
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalDuration:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalDuration:",
         "ValueAsNumber": 65.3
       }
     ]
@@ -539,7 +539,7 @@ Notice the following in the expandable section above:
   "data": {
     "LabelAndValues": [
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Water.Saturation.Initial.Average:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Water.Saturation.Initial.Average:",
         "ValueAsNumber": 40
       }
     ]
@@ -639,7 +639,7 @@ Notice the following in the expandable section above:
   "data": {
     "LabelAndValues": [
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalAgeID:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalAgeID:",
         "ValueAsRelatedID": "{{NAMESPACE}}:reference-date-Chronostratigraphy:Phanerozoic.Mesozoic.Cretaceous.LowerCretaceous:"
       }
     ]
@@ -702,7 +702,7 @@ Notice the following in the expandable section above:
   "data": {
     "LabelAndValues": [
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalAgeName:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalAgeName:",
         "ValueAsString": "Lower Cretaceous"
       }
     ]
@@ -763,7 +763,7 @@ Notice the following in the expandable section above:
   "data": {
     "LabelAndValues": [
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:IsFractured:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:IsFractured:",
         "ValueAsBoolean": true
       }
     ]

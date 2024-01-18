@@ -27,10 +27,11 @@ package "AbstractLabelAndValue Outgoing Relationships View" <<rectangle>>
 abstract "<size:16>AbstractLabelAndValue</size>" as AbstractLabelAndValue <<abstract>>
 class "AnyGroupTypeObject" <<any-group-type>>
 "AbstractLabelAndValue" --> "1" "AnyGroupTypeObject" : "ValueAsRelatedID"
+"AbstractLabelAndValue" --> "*" "AnyGroupTypeObject" : "ValueAsRelatedIDs[]"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
-"data.GeoLabelTypeID" → GeoLabelType
+"data.LabelTypeID" → GeoLabelType
 }
 "AbstractLabelAndValue" .up.> "Reference Data Relationships"
 }

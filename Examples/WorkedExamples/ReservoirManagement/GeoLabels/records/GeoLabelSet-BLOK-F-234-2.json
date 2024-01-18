@@ -23,107 +23,107 @@
     "LabelledEntityID": "{{NAMESPACE}}:master-data--ReservoirSegment:BLOCK-F-234:",
     "LabelAndValues": [
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Area:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Area:",
         "ValueAsNumber": 100
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalStructureID:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalStructureID:",
         "ValueAsRelatedID": "{{NAMESPACE}}:reference-date--ProspectType:Structural.Anticline:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:DriveMechanismTypeID:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:DriveMechanismTypeID:",
         "ValueAsRelatedID": "{{NAMESPACE}}:reference-data--ReservoirDriveMechanismType:Primary.GasExpansion.GasCap:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:PrimaryEnvironmentOfDepositionID:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:PrimaryEnvironmentOfDepositionID:",
         "ValueAsRelatedID": "{{NAMESPACE}}:reference-date--DepositionalGrossEnvironment:ClasticDeepMarine:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:HCTypeID:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:HCTypeID:",
         "ValueAsRelatedID": "{{NAMESPACE}}:reference-date--WellProductType:Oil:"
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.Height:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.Height:",
         "ValueAsNumber": 50
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:NetToGrossRatio:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:NetToGrossRatio:",
         "ValueAsNumber": 0.67
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Sand.Thickness.TrueVertical:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Sand.Thickness.TrueVertical:",
         "ValueAsNumber": 0.67
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Pay.Thickness.TrueVertical.Average.Net:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Pay.Thickness.TrueVertical.Average.Net:",
         "ValueAsNumber": 25
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Pay.Thickness.Minimum.Net:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Pay.Thickness.Minimum.Net:",
         "ValueAsNumber": 20
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Pay.Thickness.Maximum.Net:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Pay.Thickness.Maximum.Net:",
         "ValueAsNumber": 30
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:GasOil.Ratio.Initial.SurfaceCondition:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:GasOil.Ratio.Initial.SurfaceCondition:",
         "ValueAsNumber": 60
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:StratigraphicUnit.Depth.Top.TrueVertical:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:StratigraphicUnit.Depth.Top.TrueVertical:",
         "ValueAsNumber": 1500
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Average:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Average:",
         "ValueAsNumber": 0.6
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Minimum:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Minimum:",
         "ValueAsNumber": 0.1
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Maximum:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Permeability.Maximum:",
         "ValueAsNumber": 1.5
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Porosity.Average:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Porosity.Average:",
         "ValueAsNumber": 25.00
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Porosity.Minimum:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Porosity.Minimum:",
         "ValueAsNumber": 12.00
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Porosity.Maximum:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Porosity.Maximum:",
         "ValueAsNumber": 30.00
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.ApiGravity:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.ApiGravity:",
         "ValueAsNumber": 9.00
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.Saturation.Initial:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.Saturation.Initial:",
         "ValueAsNumber": 25
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Temperature.Average:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Temperature.Average:",
         "ValueAsNumber": 200
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.Viscosity.Average:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.Viscosity.Average:",
         "ValueAsNumber": 0.02
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Bubblepoint.Pressure:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Bubblepoint.Pressure:",
         "ValueAsNumber": 1900
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Pressure.Initial:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Pressure.Initial:",
         "ValueAsNumber": 8000
       },
       {
-        "GeoLabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Pressure.Current:",
+        "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Pressure.Current:",
         "ValueAsNumber": 6000
       }
     ]
