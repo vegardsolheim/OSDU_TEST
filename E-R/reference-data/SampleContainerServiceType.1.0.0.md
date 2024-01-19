@@ -8,6 +8,7 @@
 The list of substances, certified by the manufacturer, that the sample container can hold.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleContainerServiceType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SampleContainerServiceType.1.0.0.xlsx](../../ReferenceValues/Published/SampleContainerServiceType.1.0.0.xlsx)

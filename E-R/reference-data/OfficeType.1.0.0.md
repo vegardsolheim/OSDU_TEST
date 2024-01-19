@@ -8,6 +8,7 @@
 A list specifying the kind of office such as  branch office, head office, laboratory, etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--OfficeType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [OfficeType.1.0.0.xlsx](../../ReferenceValues/Authoring/OfficeType.1.0.0.xlsx)

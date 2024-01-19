@@ -8,6 +8,7 @@
 Isolated interval zone access mechanism, for example, Abrasive Jet, Casing Deployed Perforations, Pump down, Plug & Perf, Tubing Conveyed Perforation, Sliding Sleeves, etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--IsolatedIntervalZoneAccessMechanism:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx](../../ReferenceValues/Published/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx)

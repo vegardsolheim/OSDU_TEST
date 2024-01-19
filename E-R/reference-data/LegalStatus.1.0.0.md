@@ -8,6 +8,7 @@
 The status of a legal status evaluation. Typical values are "compliant" and "incompliant".
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LegalStatus:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [LegalStatus.1.0.0.xlsx](../../ReferenceValues/Published/LegalStatus.1.0.0.xlsx)

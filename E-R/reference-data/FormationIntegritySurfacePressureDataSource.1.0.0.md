@@ -8,6 +8,7 @@
 The measurement source for Formation Integrity Surface Pressure readings.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FormationIntegritySurfacePressureDataSource:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [FormationIntegritySurfacePressureDataSource.1.0.0.xlsx](../../ReferenceValues/Published/FormationIntegritySurfacePressureDataSource.1.0.0.xlsx)

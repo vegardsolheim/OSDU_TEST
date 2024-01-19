@@ -8,6 +8,7 @@
 Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--InSARProcessingType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [InSARProcessingType.1.0.0.xlsx](../../ReferenceValues/Published/InSARProcessingType.1.0.0.xlsx)

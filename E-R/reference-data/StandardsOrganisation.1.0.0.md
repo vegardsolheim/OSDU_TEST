@@ -8,6 +8,7 @@
 The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energistics, etc. The main purpose is to define organisations, which provide alias names to reference-data.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--StandardsOrganisation:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [StandardsOrganisation.1.0.0.xlsx](../../ReferenceValues/Published/StandardsOrganisation.1.0.0.xlsx)

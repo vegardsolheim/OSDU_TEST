@@ -8,6 +8,7 @@
 A named area that likely contains a combination of certain geological factors making it prospective for mineral exploration. It is often considered to be a set of prospects with a common set of characteristics.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Play:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--Play:1.1.0`](Play.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--Play:1.0.0` &rarr; `osdu:wks:master-data--Play:1.1.0`](../../Guides/MigrationGuides/M19/master-data--Play.1.0.0.md)

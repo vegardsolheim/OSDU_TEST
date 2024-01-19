@@ -8,6 +8,7 @@
 A location along a wellbore, _usually_ associated with some aspect of the drilling of the wellbore, but not with any intersecting _subsurface_ natural surfaces.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacilityVerticalMeasurement:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * **Migration Guide (M12)** [`osdu:wks:AbstractFacilityVerticalMeasurement:1.0.0`](../../Guides/MigrationGuides/M12/AbstractFacilityVerticalMeasurement.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractFacilityVerticalMeasurement.1.0.0.xlsx](../../Proposals/abstract/AbstractFacilityVerticalMeasurement.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractFacilityVerticalMeasurement.1.0.0.json](../../Authoring/abstract/AbstractFacilityVerticalMeasurement.1.0.0.json)
@@ -103,6 +104,7 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | VerticalMeasurement | one |  |
 | Included by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | VerticalMeasurement | one |  |
 | Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | VerticalMeasurement | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | VerticalMeasurement | one |  |
 | Included by | [SeismicAcquisitionSurvey.1.3.0](../master-data/SeismicAcquisitionSurvey.1.3.0.md) | VerticalMeasurement | one |  |
 | Included by | [SeismicAcquisitionSurvey.1.4.0](../master-data/SeismicAcquisitionSurvey.1.4.0.md) | VerticalMeasurement | one |  |

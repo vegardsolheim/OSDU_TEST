@@ -8,6 +8,7 @@
 The Generic File template.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.Generic:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [File.Generic.1.0.0.xlsx](../../Proposals/dataset/File.Generic.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.Generic.1.0.0.json](../../Authoring/dataset/File.Generic.1.0.0.json)

@@ -8,6 +8,7 @@
 The common properties used in content schemas.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractContent:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * Link to &rarr; Proposal workbook [AbstractContent.1.0.0.xlsx](../../Proposals/abstract/AbstractContent.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractContent.1.0.0.json](../../Authoring/abstract/AbstractContent.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractContent.1.0.0.json](../../Generated/abstract/AbstractContent.1.0.0.json)

@@ -9,6 +9,7 @@ A specific well license status value belonging to a well license status class fa
 associate and valid for a time interval. It identifies the facility the license status is valid for.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWellLicenseStatus:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M22, tag v0.25.1
 * Link to &rarr; Proposal workbook [AbstractWellLicenseStatus.1.0.0.xlsx](../../Proposals/abstract/AbstractWellLicenseStatus.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractWellLicenseStatus.1.0.0.json](../../Authoring/abstract/AbstractWellLicenseStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractWellLicenseStatus.1.0.0.json](../../Generated/abstract/AbstractWellLicenseStatus.1.0.0.json)

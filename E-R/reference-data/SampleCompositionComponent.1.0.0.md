@@ -8,6 +8,7 @@
 The list of sample components that make up a sample.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleCompositionComponent:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SampleCompositionComponent.1.0.0.xlsx](../../ReferenceValues/Published/SampleCompositionComponent.1.0.0.xlsx)
@@ -246,6 +247,8 @@ The list of sample components that make up a sample.
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | TargetSampleComposition[].SampleCompositionComponentID | many (as array) |  |
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | RecombinedSampleFraction[].SampleCompositionComponentID | many (as array) |  |
+| Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | TargetSampleComposition[].SampleCompositionComponentID | many (as array) |  |
+| Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | RecombinedSampleFraction[].SampleCompositionComponentID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

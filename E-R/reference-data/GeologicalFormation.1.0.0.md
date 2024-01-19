@@ -8,6 +8,7 @@
 The name given to a body of rock having a consistent set of physical (litho-stratigraphic), temporal (chrono-stratigraphic) or fossil (bio-stratigraphic) characteristics that distinguishes it from adjacent bodies of rock, and which occupies a particular position in the layers of rock in a geographical region.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GeologicalFormation:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [GeologicalFormation.1.0.0.xlsx](../../ReferenceValues/Published/GeologicalFormation.1.0.0.xlsx)

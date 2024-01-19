@@ -25,8 +25,8 @@
         "Code": "Borehole",
         "Description": "Receivers and/or energy sources in wellbore(s).",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.",
-        "CommitDate": "2023-05-17T14:19:19+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:22:36+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Code": "2D",
         "Description": "Receivers and energy sources roughly colinear in single line near Earth's surface.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.",
-        "CommitDate": "2023-05-17T14:19:19+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:22:36+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Code": "3D",
         "Description": "In three-dimensional (3D) reflection seismic surveying the sound detectors (numbering up to a thousand or more) are spread out over an area and the sound source is moved from location to location through the area. 3D seismic programs are generally a uniform and evenly spaced grid of lines.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.",
-        "CommitDate": "2023-05-17T14:19:19+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:22:36+00:00"
       }
     },
     {
@@ -105,13 +105,13 @@
         ]
       },
       "data": {
-        "Name": "3D.Parallel geometry",
+        "Name": "Parallel geometry",
         "Code": "3D.ParallelGeometry",
         "Description": "3D acquisition where the ship sails a series of parallel lines.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Acquisition",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.",
-        "CommitDate": "2023-05-17T14:19:19+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:22:36+00:00"
       }
     },
     {
@@ -134,13 +134,13 @@
         ]
       },
       "data": {
-        "Name": "3D.Narrow azimuth",
+        "Name": "Narrow azimuth",
         "Code": "3D.NarrowAzimuth",
         "Description": "3D acquisition where one ship tows streamers and deploys airguns.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Acquisition",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.",
-        "CommitDate": "2023-05-17T14:19:19+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:22:36+00:00"
       }
     },
     {
@@ -163,13 +163,13 @@
         ]
       },
       "data": {
-        "Name": "3D.Multi azimuth",
+        "Name": "Multi azimuth",
         "Code": "3D.MultiAzimuth",
         "Description": "3D acquisition with a design involving at least 3 narrow azimuth surveys that cover the same survey area. The data is then combined during processing.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Acquisition",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.",
-        "CommitDate": "2023-05-17T14:19:19+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:22:36+00:00"
       }
     },
     {
@@ -192,13 +192,13 @@
         ]
       },
       "data": {
-        "Name": "3D.Wide azimuth",
+        "Name": "Wide azimuth",
         "Code": "3D.WideAzimuth",
         "Description": "3D acquisition with at least two source ships and one receiver ship are used, where one will tow streamers and one deploys the airguns. The goal is to increase the range of offsets for each source-receiver pair. This technique is commonly used for sub-salt imaging.",
         "AttributionPublication": "https://wiki.seg.org/wiki/Acquisition",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.",
-        "CommitDate": "2023-05-17T14:19:19+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:22:36+00:00"
       }
     },
     {
@@ -226,8 +226,8 @@
         "InactiveIndicator": true,
         "Description": "Recorded intentionally with time lapse.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicGeometryType.1.0.2.xlsx; commit SHA aa694957.",
-        "CommitDate": "2023-05-17T14:19:19+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:22:36+00:00"
       }
     }
   ]

@@ -8,9 +8,9 @@
 The level of confidence that the spatial feature is correctly located.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [QualitativeSpatialAccuracyType.1.0.0.xlsx](../../ReferenceValues/Published/QualitativeSpatialAccuracyType.1.0.0.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--QualitativeSpatialAccuracyType.1.0.0.md)
 * Link to &rarr; [Authoring Schema QualitativeSpatialAccuracyType.1.0.0.json](../../Authoring/reference-data/QualitativeSpatialAccuracyType.1.0.0.json)
 * Link to &rarr; [Generated Schema QualitativeSpatialAccuracyType.1.0.0.json](../../Generated/reference-data/QualitativeSpatialAccuracyType.1.0.0.json)
@@ -120,21 +120,20 @@ The level of confidence that the spatial feature is correctly located.
 
 # Reference Values for QualitativeSpatialAccuracyType.1.0.0
 
-* Status: Published
-* Governance: LOCAL
+* Status: Published by PPDM
+* Governance: LOCAL, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Spatial error**", PPDM List Name "**Qualitative Spatial Accuracy Type**", PPDM Table Name "**R_COORD_QUALITY**"
   * [PPDM Association "Qualitative_Spatial_Accuracy_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Qualitative_Spatial_Accuracy_Type)
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [QualitativeSpatialAccuracyType](../../ReferenceValues/Manifests/reference-data/LOCAL/QualitativeSpatialAccuracyType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [QualitativeSpatialAccuracyType.1.0.0.xlsx](../../ReferenceValues/Published/QualitativeSpatialAccuracyType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--QualitativeSpatialAccuracyType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Assumed|Assumed|Assumed|-|The location is probably correct but has not been validated by independent data.|PPDM Association|Workbook ReferenceValues/Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
-|Confirmed|Confirmed|Confirmed|-|The location is validated directly by a trusted survey.|PPDM Association|Workbook ReferenceValues/Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
-|Doubtful|Doubtful|Doubtful|-|The location is probably incorrect but the evidence is incomplete.|PPDM Association|Workbook ReferenceValues/Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
-|Questioned|Questioned|Questioned|-|The location is challenged by other information or interpretation.|PPDM Association|Workbook ReferenceValues/Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
-|Wrong|Wrong|Wrong|-|The location is known to be incorrect but the record has not been updated.|PPDM Association|Workbook ReferenceValues/Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
+|Assumed|Assumed|Assumed|-|The location is probably correct but has not been validated by independent data.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:38:01+00:00|
+|Confirmed|Confirmed|Confirmed|-|The location is validated directly by a trusted survey.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:38:01+00:00|
+|Doubtful|Doubtful|Doubtful|-|The location is probably incorrect but the evidence is incomplete.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:38:01+00:00|
+|Questioned|Questioned|Questioned|-|The location is challenged by other information or interpretation.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:38:01+00:00|
+|Wrong|Wrong|Wrong|-|The location is known to be incorrect but the record has not been updated.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:38:01+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

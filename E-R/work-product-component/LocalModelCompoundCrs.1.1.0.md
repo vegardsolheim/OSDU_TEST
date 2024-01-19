@@ -8,6 +8,7 @@
 This WPC intends to be a placeholder for storing metadata about the CRS in a Reservoir study. No attribute is present yet but could be added in next releases. The main intent is for now to be able to reference the same CRS (whatever how it is defined) from several representations.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--LocalModelCompoundCrs:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--LocalModelCompoundCrs:1.2.0`](LocalModelCompoundCrs.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--LocalModelCompoundCrs:1.1.0` &rarr; `osdu:wks:work-product-component--LocalModelCompoundCrs:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--LocalModelCompoundCrs.1.1.0.md)

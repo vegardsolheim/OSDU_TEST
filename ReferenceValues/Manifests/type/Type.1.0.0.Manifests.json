@@ -2434,8 +2434,8 @@
         "Name": "Sample",
         "Description": "This object captures attributes of a sample/ specimen (rock or fluid) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples /specimens or derived through the application of some laboratory process on the parent sample.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Sample.2.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--Sample:2.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Sample.2.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--Sample:2.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -6441,10 +6441,10 @@
       },
       "data": {
         "Name": "DataQualityRuleSet",
-        "Description": "A set of data quality rules to assess a specific aspect in the trustworthiness of data. It can",
+        "Description": "A set of data quality rules to assess specific aspects of the trustworthiness of data. It can aggregate references to individual DataQualityRule records as well as other DataQualityRuleSet  records. It is not permitted to create cyclic references.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DataQualityRuleSet.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--DataQualityRuleSet:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DataQualityRuleSet.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--DataQualityRuleSet:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -10036,10 +10036,10 @@
       },
       "data": {
         "Name": "MudTracerType",
-        "Description": "Enter a meaningful description for MudTracerType.",
+        "Description": "A mud-additive with a unique signature or traceability to help understand mud-movement and/or contamination in subsequent rock, fluid, and subsurface tests.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/MudTracerType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--MudTracerType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/MudTracerType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--MudTracerType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -11442,14 +11442,14 @@
       },
       "data": {
         "Name": "PermeabilityMeasurementType",
-        "Description": "The kind of permeability measurement applied in, e.g., routine core analysis.",
+        "Description": "The method used in routine core analysis to measure the ability of gas or fluid to flow through a sample.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PermeabilityMeasurementType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PermeabilityMeasurementType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -11701,14 +11701,14 @@
       },
       "data": {
         "Name": "PorosityMeasurementType",
-        "Description": "The kind of porosity measurement applied in, e.g., routine core analysis.",
+        "Description": "The method of porosity measurement used to determine basic rock properties by routine core analysis (RCA) and crushed rock analysis. Not for special core analysis.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PorosityMeasurementType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--PorosityMeasurementType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PorosityMeasurementType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--PorosityMeasurementType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -13514,14 +13514,14 @@
       },
       "data": {
         "Name": "SampleOrientationType",
-        "Description": "The sample orientation direction, which describes the core sample's relationship to the bedding or drilling direction.",
+        "Description": "The orientation of the long axis of a rock sample, relative to the bedding in the source or to the wellbore path.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleOrientationType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--SampleOrientationType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleOrientationType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--SampleOrientationType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -16401,14 +16401,14 @@
       },
       "data": {
         "Name": "VelocityType",
-        "Description": "Name describing the statistic represented by the velocity model such as RMS, Average, Interval, Instantaneous.",
+        "Description": "A descriptive term applied to a seismic velocity to indicate the type of calculation applied to the seismic data.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/VelocityType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--VelocityType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/VelocityType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--VelocityType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",

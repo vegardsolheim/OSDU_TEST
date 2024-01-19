@@ -8,6 +8,7 @@
 Defines the Cement job stage(s). Allows combination of several stages for one Cement Job. Most conventional jobs constitute one stage.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementStageType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [CementStageType.1.0.0.xlsx](../../ReferenceValues/Published/CementStageType.1.0.0.xlsx)

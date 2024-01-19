@@ -8,6 +8,7 @@
 A single, typed basin entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGeoBasinContext:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Link to &rarr; Proposal workbook [AbstractGeoBasinContext.1.0.0.xlsx](../../Proposals/abstract/AbstractGeoBasinContext.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractGeoBasinContext.1.0.0.json](../../Authoring/abstract/AbstractGeoBasinContext.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractGeoBasinContext.1.0.0.json](../../Generated/abstract/AbstractGeoBasinContext.1.0.0.json)

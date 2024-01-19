@@ -620,7 +620,7 @@ refer to the
 ## Links
 
 1. Return to the [Beginning of the Chapter](#TOC)
-2. [Schema Usage Guide Table of Contents](../README.md)
+2. Next Chapter: [Appendix E Known Issues](94-KnownIssues.md)
 3. Browse to the [Schema Usage Guide Table of Contents](../README.md)
 
 ---

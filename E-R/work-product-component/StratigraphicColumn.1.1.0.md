@@ -8,6 +8,7 @@
 Representation describing the vertical location of rock units in a particular area
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--StratigraphicColumn:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--StratigraphicColumn:1.2.0`](StratigraphicColumn.1.2.0.md)

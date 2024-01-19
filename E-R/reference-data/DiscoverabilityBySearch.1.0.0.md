@@ -8,6 +8,7 @@
 The enumeration of different levels of query discoverability from simple queries, flattened array queries, nested array queries or no discoverability at all (no-indexed arrays of objects).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DiscoverabilityBySearch:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M15, tag v0.18.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [DiscoverabilityBySearch.1.0.0.xlsx](../../ReferenceValues/Published/DiscoverabilityBySearch.1.0.0.xlsx)

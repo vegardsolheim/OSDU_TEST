@@ -8,6 +8,7 @@
 A multi-level domain hierarchy with a domain definition in description.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--OsduDomain:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [OsduDomain.1.0.0.xlsx](../../ReferenceValues/Published/OsduDomain.1.0.0.xlsx)

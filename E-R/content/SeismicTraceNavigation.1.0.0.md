@@ -8,6 +8,7 @@
 The OSDU standard content schema for seismic trace navigation, typically for post-stack seismic 2D lines.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:content--SeismicTraceNavigation:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M21, tag v0.24.1
 * Link to &rarr; Proposal workbook [SeismicTraceNavigation.1.0.0.xlsx](../../Proposals/content/SeismicTraceNavigation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicTraceNavigation.1.0.0.json](../../Authoring/content/SeismicTraceNavigation.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicTraceNavigation.1.0.0.json](../../Generated/content/SeismicTraceNavigation.1.0.0.json)

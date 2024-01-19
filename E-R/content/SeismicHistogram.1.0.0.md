@@ -8,6 +8,7 @@
 A content record related to a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:content--SeismicHistogram:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * Link to &rarr; Proposal workbook [SeismicHistogram.1.0.0.xlsx](../../Proposals/content/SeismicHistogram.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicHistogram.1.0.0.json](../../Authoring/content/SeismicHistogram.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicHistogram.1.0.0.json](../../Generated/content/SeismicHistogram.1.0.0.json)

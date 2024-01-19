@@ -8,6 +8,7 @@
 These services are specific to the license and its management.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLicenseServiceType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellLicenseServiceType.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseServiceType.1.0.0.xlsx)

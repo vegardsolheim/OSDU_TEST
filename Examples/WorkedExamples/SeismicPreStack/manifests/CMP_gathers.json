@@ -61,7 +61,9 @@
             "unitOfMeasureID": "osdu:reference-data--UnitOfMeasure:ms:",
             "propertyNames": [
               "StartTime",
-              "EndTime"
+              "EndTime",
+              "TraceLength",
+              "SampleInterval"
             ]
           },
           {
@@ -256,7 +258,7 @@
           "SampleCount": 1126,
           "Difference": false,
           "StartTime": 0.0,
-          "EndTime": 10200.0,
+          "EndTime": 4500.0,
           "TraceCount": 58479,
           "TraceLength": 4500.0,
           "TraceDomainUOM": "osdu:reference-data--UnitOfMeasure:ms:",

@@ -8,6 +8,7 @@
 A representation of a single fault picked on the basis of seismic data. The record carries information about the seismic geometry context. It can be part of an UnsealedSurfaceFramework.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--SeismicFault:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`, `csv`
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicFault:1.2.0`](SeismicFault.1.2.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--SeismicFault:1.3.0`](SeismicFault.1.3.0.md)
