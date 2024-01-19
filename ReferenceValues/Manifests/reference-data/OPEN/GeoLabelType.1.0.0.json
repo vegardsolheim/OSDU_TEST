@@ -411,7 +411,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Thickness.TrueVertical.Average.Gross",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Thickness.TrueStratigraphic.Average.Gross",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -430,20 +430,20 @@
         ]
       },
       "data": {
-        "Name": "Thickness True Vertical Average Gross",
+        "Name": "Thickness True Stratigraphic Average Gross",
         "NameAlias": [
           {
             "AliasName": "AverageGrossThickness",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
-        "Description": "The average gross thickness is the average true vertical gross thickness of the hydrocarbon-bearing reservoir rock within the reservoir including net and non-net reservoir rock.\nThe average gross thickness of the interval of interest (zone, geobody, reservoir, field, basin, etc.), including rock that does not meet the cut-off criteria.",
-        "Code": "Thickness.TrueVertical.Average.Gross",
+        "Description": "The average gross thickness is the average true stratigraphic gross thickness of the hydrocarbon-bearing reservoir rock within the reservoir including net and non-net reservoir rock.\nThe average gross thickness of the interval of interest (zone, geobody, reservoir, field, basin, etc.), including rock that does not meet the cut-off criteria.",
+        "Code": "Thickness.TrueStratigraphic.Average.Gross",
         "ValueType": "number",
         "FacetIDs": [
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:direction:",
-            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:TrueVertical:"
+            "FacetRoleID": "{{NAMESPACE}}:reference-data--FacetRole:TrueStratigraphic:"
           },
           {
             "FacetTypeID": "{{NAMESPACE}}:reference-data--FacetType:statistics:",
@@ -459,8 +459,8 @@
           "Name": "thickness"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA fa525aa0.",
-        "CommitDate": "2024-01-13T08:35:00+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 693b3f4f.",
+        "CommitDate": "2024-01-19T14:47:01+00:00"
       }
     },
     {
@@ -1767,7 +1767,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:CompletionTypeID",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:IsolatedIntervalTypeID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -1786,19 +1786,19 @@
         ]
       },
       "data": {
-        "Name": "Completion Type ID",
+        "Name": "Isolated Interval Type ID",
         "NameAlias": [
           {
-            "AliasName": "CompletionTypeID",
+            "AliasName": "IsolatedIntervalTypeID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "Well completion is the process of making a well ready for production (or injection) after drilling operations. Completions can be divided into three categories: open hole completions, liner completions, and perforated casing completions.",
-        "Code": "CompletionTypeID",
+        "Code": "IsolatedIntervalTypeID",
         "ValueType": "string",
         "RelationshipTargetKind": "osdu:wks:reference-data--IsolatedIntervalType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 693b3f4f.",
+        "CommitDate": "2024-01-19T14:47:01+00:00"
       }
     },
     {
@@ -1968,7 +1968,7 @@
         "Name": "Facies Type",
         "NameAlias": [
           {
-            "AliasName": "DominantFacies",
+            "AliasName": "DominantFaciesID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
@@ -1979,8 +1979,9 @@
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:838b1a9b-2fca-4e2e-aae3-323ef1bc59c7:",
           "Name": "facies type"
         },
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--LithologyType:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 693b3f4f.",
+        "CommitDate": "2024-01-19T14:47:01+00:00"
       }
     },
     {
@@ -3464,7 +3465,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:IsOrganicOilfieldScale",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -3483,18 +3484,18 @@
         ]
       },
       "data": {
-        "Name": "Oil",
+        "Name": "Is Organic Oilfield Scale",
         "NameAlias": [
           {
-            "AliasName": "OilfieldScale",
+            "AliasName": "IsOrganicOilfieldScale",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
-        "Description": "Oilfield scaling is the\u00a0precipitation\u00a0and accumulation of insoluble crystals (salts) from a mixture of incompatible\u00a0aqueous\u00a0phases in oil processing systems.",
-        "Code": "Oil",
-        "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Description": "Oilfield scaling is the\u00a0precipitation\u00a0and accumulation of insoluble crystals (salts) from a mixture of incompatible\u00a0aqueous\u00a0phases in oil processing systems. This is to indicate whether the scale is of organic matter or not as a boolean.",
+        "Code": "IsOrganicOilfieldScale",
+        "ValueType": "boolean",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 693b3f4f.",
+        "CommitDate": "2024-01-19T14:47:01+00:00"
       }
     },
     {
@@ -3849,12 +3850,12 @@
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
-        "Description": "Recovery factor at certain date",
+        "Description": "Recovery factor at certain date derived from Estimated Technical Volumes and Produced Volumes (Work Product Component)",
         "Code": "RecoveryFactor",
         "ValueType": "number",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 693b3f4f.",
+        "CommitDate": "2024-01-19T14:47:01+00:00"
       }
     },
     {
@@ -4497,7 +4498,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SequenceStratigraphicScale",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:SequenceStratigraphicScaleID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -4516,18 +4517,19 @@
         ]
       },
       "data": {
-        "Name": "Sequence Stratigraphic Scale",
+        "Name": "Sequence Stratigraphic Scale ID",
         "NameAlias": [
           {
-            "AliasName": "SequenceStratigraphicScale",
+            "AliasName": "SequenceStratigraphicScaleID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
         "Description": "SEPM (Society for Sedimentary Geology) formalized hierarchy of scales.",
-        "Code": "SequenceStratigraphicScale",
+        "Code": "SequenceStratigraphicScaleID",
         "ValueType": "string",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 693b3f4f.",
+        "CommitDate": "2024-01-19T14:47:01+00:00"
       }
     },
     {
