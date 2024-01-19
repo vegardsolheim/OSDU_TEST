@@ -378,6 +378,168 @@
         "Source": "Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.",
         "CommitDate": "2024-01-11T14:31:50+00:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SubjectiveClassificationRating:Confidence.Confident",
+      "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Confident",
+        "Description": "Describes the rated degree of confidence or certainty associated with a particular attribute or property, indicating a robust belief or assurance in the outcome of the interpretation. It implies that the existing evidence or information strongly substantiates the conclusion with a high level of confidence.\n(Recommended general usage: confidence or certainty)",
+        "Code": "Confidence.Confident",
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 791b7a4a.",
+        "CommitDate": "2024-01-19T12:45:32+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SubjectiveClassificationRating:Confidence.Likely",
+      "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Likely",
+        "Description": "Describes the rated degree of confidence or certainty associated with a particular attribute or property, indicating strong probability or confidence in the accuracy of the interpretation. It implies that the available evidence points significantly toward the conclusion being the most probable or reasonable explanation.\n(Recommended general usage: confidence or certainty)",
+        "Code": "Confidence.Likely",
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 791b7a4a.",
+        "CommitDate": "2024-01-19T12:45:32+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SubjectiveClassificationRating:Confidence.Probable",
+      "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Probable",
+        "Description": "Describes the rated degree of confidence or certainty associated with a particular attribute or property, indicating  a high likelihood or strong probability of the accuracy of the interpretation. It implies that, based on the available evidence or information, the conclusion is highly likely. It may carry  a slightly more formal or technical connotation. In some contexts, \"probable\" can imply a higher level of certainty than \"likely\"\n(Recommended general usage: confidence or certainty)",
+        "Code": "Confidence.Probable",
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 791b7a4a.",
+        "CommitDate": "2024-01-19T12:45:32+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SubjectiveClassificationRating:Confidence.Possible",
+      "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Possible",
+        "Description": "Describes the rated degree of confidence or certainty associated with a particular attribute or property, indicating there may be other plausible interpretations, and the available information might not be sufficient to make a definitive judgment. It's a term commonly used when there is some ambiguity or lack of conclusive evidence in a given situation\n(Recommended general usage: confidence or certainty)",
+        "Code": "Confidence.Possible",
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 791b7a4a.",
+        "CommitDate": "2024-01-19T12:45:32+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SubjectiveClassificationRating:Confidence.Uncertain",
+      "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Uncertain",
+        "Description": "Describes the rated degree of confidence or certainty associated with a particular attribute or property, indicating there may be a lack of confidence in the accuracy of the interpretation due to factors such as incomplete information, ambiguity, or the presence of multiple plausible explanations. It's a term used when there is a recognition of the limitations in reaching a firm and conclusive judgment\n(Recommended general usage: confidence or certainty)",
+        "Code": "Confidence.Uncertain",
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 791b7a4a.",
+        "CommitDate": "2024-01-19T12:45:32+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SubjectiveClassificationRating:Confidence.LowConfidence",
+      "kind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Low Confidence",
+        "Description": "Describes the rated degree of confidence or certainty associated with a particular attribute or property, indicating a lack of strong assurance in the accuracy of the interpretation. It implies that the conclusion may be subject to change or revision based on additional information or a more thorough analysis.\n(Recommended general usage: confidence or certainty)",
+        "Code": "Confidence.LowConfidence",
+        "Source": "Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 791b7a4a.",
+        "CommitDate": "2024-01-19T12:45:32+00:00"
+      }
     }
   ]
 }

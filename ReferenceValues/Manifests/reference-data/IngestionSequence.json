@@ -1965,7 +1965,7 @@
     "kind": "reference-data--SubjectiveClassificationRating:1.0.0",
     "Key": "SubjectiveClassificationRating.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SubjectiveClassificationRating.1.0.0.json",
-    "LastCommitDate": "2024-01-11T14:31:50+00:00"
+    "LastCommitDate": "2024-01-19T12:45:32+00:00"
   },
   {
     "kind": "reference-data--SurveyToolType:1.0.0",
