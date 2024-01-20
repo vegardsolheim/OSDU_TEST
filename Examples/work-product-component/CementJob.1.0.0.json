@@ -989,7 +989,7 @@
             "GasFoamVolume": 12345.6,
             "FoamInjectionPressure": 12345.6,
             "ConstantGasFoamDensity": 12345.6,
-            "DensityConstantGasMethodID": "namespace:reference-data--CementConstantGasMethod:SomeUniqueCementConstantGasMethodID:",
+            "DensityConstantGasMethodID": "namespace:reference-data--CementConstantGasMethod:ConstantGas:",
             "GasMethodAverageRatio": 12345.6,
             "GasMethodStartRatio": 12345.6,
             "GasMethodEndRatio": 12345.6,

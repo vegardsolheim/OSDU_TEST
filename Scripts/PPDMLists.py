@@ -157,7 +157,8 @@ class PPDMLists(object):
                     print(f'PPDM Downloading {entity_version}')
                     os.makedirs(os.path.dirname(path), exist_ok=True)
                     Logger.stage_info_push(f'{os.path.basename(path)}', True)
-                    urllib.request.urlretrieve(url, path)
+                    # urllib.request.urlretrieve(url, path)
+                    Utility.url_retrieve_file(url, path)
                     Logger.stage_info_pop()
                 else:
                     print(f'PPDM (already up to date): {entity_version}')
