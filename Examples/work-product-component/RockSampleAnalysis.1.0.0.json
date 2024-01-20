@@ -476,7 +476,7 @@
     },
     "LaboratoryName": "Example LaboratoryName",
     "AnalysisOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-    "SampleOrientationID": "namespace:reference-data--SampleOrientationType:Horizontal:",
+    "SampleOrientationID": "namespace:reference-data--SampleOrientationType:Angle:",
     "Remarks": [
       {
         "RemarkID": "Example Remark ID",

@@ -3,6 +3,8 @@ import os
 import fnmatch
 import json
 import copy
+import urllib
+import http.client
 from typing import Union, Tuple
 
 from Scripts.Constants import Constants
@@ -226,4 +228,19 @@ class Utility(object):
                     return 1
                 else:
                     return 0
+
+    @staticmethod
+    def url_retrieve_file(url: str, target_file_path: str):
+        n = 0
+        msg = ''
+        while n < 3:
+            try:
+                urllib.request.urlretrieve(url, target_file_path)
+                return
+            except Exception as err:
+                msg = str(err)
+                print(f'  Error {msg}, trying again')
+                n += 1
+        Logger.error_abort(f'Error downloading {os.path.basename(target_file_path)}: {str(msg)}.')
+
 
