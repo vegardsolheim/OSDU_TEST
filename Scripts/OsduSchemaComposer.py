@@ -355,15 +355,14 @@ class OsduSchemaComposer(object):
         }
 
     def __save_dependencies(self):
-        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
+        path = EntityDependencies.ENTITY_DEPENDENCIES_PATH
         if not self.__force and os.path.exists(path):  # file exists, merge
             dependencies = self.entity_dependencies  # park
             self.entity_dependencies = Utility.load_json(path)  # load all
             for key, value in dependencies.items():
                 self.entity_dependencies[key] = value  # merge freshly processed
         self.__mark_superseded_types()
-        Utility.save_json(self.entity_dependencies, path, sort_keys=True)  # save
-        EntityDependencies.ENTITY_DEPENDENCIES = self.entity_dependencies  # update with latest
+        EntityDependencies.save_dependencies(self.entity_dependencies)
 
     def __mark_superseded_types(self):
         names = {}
