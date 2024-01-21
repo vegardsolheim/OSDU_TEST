@@ -534,7 +534,7 @@ class ReferenceValueChanges(object):
         if community := os.environ.get('COMMUNITY_SCHEMA_REPO'):
             mirror = os.path.join(community, Constants.REFERENCE_VALUES)
             fns = Utility.find_files(manifest_folders, mirror, old_manifest_search)
-            old_manifest_path = fns[0] if fns else ''
+            old_manifest_path = sorted(fns)[-1] if fns else ''  # only the latest version counts
             self.__ok = os.path.isfile(old_manifest_path) and os.path.isfile(new_manifest_path)
             self.__old_data = []
             self.__new_data = []
