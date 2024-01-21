@@ -4073,7 +4073,7 @@
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened",
-    "data.LabelAndValues[]": "flattened"
+    "data.LabelAndValues[]": "nested"
   },
   "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": {
     "data.Artefacts[]": "flattened",
