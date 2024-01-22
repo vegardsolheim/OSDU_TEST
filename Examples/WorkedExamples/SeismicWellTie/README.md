@@ -876,7 +876,7 @@ sampling interval.
       {
         "Title": "Synthetics Sample Interval",
         "Selection": "Selected by end-user",
-        "IntegerQuantityParameter": 0.5,
+        "DataQuantityParameter": 0.5,
         "ParameterKindID": "partition-id:reference-data--ParameterKind:Integer:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:",
         "DataQuantityParameterUOMID": "partition-id:reference-data--UnitOfMeasure:ms:"
