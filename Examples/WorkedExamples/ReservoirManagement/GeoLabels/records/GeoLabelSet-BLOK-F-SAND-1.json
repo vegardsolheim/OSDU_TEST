@@ -250,6 +250,54 @@
         "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:CarbonDioxideContent:",
         "ValueAsNumber": 13.4
       }
-    ]
+    ],
+    "SpatialArea": {
+      "Wgs84Coordinates": {
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -75.03249772035784,
+              36.06610913491761
+            ],
+            [
+              -75.03249772035784,
+              35.84984299286968
+            ],
+            [
+              -74.72846795239404,
+              35.844242050990516
+            ],
+            [
+              -74.72846795239404,
+              35.980419282101565
+            ],
+            [
+              -74.91963818528026,
+              35.98414686537339
+            ],
+            [
+              -74.92424469691656,
+              36.06610913491761
+            ],
+            [
+              -75.03249772035784,
+              36.06610913491761
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      }
+    }
+  ]
+},
+      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:Outline:",
+      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Polygon:"
+    }
   }
 }

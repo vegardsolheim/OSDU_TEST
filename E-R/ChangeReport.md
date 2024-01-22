@@ -1803,8 +1803,8 @@ Detailed report of changes _after_ [2023-11-24](./_ChangeReports/ChangeReport-20
        permitting [RockSampleType](./reference-data/RockSampleType.1.0.0.md) as `SampleTypeID`. For all details, see
        the [migration document](../Guides/MigrationGuides/M23/master-data--Sample.2.0.0.md).
 3. **Reservoir Management**<br>
-   Introduction of geo-labels to summarise characteristic basin, field, reservoir, reservoir segment, well or wellbore 
-   properties. The usage is demonstrated in the
+   Introduction of geo-labels to summarise characteristic basin, field, prospect, reservoir, reservoir segment, well or 
+   wellbore properties. The usage is demonstrated in the
    [worked examples section](../Examples/WorkedExamples/ReservoirManagement/GeoLabels/README.md). The main
    components are:
     1. [work-product-component--GeoLabelSet](./work-product-component/GeoLabelSet.1.0.0.md), the container of the

@@ -824,3 +824,76 @@ user-friendliness it is recommended to add alternative names in `data.AliasName[
 can be specified. Searching for commonly used names or terms should resolve to the relevant GeoLabelType record.
 
 [Back to TOC](#TOC)
+
+
+# 5. Geographical Placement
+
+To enable discovery by spatial search it is necessary to associate some kind of geographic location. Theis can be done
+via the `data.SpatialArea` property. In the worked examples only the WGS 84 coordinates are populated, but in principle
+also original, e.g. projected map coordinates, can be used in `data.AsIngestedCoordinates`.
+
+| ![Wgs84Coordinates.png](Illustrations/Wgs84Coordinates.png) |
+|:-----------------------------------------------------------:|
+|                  A map view of the outline                  |
+
+<details>
+<summary markdown="span">GeoLabelSet Geographic Outline <code>data.SpatialArea</code> as GeoJSON.</summary>
+
+<OsduImportJSON>[Open the full manifest.](./records/GeoLabelSet-BLOK-F-234-2.json#only.data.SpatialArea)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "SpatialArea": {
+      "Wgs84Coordinates": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {},
+            "geometry": {
+              "coordinates": [
+                [
+                  [
+                    -75.03249772035784,
+                    36.06610913491761
+                  ],
+                  [
+                    -75.03249772035784,
+                    35.84984299286968
+                  ],
+                  [
+                    -74.72846795239404,
+                    35.844242050990516
+                  ],
+                  [
+                    -74.72846795239404,
+                    35.980419282101565
+                  ],
+                  [
+                    -74.91963818528026,
+                    35.98414686537339
+                  ],
+                  [
+                    -74.92424469691656,
+                    36.06610913491761
+                  ],
+                  [
+                    -75.03249772035784,
+                    36.06610913491761
+                  ]
+                ]
+              ],
+              "type": "Polygon"
+            }
+          }
+        ]
+      },
+      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:Outline:",
+      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Polygon:"
+    }
+  }
+}
+```
+
+</details>
