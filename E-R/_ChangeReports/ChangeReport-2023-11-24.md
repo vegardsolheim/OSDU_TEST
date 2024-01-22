@@ -506,7 +506,7 @@
 |&rarr; [`osdu:wks:reference-data--FossilPreservation:1.0.0`](../reference-data/FossilPreservation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--FossilRecovery:1.0.0`](../reference-data/FossilRecovery.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--GasReadingType:1.0.0`](../reference-data/GasReadingType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:reference-data--GeoLabelType:1.0.0`](../reference-data/GeoLabelType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--GeoLabelType:1.0.0`](../reference-data/GeoLabelType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0`](../reference-data/GeoPoliticalEntityType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--GeoReferencedImageType:1.0.0`](../reference-data/GeoReferencedImageType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--GeologicUnitShapeType:1.0.0`](../reference-data/GeologicUnitShapeType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1084,7 +1084,7 @@
 |&rarr; [`osdu:wks:master-data--Sample:2.1.0`](../master-data/Sample.2.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--AquiferStrengthType:1.0.0`](../reference-data/AquiferStrengthType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DataQualityRuleSet:1.0.1`](../reference-data/DataQualityRuleSet.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--GeoLabelType:1.0.0`](../reference-data/GeoLabelType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--GeoLabelType:1.0.0`](../reference-data/GeoLabelType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--HydrocarbonSealType:1.0.0`](../reference-data/HydrocarbonSealType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--KerogenType:1.0.0`](../reference-data/KerogenType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--MudTracerType:1.0.1`](../reference-data/MudTracerType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

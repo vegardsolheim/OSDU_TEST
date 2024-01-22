@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# GeoLabelType [Status: Pending]
+# GeoLabelType [Status: Accepted]
 A reference value list to categorize GeoLabels (used by work-product-component--GeoLabelSet). Labels can be numerical, Boolean, textual or relational. Numerical labels can be associated with physical properties (via PWLS3 codes via PropertyType). Labels holding relationships to other reference-data can also be defined. GeoLabels are further classified by facets, which narrow the scope of the labels.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GeoLabelType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M23, tag v0.25.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN

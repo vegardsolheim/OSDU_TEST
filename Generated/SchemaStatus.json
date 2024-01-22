@@ -459,7 +459,7 @@
   "osdu:wks:reference-data--FossilRecovery:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--GasReadingType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--GenericReferenceData:1.0.0": "PUBLISHED",
-  "osdu:wks:reference-data--GeoLabelType:1.0.0": "DEVELOPMENT",
+  "osdu:wks:reference-data--GeoLabelType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--GeoReferencedImageType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--GeologicUnitShapeType:1.0.0": "PUBLISHED",
