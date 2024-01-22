@@ -40,7 +40,7 @@
     "DataRuleCreatedBy": "Example DataRuleCreatedBy",
     "DataRulePublishedOn": "2020-02-13T09:13:15.55Z",
     "DataRuleUpdatedOn": "2020-02-13T09:13:15.55Z",
-    "DataRuleDimensionTypeID": "partition_id:reference-data--DataRuleDimensionType:Validity:",
+    "DataRuleDimensionTypeID": "partition_id:reference-data--DataRuleDimensionType:Conformance:",
     "ExtensionProperties": {}
   }
 }
