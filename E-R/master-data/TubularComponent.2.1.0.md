@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# TubularComponent [Status: Pending]
+# TubularComponent [Status: Accepted]
 Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--TubularComponent:2.1.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M23, tag v0.25.0
 * Governance Authorities: OSDU
 * **Migration Guide (M23)** [`osdu:wks:master-data--TubularComponent:2.0.0` &rarr; `osdu:wks:master-data--TubularComponent:2.1.0`](../../Guides/MigrationGuides/M23/master-data--TubularComponent.2.0.0.md)
@@ -290,5 +290,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 # Copyright Notice
-_**Copyright 2023, The Open Group**_ <br/>
+_**Copyright 2024, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._
