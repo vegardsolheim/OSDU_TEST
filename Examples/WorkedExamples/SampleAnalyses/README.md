@@ -1,5 +1,4 @@
 
-
 ## <b>OSDU UNIFIED SAMPLE CONCEPT (ROCK AND FLUIDS) </b>
 
 The Unified Sample model provides a means to harmonize the “sample” concept for both rock and fluid sample types as well as associated processes used to acquire, create, store, analyze and characterize samples. It leverages the commonalities available between both rock and fluid samples as well as accounting for the differences between both sample types. A key deliverable for this approach is establishing the relationship, where applicable, between rock and fluid samples which are acquired from a single source e.g. fluid samples extracted from core samples acquired from target formations.
@@ -55,7 +54,7 @@ The ERD diagnram showing the relationships between the different objects as well
 - [SampleCompositionComponent](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/SampleCompositionComponent.1.0.0.xlsx?ref_type=heads)
 - [SampleContainerServiceType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/SampleContainerServiceType.1.0.0.xlsx?ref_type=heads)
 - [SampleContainerType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/SampleContainerType.1.0.0.xlsx?ref_type=heads)
-- SamnpleOrientationType
+- SampleOrientationType
 - [SampleOriginType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/SampleOriginType.1.0.0.xlsx?ref_type=heads)
 - [SamplePreparationMethod](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/SamplePreparationMethod.1.0.0.xlsx?ref_type=heads)
 - [SamplePreparationType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/SamplePreparationType.1.0.0.xlsx?ref_type=heads)
