@@ -10,8 +10,12 @@ The ERD diagram showing the relationships between the different objects as well 
 
 ## ERD Diagram 
 
+|            ![WellboreSample](./Illustrations/WellboreSample.drawio.png)            |
+|:----------------------------------------------------------------------------------:|
+| A Sample acquired in a Wellbore (**The png image has embedded draw.io instructions!**) |
+
 - Placeholder for High Level ERD diagram
-- Link to Detailed ERD (provided as a PDF link ) 
+- Link to Detailed ERD (provided as a PDF link)
 
 ## Master Data Schema 
  
