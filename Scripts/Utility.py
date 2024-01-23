@@ -3,7 +3,8 @@ import os
 import fnmatch
 import json
 import copy
-from typing import Union, Tuple
+import urllib
+from typing import Union
 
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger
@@ -14,7 +15,7 @@ class Utility(object):
     EPSILON = 1e-07
 
     @staticmethod
-    def find_file(file_name, directory_parts=None, root=os.path.dirname(os.path.abspath(__file__))):
+    def find_file(file_name, directory_parts=None, root=os.path.dirname(os.path.abspath(__file__))) -> Union[str, None]:
         """Find a file with a given name in optional sub-path components and root"""
         if directory_parts is None:
             directory_parts = []
@@ -23,7 +24,7 @@ class Utility(object):
             path = os.path.join(path, part)
         for root, dirs, files in os.walk(path):
             for one_file in fnmatch.filter(files, file_name):
-                return os.path.join(root, one_file)
+                return str(os.path.join(root, one_file))
         return None
 
     @staticmethod
@@ -50,7 +51,7 @@ class Utility(object):
         if path is None:
             Logger.error_abort('Error loading JSON - source schema does not exist')
         try:
-            with open(path, "r", encoding=Constants.UTF8) as text_file:
+            with open(str(path), "r", encoding=Constants.UTF8) as text_file:
                 j_obj = json.load(text_file)
             return j_obj
         except json.decoder.JSONDecodeError as err:
@@ -82,13 +83,13 @@ class Utility(object):
         return os.path.relpath(path, base_path)
 
     @staticmethod
-    def get_target_path(path, top_path, sub_folder=None):
+    def get_target_path(path, top_path, sub_folder=None) -> str:
         rel_path = Utility.get_relative_path(path)
         parts = rel_path.split(os.sep)
         parts[0] = os.path.abspath(os.path.join(Constants.SCHEMA_ROOT, top_path))
         if sub_folder is not None:
             parts[0] = os.path.join(parts[0], sub_folder)
-        return os.path.join(*parts)
+        return str(os.path.join(*parts))
 
     @staticmethod
     def get_authoring_path(name: str, exit_on_error=True) -> Union[str, None]:
@@ -227,3 +228,16 @@ class Utility(object):
                 else:
                     return 0
 
+    @staticmethod
+    def url_retrieve_file(url: str, target_file_path: str):
+        n = 0
+        msg = ''
+        while n < 3:
+            try:
+                urllib.request.urlretrieve(url, target_file_path)
+                return
+            except Exception as err:
+                msg = str(err)
+                print(f'  Error {msg}, trying again')
+                n += 1
+        Logger.error_abort(f'Error downloading {os.path.basename(target_file_path)}: {str(msg)}.')

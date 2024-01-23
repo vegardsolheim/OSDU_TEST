@@ -2743,6 +2743,9 @@
   "osdu:wks:reference-data--MudTracerType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--MudTracerType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--OAuth2FlowType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
