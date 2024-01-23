@@ -213,10 +213,6 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
 
 ![Illustrations/KKS1-location.png](Illustrations/KKS1-location.png)
 
-#### Figure 2. Conceptual Model
-
-![RockSampleAnalysisConceptualModel.png](../../../Guides/Chapters/Illustrations/12/RockSampleAnalysisConceptualModel.png)
-
 ## <b>MODELLING THE SAMPLE CONTAINER </b> 
 The sample container is used in storing samples generated or acquired through some sample creation process (e.g. initial acquisition events / operations, sample recombination processes, sub sampling processes, etc.). Sample containers are usually associated with the lifecycle of the sample and could change over time especially during chain of custody events. Sample containers will also typically undergo a certification process to determine its viability for both storage and transportation. Information about the certification process are part of the collection of attributes stored within the sample container data object.
 
