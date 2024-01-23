@@ -1,70 +1,78 @@
+<a name="TOC"><b>Table of Contents</b></a>
 
-## <b>OSDU UNIFIED SAMPLE CONCEPT (ROCK AND FLUIDS) </b>
+[[_TOC_]]
+
+# OSDU UNIFIED SAMPLE CONCEPT (ROCK AND FLUIDS) 
 
 The Unified Sample model provides a means to harmonize the “sample” concept for both rock and fluid sample types as well as associated processes used to acquire, create, store, analyze and characterize samples. It leverages the commonalities available between both rock and fluid samples as well as accounting for the differences between both sample types. A key deliverable for this approach is establishing the relationship, where applicable, between rock and fluid samples which are acquired from a single source e.g. fluid samples extracted from core samples acquired from target formations.
 
-The ERD diagnram showing the relationships between the different objects as well as the list of all objects defined for tne Unified Sample Model can be seen below :
+The ERD diagram showing the relationships between the different objects as well as the list of all objects defined for tne Unified Sample Model can be seen below :
 
-### <b>ERD Diagram</b>
+## ERD Diagram 
+
 - Placeholder for High Level ERD diagram
 - Link to Detailed ERD (provided as a PDF link ) 
 
-### <b>Master Data Schema </b> 
-- [SampleAcquisitionJob](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/master-data/SampleAcquisitionJob.1.0.0.json?ref_type=heads)
-- [Sample](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/master-data/Sample.2.1.0.json?ref_type=heads)
-- [SampleContainer](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/master-data/SampleContainer.1.0.0.json?ref_type=heads)
-- [SamnpleChainOfCustodyEvent](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/master-data/SampleChainOfCustodyEvent.1.0.0.json?ref_type=heads)
+## Master Data Schema 
+ 
+- [SampleAcquisitionJob](../../../Generated/master-data/SampleAcquisitionJob.1.0.0.json)
+- [Sample](../../../Generated/master-data/Sample.2.1.0.json)
+- [SampleContainer](../../../Generated/master-data/SampleContainer.1.0.0.json)
+- [SampleChainOfCustodyEvent](../../../Generated/master-data/SampleChainOfCustodyEvent.1.0.0.json)
 	
-### <b>Work Product Component Schemas </b>:
-- [SampleAnalysis](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/work-product-component/SamplesAnalysis.1.0.0.json?ref_type=heads)
-- [SampleAnalysisReport](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/work-product-component/SamplesAnalysesReport.1.0.0.json?ref_type=heads)
-- [RockImage](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/work-product-component/RockImage.1.3.0.json?ref_type=heads)
+## Work Product Component Schemas 
+:
+- [SampleAnalysis](../../../Generated/work-product-component/SamplesAnalysis.1.0.0.json)
+- [SampleAnalysisReport](../../../Generated/work-product-component/SamplesAnalysesReport.1.0.0.json)
+- [RockImage](../../../Generated/work-product-component/RockImage.1.3.0.json)
 - ** FluidSystemCharacterization
 - ** SampleImagery
 
-### <b>Reference Schemas </b>
-- [SampleType ](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/reference-data/SampleType.1.0.0.json?ref_type=heads)
-- [ConventionalCoreType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/reference-data/ConventionalCoreType.1.0.1.json?ref_type=heads)
-- [SidewallCoreType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/reference-data/SidewallCoreType.1.0.1.json?ref_type=heads)
-- [RockSampleType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/reference-data/RockSampleType.1.0.0.json?ref_type=heads)
-- [SampelAcquisitionType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/reference-data/SampleAcquisitionType.1.0.0.json?ref_type=heads)
-- [SampleAnalysisFamily](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/reference-data/SampleAnalysisFamily.1.0.0.json?ref_type=heads)
-- [SampleAnalysisSubFamily](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/reference-data/SampleAnalysisSubFamily.1.0.0.json?ref_type=heads)
-- [SampleAnalysisType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/reference-data/SampleAnalysisType.1.0.0.json?ref_type=heads)
-- [SampleCompositionComponent](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/reference-data/SampleCompositionComponent.1.0.0.json?ref_type=heads)
-- [SampleContainerServiceType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/reference-data/SampleContainerServiceType.1.0.0.json?ref_type=heads)
-- [SampleContainerType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/reference-data/SampleContainerType.1.0.0.json?ref_type=heads)
-- [SamnpleOrientationType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/reference-data/SampleOrientationType.1.0.1.json?ref_type=heads)
-- [SampleOriginType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/reference-data/SampleOriginType.1.0.0.json?ref_type=heads)
-- [SamplePreparationMethod](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/reference-data/SamplePreparationMethod.1.0.0.json?ref_type=heads)
-- [SamplePreparationType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/reference-data/SamplePreparationType.1.0.0.json?ref_type=heads)
-- [SampleAnalysisCategoryTag](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/reference-data/SamplesAnalysisCategoryTag.1.0.0.json?ref_type=heads)
-- [SamplingPointType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/reference-data/SamplingPointType.1.0.0.json?ref_type=heads)
-- [MudTracerType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/reference-data/MudTracerType.1.0.1.json?ref_type=heads)
+## Reference Schemas 
 
-### <b>Reference Values </b>
-- [SampleType ](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/SampleType.1.0.0.xlsx?ref_type=heads)
+- [SampleType ](../../../Generated/reference-data/SampleType.1.0.0.json)
+- [ConventionalCoreType](../../../Generated/reference-data/ConventionalCoreType.1.0.1.json)
+- [SidewallCoreType](../../../Generated/reference-data/SidewallCoreType.1.0.1.json)
+- [RockSampleType](../../../Generated/reference-data/RockSampleType.1.0.0.json)
+- [SampleAcquisitionType](../../../Generated/reference-data/SampleAcquisitionType.1.0.0.json)
+- [SampleAnalysisFamily](../../../Generated/reference-data/SampleAnalysisFamily.1.0.0.json)
+- [SampleAnalysisSubFamily](../../../Generated/reference-data/SampleAnalysisSubFamily.1.0.0.json)
+- [SampleAnalysisType](../../../Generated/reference-data/SampleAnalysisType.1.0.0.json)
+- [SampleCompositionComponent](../../../Generated/reference-data/SampleCompositionComponent.1.0.0.json)
+- [SampleContainerServiceType](../../../Generated/reference-data/SampleContainerServiceType.1.0.0.json)
+- [SampleContainerType](../../../Generated/reference-data/SampleContainerType.1.0.0.json)
+- [SampleOrientationType](../../../Generated/reference-data/SampleOrientationType.1.0.1.json)
+- [SampleOriginType](../../../Generated/reference-data/SampleOriginType.1.0.0.json)
+- [SamplePreparationMethod](../../../Generated/reference-data/SamplePreparationMethod.1.0.0.json)
+- [SamplePreparationType](../../../Generated/reference-data/SamplePreparationType.1.0.0.json)
+- [SampleAnalysisCategoryTag](../../../Generated/reference-data/SamplesAnalysisCategoryTag.1.0.0.json)
+- [SamplingPointType](../../../Generated/reference-data/SamplingPointType.1.0.0.json)
+- [MudTracerType](../../../Generated/reference-data/MudTracerType.1.0.1.json)
+
+## Reference Values 
+
+- [SampleType](../../../ReferenceValues/Published/SampleType.1.0.0.xlsx)
 - ConventionalCoreType
 - SidewallCoreType
-- [RockSampleType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/RockSampleType.1.0.0.xlsx?ref_type=heads)
-- [SampelAcquisitionType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/SampleAcquisitionType.1.0.0.xlsx?ref_type=heads)
-- [SampleAnalysisFamily](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/SampleAnalysisFamily.1.0.0.xlsx?ref_type=heads)
-- [SampleAnalysisSubFamily](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/SampleAnalysisSubFamily.1.0.0.xlsx?ref_type=heads)
-- [SampleAnalysisType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/SampleAnalysisType.1.0.0.xlsx?ref_type=heads)
-- [SampleCompositionComponent](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/SampleCompositionComponent.1.0.0.xlsx?ref_type=heads)
-- [SampleContainerServiceType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/SampleContainerServiceType.1.0.0.xlsx?ref_type=heads)
-- [SampleContainerType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/SampleContainerType.1.0.0.xlsx?ref_type=heads)
+- [RockSampleType](../../../ReferenceValues/Published/RockSampleType.1.0.0.xlsx)
+- [SampleAcquisitionType](../../../ReferenceValues/Published/SampleAcquisitionType.1.0.0.xlsx)
+- [SampleAnalysisFamily](../../../ReferenceValues/Published/SampleAnalysisFamily.1.0.0.xlsx)
+- [SampleAnalysisSubFamily](../../../ReferenceValues/Published/SampleAnalysisSubFamily.1.0.0.xlsx)
+- [SampleAnalysisType](../../../ReferenceValues/Published/SampleAnalysisType.1.0.0.xlsx)
+- [SampleCompositionComponent](../../../ReferenceValues/Published/SampleCompositionComponent.1.0.0.xlsx)
+- [SampleContainerServiceType](../../../ReferenceValues/Published/SampleContainerServiceType.1.0.0.xlsx)
+- [SampleContainerType](../../../ReferenceValues/Published/SampleContainerType.1.0.0.xlsx)
 - SampleOrientationType
-- [SampleOriginType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/SampleOriginType.1.0.0.xlsx?ref_type=heads)
-- [SamplePreparationMethod](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/SamplePreparationMethod.1.0.0.xlsx?ref_type=heads)
-- [SamplePreparationType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/SamplePreparationType.1.0.0.xlsx?ref_type=heads)
-- [SampleAnalysisCategoryTag](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/SamplesAnalysisCategoryTag.1.0.0.xlsx?ref_type=heads)
-- [SamplingPointType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/SamplingPointType.1.0.0.xlsx?ref_type=heads)
-- [CustodyEventType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/CustodyEventType.1.0.0.xlsx?ref_type=heads)
-- [MudTracerType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/ReferenceValues/Published/MudTracerType.1.0.1.xlsx?ref_type=heads)
+- [SampleOriginType](../../../ReferenceValues/Published/SampleOriginType.1.0.0.xlsx)
+- [SamplePreparationMethod](../../../ReferenceValues/Published/SamplePreparationMethod.1.0.0.xlsx)
+- [SamplePreparationType](../../../ReferenceValues/Published/SamplePreparationType.1.0.0.xlsx)
+- [SampleAnalysisCategoryTag](../../../ReferenceValues/Published/SamplesAnalysisCategoryTag.1.0.0.xlsx)
+- [SamplingPointType](../../../ReferenceValues/Published/SamplingPointType.1.0.0.xlsx)
+- [CustodyEventType](../../../ReferenceValues/Published/CustodyEventType.1.0.0.xlsx)
+- [MudTracerType](../../../ReferenceValues/Published/MudTracerType.1.0.1.xlsx)
 
 
-## <b>REFERENCE DOCUMENTATION </b>
+# REFERENCE DOCUMENTATION 
 
 The examples are built based on the [Basic_WCR_Kentish_Knock_South_1_Rev_0.pdf](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/Petrophysics/docs/-/blob/master/Design%20Documents/Kentish%20Knock%20South%201%20-%20Example%20Well/Basic_WCR_Kentish_Knock_South_1_Rev_0.pdf)
 located int the Petrophysics work-stream repository in the OSDU Member GitLab. The document itself is represented by a
@@ -72,7 +80,8 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
 
 <details>
 <summary markdown="span">Completion Report, <code>dataset--File.Generic</code> example.</summary>
-<OsduImportJSON>[Generic File (PDF), Full record](./dataset/File.Generic-KKS1-Report.json#only.data)</OsduImportJSON>
+
+<OsduImportJSON>[Generic File (PDF), Full record](../RockSampleAnalysis/dataset/File.Generic-KKS1-Report.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -95,8 +104,10 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
 </details>
 
 <details>
-  <summary markdown="span">Completion Report, <code>work-product-component--Document</code> example.</summary>
-  <OsduImportJSON>[Document WPC, Full record](./work-product-component/Document-CompletionReport-KKS1.json#only.data)</OsduImportJSON>
+
+<summary markdown="span">Completion Report, <code>work-product-component--Document</code> example.</summary>
+
+<OsduImportJSON>[Document WPC, Full record](../RockSampleAnalysis/work-product-component/Document-CompletionReport-KKS1.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -210,9 +221,10 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
 
 #### Figure 1. Location Map
 
-![Illustrations/KKS1-location.png](Illustrations/KKS1-location.png)
+![Illustrations/KKS1-location.png](../RockSampleAnalysis/Illustrations/KKS1-location.png)
 
-## <b>MODELLING THE SAMPLE CONTAINER </b> 
+# MODELLING THE SAMPLE CONTAINER 
+ 
 The sample container is used in storing samples generated or acquired through some sample creation process (e.g. initial acquisition events / operations, sample recombination processes, sub sampling processes, etc.). Sample containers are usually associated with the lifecycle of the sample and could change over time especially during chain of custody events. Sample containers will also typically undergo a certification process to determine its viability for both storage and transportation. Information about the certification process are part of the collection of attributes stored within the sample container data object.
 
 Typical attributes captured within the sample container object includes the manufacturers, make, and model, capacity, construction material, operating condition rating, certification process, container type, container service type, service dates, owners. 
@@ -223,7 +235,8 @@ Sample Container Data Model and usage can be seen below:
 - Example 2: Sample Container for a Rock Sample 
 
 
-## <b>MODELLING THE SAMPLE ACQUISITION JOB</b>
+# MODELLING THE SAMPLE ACQUISITION JOB 
+
 The sample acquisition process is a critical piece in modelling the Unified Sample object. It seeks to provide information and understanding on the sample acquisition method used, acquisition parameters recorded during sample retrieval, site from which the sample was acquired, equipment used, quality control applied as well as other relevant information needed for the subsequent laboratory analysis. There are two (2) master data objects primarily responsible for modelling the acquisition process – SampleAcquisitionJob and SampleAcquisition events. The information here provides information about the Sample Acquisition Job object.
 
 The sample acquisition job is an overarching project containing a series of activities capable of handling acquisition of samples using varied sample acquisition events. High level information about the project, its description, operator, and service companies involved are captured within this object definition. An important note here is that the model accommodates a single acquisition job having multiple acquisition events of varying types e.g. a single acquisition job used for both conventional core sample acquisition events as well as formation sample acquisition events. 
@@ -234,13 +247,17 @@ Sample Acquisition Job Data Model and usage can be seen below:
 - Example 1:  Sample Acquisition Job used in acquiring both rock and fluid samples.
 
 
-## <b>MODELLING THE SAMPLE</b>
+# MODELLING THE SAMPLE 
 
-### <b>SAMPLE CREATION PROCESS</b>
+
+## SAMPLE CREATION PROCESS 
+
 Outlined below are the high level processes that can be used in the creation of samples.
 
-#### <b>Initial Sample Acquisition Events</b> 
-#### <b>Sample Recombination</b>: 
+### Initial Sample Acquisition Events 
+ 
+### Sample Recombination 
+: 
 Sample recombination is a process which involves combining fractions of different samples to create a new sample. Examples of scenarios where samples area created through recombination process can be seen below:
 - Oil and gas fluid samples obtained from separators or production streams could be recombined at certain conditions to emulate reservoir operating conditions. This sample could then be subjected to further PVT analysis to get a better understanding of fluid regime within the reservoirs from which the parent samples were obtained.
 - Creation of synthetic fluid samples. A synthetic sample is one that is created by a recombination of fluids that are not necessary collected from production stream directly. For example, if you replace a separator gas sample with a mixture of pure component gas such as C1, C2, C3 in the lab to mimic the separator gas sample, then you will end up with a synthetic fluid. In other words, if you create mixtures of pure gases and liquids in the lab to either mimic sample obtained directly from production streams, then you will end up with a synthetic sample.
@@ -252,59 +269,76 @@ Sample Recombination Scenario usage within the Sample object can be seen below:
 - Example 1: Synthetic Fluid sample created from 2 or more samples 
 - Example 2: Fluid sample created from 2 or more samples obtained from direct production streams.  
 
-#### <b>Sample Extraction</b>
+### Sample Extraction 
+
 This is mostly focused on the extraction of fluid samples from rock samples.
-#### <b>Sub-Sampling</b>
+
+### Sub-Sampling 
+
 This is the process of extracting a piece of a sample wile ensuring the smaller sample extracted has the same chemical composition and properties of the larger sample. Aliquoting of samples is a perfect example of the sub-sampling process in action.
 
-### <b>SAMPLE ACQUISITION</b> 
+## SAMPLE ACQUISITION 
+ 
 The Sample acquisition events refers to the various types of acquisition events or approaches used in retrieving either rock or fluid samples. OSDU maintains a reference list of the different types of sample acquisition events: ReferenceValues/Published/SampleAcquisitionType.1.0.0.xlsx · master · OSDU Forum / OSDU Subcommittees / Data Definitions / Data Definitions Work Products / Schema Definitions · GitLab (opengroup.org). It should be noted that different types of acquisition events will model different acquisition parameters. However, there are parameters that are common across board such as the Acquisition Condition (Pressure and Temperature). Within the OSDU data model, the Sample Acquisition parameters are stored within nested objects (SampleAcquisition->SampleAcquisitionDetail) in the Sample object.
 Itemized below are the different types of sample acquisition events and the typical attributes provided that support their use case.  
-#### <b>Formation Sample Acquisition Event</b>  
+### Formation Sample Acquisition Event 
+  
 Formation testing activities provide pressure measurements at different depths as well as fluid samples which when analyzed provide information that can be used in understanding the pressure profile within the formation as well as characterizing aspects of the target formation. Typical parameters captured during sample formation testing acquisition events include VerticalMeasurements, TopDepth, BaseDepth, WellboreID, FormationCondition (Pressure and Temperature), SampleCarrierSlotName, ToolSectionName, GrossFluidKindID, Acquisition GOR and AcquisitionCondition (Pressure and Temperature). For more information on the definition, refer to the SampleAcquisition->SampleAcquisitionDetail nested object under the Sample object. 
 - Example: Sample object with Formation Sample Acquisition Event 
 
-#### <b>Downhole Sample Acquisition</b> 
+### Downhole Sample Acquisition 
+ 
 This is focused on acquiring samples from already completed wells. The production streams from these wells could either come from completions within specific wellbore contact intervals (perforated or open hole). Special sampling tools are run down the well on wireline in order to extract the fluids produced from a completed interval. Typical parameters captured as part of the bottom hole sampling event include: VerticalMeasurements, TopDepth, BaseDepth, WellboreID, ContributingWellboreOpeningIDs, ToolKind, RunNumber, FormationCondition (Pressure and Temperature), Acquisition GOR and AcquisitionCondition (Pressure and Temperature).  For more information on the definition, refer to the SampleAcquisition->SampleAcquisitionDetail nested object under the Sample object. 
 - Example: Sample object with Downhole Sample Acquisition Event 
 
-#### <b>Wellhead Sample Acquisition</b> 
+### Wellhead Sample Acquisition 
+ 
 This is focused on acquiring samples from production streams from a well using a flow port available at the wellhead. Depending on the completion and production configuration, this type of acquisition can handle samples acquired from both single or comingled (multiple completion intervals) production streams.  Typical parameters captured as part of the wellhead sampling event include: WellboreID, ContributingWellboreOpeningIDs, WellheadOperatingCondition (Pressure and Temperature), SamplingPoint, FormationCondition (Pressure and Temperature), Acquisition GOR and AcquisitionCondition (Pressure and Temperature).  For more information on the definition, refer to the SampleAcquisition->SampleAcquisitionDetail nested object under the Sample object.
 - Example: Sample object with Wellhead Sample Acquisition Event 
 
-#### <b>Separator Sample Acquisition</b> 
+### Separator Sample Acquisition 
+ 
 This acquisition event takes place at the separator and is used for gas condensates and saturated oil streams. .  Typical parameters captured as part of the separator sampling event include: WellboreID, ContributingWellboreOpeningIDs, SeparatorOperatingCondition (Pressure and Temperature), SamplingPoint, FormationCondition (Pressure and Temperature), Acquisition GOR and AcquisitionCondition (Pressure and Temperature), CorrectedOilRate, CorrectedGasRate, CorrectedWaterRate, MeasuredOilRate, MeasuredGasRate, MeasuredWaterRate and CorrectionRemarks.  For more information on the definition, refer to the SampleAcquisition->SampleAcquisitionDetail nested object under the Sample object.
 - Example: Sample object with Separator Sample Acquisition Event 
 
-#### <b>Facility Sample Acquisition</b> 
+### Facility Sample Acquisition 
+ 
 This acquisition event takes place at any topside facility within the production chain. Typical parameters captured as part of the separator sampling event include: FacilityEquipmentOperatingCondition (Pressure and Temperature), SamplingPoint, SiteID, Acquisition GOR and AcquisitionCondition (Pressure and Temperature).  Note that the SiteID should be of OSDU reference data type “GenericFacility”. For more information on the definition, refer to the SampleAcquisition->SampleAcquisitionDetail nested object under the Sample object.
 - Example: Sample object with Facility Sample Acquisition Event 
 
-#### <b>Conventional Core Acquisition</b> 
+### Conventional Core Acquisition 
+ 
 This references the downhole acquisition event type for a conventional core sample acquired from a coring operation. Typical parameters captured as part of the conventional coring event include: VerticalMeasurements, TopDepth, BaseDepth, ToolKind, RunNumber, WellboreID, FormationCondition, ToolSectionName, SampleRecoveredLengthPlanned, SampleRecoveredLengthActual, PreservationTypeID, AcquisitionCondition (Pressure and Temperature), MudBaseTypeID and MudTracerTypeID.  For more information on the definition, refer to the SampleAcquisition->SampleAcquisitionDetail nested object under the Sample object.
 - Example: Sample object with Conventional Core Sample Acquisition Event 
 
-#### <b>Sidewall Core Acquisition</b> 
+### Sidewall Core Acquisition 
+ 
 This references the downhole acquisition event type for a sidewall core sample acquired from a coring operation. Typical parameters captured as part of the sidewall coring event include: VerticalMeasurements, TopDepth, BaseDepth, ToolKind, RunNumber, WellboreID, FormationCondition, ToolSectionName, SampleRecoveredLengthPlanned, SampleRecoveredLengthActual, PreservationTypeID, AcquisitionCondition (Pressure and Temperature), MudBaseTypeID and MudTracerTypeID.  For more information on the definition, refer to the SampleAcquisition->SampleAcquisitionDetail nested object under the Sample object.
 - Example: Sample object with Sidewall Core Sample Acquisition Event 
 
-#### <b>Cuttings Acquisition</b> 
+### Cuttings Acquisition 
+ 
 This references the downhole acquisition event type for a cuttings sample acquired from a wellbore through rotary, percussion, or auger methods during drilling operations. Typical parameters captured as part of the cuttings acquisition event include: VerticalMeasurements, TopDepth, BaseDepth, ToolKind, RunNumber, WellboreID, FormationCondition, ToolSectionName, PreservationTypeID, AcquisitionCondition (Pressure and Temperature), MudBaseTypeID and MudTracerTypeID.  For more information on the definition, refer to the SampleAcquisition->SampleAcquisitionDetail nested object under the Sample object.
 - Example: Sample object with Cuttings Sample Acquisition Event 
 
-#### <b>Outcrop Acquisition</b>
+### Outcrop Acquisition 
+
 This references the acquisition event type for a sample acquired from an outcrop on a site of geologic interest. Typical parameters captured as part of the outcrop acquisition event include: VerticalMeasurements, TopDepth, BaseDepth, ToolKind, RunNumber, WellboreID, ToolSectionName, SiteID, PreservationTypeID, AcquisitionCondition (Pressure and Temperature), MudBaseTypeID and MudTracerTypeID.  Note that the SiteID should be of OSDU reference data type “GenericSite”. For more information on the definition, refer to the SampleAcquisition->SampleAcquisitionDetail nested object under the Sample object.
 - Example: Sample object with Outcrop Sample Acquisition Event 
 
-#### <b>Surface Sediment Acquisition</b>
+### Surface Sediment Acquisition 
+
 Involves the collection and analysis of sediment samples from the top layer of the seabed or other water bodies to study the composition, characteristics, and environmental conditions of the sediment. Typical parameters captured as part of the conventional coring event include: ToolKind, SiteID, PreservationTypeID, AcquisitionCondition (Pressure and Temperature), MudBaseTypeID and MudTracerTypeID.  Note that the SiteID should be of OSDU reference data type “GenericSite”. For more information on the definition, refer to the SampleAcquisition->SampleAcquisitionDetail nested object under the Sample object.
 - Example: Sample object with Surface Sediment Sample Acquisition Event 
 
 
-## <b> MODELLING THE CHAIN OF CUSTODY </b>
+# MODELLING THE CHAIN OF CUSTODY 
 
-## <b>MODELLING THE SAMPLE ANALYSIS </b>
 
-## <b>MODELLING SAMPLE ANALYSIS REPORT </b> 
+# MODELLING THE SAMPLE ANALYSIS 
 
-## <b>TRANITIONING TO THE UNIFIED SAMPLE MODEL
+
+# MODELLING SAMPLE ANALYSIS REPORT 
+ 
+
+# TRANSITIONING TO THE UNIFIED SAMPLE MODEL
