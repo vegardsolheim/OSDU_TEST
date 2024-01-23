@@ -7,7 +7,7 @@
 
 A WPC based on Energistics EML2.3 ColumnBasedTable which intends to store (not so big) column based table where each
 column is defined by a property type and optionally facets. The main use cases demonstrated are:
- 
+
 - Facies table
 - KrPc table
 
@@ -29,7 +29,7 @@ keys can be defined, therefore the array.
 
 <summary>Facies Look-up Table as <code>ColumnBasedTable</code>: Index Column Definition.</summary>
 
-<OsduImportJSON>[Full ColumnBasedTable record](./records/ColumnBasedTable.1.json#only.data.KeyColumns)</OsduImportJSON>
+<OsduImportJSON>[Full ColumnBasedTable record](./records/ColumnBasedTable.Facies.json#only.data.KeyColumns)</OsduImportJSON>
 
 ```json
 {
@@ -57,7 +57,7 @@ however, in this simple example only one colum is defined.
 
 <summary>Facies Look-up Table as <code>ColumnBasedTable</code>: Value Column Definition.</summary>
 
-<OsduImportJSON>[Full ColumnBasedTable record](./records/ColumnBasedTable.1.json#only.data.Columns)</OsduImportJSON>
+<OsduImportJSON>[Full ColumnBasedTable record](./records/ColumnBasedTable.Facies.json#only.data.Columns)</OsduImportJSON>
 
 ```json
 {
@@ -87,7 +87,7 @@ Finally, the actual content as two columns with one array of integers and string
 
 <summary>Facies Look-up Table as <code>ColumnBasedTable</code>: Value Columns.</summary>
 
-<OsduImportJSON>[Full ColumnBasedTable record](./records/ColumnBasedTable.1.json#only.data.ColumnSize|ColumnValues)</OsduImportJSON>
+<OsduImportJSON>[Full ColumnBasedTable record](./records/ColumnBasedTable.Facies.json#only.data.ColumnSize|ColumnValues)</OsduImportJSON>
 
 ```json
 {
@@ -114,7 +114,7 @@ Finally, the actual content as two columns with one array of integers and string
 ```
 </details>
 
-For the entire example record, please refer to [ColumnBasedTable.1.json](./records/ColumnBasedTable.1.json).
+For the entire example record, please refer to [ColumnBasedTable.1.json](./records/ColumnBasedTable.Facies.json).
 
 [Back to TOC](#TOC)
 
@@ -145,7 +145,7 @@ Please note the following details:
 
 <summary>RelPerm/CapPressure <code>ColumnBasedTable</code>: Water saturation Column Meta Data.</summary>
 
-<OsduImportJSON>[Full ColumnBasedTable record](./records/ColumnBasedTable.2.json#only.data.KeyColumns)</OsduImportJSON>
+<OsduImportJSON>[Full ColumnBasedTable record](./records/ColumnBasedTable.KrPc.json#only.data.KeyColumns)</OsduImportJSON>
 
 ```json
 {
@@ -180,7 +180,7 @@ Following the column description above here the data content as numbers in % Wat
 
 <summary>RelPerm/CapPressure <code>ColumnBasedTable</code>: Water saturation Value Column.</summary>
 
-<OsduImportJSON>[Full ColumnBasedTable record](./records/ColumnBasedTable.2.json#only.data.ColumnValues[0])</OsduImportJSON>
+<OsduImportJSON>[Full ColumnBasedTable record](./records/ColumnBasedTable.KrPc.json#only.data.ColumnValues[0])</OsduImportJSON>
 
 ```json
 {
@@ -208,14 +208,14 @@ Please note the following details:
 1. `"ValueType"` is set to `number`.
 2. `"UnitOfMeasureID"` provides the frame of reference for the numbers, i.e. the unit with `"Code": "psi"`.
 3. `"UnitQuantityID"` says that the numbers can be converted to other pressure units.
-3. PropertyType `"PropertyTypeID"` provide additional context for the measurement as unit quantity pressure is still quite generic.
-4. The PropertyType `"Name"` offers denormalized access to the human-readable PropertyType's name.
-5. `"FacetIDs"` adds more context to the values - in this case **two facet type/role pairs** - the order is providing the relationship Oil, Water.
-6. Finally, `"ColumnName"` offers an optional human-readable column label.
+4. PropertyType `"PropertyTypeID"` provide additional context for the measurement as unit quantity pressure is still quite generic.
+5. The PropertyType `"Name"` offers denormalized access to the human-readable PropertyType's name.
+6. `"FacetIDs"` adds more context to the values - in this case **two facet type/role pairs** - the order is providing the relationship Oil, Water.
+7. Finally, `"ColumnName"` offers an optional human-readable column label.
 
 <summary>RelPerm/CapPressure <code>ColumnBasedTable</code>: Oil Water capillary Pressure Column Meta Data.</summary>
 
-<OsduImportJSON>[Full ColumnBasedTable record](./records/ColumnBasedTable.2.json#only.data.Columns[2])</OsduImportJSON>
+<OsduImportJSON>[Full ColumnBasedTable record](./records/ColumnBasedTable.KrPc.json#only.data.Columns[2])</OsduImportJSON>
 
 ```json
 {
@@ -256,7 +256,7 @@ Finally, here the entire table data as columns:
 
 <summary>RelPerm/CapPressure <code>ColumnBasedTable</code>: All Value Columns.</summary>
 
-<OsduImportJSON>[Full ColumnBasedTable record](./records/ColumnBasedTable.2.json#only.data.ColumnSize|ColumnValues)</OsduImportJSON>
+<OsduImportJSON>[Full ColumnBasedTable record](./records/ColumnBasedTable.KrPc.json#only.data.ColumnSize|ColumnValues)</OsduImportJSON>
 
 ```json
 {
@@ -305,7 +305,172 @@ Finally, here the entire table data as columns:
 ```
 </details>
 
-For the entire example record, please refer to [ColumnBasedTable.2.json](./records/ColumnBasedTable.2.json).
+For the entire example record, please refer to [ColumnBasedTable.2.json](./records/ColumnBasedTable.KrPc.json).
 
 [Back to TOC](#TOC)
 
+# AdHoc Table: Pressure Profiles
+
+| ![PressureProfiles.png](Illustrations/PressureProfiles.png) |
+|:-----------------------------------------------------------:|
+|                   Example data as a Graph                   |
+
+The above dataset may not make a lot of sense in terms of relevance to any specific domain, but it may serve as an
+example for an ad-hoc ColumnBasedTable with multiple values per KeyColumn 'index'.
+
+This ColumnBasedTable instance demonstrates the possibility of describing 2-dimensional data structures in a table.
+The vertical index is described again via the KeyColumns, here a TrueVertical depth with unit "m".
+
+<details>
+
+<summary>TVD Index <code>ColumnBasedTable KeyColumns[]</code>.</summary>
+
+<OsduImportJSON>[Full ColumnBasedTable record](./records/ColumnBasedTable.PressureProfiles.json#only.data.KeyColumns)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "KeyColumns": [
+      {
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:length:",
+        "PropertyType": {
+          "PropertyTypeID": "namespace:reference-data--PropertyType:4364b378-899a-403a-8401-b06abd4fc0cf:",
+          "Name": "depth"
+        },
+        "FacetIDs": [
+          {
+            "FacetTypeID": "namespace:reference-data--FacetType:direction:",
+            "FacetRoleID": "namespace:reference-data--FacetRole:TrueVertical:"
+          }
+        ],
+        "ColumnName": "True Vertical Depth"
+      }
+    ]
+  }
+}
+```
+</details>
+
+The 2-dimensional arrays are indicated by the `"ValueCount": 5` settings in the `Columns[]`. The arrays are organized
+such that the fastest index is running from `0` to `ValueCount-1` before the column index increments.
+
+The example carries two arrays/columns, one as relative time, the other as pressure. Both columns have the
+same `ValueCount`.
+
+<details>
+
+<summary>Pressure(Time) <code>ColumnBasedTable Columns[]</code> metadata.</summary>
+
+<OsduImportJSON>[Full ColumnBasedTable record](./records/ColumnBasedTable.PressureProfiles.json#only.data.Columns)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Columns": [
+      {
+        "ValueType": "number",
+        "ValueCount": 5,
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:h:",
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:time:",
+        "PropertyType": {
+          "PropertyTypeID": "namespace:reference-data--PropertyType:96f00db8-5eb1-495f-9909-d8715254a924:",
+          "Name": "relative time"
+        },
+        "ColumnName": "Relative Time"
+      },
+      {
+        "ValueType": "number",
+        "ValueCount": 5,
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:psi:",
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:pressure:",
+        "PropertyType": {
+          "PropertyTypeID": "namespace:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:",
+          "Name": "pressure"
+        },
+        "ColumnName": "Pressure over Time"
+      }
+    ]
+  }
+}
+```
+</details>
+
+Finally, the data `ColumnValues` as defined by `KeyColumns[]` and `Columns[]` metadata:
+
+<details>
+
+<summary>Data <code>ColumnBasedTable ColumnValues[]</code> metadata.</summary>
+
+<OsduImportJSON>[Full ColumnBasedTable record](./records/ColumnBasedTable.PressureProfiles.json#only.data.ColumnValues)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ColumnValues": [
+      {
+        "NumberColumn": [
+          2301,
+          2498,
+          2579,
+          2744
+        ]
+      },
+      {
+        "NumberColumn": [
+          0,
+          0.167,
+          1,
+          2,
+          8,
+          0,
+          0.2,
+          1.2,
+          2.5,
+          9,
+          0,
+          0.21,
+          1.3,
+          2.55,
+          9.3,
+          0,
+          0.22,
+          1.5,
+          2.7,
+          10.1
+        ]
+      },
+      {
+        "NumberColumn": [
+          2700,
+          2750,
+          2761,
+          2763,
+          2764,
+          2760,
+          2803,
+          2812,
+          2815,
+          2812,
+          2769,
+          2813,
+          2822,
+          2825,
+          2826,
+          2779,
+          2850,
+          2861,
+          2867,
+          2878
+        ]
+      }
+    ]
+  }
+}
+```
+</details>
+
+
+[Back to TOC](#TOC)
