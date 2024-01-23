@@ -114,7 +114,7 @@ Finally, the actual content as two columns with one array of integers and string
 ```
 </details>
 
-For the entire example record, please refer to [ColumnBasedTable.1.json](./records/ColumnBasedTable.Facies.json).
+For the entire example record, please refer to [ColumnBasedTable.Facies.json](./records/ColumnBasedTable.Facies.json).
 
 [Back to TOC](#TOC)
 
@@ -305,7 +305,7 @@ Finally, here the entire table data as columns:
 ```
 </details>
 
-For the entire example record, please refer to [ColumnBasedTable.2.json](./records/ColumnBasedTable.KrPc.json).
+For the entire example record, please refer to [ColumnBasedTable.KrPc.json](./records/ColumnBasedTable.KrPc.json).
 
 [Back to TOC](#TOC)
 
