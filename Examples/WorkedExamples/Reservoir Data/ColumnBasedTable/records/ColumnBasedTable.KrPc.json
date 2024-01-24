@@ -26,9 +26,6 @@
     "Name": "KrPc Water-Oil Table",
     "Description": "Saturation, relative permeability, capillary pressure table.",
     "CreationDateTime": "2024-02-13T09:13:15.55Z",
-    "Tags": [
-      "KrPc"
-    ],
     "GeoContexts": [
       {
         "GeoPoliticalEntityID": "namespace:master-data--GeoPoliticalEntity:Norway:",

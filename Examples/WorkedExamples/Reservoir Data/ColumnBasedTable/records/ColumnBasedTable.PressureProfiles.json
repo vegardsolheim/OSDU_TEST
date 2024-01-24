@@ -26,9 +26,6 @@
     "Name": "Pressure Profiles",
     "Description": "Pressure Profiles as function of TVD.",
     "CreationDateTime": "2024-02-23T06:44:16.00Z",
-    "Tags": [
-      "KrPc"
-    ],
     "GeoContexts": [
       {
         "GeoPoliticalEntityID": "namespace:master-data--GeoPoliticalEntity:Norway:",
