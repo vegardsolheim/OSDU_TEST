@@ -208,6 +208,7 @@ The general or specific description of the material used to make tubular goods (
 | Referred to by | [TubularComponent.1.2.0](../work-product-component/TubularComponent.1.2.0.md) | TubularComponentMaterialTypeID | one |  |
 | Referred to by | [TubularComponent.1.3.0](../work-product-component/TubularComponent.1.3.0.md) | TubularComponentMaterialTypeID | one |  |
 | Referred to by | [TubularComponent.2.0.0](../master-data/TubularComponent.2.0.0.md) | TubularComponentMaterialTypeID | one |  |
+| Referred to by | [TubularComponent.2.1.0](../master-data/TubularComponent.2.1.0.md) | TubularComponentMaterialTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
