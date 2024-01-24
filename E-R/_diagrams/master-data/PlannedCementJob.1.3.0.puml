@@ -49,7 +49,7 @@ class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
 class "TubularAssembly" <<master-data>>
 "PlannedCementJob" --> "1" "TubularAssembly" : "TubularAssemblyID\nWorkStringID"
-"PlannedCementJob" --> "1" "TubularAssembly" : "WorkStringID"
+"PlannedCementJob" --> "1" "TubularAssembly" : "TubularAssemblyID\nWorkStringID"
 class "TubularComponent" <<master-data>>
 "PlannedCementJob" --> "1" "TubularComponent" : "CementToolTubularComponentID"
 class "WellPlanningWellbore" <<master-data>>

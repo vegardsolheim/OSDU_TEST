@@ -158,6 +158,7 @@ This reference table describes the type of liner used in the borehole. For examp
 | Referred to by | [TubularAssembly.1.2.0](../work-product-component/TubularAssembly.1.2.0.md) | LinerTypeID | one |  |
 | Referred to by | [TubularAssembly.1.3.0](../work-product-component/TubularAssembly.1.3.0.md) | LinerTypeID | one |  |
 | Referred to by | [TubularAssembly.2.0.0](../master-data/TubularAssembly.2.0.0.md) | LinerTypeID | one |  |
+| Referred to by | [TubularAssembly.2.1.0](../master-data/TubularAssembly.2.1.0.md) | LinerTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
