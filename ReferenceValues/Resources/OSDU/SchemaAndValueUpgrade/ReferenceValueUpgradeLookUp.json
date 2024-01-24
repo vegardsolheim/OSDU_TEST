@@ -2415,7 +2415,7 @@
       "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         }
       ],
       "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": [
@@ -4970,7 +4970,7 @@
       "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         }
       ],
       "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": [
@@ -7346,7 +7346,7 @@
       "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         }
       ],
       "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": [
