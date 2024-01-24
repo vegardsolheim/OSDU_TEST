@@ -23,8 +23,8 @@
     "NameOfKey": "String value"
   },
   "data": {
-    "Name": "KrPc Water-Oil Table",
-    "Description": "Saturation, relative permeability, capillary pressure table.",
+    "Name": "Pressure Profiles",
+    "Description": "Pressure Profiles as function of TVS.",
     "CreationDateTime": "2024-02-23T06:44:16.00Z",
     "Tags": [
       "KrPc"
