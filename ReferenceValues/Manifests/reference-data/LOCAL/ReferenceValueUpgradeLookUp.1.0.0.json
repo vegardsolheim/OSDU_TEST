@@ -948,6 +948,190 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:FacetRole",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Code": "FacetRole",
+        "Description": "Reference value upgrade look-up table and usage references for FacetRole.",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--FacetRole:average:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Average:"
+          },
+          "{{NAMESPACE}}:reference-data--FacetRole:condensate:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Condensate:"
+          },
+          "{{NAMESPACE}}:reference-data--FacetRole:cumulative:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Cumulative:"
+          },
+          "{{NAMESPACE}}:reference-data--FacetRole:gas:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Gas:"
+          },
+          "{{NAMESPACE}}:reference-data--FacetRole:gross:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Gross:"
+          },
+          "{{NAMESPACE}}:reference-data--FacetRole:maximum%20threshold:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:MaximumThreshold:"
+          },
+          "{{NAMESPACE}}:reference-data--FacetRole:maximum:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Maximum:"
+          },
+          "{{NAMESPACE}}:reference-data--FacetRole:minimum%20threshold:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:MinimumThreshold:"
+          },
+          "{{NAMESPACE}}:reference-data--FacetRole:minimum:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Minimum:"
+          },
+          "{{NAMESPACE}}:reference-data--FacetRole:minus:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Minus:"
+          },
+          "{{NAMESPACE}}:reference-data--FacetRole:net:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Net:"
+          },
+          "{{NAMESPACE}}:reference-data--FacetRole:oil:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Oil:"
+          },
+          "{{NAMESPACE}}:reference-data--FacetRole:plus:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Plus:"
+          },
+          "{{NAMESPACE}}:reference-data--FacetRole:reservoir%20condition:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:ReservoirCondition:"
+          },
+          "{{NAMESPACE}}:reference-data--FacetRole:surface%20condition:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:SurfaceCondition:"
+          },
+          "{{NAMESPACE}}:reference-data--FacetRole:water:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Water:"
+          }
+        },
+        "Name": "FacetRole",
+        "UsingKinds": {
+          "osdu:wks:reference-data--ColumnBasedTableType:1.0.0": [
+            {
+              "Path": "data.KeyColumns[].FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            },
+            {
+              "Path": "data.Columns[].FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
+          "osdu:wks:reference-data--GeoLabelType:1.0.0": [
+            {
+              "Path": "data.FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
+          "osdu:wks:work-product-component--ColumnBasedTable:1.0.0": [
+            {
+              "Path": "data.KeyColumns[].FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            },
+            {
+              "Path": "data.Columns[].FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
+          "osdu:wks:work-product-component--ColumnBasedTable:1.1.0": [
+            {
+              "Path": "data.KeyColumns[].FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            },
+            {
+              "Path": "data.Columns[].FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
+          "osdu:wks:work-product-component--ColumnBasedTable:1.2.0": [
+            {
+              "Path": "data.KeyColumns[].FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            },
+            {
+              "Path": "data.Columns[].FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
+          "osdu:wks:work-product-component--GenericProperty:1.0.0": [
+            {
+              "Path": "data.FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
+          "osdu:wks:work-product-component--GenericProperty:1.1.0": [
+            {
+              "Path": "data.FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
+          "osdu:wks:work-product-component--GenericProperty:1.2.0": [
+            {
+              "Path": "data.FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
+          "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.0.0": [
+            {
+              "Path": "data.Volumes.KeyColumns[].FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            },
+            {
+              "Path": "data.Volumes.Columns[].FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
+          "osdu:wks:work-product-component--WellboreIntervalSet:1.0.0": [
+            {
+              "Path": "data.IntervalProperties.KeyColumns[].FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            },
+            {
+              "Path": "data.IntervalProperties.Columns[].FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
+          "osdu:wks:work-product-component--WellboreIntervalSet:1.1.0": [
+            {
+              "Path": "data.IntervalProperties.KeyColumns[].FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            },
+            {
+              "Path": "data.IntervalProperties.Columns[].FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
+          "osdu:wks:work-product-component--WellboreIntervalSet:1.2.0": [
+            {
+              "Path": "data.IntervalProperties.KeyColumns[].FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            },
+            {
+              "Path": "data.IntervalProperties.Columns[].FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA d5fc930f.",
+        "CommitDate": "2024-01-24T07:10:00+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:FluidRole",
       "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
       "acl": {
@@ -2557,6 +2741,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
           "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -3650,8 +3840,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1cae353b.",
-        "CommitDate": "2024-01-23T17:14:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA d5fc930f.",
+        "CommitDate": "2024-01-24T07:10:00+00:00"
       }
     },
     {
@@ -5216,6 +5406,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
           "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -6309,8 +6505,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1cae353b.",
-        "CommitDate": "2024-01-23T17:14:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA d5fc930f.",
+        "CommitDate": "2024-01-24T07:10:00+00:00"
       }
     },
     {
@@ -7608,6 +7804,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
           "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -8701,8 +8903,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1cae353b.",
-        "CommitDate": "2024-01-23T17:14:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA d5fc930f.",
+        "CommitDate": "2024-01-24T07:10:00+00:00"
       }
     },
     {
@@ -10474,6 +10676,16 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -12387,8 +12599,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1cae353b.",
-        "CommitDate": "2024-01-23T17:14:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA d5fc930f.",
+        "CommitDate": "2024-01-24T07:10:00+00:00"
       }
     },
     {
