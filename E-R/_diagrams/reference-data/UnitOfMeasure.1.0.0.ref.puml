@@ -189,6 +189,8 @@ WellActivity  →  Parameters[].DataQuantityParameterUOMID
 abstract "AbstractReferencePropertyType" <<abstract>> {
 ColumnBasedTable  →  Columns[].UnitOfMeasureID
 ColumnBasedTable  →  KeyColumns[].UnitOfMeasureID
+ColumnBasedTableType  →  Columns[].UnitOfMeasureID
+ColumnBasedTableType  →  KeyColumns[].UnitOfMeasureID
 GeoLabelType  →  UnitOfMeasureID
 }
 abstract "AbstractSpatialLocation" <<abstract>> {

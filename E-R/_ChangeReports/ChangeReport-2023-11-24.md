@@ -433,6 +433,7 @@
 |&rarr; [`osdu:wks:reference-data--ChronoStratigraphy:1.1.0`](../reference-data/ChronoStratigraphy.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](../reference-data/CollectionPurpose.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ColumnBasedTableType:1.0.0`](../reference-data/ColumnBasedTableType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--ColumnBasedTableType:1.1.0`](../reference-data/ColumnBasedTableType.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ColumnShapeType:1.0.0`](../reference-data/ColumnShapeType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--CompressionMethodType:1.0.0`](../reference-data/CompressionMethodType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ContactRoleType:1.0.0`](../reference-data/ContactRoleType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1077,7 +1078,7 @@
 |&rarr; [`osdu:wks:master-data--PlannedCementJob:1.3.0`](../master-data/PlannedCementJob.1.3.0.md)|Changes: Differences: Different array length; current schema 7, baseline 6; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 
 # Summary of New Schemas
-**Number of new Schemas: 19**
+**Number of new Schemas: 20**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -1087,6 +1088,7 @@
 |&rarr; [`osdu:wks:master-data--TubularAssembly:2.1.0`](../master-data/TubularAssembly.2.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--TubularComponent:2.1.0`](../master-data/TubularComponent.2.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--AquiferStrengthType:1.0.0`](../reference-data/AquiferStrengthType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--ColumnBasedTableType:1.1.0`](../reference-data/ColumnBasedTableType.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DataQualityRuleSet:1.0.1`](../reference-data/DataQualityRuleSet.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--GeoLabelType:1.0.0`](../reference-data/GeoLabelType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--HydrocarbonSealType:1.0.0`](../reference-data/HydrocarbonSealType.1.0.0.md)|**New schema**|PUBLISHED|-|

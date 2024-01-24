@@ -28,6 +28,7 @@
 * [Content change in osdu:wks:reference-data--BitType:1.0.2](reference-data--BitType.1.0.2.md)
 * [Content change in osdu:wks:reference-data--CalculationMethodType:1.0.0](reference-data--CalculationMethodType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--CementConstantGasMethod:1.0.0](reference-data--CementConstantGasMethod.1.0.0.md)
+* [Migration from osdu:wks:reference-data--ColumnBasedTableType:1.0.0 &rarr; osdu:wks:reference-data--ColumnBasedTableType:1.1.0](reference-data--ColumnBasedTableType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--CompressionMethodType:1.0.0](reference-data--CompressionMethodType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ConventionalCoreType:1.0.1](reference-data--ConventionalCoreType.1.0.1.md)
 * [Content change in osdu:wks:reference-data--CorePreservationType:1.0.1](reference-data--CorePreservationType.1.0.1.md)

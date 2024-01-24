@@ -21384,7 +21384,48 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "reference-data--ColumnBasedTableType.1.1.0",
+    "superseded_by_latest": "reference-data--ColumnBasedTableType.1.1.0"
+  },
+  "reference-data--ColumnBasedTableType.1.1.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0",
+      "AbstractReferencePropertyType.1.2.0"
+    ],
+    "entity_name": "ColumnBasedTableType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "KeyColumns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Columns[]",
+        "targetEntity": "AbstractReferencePropertyType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "reference-data--ColumnBasedTableType.1.1.0"
   },
   "reference-data--ColumnShapeType.1.0.0": {
     "dependencies": [
