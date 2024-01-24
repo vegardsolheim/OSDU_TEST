@@ -383,6 +383,7 @@
   "osdu:wks:reference-data--ChronoStratigraphy:1.1.0": "PUBLISHED",
   "osdu:wks:reference-data--CollectionPurpose:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ColumnBasedTableType:1.0.0": "PUBLISHED",
+  "osdu:wks:reference-data--ColumnBasedTableType:1.1.0": "PUBLISHED",
   "osdu:wks:reference-data--ColumnShapeType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--CompressionMethodType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ContactRoleType:1.0.0": "PUBLISHED",

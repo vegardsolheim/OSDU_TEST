@@ -450,7 +450,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Column-Based-Table-Type"></a>
 * **Column Based Table Type**<br>
   (OSDU entity type **ColumnBasedTableType** in group-type reference-data) Description: _ColumnBasedTableType holds the values for the various possible and non exhaustive column based table types._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ColumnBasedTableType](../../E-R/reference-data/ColumnBasedTableType.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--ColumnBasedTableType](../../E-R/reference-data/ColumnBasedTableType.1.1.0.md)
 <a name="Column-Shape-Type"></a>
 * **Column Shape Type**<br>
   (OSDU entity type **ColumnShapeType** in group-type reference-data) Description: _An enumeration for column shape types based on RESQML, i.e. triangular, quadrilateral, polygonal._<br>

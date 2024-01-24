@@ -435,6 +435,9 @@
   "osdu:wks:reference-data--ChronoStratigraphy:1.1.0": [
     "osdu:wks:reference-data--ChronoStratigraphy:1.0.0"
   ],
+  "osdu:wks:reference-data--ColumnBasedTableType:1.1.0": [
+    "osdu:wks:reference-data--ColumnBasedTableType:1.0.0"
+  ],
   "osdu:wks:reference-data--ConventionalCoreType:1.0.1": [
     "osdu:wks:reference-data--ConventionalCoreType:1.0.0"
   ],
