@@ -769,6 +769,16 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         }
       ],
+      "osdu:wks:reference-data--ColumnBasedTableType:1.1.0": [
+        {
+          "Path": "data.KeyColumns[].FacetIDs[].FacetRoleID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        },
+        {
+          "Path": "data.Columns[].FacetIDs[].FacetRoleID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ],
       "osdu:wks:reference-data--GeoLabelType:1.0.0": [
         {
           "Path": "data.FacetIDs[].FacetRoleID",
@@ -2415,7 +2425,7 @@
       "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
         }
       ],
       "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": [
@@ -4970,7 +4980,7 @@
       "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
         }
       ],
       "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": [
@@ -7346,7 +7356,7 @@
       "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
-          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
         }
       ],
       "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": [
