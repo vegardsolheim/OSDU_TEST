@@ -114,11 +114,11 @@ Finally, the actual content as two columns with one array of integers and string
 ```
 </details>
 
-For the entire example record, please refer to [ColumnBasedTable.Facies.json](./records/ColumnBasedTable.Facies.json).
+For the entire example record, please refer to [ColumnBasedTable JSON record](./records/ColumnBasedTable.Facies.json).
 
 [Back to TOC](#TOC)
 
-# KrPc : Water-Oil Table
+# Saturation Function : Water-Oil Table
 
 | Water Saturation | Water Relative Permeability | Oil Relative Permeability | Oil-Water Capillary Pressure |
 |------------------|-----------------------------|---------------------------|------------------------------|
@@ -139,9 +139,9 @@ Please note the following details:
    url-encoded to `%25`.
 3. PropertyType `"PropertyTypeID"` provide additional context for the measurement as `UnitQuantityID` isn't providing
    sufficient scope.
-4. The PropertyType `"Name"` offers denormalized access to the human-readable PropertyType's name.
+4. The PropertyType `"Name"` offers denormalized access to the human-readable PropertyType's name "saturation".
 5. `"FacetIDs"` adds more context to the values - in this case the 'what' is Water.
-6. Finally, `"ColumnName"` offers an optional human-readable column label.
+6. Finally, `"ColumnName"` offers an optional human-readable column label "Water Saturation".
 
 <summary>RelPerm/CapPressure <code>ColumnBasedTable</code>: Water saturation Column Meta Data.</summary>
 
@@ -209,9 +209,9 @@ Please note the following details:
 2. `"UnitOfMeasureID"` provides the frame of reference for the numbers, i.e. the unit with `"Code": "psi"`.
 3. `"UnitQuantityID"` says that the numbers can be converted to other pressure units.
 4. PropertyType `"PropertyTypeID"` provide additional context for the measurement as unit quantity pressure is still quite generic.
-5. The PropertyType `"Name"` offers denormalized access to the human-readable PropertyType's name.
+5. The PropertyType `"Name"` offers denormalized access to the human-readable PropertyType's name "capillary pressure".
 6. `"FacetIDs"` adds more context to the values - in this case **two facet type/role pairs** - the order is providing the relationship Oil, Water.
-7. Finally, `"ColumnName"` offers an optional human-readable column label.
+7. Finally, `"ColumnName"` offers an optional human-readable column label "Oil-Water Capillary Pressure".
 
 <summary>RelPerm/CapPressure <code>ColumnBasedTable</code>: Oil Water capillary Pressure Column Meta Data.</summary>
 
@@ -305,11 +305,11 @@ Finally, here the entire table data as columns:
 ```
 </details>
 
-For the entire example record, please refer to [ColumnBasedTable.KrPc.json](./records/ColumnBasedTable.KrPc.json).
+For the entire example record, please refer to [ColumnBasedTable JSON resorc](./records/ColumnBasedTable.KrPc.json).
 
 [Back to TOC](#TOC)
 
-# AdHoc Table: Pressure Profiles
+# Ad-Hoc Table: Pressure Profiles
 
 | ![PressureProfiles.png](Illustrations/PressureProfiles.png) |
 |:-----------------------------------------------------------:|
@@ -320,6 +320,9 @@ example for an ad-hoc ColumnBasedTable with multiple values per KeyColumn 'index
 
 This ColumnBasedTable instance demonstrates the possibility of describing 2-dimensional data structures in a table.
 The vertical index is described again via the KeyColumns, here a TrueVertical depth with unit "m".
+
+In addition, this instance does not carry a `ColumnBasedTableTypeID` — indicating that this is no well-known table with
+expected columns and dimensions.
 
 <details>
 
@@ -472,5 +475,6 @@ Finally, the data `ColumnValues` as defined by `KeyColumns[]` and `Columns[]` me
 ```
 </details>
 
+For the entire example record, please refer to [ColumnBasedTable JSON resorc](./records/ColumnBasedTable.PressureProfiles.json).
 
 [Back to TOC](#TOC)

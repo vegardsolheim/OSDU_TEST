@@ -1719,13 +1719,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2024-01-23T17:14:10+00:00"
+    "LastCommitDate": "2024-01-24T12:42:45+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2024-01-23T17:14:10+00:00"
+    "LastCommitDate": "2024-01-24T12:42:45+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",

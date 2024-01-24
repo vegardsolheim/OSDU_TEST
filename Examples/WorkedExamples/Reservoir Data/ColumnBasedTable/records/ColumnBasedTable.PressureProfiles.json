@@ -122,7 +122,6 @@
         ]
       }
     ],
-    "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:AdHoc:",
     "ExtensionProperties": {}
   },
   "createTime": "2024-02-23T06:44:16.00Z",
