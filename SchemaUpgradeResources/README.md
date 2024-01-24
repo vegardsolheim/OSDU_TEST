@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 329 configurations defined.
+There are 331 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -91,7 +91,9 @@ There are 329 configurations defined.
 |[osdu:wks:master-data--SurveyProgram:1.1.0](master-data/SurveyProgram.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--SurveyProgram:1.2.0](master-data/SurveyProgram.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--TubularAssembly:2.0.0](master-data/TubularAssembly.2.0.0.json)|**Customized**|
+|[osdu:wks:master-data--TubularAssembly:2.1.0](master-data/TubularAssembly.2.1.0.json)|_Default_|
 |[osdu:wks:master-data--TubularComponent:2.0.0](master-data/TubularComponent.2.0.0.json)|_Default_|
+|[osdu:wks:master-data--TubularComponent:2.1.0](master-data/TubularComponent.2.1.0.json)|_Default_|
 |[osdu:wks:master-data--TubularExternalComponent:2.0.0](master-data/TubularExternalComponent.2.0.0.json)|_Default_|
 |[osdu:wks:master-data--TubularUmbilical:2.0.0](master-data/TubularUmbilical.2.0.0.json)|_Default_|
 |[osdu:wks:master-data--Well:1.1.0](master-data/Well.1.1.0.json)|_Default_|

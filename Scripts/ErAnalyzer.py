@@ -79,9 +79,7 @@ class ErAnalyzer(object):
         ProposalInventory.reset()
         EntityDependencies.reset()  # force Re-load
         Report.COMMUNITY_LINK = LocalRepo().branch_name == 'master'  # Proposal links from community to member GitLab
-        e_dep = EntityDependencies()
-        self.dependency_file = e_dep.ENTITY_DEPENDENCIES_PATH
-        self.entity_dependencies = e_dep.ENTITY_DEPENDENCIES
+        self.entity_dependencies = EntityDependencies().ENTITY_DEPENDENCIES
         self.suppressed_items = arguments.suppress.split(',')
         self.skip_filter = None
         self.main_entity = None

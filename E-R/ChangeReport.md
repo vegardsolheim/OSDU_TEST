@@ -1800,3 +1800,10 @@ Detailed report of changes _after_ [2023-11-24](./_ChangeReports/ChangeReport-20
     2. [master-data--Sample](./master-data/Sample.2.1.0.md) including the corrected AbstractSampleProperties and
        permitting [RockSampleType](./reference-data/RockSampleType.1.0.0.md) as `SampleTypeID`. For all details, see
        the [migration document](../Guides/MigrationGuides/M23/master-data--Sample.2.0.0.md).
+3. **Well Delivery/Well Domain**
+    1. New properties were added to
+       [osdu:wks:master-data--TubularAssembly:2.1.0](./master-data/TubularAssembly.2.0.0.md); changes are summarised
+       [here](../Guides/MigrationGuides/M23/master-data--TubularAssembly.2.0.0.md).
+    2. Similarly, new properties were added to
+       [osdu:wks:master-data--TubularComponent:2.1.0](./master-data/TubularComponent.2.1.0.md); changes are summarized
+       [here](../Guides/MigrationGuides/M23/master-data--TubularComponent.2.0.0.md).

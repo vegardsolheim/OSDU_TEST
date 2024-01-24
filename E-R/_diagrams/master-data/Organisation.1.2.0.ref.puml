@@ -869,6 +869,9 @@ OwnerID
 class "SurveyProgram" <<master-data>> {
 SurveySections[].SurveyCompanyID
 }
+class "TubularAssembly" <<master-data>> {
+ContractorID
+}
 class "TubularComponent" <<master-data>> {
 ManufacturerID
 SupplierID
