@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# ColumnBasedTableType [Status: Pending]
+# ColumnBasedTableType [Status: Accepted]
 ColumnBasedTableType holds the values for the various possible and non exhaustive column based table types.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ColumnBasedTableType:1.1.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M23, tag v0.25.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
