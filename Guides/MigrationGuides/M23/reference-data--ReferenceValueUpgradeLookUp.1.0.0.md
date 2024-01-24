@@ -30,10 +30,12 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:QuantitativeAccuracyBand | QuantitativeAccuracyBand | Reference value upgrade look-up table and usage references for QuantitativeAccuracyBand. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:SampleOrientationType | SampleOrientationType | Reference value upgrade look-up table and usage references for SampleOrientationType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:SidewallCoreType | SidewallCoreType | Reference value upgrade look-up table and usage references for SidewallCoreType. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:TubularAssemblyActivityType | TubularAssemblyActivityType | Reference value upgrade look-up table and usage references for TubularAssemblyActivityType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:VelocityType | VelocityType | Reference value upgrade look-up table and usage references for VelocityType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementPath | VerticalMeasurementPath | Reference value upgrade look-up table and usage references for VerticalMeasurementPath. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementType | VerticalMeasurementType | Reference value upgrade look-up table and usage references for VerticalMeasurementType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:WellboreTrajectoryType | WellboreTrajectoryType | Reference value upgrade look-up table and usage references for WellboreTrajectoryType. | Value added. |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:WellFluidType | WellFluidType | Reference value upgrade look-up table and usage references for WellFluidType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:WellProductType | WellProductType | Reference value upgrade look-up table and usage references for WellProductType. | Value added. |
 
 # Value Spreadsheet and Manifest

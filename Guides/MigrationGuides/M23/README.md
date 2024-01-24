@@ -15,6 +15,8 @@
 ## master-data Group Type
 
 * [Migration from osdu:wks:master-data--Sample:2.0.0 &rarr; osdu:wks:master-data--Sample:2.1.0](master-data--Sample.2.0.0.md)
+* [Migration from osdu:wks:master-data--TubularAssembly:2.0.0 &rarr; osdu:wks:master-data--TubularAssembly:2.1.0](master-data--TubularAssembly.2.0.0.md)
+* [Migration from osdu:wks:master-data--TubularComponent:2.0.0 &rarr; osdu:wks:master-data--TubularComponent:2.1.0](master-data--TubularComponent.2.0.0.md)
 
 ---
 
