@@ -19,9 +19,6 @@
     ],
     "status": "compliant"
   },
-  "tags": {
-    "NameOfKey": "String value"
-  },
   "data": {
     "Name": "Pressure Profiles",
     "Description": "Pressure Profiles as function of TVD.",
