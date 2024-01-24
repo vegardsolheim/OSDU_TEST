@@ -9,7 +9,8 @@ A WPC based on Energistics EML2.3 ColumnBasedTable which intends to store (not s
 column is defined by a property type and optionally facets. The main use cases demonstrated are:
 
 - Facies table
-- KrPc table
+- [Saturation Function](#saturation-function--water-oil-table) table
+- [Pressure Profiles](#ad-hoc-table-pressure-profiles)
 
 # Facies Table
 
@@ -305,7 +306,7 @@ Finally, here the entire table data as columns:
 ```
 </details>
 
-For the entire example record, please refer to [ColumnBasedTable JSON resorc](./records/ColumnBasedTable.KrPc.json).
+For the entire example record, please refer to [ColumnBasedTable JSON record](./records/ColumnBasedTable.KrPc.json).
 
 [Back to TOC](#TOC)
 
@@ -475,6 +476,6 @@ Finally, the data `ColumnValues` as defined by `KeyColumns[]` and `Columns[]` me
 ```
 </details>
 
-For the entire example record, please refer to [ColumnBasedTable JSON resorc](./records/ColumnBasedTable.PressureProfiles.json).
+For the entire example record, please refer to [ColumnBasedTable JSON record](./records/ColumnBasedTable.PressureProfiles.json).
 
 [Back to TOC](#TOC)
