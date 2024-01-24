@@ -2,11 +2,11 @@
 
 [[_TOC_]]
 
-# Direct Hydrocarbon Indicator Chance of Validity (DHI COV) 
+# Direct Hydrocarbon Indicator Chance of Validity (DHI COV)
 
 A direct hydrocarbon indicator (DHI) is a seismic anomaly that suggests the presence of hydrocarbons in an oil or gas reservoir. It is caused by a change in the acoustic properties of the rock due to the displacement of water by oil or gas in the pore space and the seismic response can differ depending on the density of the fluids, pressure, and porosity of the rock. DHIs are useful for geologically de-risking the potential drilling program for exploration wells.
 
-The Chance of Validity (COV) is the percent chance that something has for being valid or realistic. In this case, the DHI COV is a percent chance that the seismic response is able to depict accurately the trapped hydrocarbons in the subsurface. 
+The Chance of Validity (COV) is the percent chance that something has for being valid or realistic. In this case, the DHI COV is a percent chance that the seismic response is able to depict accurately the trapped hydrocarbons in the subsurface.
 
 The DHICOV is a standard process that many operators go through to help the business make the decision to drill a prospect or not. The general workflow is depicted below in general and begins with forming an initial case with the available data and observations.
 
@@ -24,7 +24,7 @@ The DHICOV workflow consists of the following:
 <details>
 
 <summary markdown="span">DHICOV Example Output</summary>
-The DHICOV outcome might be as simple as a 35% chance the DHI is valid as shown below, but that result is only one part of what is truely needed to capture the context of a decision. 
+The DHICOV outcome might be as simple as a 35% chance the DHI is valid as shown below, but that result is only one part of what is truely needed to capture the context of a decision.
 <br><br>
     While the DHI COV result is a percentage between 0% and 100% - 100% being the highest likelyhood and 0 being the lowest that the DHI is real and represents hydrocarbons in the subsuface expressed through the contrast of amplitudes across seismic traces and depth.
 
@@ -46,7 +46,7 @@ pie
 <details>
 
 <summary markdown="span">Trusted Business Decisions</summary>
-Only when we tie collections of trusted data to business decisions and capture that context historically do we get what we need to make better decisions." 
+Only when we tie collections of trusted data to business decisions and capture that context historically do we get what we need to make better decisions."
 <br>
 ![DHICOV Activity States](./images/TrustedBusinessDecisions.png)
 <br>
@@ -63,20 +63,20 @@ The business use case for a DHICOV highlights the use of 4 general activity stat
      A["Initial Case"] --> B[Technical Decision] --> C[Business Decision] --> D[Business Outcome]
 ```
 <br>
-Using the business decision schema, we can capture the common set of metadata for any decision. 
+Using the business decision schema, we can capture the common set of metadata for any decision.
 <br>
 <br>
 <details>
 
 <summary markdown="span">Business Decision Schema Metadata <br>View an example of the common metadata used to capture a decision</summary>
 
-<OsduImportJSON>[Full example record for DHI COV Initial case](master-data/DHICOV_InitialCase.json)</OsduImportJSON>
+<OsduImportJSON>[Full example record for DHI COV Initial case](master-data/DHICOV_InitialCase.json#only.data.Name|DecisionOwners|DecisionMakers|Contributors|DecisionQualities|ActivityTemplateID)</OsduImportJSON>
 
 ```json
 {
   "data": {
     "Name": "DHICOV_NorthAmericaGOM_InitialCase",
-     "DecisionOwners": [
+    "DecisionOwners": [
       {
         "UserProfileID": "namespace:master-data--UserProfile:MikeTheManager:"
       }
@@ -108,7 +108,7 @@ Using the business decision schema, we can capture the common set of metadata fo
         "UserProfileID": "namespace:master-data--UserProfile:GaryGeophysicsSME:"
       }
     ],
- "DecisionQualities": {
+    "DecisionQualities": {
       "AppropriateFrame": {
         "EvidenceAsText": "The most up to date trusted Seismic Volumes for Country X that should be used for DHI Analysis",
         "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
@@ -213,35 +213,7 @@ Using the business decision schema, we can capture the common set of metadata fo
         "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
       }
     },
-    "Remarks": [
-      {
-        "RemarkSequenceNumber": 1,
-        "Remark": "Example Remark",
-        "RemarkSource": "Example Remark Source",
-        "RemarkDate": "2020-02-13"
-      }
-    ],
-    "Triggers": [
-      {
-        "Condition": "Example Condition",
-        "Remarks": [
-          {
-            "RemarkSequenceNumber": 1,
-            "Remark": "Example Remark",
-            "RemarkSource": "Example Remark Source",
-            "RemarkDate": "2020-02-13"
-          }
-        ],
-        "WorkflowIDs": [
-          "namespace:master-data--ActivityTemplate:SomeUniqueActivityTemplateID:"
-        ]
-      }
-    ],
-    "SelectedAlternativeSequenceNumber": 2,
-    "PriorActivityIDs": [
-      "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:"
-    ],
-    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:DHICOV_InitialCase_Template:",
+    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:DHICOV_InitialCase_Template:"
   }
 }
 ```
@@ -250,44 +222,37 @@ Using the business decision schema, we can capture the common set of metadata fo
 
 <details>
 
-<summary markdown="span">DHICOV Seismic Volumes<br>For this DHICOV worked example, the main dataset is 5 seismic trace volumes with different offsets that we refer to through a persisted collection as shown below in the JSON code snippit.</summary>
+<summary markdown="span">DHICOV Seismic Volumes<br>For this DHICOV worked example, the main dataset is 5 seismic trace volumes with different offsets that we refer to through a persisted collection as shown below in the JSON code snippet.</summary>
 
-<OsduImportJSON>[Full example record for DHI COV Initial case](master-data/DHICOV_InitialCase.json)</OsduImportJSON>
+<OsduImportJSON>[Full example record for DHI COV Initial case](master-data/DHICOV_InitialCase.json#only.data.Parameters[9])</OsduImportJSON>
 
 ```json
 {
- "data": {
-  "DecisionQualities": {
-      "AppropriateFrame": {
-        "EvidenceAsText": "The most up to date trusted Seismic Volumes for Country X that should be used for DHI Analysis",
-        "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-        "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-        "Remarks": [
-          {
-            "RemarkSequenceNumber": 1,
-            "Remark": "Example Remark",
-            "RemarkSource": "Example Remark Source",
-            "RemarkDate": "2020-02-13"
-          }
-        ],
-        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
-      },
+  "data": {
+    "Parameters": [
+      {
+        "Title": "Seismic Volumes",
+        "Selection": "Required Project Activity Element for DHICOV",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "DataObjectParameter": "namespace:work-product-component--PersistedCollection:28d3f85c-164d-428d-8686-2ea1e984f0dc:"
+      }
+    ]
   }
 }
 ```
 </details>
 
-For specific business use cases such as the DHICOV, there tends to be additional metadata that we want to capture for each activity state. The business decisions framework utilizes the activity template to give us the flexibility to standardize any additional metadata within an array of key parameters without having to modify the common business decisions schema. 
+For specific business use cases such as the DHICOV, there tends to be additional metadata that we want to capture for each activity state. The business decisions framework utilizes the activity template to give us the flexibility to standardize any additional metadata within an array of key parameters without having to modify the common business decisions schema.
 
 
 
 Below is an example of how each activity state of the DHICOV contains a common set of standard metadata available in the schema, as well as a custom list of key parameters unique to each activity state. [View the DHICOV Spreadsheet](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/core-concepts/docs/-/blob/master/Design%20Documents/BusinessDecisions/SeismicDHICOV_BusinessDecisionV2.xlsx)
- 
+
 <br>
 ![DHICOV Activity States](./images/DHICOV_ActivityStates.png)
 <br>
 
-Each activity state will necessarily capture different information during a phase of the decision process stored as seperate JSON files. 
+Each activity state will necessarily capture different information during a phase of the decision process stored as seperate JSON files.
 
 Each activity can also represent a single scenario, but more often than not in practice, we will need to capture multiple scenarios for each activity. For Example, It is common to produce a high side, most likely, and low side scenarios to express options and represent different possible outcomes.
 
@@ -307,9 +272,9 @@ Here are a list of some unique metadata for the initial case:
   - Reservoir Thickness
   - Reservoir Top Depth
   - Reservoir Base Depth
-  - Water Depth 
+  - Water Depth
 
-In the expandable section below, you can see what the Predicted Reservoir Age looks like as a key parameter declared in the activity template. 
+In the expandable section below, you can see what the Predicted Reservoir Age looks like as a key parameter declared in the activity template.
 
 <details>
 
@@ -324,7 +289,6 @@ In the expandable section below, you can see what the Predicted Reservoir Age lo
     "Parameters": [
       {
         "Title": "Predicted Reservoir Age",
-        "Index": 4,
         "Selection": "Required Project Activity Element for DHICOV",
         "DataObjectParameter": "namespace:reference-data-ChronoStratigraphy:GTS2020.Phanerozoic.Mesozoic.Cretaceous.LateCretaceous:",
         "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:"
@@ -373,7 +337,7 @@ As the workflow for DHI COV contiues, there are certain steps that need to be ta
 
 - Generate Alternatives: Identify both success and failure cases
 - Characterize Likelihood: Analogs, Capture Observations
-- Score: Rate DHI attributes, Expectations, Confidence 
+- Score: Rate DHI attributes, Expectations, Confidence
 
 <br>
 ![DHICOV Technical Steps](./images/StepsTowardTechnicalDecision.png)

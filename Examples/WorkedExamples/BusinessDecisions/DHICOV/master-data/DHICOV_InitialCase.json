@@ -264,7 +264,6 @@
     "Parameters": [
       {
         "Title": "Seismic Interpreter",
-        "Index": 1,
         "Selection": "Required Project Activity Element for DHICOV",
         "DataObjectParameter": "namespace:master-data--UserProfile:SusanInterpreterSME:",
         "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
@@ -272,28 +271,24 @@
       },
       {
         "Title": "Expected AVO Class",
-        "Index": 2,
         "Selection": "Required Project Activity Element for DHICOV",
         "ParameterKindID": "namespace:reference-data--ParameterKind:String:",
         "StringParameter": "Class III"
       },
       {
         "Title": "Trap Type",
-        "Index": 3,
         "Selection": "Required Project Activity Element for DHICOV",
         "ParameterKindID": "namespace:reference-data--ParameterKind:String:",
         "StringParameter": "Stratigraphic"
       },
       {
         "Title": "Predicted Reservoir Age",
-        "Index": 4,
         "Selection": "Required Project Activity Element for DHICOV",
         "DataObjectParameter": "namespace:reference-data-ChronoStratigraphy:GTS2020.Phanerozoic.Mesozoic.Cretaceous.LateCretaceous:",
         "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:"
       },
       {
         "Title": "Predrill Column Height",
-        "Index": 5,
         "Selection": "Required Project Activity Element for DHICOV",
         "DataQuantityParameter": 200.0,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
@@ -301,7 +296,6 @@
       },
       {
         "Title": "Reservoir Thickness",
-        "Index": 6,
         "Selection": "Required Project Activity Element for DHICOV",
         "DataQuantityParameter": 300.0,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
@@ -309,7 +303,6 @@
       },
       {
         "Title": "Reservoir Top Depth",
-        "Index": 7,
         "Selection": "Required Project Activity Element for DHICOV",
         "DataQuantityParameter": 2064.0,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
@@ -317,7 +310,6 @@
       },
       {
         "Title": "Reservoir Base Depth",
-        "Index": 8,
         "Selection": "Required Project Activity Element for DHICOV",
         "DataQuantityParameter": 2154.0,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
@@ -325,11 +317,16 @@
       },
       {
         "Title": "Water Depth",
-        "Index": 9,
         "Selection": "Required Project Activity Element for DHICOV",
         "DataQuantityParameter": 1500.0,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
         "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m:"
+      },
+      {
+        "Title": "Seismic Volumes",
+        "Selection": "Required Project Activity Element for DHICOV",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "DataObjectParameter": "namespace:work-product-component--PersistedCollection:28d3f85c-164d-428d-8686-2ea1e984f0dc:"
       },
       {
         "Title": "Example With Everything",

@@ -129,6 +129,17 @@
         ],
         "MaxOccurs": 1,
         "MinOccurs": 1
+      },
+      {
+        "Title": "Seismic Volumes",
+        "AllowedParameterKind": "partition-id:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "DataObjectContentType": [
+          "work-product-component--PersistedCollection"
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 1
       }
     ],
     "ExtensionProperties": {}
