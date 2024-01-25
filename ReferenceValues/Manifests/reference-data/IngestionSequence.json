@@ -465,7 +465,7 @@
     "kind": "reference-data--ColumnBasedTableType:1.1.0",
     "Key": "ColumnBasedTableType.1.1.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ColumnBasedTableType.1.1.0.json",
-    "LastCommitDate": "2024-01-22T16:32:12+00:00"
+    "LastCommitDate": "2024-01-24T12:21:56+00:00"
   },
   {
     "kind": "reference-data--ColumnShapeType:1.0.0",
@@ -591,7 +591,7 @@
     "kind": "reference-data--DepositionalEnvironment:1.0.0",
     "Key": "DepositionalEnvironment.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DepositionalEnvironment.1.0.0.json",
-    "LastCommitDate": "2023-11-24T16:54:09+00:00"
+    "LastCommitDate": "2024-01-25T15:19:35+00:00"
   },
   {
     "kind": "reference-data--DepositionalSubEnvironment:1.0.0",
@@ -669,7 +669,7 @@
     "kind": "reference-data--ExternalUnitOfMeasure:1.0.0",
     "Key": "ExternalUnitOfMeasure.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ExternalUnitOfMeasure.1.0.0.json",
-    "LastCommitDate": "2022-02-05T15:50:17+01:00"
+    "LastCommitDate": "2024-01-25T15:19:35+00:00"
   },
   {
     "kind": "reference-data--FacilityEventType:1.0.0",
@@ -1059,7 +1059,7 @@
     "kind": "reference-data--LogCurveType:1.1.0",
     "Key": "LogCurveType.1.1.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/LogCurveType.1.1.0.json",
-    "LastCommitDate": "2021-11-22T16:45:54+01:00"
+    "LastCommitDate": "2024-01-25T15:19:35+00:00"
   },
   {
     "kind": "reference-data--LogType:1.0.0",
@@ -1377,7 +1377,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.0.0.json",
-    "LastCommitDate": "2023-11-24T17:30:45+00:00"
+    "LastCommitDate": "2024-01-25T15:20:00+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.0",
@@ -1449,7 +1449,7 @@
     "kind": "reference-data--QualityDataRule:1.1.1",
     "Key": "QualityDataRule.1.1.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/QualityDataRule.1.1.1.json",
-    "LastCommitDate": "2023-06-20T07:45:40+00:00"
+    "LastCommitDate": "2024-01-25T15:19:35+00:00"
   },
   {
     "kind": "reference-data--QuantitativeAccuracyBand:1.0.0",
@@ -2343,6 +2343,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2024-01-23T17:14:10+00:00"
+    "LastCommitDate": "2024-01-25T15:45:51+00:00"
   }
 ]
