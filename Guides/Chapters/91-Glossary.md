@@ -3124,6 +3124,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Log Sampling Domain Type**<br>
   (OSDU entity type **WellLogSamplingDomainType** in group-type reference-data) Description: _The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellLogSamplingDomainType](../../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md)
+<a name="Well-MAASP"></a>
+* **Well MAASP**<br>
+  (OSDU entity type **WellMAASP** in group-type work-product-component) Description: _Calculated Maximum Allowable Annulus Surface Pressures for a set of Wellhead Annuli appropriate for a specific timeframe of the well to support Well integrity Annular pressure management._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellMAASP](../../E-R/work-product-component/WellMAASP.1.0.0.md)
 <a name="Well-Operations-Report"></a>
 * **Well Operations Report**<br>
   (OSDU entity type **WellOperationsReport** in group-type work-product-component) Description: _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone._<br>

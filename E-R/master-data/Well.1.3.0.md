@@ -330,6 +330,7 @@ The origin of a set of wellbores.
 | Referred to by | [Wellbore.1.4.0](Wellbore.1.4.0.md) | WellID | one |  |
 | Referred to by | [Wellbore.1.5.0](Wellbore.1.5.0.md) | WellID | one |  |
 | Referred to by | [WellLicense.1.0.0](WellLicense.1.0.0.md) | ApprovedWellIDs[] | many (as array) |  |
+| Referred to by | [WellMAASP.1.0.0](../work-product-component/WellMAASP.1.0.0.md) | WellID | one |  |
 | Side-Car extension | [WellPlanningWell.1.0.0](WellPlanningWell.1.0.0.md) | WellID | one |  |
 | Side-Car extension | [WellPlanningWell.1.1.0](WellPlanningWell.1.1.0.md) | WellID | one |  |
 
