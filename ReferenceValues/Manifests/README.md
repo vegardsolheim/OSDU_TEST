@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2024-01-24T12:42:45+00:00 UTC**
+**Youngest commit date for all manifests: 2024-01-25T15:33:16+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -252,7 +252,7 @@ There are some interdependencies between different reference value types, which 
 |~~QualityDataRule:1.1.1~~|~~LOCAL (DEPRECATED)~~|~~Published~~|24|`1ce85c27`|Committed|&rarr; [QualityDataRule.1.1.1.xlsx](../Published/QualityDataRule.1.1.1.xlsx)|&rarr; [QualityDataRule.1.1.1.json](reference-data/LOCAL/QualityDataRule.1.1.1.json) [241]|<tt>2023&#8209;06&#8209;20T07:45:40</tt>|
 |QuantitativeAccuracyBand:1.0.0|OPEN|-|37|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantitative_Accuracy_Band)|&rarr; [QuantitativeAccuracyBand.1.0.0.json](reference-data/OPEN/QuantitativeAccuracyBand.1.0.0.json) [242]|<tt>2023&#8209;11&#8209;09T08:21:37</tt>|
 |ReasonTripType:1.0.0|OPEN|Published|20|`ad1bf0bf`|Committed|&rarr; [ReasonTripType.1.0.0.xlsx](../Published/ReasonTripType.1.0.0.xlsx)|&rarr; [ReasonTripType.1.0.0.json](reference-data/OPEN/ReasonTripType.1.0.0.json) [243]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
-|ReferenceValueUpgradeLookUp:1.0.0|LOCAL|Authoring|42|`71925b1f`|Committed|&rarr; [ReferenceValueUpgradeLookUp.1.0.0.xlsx](../Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx)|&rarr; [ReferenceValueUpgradeLookUp.1.0.0.json](reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json) [390]|<tt>2024&#8209;01&#8209;23T17:14:10</tt>|
+|ReferenceValueUpgradeLookUp:1.0.0|LOCAL|Authoring|42|`c126d087`|Committed|&rarr; [ReferenceValueUpgradeLookUp.1.0.0.xlsx](../Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx)|&rarr; [ReferenceValueUpgradeLookUp.1.0.0.json](reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json) [390]|<tt>2024&#8209;01&#8209;25T15:33:16</tt>|
 |RepresentationRole:1.0.0|OPEN|Published|12|`ad1bf0bf`|Committed|&rarr; [RepresentationRole.1.0.0.xlsx](../Published/RepresentationRole.1.0.0.xlsx)|&rarr; [RepresentationRole.1.0.0.json](reference-data/OPEN/RepresentationRole.1.0.0.json) [244]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
 |RepresentationType:1.0.0|OPEN|Published|11|`ad1bf0bf`|Committed|&rarr; [RepresentationType.1.0.0.xlsx](../Published/RepresentationType.1.0.0.xlsx)|&rarr; [RepresentationType.1.0.0.json](reference-data/OPEN/RepresentationType.1.0.0.json) [245]|<tt>2022&#8209;11&#8209;25T06:57:06</tt>|
 |ReservoirEstimatedVolumePropertyType:1.0.0|OPEN|Authoring|20|`12275075`|Committed|&rarr; [ReservoirEstimatedVolumePropertyType.1.0.0.xlsx](../Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx)|&rarr; [ReservoirEstimatedVolumePropertyType.1.0.0.json](reference-data/OPEN/ReservoirEstimatedVolumePropertyType.1.0.0.json) [246]|<tt>2023&#8209;06&#8209;29T09:16:44</tt>|
