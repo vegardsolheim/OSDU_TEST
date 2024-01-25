@@ -843,7 +843,7 @@
     "kind": "reference-data--GeoLabelType:1.0.0",
     "Key": "GeoLabelType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.0.0.json",
-    "LastCommitDate": "2024-01-19T14:47:01+00:00"
+    "LastCommitDate": "2024-01-25T09:37:30+00:00"
   },
   {
     "kind": "reference-data--GeoPoliticalEntityType:1.0.0",

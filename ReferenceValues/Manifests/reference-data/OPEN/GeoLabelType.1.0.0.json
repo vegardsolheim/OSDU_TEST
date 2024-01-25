@@ -2665,7 +2665,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:GeologicalStructureID",
+      "id": "{{NAMESPACE}}:reference-data--GeoLabelType:GeobodyInterpretationID",
       "kind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
       "acl": {
         "owners": [
@@ -2684,19 +2684,19 @@
         ]
       },
       "data": {
-        "Name": "Geological Structure ID",
+        "Name": "Geobody Interpretation ID",
         "NameAlias": [
           {
-            "AliasName": "GeologicalStructureID",
+            "AliasName": "GeobodyInterpretationID",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:DisplayName:"
           }
         ],
-        "Description": "Structures in the Earth's crust that have geological causes",
-        "Code": "GeologicalStructureID",
+        "Description": "Structures in the Earth's crust that have geological causes. Points to one of potentially many geobody interpretations as a single consistent description of a local rock volume feature",
+        "Code": "GeobodyInterpretationID",
         "ValueType": "string",
-        "RelationshipTargetKind": "osdu:wks:reference-data--PlayType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA d2ab7643.",
-        "CommitDate": "2023-12-30T16:26:10+00:00"
+        "RelationshipTargetKind": "osdu:wks:work-product-component--GeobodyInterpretation:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 8554c522.",
+        "CommitDate": "2024-01-25T09:37:30+00:00"
       }
     },
     {
@@ -2729,9 +2729,9 @@
         "Description": "Relates to three main type of structure as defined by ResQML caused by deformation in Earth's crust: unconformities, faults and fractures, and folds. We usually think of rocks as being very hard and brittle.",
         "Code": "GeologicalStructureTypeID",
         "ValueType": "string",
-        "RelationshipTargetKind": "osdu:wks:reference-data--GeologicUnitShapeType:",
-        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-        "CommitDate": "2023-12-20T11:19:49+00:00"
+        "RelationshipTargetKind": "osdu:wks:reference-data--ProspectType:",
+        "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 8554c522.",
+        "CommitDate": "2024-01-25T09:37:30+00:00"
       }
     },
     {
