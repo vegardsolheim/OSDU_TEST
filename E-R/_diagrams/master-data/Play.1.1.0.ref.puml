@@ -110,6 +110,7 @@ FormationIntegrityTest  →  GeoContexts[].PlayID
 GenericImage  →  GeoContexts[].PlayID
 GenericProperty  →  GeoContexts[].PlayID
 GenericRepresentation  →  GeoContexts[].PlayID
+GeoLabelSet  →  GeoContexts[].PlayID
 GeoReferencedImage  →  GeoContexts[].PlayID
 GeobodyBoundaryInterpretation  →  GeoContexts[].PlayID
 GeobodyInterpretation  →  GeoContexts[].PlayID

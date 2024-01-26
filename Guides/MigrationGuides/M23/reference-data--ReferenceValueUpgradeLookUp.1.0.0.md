@@ -23,6 +23,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ConventionalCoreType | ConventionalCoreType | Reference value upgrade look-up table and usage references for ConventionalCoreType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:CorePreservationType | CorePreservationType | Reference value upgrade look-up table and usage references for CorePreservationType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:DataQualityRule | DataQualityRule | Reference value upgrade look-up table and usage references for DataQualityRule. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:FacetRole | FacetRole | Reference value upgrade look-up table and usage references for FacetRole. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:GeoPoliticalEntityType | GeoPoliticalEntityType | Reference value upgrade look-up table and usage references for GeoPoliticalEntityType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:OrganisationType | OrganisationType | Reference value upgrade look-up table and usage references for OrganisationType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:PlayType | PlayType | Reference value upgrade look-up table and usage references for PlayType. | Value added. |
@@ -31,6 +32,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:QuantitativeAccuracyBand | QuantitativeAccuracyBand | Reference value upgrade look-up table and usage references for QuantitativeAccuracyBand. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:SampleOrientationType | SampleOrientationType | Reference value upgrade look-up table and usage references for SampleOrientationType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:SidewallCoreType | SidewallCoreType | Reference value upgrade look-up table and usage references for SidewallCoreType. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:StratigraphicColumnRankUnitType | StratigraphicColumnRankUnitType | Reference value upgrade look-up table and usage references for StratigraphicColumnRankUnitType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:TubularAssemblyActivityType | TubularAssemblyActivityType | Reference value upgrade look-up table and usage references for TubularAssemblyActivityType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:VelocityType | VelocityType | Reference value upgrade look-up table and usage references for VelocityType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementPath | VerticalMeasurementPath | Reference value upgrade look-up table and usage references for VerticalMeasurementPath. | Changes in UsingKinds |

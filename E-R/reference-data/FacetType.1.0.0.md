@@ -17,6 +17,7 @@ Enumerations of the type of qualifier that applies to a property type to provide
 * Link to &rarr; [Generated Schema FacetType.1.0.0.json](../../Generated/reference-data/FacetType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource FacetType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/FacetType.1.0.0.json)
 * Link to &rarr; [Example Record FacetType.1.0.0.json](../../Examples/reference-data/FacetType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: GeoLabelSet Usage](../../Examples/WorkedExamples/ReservoirManagement/GeoLabels/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

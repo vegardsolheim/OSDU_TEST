@@ -858,7 +858,7 @@ class ReferenceCatalogs(object):
                         missing[values].append(sys_id)
                         one_catalog[self.DROPPED] = missing
                     elif not ManifestGenerator.compare_records(l_records[sys_id], c_record):
-                        chg = one_catalog.get(self.DROPPED, {self.COUNT: 0, values: []})
+                        chg = one_catalog.get(self.CHANGED, {self.COUNT: 0, values: []})
                         chg[self.COUNT] += 1
                         chg[values].append(sys_id)
                         one_catalog[self.CHANGED] = chg

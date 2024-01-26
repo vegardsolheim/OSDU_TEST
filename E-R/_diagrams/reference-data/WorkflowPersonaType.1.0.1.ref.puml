@@ -441,6 +441,11 @@ GenericRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPers
 GenericRepresentation  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 GenericRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 GenericRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+GeoLabelSet  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+GeoLabelSet  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+GeoLabelSet  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+GeoLabelSet  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+GeoLabelSet  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 GeoReferencedImage  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 GeoReferencedImage  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 GeoReferencedImage  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
