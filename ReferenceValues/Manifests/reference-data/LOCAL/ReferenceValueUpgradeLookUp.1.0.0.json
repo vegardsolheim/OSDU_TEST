@@ -13545,6 +13545,98 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:StratigraphicColumnRankUnitType",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Code": "StratigraphicColumnRankUnitType",
+        "Description": "Reference value upgrade look-up table and usage references for StratigraphicColumnRankUnitType.",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.Highstandsystemstract:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.HighstandSystemsTract:"
+          },
+          "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.Lowstandsystemstract:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.LowstandSystemsTract:"
+          },
+          "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.Systemstract:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.LowstandSystemsTract:"
+          },
+          "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.Transgressivesystemstract:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.TransgressiveSystemsTract:"
+          }
+        },
+        "Name": "StratigraphicColumnRankUnitType",
+        "UsingKinds": {
+          "osdu:wks:master-data--WellLicense:1.0.0": [
+            {
+              "Path": "data.LicenseConditions[].StratigraphicColumnRankUnitTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
+          "osdu:wks:reference-data--Biozone:1.0.0": [
+            {
+              "Path": "data.StratigraphicColumnRankUnitTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:reference-data--ChronoStratigraphy:1.0.0": [
+            {
+              "Path": "data.StratigraphicColumnRankUnitTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:reference-data--ChronoStratigraphy:1.1.0": [
+            {
+              "Path": "data.StratigraphicColumnRankUnitTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0": [
+            {
+              "Path": "data.StratigraphicColumnRankUnitType",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0": [
+            {
+              "Path": "data.StratigraphicColumnRankUnitType",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.2.0": [
+            {
+              "Path": "data.StratigraphicColumnRankUnitType",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.3.0": [
+            {
+              "Path": "data.StratigraphicColumnRankUnitType",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:TubularAssemblyActivityType",
       "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
       "acl": {
