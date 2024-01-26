@@ -127,6 +127,7 @@ FormationIntegrityTest  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GenericImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GenericProperty  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GenericRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+GeoLabelSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GeoReferencedImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GeobodyBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GeobodyInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
