@@ -9,7 +9,7 @@ A WPC based on Energistics EML2.3 ColumnBasedTable which intends to store (not s
 column is defined by a property type and optionally facets. The main use cases demonstrated are:
 
 - Facies table
-- [Saturation Function](#saturation-function--water-oil-table) table
+- [Saturation Function](#saturation-function-water-oil-table) table
 - [Pressure Profiles](#ad-hoc-table-pressure-profiles)
 
 # Facies Table

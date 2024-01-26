@@ -33,6 +33,7 @@
 * [Content change in osdu:wks:reference-data--ConventionalCoreType:1.0.1](reference-data--ConventionalCoreType.1.0.1.md)
 * [Content change in osdu:wks:reference-data--CorePreservationType:1.0.1](reference-data--CorePreservationType.1.0.1.md)
 * [Migration from osdu:wks:reference-data--DataQualityRuleSet:1.0.0 &rarr; osdu:wks:reference-data--DataQualityRuleSet:1.0.1](reference-data--DataQualityRuleSet.1.0.0.md)
+* [Content change in osdu:wks:reference-data--FacetRole:1.1.0](reference-data--FacetRole.1.1.0.md)
 * [Content change in osdu:wks:reference-data--MarkerType:1.0.1](reference-data--MarkerType.1.0.1.md)
 * [Migration from osdu:wks:reference-data--MudTracerType:1.0.0 &rarr; osdu:wks:reference-data--MudTracerType:1.0.1](reference-data--MudTracerType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ObligationType:1.0.0](reference-data--ObligationType.1.0.0.md)
