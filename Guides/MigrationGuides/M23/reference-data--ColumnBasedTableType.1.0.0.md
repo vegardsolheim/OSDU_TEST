@@ -33,8 +33,7 @@ Changes between [osdu:wks:reference-data--ColumnBasedTableType:1.0.0](../../../E
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
-| partition-id:reference-data--ColumnBasedTableType:AdHoc | Ad Hoc | A column based table structure, which does not refer to a fixed set of column metadata. This is the reason why the KeyColumns and Columns are empty. | Value added. |
-| partition-id:reference-data--ColumnBasedTableType:Saturation-RelativePermeability | Relative Permeability Capillary Pressure versus Saturation | Relative permeability and capillary pressure as a function of saturation. The table is defined with one key column 'saturation' and three value columns, two 'relative permeability' columns and one 'capillary pressure' column. The fluid/gas types involved are not prescribed in the data.Columns[].FacetIDs; this definition is left to the individual table instantiations. | Value added. |
+| partition-id:reference-data--ColumnBasedTableType:SaturationFunction | Saturation Function | Relative permeability and capillary pressure as a function of saturation. The table is defined with one key column 'saturation' and three value columns, two 'relative permeability' columns and one 'capillary pressure' column. The fluid/gas types involved are not prescribed in the data.Columns[].FacetIDs; this definition is left to the individual table instantiations. | Value added. |
 
 # Value Spreadsheet and Manifest
 

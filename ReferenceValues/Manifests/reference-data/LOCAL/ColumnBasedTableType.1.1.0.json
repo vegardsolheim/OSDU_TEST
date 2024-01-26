@@ -52,7 +52,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ColumnBasedTableType:Saturation-RelativePermeability",
+      "id": "{{NAMESPACE}}:reference-data--ColumnBasedTableType:SaturationFunction",
       "kind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.0",
       "acl": {
         "owners": [
@@ -71,14 +71,14 @@
         ]
       },
       "data": {
-        "Name": "Relative Permeability Capillary Pressure versus Saturation",
+        "Name": "Saturation Function",
         "NameAlias": [
           {
             "AliasName": "KrPc"
           }
         ],
         "Description": "Relative permeability and capillary pressure as a function of saturation. The table is defined with one key column 'saturation' and three value columns, two 'relative permeability' columns and one 'capillary pressure' column. The fluid/gas types involved are not prescribed in the data.Columns[].FacetIDs; this definition is left to the individual table instantiations.",
-        "Code": "Saturation-RelativePermeability",
+        "Code": "SaturationFunction",
         "Columns": [
           {
             "PropertyType": {
@@ -119,37 +119,8 @@
             "ValueType": "number"
           }
         ],
-        "Source": "Workbook ReferenceValues/Published/ColumnBasedTableType.1.1.0.xlsx; commit SHA 2f6330a5.",
-        "CommitDate": "2024-01-22T16:32:12+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--ColumnBasedTableType:AdHoc",
-      "kind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Ad Hoc",
-        "Description": "A column based table structure, which does not refer to a fixed set of column metadata. This is the reason why the KeyColumns and Columns are empty.",
-        "Code": "AdHoc",
-        "Columns": [],
-        "KeyColumns": [],
-        "Source": "Workbook ReferenceValues/Published/ColumnBasedTableType.1.1.0.xlsx; commit SHA 2f6330a5.",
-        "CommitDate": "2024-01-22T16:32:12+00:00"
+        "Source": "Workbook ReferenceValues/Published/ColumnBasedTableType.1.1.0.xlsx; commit SHA bfcb68bb.",
+        "CommitDate": "2024-01-24T12:21:56+00:00"
       }
     }
   ]
