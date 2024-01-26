@@ -471,7 +471,7 @@
     "kind": "reference-data--ColumnBasedTableType:1.1.0",
     "Key": "ColumnBasedTableType.1.1.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ColumnBasedTableType.1.1.0.json",
-    "LastCommitDate": "2024-01-22T16:32:12+00:00"
+    "LastCommitDate": "2024-01-24T12:21:56+00:00"
   },
   {
     "kind": "reference-data--ColumnShapeType:1.0.0",

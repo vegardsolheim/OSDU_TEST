@@ -115,7 +115,6 @@ class RvConstants(object):
     TYPE_MAPPINGS_PATH = 'TypeMappings.json'
     OSDU = 'OSDU'
     ALIAS_NAME = 'AliasName'
-    PPDM_URL_MAPPINGS_PATH = 'PPDM-URL-Mappings.json'
     CHANGE_LOG = 'ChangeLog'
     SYS_LAST_UPDATED = 'LastUpdated'
     SYS_UPDATE_MESSAGE = 'UpdateMessage'
