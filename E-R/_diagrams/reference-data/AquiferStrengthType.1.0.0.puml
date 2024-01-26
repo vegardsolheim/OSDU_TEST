@@ -1,0 +1,42 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "AquiferStrengthType Outgoing Relationships View" <<rectangle>>
+{
+class "<size:16>AquiferStrengthType</size>" as AquiferStrengthType <<reference-data>>
+class "Organisation" <<master-data>>
+abstract "NameAlias[]" <<nested array>>
+"AquiferStrengthType" *-- "*" "NameAlias[]"
+"NameAlias[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.NameAlias[].AliasNameTypeID" → AliasNameType
+"data.NameAlias[].DefinitionOrganisationID" → StandardsOrganisation
+}
+"AquiferStrengthType" .up.> "Reference Data Relationships"
+abstract "AbstractReferenceType" <<Abstraction>>
+"AquiferStrengthType" -right-|>  "AbstractReferenceType"
+}
+@enduml
