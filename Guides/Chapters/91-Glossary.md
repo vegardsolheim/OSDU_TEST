@@ -1993,7 +1993,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Prospect-Type"></a>
 * **Prospect Type**<br>
   (OSDU entity type **ProspectType** in group-type reference-data) Description: _A kind of potential trap that must be evaluated by drilling to determine whether it contains commercial quantities of petroleum._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ProspectType](../../E-R/reference-data/ProspectType.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--ProspectType](../../E-R/reference-data/ProspectType.1.1.0.md)
 <a name="Province"></a>
 * **Province**<br>
   (GeoPoliticalEntityType) Area governed by a Province-like related system. Province is represented as GeoPoliticalEntityType in OSDU.<br>

@@ -578,6 +578,7 @@
   "osdu:wks:reference-data--PropertyNameType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--PropertyType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ProspectType:1.0.0": "PUBLISHED",
+  "osdu:wks:reference-data--ProspectType:1.1.0": "PUBLISHED",
   "osdu:wks:reference-data--PumpOpType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--QualityAssessmentMethod:1.0.0": "PUBLISHED",

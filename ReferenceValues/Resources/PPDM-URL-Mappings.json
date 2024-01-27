@@ -96,6 +96,9 @@
   "ProspectType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Prospect_Type"
   ],
+  "ProspectType.1.1.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Prospect_Type"
+  ],
   "QualitativeSpatialAccuracyType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Qualitative_Spatial_Accuracy_Type"
   ],
