@@ -498,7 +498,7 @@ Total number of schemas in this group-type: 401
 * [PropertyFieldRepresentationType.1.0.0](reference-data/PropertyFieldRepresentationType.1.0.0.md) &mdash; _The type of topology used to represent the discrete velocity observations, such as Grid or Mesh._
 * [PropertyNameType.1.0.0](reference-data/PropertyNameType.1.0.0.md) &mdash; _Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta._
 * [PropertyType.1.0.0](reference-data/PropertyType.1.0.0.md) &mdash; _PropertyType is part of Energistics PWLS 3, which defines a detailed hierarchy of properties linked to the Energistics UnitQuantity/UnitOfMeasure._
-* [ProspectType.1.0.0](reference-data/ProspectType.1.0.0.md) &mdash; _A kind of potential trap that must be evaluated by drilling to determine whether it contains commercial quantities of petroleum._ **(PPDM governed)**
+* [ProspectType.1.1.0](reference-data/ProspectType.1.1.0.md) &mdash; _A kind of potential trap that must be evaluated by drilling to determine whether it contains commercial quantities of petroleum._ **(PPDM governed)**
 * [PumpOpType.1.0.0](reference-data/PumpOpType.1.0.0.md) &mdash; _Type of pump operations performed in the operations report_
 * [QualitativeSpatialAccuracyType.1.0.0](reference-data/QualitativeSpatialAccuracyType.1.0.0.md) &mdash; _The level of confidence that the spatial feature is correctly located._ **(PPDM governed)**
 * [QualityAssessmentMethod.1.0.0](reference-data/QualityAssessmentMethod.1.0.0.md) &mdash; _Platform-known assessment method types with their descriptions._

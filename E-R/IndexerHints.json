@@ -2954,6 +2954,9 @@
   "osdu:wks:reference-data--ProspectType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--ProspectType:1.1.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--PumpOpType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
