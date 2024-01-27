@@ -28,6 +28,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:OrganisationType | OrganisationType | Reference value upgrade look-up table and usage references for OrganisationType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:PlayType | PlayType | Reference value upgrade look-up table and usage references for PlayType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ProspectType | ProspectType | Reference value upgrade look-up table and usage references for ProspectType. | Changes in LookUp, UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:QualityDataRule | QualityDataRule | Reference value upgrade look-up table and usage references for QualityDataRule. | Changes in LookUp |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:QuantitativeAccuracyBand | QuantitativeAccuracyBand | Reference value upgrade look-up table and usage references for QuantitativeAccuracyBand. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:SampleOrientationType | SampleOrientationType | Reference value upgrade look-up table and usage references for SampleOrientationType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:SidewallCoreType | SidewallCoreType | Reference value upgrade look-up table and usage references for SidewallCoreType. | Changes in UsingKinds |

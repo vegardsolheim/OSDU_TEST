@@ -1794,8 +1794,21 @@ Detailed report of changes _after_ [2023-11-24](./_ChangeReports/ChangeReport-20
     5. **Full revision of all PPDM curated and governed reference value lists.** PPDM resources are not replicated in 
        OSDU's GitLab. The procedure is explained in [Member GitLab resource](../ReferenceValues/Resources/PPDM/README.md). 
        [All PPDM curated reference value lists.](PPDM_Lists_Report.md)
-    6. Deprecations and additional values for 
-       [FacetRole](../Guides/MigrationGuides/M23/reference-data--FacetRole.1.1.0.md).
+   6. Deprecations and additional values for
+      [FacetRole](../Guides/MigrationGuides/M23/reference-data--FacetRole.1.1.0.md).
+   7. Related to [Storage issue #213](https://community.opengroup.org/osdu/platform/system/storage/-/issues/213):
+       1. "reference-data--DepositionalEnvironment:MarineSubaqueousVolcaniclastic.Reworked." removed, replaced by 
+          "reference-data--DepositionalEnvironment:MarineSubaqueousVolcaniclastic.Reworked", see 
+          [details](../Guides/MigrationGuides/M23/reference-data--DepositionalEnvironment.1.0.0.md)
+       2. "reference-data--LogCurveType:BakerHughesInteq:OVAL." removed. no replacement because 
+          "reference-data--LogCurveType:BakerHughesInteq:OVAL" was already defined with the same properties, but
+          different descriptions, see [details](../Guides/MigrationGuides/M23/reference-data--LogCurveType.1.1.0.md).
+       3. reference-data--PreferredSchemaVersion:1.0.0: all record ids had a trailing dot; all are removed and replaced
+          with the same ids stripped by the trailing dot, see 
+          [details](../Guides/MigrationGuides/M23/reference-data--PreferredSchemaVersion.1.0.0.md)
+       4. reference-data--QualityDataRule:1.1.1 - already a deprecated list replaced by DataQualityRule - contained a
+          number of record ids with trailing dots. All such values were removed and replaced by stripped values, see 
+          [details](../Guides/MigrationGuides/M23/reference-data--QualityDataRule.1.1.1.md)
 2. **Rock and Fluid Analysis**
     1. [AbstractSampleProperties](./abstract/AbstractSampleProperties.1.1.0.md) - correcting an accidentally empty
        fragment to the original intent.
