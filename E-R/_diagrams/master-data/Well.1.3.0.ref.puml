@@ -24,7 +24,7 @@ skinparam class {
 }
 package "Well Referenced-by View" <<rectangle>>
 {
-class "<size:24>Well</size>" as Well <<master-data>>
+class "<size:36>Well</size>" as Well <<master-data>>
 left to right direction
 class "Well" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
