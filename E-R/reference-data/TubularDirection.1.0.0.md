@@ -8,6 +8,7 @@
 The direction of the TubularAssembly/TubularComponent sequence.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularDirection:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [TubularDirection.1.0.0.xlsx](../../ReferenceValues/Published/TubularDirection.1.0.0.xlsx)
@@ -162,6 +163,7 @@ The direction of the TubularAssembly/TubularComponent sequence.
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [TubularAssembly.2.0.0](../master-data/TubularAssembly.2.0.0.md) | TubularDirectionID | one |  |
+| Referred to by | [TubularAssembly.2.1.0](../master-data/TubularAssembly.2.1.0.md) | TubularDirectionID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

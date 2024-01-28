@@ -268,6 +268,7 @@ AliasNameType  →  NameAlias[].DefinitionOrganisationID
 AliasNameTypeClass  →  NameAlias[].DefinitionOrganisationID
 AnisotropyType  →  NameAlias[].DefinitionOrganisationID
 AnnularFluidType  →  NameAlias[].DefinitionOrganisationID
+AquiferStrengthType  →  NameAlias[].DefinitionOrganisationID
 ArtefactRole  →  NameAlias[].DefinitionOrganisationID
 ArtificialLiftType  →  NameAlias[].DefinitionOrganisationID
 AuthorityType  →  NameAlias[].DefinitionOrganisationID
@@ -385,6 +386,7 @@ FormationPressureTestType  →  NameAlias[].DefinitionOrganisationID
 FossilPreservation  →  NameAlias[].DefinitionOrganisationID
 FossilRecovery  →  NameAlias[].DefinitionOrganisationID
 GasReadingType  →  NameAlias[].DefinitionOrganisationID
+GeoLabelType  →  NameAlias[].DefinitionOrganisationID
 GeoPoliticalEntityType  →  NameAlias[].DefinitionOrganisationID
 GeoReferencedImageType  →  NameAlias[].DefinitionOrganisationID
 GeologicUnitShapeType  →  NameAlias[].DefinitionOrganisationID
@@ -396,6 +398,7 @@ GrainSizeClassificationScheme  →  NameAlias[].DefinitionOrganisationID
 GravityMagneticAcquisitionPlatform  →  NameAlias[].DefinitionOrganisationID
 GravityMagneticDataAcquisitionType  →  NameAlias[].DefinitionOrganisationID
 HeaderKeyName  →  NameAlias[].DefinitionOrganisationID
+HydrocarbonSealType  →  NameAlias[].DefinitionOrganisationID
 IjkCellFace  →  NameAlias[].DefinitionOrganisationID
 ImageLightingCondition  →  NameAlias[].DefinitionOrganisationID
 InSARApplication  →  NameAlias[].DefinitionOrganisationID
@@ -412,6 +415,7 @@ IsolatedIntervalIsolationMechanism  →  NameAlias[].DefinitionOrganisationID
 IsolatedIntervalType  →  NameAlias[].DefinitionOrganisationID
 IsolatedIntervalZoneAccessMechanism  →  NameAlias[].DefinitionOrganisationID
 KDirectionType  →  NameAlias[].DefinitionOrganisationID
+KerogenType  →  NameAlias[].DefinitionOrganisationID
 LaheeClass  →  NameAlias[].DefinitionOrganisationID
 LegalStatus  →  NameAlias[].DefinitionOrganisationID
 LicenseState  →  NameAlias[].DefinitionOrganisationID
@@ -495,10 +499,12 @@ ReasonTripType  →  NameAlias[].DefinitionOrganisationID
 ReferenceValueUpgradeLookUp  →  NameAlias[].DefinitionOrganisationID
 RepresentationRole  →  NameAlias[].DefinitionOrganisationID
 RepresentationType  →  NameAlias[].DefinitionOrganisationID
+ReservoirDriveMechanismType  →  NameAlias[].DefinitionOrganisationID
 ReservoirEstimatedVolumePropertyType  →  NameAlias[].DefinitionOrganisationID
 ReservoirEstimatedVolumeType  →  NameAlias[].DefinitionOrganisationID
 ReservoirSegmentType  →  NameAlias[].DefinitionOrganisationID
 ReservoirStatusType  →  NameAlias[].DefinitionOrganisationID
+ReservoirTrappingMechanismType  →  NameAlias[].DefinitionOrganisationID
 ReservoirType  →  NameAlias[].DefinitionOrganisationID
 ResourceCurationStatus  →  NameAlias[].DefinitionOrganisationID
 ResourceLifecycleStatus  →  NameAlias[].DefinitionOrganisationID
@@ -572,6 +578,7 @@ StratigraphicColumnRankUnitType  →  NameAlias[].DefinitionOrganisationID
 StratigraphicColumnValidityAreaType  →  NameAlias[].DefinitionOrganisationID
 StratigraphicRoleType  →  NameAlias[].DefinitionOrganisationID
 StringClass  →  NameAlias[].DefinitionOrganisationID
+SubjectiveClassificationRating  →  NameAlias[].DefinitionOrganisationID
 SurveyToolType  →  NameAlias[].DefinitionOrganisationID
 TargetShape  →  NameAlias[].DefinitionOrganisationID
 TargetType  →  NameAlias[].DefinitionOrganisationID
@@ -684,6 +691,8 @@ GenericProperty  →  NameAliases[].DefinitionOrganisationID
 GenericProperty  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GenericRepresentation  →  NameAliases[].DefinitionOrganisationID
 GenericRepresentation  →  TechnicalAssurances[].Reviewers[].OrganisationID
+GeoLabelSet  →  NameAliases[].DefinitionOrganisationID
+GeoLabelSet  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GeoReferencedImage  →  NameAliases[].DefinitionOrganisationID
 GeoReferencedImage  →  TechnicalAssurances[].Reviewers[].OrganisationID
 GeobodyBoundaryInterpretation  →  NameAliases[].DefinitionOrganisationID
@@ -857,6 +866,9 @@ OwnerID
 }
 class "SurveyProgram" <<master-data>> {
 SurveySections[].SurveyCompanyID
+}
+class "TubularAssembly" <<master-data>> {
+ContractorID
 }
 class "TubularComponent" <<master-data>> {
 ManufacturerID

@@ -8,6 +8,7 @@
 The organisation that was responsible for a facility at some point in time.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacilityOperator:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * **Superseded by** &rarr; [`osdu:wks:AbstractFacilityOperator:1.1.0`](AbstractFacilityOperator.1.1.0.md)
 * **Migration Guide (M15)** [`osdu:wks:AbstractFacilityOperator:1.0.0` &rarr; `osdu:wks:AbstractFacilityOperator:1.1.0`](../../Guides/MigrationGuides/M15/AbstractFacilityOperator.1.0.0.md)
 * Link to &rarr; [Authoring Schema AbstractFacilityOperator.1.0.0.json](../../Authoring/abstract/AbstractFacilityOperator.1.0.0.json)

@@ -7,6 +7,7 @@ from Scripts.Utility import Utility
 from Scripts.Logger import Logger
 from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkbook
 from Scripts.EntityDependencies import EntityDependencies
+from Scripts.PPDMLists import PPDMLists
 
 
 class GenerateProposedReferenceValueWorkbooks(object):
@@ -20,16 +21,16 @@ class GenerateProposedReferenceValueWorkbooks(object):
         'QualityDataRule.1.1.0',
         'UnitOfMeasureConfiguration.1.0.0'
     ]
+    PPDM_LISTS = []
 
     def __init__(self):
-        if Constants.REFERENCE_VALUES_REPO is None:
-            Logger.log_error_or_warning('Warning: Environment setting "REFERENCE_VALUES_REPO" to connect to the '
-                                        'reference-data repository is missing.')
-            return
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
         self.count_created = 0
         self.generated = []
         existing = set()
         defined = set()
+        self.PPDM_LISTS = PPDMLists.ppdm_list_info_dict().keys()
         paths = copy.deepcopy(Constants.GENERATED_FOLDER)
         paths.append('reference-data')
         schema_files = Utility.find_files(paths, Constants.SCHEMA_ROOT)
@@ -51,7 +52,10 @@ class GenerateProposedReferenceValueWorkbooks(object):
             etv = f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{entity}'
             is_deprecated = EntityDependencies.ENTITY_DEPENDENCIES.get(etv, {}).get('superseded_by',
                                                                                     etv) != etv
-            if entity not in existing and entity not in self.EXCLUDED and not is_deprecated:
+            if (entity not in existing and
+                    entity not in self.EXCLUDED and
+                    entity not in self.PPDM_LISTS and
+                    not is_deprecated):
                 book = ReferenceValueProposalWorkbook(entity)
                 book.save_wb()
                 self.count_created += 1

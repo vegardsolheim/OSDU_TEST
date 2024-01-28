@@ -8,6 +8,7 @@
 Describes the meaning of the seismic sample measurements such as amplitude, phase, dip, azimuth.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicAttributeType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [SeismicAttributeType.1.0.0.xlsx](../../ReferenceValues/Published/SeismicAttributeType.1.0.0.xlsx)

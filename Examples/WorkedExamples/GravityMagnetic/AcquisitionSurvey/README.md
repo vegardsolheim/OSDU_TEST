@@ -731,12 +731,7 @@ Time-lapse or 4D acquisition surveys are accommodated by populating the `Precedi
             "StringParameterKey": "Example String Parameter Key"
           }
         ],
-        "DataObjectParameter": "partition-id:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
-        "DataQuantityParameter": 12345.6,
         "IntegerQuantityParameter": 2,
-        "StringParameter": "Example String Parameter",
-        "TimeIndexParameter": "2020-02-13T09:13:15.55Z",
-        "BooleanParameter": true,
         "ParameterKindID": "partition-id:reference-data--ParameterKind:Integer:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:",
         "DataQuantityParameterUOMID": "partition-id:reference-data--UnitOfMeasure:m:"

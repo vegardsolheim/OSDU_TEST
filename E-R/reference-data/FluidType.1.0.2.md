@@ -9,6 +9,7 @@ DEPRECATED: Superseded by reference-data--WellFluidType. Type of drilling or com
 * **_Warning: Stop using this entity._**
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidType:1.0.2`
 * Schema status: PUBLISHED
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [FluidType.1.0.2.xlsx](../../ReferenceValues/Published/FluidType.1.0.2.xlsx)

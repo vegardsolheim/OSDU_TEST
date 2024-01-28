@@ -8,6 +8,7 @@
 Type of weather observed during the operations reporting period
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WeatherType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Reference value workbook [WeatherType.1.0.0.xlsx](../../ReferenceValues/Published/WeatherType.1.0.0.xlsx)

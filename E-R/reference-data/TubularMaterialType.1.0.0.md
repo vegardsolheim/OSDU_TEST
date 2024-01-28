@@ -8,6 +8,7 @@
 The general or specific description of the material used to make tubular goods (casing, pipe, etc.)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularMaterialType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [TubularMaterialType.1.0.0.xlsx](../../ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx)
@@ -207,6 +208,7 @@ The general or specific description of the material used to make tubular goods (
 | Referred to by | [TubularComponent.1.2.0](../work-product-component/TubularComponent.1.2.0.md) | TubularComponentMaterialTypeID | one |  |
 | Referred to by | [TubularComponent.1.3.0](../work-product-component/TubularComponent.1.3.0.md) | TubularComponentMaterialTypeID | one |  |
 | Referred to by | [TubularComponent.2.0.0](../master-data/TubularComponent.2.0.0.md) | TubularComponentMaterialTypeID | one |  |
+| Referred to by | [TubularComponent.2.1.0](../master-data/TubularComponent.2.1.0.md) | TubularComponentMaterialTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

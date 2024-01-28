@@ -14,7 +14,7 @@ from Scripts.EntityInfo import EntityInfo
 
 class EntityDependencies(object):
     ENTITY_DEPENDENCIES = None
-    ENTITY_DEPENDENCIES_PATH = None
+    ENTITY_DEPENDENCIES_PATH = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
     ED_DEPENDENCIES = 'dependencies'
     RELATIONS = 'relations'
     COMPOSITION = 'composition'
@@ -36,14 +36,13 @@ class EntityDependencies(object):
 
     def __init__(self):
         if EntityDependencies.ENTITY_DEPENDENCIES is None:
-            path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
-            if not os.path.exists(path):
+            if not os.path.exists(EntityDependencies.ENTITY_DEPENDENCIES_PATH):
                 raise FatalOsduComposerException(
-                    f'Error dependency and relationship resource not found: {path}'
+                    f'Error dependency and relationship resource not found: '
+                    f'{EntityDependencies.ENTITY_DEPENDENCIES_PATH}'
                 )
-
-            self.ENTITY_DEPENDENCIES_PATH = path
-            raw = Utility.load_json(path)
+            raw = Utility.load_json(str(EntityDependencies.ENTITY_DEPENDENCIES_PATH))
+            raw = EntityDependencies.__remove_stale_definitions(raw)  # remove any deleted or renamed schemas
             EntityDependencies.ENTITY_DEPENDENCIES = dict(sorted(raw.items()))  # order by schema names, alphabetically
 
     @staticmethod
@@ -60,10 +59,6 @@ class EntityDependencies(object):
             if value.get(EntityDependencies.ENTITY_NAME, '') == entity_name and gt and gt not in result:
                 result.append(gt)
         return result
-
-    @staticmethod
-    def dependency_file():
-        return EntityDependencies.ENTITY_DEPENDENCIES_PATH
 
     @staticmethod
     def __find_orphaned_types() -> dict:
@@ -325,7 +320,7 @@ class EntityDependencies(object):
                 ei = EntityInfo.from_kind(kind)
                 major_v = ei.major_version
                 name = f'{kind.split(":")[2]} major version {major_v}'
-                major = f'{":".join(kind.split(":")[:-1])}:{major_v}.'
+                major = f'{":".join(kind.split(":")[:-1])}:{major_v}'
                 preferred_schema_version = default.get(major, {})
                 min_kind = preferred_schema_version.get(EntityDependencies.MIN_KIND_VER, '')
                 minor_v = ei.minor_version * 100000 + ei.patch_version
@@ -450,7 +445,7 @@ class EntityDependencies(object):
             js_fn = f'{ei.name_with_version()}{Constants.JSON_EXTENSION}'
             md_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, ei.group_type, md_fn)
             js_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, ei.group_type, js_fn)
-            return js_path, md_path
+            return str(js_path), str(md_path)
         return '', ''
 
     @staticmethod
@@ -473,6 +468,28 @@ class EntityDependencies(object):
                             result[latest_kind] = {Constants.DESCRIPTION: description.replace('\n', ''),
                                                    Constants.RELATIVE_PATH: rel_path}
         return result
+
+    @staticmethod
+    def __remove_stale_definitions(incoming_ed: dict[str, dict]) -> dict[str, dict]:
+        new_ed = {}
+        if incoming_ed:
+            all_live_entities = []
+            for file in Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT):  # all json
+                gt = os.path.basename(os.path.dirname(file))
+                ev = os.path.splitext(os.path.basename(file))[0]
+                all_live_entities.append(f'{gt}--{ev}')
+            for entity, dep in incoming_ed.items():
+                if '*' in entity or entity in all_live_entities:
+                    new_ed[entity] = dep
+                else:
+                    print(f'{entity} does not have a json schema')
+        return new_ed
+
+    @staticmethod
+    def save_dependencies(dependencies: dict[str, dict]):
+        dependencies = EntityDependencies.__remove_stale_definitions(dependencies)
+        Utility.save_json(dependencies, EntityDependencies.ENTITY_DEPENDENCIES_PATH, sort_keys=True)  # save
+        EntityDependencies.ENTITY_DEPENDENCIES = dependencies  # update with latest
 
 
 class DomainAssociation(object):

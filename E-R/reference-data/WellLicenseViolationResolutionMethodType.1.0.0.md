@@ -8,6 +8,7 @@
 The method by which a license violation has been resolved.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLicenseViolationResolutionMethodType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellLicenseViolationResolutionMethodType.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.0.0.xlsx)

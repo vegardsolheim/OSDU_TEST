@@ -9,6 +9,7 @@ DEPRECATED: Superseded by reference-data--WellFluidRole: Purpose the fluid will 
 * **_Warning: Stop using this entity._**
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidRole:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [FluidRole.1.0.1.xlsx](../../ReferenceValues/Published/FluidRole.1.0.1.xlsx)

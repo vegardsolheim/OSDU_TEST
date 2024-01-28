@@ -8,6 +8,7 @@
 Used to describe the type of logs.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LogType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [LogType.1.0.0.xlsx](../../ReferenceValues/Published/LogType.1.0.0.xlsx)

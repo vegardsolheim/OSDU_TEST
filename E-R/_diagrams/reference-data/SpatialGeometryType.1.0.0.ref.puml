@@ -145,6 +145,8 @@ GenericProperty  →  SpatialArea.SpatialGeometryTypeID
 GenericProperty  →  SpatialPoint.SpatialGeometryTypeID
 GenericRepresentation  →  SpatialArea.SpatialGeometryTypeID
 GenericRepresentation  →  SpatialPoint.SpatialGeometryTypeID
+GeoLabelSet  →  SpatialArea.SpatialGeometryTypeID
+GeoLabelSet  →  SpatialPoint.SpatialGeometryTypeID
 GeoReferencedImage  →  SpatialArea.SpatialGeometryTypeID
 GeoReferencedImage  →  SpatialPoint.SpatialGeometryTypeID
 GeobodyBoundaryInterpretation  →  SpatialArea.SpatialGeometryTypeID

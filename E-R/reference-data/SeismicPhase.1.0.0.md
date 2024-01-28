@@ -8,6 +8,7 @@
 Seismic phase describes the phase of the seismic wavelet.  The seismic wavelet contains a broad range of frequencies. A zero phase wavelet is symmetric around  time zero, while mixed phase or minimum-phase are asymmetric.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicPhase:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [SeismicPhase.1.0.0.xlsx](../../ReferenceValues/Published/SeismicPhase.1.0.0.xlsx)

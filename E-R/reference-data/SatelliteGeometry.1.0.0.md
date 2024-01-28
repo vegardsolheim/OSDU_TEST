@@ -8,6 +8,7 @@
 the reference value type defining the orbit or flight direction of the satellite over the image area
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SatelliteGeometry:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SatelliteGeometry.1.0.0.xlsx](../../ReferenceValues/Published/SatelliteGeometry.1.0.0.xlsx)

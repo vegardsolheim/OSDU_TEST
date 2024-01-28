@@ -8,6 +8,7 @@
 Describes the status of the action such as In progress, done, cancelled…
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskResponseStatus:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
 * Reference value workbook [RiskResponseStatus.1.0.0.xlsx](../../ReferenceValues/Published/RiskResponseStatus.1.0.0.xlsx)

@@ -8,6 +8,7 @@
 Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PropertyNameType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [PropertyNameType.1.0.0.xlsx](../../ReferenceValues/Published/PropertyNameType.1.0.0.xlsx)

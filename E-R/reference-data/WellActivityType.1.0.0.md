@@ -8,6 +8,7 @@
 The type of well activity being conducted.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellActivityType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Reference value workbook [WellActivityType.1.0.0.xlsx](../../ReferenceValues/Published/WellActivityType.1.0.0.xlsx)

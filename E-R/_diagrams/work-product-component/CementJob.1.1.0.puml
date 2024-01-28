@@ -72,7 +72,7 @@ abstract "VerticalMeasurement" <<nested>>
 "VerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
 class "TubularAssembly" <<master-data>>
 "CementJob" --> "1" "TubularAssembly" : "WellboreTubularID\nWorkStringID"
-"CementJob" --> "1" "TubularAssembly" : "WorkStringID"
+"CementJob" --> "1" "TubularAssembly" : "WellboreTubularID\nWorkStringID"
 class "TubularComponent" <<master-data>>
 "CementJob" --> "1" "TubularComponent" : "CementToolTubularComponentID"
 class "Well" <<master-data>>

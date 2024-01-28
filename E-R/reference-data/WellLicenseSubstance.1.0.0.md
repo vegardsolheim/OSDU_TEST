@@ -8,6 +8,7 @@
 When a product or other substance is named as an element in a well license condition, use this reference list to select the product or products.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLicenseSubstance:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellLicenseSubstance.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseSubstance.1.0.0.xlsx)

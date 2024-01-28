@@ -8,6 +8,7 @@
 Proposed reference values: L1, L2, L3, L4, L5, L6
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ActivityLevel:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Reference value workbook [ActivityLevel.1.0.0.xlsx](../../ReferenceValues/Published/ActivityLevel.1.0.0.xlsx)

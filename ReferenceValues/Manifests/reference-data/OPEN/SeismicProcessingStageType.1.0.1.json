@@ -26,8 +26,8 @@
         "Description": "A process designed to restore a waveshape to the form it had before it underwent a linear filtering action (convolution)",
         "AttributionPublication": "SEG Wiki",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:58:52+00:00"
       }
     },
     {
@@ -54,8 +54,8 @@
         "Code": "Demultiple",
         "Description": "Corrections applied to seismic data to compensate for the effects of multiple reflections",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:58:52+00:00"
       }
     },
     {
@@ -83,8 +83,8 @@
         "Description": "Corrections applied to seismic data to compensate for the effects of\nvariations in elevation, near-surface low-velocity-layer (weathering)\nthickness, weathering velocity, and/or reference to a datumTo separate the individual component channels that have been multiplexed.",
         "AttributionPublication": "SEG Wiki",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:58:52+00:00"
       }
     },
     {
@@ -112,8 +112,8 @@
         "Description": "Processing performed at the time of data acquisition site.",
         "AttributionPublication": "SEG Wiki",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:58:52+00:00"
       }
     },
     {
@@ -141,8 +141,8 @@
         "Description": "Deriving from field data a model to describe the subsurface that is consistent with the data; determining the cause from observation of effects.",
         "AttributionPublication": "SEG Wiki",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:58:52+00:00"
       }
     },
     {
@@ -170,8 +170,8 @@
         "Description": "An inversion operation involving rearrangement of seismic information elements so that reflections and diffractions are plotted at their true locations.",
         "AttributionPublication": "SEG Wiki",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:58:52+00:00"
       }
     },
     {
@@ -199,8 +199,8 @@
         "Description": "Phase distortion imposed on the received seismic signal by the data-acquisition system must be accounted for and corrected.",
         "AttributionPublication": "SEG Wiki",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:58:52+00:00"
       }
     },
     {
@@ -228,8 +228,8 @@
         "Description": "A composite record made by combining traces from different records.",
         "AttributionPublication": "SEG Wiki",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:58:52+00:00"
       }
     },
     {
@@ -256,8 +256,8 @@
         "Code": "Statics",
         "Description": "Often called statics, a bulk shift of a seismic trace in time during seismic processing. A common static correction is the weathering correction, which compensates for a layer of low seismic velocity material near the surface of the Earth.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:58:52+00:00"
       }
     },
     {
@@ -285,8 +285,8 @@
         "InactiveIndicator": true,
         "Description": "Indicates that the Seismic processing is at the Modeling Result stage",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:58:52+00:00"
       }
     },
     {
@@ -314,8 +314,8 @@
         "InactiveIndicator": true,
         "Description": "Indicates that the Seismic processing is at the Synthetic modeling stage",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SeismicProcessingStageType.1.0.1.xlsx; commit SHA 2ead62c2.",
-        "CommitDate": "2023-02-09T08:31:51+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:58:52+00:00"
       }
     }
   ]

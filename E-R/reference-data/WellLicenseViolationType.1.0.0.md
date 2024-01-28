@@ -8,6 +8,7 @@
 The type of violation of a license that is being recorded. Can be as simple as failure to submit necessary reports or something more difficult such as improper procedures.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLicenseViolationType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellLicenseViolationType.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseViolationType.1.0.0.xlsx)
