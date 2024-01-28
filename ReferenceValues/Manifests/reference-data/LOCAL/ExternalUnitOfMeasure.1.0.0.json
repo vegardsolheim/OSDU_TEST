@@ -8836,6 +8836,14 @@
       },
       "data": {
         "Name": "meter",
+        "NameAlias": [
+          {
+            "AliasName": "M."
+          },
+          {
+            "AliasName": "LIS-LAS::M."
+          }
+        ],
         "ID": "M",
         "Code": "LIS-LAS::M",
         "AttributionAuthority": "Schlumberger",
@@ -8849,47 +8857,8 @@
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
         "PersistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"M\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
         "UnitOfMeasureID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
-        "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::M.",
-      "kind": "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "meter",
-        "ID": "M.",
-        "Code": "LIS-LAS::M.",
-        "AttributionAuthority": "Schlumberger",
-        "AttributionRevision": "2021-10-08T12:00:00Z",
-        "CoefficientA": 0,
-        "CoefficientB": 1,
-        "CoefficientC": 1,
-        "CoefficientD": 0,
-        "CorrectToExternalUnitOfMeasureID": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::C%2FC3:",
-        "ExternalUnitQuantityID": "{{NAMESPACE}}:reference-data--ExternalUnitQuantity:SLB-OSDD::Length:",
-        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
-        "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
-        "PersistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"M.\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
-        "UnitOfMeasureID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
-        "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 4230ec65.",
+        "CommitDate": "2024-01-25T15:19:35+00:00"
       }
     },
     {

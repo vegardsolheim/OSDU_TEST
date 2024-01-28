@@ -1,0 +1,14 @@
+{
+  "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.Highstandsystemstract:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.HighstandSystemsTract:"
+  },
+  "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.Lowstandsystemstract:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.LowstandSystemsTract:"
+  },
+  "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.Systemstract:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.LowstandSystemsTract:"
+  },
+  "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.Transgressivesystemstract:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.TransgressiveSystemsTract:"
+  }
+}

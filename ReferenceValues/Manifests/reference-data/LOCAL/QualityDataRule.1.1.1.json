@@ -138,7 +138,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--QualityDataRule:The%20geopolitical%20context%20for%20a%20facility%20must%20not%20be%20null.",
+      "id": "{{NAMESPACE}}:reference-data--QualityDataRule:The%20geopolitical%20context%20for%20a%20facility%20must%20not%20be%20null",
       "kind": "osdu:wks:reference-data--QualityDataRule:1.1.1",
       "acl": {
         "owners": [
@@ -160,19 +160,19 @@
         "Name": "The geopolitical context for a facility must not be null.",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.FacilityGeoPoliticalContextDefined\" with Name=\"The geopolitical context for a facility must not be null.\" instead. The name or code for administrative (country), licensing, surveying, or operating area must be populated for any facility.",
+        "Code": "The geopolitical context for a facility must not be null",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "GeoPoliticalContext must not be NULL.",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "60",
-        "Code": "The geopolitical context for a facility must not be null.",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 4230ec65.",
+        "CommitDate": "2024-01-25T15:19:35+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--QualityDataRule:Total%20Depth%20must%20be%20a%20positive%20number%20greater%20than%20zero%20and%20less%20than%2050%2C000%20feet%20or%2015240%20meters.",
+      "id": "{{NAMESPACE}}:reference-data--QualityDataRule:Total%20Depth%20must%20be%20a%20positive%20number%20greater%20than%20zero%20and%20less%20than%2050%2C000%20feet%20or%2015240%20meters",
       "kind": "osdu:wks:reference-data--QualityDataRule:1.1.1",
       "acl": {
         "owners": [
@@ -194,19 +194,19 @@
         "Name": "Total Depth must be a positive number greater than zero and less than 50,000 feet or 15240 meters. ",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.WellTotalDepthIsReasonable\" with Name=\"Total Depth must be a positive number greater than zero and less than 50,000 feet or 15240 meters.\" instead. Ensure that well total depth is not a negative number and falls within generally agreed upon maximum depth based on technology",
+        "Code": "Total Depth must be a positive number greater than zero and less than 50,000 feet or 15240 meters",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "VerticalMeasurement for a wellbore must be less than 50,000 feet or 15240 meters when VerticalMeasurementType is Total Depth",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "66",
-        "Code": "Total Depth must be a positive number greater than zero and less than 50,000 feet or 15240 meters. ",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 4230ec65.",
+        "CommitDate": "2024-01-25T15:19:35+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--QualityDataRule:The%20drilling%20floor%20elevation%20for%20an%20offshore%20well%20should%20be%20between%201%20and%2040%20m.",
+      "id": "{{NAMESPACE}}:reference-data--QualityDataRule:The%20drilling%20floor%20elevation%20for%20an%20offshore%20well%20should%20be%20between%201%20and%2040%20m",
       "kind": "osdu:wks:reference-data--QualityDataRule:1.1.1",
       "acl": {
         "owners": [
@@ -228,19 +228,19 @@
         "Name": "The drilling floor elevation for an offshore well should be between 1 and 40 m.",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.WellOffshoreRelativeDrillFloorElevationIsReasonable\" with Name=\"The drilling floor elevation for an offshore well should be between 1 and 40 m.\" instead. The drilling floor elevation for an offshore well should be between 1 and 40 m.",
+        "Code": "The drilling floor elevation for an offshore well should be between 1 and 40 m",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "VerticalMeasurement for a wellbore must be between  1 meter and 40 meters if OperatingEnvironment indicates offshore and VerticalMeasurementType is Derrick Floor, Kelly Bushing, or Rotary Table",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "76",
-        "Code": "The drilling floor elevation for an offshore well should be between 1 and 40 m.",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 4230ec65.",
+        "CommitDate": "2024-01-25T15:19:35+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--QualityDataRule:The%20basin%20name%20or%20code%20for%20a%20well%20should%20not%20be%20null.",
+      "id": "{{NAMESPACE}}:reference-data--QualityDataRule:The%20basin%20name%20or%20code%20for%20a%20well%20should%20not%20be%20null",
       "kind": "osdu:wks:reference-data--QualityDataRule:1.1.1",
       "acl": {
         "owners": [
@@ -262,19 +262,19 @@
         "Name": "The basin name or code for a well should not be null.",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.WellBasinDefined\" with Name=\"The basin name or code for a well should not be null.\" instead. The name or code for a geologic basin is useful information for any well",
+        "Code": "The basin name or code for a well should not be null",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "For a well facility the name or code for AbstractGeoBasinContext must not be null",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "92",
-        "Code": "The basin name or code for a well should not be null.",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 4230ec65.",
+        "CommitDate": "2024-01-25T15:19:35+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--QualityDataRule:The%20ground%20elevation%20must%20be%20less%20than%20the%20kelly%20bushing%20elevation%20%28KB%29.",
+      "id": "{{NAMESPACE}}:reference-data--QualityDataRule:The%20ground%20elevation%20must%20be%20less%20than%20the%20kelly%20bushing%20elevation%20%28KB%29",
       "kind": "osdu:wks:reference-data--QualityDataRule:1.1.1",
       "acl": {
         "owners": [
@@ -296,15 +296,15 @@
         "Name": "The ground elevation must be less than the kelly bushing elevation (KB).",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.WellGroundLevelLessThanKellyBushing\" with Name=\"The ground elevation must be less than the kelly bushing elevation (KB).\" instead. The kelly bushing (KB) is a part of the drilling rig and therefore is always above the ground surface.",
+        "Code": "The ground elevation must be less than the kelly bushing elevation (KB)",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "VerticalMeasurementType Ground Level must be less than VerticalMeasurementType Kelly Bushing ",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "95",
-        "Code": "The ground elevation must be less than the kelly bushing elevation (KB).",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 4230ec65.",
+        "CommitDate": "2024-01-25T15:19:35+00:00"
       }
     },
     {
@@ -410,7 +410,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--QualityDataRule:The%20well%20spud%20date%20should%20be%20later%20than%20year%201900.",
+      "id": "{{NAMESPACE}}:reference-data--QualityDataRule:The%20well%20spud%20date%20should%20be%20later%20than%20year%201900",
       "kind": "osdu:wks:reference-data--QualityDataRule:1.1.1",
       "acl": {
         "owners": [
@@ -432,15 +432,15 @@
         "Name": "The well spud date should be later than year 1900.",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.WellSpudDateLaterThan1900\" with Name=\"The well spud date should be later than year 1900.\" instead. This is a simple test for to check for an obvious error in date format or range. It is a range validity rule. A date before 1859 is probably a data entry error or a date format error. The rule can be adapted to a specific region where the date of the earliest well is known, e.g. Ohio 1859, Norway 1966.",
+        "Code": "The well spud date should be later than year 1900",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "For a well FacilityEventType any date must not be before year 1900 and not later than year 2100",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "145",
-        "Code": "The well spud date should be later than year 1900.",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 4230ec65.",
+        "CommitDate": "2024-01-25T15:19:35+00:00"
       }
     },
     {
@@ -478,7 +478,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--QualityDataRule:Spud%20date%20must%20be%20less%20than%20rig%20release%20date.",
+      "id": "{{NAMESPACE}}:reference-data--QualityDataRule:Spud%20date%20must%20be%20less%20than%20rig%20release%20date",
       "kind": "osdu:wks:reference-data--QualityDataRule:1.1.1",
       "acl": {
         "owners": [
@@ -500,15 +500,15 @@
         "Name": "Spud date must be less than rig release date.",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.WellRigReleaseDateYoungerThanSpudDate\" with Name=\"Spud date must be less than rig release date.\" instead. The rule checks for the logical sequence of dates. The drilling rig cannot be released until after drilling has started (spud.)",
+        "Code": "Spud date must be less than rig release date",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "For a well FacilityEventType Spud must be less than FacilityEventType Rig Release ",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "151",
-        "Code": "Spud date must be less than rig release date.",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 4230ec65.",
+        "CommitDate": "2024-01-25T15:19:35+00:00"
       }
     },
     {
@@ -614,7 +614,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--QualityDataRule:For%20a%20group%20of%20seismic%20points%2C%20the%20datum%20to%20which%20the%20elevations%20or%20depths%20have%20been%20referenced%20should%20be%20recorded.",
+      "id": "{{NAMESPACE}}:reference-data--QualityDataRule:For%20a%20group%20of%20seismic%20points%2C%20the%20datum%20to%20which%20the%20elevations%20or%20depths%20have%20been%20referenced%20should%20be%20recorded",
       "kind": "osdu:wks:reference-data--QualityDataRule:1.1.1",
       "acl": {
         "owners": [
@@ -636,15 +636,15 @@
         "Name": "For a group of seismic points, the datum to which the elevations or depths have been referenced should be recorded.",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.SeismicReferenceElevationDefined\" with Name=\"For a group of seismic points, the datum to which the elevations or depths have been referenced should be recorded.\" instead. Seismic point groups should have the reference datum specified.",
+        "Code": "For a group of seismic points, the datum to which the elevations or depths have been referenced should be recorded",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "if SeismicTraceData.VerticalDatumOffset is not null then SeismicTraceData.VerticalMeasurementTypeID is not null",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "1852",
-        "Code": "For a group of seismic points, the datum to which the elevations or depths have been referenced should be recorded.",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 4230ec65.",
+        "CommitDate": "2024-01-25T15:19:35+00:00"
       }
     },
     {
@@ -682,7 +682,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--QualityDataRule:The%20end%20time%20of%20a%20seismic%20activity%20must%20have%20the%20time%20zone.",
+      "id": "{{NAMESPACE}}:reference-data--QualityDataRule:The%20end%20time%20of%20a%20seismic%20activity%20must%20have%20the%20time%20zone",
       "kind": "osdu:wks:reference-data--QualityDataRule:1.1.1",
       "acl": {
         "owners": [
@@ -704,15 +704,15 @@
         "Name": "The end time of a seismic activity must have the time zone.",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.SeismicActivityEndTimeTimeZoneDefined\" with Name=\"The end time of a seismic activity must have the time zone.\" instead. Clock time can be wrong or uncertain without the time zone.",
+        "Code": "The end time of a seismic activity must have the time zone",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "if match (SeismicProcessingProject.ProjectEndDate, \"T\") then match( SeismicProcessingProject.ProjectEndDate, \"T*[Z-]\" )",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "2421",
-        "Code": "The end time of a seismic activity must have the time zone.",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 4230ec65.",
+        "CommitDate": "2024-01-25T15:19:35+00:00"
       }
     },
     {
@@ -750,7 +750,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--QualityDataRule:A%20seismic%20bin%20grid%20angle%20of%20rotation%20is%20less%20than%20360%20degrees.",
+      "id": "{{NAMESPACE}}:reference-data--QualityDataRule:A%20seismic%20bin%20grid%20angle%20of%20rotation%20is%20less%20than%20360%20degrees",
       "kind": "osdu:wks:reference-data--QualityDataRule:1.1.1",
       "acl": {
         "owners": [
@@ -772,15 +772,15 @@
         "Name": "A seismic bin grid angle of rotation is less than 360 degrees.",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.BinGridRotationRange\" with Name=\"A seismic bin grid angle of rotation is less than 360 degrees.\" instead. The bin grid orientation can be related to the map grid North by the clockwise rotation of the J axis.",
+        "Code": "A seismic bin grid angle of rotation is less than 360 degrees",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "SeismicBinGrid.P6MapGridBearingOfBinGridJAxis >=0 and SeismicBinGrid.P6MapGridBearingOfBinGridJAxis < 360",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "3052",
-        "Code": "A seismic bin grid angle of rotation is less than 360 degrees.",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 4230ec65.",
+        "CommitDate": "2024-01-25T15:19:35+00:00"
       }
     },
     {
