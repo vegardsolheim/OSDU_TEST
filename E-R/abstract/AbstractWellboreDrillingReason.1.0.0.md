@@ -9,7 +9,7 @@ Purpose for drilling a wellbore, which often is an indication of the level of ri
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWellboreDrillingReason:1.0.0`
 * Schema status: PUBLISHED
 * First deployed with milestone Initial R3, tag v0.5.0
-* **Superseded by** &rarr; [`osdu:wks:AbstractWellboreDrillingReason:1.1.0`](AbstractWellboreDrillingReason.1.1.0.md)
+* **Superseded by** &rarr; [`osdu:wks:AbstractWellboreDrillingReason:1.1.0`](AbstractWellboreDrillingReason.1.1.0.md); **latest version**  &rarr; [`osdu:wks:AbstractWellboreDrillingReason:1.1.1`](AbstractWellboreDrillingReason.1.1.1.md)
 * **Migration Guide (M15)** [`osdu:wks:AbstractWellboreDrillingReason:1.0.0` &rarr; `osdu:wks:AbstractWellboreDrillingReason:1.1.0`](../../Guides/MigrationGuides/M15/AbstractWellboreDrillingReason.1.0.0.md)
 * Link to &rarr; [Authoring Schema AbstractWellboreDrillingReason.1.0.0.json](../../Authoring/abstract/AbstractWellboreDrillingReason.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractWellboreDrillingReason.1.0.0.json](../../Generated/abstract/AbstractWellboreDrillingReason.1.0.0.json)

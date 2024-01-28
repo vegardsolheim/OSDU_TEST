@@ -14,7 +14,7 @@ Changes between [osdu:wks:master-data--TubularComponent:2.0.0](../../../E-R/mast
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
 |data.Name|string|Name|The name of this tubular component.|Changes in: Example|
-|data.ParentWellboreID<br> &rarr; [Wellbore](../../../E-R/master-data/Wellbore.1.5.0.md)|string|Parent Wellbore Identifier|Identifier of the wellbore the Component is standing in.|Changes in: Title, Example|
+|data.ParentWellboreID<br> &rarr; [Wellbore](../../../E-R/master-data/Wellbore.1.5.1.md)|string|Parent Wellbore Identifier|Identifier of the wellbore the Component is standing in.|Changes in: Title, Example|
 |data.ParentAssemblyID<br> &rarr; [TubularAssembly](../../../E-R/master-data/TubularAssembly.2.1.0.md)|string|Parent Assembly Identifier|Identifier of the Assembly the component is taking part on.|Changes in: Title, Example|
 |data.TubularComponentSequence|integer|Sequence Number|The sequence within which the components entered the hole. That is, a sequence number of 1 entered first, 2 entered next, etc.|Changes in: Title, Example|
 |data.TubularComponentNominalSize|number|Nominal Size|Nominal size (diameter) of the component, e.g. 9.625", 12.25|Changes in: Title, Example|
