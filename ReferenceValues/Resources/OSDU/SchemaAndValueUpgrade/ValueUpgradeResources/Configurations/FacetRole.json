@@ -1,0 +1,50 @@
+{
+  "{{NAMESPACE}}:reference-data--FacetRole:average:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Average:"
+  },
+  "{{NAMESPACE}}:reference-data--FacetRole:condensate:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Condensate:"
+  },
+  "{{NAMESPACE}}:reference-data--FacetRole:cumulative:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Cumulative:"
+  },
+  "{{NAMESPACE}}:reference-data--FacetRole:gas:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Gas:"
+  },
+  "{{NAMESPACE}}:reference-data--FacetRole:gross:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Gross:"
+  },
+  "{{NAMESPACE}}:reference-data--FacetRole:maximum%20threshold:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:MaximumThreshold:"
+  },
+  "{{NAMESPACE}}:reference-data--FacetRole:maximum:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Maximum:"
+  },
+  "{{NAMESPACE}}:reference-data--FacetRole:minimum%20threshold:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:MinimumThreshold:"
+  },
+  "{{NAMESPACE}}:reference-data--FacetRole:minimum:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Minimum:"
+  },
+  "{{NAMESPACE}}:reference-data--FacetRole:minus:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Minus:"
+  },
+  "{{NAMESPACE}}:reference-data--FacetRole:net:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Net:"
+  },
+  "{{NAMESPACE}}:reference-data--FacetRole:oil:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Oil:"
+  },
+  "{{NAMESPACE}}:reference-data--FacetRole:plus:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Plus:"
+  },
+  "{{NAMESPACE}}:reference-data--FacetRole:reservoir%20condition:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:ReservoirCondition:"
+  },
+  "{{NAMESPACE}}:reference-data--FacetRole:surface%20condition:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:SurfaceCondition:"
+  },
+  "{{NAMESPACE}}:reference-data--FacetRole:water:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Water:"
+  }
+}

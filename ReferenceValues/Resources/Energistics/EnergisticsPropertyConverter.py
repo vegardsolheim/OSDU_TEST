@@ -653,7 +653,7 @@ class LogCurvesConverter(object):
             'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1',
         }
         root = Utility.get_repo_root()
-        target = os.path.join(root, 'Authoring', 'LogCurveType.1.1.0.xlsx')
+        target = os.path.join(root, 'Published', 'LogCurveType.1.1.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['LogCurveType']
@@ -1008,10 +1008,14 @@ class Catalog(object):
         if record is None or len(record) == 0:
             return  # empty, don't bother
         item = CatalogItem(record, key)
+        code = item.get_key()
+        if code.endswith('.'):
+            print(f'WARNING: Trailing dots are not supported in record id: "{code}"')
+            return  # Trailing dots are not supported by Azure; skip this record
         self.catalog_item_records.append(item)
-        cs = self.catalog_items.get(item.get_key(), list())
+        cs = self.catalog_items.get(code, list())
         cs.append(item)
-        self.catalog_items[item.get_key()] = cs
+        self.catalog_items[code] = cs
 
 
 class CatalogItem(object):

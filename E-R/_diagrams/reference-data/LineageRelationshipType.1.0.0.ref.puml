@@ -44,6 +44,7 @@ FormationIntegrityTest  →  LineageAssertions[].LineageRelationshipType
 GenericImage  →  LineageAssertions[].LineageRelationshipType
 GenericProperty  →  LineageAssertions[].LineageRelationshipType
 GenericRepresentation  →  LineageAssertions[].LineageRelationshipType
+GeoLabelSet  →  LineageAssertions[].LineageRelationshipType
 GeoReferencedImage  →  LineageAssertions[].LineageRelationshipType
 GeobodyBoundaryInterpretation  →  LineageAssertions[].LineageRelationshipType
 GeobodyInterpretation  →  LineageAssertions[].LineageRelationshipType

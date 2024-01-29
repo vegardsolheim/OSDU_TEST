@@ -682,10 +682,10 @@
         "Name": "Sequence",
         "Description": "In sequence stratigraphy, a sequence is a package of genetically related sedimentary strata bounded by unconformities, surfaces of erosion, or correlative conformity surfaces. Sequences are defined by changes in depositional environment and sedimentation rates and are characterized by distinctive stacking patterns of sedimentary rocks. The boundaries between sequences, also known as sequence boundaries, are typically defined by abrupt changes in lithology, sedimentary structures, or fossil assemblages.",
         "Code": "Sequencestratigraphic.Sequence",
-        "Rank": -1,
+        "Rank": 0,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
       }
     },
     {
@@ -709,12 +709,13 @@
       },
       "data": {
         "Name": "Systemstract",
-        "Description": "In sequence stratigraphy, a systems tract is a subdivision of a sequence that is defined by the depositional setting and the pattern of sediment accumulation within the sequence. Systems tracts represent specific phases of sedimentation within a sequence and are bounded by surfaces of sequence stratigraphic significance, such as sequence boundaries or maximum flooding surfaces.",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Sequencestratigraphic.LowstandSystemsTract\" with Name=\"Lowstand Systems Tract\" instead. In sequence stratigraphy, a systems tract is a subdivision of a sequence that is defined by the depositional setting and the pattern of sediment accumulation within the sequence. Systems tracts represent specific phases of sedimentation within a sequence and are bounded by surfaces of sequence stratigraphic significance, such as sequence boundaries or maximum flooding surfaces.",
         "Code": "Sequencestratigraphic.Systemstract",
-        "Rank": -2,
+        "Rank": -1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
       }
     },
     {
@@ -740,10 +741,10 @@
         "Name": "Parasequence",
         "Description": "In sequence stratigraphy, a parasequence is a subdivision of a systems tract that is bounded by surfaces of marine erosion or non-deposition and represents a relatively small-scale unit of sedimentation. Parasequences are characterized by a distinctive pattern of sediment accumulation and reflect changes in depositional setting and sediment supply.",
         "Code": "Sequencestratigraphic.Parasequence",
-        "Rank": -3,
+        "Rank": -4,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
       }
     },
     {
@@ -766,12 +767,14 @@
         ]
       },
       "data": {
-        "Name": "Lowstandsystemstract",
-        "Description": "A lowstand systems tract (LST) is a term to describe a specific phase of sediment deposition within a stratigraphic sequence. It represents a period of relative sea-level fall or a decrease in water depth in a sedimentary basin.",
+        "Name": "Lowstand Systems Tract",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Sequencestratigraphic.LowstandSystemsTract\" with Name=\"Lowstand Systems Tract\" instead. A lowstand systems tract (LST) is a term to describe a specific phase of sediment deposition within a stratigraphic sequence. It represents a period of relative sea-level fall or a decrease in water depth in a sedimentary basin.",
         "Code": "Sequencestratigraphic.Lowstandsystemstract",
+        "Rank": -1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
       }
     },
     {
@@ -794,12 +797,14 @@
         ]
       },
       "data": {
-        "Name": "Transgressivesystemstract",
-        "Description": "A transgressive systems tract (TST) is a term to describe a specific phase of sediment deposition within a stratigraphic sequence. It represents a period of relative sea-level rise or an increase in water depth in a sedimentary basin.",
+        "Name": "Transgressive SystemsTract",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Sequencestratigraphic.TransgressiveSystemsTract\" with Name=\"Transgressive Systems Tract\" instead. A transgressive systems tract (TST) is a term to describe a specific phase of sediment deposition within a stratigraphic sequence. It represents a period of relative sea-level rise or an increase in water depth in a sedimentary basin.",
         "Code": "Sequencestratigraphic.Transgressivesystemstract",
+        "Rank": -2,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
       }
     },
     {
@@ -822,12 +827,101 @@
         ]
       },
       "data": {
-        "Name": "Highstandsystemstract",
-        "Description": "A highstand systems tract (HST) is a term to describe a specific phase of sediment deposition within a stratigraphic sequence. It represents a period of relative sea-level stability in which sediment supply is greater than accommodation space creation resulting in sediment progradation",
+        "Name": "Highstand Systems Tract",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Sequencestratigraphic.HighstandSystemsTract\" with Name=\"Highstand Systems Tract\" instead. A highstand systems tract (HST) is a term to describe a specific phase of sediment deposition within a stratigraphic sequence. It represents a period of relative sea-level stability in which sediment supply is greater than accommodation space creation resulting in sediment progradation",
         "Code": "Sequencestratigraphic.Highstandsystemstract",
+        "Rank": -3,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.LowstandSystemsTract",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lowstand Systems Tract",
+        "Description": "A lowstand systems tract (LST) is a term to describe a specific phase of sediment deposition within a stratigraphic sequence. It represents a period of relative sea-level fall or a decrease in water depth in a sedimentary basin.",
+        "Code": "Sequencestratigraphic.LowstandSystemsTract",
+        "Rank": -1,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.TransgressiveSystemsTract",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Transgressive SystemsTract",
+        "Description": "A transgressive systems tract (TST) is a term to describe a specific phase of sediment deposition within a stratigraphic sequence. It represents a period of relative sea-level rise or an increase in water depth in a sedimentary basin.",
+        "Code": "Sequencestratigraphic.TransgressiveSystemsTract",
+        "Rank": -2,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.HighstandSystemsTract",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Highstand Systems Tract",
+        "Description": "A highstand systems tract (HST) is a term to describe a specific phase of sediment deposition within a stratigraphic sequence. It represents a period of relative sea-level stability in which sediment supply is greater than accommodation space creation resulting in sediment progradation",
+        "Code": "Sequencestratigraphic.HighstandSystemsTract",
+        "Rank": -3,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
       }
     },
     {
@@ -2193,6 +2287,383 @@
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
         "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
         "CommitDate": "2023-07-31T09:39:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.Laminae",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Laminae",
+        "Description": "A lamina is defined as the smallest megascopic layer in a sedimentary succession that is relatively uniform in texture and composition.",
+        "Code": "Sequencestratigraphic.Laminae",
+        "Rank": -13,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.LaminaeSet",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Laminae Set",
+        "Description": "A lamina set is defined as one lamina or a group of laminae that are arranged in a specific structure or geometry that can be distinguished from adjacent strata by the thickness, grain size, geometry, or termination surfaces of the comprising laminae. ",
+        "Code": "Sequencestratigraphic.LaminaeSet",
+        "Rank": -12,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.Bed",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Bed",
+        "Description": "A bed is defined as a relatively conformable set of genetically-related laminae or lamina sets that are bounded by bedding surfaces that reveal the principal rock layering or bedding.",
+        "Code": "Sequencestratigraphic.Bed",
+        "Rank": -11,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.Bedset",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Bedset",
+        "Description": "Two or more superposed beds characterized by similar composition, texture, and/or sedimentary structures.",
+        "Code": "Sequencestratigraphic.Bedset",
+        "Rank": -10,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.Storey",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Storey",
+        "Description": "One or more superposed Bed Sets, arranged in a rhythmic or systematic fashion, with upper and lower bounding surfaces (Storey Boundaries) that are abrupt and continuous, and at which all Bed Set boundaries terminate by onlap, downlap, toplap or truncation.",
+        "Code": "Sequencestratigraphic.Storey",
+        "Rank": -9,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.StoreySet",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Storey Set",
+        "Description": "One or more superposed Storeys, arranged in a rhythmic or systematic fashion, with upper and lower bounding surfaces (Storey Set Boundaries) that are abrupt and continuous, and at which all Storey boundaries terminate by onlap, downlap, toplap or truncation.",
+        "Code": "Sequencestratigraphic.StoreySet",
+        "Rank": -8,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.Channel",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Channel",
+        "Description": "One or more superposed Storeys or Storey Sets, arranged in a rhythmic or systematic fashion, with upper and lower bounding surfaces (Storey Set Boundaries) that are abrupt and continuous, and at which boundaries terminate by onlap, downlap, toplap or truncation.",
+        "Code": "Sequencestratigraphic.Channel",
+        "Rank": -7,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.Complex",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Complex",
+        "Description": "One or more juxtaposed Storey Sets, or bundles of Storey Sets, arranged in one or more rhythmic or systematic patterns, with upper and lower bounding surfaces (Complex Boundaries) that are abrupt, continuous, and across which there is a major shift in lithofacies associations, and reorganization of depositional map patterns.",
+        "Code": "Sequencestratigraphic.Complex",
+        "Rank": -6,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.ComplexSet",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Complex Set",
+        "Description": "One or more genetically-related Complexes, or groups of Complexes, with upper and lower bounding surfaces (Complex Set Boundaries) that are regionally extensive, and across which there is a significant change in grain size, lithology, stacking patterns, and/or depositional map patterns.",
+        "Code": "Sequencestratigraphic.ComplexSet",
+        "Rank": -5,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.SequenceSet",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sequence Set",
+        "Description": "A relatively conformable succession of genetically-related sequences characterized by aggradational, progradational, or retrogradational stacking patterns.",
+        "Code": "Sequencestratigraphic.SequenceSet",
+        "Rank": 1,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.CompositeSequence",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Composite Sequence",
+        "Description": "A relatively conformable succession of genetically-related Sequence Sets characterized by a systematic and repetitive succession of stacking patterns.",
+        "Code": "Sequencestratigraphic.CompositeSequence",
+        "Rank": 2,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.CompositeSequenceSet",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Composite Sequence Set",
+        "Description": "A relatively conformable succession of genetically-related composite sequences characterized by a systematic and repetitive succession of stacking patterns.",
+        "Code": "Sequencestratigraphic.CompositeSequenceSet",
+        "Rank": 3,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.SuperSequence",
+      "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Super Sequence",
+        "Description": "The tectonic grouping at a larger scale",
+        "Code": "Sequencestratigraphic.SuperSequence",
+        "Rank": 4,
+        "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
+        "CommitDate": "2024-01-26T11:18:35+00:00"
       }
     }
   ]

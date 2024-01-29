@@ -257,6 +257,7 @@ agc
 agcc
 agd
 agdt
+aggradational
 agit
 agma
 agmi
@@ -1169,6 +1170,7 @@ becquerel
 bedform
 bedforms
 bedload
+bedset
 beggs
 benchmarking
 bermudian
@@ -2597,6 +2599,7 @@ crdq
 crdr
 cref
 crer
+crestal
 crfi
 crfq
 crfrac
@@ -3177,6 +3180,7 @@ dekanewton
 delamination
 delectric
 delimited
+deliverability
 deliverables
 deltaic
 delz
@@ -6554,6 +6558,7 @@ huga
 huhy
 huls
 humf
+humic
 hummocky
 huoi
 hupr
@@ -7149,6 +7154,7 @@ itti
 ittt
 iuc
 iugs
+iup
 iupac
 iups
 iuqa
@@ -7490,6 +7496,7 @@ lagstrokes
 lagtime
 lahee
 lak
+laminae
 laminations
 lamode
 lamé
@@ -8217,6 +8224,7 @@ megapascal
 megapoise
 megaradian
 megarayl
+megascopic
 megasiemens
 megavolt
 megaweber
@@ -8515,6 +8523,7 @@ mmol
 mmrk
 mmrpm
 mms
+mmscf
 mmt
 mmth
 mmtt
@@ -9738,6 +9747,7 @@ overcut
 overdriving
 overlain
 overlie
+overpressured
 overpressuring
 overpull
 overpulls
@@ -9840,6 +9850,7 @@ paqsg
 paqsx
 paqt
 paraconformable
+paraffinic
 paralic
 parameterization
 parameterized
@@ -10075,6 +10086,7 @@ petcom
 petrography
 petrophysical
 petrophysicist
+petrophysicists
 petrophysics
 petrowiki
 pettijohn
@@ -11966,6 +11978,7 @@ retrievecasinghanger
 retrieveopenholewhipstockrunotheractivities
 retrievepackoffsealassembly
 retroarc
+retrogradational
 rett
 rettim
 reuss
@@ -12916,6 +12929,7 @@ sacv
 sadb
 sadc
 safetymeeting
+sagd
 sakmarian
 salb
 salc
@@ -12956,6 +12970,7 @@ sappflcor
 sappres
 saprddv
 sapropel
+sapropelic
 saprpres
 sapsmdpres
 sapsmpres
@@ -13199,6 +13214,7 @@ semver
 senonian
 senst
 separators
+sepm
 seq
 seqno
 sequencestratigraphic
@@ -13443,6 +13459,7 @@ shc
 shdr
 shdt
 shdw
+sheetlike
 sheinwoodian
 sheqel
 shff
@@ -14155,6 +14172,7 @@ statherian
 statspnr
 stau
 staz
+stb
 stbp
 stbt
 stc
@@ -14331,6 +14349,7 @@ supereonothem
 superflow
 superflush
 supergroups
+superposed
 supersweep
 supertype
 supratidal
@@ -14463,6 +14482,7 @@ sylv
 sylvinite
 sylvite
 symmetrized
+syncline
 syndepositional
 synorogenic
 synthethic
@@ -15130,6 +15150,7 @@ trsp
 trst
 trt
 trti
+truncation
 truncations
 trx
 trxgn
