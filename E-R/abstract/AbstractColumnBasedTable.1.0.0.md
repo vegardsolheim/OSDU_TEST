@@ -91,6 +91,7 @@ The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSi
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | ProductionValuesObservationDescription | one |  |
 | Included by | [WellboreIntervalSet.1.0.0](../work-product-component/WellboreIntervalSet.1.0.0.md) | IntervalProperties | one |  |
 | Included by | [WellboreIntervalSet.1.1.0](../work-product-component/WellboreIntervalSet.1.1.0.md) | IntervalProperties | one |  |
 

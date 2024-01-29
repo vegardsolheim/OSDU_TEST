@@ -109,9 +109,9 @@ class PPDMLists(object):
         if self.__ok:
             Logger.stage_info_push('PPDM workbook download', True)
             print(f'PPDM Inventory: {ppdm_workbook} ({datetime.fromtimestamp(lup)})')
-            self.__clean_cache(self.__force)
+            #self.__clean_cache(self.__force)
             last_update = self.__parse_wb(ppdm_workbook)
-            self.__download()
+            #self.__download()
             Utility.save_json(self.__inventory, PPDMLists.PPDM_LIST_JSON_PATH)
             self.__save_time_stamp(last_update)
             PPDMLists.__PPDM_INVENTORY = self.__inventory

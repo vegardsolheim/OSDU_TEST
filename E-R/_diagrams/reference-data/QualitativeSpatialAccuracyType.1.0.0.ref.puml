@@ -46,6 +46,7 @@ CasingDesign  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 ConnectedSourceDataJob  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 ConnectedSourceRegistryEntry  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Coring  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+DowntimeEvent  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 EvaluationPlan  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Field  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 FluidsProgram  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
@@ -135,6 +136,8 @@ FaultInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 FaultInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 FaultSystem  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 FaultSystem  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+FlowTest  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+FlowTest  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 FluidBoundaryInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 FluidBoundaryInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 FormationIntegrityTest  →  SpatialArea.QualitativeSpatialAccuracyTypeID
@@ -183,6 +186,8 @@ PlannedLithology  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 PlannedLithology  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 ProcessedInSAR  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 ProcessedInSAR  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+ProductionValues  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+ProductionValues  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 ReservoirCompartmentInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 ReservoirCompartmentInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 ReservoirEstimatedVolumes  →  SpatialArea.QualitativeSpatialAccuracyTypeID

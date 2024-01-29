@@ -330,6 +330,8 @@ FaultSystem  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 FaultSystem  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 FaultSystem  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 FaultSystem  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+FlowTest  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+FlowTest  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 FluidBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 FluidBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 FluidBoundaryInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
@@ -426,6 +428,8 @@ ProcessedInSAR  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 ProcessedInSAR  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 ProcessedInSAR  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 ProcessedInSAR  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+ProductionValues  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+ProductionValues  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage

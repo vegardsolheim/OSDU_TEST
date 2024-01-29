@@ -46,6 +46,7 @@ CasingDesign  →  SpatialLocation.SpatialParameterTypeID
 ConnectedSourceDataJob  →  SpatialLocation.SpatialParameterTypeID
 ConnectedSourceRegistryEntry  →  SpatialLocation.SpatialParameterTypeID
 Coring  →  SpatialLocation.SpatialParameterTypeID
+DowntimeEvent  →  SpatialLocation.SpatialParameterTypeID
 EvaluationPlan  →  SpatialLocation.SpatialParameterTypeID
 Field  →  SpatialLocation.SpatialParameterTypeID
 FluidsProgram  →  SpatialLocation.SpatialParameterTypeID
@@ -135,6 +136,8 @@ FaultInterpretation  →  SpatialArea.SpatialParameterTypeID
 FaultInterpretation  →  SpatialPoint.SpatialParameterTypeID
 FaultSystem  →  SpatialArea.SpatialParameterTypeID
 FaultSystem  →  SpatialPoint.SpatialParameterTypeID
+FlowTest  →  SpatialArea.SpatialParameterTypeID
+FlowTest  →  SpatialPoint.SpatialParameterTypeID
 FluidBoundaryInterpretation  →  SpatialArea.SpatialParameterTypeID
 FluidBoundaryInterpretation  →  SpatialPoint.SpatialParameterTypeID
 FormationIntegrityTest  →  SpatialArea.SpatialParameterTypeID
@@ -183,6 +186,8 @@ PlannedLithology  →  SpatialArea.SpatialParameterTypeID
 PlannedLithology  →  SpatialPoint.SpatialParameterTypeID
 ProcessedInSAR  →  SpatialArea.SpatialParameterTypeID
 ProcessedInSAR  →  SpatialPoint.SpatialParameterTypeID
+ProductionValues  →  SpatialArea.SpatialParameterTypeID
+ProductionValues  →  SpatialPoint.SpatialParameterTypeID
 ReservoirCompartmentInterpretation  →  SpatialArea.SpatialParameterTypeID
 ReservoirCompartmentInterpretation  →  SpatialPoint.SpatialParameterTypeID
 ReservoirEstimatedVolumes  →  SpatialArea.SpatialParameterTypeID
