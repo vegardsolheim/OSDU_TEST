@@ -1049,7 +1049,7 @@
 |&rarr; [`osdu:wks:work-product-component--WellLog:1.2.0`](../work-product-component/WellLog.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellLog:1.3.0`](../work-product-component/WellLog.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellLog:1.4.0`](../work-product-component/WellLog.1.4.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--WellMAASP:1.0.0`](../work-product-component/WellMAASP.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--WellMAASP:1.0.0`](../work-product-component/WellMAASP.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--WellOperationsReport:2.0.0`](../work-product-component/WellOperationsReport.2.0.0.md)|No Changes; group-type migration|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreIntervalSet:1.0.0`](../work-product-component/WellboreIntervalSet.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreIntervalSet:1.1.0`](../work-product-component/WellboreIntervalSet.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1105,4 +1105,4 @@
 |&rarr; [`osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0`](../reference-data/SubjectiveClassificationRating.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--VelocityType:1.0.1`](../reference-data/VelocityType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--GeoLabelSet:1.0.0`](../work-product-component/GeoLabelSet.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:work-product-component--WellMAASP:1.0.0`](../work-product-component/WellMAASP.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--WellMAASP:1.0.0`](../work-product-component/WellMAASP.1.0.0.md)|**New schema**|PUBLISHED|-|
