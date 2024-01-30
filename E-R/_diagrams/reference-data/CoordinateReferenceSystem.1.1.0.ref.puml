@@ -306,6 +306,10 @@ GenericRepresentation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenc
 GenericRepresentation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 GenericRepresentation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 GenericRepresentation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GeoLabelSet  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+GeoLabelSet  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GeoLabelSet  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+GeoLabelSet  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 GeoReferencedImage  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 GeoReferencedImage  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 GeoReferencedImage  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID

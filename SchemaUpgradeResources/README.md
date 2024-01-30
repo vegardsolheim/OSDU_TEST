@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 331 configurations defined.
+There are 333 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -122,6 +122,7 @@ There are 331 configurations defined.
 |[osdu:wks:reference-data--BitType:1.0.1](reference-data/BitType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--BitType:1.0.2](reference-data/BitType.1.0.2.json)|_Default_|
 |[osdu:wks:reference-data--ChronoStratigraphy:1.1.0](reference-data/ChronoStratigraphy.1.1.0.json)|_Default_|
+|[osdu:wks:reference-data--ColumnBasedTableType:1.1.0](reference-data/ColumnBasedTableType.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--ConventionalCoreType:1.0.1](reference-data/ConventionalCoreType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0](reference-data/CoordinateReferenceSystem.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--CoordinateTransformation:1.1.0](reference-data/CoordinateTransformation.1.1.0.json)|_Default_|
@@ -145,6 +146,7 @@ There are 331 configurations defined.
 |[osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1](reference-data/PermeabilityMeasurementType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--PlugType:1.0.1](reference-data/PlugType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--PorosityMeasurementType:1.0.1](reference-data/PorosityMeasurementType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--ProspectType:1.1.0](reference-data/ProspectType.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--QualityDataRule:1.1.0](reference-data/QualityDataRule.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--QualityDataRule:1.1.1](reference-data/QualityDataRule.1.1.1.json)|_Default_|
 |[osdu:wks:reference-data--QualityDataRuleSet:2.0.0](reference-data/QualityDataRuleSet.2.0.0.json)|**Customized**|

@@ -193,6 +193,8 @@ GenericProperty  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSet
 GenericProperty  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 GenericRepresentation  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 GenericRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+GeoLabelSet  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+GeoLabelSet  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 GeoReferencedImage  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 GeoReferencedImage  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 GeobodyBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID

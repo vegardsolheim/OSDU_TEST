@@ -115,7 +115,6 @@ class RvConstants(object):
     TYPE_MAPPINGS_PATH = 'TypeMappings.json'
     OSDU = 'OSDU'
     ALIAS_NAME = 'AliasName'
-    PPDM_URL_MAPPINGS_PATH = 'PPDM-URL-Mappings.json'
     CHANGE_LOG = 'ChangeLog'
     SYS_LAST_UPDATED = 'LastUpdated'
     SYS_UPDATE_MESSAGE = 'UpdateMessage'
@@ -731,15 +730,18 @@ class IntegrityTest(object):
                 for n, member in enumerate(catalog.get(RvConstants.REFERENCE_DATA, [])):
                     mid = member.get(Constants.SYS_ID)
                     self.current_record_id = mid
+                    rps = rp.replace(Constants.SCHEMA_ROOT, '')
                     if mid is None:
-                        Logger.log_error_or_warning(f'Error: missing record id in {rp}')
+                        Logger.log_error_or_warning(f'Error: missing record id in {rps}')
                         continue
+                    elif mid.endswith('.'):  # See issue #658; other Storage limitations are already prevented.
+                        Logger.log_error_or_warning(f'Error: record id ending with a dot {rps} id="{mid}"')
                     elif mid not in unique_ids:
                         unique_ids.append(mid)
                         if mid not in self.known_ids:
                             self.known_ids.append(mid)
                     else:
-                        Logger.log_error_or_warning(f'Error: duplicate record id {mid} in {rp}')
+                        Logger.log_error_or_warning(f'Error: duplicate record id {mid} in {rps}')
                     RvConstants.prn('', True)  # GUI refresh at some intervals
                     self.__check_referential_integrity_dict(member)
             Logger.stage_info_pop()
@@ -847,14 +849,16 @@ class ReferenceCatalogs(object):
                 c_records = self.__load_catalog(c_path)
                 l_records = self.__load_catalog(l_path)
                 one_catalog = {}
-                for sys_id, c_record in c_records.items():
+                for sys_id_c, c_record in c_records.items():
+                    # Storage in Azure doesn't permit trailing dots; in M23 we removed them
+                    sys_id = sys_id_c[:-1] if sys_id_c.endswith('.') else sys_id_c
                     if sys_id not in l_records:
                         missing = one_catalog.get(self.DROPPED, {self.COUNT: 0, values: []})
                         missing[self.COUNT] += 1
                         missing[values].append(sys_id)
                         one_catalog[self.DROPPED] = missing
                     elif not ManifestGenerator.compare_records(l_records[sys_id], c_record):
-                        chg = one_catalog.get(self.DROPPED, {self.COUNT: 0, values: []})
+                        chg = one_catalog.get(self.CHANGED, {self.COUNT: 0, values: []})
                         chg[self.COUNT] += 1
                         chg[values].append(sys_id)
                         one_catalog[self.CHANGED] = chg

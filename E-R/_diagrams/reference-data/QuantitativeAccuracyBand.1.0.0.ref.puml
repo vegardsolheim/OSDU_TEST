@@ -146,6 +146,8 @@ GenericProperty  →  SpatialArea.QuantitativeAccuracyBandID
 GenericProperty  →  SpatialPoint.QuantitativeAccuracyBandID
 GenericRepresentation  →  SpatialArea.QuantitativeAccuracyBandID
 GenericRepresentation  →  SpatialPoint.QuantitativeAccuracyBandID
+GeoLabelSet  →  SpatialArea.QuantitativeAccuracyBandID
+GeoLabelSet  →  SpatialPoint.QuantitativeAccuracyBandID
 GeoReferencedImage  →  SpatialArea.QuantitativeAccuracyBandID
 GeoReferencedImage  →  SpatialPoint.QuantitativeAccuracyBandID
 GeobodyBoundaryInterpretation  →  SpatialArea.QuantitativeAccuracyBandID

@@ -1,5 +1,5 @@
 {
-  "id": "partition-id:reference-data--IndexPropertyPathConfiguration:work-product-component--WellLog:1.",
+  "id": "partition-id:reference-data--IndexPropertyPathConfiguration:work-product-component--WellLog:1",
   "kind": "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0",
   "acl": {
     "owners": [

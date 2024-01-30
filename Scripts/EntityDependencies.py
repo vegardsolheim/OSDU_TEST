@@ -320,7 +320,7 @@ class EntityDependencies(object):
                 ei = EntityInfo.from_kind(kind)
                 major_v = ei.major_version
                 name = f'{kind.split(":")[2]} major version {major_v}'
-                major = f'{":".join(kind.split(":")[:-1])}:{major_v}.'
+                major = f'{":".join(kind.split(":")[:-1])}:{major_v}'
                 preferred_schema_version = default.get(major, {})
                 min_kind = preferred_schema_version.get(EntityDependencies.MIN_KIND_VER, '')
                 minor_v = ei.minor_version * 100000 + ei.patch_version

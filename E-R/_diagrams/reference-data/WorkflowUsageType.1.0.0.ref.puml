@@ -354,6 +354,10 @@ GenericRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsag
 GenericRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 GenericRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 GenericRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+GeoLabelSet  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+GeoLabelSet  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+GeoLabelSet  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+GeoLabelSet  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 GeoReferencedImage  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 GeoReferencedImage  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 GeoReferencedImage  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage

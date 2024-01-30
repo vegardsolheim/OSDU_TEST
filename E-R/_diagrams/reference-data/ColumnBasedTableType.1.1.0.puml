@@ -1,0 +1,58 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "ColumnBasedTableType Outgoing Relationships View" <<rectangle>>
+{
+class "<size:16>ColumnBasedTableType</size>" as ColumnBasedTableType <<reference-data>>
+class "Organisation" <<master-data>>
+abstract "NameAlias[]" <<nested array>>
+"ColumnBasedTableType" *-- "*" "NameAlias[]"
+"NameAlias[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.Columns[].FacetIDs[].FacetRoleID" → FacetRole
+"data.Columns[].FacetIDs[].FacetTypeID" → FacetType
+==
+"data.Columns[].PropertyType.PropertyTypeID" → PropertyType
+==
+"data.Columns[].UnitOfMeasureID" → UnitOfMeasure
+"data.Columns[].UnitQuantityID" → UnitQuantity
+==
+"data.KeyColumns[].FacetIDs[].FacetRoleID" → FacetRole
+"data.KeyColumns[].FacetIDs[].FacetTypeID" → FacetType
+==
+"data.KeyColumns[].PropertyType.PropertyTypeID" → PropertyType
+==
+"data.KeyColumns[].UnitOfMeasureID" → UnitOfMeasure
+"data.KeyColumns[].UnitQuantityID" → UnitQuantity
+==
+"data.NameAlias[].AliasNameTypeID" → AliasNameType
+"data.NameAlias[].DefinitionOrganisationID" → StandardsOrganisation
+}
+"ColumnBasedTableType" .up.> "Reference Data Relationships"
+abstract "AbstractReferenceType" <<Abstraction>>
+"ColumnBasedTableType" -right-|>  "AbstractReferenceType"
+}
+@enduml

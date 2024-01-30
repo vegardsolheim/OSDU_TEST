@@ -190,6 +190,8 @@ GenericProperty  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 GenericProperty  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 GenericRepresentation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 GenericRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+GeoLabelSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+GeoLabelSet  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 GeoReferencedImage  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 GeoReferencedImage  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 GeobodyBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID

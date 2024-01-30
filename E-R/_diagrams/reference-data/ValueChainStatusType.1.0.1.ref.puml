@@ -190,6 +190,8 @@ GenericProperty  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTy
 GenericProperty  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 GenericRepresentation  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 GenericRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+GeoLabelSet  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+GeoLabelSet  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 GeoReferencedImage  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 GeoReferencedImage  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 GeobodyBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID

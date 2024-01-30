@@ -41,6 +41,7 @@ ColumnBasedTable  →  KeyColumns[].FacetIDs[].FacetTypeID
 ColumnBasedTableType  →  Columns[].FacetIDs[].FacetTypeID
 ColumnBasedTableType  →  KeyColumns[].FacetIDs[].FacetTypeID
 GenericProperty  →  FacetIDs[].FacetTypeID
+GeoLabelType  →  FacetIDs[].FacetTypeID
 }
 }
 package "reference-data Entities" as ReferenceData <<frame>>
