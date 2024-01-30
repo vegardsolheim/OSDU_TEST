@@ -321,12 +321,12 @@
     "ReportingEntityID": "namespace:master-data--WellboreOpening:SomeUniqueWellboreOpeningID:",
     "StartDateTime": "2020-02-13",
     "EndDateTime": "2020-02-13",
-    "TestApprovalStatusID": "\"namespace:reference-data--TestApprovalStatus:New:\"",
-    "FlowTestTypeID": "\"namespace:reference-data--FlowTestType:Multi Rate:\"",
+    "TestApprovalStatusID": "namespace:reference-data--TestApprovalStatus:New:",
+    "FlowTestTypeID": "namespace:reference-data--FlowTestType:MultiRate:",
     "TestDevice": "Multi-Phase Flow Meter",
     "TestedByID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "UsedInAllocation": true,
-    "Disposition": "\"namespace:reference-data--Disposition:Sold:\"",
+    "Disposition": "namespace:reference-data--Disposition:Sold:",
     "TestMeasurementIDs": [
       "namespace:reference-data--FlowTestMeasurement:FlowlinePressure:",
       "namespace:reference-data--FlowTestMeasurement:GasOilRatio:"

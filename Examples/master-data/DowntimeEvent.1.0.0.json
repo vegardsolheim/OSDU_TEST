@@ -166,14 +166,14 @@
     "ReportingEntityID": "namespace:master-data--WellboreOpening:SomeUniqueWellboreOpeningID:",
     "EventStartTime": "2020-02-13",
     "EventEndTime": "2020-02-13",
-    "DowntimeComponentID": "\"namespace:reference-data--DowntimeComponent:S_COMP_GAS:\"",
-    "DowntimeReasonID": "\"namespace:reference-data--DowntimeReason:10_OPTIMIZE:\"",
-    "DowntimeReasonDetailID": "\"namespace:reference-data--DowntimeReasonDetail:CAPACITY:\"",
+    "DowntimeComponentID": "namespace:reference-data--DowntimeComponent:S_COMP_GAS:",
+    "DowntimeReasonID": "namespace:reference-data--DowntimeReason:10_OPTIMIZE:",
+    "DowntimeReasonDetailID": "namespace:reference-data--DowntimeReasonDetail:CAPACITY:",
     "EquipmentIdentifier": "Example Equipment Identifier",
     "WorkOrderIdentifier": "Example Work Order Identifier",
     "ParentDowntimeEventID": "namespace:master-data--DowntimeEvent:SomeUniqueDowntimeEventID:",
-    "DownTimeTypeID": "namespace:reference-data--DownTimeType:SomeUniqueDownTimeTypeID:",
-    "EventStatusID": "namespace:reference-data--EventStatus:SomeUniqueEventStatusID:",
+    "DownTimeTypeID": "namespace:reference-data--DownTimeType:Planned:",
+    "EventStatusID": "namespace:reference-data--EventStatus:Suspended:",
     "ExtensionProperties": {}
   }
 }

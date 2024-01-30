@@ -327,11 +327,11 @@
     ],
     "QuantityMethodIDs": [
       "namespace:reference-data--QuantityMethod:Allocated:",
-      "namespace:reference-data--QuantityMethod:Estimated"
+      "namespace:reference-data--QuantityMethod:Estimated:"
     ],
     "DurationContextIDs": [
-      "namespace:reference-data--DurationContext:Uptime Hours:",
-      "namespace:reference-data--DurationContext:Downtime Days:"
+      "namespace:reference-data--DurationContext:UptimeHours:",
+      "namespace:reference-data--DurationContext:DowntimeDays:"
     ],
     "PropertyIDs": [
       "namespace:reference-data--ProductionProperty:Volume:",
@@ -341,7 +341,15 @@
       "namespace:reference-data--ProductKind:Oil:",
       "namespace:reference-data--ProductKind:Water:"
     ],
-    "DispositionIDs": "[\"namespace:reference-data--Disposition:Sold:\", namespace:reference-data--Disposition:Flared:\", namespace:reference-data--Disposition:Transferred:\"]",
+    "VolumeFlowMeasurementTypeIDs": [
+      "namespace:reference-data--VolumeFlowMeasurementType:Production:",
+      "namespace:reference-data--VolumeFlowMeasurementType:Injection:"
+    ],
+    "DispositionIDs": [
+      "namespace:reference-data--Disposition:Sold:",
+      "namespace:reference-data--Disposition:Flared:",
+      "namespace:reference-data--Disposition:Transferred:"
+    ],
     "ValueContexts": [
       {
         "DowntimeEventID": "namespace:master-data--DowntimeEvent:SomeUniqueDowntimeEventID:",
@@ -349,7 +357,7 @@
       }
     ],
     "ReservoirModelScenarioID": "namespace:work-product-component--ReservoirModelScenario:ReservoirModelScenario-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "AmendReasonID": "namespace:reference-data--AmendReason:SomeUniqueAmendReasonID:",
+    "AmendReasonID": "namespace:reference-data--AmendReason:ProductAnalysis:",
     "MeasurementConditions": {
       "Pressure": 1.0,
       "Temperature": 15.0,

@@ -84,7 +84,7 @@
           "description": "The context as to how the values were captured or created and the appropriateness of their use for analytics and reporting.",
           "example": [
             "namespace:reference-data--QuantityMethod:Allocated:",
-            "namespace:reference-data--QuantityMethod:Estimated"
+            "namespace:reference-data--QuantityMethod:Estimated:"
           ],
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "OSDU data platform",
@@ -100,8 +100,8 @@
           "title": "Duration Contexts",
           "description": "The explicit duration of activity within the nominal reporting period.",
           "example": [
-            "namespace:reference-data--DurationContext:Uptime Hours:",
-            "namespace:reference-data--DurationContext:Downtime Days:"
+            "namespace:reference-data--DurationContext:UptimeHours:",
+            "namespace:reference-data--DurationContext:DowntimeDays:"
           ],
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "OSDU data platform",
@@ -144,11 +144,32 @@
             "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ProductKind:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         },
+        "VolumeFlowMeasurementTypeIDs": {
+          "type": "array",
+          "title": "Volume Flow Measurement Type IDs",
+          "description": "The directions of flow into, or out of the entity to which the values recorded are associated.",
+          "example": [
+            "namespace:reference-data--VolumeFlowMeasurementType:Production:",
+            "namespace:reference-data--VolumeFlowMeasurementType:Injection:"
+          ],
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "x-osdu-existing-standard": "PPDM Well Status and Classification",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-VolumeFlowMeasurementType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
         "DispositionIDs": {
           "type": "array",
           "title": "Dispositions",
           "description": "Describes the interim or final stages of movement, or use, of the products within the value stream.",
-          "example": "[\"namespace:reference-data--Disposition:Sold:\", namespace:reference-data--Disposition:Flared:\", namespace:reference-data--Disposition:Transferred:\"]",
+          "example": [
+            "namespace:reference-data--Disposition:Sold:",
+            "namespace:reference-data--Disposition:Flared:",
+            "namespace:reference-data--Disposition:Transferred:"
+          ],
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "Evergreen",
