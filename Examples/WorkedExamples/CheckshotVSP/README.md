@@ -204,7 +204,7 @@ The initial model does not explicitly support the files used for DAS or microsei
 - Receiver configurations
   - The receivers were a downhole array tool with 8 3-component geophones, spaced at 15 m apart.
   - The group spacing describes the distance between a set-up of the receiver string and the next set-up.
-  - The `WellboreID` identifies the [wellbore](../../../E-R/master-data/Wellbore.1.5.0.md).
+  - The `WellboreID` identifies the [wellbore](../../../E-R/master-data/Wellbore.1.5.1.md).
 
   ### Loadable Example – Acme-1 Well
 
