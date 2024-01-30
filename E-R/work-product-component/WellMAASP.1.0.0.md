@@ -22,7 +22,9 @@ Calculated Maximum Allowable Annulus Surface Pressures for a set of Wellhead Ann
 ## Data Domain for work-product-component--WellMAASP
 
 * Governing Domain: &rarr; [Well WellActivity](../_SubDomains/Domain-Well.WellActivity.md)
-* Consuming Domains: &rarr; [Well WellEquipment](../_SubDomains/Domain-Well.WellEquipment.md)
+* Consuming Domains:
+  * &rarr; [Well WellEquipment](../_SubDomains/Domain-Well.WellEquipment.md)
+  * &rarr; [Production ProductionOptimization](../_SubDomains/Domain-Production.ProductionOptimization.md)
 * Back to [Domain overview](../Domains.md).
 * Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 
