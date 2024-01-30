@@ -1,0 +1,125 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--FlowTestType:FlowTest",
+      "kind": "osdu:wks:reference-data--FlowTestType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Flow Test",
+        "Description": "General classification of flow test not covered by any of the other specified test types.",
+        "Code": "FlowTest",
+        "AttributionAuthority": "SPE",
+        "AttributionPublication": "Petrowiki",
+        "AttributionRevision": "https://petrowiki.spe.org/Well_test",
+        "Source": "Workbook ReferenceValues/Authoring/FlowTestType.1.0.0.xlsx; commit SHA 34349145.",
+        "CommitDate": "2024-01-29T19:18:55+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FlowTestType:Multirate%20Test",
+      "kind": "osdu:wks:reference-data--FlowTestType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Multirate Test",
+        "Description": "A flow test performed at varying flow rates.",
+        "AttributionAuthority": "SPE",
+        "AttributionPublication": "Petrowiki",
+        "AttributionRevision": "https://petrowiki.spe.org/Well_test",
+        "Code": "Multirate Test",
+        "Source": "Workbook ReferenceValues/Authoring/FlowTestType.1.0.0.xlsx; commit SHA 34349145.",
+        "CommitDate": "2024-01-29T19:18:55+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FlowTestType:Production%20test",
+      "kind": "osdu:wks:reference-data--FlowTestType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Production test",
+        "Description": "A form of drawdown test whereby the target is shut-in until pressure reaches a static level, then allowed to flow at a constant rate.",
+        "AttributionAuthority": "SPE",
+        "AttributionPublication": "Petrowiki",
+        "AttributionRevision": "https://petrowiki.spe.org/Well_test",
+        "Code": "Production test",
+        "Source": "Workbook ReferenceValues/Authoring/FlowTestType.1.0.0.xlsx; commit SHA 34349145.",
+        "CommitDate": "2024-01-29T19:18:55+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FlowTestType:Injection%20flow%20test",
+      "kind": "osdu:wks:reference-data--FlowTestType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Injection flow test",
+        "Description": "Measures the mobility of fluids based on rate and pressure",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PRODML",
+        "AttributionRevision": "2.2",
+        "Code": "Injection flow test",
+        "Source": "Workbook ReferenceValues/Authoring/FlowTestType.1.0.0.xlsx; commit SHA 34349145.",
+        "CommitDate": "2024-01-29T19:18:55+00:00"
+      }
+    }
+  ]
+}

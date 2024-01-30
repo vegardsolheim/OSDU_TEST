@@ -1,0 +1,86 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--DownTimeType:Planned",
+      "kind": "osdu:wks:reference-data--DownTimeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Planned",
+        "Code": "Planned",
+        "AttributionAuthority": "HAL",
+        "Source": "Workbook ReferenceValues/Authoring/DownTimeType.1.0.0.xlsx; commit SHA df1211ea.",
+        "CommitDate": "2024-01-30T06:56:25+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DownTimeType:Unplanned",
+      "kind": "osdu:wks:reference-data--DownTimeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unplanned",
+        "Code": "Unplanned",
+        "AttributionAuthority": "HAL",
+        "Source": "Workbook ReferenceValues/Authoring/DownTimeType.1.0.0.xlsx; commit SHA df1211ea.",
+        "CommitDate": "2024-01-30T06:56:25+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DownTimeType:External",
+      "kind": "osdu:wks:reference-data--DownTimeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "External",
+        "Code": "External",
+        "AttributionAuthority": "HAL",
+        "Source": "Workbook ReferenceValues/Authoring/DownTimeType.1.0.0.xlsx; commit SHA df1211ea.",
+        "CommitDate": "2024-01-30T06:56:25+00:00"
+      }
+    }
+  ]
+}

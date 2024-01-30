@@ -1,0 +1,173 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--EventStatus:Suspended",
+      "kind": "osdu:wks:reference-data--EventStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Suspended",
+        "ID": "Suspended",
+        "Code": "Suspended",
+        "AttributionAuthority": "HAL",
+        "Source": "Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.",
+        "CommitDate": "2024-01-29T19:18:55+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EventStatus:Complete",
+      "kind": "osdu:wks:reference-data--EventStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Complete",
+        "ID": "Complete",
+        "Code": "Complete",
+        "AttributionAuthority": "HAL",
+        "Source": "Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.",
+        "CommitDate": "2024-01-29T19:18:55+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EventStatus:Evaluation",
+      "kind": "osdu:wks:reference-data--EventStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Evaluation",
+        "ID": "Evaluation",
+        "Code": "Evaluation",
+        "AttributionAuthority": "HAL",
+        "Source": "Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.",
+        "CommitDate": "2024-01-29T19:18:55+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EventStatus:Open",
+      "kind": "osdu:wks:reference-data--EventStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Open",
+        "ID": "Open",
+        "Code": "Open",
+        "AttributionAuthority": "HAL",
+        "Source": "Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.",
+        "CommitDate": "2024-01-29T19:18:55+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EventStatus:Shut%20In",
+      "kind": "osdu:wks:reference-data--EventStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Shut In",
+        "ID": "Shut In",
+        "Code": "Shut In",
+        "AttributionAuthority": "HAL",
+        "Source": "Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.",
+        "CommitDate": "2024-01-29T19:18:55+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--EventStatus:Testing",
+      "kind": "osdu:wks:reference-data--EventStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Testing",
+        "ID": "Testing",
+        "Code": "Testing",
+        "AttributionAuthority": "HAL",
+        "Source": "Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.",
+        "CommitDate": "2024-01-29T19:18:55+00:00"
+      }
+    }
+  ]
+}
