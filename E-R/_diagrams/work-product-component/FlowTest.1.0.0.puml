@@ -71,7 +71,7 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.Artefacts[].RoleID" → ArtefactRole
 ==
-"data.Disposition" → Disposition
+"data.Disposition" → DispositionType
 "data.FlowTestTypeID" → FlowTestType
 ==
 "data.GeoContexts[].GeoTypeID" → BasinType
@@ -112,8 +112,8 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
 ==
 "data.TestApprovalStatusID" → TestApprovalStatus
-"data.TestMeasurementIDs[]" → FlowTestMeasurement
-"data.TestVariableIDs[]" → FlowTestMeasurement
+"data.TestMeasurementIDs[]" → FlowTestMeasurementType
+"data.TestVariableIDs[]" → FlowTestMeasurementType
 "data.VolumeFlowMeasurementTypeIDs[]" → VolumeFlowMeasurementType
 }
 "FlowTest" .up.> "Reference Data Relationships"

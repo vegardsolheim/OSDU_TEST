@@ -8424,21 +8424,21 @@
       {
         "cardinality": "1",
         "name": "DowntimeComponentID",
-        "targetEntity": "DowntimeComponent",
+        "targetEntity": "DowntimeComponentType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
         "name": "DowntimeReasonID",
-        "targetEntity": "DowntimeReason",
+        "targetEntity": "DowntimeReasonType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
         "name": "DowntimeReasonDetailID",
-        "targetEntity": "DowntimeReasonDetail",
+        "targetEntity": "DowntimeReasonDetailType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -22549,11 +22549,11 @@
       }
     ]
   },
-  "reference-data--Disposition.1.0.0": {
+  "reference-data--DispositionType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
     ],
-    "entity_name": "Disposition",
+    "entity_name": "DispositionType",
     "group": "reference-data",
     "inherited_from": [
       {
@@ -22561,7 +22561,7 @@
         "name": "ReferenceType"
       }
     ],
-    "kind": "osdu:wks:reference-data--Disposition:1.0.0",
+    "kind": "osdu:wks:reference-data--DispositionType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -22641,11 +22641,11 @@
       }
     ]
   },
-  "reference-data--DowntimeComponent.1.0.0": {
+  "reference-data--DowntimeComponentType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
     ],
-    "entity_name": "DowntimeComponent",
+    "entity_name": "DowntimeComponentType",
     "group": "reference-data",
     "inherited_from": [
       {
@@ -22653,7 +22653,7 @@
         "name": "ReferenceType"
       }
     ],
-    "kind": "osdu:wks:reference-data--DowntimeComponent:1.0.0",
+    "kind": "osdu:wks:reference-data--DowntimeComponentType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -22664,11 +22664,11 @@
       }
     ]
   },
-  "reference-data--DowntimeReason.1.0.0": {
+  "reference-data--DowntimeReasonDetailType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
     ],
-    "entity_name": "DowntimeReason",
+    "entity_name": "DowntimeReasonDetailType",
     "group": "reference-data",
     "inherited_from": [
       {
@@ -22676,7 +22676,30 @@
         "name": "ReferenceType"
       }
     ],
-    "kind": "osdu:wks:reference-data--DowntimeReason:1.0.0",
+    "kind": "osdu:wks:reference-data--DowntimeReasonDetailType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--DowntimeReasonType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DowntimeReasonType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DowntimeReasonType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -22688,32 +22711,9 @@
       {
         "cardinality": "*",
         "name": "DowntimeComponentIDs[]",
-        "targetEntity": "DowntimeComponent",
+        "targetEntity": "DowntimeComponentType",
         "targetGroup": "reference-data",
         "type": "relation"
-      }
-    ]
-  },
-  "reference-data--DowntimeReasonDetail.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "DowntimeReasonDetail",
-    "group": "reference-data",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
-        "name": "ReferenceType"
-      }
-    ],
-    "kind": "osdu:wks:reference-data--DowntimeReasonDetail:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
       }
     ]
   },
@@ -23232,12 +23232,12 @@
       }
     ]
   },
-  "reference-data--FlowTestMeasurement.1.0.0": {
+  "reference-data--FlowTestMeasurementType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0",
       "AbstractPropertyType.1.0.0"
     ],
-    "entity_name": "FlowTestMeasurement",
+    "entity_name": "FlowTestMeasurementType",
     "group": "reference-data",
     "inherited_from": [
       {
@@ -23245,7 +23245,7 @@
         "name": "ReferenceType"
       }
     ],
-    "kind": "osdu:wks:reference-data--FlowTestMeasurement:1.0.0",
+    "kind": "osdu:wks:reference-data--FlowTestMeasurementType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -26615,12 +26615,12 @@
       }
     ]
   },
-  "reference-data--ProductionProperty.1.0.0": {
+  "reference-data--ProductionPropertyType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0",
       "AbstractPropertyType.1.0.0"
     ],
-    "entity_name": "ProductionProperty",
+    "entity_name": "ProductionPropertyType",
     "group": "reference-data",
     "inherited_from": [
       {
@@ -26628,7 +26628,7 @@
         "name": "ReferenceType"
       }
     ],
-    "kind": "osdu:wks:reference-data--ProductionProperty:1.0.0",
+    "kind": "osdu:wks:reference-data--ProductionPropertyType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -35144,21 +35144,21 @@
       {
         "cardinality": "1",
         "name": "Disposition",
-        "targetEntity": "Disposition",
+        "targetEntity": "DispositionType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
         "name": "TestMeasurementIDs[]",
-        "targetEntity": "FlowTestMeasurement",
+        "targetEntity": "FlowTestMeasurementType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
         "name": "TestVariableIDs[]",
-        "targetEntity": "FlowTestMeasurement",
+        "targetEntity": "FlowTestMeasurementType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -40425,7 +40425,7 @@
       {
         "cardinality": "*",
         "name": "PropertyIDs[]",
-        "targetEntity": "ProductionProperty",
+        "targetEntity": "ProductionPropertyType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -40446,7 +40446,7 @@
       {
         "cardinality": "*",
         "name": "DispositionIDs[]",
-        "targetEntity": "Disposition",
+        "targetEntity": "DispositionType",
         "targetGroup": "reference-data",
         "type": "relation"
       },

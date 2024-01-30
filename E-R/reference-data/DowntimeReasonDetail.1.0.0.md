@@ -11,8 +11,6 @@ Identifies the "Why" condition of the downtime event; i.e. why did it occur? The
 * First deployed with milestone M23, tag v0.25.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [DowntimeReasonDetail.1.0.0.xlsx](../../ReferenceValues/Authoring/DowntimeReasonDetail.1.0.0.xlsx)
-* Link to &rarr; Proposal workbook [schema-DowntimeReasonDetail.1.0.0.xlsx](../../Proposals/reference-data/schema-DowntimeReasonDetail.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DowntimeReasonDetail.1.0.0.json](../../Authoring/reference-data/DowntimeReasonDetail.1.0.0.json)
 * Link to &rarr; [Generated Schema DowntimeReasonDetail.1.0.0.json](../../Generated/reference-data/DowntimeReasonDetail.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource DowntimeReasonDetail.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/DowntimeReasonDetail.1.0.0.json)
@@ -115,9 +113,8 @@ Identifies the "Why" condition of the downtime event; i.e. why did it occur? The
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|_data.ComponentReasonIDs[]_| |_object_|_required_|_Component Reason_|_Distinct downtime reason and component combinations for which this downtime reason detail is valid for. Fragment Description: Describes a distinct combination of Reason and Component IDs for a given Reason Detail_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.ComponentReasonIDs[].DowntimeReasonID| |string|optional|Downtime Reason|Downtime reasons for which this downtime reason detail is valid for.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ComponentReasonIDs[].DowntimeComponentID| |string|optional|Downtime Component|Downtime components for which this downtime reason is valid for.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|_data.ComponentReasonIDs[]_| |_object_|_required_|_Component Reasons_|_Distinct downtime reason and component combinations for which this downtime reason detail is valid for._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.ComponentReasonIDs[]| |object|required|Component Reasons|Distinct downtime reason and component combinations for which this downtime reason detail is valid for.|(No pattern)|(No format)|(No frame of reference)|object (default)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -133,11 +130,10 @@ Identifies the "Why" condition of the downtime event; i.e. why did it occur? The
 
 # Reference Values for DowntimeReasonDetail.1.0.0
 
-* Status: Authoring
+* Status: Unknown
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 111 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DowntimeReasonDetail](../../ReferenceValues/Manifests/reference-data/LOCAL/DowntimeReasonDetail.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DowntimeReasonDetail.1.0.0.xlsx](../../ReferenceValues/Authoring/DowntimeReasonDetail.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--DowntimeReasonDetail:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -257,7 +253,6 @@ Identifies the "Why" condition of the downtime event; i.e. why did it occur? The
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DowntimeEvent.1.0.0](../master-data/DowntimeEvent.1.0.0.md) | DowntimeReasonDetailID | one |  |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

@@ -469,13 +469,13 @@
 |&rarr; [`osdu:wks:reference-data--DimensionType:1.0.0`](../reference-data/DimensionType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DiscoverabilityBySearch:1.0.0`](../reference-data/DiscoverabilityBySearch.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DiscretisationSchemeType:1.0.0`](../reference-data/DiscretisationSchemeType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:reference-data--Disposition:1.0.0`](../reference-data/Disposition.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--DispositionType:1.0.0`](../reference-data/DispositionType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DocumentType:1.0.0`](../reference-data/DocumentType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DomainType:1.0.0`](../reference-data/DomainType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DownTimeType:1.0.0`](../reference-data/DownTimeType.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--DowntimeComponent:1.0.0`](../reference-data/DowntimeComponent.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--DowntimeReason:1.0.0`](../reference-data/DowntimeReason.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--DowntimeReasonDetail:1.0.0`](../reference-data/DowntimeReasonDetail.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--DowntimeComponentType:1.0.0`](../reference-data/DowntimeComponentType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--DowntimeReasonDetailType:1.0.0`|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--DowntimeReasonType:1.0.0`](../reference-data/DowntimeReasonType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DrillingActivityClassType:1.0.0`](../reference-data/DrillingActivityClassType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DrillingReasonType:1.0.0`](../reference-data/DrillingReasonType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DurationContext:1.0.0`](../reference-data/DurationContext.1.0.0.md)|**New schema**|PUBLISHED|-|
@@ -494,7 +494,7 @@
 |&rarr; [`osdu:wks:reference-data--FacilityType:1.0.0`](../reference-data/FacilityType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--FaultThrowType:1.0.0`](../reference-data/FaultThrowType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--FeatureType:1.0.0`](../reference-data/FeatureType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:reference-data--FlowTestMeasurement:1.0.0`](../reference-data/FlowTestMeasurement.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--FlowTestMeasurementType:1.0.0`](../reference-data/FlowTestMeasurementType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--FlowTestType:1.0.0`](../reference-data/FlowTestType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--FluidAdditiveConcUnitOfMeasure:1.0.0`](../reference-data/FluidAdditiveConcUnitOfMeasure.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--FluidAdditiveConcentrationType:1.0.0`](../reference-data/FluidAdditiveConcentrationType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -633,7 +633,7 @@
 |&rarr; [`osdu:wks:reference-data--PressureMeasurementType:1.0.0`](../reference-data/PressureMeasurementType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ProcessingParameterType:1.0.0`](../reference-data/ProcessingParameterType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ProductKind:1.0.0`](../reference-data/ProductKind.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--ProductionProperty:1.0.0`](../reference-data/ProductionProperty.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--ProductionPropertyType:1.0.0`](../reference-data/ProductionPropertyType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ProjectRole:1.0.0`](../reference-data/ProjectRole.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ProjectStateType:1.0.0`](../reference-data/ProjectStateType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--PropertyFieldRepresentationType:1.0.0`](../reference-data/PropertyFieldRepresentationType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1116,14 +1116,14 @@
 |&rarr; [`osdu:wks:reference-data--AquiferStrengthType:1.0.0`](../reference-data/AquiferStrengthType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ColumnBasedTableType:1.1.0`](../reference-data/ColumnBasedTableType.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DataQualityRuleSet:1.0.1`](../reference-data/DataQualityRuleSet.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--Disposition:1.0.0`](../reference-data/Disposition.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--DispositionType:1.0.0`](../reference-data/DispositionType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DownTimeType:1.0.0`](../reference-data/DownTimeType.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--DowntimeComponent:1.0.0`](../reference-data/DowntimeComponent.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--DowntimeReason:1.0.0`](../reference-data/DowntimeReason.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--DowntimeReasonDetail:1.0.0`](../reference-data/DowntimeReasonDetail.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--DowntimeComponentType:1.0.0`](../reference-data/DowntimeComponentType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|`osdu:wks:reference-data--DowntimeReasonDetailType:1.0.0`|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--DowntimeReasonType:1.0.0`](../reference-data/DowntimeReasonType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DurationContext:1.0.0`](../reference-data/DurationContext.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--EventStatus:1.0.0`](../reference-data/EventStatus.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--FlowTestMeasurement:1.0.0`](../reference-data/FlowTestMeasurement.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--FlowTestMeasurementType:1.0.0`](../reference-data/FlowTestMeasurementType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--FlowTestType:1.0.0`](../reference-data/FlowTestType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--GeoLabelType:1.0.0`](../reference-data/GeoLabelType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--HydrocarbonSealType:1.0.0`](../reference-data/HydrocarbonSealType.1.0.0.md)|**New schema**|PUBLISHED|-|
@@ -1132,7 +1132,7 @@
 |&rarr; [`osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1`](../reference-data/PermeabilityMeasurementType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--PorosityMeasurementType:1.0.1`](../reference-data/PorosityMeasurementType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ProductKind:1.0.0`](../reference-data/ProductKind.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--ProductionProperty:1.0.0`](../reference-data/ProductionProperty.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--ProductionPropertyType:1.0.0`](../reference-data/ProductionPropertyType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ProspectType:1.1.0`](../reference-data/ProspectType.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--QuantityMethod:1.0.0`](../reference-data/QuantityMethod.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ReportingPeriod:1.0.0`](../reference-data/ReportingPeriod.1.0.0.md)|**New schema**|PUBLISHED|-|

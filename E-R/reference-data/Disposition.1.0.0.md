@@ -11,8 +11,6 @@ Describes the interim or final stages of movement, or use, of product within the
 * First deployed with milestone M23, tag v0.25.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [Disposition.1.0.0.xlsx](../../ReferenceValues/Authoring/Disposition.1.0.0.xlsx)
-* Link to &rarr; Proposal workbook [schema-Disposition.1.0.0.xlsx](../../Proposals/reference-data/schema-Disposition.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Disposition.1.0.0.json](../../Authoring/reference-data/Disposition.1.0.0.json)
 * Link to &rarr; [Generated Schema Disposition.1.0.0.json](../../Generated/reference-data/Disposition.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource Disposition.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/Disposition.1.0.0.json)
@@ -130,11 +128,10 @@ Describes the interim or final stages of movement, or use, of product within the
 
 # Reference Values for Disposition.1.0.0
 
-* Status: Authoring
+* Status: Unknown
 * Governance: OPEN
 * The table below shows all 13 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [Disposition](../../ReferenceValues/Manifests/reference-data/OPEN/Disposition.1.0.0.json).
-* Link to the reference value workbook for &rarr; [Disposition.1.0.0.xlsx](../../ReferenceValues/Authoring/Disposition.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--Disposition:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -166,7 +163,6 @@ Describes the interim or final stages of movement, or use, of product within the
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
-| Referred to by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | Disposition | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -174,7 +170,6 @@ Describes the interim or final stages of movement, or use, of product within the
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | DispositionIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

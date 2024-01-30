@@ -11,8 +11,6 @@ Identifies the "What" condition of the downtime event; i.e. what general type of
 * First deployed with milestone M23, tag v0.25.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [DowntimeReason.1.0.0.xlsx](../../ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx)
-* Link to &rarr; Proposal workbook [schema-DowntimeReason.1.0.0.xlsx](../../Proposals/reference-data/schema-DowntimeReason.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DowntimeReason.1.0.0.json](../../Authoring/reference-data/DowntimeReason.1.0.0.json)
 * Link to &rarr; [Generated Schema DowntimeReason.1.0.0.json](../../Generated/reference-data/DowntimeReason.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource DowntimeReason.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/DowntimeReason.1.0.0.json)
@@ -133,11 +131,10 @@ Identifies the "What" condition of the downtime event; i.e. what general type of
 
 # Reference Values for DowntimeReason.1.0.0
 
-* Status: Authoring
+* Status: Unknown
 * Governance: LOCAL
 * The table below shows all 21 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DowntimeReason](../../ReferenceValues/Manifests/reference-data/LOCAL/DowntimeReason.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DowntimeReason.1.0.0.xlsx](../../ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--DowntimeReason:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -175,7 +172,6 @@ Identifies the "What" condition of the downtime event; i.e. what general type of
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DowntimeEvent.1.0.0](../master-data/DowntimeEvent.1.0.0.md) | DowntimeReasonID | one |  |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

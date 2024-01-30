@@ -6863,7 +6863,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:Disposition",
+      "id": "{{NAMESPACE}}:type--Type:DispositionType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -6882,11 +6882,11 @@
         ]
       },
       "data": {
-        "Name": "Disposition",
+        "Name": "DispositionType",
         "Description": "Describes the interim or final stages of movement, or use, of product within the value stream.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/Disposition.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--Disposition:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DispositionType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--DispositionType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -7011,7 +7011,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:DowntimeComponent",
+      "id": "{{NAMESPACE}}:type--Type:DowntimeComponentType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -7030,11 +7030,11 @@
         ]
       },
       "data": {
-        "Name": "DowntimeComponent",
+        "Name": "DowntimeComponentType",
         "Description": "Identifies the \"Where\" condition of the downtime event; i.e. which component of the system was affected? The downtime component values are further sorted into Surface and Subsurface components",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DowntimeComponent.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--DowntimeComponent:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DowntimeComponentType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--DowntimeComponentType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -7048,7 +7048,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:DowntimeReason",
+      "id": "{{NAMESPACE}}:type--Type:DowntimeReasonDetailType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -7067,48 +7067,48 @@
         ]
       },
       "data": {
-        "Name": "DowntimeReason",
-        "Description": "Identifies the \"What\" condition of the downtime event; i.e. what general type of activity or issue was involved? The downtime reason codes are grouped into Planned and Unplanned categories",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DowntimeReason.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--DowntimeReason:1.0.0",
-        "GroupType": "reference-data",
-        "IsReferenceValueType": true,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ],
-        "NaturalKeys": [
-          "data.Code",
-          "data.Name"
-        ],
-        "GovernanceModel": "LOCAL"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:type--Type:DowntimeReasonDetail",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "DowntimeReasonDetail",
+        "Name": "DowntimeReasonDetailType",
         "Description": "Identifies the \"Why\" condition of the downtime event; i.e. why did it occur? These are the basic reasons for, or causes of the event",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DowntimeReasonDetail.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--DowntimeReasonDetail:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DowntimeReasonDetailType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--DowntimeReasonDetailType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "LOCAL"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:DowntimeReasonType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DowntimeReasonType",
+        "Description": "Identifies the \"What\" condition of the downtime event; i.e. what general type of activity or issue was involved? The downtime reason codes are grouped into Planned and Unplanned categories",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DowntimeReasonType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--DowntimeReasonType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -7753,7 +7753,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:FlowTestMeasurement",
+      "id": "{{NAMESPACE}}:type--Type:FlowTestMeasurementType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -7772,11 +7772,11 @@
         ]
       },
       "data": {
-        "Name": "FlowTestMeasurement",
+        "Name": "FlowTestMeasurementType",
         "Description": "The kinds of quantities recorded for an instance of a flow test record.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FlowTestMeasurement.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--FlowTestMeasurement:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FlowTestMeasurementType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FlowTestMeasurementType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -12270,7 +12270,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:ProductionProperty",
+      "id": "{{NAMESPACE}}:type--Type:ProductionPropertyType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -12289,11 +12289,11 @@
         ]
       },
       "data": {
-        "Name": "ProductionProperty",
+        "Name": "ProductionPropertyType",
         "Description": "The kind of quantity being recorded for a product.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ProductionProperty.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ProductionProperty:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ProductionPropertyType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ProductionPropertyType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [

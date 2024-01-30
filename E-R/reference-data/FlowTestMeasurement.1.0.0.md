@@ -11,8 +11,6 @@ The kinds of quantities recorded for an instance of a flow test record.
 * First deployed with milestone M23, tag v0.25.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [FlowTestMeasurement.1.0.0.xlsx](../../ReferenceValues/Authoring/FlowTestMeasurement.1.0.0.xlsx)
-* Link to &rarr; Proposal workbook [schema-FlowTestMeasurement.1.0.0.xlsx](../../Proposals/reference-data/schema-FlowTestMeasurement.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FlowTestMeasurement.1.0.0.json](../../Authoring/reference-data/FlowTestMeasurement.1.0.0.json)
 * Link to &rarr; [Generated Schema FlowTestMeasurement.1.0.0.json](../../Generated/reference-data/FlowTestMeasurement.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource FlowTestMeasurement.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/FlowTestMeasurement.1.0.0.json)
@@ -133,11 +131,10 @@ The kinds of quantities recorded for an instance of a flow test record.
 
 # Reference Values for FlowTestMeasurement.1.0.0
 
-* Status: Authoring
+* Status: Unknown
 * Governance: OPEN
 * The table below shows all 55 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FlowTestMeasurement](../../ReferenceValues/Manifests/reference-data/OPEN/FlowTestMeasurement.1.0.0.json).
-* Link to the reference value workbook for &rarr; [FlowTestMeasurement.1.0.0.xlsx](../../ReferenceValues/Authoring/FlowTestMeasurement.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--FlowTestMeasurement:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|PropertyType|(COMPANY: insert comment)|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -211,8 +208,6 @@ The kinds of quantities recorded for an instance of a flow test record.
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
-| Referred to by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | TestMeasurementIDs[] | many (as array) |  |
-| Referred to by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | TestVariableIDs[] | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

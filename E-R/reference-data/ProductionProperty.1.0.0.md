@@ -11,8 +11,6 @@ The kind of quantity being recorded for a product.
 * First deployed with milestone M23, tag v0.25.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [ProductionProperty.1.0.0.xlsx](../../ReferenceValues/Authoring/ProductionProperty.1.0.0.xlsx)
-* Link to &rarr; Proposal workbook [schema-ProductionProperty.1.0.0.xlsx](../../Proposals/reference-data/schema-ProductionProperty.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ProductionProperty.1.0.0.json](../../Authoring/reference-data/ProductionProperty.1.0.0.json)
 * Link to &rarr; [Generated Schema ProductionProperty.1.0.0.json](../../Generated/reference-data/ProductionProperty.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ProductionProperty.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ProductionProperty.1.0.0.json)
@@ -133,11 +131,10 @@ The kind of quantity being recorded for a product.
 
 # Reference Values for ProductionProperty.1.0.0
 
-* Status: Authoring
+* Status: Unknown
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ProductionProperty](../../ReferenceValues/Manifests/reference-data/OPEN/ProductionProperty.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ProductionProperty.1.0.0.xlsx](../../ReferenceValues/Authoring/ProductionProperty.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--ProductionProperty:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|CoefficientA|CoefficientB|CoefficientC|IsBaseUnit|PersistableReference|(COMPANY: insert comment)|Source|CommitDate|CoefficientD|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -168,7 +165,6 @@ The kind of quantity being recorded for a product.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | PropertyIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

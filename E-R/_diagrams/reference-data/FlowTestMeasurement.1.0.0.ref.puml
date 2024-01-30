@@ -27,14 +27,6 @@ package "FlowTestMeasurement Referenced-by View" <<rectangle>>
 class "<size:16>FlowTestMeasurement</size>" as FlowTestMeasurement <<reference-data>>
 left to right direction
 class "FlowTestMeasurement" <<reference-data>>
-package "work-product-component Entities" as WorkProductComponent <<frame>>
-{
-class "FlowTest" <<work-product-component>> {
-TestMeasurementIDs[]
-TestVariableIDs[]
-}
-}
-"WorkProductComponent" -->  "FlowTestMeasurement"
 abstract "AbstractReferenceType" <<Abstraction>>
 "FlowTestMeasurement" -right-|>  "AbstractReferenceType"
 }

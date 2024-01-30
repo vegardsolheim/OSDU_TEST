@@ -60,9 +60,8 @@ class "WellboreOpening" <<master-data>>
 class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.DownTimeTypeID" → DownTimeType
-"data.DowntimeComponentID" → DowntimeComponent
-"data.DowntimeReasonDetailID" → DowntimeReasonDetail
-"data.DowntimeReasonID" → DowntimeReason
+"data.DowntimeComponentID" → DowntimeComponentType
+"data.DowntimeReasonID" → DowntimeReasonType
 "data.EventStatusID" → EventStatus
 ==
 "data.GeoContexts[].GeoTypeID" → BasinType

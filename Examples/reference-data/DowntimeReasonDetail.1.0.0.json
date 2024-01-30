@@ -59,10 +59,7 @@
     "AttributionRevision": "Example AttributionRevision",
     "CommitDate": "2021-02-08T21:36:40-05:00",
     "ComponentReasonIDs": [
-      {
-        "DowntimeReasonID": "Example Downtime Reason",
-        "DowntimeComponentID": "Example Downtime Component"
-      }
+      {}
     ],
     "ExtensionProperties": {}
   }

@@ -334,8 +334,8 @@
       "namespace:reference-data--DurationContext:DowntimeDays:"
     ],
     "PropertyIDs": [
-      "namespace:reference-data--ProductionProperty:Volume:",
-      "namespace:reference-data--ProductionProperty:Mass:"
+      "namespace:reference-data--ProductionPropertyType:Volume:",
+      "namespace:reference-data--ProductionPropertyType:Mass:"
     ],
     "ProductIDs": [
       "namespace:reference-data--ProductKind:Oil:",
@@ -346,9 +346,9 @@
       "namespace:reference-data--VolumeFlowMeasurementType:Injection:"
     ],
     "DispositionIDs": [
-      "namespace:reference-data--Disposition:Sold:",
-      "namespace:reference-data--Disposition:Flared:",
-      "namespace:reference-data--Disposition:Transferred:"
+      "namespace:reference-data--DispositionType:Sold:",
+      "namespace:reference-data--DispositionType:Flared:",
+      "namespace:reference-data--DispositionType:Transferred:"
     ],
     "ValueContexts": [
       {

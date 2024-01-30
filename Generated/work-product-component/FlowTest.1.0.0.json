@@ -229,16 +229,16 @@
               "type": "string",
               "title": "Disposition",
               "description": "Describes the final movement, or use, of the test sample products within the value stream following the completion of the test.",
-              "example": "namespace:reference-data--Disposition:Sold:",
+              "example": "namespace:reference-data--DispositionType:Sold:",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "OSDU data platform",
               "x-osdu-attribution-revision": "Evergreen",
               "x-osdu-existing-standard": "PRODML",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-Disposition:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DispositionType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",
-                  "EntityType": "Disposition"
+                  "EntityType": "DispositionType"
                 }
               ]
             },
@@ -247,19 +247,19 @@
               "title": "Test Measurements",
               "description": "The kinds of quantities being recorded as a combination of property, product kind, and/or measurement point.",
               "example": [
-                "namespace:reference-data--FlowTestMeasurement:FlowlinePressure:",
-                "namespace:reference-data--FlowTestMeasurement:GasOilRatio:"
+                "namespace:reference-data--FlowTestMeasurementType:FlowlinePressure:",
+                "namespace:reference-data--FlowTestMeasurementType:GasOilRatio:"
               ],
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "OSDU data platform",
               "x-osdu-attribution-revision": "Evergreen",
               "items": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FlowTestMeasurement:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FlowTestMeasurementType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "x-osdu-relationship": [
                   {
                     "GroupType": "reference-data",
-                    "EntityType": "FlowTestMeasurement"
+                    "EntityType": "FlowTestMeasurementType"
                   }
                 ]
               }
@@ -269,19 +269,19 @@
               "title": "Test Variables",
               "description": "A subset of Test Measurements that may be varied for comparison across multiple runs of the same test.",
               "example": [
-                "namespace:reference-data--FlowTestMeasurement:GasLiftChokeSize:",
-                "namespace:reference-data--FlowTestMeasurement:GasLiftChokeSize:"
+                "namespace:reference-data--FlowTestMeasurementType:GasLiftChokeSize:",
+                "namespace:reference-data--FlowTestMeasurementType:GasLiftChokeSize:"
               ],
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "OSDU data platform",
               "x-osdu-attribution-revision": "Evergreen",
               "items": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FlowTestMeasurement:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FlowTestMeasurementType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "x-osdu-relationship": [
                   {
                     "GroupType": "reference-data",
-                    "EntityType": "FlowTestMeasurement"
+                    "EntityType": "FlowTestMeasurementType"
                   }
                 ]
               }

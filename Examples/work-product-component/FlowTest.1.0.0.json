@@ -326,14 +326,14 @@
     "TestDevice": "Multi-Phase Flow Meter",
     "TestedByID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "UsedInAllocation": true,
-    "Disposition": "namespace:reference-data--Disposition:Sold:",
+    "Disposition": "namespace:reference-data--DispositionType:Sold:",
     "TestMeasurementIDs": [
-      "namespace:reference-data--FlowTestMeasurement:FlowlinePressure:",
-      "namespace:reference-data--FlowTestMeasurement:GasOilRatio:"
+      "namespace:reference-data--FlowTestMeasurementType:FlowlinePressure:",
+      "namespace:reference-data--FlowTestMeasurementType:GasOilRatio:"
     ],
     "TestVariableIDs": [
-      "namespace:reference-data--FlowTestMeasurement:GasLiftChokeSize:",
-      "namespace:reference-data--FlowTestMeasurement:GasLiftChokeSize:"
+      "namespace:reference-data--FlowTestMeasurementType:GasLiftChokeSize:",
+      "namespace:reference-data--FlowTestMeasurementType:GasLiftChokeSize:"
     ],
     "VolumeFlowMeasurementTypeIDs": [
       "namespace:reference-data--VolumeFlowMeasurementType:Production:",

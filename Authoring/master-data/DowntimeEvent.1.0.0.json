@@ -63,31 +63,31 @@
           "type": "string",
           "title": "Downtime Component",
           "description": "Identifies the \"Where\" condition of the downtime event; i.e. which component of the system was affected? The downtime component values are further sorted into Surface and Subsurface components",
-          "example": "namespace:reference-data--DowntimeComponent:S_COMP_GAS:",
+          "example": "namespace:reference-data--DowntimeComponentType:S_COMP_GAS:",
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "OSDU data platform",
           "x-osdu-attribution-revision": "Evergreen",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DowntimeComponent:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DowntimeComponentType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "DowntimeReasonID": {
           "type": "string",
           "title": "Downtime Reason",
           "description": "Identifies the \"What\" condition of the downtime event; i.e. what general type of activity or issue was involved? The downtime reason codes are grouped into Planned and Unplanned categories",
-          "example": "namespace:reference-data--DowntimeReason:10_OPTIMIZE:",
+          "example": "namespace:reference-data--DowntimeReasonType:10_OPTIMIZE:",
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "OSDU data platform",
           "x-osdu-attribution-revision": "Evergreen",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DowntimeReason:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DowntimeReasonType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "DowntimeReasonDetailID": {
           "type": "string",
           "title": "Downtime Reason Detail",
           "description": "Identifies the \"Why\" condition of the downtime event; i.e. why did it occur? These are the basic reasons for, or causes of the event",
-          "example": "namespace:reference-data--DowntimeReasonDetail:CAPACITY:",
+          "example": "namespace:reference-data--DowntimeReasonDetailType:CAPACITY:",
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "OSDU data platform",
           "x-osdu-attribution-revision": "Evergreen",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DowntimeReasonDetail:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DowntimeReasonDetailType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "EquipmentIdentifier": {
           "type": "string",

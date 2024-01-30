@@ -78,7 +78,7 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.Artefacts[].RoleID" → ArtefactRole
 ==
-"data.DispositionIDs[]" → Disposition
+"data.DispositionIDs[]" → DispositionType
 "data.DurationContextIDs[]" → DurationContext
 ==
 "data.GeoContexts[].GeoTypeID" → BasinType
@@ -107,7 +107,7 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.ProductionValuesObservationDescription.KeyColumns[].UnitQuantityID" → UnitQuantity
 ==
-"data.PropertyIDs[]" → ProductionProperty
+"data.PropertyIDs[]" → ProductionPropertyType
 "data.QuantityMethodIDs[]" → QuantityMethod
 ==
 "data.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem

@@ -219,12 +219,15 @@ DimensionType  →  NameAlias[].DefinitionOrganisationID
 DiscoverabilityBySearch  →  NameAlias[].DefinitionOrganisationID
 DiscretisationSchemeType  →  NameAlias[].DefinitionOrganisationID
 Disposition  →  NameAlias[].DefinitionOrganisationID
+DispositionType  →  NameAlias[].DefinitionOrganisationID
 DocumentType  →  NameAlias[].DefinitionOrganisationID
 DomainType  →  NameAlias[].DefinitionOrganisationID
 DownTimeType  →  NameAlias[].DefinitionOrganisationID
 DowntimeComponent  →  NameAlias[].DefinitionOrganisationID
+DowntimeComponentType  →  NameAlias[].DefinitionOrganisationID
 DowntimeReason  →  NameAlias[].DefinitionOrganisationID
 DowntimeReasonDetail  →  NameAlias[].DefinitionOrganisationID
+DowntimeReasonType  →  NameAlias[].DefinitionOrganisationID
 DrillingActivityClassType  →  NameAlias[].DefinitionOrganisationID
 DrillingReasonType  →  NameAlias[].DefinitionOrganisationID
 DurationContext  →  NameAlias[].DefinitionOrganisationID
@@ -243,6 +246,7 @@ FacilityType  →  NameAlias[].DefinitionOrganisationID
 FaultThrowType  →  NameAlias[].DefinitionOrganisationID
 FeatureType  →  NameAlias[].DefinitionOrganisationID
 FlowTestMeasurement  →  NameAlias[].DefinitionOrganisationID
+FlowTestMeasurementType  →  NameAlias[].DefinitionOrganisationID
 FlowTestType  →  NameAlias[].DefinitionOrganisationID
 FluidAdditiveConcUnitOfMeasure  →  NameAlias[].DefinitionOrganisationID
 FluidAdditiveConcentrationType  →  NameAlias[].DefinitionOrganisationID
@@ -364,6 +368,7 @@ PressureMeasurementType  →  NameAlias[].DefinitionOrganisationID
 ProcessingParameterType  →  NameAlias[].DefinitionOrganisationID
 ProductKind  →  NameAlias[].DefinitionOrganisationID
 ProductionProperty  →  NameAlias[].DefinitionOrganisationID
+ProductionPropertyType  →  NameAlias[].DefinitionOrganisationID
 ProjectRole  →  NameAlias[].DefinitionOrganisationID
 ProjectStateType  →  NameAlias[].DefinitionOrganisationID
 PropertyFieldRepresentationType  →  NameAlias[].DefinitionOrganisationID

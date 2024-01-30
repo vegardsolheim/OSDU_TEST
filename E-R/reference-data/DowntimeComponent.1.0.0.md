@@ -11,8 +11,6 @@ Identifies the "Where" condition of the downtime event; i.e. which component of 
 * First deployed with milestone M23, tag v0.25.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [DowntimeComponent.1.0.0.xlsx](../../ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx)
-* Link to &rarr; Proposal workbook [schema-DowntimeComponent.1.0.0.xlsx](../../Proposals/reference-data/schema-DowntimeComponent.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DowntimeComponent.1.0.0.json](../../Authoring/reference-data/DowntimeComponent.1.0.0.json)
 * Link to &rarr; [Generated Schema DowntimeComponent.1.0.0.json](../../Generated/reference-data/DowntimeComponent.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource DowntimeComponent.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/DowntimeComponent.1.0.0.json)
@@ -131,11 +129,10 @@ Identifies the "Where" condition of the downtime event; i.e. which component of 
 
 # Reference Values for DowntimeComponent.1.0.0
 
-* Status: Authoring
+* Status: Unknown
 * Governance: LOCAL
 * The table below shows all 37 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DowntimeComponent](../../ReferenceValues/Manifests/reference-data/LOCAL/DowntimeComponent.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DowntimeComponent.1.0.0.xlsx](../../ReferenceValues/Authoring/DowntimeComponent.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--DowntimeComponent:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -189,8 +186,8 @@ Identifies the "Where" condition of the downtime event; i.e. which component of 
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DowntimeEvent.1.0.0](../master-data/DowntimeEvent.1.0.0.md) | DowntimeComponentID | one |  |
 | Referred to by | [DowntimeReason.1.0.0](DowntimeReason.1.0.0.md) | DowntimeComponentIDs[] | many (as array) |  |
+| Referred to by | [DowntimeReasonType.1.0.0](DowntimeReasonType.1.0.0.md) | DowntimeComponentIDs[] | many (as array) |  |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

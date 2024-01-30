@@ -2472,6 +2472,9 @@
   "osdu:wks:reference-data--Disposition:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--DispositionType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--DocumentType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -2484,12 +2487,18 @@
   "osdu:wks:reference-data--DowntimeComponent:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--DowntimeComponentType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--DowntimeReason:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--DowntimeReasonDetail:1.0.0": {
     "data.NameAlias[]": "nested",
     "data.ComponentReasonIDs[]": "object"
+  },
+  "osdu:wks:reference-data--DowntimeReasonType:1.0.0": {
+    "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--DrillingActivityClassType:1.0.0": {
     "data.NameAlias[]": "nested"
@@ -2547,6 +2556,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--FlowTestMeasurement:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--FlowTestMeasurementType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--FlowTestType:1.0.0": {
@@ -2975,6 +2987,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ProductionProperty:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ProductionPropertyType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ProjectRole:1.0.0": {

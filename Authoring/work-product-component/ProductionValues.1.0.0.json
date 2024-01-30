@@ -116,15 +116,15 @@
           "title": "Properties",
           "description": "The kinds of quantities being recorded for the products.",
           "example": [
-            "namespace:reference-data--ProductionProperty:Volume:",
-            "namespace:reference-data--ProductionProperty:Mass:"
+            "namespace:reference-data--ProductionPropertyType:Volume:",
+            "namespace:reference-data--ProductionPropertyType:Mass:"
           ],
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "OSDU data platform",
           "x-osdu-attribution-revision": "Evergreen",
           "items": {
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ProductionProperty:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ProductionPropertyType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         },
         "ProductIDs": {
@@ -166,9 +166,9 @@
           "title": "Dispositions",
           "description": "Describes the interim or final stages of movement, or use, of the products within the value stream.",
           "example": [
-            "namespace:reference-data--Disposition:Sold:",
-            "namespace:reference-data--Disposition:Flared:",
-            "namespace:reference-data--Disposition:Transferred:"
+            "namespace:reference-data--DispositionType:Sold:",
+            "namespace:reference-data--DispositionType:Flared:",
+            "namespace:reference-data--DispositionType:Transferred:"
           ],
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -176,7 +176,7 @@
           "x-osdu-existing-standard": "PRODML",
           "items": {
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-Disposition:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DispositionType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         },
         "ValueContexts": {
