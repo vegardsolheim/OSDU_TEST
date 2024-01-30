@@ -324,7 +324,7 @@ assurance information, and gravity and magnetic survey acquisition specific prop
 Relationships to other objects can be seen in the figure below and
 include; [SeismicAcquisitionSurvey](../../E-R/master-data/SeismicAcquisitionSurvey.1.4.0.md) record, applicable when
 gravity and magnetic surveys are carried out at the same time as a seismic survey, typically through a marine platform,
-and a [Wellbore](../../E-R/master-data/Wellbore.1.5.0.md) record, applicable when gravity and magnetic surveys are
+and a [Wellbore](../../E-R/master-data/Wellbore.1.5.1.md) record, applicable when gravity and magnetic surveys are
 acquired from a borehole or wellbore platform. When a wellbore survey is acquired the included
 wellbore [VerticalMeasurement](../../E-R/abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) properties may also be
 required to be captured to identify the zero datum for that survey.
