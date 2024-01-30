@@ -402,6 +402,15 @@
     "osdu:wks:master-data--Wellbore:1.3.0",
     "osdu:wks:master-data--Wellbore:1.4.0"
   ],
+  "osdu:wks:master-data--Wellbore:1.5.1": [
+    "osdu:wks:master-data--Wellbore:1.0.0",
+    "osdu:wks:master-data--Wellbore:1.1.0",
+    "osdu:wks:master-data--Wellbore:1.1.1",
+    "osdu:wks:master-data--Wellbore:1.2.0",
+    "osdu:wks:master-data--Wellbore:1.3.0",
+    "osdu:wks:master-data--Wellbore:1.4.0",
+    "osdu:wks:master-data--Wellbore:1.5.0"
+  ],
   "osdu:wks:master-data--WellboreArchitecture:1.1.0": [
     "osdu:wks:master-data--WellboreArchitecture:1.0.0"
   ],

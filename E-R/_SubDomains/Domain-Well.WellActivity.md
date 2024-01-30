@@ -22,6 +22,7 @@
 * **work-product-component--CementJob** &mdash; [osdu:wks:work-product-component--CementJob:1.1.0](../work-product-component/CementJob.1.1.0.md)<br>_An actual single cement job post-job report/description/summary._
 * **work-product-component--FormationIntegrityTest** &mdash; [osdu:wks:work-product-component--FormationIntegrityTest:1.2.0](../work-product-component/FormationIntegrityTest.1.2.0.md)<br>_A downhole pressure test performed in open hole to measure formation strength._
 * **work-product-component--WellFluidsReport** &mdash; [osdu:wks:work-product-component--WellFluidsReport:2.0.0](../work-product-component/WellFluidsReport.2.0.0.md)<br>_Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured via data.Artefacts[]._
+* **work-product-component--WellMAASP** &mdash; [osdu:wks:work-product-component--WellMAASP:1.0.0](../work-product-component/WellMAASP.1.0.0.md)<br>_Calculated Maximum Allowable Annulus Surface Pressures for a set of Wellhead Annuli appropriate for a specific timeframe of the well to support Well integrity Annular pressure management._
 * **work-product-component--WellOperationsReport** &mdash; [osdu:wks:work-product-component--WellOperationsReport:2.0.0](../work-product-component/WellOperationsReport.2.0.0.md)<br>_A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone._
 
 [Back to TOC](#TOC)

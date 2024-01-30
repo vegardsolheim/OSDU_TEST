@@ -165,6 +165,7 @@ VelocityModeling  →  GeoContexts[].GeoTypeID
 VoidageGroupInterpretation  →  GeoContexts[].GeoTypeID
 WellFluidsReport  →  GeoContexts[].GeoTypeID
 WellLog  →  GeoContexts[].GeoTypeID
+WellMAASP  →  GeoContexts[].GeoTypeID
 WellOperationsReport  →  GeoContexts[].GeoTypeID
 WellboreIntervalSet  →  GeoContexts[].GeoTypeID
 WellboreMarkerSet  →  GeoContexts[].GeoTypeID

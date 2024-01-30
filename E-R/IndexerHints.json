@@ -5897,6 +5897,17 @@
     "data.LineageAssertions[]": "flattened",
     "data.Curves[]": "nested"
   },
+  "osdu:wks:work-product-component--WellMAASP:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.Remarks[]": "object"
+  },
   "osdu:wks:work-product-component--WellOperationsReport:2.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
