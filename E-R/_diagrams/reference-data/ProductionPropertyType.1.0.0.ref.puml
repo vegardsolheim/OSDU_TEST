@@ -1,0 +1,40 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "ProductionPropertyType Referenced-by View" <<rectangle>>
+{
+class "<size:16>ProductionPropertyType</size>" as ProductionPropertyType <<reference-data>>
+left to right direction
+class "ProductionPropertyType" <<reference-data>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "ProductionValues" <<work-product-component>> {
+PropertyIDs[]
+}
+}
+"WorkProductComponent" -->  "ProductionPropertyType"
+abstract "AbstractReferenceType" <<Abstraction>>
+"ProductionPropertyType" -right-|>  "AbstractReferenceType"
+}
+@enduml

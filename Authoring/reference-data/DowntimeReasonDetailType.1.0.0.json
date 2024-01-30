@@ -1,0 +1,65 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-governance-model": "LOCAL",
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/DowntimeReasonDetailType.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Downtime Reason Detail Type",
+  "description": "Identifies the \"Why\" condition of the downtime event; i.e. why did it occur? These are the basic reasons for, or causes of the event",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "ComponentReasonIDs": {
+          "type": "array",
+          "title": "Component Reasons",
+          "description": "Distinct downtime reason and component combinations for which this downtime reason detail is valid for.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "items": {
+            "type": "object",
+            "title": "Component Reason",
+            "description": "Describes a distinct combination of Reason and Component IDs for a given Reason Detail",
+            "properties": {
+              "DowntimeReasonID": {
+                "type": "string",
+                "title": "Downtime Reason",
+                "description": "Downtime reasons for which this downtime reason detail is valid for."
+              },
+              "DowntimeComponentID": {
+                "type": "string",
+                "title": "Downtime Component",
+                "description": "Downtime components for which this downtime reason is valid for."
+              }
+            }
+          }
+        }
+      },
+      "required": [
+        "ComponentReasonIDs"
+      ]
+    }
+  ]
+}

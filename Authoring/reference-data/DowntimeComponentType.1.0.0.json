@@ -1,0 +1,48 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-governance-model": "LOCAL",
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/DowntimeComponentType.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Downtime Component Type",
+  "description": "Identifies the \"Where\" condition of the downtime event; i.e. which component of the system was affected? The downtime component values are further sorted into Surface and Subsurface components",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "Surface": {
+          "type": "boolean",
+          "title": "Surface",
+          "description": "Boolean property identifying if the location of the component is at the surface, or subsurface. A value of true indicates that the component is at the surface, otherwise a value of false indicates it is subsurface",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        }
+      },
+      "required": [
+        "Surface"
+      ]
+    }
+  ]
+}
