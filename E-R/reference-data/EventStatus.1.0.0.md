@@ -128,6 +128,27 @@ Specifies the event status, such as is suspended'' or complete''.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for EventStatus.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [EventStatus](../../ReferenceValues/Manifests/reference-data/OPEN/EventStatus.1.0.0.json).
+* Link to the reference value workbook for &rarr; [EventStatus.1.0.0.xlsx](../../ReferenceValues/Authoring/EventStatus.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--EventStatus:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Complete|Complete|Complete|-|-|Complete|HAL|Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|Evaluation|Evaluation|Evaluation|-|-|Evaluation|HAL|Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|Open|Open|Open|-|-|Open|HAL|Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|Shut%20In|Shut In|Shut In|-|-|Shut In|HAL|Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|Suspended|Suspended|Suspended|-|-|Suspended|HAL|Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|Testing|Testing|Testing|-|-|Testing|HAL|Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # EventStatus.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

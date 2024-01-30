@@ -121,8 +121,8 @@ A kind of document, record or other publication containing the terms of an agree
 
 # Reference Values for AgreementType.1.0.0
 
-* Status: Unknown
-* Governance: LOCAL
+* Status: Published by PPDM
+* Governance: LOCAL, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Agreement Type**", PPDM List Name "**Contract Type**", PPDM Table Name "**R_CONT_TYPE**"
   * [PPDM Association "Contract_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract_Type)
 * The table below shows all 80 values in the reference-values repository's manifest.

@@ -128,6 +128,27 @@ The kind of fluid or substance values are recorded for.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for ProductKind.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ProductKind](../../ReferenceValues/Manifests/reference-data/OPEN/ProductKind.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ProductKind.1.0.0.xlsx](../../ReferenceValues/Authoring/ProductKind.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--ProductKind:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Condensate|Condensate|Condensate|-|The Condensate Product Kind is a natural gas mixture that exists in a gas phase at reservoir conditions but condenses to a liquid phase as the gas temperature drops during production and processing.|Condensate|The Open Group|OSDU Data Platform|Evergreen|Workbook ReferenceValues/Authoring/ProductKind.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|Gas|Gas|Gas|-|The Gas Product Kind is a hydrocarbon substance that exists as a vapor at reservoir conditions or flashes into a vapor during subsequent processing.|Gas|The Open Group|OSDU Data Platform|Evergreen|Workbook ReferenceValues/Authoring/ProductKind.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|Nonhydrocarbon%20Gas|NonhydrocarbonGas|Nonhydrocarbon Gas|-|The Nonhydrocarbon Gas Product Kind is a non-hydrocarbon substance that exists as a vapor at reservoir conditions or flashes into a vapor during subsequent processing.|Nonhydrocarbon Gas|The Open Group|OSDU Data Platform|Evergreen|Workbook ReferenceValues/Authoring/ProductKind.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|Oil|Oil|Oil|-|The Oil Product Kind is a mixture of hydrocarbon substances that occurs as a liquid at stock tank conditions.|Oil|The Open Group|OSDU Data Platform|Evergreen|Workbook ReferenceValues/Authoring/ProductKind.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|Steam|Steam|Steam|-|The Steam Product Kind is water in the gas phase.|Steam|PPDM|Well Status &amp; Classification|v3|Workbook ReferenceValues/Authoring/ProductKind.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|Water|Water|Water|-|The Water Product Kind is a chemical substance of hydrogen and oxygen (H2O). In common usage, water is the liquid phase.|Water|PPDM|Well Status &amp; Classification|v3|Workbook ReferenceValues/Authoring/ProductKind.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # ProductKind.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

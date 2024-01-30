@@ -131,6 +131,26 @@ The kind of quantity being recorded for a product.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for ProductionProperty.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ProductionProperty](../../ReferenceValues/Manifests/reference-data/OPEN/ProductionProperty.1.0.0.json).
+* Link to the reference value workbook for &rarr; [ProductionProperty.1.0.0.xlsx](../../ReferenceValues/Authoring/ProductionProperty.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--ProductionProperty:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|CoefficientA|CoefficientB|CoefficientC|IsBaseUnit|PersistableReference|(COMPANY: insert comment)|Source|CommitDate|CoefficientD|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Energy|Energy|Energy|-|A measure of the potential power conserved within a quantity of product|Energy|The Open Group|OSDU Data Platform|1.0.0|energy|f2000e7d-522c-46af-bed5-b2386cfe69b3|Add|Proposed description from Chevron|Accepted|Description proposed by Chevron|Workbook ReferenceValues/Authoring/ProductionProperty.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|-|
+|Mass|Mass|Mass|-|A measure of the amount of matter in a quantity of product|Mass|The Open Group|OSDU Data Platform|1.0.0|mass|e770fed8-43e3-4bda-a94e-6bdcdafb43dc|Add|Proposed description from Chevron|Accepted|Description proposed by Chevron|Workbook ReferenceValues/Authoring/ProductionProperty.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|-|
+|Mols|Mols|Mols|-|A measure of the amount of atoms within a quantity of product|Mols|The Open Group|OSDU Data Platform|1.0.0|-|-|Add|Proposed description from Chevron|Accepted|Description proposed by Chevron|Workbook ReferenceValues/Authoring/ProductionProperty.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|-|
+|Rate|Rate|Rate|-|The ratio of a given measure of a quantity of product over a given time period|Rate|The Open Group|OSDU Data Platform|1.0.0|-|-|Add|Proposed description from Chevron|Accepted|Description proposed by Chevron|Workbook ReferenceValues/Authoring/ProductionProperty.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|rate is a separate attribute from the others on this list. Needs a period context as to what it is a rate over. Could add distinct rate properties, e.g. PD rate, CD rate, etc. Addition of duration context|
+|Volume|Volume|Volume|-|A measure of the amount of space a quantity of product occupies|Volume|The Open Group|OSDU Data Platform|1.0.0|volume|2dc6dc83-e1f9-48f6-87f2-57bcdd42738b|Add|Proposed description from Chevron|Accepted|Description proposed by Chevron|Workbook ReferenceValues/Authoring/ProductionProperty.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|-|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # ProductionProperty.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

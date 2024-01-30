@@ -128,6 +128,25 @@ The reason why a production amendment was posted, such as instrument calibration
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for AmendReason.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [AmendReason](../../ReferenceValues/Manifests/reference-data/OPEN/AmendReason.1.0.0.json).
+* Link to the reference value workbook for &rarr; [AmendReason.1.0.0.xlsx](../../ReferenceValues/Authoring/AmendReason.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--AmendReason:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|InputError|Input Error|Input Error|-|-|InputError|Haliburton|Workbook ReferenceValues/Authoring/AmendReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|MeterAdjustment|Meter Adjustment|Meter Adjustment|-|-|MeterAdjustment|Haliburton|Workbook ReferenceValues/Authoring/AmendReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|ProductAnalysis|Product Analysis|Product Analysis|-|-|ProductAnalysis|Haliburton|Workbook ReferenceValues/Authoring/AmendReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|RegulatoryCorrection|Regulatory Correction|Regulatory Correction|-|-|RegulatoryCorrection|Haliburton|Workbook ReferenceValues/Authoring/AmendReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # AmendReason.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

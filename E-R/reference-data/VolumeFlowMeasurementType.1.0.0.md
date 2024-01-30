@@ -13,6 +13,7 @@ HAL : "This table is used to store information for the types of volumes flow . E
 * First deployed with milestone M23, tag v0.25.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [VolumeFlowMeasurementType.1.0.0.xlsx](../../ReferenceValues/Authoring/VolumeFlowMeasurementType.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-VolumeFlowMeasurementType.1.0.0.xlsx](../../Proposals/reference-data/schema-VolumeFlowMeasurementType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema VolumeFlowMeasurementType.1.0.0.json](../../Authoring/reference-data/VolumeFlowMeasurementType.1.0.0.json)
 * Link to &rarr; [Generated Schema VolumeFlowMeasurementType.1.0.0.json](../../Generated/reference-data/VolumeFlowMeasurementType.1.0.0.json)
@@ -129,6 +130,23 @@ HAL : "This table is used to store information for the types of volumes flow . E
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for VolumeFlowMeasurementType.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [VolumeFlowMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/VolumeFlowMeasurementType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [VolumeFlowMeasurementType.1.0.0.xlsx](../../ReferenceValues/Authoring/VolumeFlowMeasurementType.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--VolumeFlowMeasurementType:`|Code|Name|Alias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Injection|Injection|Injection|-|-|Workbook ReferenceValues/Authoring/VolumeFlowMeasurementType.1.0.0.xlsx; commit SHA f3febe6f.|2024-01-30T08:51:10+00:00|
+|Production|Production|Production|-|-|Workbook ReferenceValues/Authoring/VolumeFlowMeasurementType.1.0.0.xlsx; commit SHA f3febe6f.|2024-01-30T08:51:10+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # VolumeFlowMeasurementType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
@@ -147,6 +165,7 @@ HAL : "This table is used to store information for the types of volumes flow . E
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | VolumeFlowMeasurementTypeIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

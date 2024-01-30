@@ -119,8 +119,8 @@ A descriptive term applied to a seismic velocity to indicate the type of calcula
 
 # Reference Values for VelocityType.1.0.1
 
-* Status: Unknown
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Velocity Type**", PPDM Table Name "**R_Velocity_Type**"
   * [PPDM Association "Seismic_Velocity_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Velocity_Type)
   * [Additional External Reference Dictionary:Velocity](https://wiki.seg.org/wiki/Dictionary:Velocity)

@@ -131,8 +131,8 @@ The light used to illuminate a rock sample.
 
 # Reference Values for ImageLightingCondition.1.0.1
 
-* Status: Unknown
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Image Lighting Condition**", PPDM List Name "**Image Lighting Type**"
   * [PPDM Association "Image_Lighting_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Image_Lighting_Type)
 * The table below shows all 4 values in the reference-values repository's manifest.

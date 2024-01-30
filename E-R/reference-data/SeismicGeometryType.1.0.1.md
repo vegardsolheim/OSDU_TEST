@@ -133,8 +133,8 @@ Standard values for the general geometrical layout of the seismic acquisition su
 # Reference Values for SeismicGeometryType.1.0.2
 
 * **Note:** The example records refer to a newer schema version SeismicGeometryType.1.0.2.
-* Status: Unknown
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Geometry Type**", PPDM Table Name "**R_SEIS_DIMENSION**"
   * [PPDM Association "Seismic_Geometry_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Geometry_Type)
 * The table below shows all 8 values in the reference-values repository's manifest.

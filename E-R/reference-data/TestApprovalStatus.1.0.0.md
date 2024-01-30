@@ -128,6 +128,24 @@ The acceptance status of an instance of a volume well test record
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for TestApprovalStatus.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [TestApprovalStatus](../../ReferenceValues/Manifests/reference-data/OPEN/TestApprovalStatus.1.0.0.json).
+* Link to the reference value workbook for &rarr; [TestApprovalStatus.1.0.0.xlsx](../../ReferenceValues/Authoring/TestApprovalStatus.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--TestApprovalStatus:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Accepted|Accepted|Accepted|-|A test dataset that has been reviewed and deemed valid for use in allocation workflows.|The Open Group|OSDU Data Platform|1.0.0|Proposed description from Chevron|Workbook ReferenceValues/Authoring/TestApprovalStatus.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|New|New|New|-|A test dataset that has not yet been reviewed for acceptance.|The Open Group|OSDU Data Platform|1.0.0|Proposed description from Chevron|Workbook ReferenceValues/Authoring/TestApprovalStatus.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|Rejected|Rejected|Rejected|-|A test dataset that has been reviewed and deemed invalid for use in allocation workflows.|The Open Group|OSDU Data Platform|1.0.0|Proposed description from Chevron|Workbook ReferenceValues/Authoring/TestApprovalStatus.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # TestApprovalStatus.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

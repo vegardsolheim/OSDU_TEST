@@ -132,8 +132,8 @@ The kind of permeability measurement applied in, e.g., routine core analysis.
 # Reference Values for PermeabilityMeasurementType.1.0.1
 
 * **Note:** The example records refer to a newer schema version PermeabilityMeasurementType.1.0.1.
-* Status: Unknown
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Permeability Measurement Method**"
   * [PPDM Association "Permeability_Measurement_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Permeability_Measurement_Method)
 * The table below shows all 7 values in the reference-values repository's manifest.

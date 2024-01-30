@@ -132,8 +132,8 @@ A reference value type for Sidewall Cores.
 # Reference Values for SidewallCoreType.1.0.1
 
 * **Note:** The example records refer to a newer schema version SidewallCoreType.1.0.1.
-* Status: Unknown
-* Governance: FIXED
+* Status: Published by PPDM
+* Governance: FIXED, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Sidewall Core Type**"
   * [PPDM Association "Sidewall_Core_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Sidewall_Core_Type)
 * The table below shows all 5 values in the reference-values repository's manifest.

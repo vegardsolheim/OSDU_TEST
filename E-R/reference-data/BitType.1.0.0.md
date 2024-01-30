@@ -132,8 +132,8 @@ The IADC list of Bit Types
 # Reference Values for BitType.1.0.2
 
 * **Note:** The example records refer to a newer schema version BitType.1.0.2.
-* Status: Unknown
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Bit Type**", PPDM List Name "**Drill Bit Type**", PPDM Table Name "**R_DRILL_BIT_TYPE**"
   * [PPDM Association "Drill_Bit_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Drill_Bit_Type)
 * The table below shows all 19 values in the reference-values repository's manifest.

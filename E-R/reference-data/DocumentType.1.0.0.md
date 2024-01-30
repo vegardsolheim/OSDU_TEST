@@ -120,8 +120,8 @@ A piece of printed or electronic material containing communication or evidence t
 
 # Reference Values for DocumentType.1.0.0
 
-* Status: Unknown
-* Governance: LOCAL
+* Status: Published by PPDM
+* Governance: LOCAL, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Document Type**", PPDM Table Name "**R_ITEM_CATEGORY**"
   * [PPDM Association "Document_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Document_Type)
 * The table below shows all 27 values in the reference-values repository's manifest.

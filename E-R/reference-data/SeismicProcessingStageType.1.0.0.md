@@ -122,8 +122,8 @@ Describes what main process or workflow manipulated the data before arriving at 
 # Reference Values for SeismicProcessingStageType.1.0.1
 
 * **Note:** The example records refer to a newer schema version SeismicProcessingStageType.1.0.1.
-* Status: Unknown
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Processing Stage Method**", PPDM Table Name "**R_SEIS_PROC_STEP_TYPE**"
   * [PPDM Association "Seismic_Processing_Stage_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Processing_Stage_Method)
 * The table below shows all 11 values in the reference-values repository's manifest.

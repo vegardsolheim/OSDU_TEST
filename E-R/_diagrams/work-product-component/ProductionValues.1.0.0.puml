@@ -137,6 +137,8 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType
 "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
+==
+"data.VolumeFlowMeasurementTypeIDs[]" → VolumeFlowMeasurementType
 }
 "ProductionValues" .up.> "Reference Data Relationships"
 abstract "AbstractWPCGroupType" <<Abstraction>>

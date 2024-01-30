@@ -130,8 +130,8 @@ The chief purpose or reason for adding a substance to a fluid used in a downhole
 
 # Reference Values for AdditiveRole.1.0.0
 
-* Status: Unknown
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Additive Role**"
   * [PPDM Association "Additive_Role" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Additive_Role)
   * [Additional External Reference oil-gas-reference-materials.html](https://ihsmarkit.com/products/oil-gas-reference-materials.html)

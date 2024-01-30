@@ -131,6 +131,42 @@ Identifies the "What" condition of the downtime event; i.e. what general type of
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for DowntimeReason.1.0.0
+
+* Status: Authoring
+* Governance: LOCAL
+* The table below shows all 21 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [DowntimeReason](../../ReferenceValues/Manifests/reference-data/LOCAL/DowntimeReason.1.0.0.json).
+* Link to the reference value workbook for &rarr; [DowntimeReason.1.0.0.xlsx](../../ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--DowntimeReason:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|01_CONSTRUCT|01_CONSTRUCT|01_CONSTRUCT|-|Optimization / Construction|01_CONSTRUCT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|02_CURTAILMENT|02_CURTAILMENT|02_CURTAILMENT|-|Curtailment|02_CURTAILMENT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|03_DATA|03_DATA|03_DATA|-|Data Acquisition / Survey / Inspection|03_DATA|Chevron|Workbook ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|04_CONSTRAIN|04_CONSTRAIN|04_CONSTRAIN|-|Facility Constrained|04_CONSTRAIN|Chevron|Workbook ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|05_FLOW|05_FLOW|05_FLOW|-|Flow Assurance - Proactive|05_FLOW|Chevron|Workbook ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|06_FLOW|06_FLOW|06_FLOW|-|Flow Restoration - Reactive|06_FLOW|Chevron|Workbook ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|07_HES|07_HES|07_HES|-|HES - Proactive or Simops|07_HES|Chevron|Workbook ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|08_HES|08_HES|08_HES|-|HES - Reactive|08_HES|Chevron|Workbook ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|09_3RD|09_3RD|09_3RD|-|Industrial Action / 3rd Party|09_3RD|Chevron|Workbook ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|10_OPTIMIZE|10_OPTIMIZE|10_OPTIMIZE|-|Optimization|10_OPTIMIZE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|11_PREV|11_PREV|11_PREV|-|Preventative Maintenance / Integrity Preservation|11_PREV|Chevron|Workbook ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|12_PROCESS|12_PROCESS|12_PROCESS|-|Process Upset|12_PROCESS|Chevron|Workbook ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|13_FAILURE|13_FAILURE|13_FAILURE|-|Repair / Failure|13_FAILURE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|14_RESERVOIR|14_RESERVOIR|14_RESERVOIR|-|Reservoir Issues|14_RESERVOIR|Chevron|Workbook ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|15_TURNAROUND|15_TURNAROUND|15_TURNAROUND|-|Turnaround|15_TURNAROUND|Chevron|Workbook ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|16_EXTERNAL|16_EXTERNAL|16_EXTERNAL|-|Weather / Seas / Natural Events|16_EXTERNAL|Chevron|Workbook ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|17_3RD|17_3RD|17_3RD|-|Third Party Frac Hit|17_3RD|Chevron|Workbook ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|18_3RD|18_3RD|18_3RD|-|Third Party Frac Hit - Protect Against|18_3RD|Chevron|Workbook ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|19_COOP|19_COOP|19_COOP|-|COOP Frac Hit|19_COOP|Chevron|Workbook ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|20_COOP|20_COOP|20_COOP|-|COOP Frac Hit - Protect Against|20_COOP|Chevron|Workbook ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|21_DIAG|21_DIAG|21_DIAG|-|Trouble-shooting Failure - Awaiting Checkout|21_DIAG|Chevron|Workbook ReferenceValues/Authoring/DowntimeReason.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # DowntimeReason.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

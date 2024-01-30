@@ -132,8 +132,8 @@ Well Business Interest [Well Interest Type] describes whether a company currentl
 
 # Reference Values for WellInterestType.1.0.0
 
-* Status: Unknown
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Business Interest**", PPDM Alias/Alternate Name "**Well Interest Type**", PPDM List Name "**Well Business Interest**", PPDM Table Name "**R_WELL_STATUS**"
   * [PPDM Association "Well_Business_Interest" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Business_Interest)
   * [PPDM Association "Well_Status_Classification" URL _(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)

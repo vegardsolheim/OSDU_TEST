@@ -122,8 +122,8 @@ Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plu
 # Reference Values for SeismicHorizonType.1.0.1
 
 * **Note:** The example records refer to a newer schema version SeismicHorizonType.1.0.1.
-* Status: Unknown
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Horizon Type**"
   * [PPDM Association "Seismic_Horizon_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Horizon_Type)
 * The table below shows all 6 values in the reference-values repository's manifest.

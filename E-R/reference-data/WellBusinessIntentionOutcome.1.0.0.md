@@ -130,8 +130,8 @@ Outcome [Well Business Intention Outcome] is the result of attempting to accompl
 
 # Reference Values for WellBusinessIntentionOutcome.1.0.0
 
-* Status: Unknown
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Outcome**", PPDM Alias/Alternate Name "**Well Business Intention Outcome**", PPDM List Name "**Well Outcome**", PPDM Table Name "**R_WELL_STATUS**"
   * [PPDM Association "Well_Outcome" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Outcome)
   * [PPDM Association "Well_Status_Classification" URL _(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)

@@ -40438,6 +40438,13 @@
       },
       {
         "cardinality": "*",
+        "name": "VolumeFlowMeasurementTypeIDs[]",
+        "targetEntity": "VolumeFlowMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
         "name": "DispositionIDs[]",
         "targetEntity": "Disposition",
         "targetGroup": "reference-data",

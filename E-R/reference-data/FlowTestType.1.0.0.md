@@ -128,6 +128,25 @@ The method used to produce an instance of a flow test record
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# Reference Values for FlowTestType.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 4 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FlowTestType](../../ReferenceValues/Manifests/reference-data/OPEN/FlowTestType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [FlowTestType.1.0.0.xlsx](../../ReferenceValues/Authoring/FlowTestType.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--FlowTestType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|FlowTest|FlowTest|Flow Test|-|General classification of flow test not covered by any of the other specified test types.|SPE|Petrowiki|https://petrowiki.spe.org/Well_test|Workbook ReferenceValues/Authoring/FlowTestType.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|Injection%20flow%20test|Injection flow test|Injection flow test|-|Measures the mobility of fluids based on rate and pressure|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/FlowTestType.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|Multirate%20Test|Multirate Test|Multirate Test|-|A flow test performed at varying flow rates.|SPE|Petrowiki|https://petrowiki.spe.org/Well_test|Workbook ReferenceValues/Authoring/FlowTestType.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|Production%20test|Production test|Production test|-|A form of drawdown test whereby the target is shut-in until pressure reaches a static level, then allowed to flow at a constant rate.|SPE|Petrowiki|https://petrowiki.spe.org/Well_test|Workbook ReferenceValues/Authoring/FlowTestType.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # FlowTestType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

@@ -122,8 +122,8 @@ The process of selecting the optimal wave speed (velocity) to stack or migrate s
 
 # Reference Values for VelocityAnalysisMethod.1.0.1
 
-* Status: Unknown
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Velocity Analysis Method**"
   * [PPDM Association "Velocity_Analysis_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Velocity_Analysis_Method)
 * The table below shows all 9 values in the reference-values repository's manifest.

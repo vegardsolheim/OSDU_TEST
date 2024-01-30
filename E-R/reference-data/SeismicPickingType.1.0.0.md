@@ -122,8 +122,8 @@ Picking method used for horizons, faults, and other feature types, such as Prima
 # Reference Values for SeismicPickingType.1.0.1
 
 * **Note:** The example records refer to a newer schema version SeismicPickingType.1.0.1.
-* Status: Unknown
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Seismic Pick Technique**", PPDM Alias/Alternate Name "**Seismic Picking Type**", PPDM List Name "**Seismic Picking Method**", PPDM Table Name "**R_SEIS_PICK_METHOD**"
   * [PPDM Association "Seismic_Picking_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Picking_Method)
 * The table below shows all 6 values in the reference-values repository's manifest.

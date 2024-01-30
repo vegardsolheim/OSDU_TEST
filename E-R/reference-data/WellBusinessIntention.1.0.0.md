@@ -130,8 +130,8 @@ Business Intention [Well Business Intention] is the general purpose for which re
 
 # Reference Values for WellBusinessIntention.1.0.0
 
-* Status: Unknown
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Business Intention**", PPDM List Name "**Well Business Intention**", PPDM Table Name "**R_WELL_STATUS**"
   * [PPDM Association "Well_Business_Intention" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Business_Intention)
   * [PPDM Association "Well_Status_Classification" URL _(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)
