@@ -15,9 +15,9 @@ The ERD diagram showing the relationships between the different objects as well 
 | A Sample acquired in a Wellbore (**The png image has embedded draw.io instructions!**) |
 
 
-| ![RockFluidSampleUnifiedWKS_OSDU_ERD_2024Jan25](./Illustrations/RockFluidSampleUnifiedWKS_OSDU_ERD_2024Jan25.drawio.png) |
-|:------------------------------------------------------------------------------------------------------------------------:|
-|                                **The complete E-R Diagram**  (This is also a drawio png)                                 |
+| ![RockFluidSampleUnifiedWKS_OSDU_ERD_2024Jan25](./Illustrations/RockFluidSampleUnifiedERD.png) |
+|:----------------------------------------------------------------------------------------------:|
+|               **The complete E-R Diagram**  (This is also a drawio png)                        |
 
 - Placeholder for High Level ERD diagram
 - Link to Detailed ERD (provided as a PDF link)
