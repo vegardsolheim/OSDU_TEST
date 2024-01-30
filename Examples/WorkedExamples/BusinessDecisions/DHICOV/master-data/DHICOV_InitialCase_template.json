@@ -69,7 +69,7 @@
         "IsInput": true,
         "IsOutput": false,
         "DataObjectContentType": [
-          "reference-data-ChronoStratigraphy"
+          "reference-data--ChronoStratigraphy"
         ],
         "MaxOccurs": 1,
         "MinOccurs": 1

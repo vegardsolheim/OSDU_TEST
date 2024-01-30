@@ -318,7 +318,7 @@ The activity template parameter definition will look like:
         "IsInput": true,
         "IsOutput": false,
         "DataObjectContentType": [
-          "reference-data-ChronoStratigraphy"
+          "reference-data--ChronoStratigraphy"
         ],
         "MaxOccurs": 1,
         "MinOccurs": 1
