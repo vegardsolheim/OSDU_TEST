@@ -474,7 +474,7 @@
 |&rarr; [`osdu:wks:reference-data--DomainType:1.0.0`](../reference-data/DomainType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DownTimeType:1.0.0`](../reference-data/DownTimeType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DowntimeComponentType:1.0.0`](../reference-data/DowntimeComponentType.1.0.0.md)|**New schema**|PUBLISHED|-|
-|`osdu:wks:reference-data--DowntimeReasonDetailType:1.0.0`|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--DowntimeReasonDetailType:1.0.0`](../reference-data/DowntimeReasonDetailType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DowntimeReasonType:1.0.0`](../reference-data/DowntimeReasonType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DrillingActivityClassType:1.0.0`](../reference-data/DrillingActivityClassType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DrillingReasonType:1.0.0`](../reference-data/DrillingReasonType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1119,7 +1119,7 @@
 |&rarr; [`osdu:wks:reference-data--DispositionType:1.0.0`](../reference-data/DispositionType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DownTimeType:1.0.0`](../reference-data/DownTimeType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DowntimeComponentType:1.0.0`](../reference-data/DowntimeComponentType.1.0.0.md)|**New schema**|PUBLISHED|-|
-|`osdu:wks:reference-data--DowntimeReasonDetailType:1.0.0`|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--DowntimeReasonDetailType:1.0.0`](../reference-data/DowntimeReasonDetailType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DowntimeReasonType:1.0.0`](../reference-data/DowntimeReasonType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DurationContext:1.0.0`](../reference-data/DurationContext.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--EventStatus:1.0.0`](../reference-data/EventStatus.1.0.0.md)|**New schema**|PUBLISHED|-|

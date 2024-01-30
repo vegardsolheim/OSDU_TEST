@@ -691,10 +691,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Discretisation Scheme Type**<br>
   (OSDU entity type **DiscretisationSchemeType** in group-type reference-data) Description: _Describes geometrically where in a discretised cell representation of a velocity number field the value applies, such as vertex, cell center, average across cell._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--DiscretisationSchemeType](../../E-R/reference-data/DiscretisationSchemeType.1.0.0.md)
-<a name="Disposition"></a>
-* **Disposition**<br>
-  (OSDU entity type **Disposition** in group-type reference-data) Description: _Describes the interim or final stages of movement, or use, of product within the value stream._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--Disposition](../../E-R/reference-data/Disposition.1.0.0.md)
+<a name="Disposition-Type"></a>
+* **Disposition Type**<br>
+  (OSDU entity type **DispositionType** in group-type reference-data) Description: _Describes the interim or final stages of movement, or use, of product within the value stream._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DispositionType](../../E-R/reference-data/DispositionType.1.0.0.md)
 <a name="District"></a>
 * **District**<br>
   (GeoPoliticalEntityType) Area governed by a District-like related system. District is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -734,22 +734,22 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Down Time Type**<br>
   (OSDU entity type **DownTimeType** in group-type reference-data) Description: _Specifies the loss caused by this event, or the type of the down time event is Planned, Unplanned or External._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--DownTimeType](../../E-R/reference-data/DownTimeType.1.0.0.md)
-<a name="Downtime-Component"></a>
-* **Downtime Component**<br>
-  (OSDU entity type **DowntimeComponent** in group-type reference-data) Description: _Identifies the "Where" condition of the downtime event; i.e. which component of the system was affected? The downtime component values are further sorted into Surface and Subsurface components_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--DowntimeComponent](../../E-R/reference-data/DowntimeComponent.1.0.0.md)
+<a name="Downtime-Component-Type"></a>
+* **Downtime Component Type**<br>
+  (OSDU entity type **DowntimeComponentType** in group-type reference-data) Description: _Identifies the "Where" condition of the downtime event; i.e. which component of the system was affected? The downtime component values are further sorted into Surface and Subsurface components_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DowntimeComponentType](../../E-R/reference-data/DowntimeComponentType.1.0.0.md)
 <a name="Downtime-Event"></a>
 * **Downtime Event**<br>
   (OSDU entity type **DowntimeEvent** in group-type master-data) Description: _A downtime event is an event that spans a discrete period that negatively affects the production or processing of hydrocarbon products (e.g. produced oil, processed diesel, etc.) at different levels of the operations (e.g. well, facility, operating unit). The event  information includes a descriptions of the event, why it occurred, etc., and free format comments that further expand on the incident. An associated record recording deferred volumes due to the event may also exist referencing this event._<br>
     &rarr; _OSDU types/schemas:_ [master-data--DowntimeEvent](../../E-R/master-data/DowntimeEvent.1.0.0.md)
-<a name="Downtime-Reason"></a>
-* **Downtime Reason**<br>
-  (OSDU entity type **DowntimeReason** in group-type reference-data) Description: _Identifies the "What" condition of the downtime event; i.e. what general type of activity or issue was involved? The downtime reason codes are grouped into Planned and Unplanned categories_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--DowntimeReason](../../E-R/reference-data/DowntimeReason.1.0.0.md)
-<a name="Downtime-Reason-Detail"></a>
-* **Downtime Reason Detail**<br>
-  (OSDU entity type **DowntimeReasonDetail** in group-type reference-data) Description: _Identifies the "Why" condition of the downtime event; i.e. why did it occur? These are the basic reasons for, or causes of the event_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--DowntimeReasonDetail](../../E-R/reference-data/DowntimeReasonDetail.1.0.0.md)
+<a name="Downtime-Reason-Detail-Type"></a>
+* **Downtime Reason Detail Type**<br>
+  (OSDU entity type **DowntimeReasonDetailType** in group-type reference-data) Description: _Identifies the "Why" condition of the downtime event; i.e. why did it occur? These are the basic reasons for, or causes of the event_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DowntimeReasonDetailType](../../E-R/reference-data/DowntimeReasonDetailType.1.0.0.md)
+<a name="Downtime-Reason-Type"></a>
+* **Downtime Reason Type**<br>
+  (OSDU entity type **DowntimeReasonType** in group-type reference-data) Description: _Identifies the "What" condition of the downtime event; i.e. what general type of activity or issue was involved? The downtime reason codes are grouped into Planned and Unplanned categories_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DowntimeReasonType](../../E-R/reference-data/DowntimeReasonType.1.0.0.md)
 <a name="Drilling-Activity-Class-Type"></a>
 * **Drilling Activity Class Type**<br>
   (OSDU entity type **DrillingActivityClassType** in group-type reference-data) Description: _The type of drilling activity classes_<br>
@@ -1020,10 +1020,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Flow Test**<br>
   (OSDU entity type **FlowTest** in group-type work-product-component) Description: _A flow measurement captured for a discrete period using a test measurement vessel or other measurement device (well test separator, wellhead MPFM, etc.) to obtain individual flow rates. During the testing period pressure, temperature, and fluid samples may be obtained so that an estimated 24-hour flow rate at standard conditions can be calculated. This theoretical volume will typically be used for hydrocarbon allocation and well surveillance purposes._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--FlowTest](../../E-R/work-product-component/FlowTest.1.0.0.md)
-<a name="Flow-Test-Measurement"></a>
-* **Flow Test Measurement**<br>
-  (OSDU entity type **FlowTestMeasurement** in group-type reference-data) Description: _The kinds of quantities recorded for an instance of a flow test record._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--FlowTestMeasurement](../../E-R/reference-data/FlowTestMeasurement.1.0.0.md)
+<a name="Flow-Test-Measurement-Type"></a>
+* **Flow Test Measurement Type**<br>
+  (OSDU entity type **FlowTestMeasurementType** in group-type reference-data) Description: _The kinds of quantities recorded for an instance of a flow test record._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FlowTestMeasurementType](../../E-R/reference-data/FlowTestMeasurementType.1.0.0.md)
 <a name="Flow-Test-Type"></a>
 * **Flow Test Type**<br>
   (OSDU entity type **FlowTestType** in group-type reference-data) Description: _The method used to produce an instance of a flow test record_<br>
@@ -2014,10 +2014,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Product Kind**<br>
   (OSDU entity type **ProductKind** in group-type reference-data) Description: _The kind of fluid or substance values are recorded for._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ProductKind](../../E-R/reference-data/ProductKind.1.0.0.md)
-<a name="Production-Property"></a>
-* **Production Property**<br>
-  (OSDU entity type **ProductionProperty** in group-type reference-data) Description: _The kind of quantity being recorded for a product._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ProductionProperty](../../E-R/reference-data/ProductionProperty.1.0.0.md)
+<a name="Production-Property-Type"></a>
+* **Production Property Type**<br>
+  (OSDU entity type **ProductionPropertyType** in group-type reference-data) Description: _The kind of quantity being recorded for a product._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ProductionPropertyType](../../E-R/reference-data/ProductionPropertyType.1.0.0.md)
 <a name="Production-Values"></a>
 * **Production Values**<br>
   (OSDU entity type **ProductionValues** in group-type work-product-component) Description: _The result of activities or events that result in production metric values, the distinct instances of which reside within the DDMS and/or dataset itself._<br>

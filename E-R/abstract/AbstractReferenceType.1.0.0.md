@@ -185,14 +185,11 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [DimensionType.1.0.0](../reference-data/DimensionType.1.0.0.md) | allOf | one |  |
 | Included by | [DiscoverabilityBySearch.1.0.0](../reference-data/DiscoverabilityBySearch.1.0.0.md) | allOf | one |  |
 | Included by | [DiscretisationSchemeType.1.0.0](../reference-data/DiscretisationSchemeType.1.0.0.md) | allOf | one |  |
-| Included by | [Disposition.1.0.0](../reference-data/Disposition.1.0.0.md) | allOf | one |  |
 | Included by | [DispositionType.1.0.0](../reference-data/DispositionType.1.0.0.md) | allOf | one |  |
 | Included by | [DocumentType.1.0.0](../reference-data/DocumentType.1.0.0.md) | allOf | one |  |
 | Included by | [DomainType.1.0.0](../reference-data/DomainType.1.0.0.md) | allOf | one |  |
-| Included by | [DowntimeComponent.1.0.0](../reference-data/DowntimeComponent.1.0.0.md) | allOf | one |  |
 | Included by | [DowntimeComponentType.1.0.0](../reference-data/DowntimeComponentType.1.0.0.md) | allOf | one |  |
-| Included by | [DowntimeReason.1.0.0](../reference-data/DowntimeReason.1.0.0.md) | allOf | one |  |
-| Included by | [DowntimeReasonDetail.1.0.0](../reference-data/DowntimeReasonDetail.1.0.0.md) | allOf | one |  |
+| Included by | [DowntimeReasonDetailType.1.0.0](../reference-data/DowntimeReasonDetailType.1.0.0.md) | allOf | one |  |
 | Included by | [DowntimeReasonType.1.0.0](../reference-data/DowntimeReasonType.1.0.0.md) | allOf | one |  |
 | Included by | [DownTimeType.1.0.0](../reference-data/DownTimeType.1.0.0.md) | allOf | one |  |
 | Included by | [DrillingActivityClassType.1.0.0](../reference-data/DrillingActivityClassType.1.0.0.md) | allOf | one |  |
@@ -213,7 +210,6 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [FacilityType.1.0.0](../reference-data/FacilityType.1.0.0.md) | allOf | one |  |
 | Included by | [FaultThrowType.1.0.0](../reference-data/FaultThrowType.1.0.0.md) | allOf | one |  |
 | Included by | [FeatureType.1.0.0](../reference-data/FeatureType.1.0.0.md) | allOf | one |  |
-| Included by | [FlowTestMeasurement.1.0.0](../reference-data/FlowTestMeasurement.1.0.0.md) | allOf | one |  |
 | Included by | [FlowTestMeasurementType.1.0.0](../reference-data/FlowTestMeasurementType.1.0.0.md) | allOf | one |  |
 | Included by | [FlowTestType.1.0.0](../reference-data/FlowTestType.1.0.0.md) | allOf | one |  |
 | Included by | [FluidAdditiveConcentrationType.1.0.0](../reference-data/FluidAdditiveConcentrationType.1.0.0.md) | allOf | one |  |
@@ -352,7 +348,6 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [PreferredSchemaVersion.1.0.0](../reference-data/PreferredSchemaVersion.1.0.0.md) | allOf | one |  |
 | Included by | [PressureMeasurementType.1.0.0](../reference-data/PressureMeasurementType.1.0.0.md) | allOf | one |  |
 | Included by | [ProcessingParameterType.1.0.0](../reference-data/ProcessingParameterType.1.0.0.md) | allOf | one |  |
-| Included by | [ProductionProperty.1.0.0](../reference-data/ProductionProperty.1.0.0.md) | allOf | one |  |
 | Included by | [ProductionPropertyType.1.0.0](../reference-data/ProductionPropertyType.1.0.0.md) | allOf | one |  |
 | Included by | [ProductKind.1.0.0](../reference-data/ProductKind.1.0.0.md) | allOf | one |  |
 | Included by | [ProjectRole.1.0.0](../reference-data/ProjectRole.1.0.0.md) | allOf | one |  |

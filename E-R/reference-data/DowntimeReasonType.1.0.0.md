@@ -117,7 +117,7 @@ Identifies the "What" condition of the downtime event; i.e. what general type of
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Planned| |boolean|required|Planned|Boolean property identifying if the reason activity was planned, or unplanned. A value of true indicates that the activity was planned, otherwise a value of false indicates it was unplanned|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Controllable| |boolean|required|Controllable|Boolean property identifying if the reason activity was controllable, or uncontrollable. A value of true indicates that the activity was controllable, otherwise a value of false indicates it was uncontrollable|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.DowntimeComponentIDs[]<br> &rarr; [DowntimeComponent](DowntimeComponent.1.0.0.md)| |string|required|Downtime Components|Downtime components for which this downtime reason is valid for.|<code>^[\w\-\.]+:reference-data\-\-DowntimeComponent:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DowntimeComponent](DowntimeComponent.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DowntimeComponentIDs[]<br> &rarr; [DowntimeComponentType](DowntimeComponentType.1.0.0.md)| |string|required|Downtime Components|Downtime components for which this downtime reason is valid for.|<code>^[\w\-\.]+:reference-data\-\-DowntimeComponentType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DowntimeComponentType](DowntimeComponentType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -127,6 +127,42 @@ Identifies the "What" condition of the downtime event; i.e. what general type of
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for DowntimeReasonType.1.0.0
+
+* Status: Authoring
+* Governance: LOCAL
+* The table below shows all 21 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [DowntimeReasonType](../../ReferenceValues/Manifests/reference-data/LOCAL/DowntimeReasonType.1.0.0.json).
+* Link to the reference value workbook for &rarr; [DowntimeReasonType.1.0.0.xlsx](../../ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx).
+
+|`id` with prefix `namespace:reference-data--DowntimeReasonType:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|01_CONSTRUCT|01_CONSTRUCT|01_CONSTRUCT|-|Optimization / Construction|01_CONSTRUCT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|02_CURTAILMENT|02_CURTAILMENT|02_CURTAILMENT|-|Curtailment|02_CURTAILMENT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|03_DATA|03_DATA|03_DATA|-|Data Acquisition / Survey / Inspection|03_DATA|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|04_CONSTRAIN|04_CONSTRAIN|04_CONSTRAIN|-|Facility Constrained|04_CONSTRAIN|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|05_FLOW|05_FLOW|05_FLOW|-|Flow Assurance - Proactive|05_FLOW|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|06_FLOW|06_FLOW|06_FLOW|-|Flow Restoration - Reactive|06_FLOW|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|07_HES|07_HES|07_HES|-|HES - Proactive or Simops|07_HES|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|08_HES|08_HES|08_HES|-|HES - Reactive|08_HES|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|09_3RD|09_3RD|09_3RD|-|Industrial Action / 3rd Party|09_3RD|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|10_OPTIMIZE|10_OPTIMIZE|10_OPTIMIZE|-|Optimization|10_OPTIMIZE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|11_PREV|11_PREV|11_PREV|-|Preventative Maintenance / Integrity Preservation|11_PREV|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|12_PROCESS|12_PROCESS|12_PROCESS|-|Process Upset|12_PROCESS|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|13_FAILURE|13_FAILURE|13_FAILURE|-|Repair / Failure|13_FAILURE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|14_RESERVOIR|14_RESERVOIR|14_RESERVOIR|-|Reservoir Issues|14_RESERVOIR|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|15_TURNAROUND|15_TURNAROUND|15_TURNAROUND|-|Turnaround|15_TURNAROUND|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|16_EXTERNAL|16_EXTERNAL|16_EXTERNAL|-|Weather / Seas / Natural Events|16_EXTERNAL|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|17_3RD|17_3RD|17_3RD|-|Third Party Frac Hit|17_3RD|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|18_3RD|18_3RD|18_3RD|-|Third Party Frac Hit - Protect Against|18_3RD|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|19_COOP|19_COOP|19_COOP|-|COOP Frac Hit|19_COOP|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|20_COOP|20_COOP|20_COOP|-|COOP Frac Hit - Protect Against|20_COOP|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|21_DIAG|21_DIAG|21_DIAG|-|Trouble-shooting Failure - Awaiting Checkout|21_DIAG|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

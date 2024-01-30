@@ -630,12 +630,6 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
-    "kind": "reference-data--Disposition:1.0.0",
-    "Key": "Disposition.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/Disposition.1.0.0.json",
-    "LastCommitDate": "2024-01-29T19:18:55+00:00"
-  },
-  {
     "kind": "reference-data--DocumentType:1.0.0",
     "Key": "DocumentType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/DocumentType.1.0.0.json",
@@ -652,24 +646,6 @@
     "Key": "DownTimeType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DownTimeType.1.0.0.json",
     "LastCommitDate": "2024-01-30T06:56:25+00:00"
-  },
-  {
-    "kind": "reference-data--DowntimeComponent:1.0.0",
-    "Key": "DowntimeComponent.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/DowntimeComponent.1.0.0.json",
-    "LastCommitDate": "2024-01-29T19:18:55+00:00"
-  },
-  {
-    "kind": "reference-data--DowntimeReason:1.0.0",
-    "Key": "DowntimeReason.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/DowntimeReason.1.0.0.json",
-    "LastCommitDate": "2024-01-29T19:18:55+00:00"
-  },
-  {
-    "kind": "reference-data--DowntimeReasonDetail:1.0.0",
-    "Key": "DowntimeReasonDetail.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/DowntimeReasonDetail.1.0.0.json",
-    "LastCommitDate": "2024-01-29T19:18:55+00:00"
   },
   {
     "kind": "reference-data--DrillingActivityClassType:1.0.0",
@@ -754,12 +730,6 @@
     "Key": "FeatureType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FeatureType.1.0.0.json",
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
-  },
-  {
-    "kind": "reference-data--FlowTestMeasurement:1.0.0",
-    "Key": "FlowTestMeasurement.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FlowTestMeasurement.1.0.0.json",
-    "LastCommitDate": "2024-01-29T19:18:55+00:00"
   },
   {
     "kind": "reference-data--FlowTestType:1.0.0",
@@ -1479,12 +1449,6 @@
     "kind": "reference-data--ProductKind:1.0.0",
     "Key": "ProductKind.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ProductKind.1.0.0.json",
-    "LastCommitDate": "2024-01-29T19:18:55+00:00"
-  },
-  {
-    "kind": "reference-data--ProductionProperty:1.0.0",
-    "Key": "ProductionProperty.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ProductionProperty.1.0.0.json",
     "LastCommitDate": "2024-01-29T19:18:55+00:00"
   },
   {

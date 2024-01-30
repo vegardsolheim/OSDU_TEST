@@ -61,6 +61,7 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.DownTimeTypeID" → DownTimeType
 "data.DowntimeComponentID" → DowntimeComponentType
+"data.DowntimeReasonDetailID" → DowntimeReasonDetailType
 "data.DowntimeReasonID" → DowntimeReasonType
 "data.EventStatusID" → EventStatus
 ==

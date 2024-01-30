@@ -39,11 +39,9 @@ WellboreIntervalSet  →  IntervalProperties.KeyColumns[].PropertyType.PropertyT
 }
 abstract "AbstractPropertyType" <<abstract>> {
 ActivityTemplate  →  Parameters[].PropertyType.PropertyTypeID
-FlowTestMeasurement  →  PropertyType.PropertyTypeID
 FlowTestMeasurementType  →  PropertyType.PropertyTypeID
 LogCurveFamily  →  PropertyType.PropertyTypeID
 LogCurveType  →  PropertyType.PropertyTypeID
-ProductionProperty  →  PropertyType.PropertyTypeID
 ProductionPropertyType  →  PropertyType.PropertyTypeID
 UnitOfMeasureConfiguration  →  Configurations[].PropertyType.PropertyTypeID
 }

@@ -33,7 +33,14 @@ class "DowntimeEvent" <<master-data>> {
 DowntimeComponentID
 }
 }
+package "reference-data Entities" as ReferenceData <<frame>>
+{
+class "DowntimeReasonType" <<reference-data>> {
+DowntimeComponentIDs[]
+}
+}
 "MasterData" -->  "DowntimeComponentType"
+"ReferenceData" -->  "DowntimeComponentType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "DowntimeComponentType" -right-|>  "AbstractReferenceType"
 }

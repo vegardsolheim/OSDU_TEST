@@ -2515,7 +2515,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:reference-data--Disposition:1.0.0": [
+    "osdu:wks:reference-data--DispositionType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -2539,19 +2539,19 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:reference-data--DowntimeComponent:1.0.0": [
+    "osdu:wks:reference-data--DowntimeComponentType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:reference-data--DowntimeReason:1.0.0": [
+    "osdu:wks:reference-data--DowntimeReasonDetailType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:reference-data--DowntimeReasonDetail:1.0.0": [
+    "osdu:wks:reference-data--DowntimeReasonType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -2665,7 +2665,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:reference-data--FlowTestMeasurement:1.0.0": [
+    "osdu:wks:reference-data--FlowTestMeasurementType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -3499,7 +3499,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:reference-data--ProductionProperty:1.0.0": [
+    "osdu:wks:reference-data--ProductionPropertyType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -23309,7 +23309,7 @@
       }
     ]
   },
-  "Disposition": {
+  "DispositionType": {
     "osdu:wks:work-product-component--FlowTest:1.0.0": [
       {
         "Path": "data.Disposition",
@@ -23653,32 +23653,32 @@
       }
     ]
   },
-  "DowntimeComponent": {
+  "DowntimeComponentType": {
     "osdu:wks:master-data--DowntimeEvent:1.0.0": [
       {
         "Path": "data.DowntimeComponentID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
-    "osdu:wks:reference-data--DowntimeReason:1.0.0": [
+    "osdu:wks:reference-data--DowntimeReasonType:1.0.0": [
       {
         "Path": "data.DowntimeComponentIDs[]",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ]
   },
-  "DowntimeReason": {
+  "DowntimeReasonDetailType": {
     "osdu:wks:master-data--DowntimeEvent:1.0.0": [
       {
-        "Path": "data.DowntimeReasonID",
+        "Path": "data.DowntimeReasonDetailID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ]
   },
-  "DowntimeReasonDetail": {
+  "DowntimeReasonType": {
     "osdu:wks:master-data--DowntimeEvent:1.0.0": [
       {
-        "Path": "data.DowntimeReasonDetailID",
+        "Path": "data.DowntimeReasonID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ]
@@ -24900,7 +24900,7 @@
       }
     ]
   },
-  "FlowTestMeasurement": {
+  "FlowTestMeasurementType": {
     "osdu:wks:work-product-component--FlowTest:1.0.0": [
       {
         "Path": "data.TestMeasurementIDs[]",
@@ -35036,7 +35036,7 @@
       }
     ]
   },
-  "ProductionProperty": {
+  "ProductionPropertyType": {
     "osdu:wks:work-product-component--ProductionValues:1.0.0": [
       {
         "Path": "data.PropertyIDs[]",
@@ -35613,7 +35613,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
-    "osdu:wks:reference-data--FlowTestMeasurement:1.0.0": [
+    "osdu:wks:reference-data--FlowTestMeasurementType:1.0.0": [
       {
         "Path": "data.PropertyType.PropertyTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -35643,7 +35643,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
-    "osdu:wks:reference-data--ProductionProperty:1.0.0": [
+    "osdu:wks:reference-data--ProductionPropertyType:1.0.0": [
       {
         "Path": "data.PropertyType.PropertyTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -58909,7 +58909,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:reference-data--Disposition:1.0.0": [
+    "osdu:wks:reference-data--DispositionType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -58933,19 +58933,19 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:reference-data--DowntimeComponent:1.0.0": [
+    "osdu:wks:reference-data--DowntimeComponentType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:reference-data--DowntimeReason:1.0.0": [
+    "osdu:wks:reference-data--DowntimeReasonDetailType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:reference-data--DowntimeReasonDetail:1.0.0": [
+    "osdu:wks:reference-data--DowntimeReasonType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -59059,7 +59059,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:reference-data--FlowTestMeasurement:1.0.0": [
+    "osdu:wks:reference-data--FlowTestMeasurementType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -59901,7 +59901,7 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
-    "osdu:wks:reference-data--ProductionProperty:1.0.0": [
+    "osdu:wks:reference-data--ProductionPropertyType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -74145,6 +74145,12 @@
   },
   "VolumeFlowMeasurementType": {
     "osdu:wks:work-product-component--FlowTest:1.0.0": [
+      {
+        "Path": "data.VolumeFlowMeasurementTypeIDs[]",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
+    "osdu:wks:work-product-component--ProductionValues:1.0.0": [
       {
         "Path": "data.VolumeFlowMeasurementTypeIDs[]",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"

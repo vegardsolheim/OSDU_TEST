@@ -61,7 +61,7 @@
     "Planned": true,
     "Controllable": true,
     "DowntimeComponentIDs": [
-      "namespace:reference-data--DowntimeComponentType:SomeUniqueDowntimeComponentTypeID:"
+      "namespace:reference-data--DowntimeComponentType:S_ART_LIFT:"
     ],
     "ExtensionProperties": {}
   }

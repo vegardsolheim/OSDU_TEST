@@ -218,15 +218,12 @@ DepositionalSubEnvironment  →  NameAlias[].AliasNameTypeID
 DimensionType  →  NameAlias[].AliasNameTypeID
 DiscoverabilityBySearch  →  NameAlias[].AliasNameTypeID
 DiscretisationSchemeType  →  NameAlias[].AliasNameTypeID
-Disposition  →  NameAlias[].AliasNameTypeID
 DispositionType  →  NameAlias[].AliasNameTypeID
 DocumentType  →  NameAlias[].AliasNameTypeID
 DomainType  →  NameAlias[].AliasNameTypeID
 DownTimeType  →  NameAlias[].AliasNameTypeID
-DowntimeComponent  →  NameAlias[].AliasNameTypeID
 DowntimeComponentType  →  NameAlias[].AliasNameTypeID
-DowntimeReason  →  NameAlias[].AliasNameTypeID
-DowntimeReasonDetail  →  NameAlias[].AliasNameTypeID
+DowntimeReasonDetailType  →  NameAlias[].AliasNameTypeID
 DowntimeReasonType  →  NameAlias[].AliasNameTypeID
 DrillingActivityClassType  →  NameAlias[].AliasNameTypeID
 DrillingReasonType  →  NameAlias[].AliasNameTypeID
@@ -245,7 +242,6 @@ FacilityStateType  →  NameAlias[].AliasNameTypeID
 FacilityType  →  NameAlias[].AliasNameTypeID
 FaultThrowType  →  NameAlias[].AliasNameTypeID
 FeatureType  →  NameAlias[].AliasNameTypeID
-FlowTestMeasurement  →  NameAlias[].AliasNameTypeID
 FlowTestMeasurementType  →  NameAlias[].AliasNameTypeID
 FlowTestType  →  NameAlias[].AliasNameTypeID
 FluidAdditiveConcUnitOfMeasure  →  NameAlias[].AliasNameTypeID
@@ -367,7 +363,6 @@ PreferredSchemaVersion  →  NameAlias[].AliasNameTypeID
 PressureMeasurementType  →  NameAlias[].AliasNameTypeID
 ProcessingParameterType  →  NameAlias[].AliasNameTypeID
 ProductKind  →  NameAlias[].AliasNameTypeID
-ProductionProperty  →  NameAlias[].AliasNameTypeID
 ProductionPropertyType  →  NameAlias[].AliasNameTypeID
 ProjectRole  →  NameAlias[].AliasNameTypeID
 ProjectStateType  →  NameAlias[].AliasNameTypeID
