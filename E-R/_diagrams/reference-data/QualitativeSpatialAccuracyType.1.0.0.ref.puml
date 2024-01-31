@@ -260,6 +260,8 @@ WellFluidsReport  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 WellFluidsReport  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 WellLog  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 WellLog  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+WellMAASP  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+WellMAASP  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 WellOperationsReport  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 WellOperationsReport  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 WellboreIntervalSet  →  SpatialArea.QualitativeSpatialAccuracyTypeID

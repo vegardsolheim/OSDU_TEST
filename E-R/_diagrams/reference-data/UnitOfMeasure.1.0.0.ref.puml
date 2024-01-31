@@ -361,6 +361,8 @@ WellFluidsReport  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 WellFluidsReport  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 WellLog  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 WellLog  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+WellMAASP  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+WellMAASP  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 WellOperationsReport  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 WellOperationsReport  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 WellboreIntervalSet  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID

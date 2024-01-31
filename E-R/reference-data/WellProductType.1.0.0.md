@@ -241,6 +241,10 @@ Product Type [Well Product Type] is the physical product(s) that can be attribut
 | Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | SecondaryProductTypeID | one |  |
 | Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | TertiaryProductTypeID | one |  |
 | Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | ShowProductTypeID | one |  |
+| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | PrimaryProductTypeID | one |  |
+| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | SecondaryProductTypeID | one |  |
+| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | TertiaryProductTypeID | one |  |
+| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | ShowProductTypeID | one |  |
 | Referred to by | [WellLicense.1.0.0](../master-data/WellLicense.1.0.0.md) | ApprovedTargetObjectiveProductIDs[] | many (as array) |  |
 | Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | PrimaryProductTypeID | one |  |
 | Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | SecondaryProductTypeID | one |  |

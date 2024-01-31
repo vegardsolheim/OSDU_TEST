@@ -383,7 +383,7 @@ The above 4 different data quality dimension rules can then be added into a rule
 ```json
 {
   "data": {
-    "Name": "Ruleset for osdu:wks:master-data--Wellbore:1.5.0",
+    "Name": "Ruleset for osdu:wks:master-data--Wellbore:1.5.1",
     "DataRules": [
       {
         "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule1:",
@@ -509,7 +509,7 @@ us create **2 new** data quality dimension rules and add them in **a new** rule-
 ```json
 {
   "data": {
-    "Name": "NEW Ruleset for osdu:wks:master-data--Wellbore:1.5.0",
+    "Name": "NEW Ruleset for osdu:wks:master-data--Wellbore:1.5.1",
     "DataRules": [
       {
         "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule3:",

@@ -184,6 +184,7 @@ VelocityModeling  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 VoidageGroupInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellFluidsReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellLog  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+WellMAASP  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellOperationsReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellboreIntervalSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellboreMarkerSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID

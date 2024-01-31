@@ -101,6 +101,7 @@ VelocityModeling  →  LineageAssertions[].LineageRelationshipType
 VoidageGroupInterpretation  →  LineageAssertions[].LineageRelationshipType
 WellFluidsReport  →  LineageAssertions[].LineageRelationshipType
 WellLog  →  LineageAssertions[].LineageRelationshipType
+WellMAASP  →  LineageAssertions[].LineageRelationshipType
 WellOperationsReport  →  LineageAssertions[].LineageRelationshipType
 WellboreIntervalSet  →  LineageAssertions[].LineageRelationshipType
 WellboreMarkerSet  →  LineageAssertions[].LineageRelationshipType
