@@ -1102,6 +1102,16 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
             }
           ],
+          "osdu:wks:work-product-component--ProductionValues:1.0.0": [
+            {
+              "Path": "data.ProductionValuesObservationDescription.KeyColumns[].FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            },
+            {
+              "Path": "data.ProductionValuesObservationDescription.Columns[].FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
           "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.0.0": [
             {
               "Path": "data.Volumes.KeyColumns[].FacetIDs[].FacetRoleID",
@@ -1143,8 +1153,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 15a12fef.",
-        "CommitDate": "2024-01-24T16:33:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 84bf7994.",
+        "CommitDate": "2024-01-30T16:41:16+00:00"
       }
     },
     {
@@ -1682,6 +1692,12 @@
             }
           ],
           "osdu:wks:master-data--Coring:1.1.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:master-data--DowntimeEvent:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -2673,6 +2689,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--FlowTest:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--FluidBoundaryInterpretation:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -3100,6 +3122,12 @@
             }
           ],
           "osdu:wks:work-product-component--ProcessedInSAR:1.2.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:work-product-component--ProductionValues:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -4364,6 +4392,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:master-data--DowntimeEvent:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:master-data--EvaluationPlan:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -5356,6 +5390,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--FlowTest:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--FluidBoundaryInterpretation:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -5783,6 +5823,12 @@
             }
           ],
           "osdu:wks:work-product-component--ProcessedInSAR:1.2.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:work-product-component--ProductionValues:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -6780,6 +6826,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:master-data--DowntimeEvent:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:master-data--EvaluationPlan:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -7766,6 +7818,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--FlowTest:1.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--FluidBoundaryInterpretation:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -8193,6 +8251,12 @@
             }
           ],
           "osdu:wks:work-product-component--ProcessedInSAR:1.2.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:work-product-component--ProductionValues:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -9387,6 +9451,12 @@
             }
           ],
           "osdu:wks:master-data--Coring:1.1.0": [
+            {
+              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:master-data--DowntimeEvent:1.0.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -10598,6 +10668,16 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--FlowTest:1.0.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--FluidBoundaryInterpretation:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -11325,6 +11405,16 @@
             }
           ],
           "osdu:wks:work-product-component--ProcessedInSAR:1.2.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:work-product-component--ProductionValues:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"

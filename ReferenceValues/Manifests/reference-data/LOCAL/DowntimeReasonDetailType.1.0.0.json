@@ -466,7 +466,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--DowntimeReasonDetailType:CONSTUCT_SIMOPS",
+      "id": "{{NAMESPACE}}:reference-data--DowntimeReasonDetailType:CONSTRUCT_SIMOPS",
       "kind": "osdu:wks:reference-data--DowntimeReasonDetailType:1.0.0",
       "acl": {
         "owners": [
@@ -485,13 +485,13 @@
         ]
       },
       "data": {
-        "Name": "CONSTUCT_SIMOPS",
-        "ID": "CONSTUCT_SIMOPS",
+        "Name": "CONSTRUCT_SIMOPS",
+        "ID": "CONSTRUCT_SIMOPS",
         "Description": "Construction Activity (Simops)",
-        "Code": "CONSTUCT_SIMOPS",
+        "Code": "CONSTRUCT_SIMOPS",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 9ddf8d3f.",
+        "CommitDate": "2024-01-31T14:11:19+00:00"
       }
     },
     {
@@ -748,11 +748,11 @@
       "data": {
         "Name": "EXCESS_CONTAM",
         "ID": "EXCESS_CONTAM",
-        "Description": " Excess contaminat levels (CO2, H2S, Hg)",
+        "Description": " Excess contaminant levels (CO2, H2S, Hg)",
         "Code": "EXCESS_CONTAM",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 9ddf8d3f.",
+        "CommitDate": "2024-01-31T14:11:19+00:00"
       }
     },
     {

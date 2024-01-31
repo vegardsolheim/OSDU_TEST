@@ -22,14 +22,14 @@
       },
       "data": {
         "Name": "Allocated",
-        "Description": "Indicates product characteristics based on a calculation to assign a portion of an aggegate quantity to an entity from another entity further along the value chain.",
+        "Description": "Indicates product characteristics based on a calculation to assign a portion of an aggregate quantity to an entity from another entity further along the value chain.",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "v2.1",
-        "(COMPANY: insert comment)": "Proposed alternative description from Chevron:\n\"Indicates product characteristics based on a calculation to assign a portion of an aggegate quantity to an entity from another entity further along the value chain.\"\nRationale: avoids self referencing use of the word allocated and reference relative to another value in the list (measured). Removes specific reference to well to be more widely applicable",
+        "(COMPANY: insert comment)": "Proposed alternative description from Chevron:\n\"Indicates product characteristics based on a calculation to assign a portion of an aggregate quantity to an entity from another entity further along the value chain.\"\nRationale: avoids self referencing use of the word allocated and reference relative to another value in the list (measured). Removes specific reference to well to be more widely applicable",
         "Code": "Allocated",
-        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 34349145.",
-        "CommitDate": "2024-01-29T19:18:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 9ddf8d3f.",
+        "CommitDate": "2024-01-31T14:11:19+00:00"
       }
     },
     {
@@ -53,14 +53,14 @@
       },
       "data": {
         "Name": "Allowed",
-        "Description": "Indicates product characteristics based on what is permissable by some governing authority (company or regulatory for example).",
+        "Description": "Indicates product characteristics based on what is permissible by some governing authority (company or regulatory for example).",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "v2.1",
-        "(COMPANY: insert comment)": "Proposed description from Chevron:\n\"Indicates product characteristics based on what is permissable by some governing authority (company or regulatory for example).\"\nRationale: No description so far provided",
+        "(COMPANY: insert comment)": "Proposed description from Chevron:\n\"Indicates product characteristics based on what is permissible by some governing authority (company or regulatory for example).\"\nRationale: No description so far provided",
         "Code": "Allowed",
-        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 34349145.",
-        "CommitDate": "2024-01-29T19:18:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 9ddf8d3f.",
+        "CommitDate": "2024-01-31T14:11:19+00:00"
       }
     },
     {
@@ -88,10 +88,10 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PRODML",
         "AttributionRevision": "v2.1",
-        "(COMPANY: insert comment)": "Proposed alternative description from Patrick Riely:\n\"Calculated performance equivalents often derived from comparable model-based methods including virtual flow meters, phase behavior models, process models, etc.\"\nRationale:  not sure whether the explicit exclusion of reservoir simulation results made sense given that simulation results may be involved in some of the examples I provided [on prior call].\nProposed ammendment from Chevron:\n\"Indicates product characteristics based on calculated performance... [as above from Patrick]\"\nRationale: conforms the description to the same wording as others",
+        "(COMPANY: insert comment)": "Proposed alternative description from Patrick Riely:\n\"Calculated performance equivalents often derived from comparable model-based methods including virtual flow meters, phase behavior models, process models, etc.\"\nRationale:  not sure whether the explicit exclusion of reservoir simulation results made sense given that simulation results may be involved in some of the examples I provided [on prior call].\nProposed amendment from Chevron:\n\"Indicates product characteristics based on calculated performance... [as above from Patrick]\"\nRationale: conforms the description to the same wording as others",
         "Code": "Estimated",
-        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 34349145.",
-        "CommitDate": "2024-01-29T19:18:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 9ddf8d3f.",
+        "CommitDate": "2024-01-31T14:11:19+00:00"
       }
     },
     {

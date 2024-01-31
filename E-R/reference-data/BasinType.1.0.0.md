@@ -120,8 +120,8 @@ A geologic region where an accumulation of deposited sediments has depressed or 
 
 # Reference Values for BasinType.1.0.0
 
-* Status: Unknown
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Geological basin type**", PPDM Alias/Alternate Name "**Sedimentary basin type**", PPDM Alias/Alternate Name "**Subsidence regime**", PPDM List Name "**Basin Type**", PPDM Table Name "**R_STRAT_NAME_SET_TYPE**"
   * [PPDM Association "Basin_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Basin_Type)
 * The table below shows all 30 values in the reference-values repository's manifest.

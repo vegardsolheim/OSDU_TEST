@@ -129,8 +129,8 @@ The orientation of the long axis of a rock sample, relative to the bedding in th
 
 # Reference Values for SampleOrientationType.1.0.1
 
-* Status: Unknown
-* Governance: FIXED
+* Status: Published by PPDM
+* Governance: FIXED, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Sample Orientation Type**"
   * [PPDM Association "Sample_Orientation_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Sample_Orientation_Type)
 * The table below shows all 9 values in the reference-values repository's manifest.

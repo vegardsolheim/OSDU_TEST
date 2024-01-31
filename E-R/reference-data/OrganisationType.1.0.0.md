@@ -121,8 +121,8 @@ A general category of an enterprise,  government or other industrial group.
 
 # Reference Values for OrganisationType.1.0.0
 
-* Status: Unknown
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Organisation Type**", PPDM List Name "**Organization Type**", PPDM Table Name "**R_BA_TYPE**"
   * [PPDM Association "Organization_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Organization_Type)
 * The table below shows all 13 values in the reference-values repository's manifest.

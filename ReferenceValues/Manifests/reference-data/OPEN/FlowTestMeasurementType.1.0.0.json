@@ -1094,7 +1094,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--FlowTestMeasurementType:BasicSedimentandWater",
+      "id": "{{NAMESPACE}}:reference-data--FlowTestMeasurementType:BasicSedimentAndWater",
       "kind": "osdu:wks:reference-data--FlowTestMeasurementType:1.0.0",
       "acl": {
         "owners": [
@@ -1115,7 +1115,7 @@
       "data": {
         "Name": "Basic Sediment and Water",
         "Description": "This is the measurement of sediment and water in the raw hydrocarbon liquid from the flow test.",
-        "Code": "BasicSedimentandWater",
+        "Code": "BasicSedimentAndWater",
         "AttributionAuthority": "The Open Group",
         "AttributionPublication": "OSDU Data Platform",
         "AttributionRevision": "1.0.0",
@@ -1124,8 +1124,8 @@
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:ffa5f462-4c56-4699-8cff-a212eb08a5c5:"
         },
         "(COMPANY: insert comment)": "Proposed description from Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/FlowTestMeasurementType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/FlowTestMeasurementType.1.0.0.xlsx; commit SHA 9ddf8d3f.",
+        "CommitDate": "2024-01-31T14:11:19+00:00"
       }
     },
     {

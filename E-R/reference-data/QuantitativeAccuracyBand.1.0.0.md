@@ -122,8 +122,8 @@ A number to express the proximity of a measurement to the true value.
 
 # Reference Values for QuantitativeAccuracyBand.1.0.0
 
-* Status: Unknown
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Quantitative Accuracy Band**", PPDM Table Name "**R_PPDM_QC_QUALITY**"
   * [PPDM Association "Quantitative_Accuracy_Band" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantitative_Accuracy_Band)
 * The table below shows all 37 values in the reference-values repository's manifest.

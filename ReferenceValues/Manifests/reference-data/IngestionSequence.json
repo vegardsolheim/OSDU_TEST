@@ -84,6 +84,12 @@
     "LastCommitDate": "2023-10-06T10:04:13+00:00"
   },
   {
+    "kind": "reference-data--AmendReason:1.0.0",
+    "Key": "AmendReason.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AmendReason.1.0.0.json",
+    "LastCommitDate": "2024-01-31T14:11:19+00:00"
+  },
+  {
     "kind": "reference-data--AnisotropyType:1.0.0",
     "Key": "AnisotropyType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AnisotropyType.1.0.0.json",
@@ -624,6 +630,12 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
+    "kind": "reference-data--DispositionType:1.0.0",
+    "Key": "DispositionType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DispositionType.1.0.0.json",
+    "LastCommitDate": "2024-01-30T13:36:33+00:00"
+  },
+  {
     "kind": "reference-data--DocumentType:1.0.0",
     "Key": "DocumentType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/DocumentType.1.0.0.json",
@@ -634,6 +646,30 @@
     "Key": "DomainType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/DomainType.1.0.0.json",
     "LastCommitDate": "2022-01-06T09:31:36+01:00"
+  },
+  {
+    "kind": "reference-data--DownTimeType:1.0.0",
+    "Key": "DownTimeType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DownTimeType.1.0.0.json",
+    "LastCommitDate": "2024-01-30T06:56:25+00:00"
+  },
+  {
+    "kind": "reference-data--DowntimeComponentType:1.0.0",
+    "Key": "DowntimeComponentType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/DowntimeComponentType.1.0.0.json",
+    "LastCommitDate": "2024-01-30T13:36:33+00:00"
+  },
+  {
+    "kind": "reference-data--DowntimeReasonDetailType:1.0.0",
+    "Key": "DowntimeReasonDetailType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/DowntimeReasonDetailType.1.0.0.json",
+    "LastCommitDate": "2024-01-31T14:11:19+00:00"
+  },
+  {
+    "kind": "reference-data--DowntimeReasonType:1.0.0",
+    "Key": "DowntimeReasonType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/DowntimeReasonType.1.0.0.json",
+    "LastCommitDate": "2024-01-30T13:36:33+00:00"
   },
   {
     "kind": "reference-data--DrillingActivityClassType:1.0.0",
@@ -648,10 +684,22 @@
     "LastCommitDate": "2023-02-15T16:34:22+00:00"
   },
   {
+    "kind": "reference-data--DurationContext:1.0.0",
+    "Key": "DurationContext.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DurationContext.1.0.0.json",
+    "LastCommitDate": "2024-01-31T14:11:19+00:00"
+  },
+  {
     "kind": "reference-data--EncodingFormatType:1.0.0",
     "Key": "EncodingFormatType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/EncodingFormatType.1.0.0.json",
     "LastCommitDate": "2023-04-04T16:53:19+00:00"
+  },
+  {
+    "kind": "reference-data--EventStatus:1.0.0",
+    "Key": "EventStatus.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/EventStatus.1.0.0.json",
+    "LastCommitDate": "2024-01-29T19:18:55+00:00"
   },
   {
     "kind": "reference-data--ExistenceKind:1.0.0",
@@ -706,6 +754,18 @@
     "Key": "FeatureType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FeatureType.1.0.0.json",
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
+  },
+  {
+    "kind": "reference-data--FlowTestMeasurementType:1.0.0",
+    "Key": "FlowTestMeasurementType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FlowTestMeasurementType.1.0.0.json",
+    "LastCommitDate": "2024-01-31T14:11:19+00:00"
+  },
+  {
+    "kind": "reference-data--FlowTestType:1.0.0",
+    "Key": "FlowTestType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FlowTestType.1.0.0.json",
+    "LastCommitDate": "2024-01-29T19:18:55+00:00"
   },
   {
     "kind": "reference-data--FluidAdditiveConcUnitOfMeasure:1.0.0",
@@ -1416,6 +1476,18 @@
     "LastCommitDate": "2023-10-19T08:33:49+00:00"
   },
   {
+    "kind": "reference-data--ProductKind:1.0.0",
+    "Key": "ProductKind.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ProductKind.1.0.0.json",
+    "LastCommitDate": "2024-01-29T19:18:55+00:00"
+  },
+  {
+    "kind": "reference-data--ProductionPropertyType:1.0.0",
+    "Key": "ProductionPropertyType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ProductionPropertyType.1.0.0.json",
+    "LastCommitDate": "2024-01-30T13:36:33+00:00"
+  },
+  {
     "kind": "reference-data--ProjectRole:1.0.0",
     "Key": "ProjectRole.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ProjectRole.1.0.0.json",
@@ -1482,10 +1554,22 @@
     "LastCommitDate": "2023-11-09T08:21:37+00:00"
   },
   {
+    "kind": "reference-data--QuantityMethod:1.0.0",
+    "Key": "QuantityMethod.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/QuantityMethod.1.0.0.json",
+    "LastCommitDate": "2024-01-31T14:11:19+00:00"
+  },
+  {
     "kind": "reference-data--ReasonTripType:1.0.0",
     "Key": "ReasonTripType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ReasonTripType.1.0.0.json",
     "LastCommitDate": "2021-12-06T11:34:44+01:00"
+  },
+  {
+    "kind": "reference-data--ReportingPeriod:1.0.0",
+    "Key": "ReportingPeriod.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ReportingPeriod.1.0.0.json",
+    "LastCommitDate": "2024-01-31T14:11:19+00:00"
   },
   {
     "kind": "reference-data--RepresentationRole:1.0.0",
@@ -1998,6 +2082,12 @@
     "LastCommitDate": "2021-07-30T08:33:57+02:00"
   },
   {
+    "kind": "reference-data--TestApprovalStatus:1.0.0",
+    "Key": "TestApprovalStatus.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TestApprovalStatus.1.0.0.json",
+    "LastCommitDate": "2024-01-29T19:18:55+00:00"
+  },
+  {
     "kind": "reference-data--TestSubType:1.0.0",
     "Key": "TestSubType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/TestSubType.1.0.0.json",
@@ -2152,6 +2242,12 @@
     "Key": "VerticalMeasurementType.1.0.2",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementType.1.0.2.json",
     "LastCommitDate": "2023-10-19T09:27:07+00:00"
+  },
+  {
+    "kind": "reference-data--VolumeFlowMeasurementType:1.0.0",
+    "Key": "VolumeFlowMeasurementType.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VolumeFlowMeasurementType.1.0.0.json",
+    "LastCommitDate": "2024-01-30T08:51:10+00:00"
   },
   {
     "kind": "reference-data--WeatherType:1.0.0",

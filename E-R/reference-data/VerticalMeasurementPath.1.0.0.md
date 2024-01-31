@@ -122,8 +122,8 @@ The type of vertical distance of a point in a well relative to a defined referen
 # Reference Values for VerticalMeasurementPath.1.0.1
 
 * **Note:** The example records refer to a newer schema version VerticalMeasurementPath.1.0.1.
-* Status: Unknown
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Well Depth Measurement Type**"
   * [PPDM Association "Well_Depth_Measurement_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Depth_Measurement_Type)
 * The table below shows all 6 values in the reference-values repository's manifest.

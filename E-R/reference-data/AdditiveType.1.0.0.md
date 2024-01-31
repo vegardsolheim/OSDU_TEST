@@ -132,8 +132,8 @@ Items added to cement slurry or cement spacers, washes and fluids
 # Reference Values for AdditiveType.1.0.1
 
 * **Note:** The example records refer to a newer schema version AdditiveType.1.0.1.
-* Status: Unknown
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Additive Type**", PPDM Table Name "**R_ADDITIVE_TYPE**"
   * [PPDM Association "Additive_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Additive_Type)
   * [Additional External Reference oil-gas-reference-materials.html](https://ihsmarkit.com/products/oil-gas-reference-materials.html)

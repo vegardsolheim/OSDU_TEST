@@ -103,9 +103,9 @@
 |Record `id` | Date | Change Note | Superseded by Name |
 |---|---|---|---|
 |Axial|2023-11-27|Suggestion to use the superseded value|VerticalToBorehole|
-|AxialPerpendicular|2023-11-27|Suggestion to use the superseded values|VerticalToBedding|
-|Horizontal|2023-11-27|Suggestion to use the superseded values|HorizontalToBedding|
-|Vertical|2023-11-27|Suggestion to use the superseded values|VerticalToBedding|
+|AxialPerpendicular|2023-11-27|Suggestion to use the superseded values|VerticalToBedding|VerticalToBorehole|
+|Horizontal|2023-11-27|Suggestion to use the superseded values|HorizontalToBedding| HorizontalToBorehole|
+|Vertical|2023-11-27|Suggestion to use the superseded values|VerticalToBedding|VerticalToBorehole|
 
 [Back to TOC](#TOC)
 

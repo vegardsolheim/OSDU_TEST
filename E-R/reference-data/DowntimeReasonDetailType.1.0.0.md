@@ -158,7 +158,7 @@ Identifies the "Why" condition of the downtime event; i.e. why did it occur? The
 |COMPLY_TEST|COMPLY_TEST|COMPLY_TEST|-|Compliance Testing|COMPLY_TEST|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
 |CONFORM_INJ|CONFORM_INJ|CONFORM_INJ|-|Conformance - Injector|CONFORM_INJ|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
 |CONFORM_PROD|CONFORM_PROD|CONFORM_PROD|-|Conformance - Producer|CONFORM_PROD|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|CONSTUCT_SIMOPS|CONSTUCT_SIMOPS|CONSTUCT_SIMOPS|-|Construction Activity (Simops)|CONSTUCT_SIMOPS|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|CONSTRUCT_SIMOPS|CONSTRUCT_SIMOPS|CONSTRUCT_SIMOPS|-|Construction Activity (Simops)|CONSTRUCT_SIMOPS|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 9ddf8d3f.|2024-01-31T14:11:19+00:00|
 |CONTRACT_MARKET|CONTRACT_MARKET|CONTRACT_MARKET|-|Contractual / Market|CONTRACT_MARKET|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
 |CORROSION|CORROSION|CORROSION|-|Corrosion|CORROSION|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
 |DIAG_SURVEY|DIAG_SURVEY|DIAG_SURVEY|-|Other Diagnostics / Surveys|DIAG_SURVEY|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
@@ -166,7 +166,7 @@ Identifies the "Why" condition of the downtime event; i.e. why did it occur? The
 |ENVIRONMENT|ENVIRONMENT|ENVIRONMENT|-|Environment|ENVIRONMENT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
 |EQUIP_INSPECT|EQUIP_INSPECT|EQUIP_INSPECT|-|Proactive Equip Inspection / Replacement|EQUIP_INSPECT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
 |ESD|ESD|ESD|-|Emergency Shut Down (ESD)|ESD|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|EXCESS_CONTAM|EXCESS_CONTAM|EXCESS_CONTAM|-|Excess contaminat levels (CO2, H2S, Hg)|EXCESS_CONTAM|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|EXCESS_CONTAM|EXCESS_CONTAM|EXCESS_CONTAM|-|Excess contaminant levels (CO2, H2S, Hg)|EXCESS_CONTAM|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 9ddf8d3f.|2024-01-31T14:11:19+00:00|
 |EXPORT_STORAGE|EXPORT_STORAGE|EXPORT_STORAGE|-|Export &amp; Storage System - Pumps, Pipelines, Tanks|EXPORT_STORAGE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
 |FILL|FILL|FILL|-|Depth / Fill|FILL|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
 |FISH|FISH|FISH|-|Fish|FISH|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
