@@ -1782,6 +1782,12 @@
     "LastCommitDate": "2021-12-08T19:13:29+01:00"
   },
   {
+    "kind": "reference-data--SeismicAttributeType:1.1.0",
+    "Key": "SeismicAttributeType.1.1.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SeismicAttributeType.1.1.0.json",
+    "LastCommitDate": "2024-01-31T06:56:00+00:00"
+  },
+  {
     "kind": "reference-data--SeismicBinGridType:1.0.0",
     "Key": "SeismicBinGridType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SeismicBinGridType.1.0.0.json",
