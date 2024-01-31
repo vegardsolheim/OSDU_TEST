@@ -1,0 +1,311 @@
+{
+  "id": "namespace:master-data--BusinessDecision:OIIP.InitialCase-6ae244cd-3e28-467f-8a1a-0b1e4a075a63",
+  "kind": "osdu:wks:master-data--BusinessDecision:1.0.0",
+  "version": 1562067689929332,
+  "acl": {
+    "owners": [
+      "someone@company.com"
+    ],
+    "viewers": [
+      "someone@company.com"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "Example legaltags"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
+  },
+  "tags": {
+    "NameOfKey": "String value"
+  },
+  "createTime": "2023-10-18T11:46:20.163Z",
+  "createUser": "some-user@some-company-cloud.com",
+  "modifyTime": "2020-12-16T11:52:24.477Z",
+  "modifyUser": "some-user@some-company-cloud.com",
+  "ancestry": {
+    "parents": []
+  },
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "ProjectSpecifications[0].ProjectSpecificationQuantity",
+        "Parameters[0].DataQuantityParameter"
+      ]
+    }
+  ],
+  "data": {
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
+    "ResourceHostRegionIDs": [
+      "namespace:reference-data--OSDURegion:AWSEastUSA:"
+    ],
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
+    "Source": "Example Data Source",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "Name": "DHICOV_NorthAmericaGOM_InitialCase",
+    "NameAliases": [
+      {
+        "AliasName": "Example AliasName",
+        "AliasNameTypeID": "namespace:reference-data--AliasNameType:RegulatoryIdentifier:",
+        "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
+      }
+    ],
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "namespace:master-data--GeoPoliticalEntity:SomeUniqueGeoPoliticalEntityID:",
+        "GeoTypeID": "namespace:reference-data--GeoPoliticalEntityType:Area:"
+      },
+      {
+        "BasinID": "namespace:master-data--Basin:SomeUniqueBasinID:",
+        "GeoTypeID": "namespace:reference-data--BasinType:ArcWrenchOceanContinent:"
+      },
+      {
+        "FieldID": "namespace:master-data--Field:SomeUniqueFieldID:",
+        "GeoTypeID": "Field"
+      },
+      {
+        "PlayID": "namespace:master-data--Play:SomeUniquePlayID:",
+        "GeoTypeID": "namespace:reference-data--PlayType:CarbonCaptureAndStorage:"
+      },
+      {
+        "ProspectID": "namespace:master-data--Prospect:SomeUniqueProspectID:",
+        "GeoTypeID": "namespace:reference-data--ProspectType:Structural.Anticline:"
+      }
+    ],
+    "ProjectID": "Project Delta",
+    "ProjectName": "OIIP.InitialCase",
+    "Purpose": "Farm-In Decision",
+    "ProjectBeginDate": "2020-02-13T09:13:15.55Z",
+    "ProjectEndDate": "2020-02-13T09:13:15.55Z",
+    "Operator": "namespace:master-data--Organisation:OperatorGreen:",
+    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:OIIP.InitialCase:",
+    "ParentProjectID": "namespace:master-data--AnyMasterData:SomeUniqueAnyMasterDataID:",
+    "Parameters": [
+      {
+        "Title": "External-DataPackage-As-GeoLabelSet",
+        "Selection": "Data package as provided by Operator Blue",
+        "DataObjectParameter": "namespace:work-product-component--GeoLabelSet:WPC_GeoLabels_04Dec23_Delta:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "External-ReservoirEstimatedVolumes",
+        "Selection": "ReservoirEstimatedVolumes as provided by Operator Blue",
+        "DataObjectParameter": "namespace:work-product-component--ReservoirEstimatedVolumes:WPC_ReservoirEstimatedVolumes_04Dec23_Delta:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "Internal-DataPackage-As-GeoLabelSet",
+        "Selection": "Opportunity evaluation by Operator Green",
+        "DataObjectParameter": "namespace:work-product-component--GeoLabelSet:WPC_GeoLabels_05Dec23_Delta:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "Internal-ReservoirEstimatedVolumes",
+        "Selection": "ReservoirEstimatedVolumes as estimated by Operator Green",
+        "DataObjectParameter": "namespace:work-product-component--ReservoirEstimatedVolumes:WPC_ReservoirEstimatedVolumes_05Dec23_Delta:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "OIIP-Volumes-Expectations (low)",
+        "Selection": "Estimated by Operator Green",
+        "DataQuantityParameter": 304604800.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:bbl:"
+      },
+      {
+        "Title": "OIIP-Volumes-Expectations (mid)",
+        "Selection": "Estimated by Operator Green",
+        "DataQuantityParameter": 234604829.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:bbl:"
+      },
+      {
+        "Title": "OIIP-Volumes-Expectations (high)",
+        "Selection": "Estimated by Operator Green",
+        "DataQuantityParameter": 494604830,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:bbl:"
+      },
+      {
+        "Title": "OIIP-Volumes-Confidence",
+        "Selection": "Confidence is high",
+        "DataObjectParameter": "namespace:reference-data--SubjectiveClassificationRating:Confidence.Confident:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+      }
+    ],
+    "ActivityStates": [
+      {
+        "EffectiveDateTime": "2023-12-13T09:13:15.55Z",
+        "TerminationDateTime": "2023-12-13T09:13:15.55Z",
+        "ActivityStatusID": "namespace:reference-data--ActivityStatus:Completed:",
+        "Remark": "Example Remark"
+      }
+    ],
+    "LastActivityState": {
+      "EffectiveDateTime": "2023-12-13T09:13:15.55Z",
+      "TerminationDateTime": "2023-12-13T09:13:15.55Z",
+      "ActivityStatusID": "namespace:reference-data--ActivityStatus:Completed:",
+      "Remark": "Example Remark"
+    },
+    "RiskAssessmentDocument": "namespace:work-product-component--Document:Document-9f10b936-4671-42dd-891a-6b4f851d1622:",
+    "RiskIDs": [
+      "namespace:master-data--Risk:SomeUniqueRiskID:"
+    ],
+    "ApprovalStatusID": "namespace:reference-data--DecisionApprovalStatus:Approved:",
+    "DecisionLevelID": "namespace:reference-data--DecisionLevel:ManagementAuthority3:",
+    "DecisionDueDate": "2023-12-13",
+    "DecisionDate": "2023-12-13",
+    "Contributors": [
+      {
+        "UserProfileID": "namespace:master-data--UserProfile:SergioSME:"
+      },
+      {
+        "UserProfileID": "namespace:master-data--UserProfile:LindaSeniorPrincipal:"
+      }
+    ],
+    "DecisionOwners": [
+      {
+        "UserProfileID": "namespace:master-data--UserProfile:CharlesDecisionOwner:"
+      }
+    ],
+    "DecisionMakers": [
+      {
+        "UserProfileID": "namespace:master-data--UserProfile:PauleExecutiveSponsor:"
+      }
+    ],
+    "DecisionQualities": {
+      "AppropriateFrame": {
+        "EvidenceAsText": "Operator Blue",
+        "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "Remarks": [
+          {
+            "RemarkSequenceNumber": 1,
+            "Remark": "Example Remark",
+            "RemarkSource": "Example Remark Source",
+            "RemarkDate": "2020-02-13"
+          }
+        ],
+        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
+      },
+      "DoableAlternatives": [
+        {
+          "SequenceNumber": 0,
+          "Triggers": [
+            {
+              "Condition": "Example Condition",
+              "Remarks": [
+                {
+                  "RemarkSequenceNumber": 1,
+                  "Remark": "Example Remark",
+                  "RemarkSource": "Example Remark Source",
+                  "RemarkDate": "2020-02-13"
+                }
+              ],
+              "WorkflowIDs": [
+                "namespace:master-data--ActivityTemplate:SomeUniqueActivityTemplateID:"
+              ]
+            }
+          ],
+          "EvidenceAsText": "Example Evidence as Text",
+          "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+          "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+          "Remarks": [
+            {
+              "RemarkSequenceNumber": 1,
+              "Remark": "Example Remark",
+              "RemarkSource": "Example Remark Source",
+              "RemarkDate": "2020-02-13"
+            }
+          ],
+          "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
+        }
+      ],
+      "InformationReliability": {
+        "EvidenceAsText": "Example Evidence as Text",
+        "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "Remarks": [
+          {
+            "RemarkSequenceNumber": 1,
+            "Remark": "Example Remark",
+            "RemarkSource": "Example Remark Source",
+            "RemarkDate": "2020-02-13"
+          }
+        ],
+        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
+      },
+      "TradeOffAnalysis": {
+        "EvidenceAsText": "Example Evidence as Text",
+        "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "Remarks": [
+          {
+            "RemarkSequenceNumber": 1,
+            "Remark": "Example Remark",
+            "RemarkSource": "Example Remark Source",
+            "RemarkDate": "2020-02-13"
+          }
+        ],
+        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
+      },
+      "ReasoningCorrectness": {
+        "EvidenceAsText": "Criteria as TEXT (FILL ME OUT)",
+        "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "Remarks": [
+          {
+            "RemarkSequenceNumber": 1,
+            "Remark": "Example Remark",
+            "RemarkSource": "Example Remark Source",
+            "RemarkDate": "2020-02-13"
+          }
+        ],
+        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
+      },
+      "CommitmentToAction": {
+        "EvidenceAsText": "Example Evidence as Text",
+        "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "Remarks": [
+          {
+            "RemarkSequenceNumber": 1,
+            "Remark": "Example Remark",
+            "RemarkSource": "Example Remark Source",
+            "RemarkDate": "2020-02-13"
+          }
+        ],
+        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
+      }
+    },
+    "Remarks": [
+      {
+        "RemarkSequenceNumber": 1,
+        "Remark": "The opportunity evaluation team has evaluated both the Operator Blue and Operator Green's view based on provided properties and existent analogues. It has been decided that Operator Green's in place volumes provide a better volumetric ranges to cover the subsurface uncertainties",
+        "RemarkSource": "DecisionOwner",
+        "RemarkDate": "2023-02-13"
+      }
+    ],
+    "SelectedAlternativeSequenceNumber": 0,
+    "PriorActivityIDs": [
+      "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:"
+    ],
+    "ExtensionProperties": {}
+  }
+}

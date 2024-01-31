@@ -3,3 +3,157 @@
 [[_TOC_]]
 
 # Farm-In
+
+## Background Information
+
+### Use Case
+
+There are two main players, the current _"Operator Blue"_ offering data about a farm-in opportunity and the _"Operator Green"_,
+evaluating it.
+
+* There is a farm-in opportunity, which is represented by project with code name "Delta".
+* The current Operator Blue has provided a data package to interested companies, including reservoir properties, indicating
+  the uncertainty ranges (low, mid, high) for Net to Gross ratio and Porosity
+    * Operator Blue’s reservoir properties have been captured as GeoLabels (WPC_GeoLabels_04Dec23_Delta)
+* However, Operator Green is a partner in an adjacent block and decides to use a different range of reservoir properties
+    * Operator Green’s reservoir properties have been captured as GeoLabels (WPC_GeoLabels_05Dec23_Delta)
+* Based on the input parameters, Operator Green has calculated the Oil Initially In Place (low, mid, high) for two cases:
+    * Operator Blue’s view à Estimated Volumes have been stored using WPC ReservoirEstimatedVolumes (
+      ReservoirEstimatedVolumes_04Dec23_Delta)
+    * Operator Green’s view à Estimated Volumes have been stored using WPC ReservoirEstimatedVolumes    (
+      ReservoirEstimatedVolumes_05Dec23_Delta)
+
+### Technical Decision
+
+* Includes a review and assurance (by a TA1) to decide which OIIP scenario should be used, the Operator Blue’s or
+  Operator Green’s
+
+The basis for the decision is provided by [GeoLabelSets](../../../../E-R/work-product-component/GeoLabelSet.1.0.0.md) 
+(see also [WorkedExamples for GeoLabelSets](../../ReservoirManagement/GeoLabels/README.md)).
+
+![BasisOfDecision.png](images/BasisOfDecision.png)
+
+The [BusinessDecision](../../../../E-R/master-data/BusinessDecision.1.0.0.md) record lists the data references as
+parameters together with the approved expectations.
+
+<details>
+
+<summary markdown="span">Farm-In Decision Data references</summary>
+
+<OsduImportJSON>[Full BusinessDecision example record for Farm-In case](master-data/FarmIn-Delta.json#only.data.Parameters[])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "External-DataPackage-As-GeoLabelSet",
+        "Selection": "Data package as provided by Operator Blue",
+        "DataObjectParameter": "namespace:work-product-component--GeoLabelSet:WPC_GeoLabels_04Dec23_Delta:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "External-ReservoirEstimatedVolumes",
+        "Selection": "ReservoirEstimatedVolumes as provided by Operator Blue",
+        "DataObjectParameter": "namespace:work-product-component--ReservoirEstimatedVolumes:WPC_ReservoirEstimatedVolumes_04Dec23_Delta:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "Internal-DataPackage-As-GeoLabelSet",
+        "Selection": "Opportunity evaluation by Operator Green",
+        "DataObjectParameter": "namespace:work-product-component--GeoLabelSet:WPC_GeoLabels_05Dec23_Delta:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "Internal-ReservoirEstimatedVolumes",
+        "Selection": "ReservoirEstimatedVolumes as estimated by Operator Green",
+        "DataObjectParameter": "namespace:work-product-component--ReservoirEstimatedVolumes:WPC_ReservoirEstimatedVolumes_05Dec23_Delta:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "OIIP-Volumes-Expectations (low)",
+        "Selection": "Estimated by Operator Green",
+        "DataQuantityParameter": 304604800.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:bbl:"
+      },
+      {
+        "Title": "OIIP-Volumes-Expectations (mid)",
+        "Selection": "Estimated by Operator Green",
+        "DataQuantityParameter": 234604829.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:bbl:"
+      },
+      {
+        "Title": "OIIP-Volumes-Expectations (high)",
+        "Selection": "Estimated by Operator Green",
+        "DataQuantityParameter": 494604830,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:bbl:"
+      },
+      {
+        "Title": "OIIP-Volumes-Confidence",
+        "Selection": "Confidence is high",
+        "DataObjectParameter": "namespace:reference-data--SubjectiveClassificationRating:Confidence.Confident:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+---
+
+## Discussion
+
+What we would like to test and get your views on:
+
+* Pointing the different schemas e.g. technical decision to WPCs where e.g. the properties and estimated volumes are
+  captured.
+* Dealing with multiple scenarios reflecting uncertainties (low, mid, high) e.g. "Operator Blue View's OIIP" and "
+  Operator Green's OIIP" **Answer:** Stored in separate `data.Parameter[]` elements in the same decision record.
+* At what level should the assurance take place? At the activity level? At the object data level? **Open Question**
+* We have two scenarios (Operator Blue View and Operator Green's) - do we combine them into one activity model or split?
+  **Answer:** Stored in separate `data.Parameter[]` elements in the same decision record.
+* Where is the actual decision "title or name" and "description" captured:
+    * Example of a Technical Decision "title or name": Endorse the L-M-H Volumetric range for the "Delta" Farm in
+      opportunity, based on Operator Blue's data and Operator Green due diligence? **Answer**: In `data.Parameter[]`
+      elements, which are defined/prescribed in ActivityTemplate.
+    * Example of a Technical Decision "description": The opportunity evaluation team has evaluated both the Operator
+      Blue and Operator Green's view based on provided properties and existent analogues. It has been decided that
+      Operator Green's in place volumes provide a better volumetric ranges to cover the subsurface uncertainties. *
+      *Answer:** Currently in `data.Remarks[]` see below.
+
+<details>
+
+<summary markdown="span">Farm-In Decision Note as Remarks[]</summary>
+
+<OsduImportJSON>[Full BusinessDecision example record for Farm-In case](master-data/FarmIn-Delta.json#only.data.Remarks[])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Remarks": [
+      {
+        "RemarkSequenceNumber": 1,
+        "Remark": "The opportunity evaluation team has evaluated both the Operator Blue and Operator Green's view based on provided properties and existent analogues. It has been decided that Operator Green's in place volumes provide a better volumetric ranges to cover the subsurface uncertainties",
+        "RemarkSource": "DecisionOwner",
+        "RemarkDate": "2023-02-13"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+---
+
+[&rarr; Back to TOC](#TOC)
