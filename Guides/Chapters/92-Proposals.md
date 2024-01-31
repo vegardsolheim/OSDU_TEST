@@ -367,7 +367,7 @@ at [here](../../E-R/abstract/AbstractProject.1.0.0.md#table-of-abstractproject-p
   OSDU Forum Member GitLab).
 
 Data types such as [`master-data--Well`](../../E-R/master-data/Well.1.3.0.md)
-and [`master-data--Wellbore`](../../E-R/master-data/Wellbore.1.5.0.md)
+and [`master-data--Wellbore`](../../E-R/master-data/Wellbore.1.5.1.md)
 are of well-known master-data Group Type in OSDU. They are often used in a shared context for interoperability with
 other data types across multiple domains. Some domains may have a requirement to create domain-specific data types that
 extend the definition of an existing data type in a specific functional area without necessarily having to modify the
@@ -1101,14 +1101,14 @@ The figure below shows an example.
 
 ![Proposal.IncludedFragments.png](Illustrations/92/Proposal.IncludedFragments.png)
 
-The example above shows the result of a proposal derived from an existing schema, here using the schema composer with 
+The example above shows the result of a proposal derived from an existing schema, here using the schema composer with
 user interface
 
 ```shell
 python OsduSchemaComposer.py -app
 ```
 
-and running menu "Proposals" with option "Create new version proposal from an existing schema" with 
+and running menu "Proposals" with option "Create new version proposal from an existing schema" with
 
 > * Group Type: master-data
 > * Entity Name and Version: Wellbore.1.0.0

@@ -233,7 +233,7 @@ A planned evaluation on a drilling operation
 |data.ReservoirEvaluations[].DepthPerforationBase| |number|optional|Depth Perforation Base|Perforation Base Depth for the DST to run through. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirEvaluations[].TestTimeDuration| |number|optional|Test Time Duration|Planned test duration|(No pattern)|(No format)|UOM:time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirEvaluations[].TestIntervalLength| |number|optional|Test Interval Length|Planned test length|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellboreID<br> &rarr; [Wellbore](Wellbore.1.5.0.md)| |string|required|Wellbore ID|Identifier of the planned Wellbore|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.5.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellboreID<br> &rarr; [Wellbore](Wellbore.1.5.1.md)| |string|required|Wellbore ID|Identifier of the planned Wellbore|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.5.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

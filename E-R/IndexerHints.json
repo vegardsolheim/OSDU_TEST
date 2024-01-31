@@ -2077,6 +2077,23 @@
     "data.HistoricalInterests[]": "object",
     "data.WellboreCosts[]": "nested"
   },
+  "osdu:wks:master-data--Wellbore:1.5.1": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.FacilityOperators[]": "nested",
+    "data.FacilityNameAliases[]": "object",
+    "data.FacilityStates[]": "nested",
+    "data.FacilityEvents[]": "nested",
+    "data.FacilitySpecifications[]": "flattened",
+    "data.VerticalMeasurements[]": "nested",
+    "data.DrillingReasons[]": "object",
+    "data.HistoricalInterests[]": "object",
+    "data.WellboreCosts[]": "nested"
+  },
   "osdu:wks:master-data--WellboreArchitecture:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -5879,6 +5896,17 @@
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened",
     "data.Curves[]": "nested"
+  },
+  "osdu:wks:work-product-component--WellMAASP:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.Remarks[]": "object"
   },
   "osdu:wks:work-product-component--WellOperationsReport:2.0.0": {
     "data.Artefacts[]": "flattened",

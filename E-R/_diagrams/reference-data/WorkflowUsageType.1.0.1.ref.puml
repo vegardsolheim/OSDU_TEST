@@ -570,6 +570,10 @@ WellLog  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 WellLog  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 WellLog  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 WellLog  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+WellMAASP  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+WellMAASP  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+WellMAASP  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+WellMAASP  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage

@@ -176,7 +176,7 @@ The diagram above tells multiple stories:
        cassette is known to contain a LAS file, or, work-product-component--SeismicTraceData if the tape reels contain
        a seismic dataset. Often it is possible to relate the work-product-component to the logical 'parent' master-data.
        This is indicated in the example by the relationship to
-       [master-data--Wellbore](../../E-R/master-data/Wellbore.1.5.0.md).
+       [master-data--Wellbore](../../E-R/master-data/Wellbore.1.5.1.md).
 
 At this point, data are still not digitally accessible online. Once such a placeholder work-product-component attracted
 the interest of a prospective consumer, the dataset can be requested for loading and parsing.
