@@ -28,7 +28,7 @@ evaluating it.
 * Includes a review and assurance (by a TA1) to decide which OIIP scenario should be used, the Operator Blue’s or
   Operator Green’s
 
-The basis for the decision is provided by [GeoLabelSets](../../../../E-R/work-product-component/GeoLabelSet.1.0.0.md) 
+The basis for the decision is provided by [GeoLabelSets](../../../../E-R/work-product-component/GeoLabelSet.1.0.0.md)
 (see also [WorkedExamples for GeoLabelSets](../../ReservoirManagement/GeoLabels/README.md)).
 
 ![BasisOfDecision.png](images/BasisOfDecision.png)
@@ -129,25 +129,18 @@ What we would like to test and get your views on:
     * Example of a Technical Decision "description": The opportunity evaluation team has evaluated both the Operator
       Blue and Operator Green's view based on provided properties and existent analogues. It has been decided that
       Operator Green's in place volumes provide a better volumetric ranges to cover the subsurface uncertainties. *
-      *Answer:** Currently in `data.Remarks[]` see below.
+      *Answer:** Currently in `data.DecisionSummary` see below.
 
 <details>
 
-<summary markdown="span">Farm-In Decision Note as Remarks[]</summary>
+<summary markdown="span">Farm-In Decision Note in DecisionSummary</summary>
 
-<OsduImportJSON>[Full BusinessDecision example record for Farm-In case](master-data/FarmIn-Delta.json#only.data.Remarks[])</OsduImportJSON>
+<OsduImportJSON>[Full BusinessDecision example record for Farm-In case](master-data/FarmIn-Delta.json#only.data.DecisionSummary)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "Remarks": [
-      {
-        "RemarkSequenceNumber": 1,
-        "Remark": "The opportunity evaluation team has evaluated both the Operator Blue and Operator Green's view based on provided properties and existent analogues. It has been decided that Operator Green's in place volumes provide a better volumetric ranges to cover the subsurface uncertainties",
-        "RemarkSource": "DecisionOwner",
-        "RemarkDate": "2023-02-13"
-      }
-    ]
+    "DecisionSummary": "The opportunity evaluation team has evaluated both the Operator Blue and Operator Green's view based on provided properties and existent analogues. It has been decided that Operator Green's in place volumes provide a better volumetric ranges to cover the subsurface uncertainties"
   }
 }
 ```

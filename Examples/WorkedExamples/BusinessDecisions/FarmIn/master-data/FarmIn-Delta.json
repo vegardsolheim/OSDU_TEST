@@ -169,6 +169,7 @@
     ],
     "ApprovalStatusID": "namespace:reference-data--DecisionApprovalStatus:Approved:",
     "DecisionLevelID": "namespace:reference-data--DecisionLevel:ManagementAuthority3:",
+    "DecisionSummary": "The opportunity evaluation team has evaluated both the Operator Blue and Operator Green's view based on provided properties and existent analogues. It has been decided that Operator Green's in place volumes provide a better volumetric ranges to cover the subsurface uncertainties",
     "DecisionDueDate": "2023-12-13",
     "DecisionDate": "2023-12-13",
     "Contributors": [
