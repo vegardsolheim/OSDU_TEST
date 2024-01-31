@@ -1,0 +1,6 @@
+{
+  "{{NAMESPACE}}:reference-data--SeismicAttributeType:Seismic:": {
+    "MigrateToKind": "osdu:wks:reference-data--SeismicDomainType:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicDomainType:Time:"
+  }
+}

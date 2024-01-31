@@ -550,6 +550,9 @@
   "osdu:wks:reference-data--SectionType:1.0.1": [
     "osdu:wks:reference-data--SectionType:1.0.0"
   ],
+  "osdu:wks:reference-data--SeismicAttributeType:1.1.0": [
+    "osdu:wks:reference-data--SeismicAttributeType:1.0.0"
+  ],
   "osdu:wks:reference-data--SeismicEnergySourceType:1.0.1": [
     "osdu:wks:reference-data--SeismicEnergySourceType:1.0.0"
   ],
