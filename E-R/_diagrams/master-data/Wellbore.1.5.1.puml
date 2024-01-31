@@ -1,0 +1,186 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "Wellbore Outgoing Relationships View" <<rectangle>>
+{
+class "<size:36>Wellbore</size>" as Wellbore <<master-data>>
+class "Basin" <<master-data>>
+abstract "GeoContexts[]" <<nested array>>
+"Wellbore" *-- "*" "GeoContexts[]"
+"GeoContexts[]" --> "1" "Basin" : "BasinID"
+class "Field" <<master-data>>
+"GeoContexts[]" --> "1" "Field" : "FieldID"
+class "GeoPoliticalEntity" <<master-data>>
+"GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "Organisation" <<master-data>>
+"Wellbore" --> "1" "Organisation" : "CurrentOperatorID\nDataSourceOrganisationID\nInitialOperatorID"
+abstract "FacilityOperators[]" <<nested array>>
+"Wellbore" *-- "*" "FacilityOperators[]"
+"FacilityOperators[]" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
+abstract "NameAliases[]" <<nested array>>
+"Wellbore" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+abstract "TechnicalAssurances[]" <<nested array>>
+"Wellbore" *-- "*" "TechnicalAssurances[]"
+abstract "Reviewers[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "Reviewers[]"
+"Reviewers[]" --> "1" "Organisation" : "OrganisationID"
+class "Play" <<master-data>>
+"GeoContexts[]" --> "1" "Play" : "PlayID"
+class "Prospect" <<master-data>>
+"GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "Rig" <<master-data>>
+"Wellbore" --> "1" "Rig" : "RigID"
+abstract "VerticalMeasurements[]" <<nested array>>
+"Wellbore" *-- "*" "VerticalMeasurements[]"
+"VerticalMeasurements[]" --> "1" "Rig" : "VerticalReferenceEntityID"
+class "Well" <<master-data>>
+"VerticalMeasurements[]" --> "1" "Well" : "VerticalReferenceEntityID"
+"Wellbore" --> "1" "Well" : "WellID"
+class "Wellbore" <<master-data>>
+"Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
+"VerticalMeasurements[]" --> "1" "Wellbore" : "VerticalReferenceEntityID"
+class "DataQuality" <<work-product-component>>
+abstract "AcceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "AcceptableUsage[]"
+"AcceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+abstract "UnacceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
+"UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+class "WellboreTrajectory" <<work-product-component>>
+"Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"
+"VerticalMeasurements[]" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.BusinessIntentionID" → WellBusinessIntention
+"data.ConditionID" → WellCondition
+==
+"data.DrillingReasons[].DrillingReasonTypeID" → DrillingReasonType
+"data.DrillingReasons[].LaheeClassID" → LaheeClass
+==
+"data.FacilityEvents[].FacilityEventTypeID" → FacilityEventType
+==
+"data.FacilitySpecifications[].ParameterTypeID" → ParameterType
+"data.FacilitySpecifications[].UnitOfMeasureID" → UnitOfMeasure
+==
+"data.FacilityStates[].FacilityStateTypeID" → FacilityStateType
+==
+"data.FacilityTypeID" → FacilityType
+"data.FluidDirectionID" → WellFluidDirection
+==
+"data.GeoContexts[].GeoTypeID" → BasinType
+"data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
+"data.GeoContexts[].GeoTypeID" → PlayType
+"data.GeoContexts[].GeoTypeID" → ProspectType
+==
+"data.GeographicBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
+==
+"data.GeographicBottomHoleLocation.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
+"data.GeographicBottomHoleLocation.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
+"data.GeographicBottomHoleLocation.SpatialGeometryTypeID" → SpatialGeometryType
+"data.GeographicBottomHoleLocation.SpatialParameterTypeID" → SpatialParameterType
+==
+"data.HistoricalInterests[].InterestTypeID" → WellInterestType
+==
+"data.InterestTypeID" → WellInterestType
+==
+"data.NameAliases[].AliasNameTypeID" → AliasNameType
+"data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
+==
+"data.OperatingEnvironmentID" → OperatingEnvironment
+"data.OutcomeID" → WellBusinessIntentionOutcome
+"data.PrimaryMaterialID" → MaterialType
+"data.PrimaryProductTypeID" → WellProductType
+==
+"data.ProjectedBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
+==
+"data.ProjectedBottomHoleLocation.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
+"data.ProjectedBottomHoleLocation.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
+"data.ProjectedBottomHoleLocation.SpatialGeometryTypeID" → SpatialGeometryType
+"data.ProjectedBottomHoleLocation.SpatialParameterTypeID" → SpatialParameterType
+==
+"data.RoleID" → WellRole
+"data.SecondaryProductTypeID" → WellProductType
+"data.ShowProductTypeID" → WellProductType
+==
+"data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
+==
+"data.SpatialLocation.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
+"data.SpatialLocation.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
+"data.SpatialLocation.SpatialGeometryTypeID" → SpatialGeometryType
+"data.SpatialLocation.SpatialParameterTypeID" → SpatialParameterType
+==
+"data.StatusSummaryID" → WellStatusSummary
+"data.TargetFormation" → GeologicalFormation
+"data.TechnicalAssuranceTypeID" → TechnicalAssuranceType
+==
+"data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
+"data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
+"data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID" → WorkflowPersonaType
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage" → WorkflowUsageType
+"data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID" → WorkflowUsageType
+==
+"data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID" → DataGovernanceRoleType
+"data.TechnicalAssurances[].Reviewers[].RoleTypeID" → ContactRoleType
+"data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID" → WorkflowPersonaType
+==
+"data.TechnicalAssurances[].TechnicalAssuranceTypeID" → TechnicalAssuranceType
+==
+"data.TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
+"data.TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
+"data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID" → WorkflowPersonaType
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
+"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID" → WorkflowUsageType
+==
+"data.TertiaryProductTypeID" → WellProductType
+"data.TrajectoryTypeID" → WellboreTrajectoryType
+==
+"data.VerticalMeasurements[].VerticalCRSID" → CoordinateReferenceSystem
+"data.VerticalMeasurements[].VerticalMeasurementPathID" → VerticalMeasurementPath
+"data.VerticalMeasurements[].VerticalMeasurementSourceID" → VerticalMeasurementSource
+"data.VerticalMeasurements[].VerticalMeasurementTypeID" → VerticalMeasurementType
+"data.VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID" → UnitOfMeasure
+==
+"data.WellboreCosts[].ActivityTypeID" → WellActivityPhaseType
+"data.WellboreCosts[].ActivityTypeID" → WellActivityType
+==
+"data.WellboreReasonID" → WellboreReason
+"data.WellboreTrajectoryTypeID" → WellboreTrajectoryType
+}
+"Wellbore" .up.> "Reference Data Relationships"
+abstract "AbstractMaster" <<Abstraction>>
+"Wellbore" -right-|>  "AbstractMaster"
+}
+@enduml

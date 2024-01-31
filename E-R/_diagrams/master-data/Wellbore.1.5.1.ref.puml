@@ -1,0 +1,201 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "Wellbore Referenced-by View" <<rectangle>>
+{
+class "<size:48>Wellbore</size>" as Wellbore <<master-data>>
+left to right direction
+class "Wellbore" <<master-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+CementJob  →  VerticalMeasurement.VerticalReferenceEntityID
+Coring  →  VerticalMeasurement.VerticalReferenceEntityID
+FormationIntegrityTest  →  VerticalMeasurement.VerticalReferenceEntityID
+GravityMagneticAcquisitionSurvey  →  VerticalMeasurement.VerticalReferenceEntityID
+HoleSection  →  VerticalMeasurement.VerticalReferenceEntityID
+IsolatedInterval  →  VerticalMeasurement.VerticalReferenceEntityID
+PPFGDataset  →  VerticalMeasurement.VerticalReferenceEntityID
+PerforationInterval  →  VerticalMeasurement.VerticalReferenceEntityID
+PerforationJob  →  VerticalMeasurement.VerticalReferenceEntityID
+RockImage  →  VerticalMeasurement.VerticalReferenceEntityID
+RockSample  →  VerticalMeasurement.VerticalReferenceEntityID
+RockSampleAnalysis  →  VerticalMeasurement.VerticalReferenceEntityID
+Sample  →  VerticalMeasurement.VerticalReferenceEntityID
+SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalReferenceEntityID
+SurveyProgram  →  VerticalMeasurement.VerticalReferenceEntityID
+TubularAssembly  →  VerticalMeasurement.VerticalReferenceEntityID
+Well  →  VerticalMeasurements[].VerticalReferenceEntityID
+WellLicense  →  VerticalMeasurement.VerticalReferenceEntityID
+WellLog  →  SeismicReferenceElevation.VerticalReferenceEntityID
+WellLog  →  VerticalMeasurement.VerticalReferenceEntityID
+WellPlanningWellbore  →  VerticalMeasurement.VerticalReferenceEntityID
+Wellbore  →  VerticalMeasurements[].VerticalReferenceEntityID
+WellboreIntervalSet  →  VerticalMeasurement.VerticalReferenceEntityID
+WellboreMarkerSet  →  VerticalMeasurement.VerticalReferenceEntityID
+WellboreOpening  →  VerticalMeasurement.VerticalReferenceEntityID
+WellboreTrajectory  →  VerticalMeasurement.VerticalReferenceEntityID
+}
+abstract "AbstractWellLicenseStatus" <<abstract>> {
+WellLicense  →  LicenseStates[].WellboreID
+}
+abstract "AbstractWellLicenseViolation" <<abstract>> {
+WellLicense  →  LicenseViolations[].WellboreID
+}
+}
+package "master-data Entities" as MasterData <<frame>>
+{
+class "ActivityPlan" <<master-data>> {
+WellboreID
+}
+class "BHARun" <<master-data>> {
+WellboreID
+}
+class "CasingDesign" <<master-data>> {
+WellboreID
+}
+class "Coring" <<master-data>> {
+WellboreID
+}
+class "EvaluationPlan" <<master-data>> {
+WellboreID
+}
+class "FluidsProgram" <<master-data>> {
+WellboreID
+}
+class "GeometricTargetSet" <<master-data>> {
+WellboreID
+}
+class "HoleSection" <<master-data>> {
+WellboreID
+}
+class "IsolatedInterval" <<master-data>> {
+IsolatedIntervalBases[].WellboreID
+WellboreID
+}
+class "PerforationInterval" <<master-data>> {
+WellboreID
+}
+class "PerforationJob" <<master-data>> {
+WellboreID
+}
+class "Risk" <<master-data>> {
+WellboreID
+}
+class "RockSample" <<master-data>> {
+WellboreID
+}
+class "Sample" <<master-data>> {
+WellboreID
+}
+class "SeismicAcquisitionSurvey" <<master-data>> {
+ReceiverConfigurations[].WellboreID
+SourceConfigurations[].SourceWellboreID
+}
+class "SurveyProgram" <<master-data>> {
+SurveySections[].WellboreID
+WellboreID
+}
+class "TubularAssembly" <<master-data>> {
+ParentWellboreID
+}
+class "TubularComponent" <<master-data>> {
+ParentWellboreID
+}
+class "TubularExternalComponent" <<master-data>> {
+ParentWellboreID
+}
+class "TubularUmbilical" <<master-data>> {
+ParentWellboreID
+}
+class "WellActivityProgram" <<master-data>> {
+Phases[].WellboreID
+}
+class "WellLicense" <<master-data>> {
+ApprovedWellboreIDs[]
+}
+class "WellPlanningWellbore" <<master-data>> {
+WellboreID
+}
+class "Wellbore" <<master-data>> {
+KickOffWellbore
+}
+class "WellboreArchitecture" <<master-data>> {
+WellboreID
+}
+class "WellboreOpening" <<master-data>> {
+WellboreID
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "CementJob" <<work-product-component>> {
+WellboreID
+}
+class "FormationIntegrityTest" <<work-product-component>> {
+WellboreID
+}
+class "GeoLabelSet" <<work-product-component>> {
+LabelledEntityID
+}
+class "PPFGDataset" <<work-product-component>> {
+OffsetWellboreIDs[]
+WellboreID
+}
+class "RockImage" <<work-product-component>> {
+WellboreID
+}
+class "RockSampleAnalysis" <<work-product-component>> {
+WellboreID
+}
+class "SoilGasMonitoring" <<work-product-component>> {
+WellboreIDs[]
+}
+class "WellFluidsReport" <<work-product-component>> {
+WellboreID
+}
+class "WellLog" <<work-product-component>> {
+WellboreID
+}
+class "WellOperationsReport" <<work-product-component>> {
+OperationsActivity[].WellboreID
+WellboreID
+}
+class "WellboreIntervalSet" <<work-product-component>> {
+WellboreID
+}
+class "WellboreMarkerSet" <<work-product-component>> {
+WellboreID
+}
+class "WellboreTrajectory" <<work-product-component>> {
+WellboreID
+}
+}
+"Abstract" -->  "Wellbore"
+"MasterData" -->  "Wellbore"
+"WorkProductComponent" -->  "Wellbore"
+abstract "AbstractMaster" <<Abstraction>>
+"Wellbore" -right-|>  "AbstractMaster"
+}
+@enduml

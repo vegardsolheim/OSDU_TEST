@@ -590,6 +590,7 @@ VelocityModeling  →  NameAliases[].AliasNameTypeID
 VoidageGroupInterpretation  →  NameAliases[].AliasNameTypeID
 WellFluidsReport  →  NameAliases[].AliasNameTypeID
 WellLog  →  NameAliases[].AliasNameTypeID
+WellMAASP  →  NameAliases[].AliasNameTypeID
 WellOperationsReport  →  NameAliases[].AliasNameTypeID
 WellboreIntervalSet  →  NameAliases[].AliasNameTypeID
 WellboreMarkerSet  →  NameAliases[].AliasNameTypeID
