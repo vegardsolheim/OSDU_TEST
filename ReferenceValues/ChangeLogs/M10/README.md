@@ -179,8 +179,7 @@ Additional values have been added to support checkshots and time-depth curves re
 | `osdu:wks:reference-data--SeismicReceiverType:1.0.0`    | A catalog member defining a receiver type in seismic data acquisition.                                             | OPEN              | 6                   | [SeismicReceiverType.1.0.0.xlsx](../../Published/SeismicReceiverType.1.0.0.xlsx)       | [SeismicReceiverType.1.0.0.json](../../Manifests/reference-data/OPEN/SeismicReceiverType.1.0.0.json)       |
 | `osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0`  | The types of sorting orders for pre-stack seismic datasets. It describes the trace order of the persisted dataset. | OPEN              | 8                   | [SeismicTraceSortOrder.1.0.0.xlsx](../../Published/SeismicTraceSortOrder.1.0.0.xlsx)   | [SeismicTraceSortOrder.1.0.0.json](../../Manifests/reference-data/OPEN/SeismicTraceSortOrder.1.0.0.json)   |
 
-In addition, new reference values were added to LOCAL governance 
-[`osdu:wks:reference-data--SeismicAttributeType:1.0.0`](../../Manifests/reference-data/LOCAL/SeismicAttributeType.1.0.0.json): 
+In addition, new reference values were added to LOCAL governance `osdu:wks:reference-data--SeismicAttributeType:1.0.0`: 
 * `AcousticImpedance`,
 * `ElasticImpedance`, 
 * `VpVsRatio`, 
