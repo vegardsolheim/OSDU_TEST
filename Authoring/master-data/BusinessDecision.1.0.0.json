@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/BusinessDecision.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "BusinessDecision",
@@ -81,6 +81,11 @@
           "description": "The actual date when the decision was taken.",
           "format": "date",
           "x-osdu-frame-of-reference": "DateTime"
+        },
+        "DecisionSummary": {
+          "type": "string",
+          "title": "Decision Summary",
+          "description": "A text summarizing decision highlights and the reasoning behind the decision."
         },
         "Contributors": {
           "type": "array",

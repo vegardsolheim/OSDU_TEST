@@ -140,7 +140,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--ArtificialLiftType](../../E-R/reference-data/ArtificialLiftType.1.0.0.md)
 <a name="Assessed-Decision-Quality"></a>
 * **Assessed Decision Quality**<br>
-  (OSDU entity type **AssessedDecisionQuality** in group-type reference-data) Description: _The assessed decision quality (Sufficient, within acceptable range and residual risk, insufficient)._<br>
+  (OSDU entity type **AssessedDecisionQuality** in group-type reference-data) Description: _It is a measure of how well a decision is made, taking into account factors such as the information available, the logic applied, and the potential consequences._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--AssessedDecisionQuality](../../E-R/reference-data/AssessedDecisionQuality.1.0.0.md)
 <a name="Associated-State"></a>
 * **Associated State**<br>

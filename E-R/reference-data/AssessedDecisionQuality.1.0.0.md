@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# AssessedDecisionQuality [Status: Pending]
-The assessed decision quality (Sufficient, within acceptable range and residual risk, insufficient).
+# AssessedDecisionQuality [Status: Accepted]
+It is a measure of how well a decision is made, taking into account factors such as the information available, the logic applied, and the potential consequences.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AssessedDecisionQuality:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M23, tag v0.25.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
@@ -138,8 +138,8 @@ The assessed decision quality (Sufficient, within acceptable range and residual 
 
 |`id` with prefix `namespace:reference-data--AssessedDecisionQuality:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Insufficient|Insufficient|Insufficient|-|The decision quality is considered to be insufficient. More elaboration is needed or this decision classified as Insufficient cannot be used as reference.|Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.0.0.xlsx; commit SHA bc4d1454.|2023-10-01T13:33:36+00:00|
-|ResidualRisk|ResidualRisk|Residual Risk|-|Risks remain with the decision. Decisions classified as ResidualRisk may only be used as reference with caution.|Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.0.0.xlsx; commit SHA bc4d1454.|2023-10-01T13:33:36+00:00|
+|Insufficient|Insufficient|Insufficient|-|Decision Quality is insufficient to justify making the decision.|Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.0.0.xlsx; commit SHA 845fd53e.|2024-01-31T18:03:51+00:00|
+|ResidualRisk|ResidualRisk|Residual Risk|-|Decision Quality is within acceptable range, but with residual risk.|Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.0.0.xlsx; commit SHA 845fd53e.|2024-01-31T18:03:51+00:00|
 |Sufficient|Sufficient|Sufficient|-|The decision quality is deemed to be sufficient.|Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.0.0.xlsx; commit SHA bc4d1454.|2023-10-01T13:33:36+00:00|
 
 
@@ -191,5 +191,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 # Copyright Notice
-_**Copyright 2023, The Open Group**_ <br/>
+_**Copyright 2024, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

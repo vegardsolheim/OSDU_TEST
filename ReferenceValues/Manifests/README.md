@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2024-01-30T17:41:37+00:00 UTC**
+**Youngest commit date for all manifests: 2024-01-31T18:03:51+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -30,7 +30,7 @@ There are some interdependencies between different reference value types, which 
 |AquiferStrengthType:1.0.0|OPEN|Authoring|5|`d3969cb9`|Committed|&rarr; [AquiferStrengthType.1.0.0.xlsx](../Authoring/AquiferStrengthType.1.0.0.xlsx)|&rarr; [AquiferStrengthType.1.0.0.json](reference-data/OPEN/AquiferStrengthType.1.0.0.json) [16]|<tt>2023&#8209;12&#8209;15T16:42:23</tt>|
 |ArtefactRole:1.0.0|LOCAL|-|16|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Artefact_Role)|&rarr; [ArtefactRole.1.0.0.json](reference-data/LOCAL/ArtefactRole.1.0.0.json) [17]|<tt>2023&#8209;10&#8209;19T07:27:55</tt>|
 |ArtificialLiftType:1.0.0|LOCAL|Published|6|`ad1bf0bf`|Committed|&rarr; [ArtificialLiftType.1.0.0.xlsx](../Published/ArtificialLiftType.1.0.0.xlsx)|&rarr; [ArtificialLiftType.1.0.0.json](reference-data/LOCAL/ArtificialLiftType.1.0.0.json) [18]|<tt>2021&#8209;05&#8209;21T07:16:42</tt>|
-|AssessedDecisionQuality:1.0.0|OPEN|Authoring|3|`bc4d1454`|Committed|&rarr; [AssessedDecisionQuality.1.0.0.xlsx](../Authoring/AssessedDecisionQuality.1.0.0.xlsx)|&rarr; [AssessedDecisionQuality.1.0.0.json](reference-data/OPEN/AssessedDecisionQuality.1.0.0.json) [19]|<tt>2023&#8209;10&#8209;01T13:33:36</tt>|
+|AssessedDecisionQuality:1.0.0|OPEN|Authoring|3|`845fd53e`|Committed|&rarr; [AssessedDecisionQuality.1.0.0.xlsx](../Authoring/AssessedDecisionQuality.1.0.0.xlsx)|&rarr; [AssessedDecisionQuality.1.0.0.json](reference-data/OPEN/AssessedDecisionQuality.1.0.0.json) [19]|<tt>2024&#8209;01&#8209;31T18:03:51</tt>|
 |AuthorityType:1.0.0|LOCAL|Authoring|3|`9c68d2b2`|Committed|&rarr; [AuthorityType.1.0.0.xlsx](../Authoring/AuthorityType.1.0.0.xlsx)|&rarr; [AuthorityType.1.0.0.json](reference-data/LOCAL/AuthorityType.1.0.0.json) [20]|<tt>2023&#8209;10&#8209;16T16:01:42</tt>|
 |AzimuthReferenceType:1.0.0|OPEN|-|12|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Reference_North)|&rarr; [AzimuthReferenceType.1.0.0.json](reference-data/OPEN/AzimuthReferenceType.1.0.0.json) [21]|<tt>2023&#8209;10&#8209;24T13:52:41</tt>|
 |BasinType:1.0.0|OPEN|-|30|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Basin_Type)|&rarr; [BasinType.1.0.0.json](reference-data/OPEN/BasinType.1.0.0.json) [22]|<tt>2023&#8209;10&#8209;19T07:54:23</tt>|

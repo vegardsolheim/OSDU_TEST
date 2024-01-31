@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# DecisionApprovalStatus [Status: Pending]
+# DecisionApprovalStatus [Status: Accepted]
 The technical approval level for decisions, e.g., Peer Review, Discipline Expert, Holistic Integration.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DecisionApprovalStatus:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M23, tag v0.25.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
@@ -192,5 +192,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 # Copyright Notice
-_**Copyright 2023, The Open Group**_ <br/>
+_**Copyright 2024, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

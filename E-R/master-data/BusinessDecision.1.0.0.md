@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# BusinessDecision [Status: Pending]
+# BusinessDecision [Status: Accepted]
 The record of a technical or business decision capturing the context of the decision.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--BusinessDecision:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M23, tag v0.25.0
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [BusinessDecision.1.0.0.xlsx](../../Proposals/master-data/BusinessDecision.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -16,6 +16,7 @@ The record of a technical or business decision capturing the context of the deci
 * Link to &rarr; [Community Schema Registration Resource BusinessDecision.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/BusinessDecision.1.0.0.json)
 * Link to &rarr; [Example Record BusinessDecision.1.0.0.json](../../Examples/master-data/BusinessDecision.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Direct Hydrocarbon Indicator Chance of Validity (DHI COV)](../../Examples/WorkedExamples/BusinessDecisions/DHICOV/README.md)
+* Link to worked examples in context &rarr; [Topic: Farm-In](../../Examples/WorkedExamples/BusinessDecisions/FarmIn/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -260,6 +261,7 @@ The record of a technical or business decision capturing the context of the deci
 |data.DecisionLevelID<br> &rarr; [DecisionLevel](../reference-data/DecisionLevel.1.0.0.md)| |string|optional|Decision Level ID|The relationship to the current DecisionLevel.|<code>^[\w\-\.]+:reference-data\-\-DecisionLevel:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DecisionLevel](../reference-data/DecisionLevel.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DecisionDueDate| |string|optional|Decision Due Date|The planned due date for the decision to be taken.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DecisionDate| |string|optional|Decision Date|The actual date when the decision was taken.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DecisionSummary| |string|optional|Decision Summary|A text summarizing decision highlights and the reasoning behind the decision.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.Contributors[]_|_[AbstractContactUserProfile.1.0.0](../abstract/AbstractContactUserProfile.1.0.0.md)_|_object_|_optional_|_AbstractContactUserProfile_|_Individuals involved in the decision, including those who might not be decision makers or owners. Decision contributors might gather alternatives, data points, and decision criteria that are ultimately used by decision makers. Fragment Description: A schema fragment, which can hold explicit contact information (contact by value) and a relationship to a UserProfile (contact by reference). Both ways of capturing contact information can be used simultaneously : the 'by value' may capture the state of the contact at the time of recording, while the 'by reference' relationship to UserProfile captures the current state of the contact._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.Contributors[]_|_[AbstractContactUserProfile.1.0.0](../abstract/AbstractContactUserProfile.1.0.0.md) [AbstractContact.1.1.0](../abstract/AbstractContact.1.1.0.md)_|_object_|_optional_|_Abstract Contact_|_Individuals involved in the decision, including those who might not be decision makers or owners. Decision contributors might gather alternatives, data points, and decision criteria that are ultimately used by decision makers. Fragment Description: A schema fragment, which can hold explicit contact information (contact by value) and a relationship to a UserProfile (contact by reference). Both ways of capturing contact information can be used simultaneously : the 'by value' may capture the state of the contact at the time of recording, while the 'by reference' relationship to UserProfile captures the current state of the contact. Fragment Description: An object with properties that describe a specific person or other point-of-contact (like an email distribution list) that is relevant in this context (like a given data set or business project). The contact specified may be either internal or external to the organisation (something denoted via the Organisation object that is referenced). Note that some properties contain personally identifiable information, so it might not be appropriate to populate all properties in all scenarios._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Contributors[].EmailAddress|[AbstractContactUserProfile.1.0.0](../abstract/AbstractContactUserProfile.1.0.0.md) [AbstractContact.1.1.0](../abstract/AbstractContact.1.1.0.md)|string|optional|Email Address|Contact email address. Property may be left empty where it is inappropriate to provide personally identifiable information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|support@company.com|
@@ -475,5 +477,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 # Copyright Notice
-_**Copyright 2023, The Open Group**_ <br/>
+_**Copyright 2024, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

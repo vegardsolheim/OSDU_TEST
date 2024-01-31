@@ -308,6 +308,7 @@
     "DecisionLevelID": "namespace:reference-data--DecisionLevel:ManagementAuthority3:",
     "DecisionDueDate": "2020-02-13",
     "DecisionDate": "2020-02-13",
+    "DecisionSummary": "Example Decision Summary",
     "Contributors": [
       {
         "EmailAddress": "support@company.com",
