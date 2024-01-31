@@ -649,6 +649,7 @@
   "osdu:wks:reference-data--SecuritySchemeType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--SeismicAcquisitionType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--SeismicAttributeType:1.0.0": "PUBLISHED",
+  "osdu:wks:reference-data--SeismicAttributeType:1.1.0": "DEVELOPMENT",
   "osdu:wks:reference-data--SeismicBinGridType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--SeismicDomainType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--SeismicEnergySourceType:1.0.0": "PUBLISHED",

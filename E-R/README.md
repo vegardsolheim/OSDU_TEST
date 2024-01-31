@@ -556,7 +556,7 @@ Total number of schemas in this group-type: 401
 * [SecuritySchemeType.1.0.0](reference-data/SecuritySchemeType.1.0.0.md) &mdash; _A type of security scheme, such as OAuth2, used to generate access credentials to a resource._
 * [SEGY-HeaderMappingTemplate.1.0.0](reference-data/SEGY-HeaderMappingTemplate.1.0.0.md) &mdash; _The template for SEG-Y trace header mappings to facilitate SEG-Y trace header parsing and trace header value extraction, for, e.g., navigation._
 * [SeismicAcquisitionType.1.0.0](reference-data/SeismicAcquisitionType.1.0.0.md) &mdash; _The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc._
-* [SeismicAttributeType.1.0.0](reference-data/SeismicAttributeType.1.0.0.md) &mdash; _Describes the meaning of the seismic sample measurements such as amplitude, phase, dip, azimuth._
+* [SeismicAttributeType.1.1.0](reference-data/SeismicAttributeType.1.1.0.md) &mdash; _Describes the meaning of the seismic sample measurements such as amplitude, phase, dip, azimuth._
 * [SeismicBinGridType.1.0.0](reference-data/SeismicBinGridType.1.0.0.md) &mdash; _Activity responsible for creating node list such as Acquisition, Processing, Velocity.  Usually Processing._
 * [SeismicDomainType.1.0.0](reference-data/SeismicDomainType.1.0.0.md) &mdash; _Nature of the vertical axis in the trace data set, usually Depth or Time.  Indicates which pair of start/end values in trace data is the reliable, precise pair._
 * [SeismicEnergySourceType.1.0.1](reference-data/SeismicEnergySourceType.1.0.1.md) &mdash; _The method of introducing seismic energy  into the earth. This list is about types of sources, not about types of seismic energy._ **(PPDM governed)**

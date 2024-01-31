@@ -3172,6 +3172,9 @@
   "osdu:wks:reference-data--SeismicAttributeType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--SeismicAttributeType:1.1.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--SeismicBinGridType:1.0.0": {
     "data.NameAlias[]": "nested"
   },

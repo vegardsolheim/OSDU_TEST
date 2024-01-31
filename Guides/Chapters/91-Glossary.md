@@ -2460,7 +2460,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Seismic-Attribute-Type"></a>
 * **Seismic Attribute Type**<br>
   (OSDU entity type **SeismicAttributeType** in group-type reference-data) Description: _Describes the meaning of the seismic sample measurements such as amplitude, phase, dip, azimuth._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--SeismicAttributeType](../../E-R/reference-data/SeismicAttributeType.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--SeismicAttributeType](../../E-R/reference-data/SeismicAttributeType.1.1.0.md)
 <a name="Seismic-Bin-Grid"></a>
 * **Seismic Bin Grid**<br>
   (OSDU entity type **SeismicBinGrid** in group-type work-product-component) Description: _A representation of the surface positions for each subsurface node in a set of processed trace data work product components with common positions.  Different sampling (spacing) and extents (ranges) in the trace data may be handled by the same bin grid._<br>

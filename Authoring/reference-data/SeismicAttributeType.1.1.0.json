@@ -1,0 +1,37 @@
+{
+  "x-osdu-review-status": "Pending",
+  "x-osdu-governance-model": "OPEN",
+  "x-osdu-governance-authorities": [
+    "SEG,OSDU"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/SeismicAttributeType.1.1.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SeismicAttributeType",
+  "description": "Describes the meaning of the seismic sample measurements such as amplitude, phase, dip, azimuth.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "PropertyType": {
+          "$ref": "../abstract/AbstractPropertyType.1.0.0.json",
+          "title": "Property Type",
+          "description": "A more detailed property definition via Energistics PWLS 3 PropertyType. It provides a finer scope of the attribute type via the related UnitQuantity and PropertyType description."
+        }
+      }
+    }
+  ]
+}

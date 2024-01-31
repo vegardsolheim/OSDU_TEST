@@ -1,0 +1,46 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "SeismicAttributeType Referenced-by View" <<rectangle>>
+{
+class "<size:16>SeismicAttributeType</size>" as SeismicAttributeType <<reference-data>>
+left to right direction
+class "SeismicAttributeType" <<reference-data>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "SeismicFieldTraceData" <<work-product-component>> {
+SeismicAttributeTypeID
+}
+class "SeismicHorizon" <<work-product-component>> {
+SeismicAttributes[].SeismicAttributeTypeID
+}
+class "SeismicTraceData" <<work-product-component>> {
+SeismicAttributeTypeID
+}
+}
+"WorkProductComponent" -->  "SeismicAttributeType"
+abstract "AbstractReferenceType" <<Abstraction>>
+"SeismicAttributeType" -right-|>  "AbstractReferenceType"
+}
+@enduml

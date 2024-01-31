@@ -338,7 +338,7 @@
     "SectionType.1.0.1",
     "SecuritySchemeType.1.0.0",
     "SeismicAcquisitionType.1.0.0",
-    "SeismicAttributeType.1.0.0",
+    "SeismicAttributeType.1.1.0",
     "SeismicBinGridType.1.0.0",
     "SeismicDomainType.1.0.0",
     "SeismicEnergySourceType.1.0.1",
