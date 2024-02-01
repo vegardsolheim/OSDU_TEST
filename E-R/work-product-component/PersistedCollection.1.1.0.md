@@ -228,6 +228,7 @@ A persisted collection of objects ingested in the data platform. The collection 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractDecisionQualityElement.1.0.0](../abstract/AbstractDecisionQualityElement.1.0.0.md) | EvidenceDataCollectionID | one |  |
 | Referred to by | [AbstractGenericReservoirUnit.1.0.0](../abstract/AbstractGenericReservoirUnit.1.0.0.md) | SectorID | one |  |
 | Referred to by | [AbstractGenericReservoirUnit.1.1.0](../abstract/AbstractGenericReservoirUnit.1.1.0.md) | SectorID | one |  |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |

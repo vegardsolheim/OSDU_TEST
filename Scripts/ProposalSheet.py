@@ -161,7 +161,9 @@ class ProposalSheet(object):
             sheet_group_type = self.header_obj_values.get(
                 ProposalConstants.HDR_OBJ[ProposalConstants.HDR_GROUP_TYPE], 'None')
             if not isinstance(sheet_group_type, str) or sheet_group_type.split('/')[0] != self.group_type:
-                message.append(f'Inconsistent group-type in file path and Group Type cell: {str(sheet_group_type)}')
+                f_path = os.path.join(self.group_type,
+                                      f'{self.entity_type}.{self.sem_version}{Constants.EXCEL_EXTENSION}')
+                message.append(f'Inconsistent group-type in {f_path} and Group Type cell: {str(sheet_group_type)}')
 
         elif self.header_obj_values.get(ProposalConstants.HDR_OBJ[ProposalConstants.HDR_GROUP_TYPE],
                                         'None') not in Constants.NESTED_OPTIONS:

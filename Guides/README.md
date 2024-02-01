@@ -157,6 +157,10 @@
 * [13 Earth Modelling (Static Subsurface Model Data, Geomodelling)](Chapters/13-EarthModelling.md#13-earth-modelling-static-subsurface-model-data-geomodelling)
   * [13.1 The RESQML conceptual data model](Chapters/13-EarthModelling.md#131-the-resqml-conceptual-data-model)
   * [13.2 OSDU type mapping](Chapters/13-EarthModelling.md#132-osdu-type-mapping)
+* [14 Reservoir Management](Chapters/14-ReservoirManagement.md#14-reservoir-management)
+  * [14.1 Reservoir and Reservoir Segments](Chapters/14-ReservoirManagement.md#141-reservoir-and-reservoir-segments)
+  * [14.2 Estimated Volumes](Chapters/14-ReservoirManagement.md#142-estimated-volumes)
+  * [14.3 Geo-Labels](Chapters/14-ReservoirManagement.md#143-geo-labels)
 * [Appendix A References](Chapters/90-References.md#appendix-a-references)
   * [Appendix A.1 External Document References](Chapters/90-References.md#appendix-a1-external-document-references)
   * [Appendix A.2 OSDU System Services](Chapters/90-References.md#appendix-a2-osdu-system-services)
@@ -245,6 +249,9 @@
     * [Appendix E.1.2 `date-time` Validation](Chapters/94-KnownIssues.md#appendix-e12-date-time-validation)
     * [Appendix E.1.3 GeoContexts](Chapters/94-KnownIssues.md#appendix-e13-geocontexts)
   * [Appendix E.2 Relationships](Chapters/94-KnownIssues.md#appendix-e2-relationships)
+  * [Appendix E.3 Impacts due to Core Service Issues](Chapters/94-KnownIssues.md#appendix-e3-impacts-due-to-core-service-issues)
+    * [Appendix E.3.1 Record id Constraints](Chapters/94-KnownIssues.md#appendix-e31-record-id-constraints)
+    * [Appendix E.3.2 Normalization](Chapters/94-KnownIssues.md#appendix-e32-normalization)
 
 # Appendix
 

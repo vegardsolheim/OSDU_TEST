@@ -119,9 +119,12 @@ The additional properties, critical to the CRS converter are:
 
 1. `CoordinateReferenceSystemID` contains the CRS catalog reference, which determines the context of the numbers in
    the `AnyCrsFeature` type elements.
-2. `persistableReferenceCRS` contains the complete, self-contained, engine-consumable
-   CRS description. It is a sibling to `CoordinateReferenceSystemID` If both properties are populated, 
-   `CoordinateReferenceSystemID` is preferred by the CRS converter.
+2. **mandatory:** `persistableReferenceCRS` contains the complete, self-contained, engine-consumable
+   CRS description. It is a sibling to `CoordinateReferenceSystemID` If both properties are populated,
+   `CoordinateReferenceSystemID` is preferred by the CRS converter. For historical reasons `persistableReferenceCRS` is
+   mandatory, i.e., the property **_must_** be present in the record. If the optional `CoordinateReferenceSystemID` is
+   populated, the `persistableReferenceCRS` can be supplied as an empty string `""` to satisfy the schema requirements. 
+   However, see also [Limitations](#limitations) for known issues in earlier deployments.
 3. optional `VerticalCoordinateReferenceSystemID`, strongly recommended for 3D coordinates, a reference to a VerticalCRS
    in the CRS catalog.
 4. optional `persistableReferenceVerticalCRS` referring to an explicit, self-contained vertical CRS description. It is a
@@ -183,6 +186,10 @@ for the target `toCRS`. This works well with BoundCRS or late-bound CRS based on
 To support general coordinate operations including coordinate transformations it is required to use references to a
 BoundCRS CoordinateReferenceSystem catalog record or a self-contained persistableReference string, which binds the
 selected transformation to one of the source or target CRSs.
+
+There is a known issue ([Storage #214](https://community.opengroup.org/osdu/platform/system/storage/-/issues/214)) for
+platform deployments prior to M23, where fully populated `persistableReferenceCrs` are required for successful
+normalization of `AsIngestedCoordinates`.
 
 ## Usage Examples
 

@@ -29,6 +29,14 @@ left to right direction
 class "PersistedCollection" <<work-product-component>>
 package "abstract Entities" as Abstract <<frame>>
 {
+abstract "AbstractDecisionQualityElement" <<abstract>> {
+BusinessDecision  →  AppropriateFrame.EvidenceDataCollectionID
+BusinessDecision  →  CommitmentToAction.EvidenceDataCollectionID
+BusinessDecision  →  DoableAlternatives[].EvidenceDataCollectionID
+BusinessDecision  →  InformationReliability.EvidenceDataCollectionID
+BusinessDecision  →  ReasoningCorrectness.EvidenceDataCollectionID
+BusinessDecision  →  TradeOffAnalysis.EvidenceDataCollectionID
+}
 abstract "AbstractGenericReservoirUnit" <<abstract>> {
 Reservoir  →  SectorID
 ReservoirSegment  →  SectorID

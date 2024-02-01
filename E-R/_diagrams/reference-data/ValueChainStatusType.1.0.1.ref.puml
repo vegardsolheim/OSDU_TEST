@@ -46,6 +46,8 @@ BoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTy
 BoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 BusinessAssociate  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 BusinessAssociate  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+BusinessDecision  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+BusinessDecision  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 CasingDesign  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 ConnectedSourceDataJob  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID

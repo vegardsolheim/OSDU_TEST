@@ -33,6 +33,9 @@ abstract "AbstractContactUserProfile" <<abstract>> {
 BusinessAssociate  →  Addresses[].PrimaryContact.UserProfileID
 BusinessAssociate  →  Contacts[].UserProfileID
 BusinessAssociate  →  Person.UserProfileID
+BusinessDecision  →  Contributors[].UserProfileID
+BusinessDecision  →  DecisionMakers[].UserProfileID
+BusinessDecision  →  DecisionOwners[].UserProfileID
 WellOperationsReport  →  JobContact[].UserProfileID
 }
 }

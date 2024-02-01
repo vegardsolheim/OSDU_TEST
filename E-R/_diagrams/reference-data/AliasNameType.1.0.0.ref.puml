@@ -32,6 +32,7 @@ package "abstract Entities" as Abstract <<frame>>
 abstract "AbstractAliasNames" <<abstract>> {
 ActivityPlan  →  ProjectNames[].AliasNameTypeID
 BHARun  →  ProjectNames[].AliasNameTypeID
+BusinessDecision  →  ProjectNames[].AliasNameTypeID
 ConnectedSourceDataJob  →  ProjectNames[].AliasNameTypeID
 ConnectedSourceRegistryEntry  →  ProjectNames[].AliasNameTypeID
 EvaluationPlan  →  ProjectNames[].AliasNameTypeID
@@ -63,6 +64,7 @@ BHARun  →  NameAliases[].AliasNameTypeID
 Basin  →  NameAliases[].AliasNameTypeID
 BoundaryFeature  →  NameAliases[].AliasNameTypeID
 BusinessAssociate  →  NameAliases[].AliasNameTypeID
+BusinessDecision  →  NameAliases[].AliasNameTypeID
 CasingDesign  →  NameAliases[].AliasNameTypeID
 ConnectedSourceDataJob  →  NameAliases[].AliasNameTypeID
 ConnectedSourceRegistryEntry  →  NameAliases[].AliasNameTypeID
@@ -142,6 +144,7 @@ AnnularFluidType  →  NameAlias[].AliasNameTypeID
 AquiferStrengthType  →  NameAlias[].AliasNameTypeID
 ArtefactRole  →  NameAlias[].AliasNameTypeID
 ArtificialLiftType  →  NameAlias[].AliasNameTypeID
+AssessedDecisionQuality  →  NameAlias[].AliasNameTypeID
 AuthorityType  →  NameAlias[].AliasNameTypeID
 AzimuthReferenceType  →  NameAlias[].AliasNameTypeID
 BasinType  →  NameAlias[].AliasNameTypeID
@@ -211,6 +214,8 @@ DataQualityRuleSet  →  NameAlias[].AliasNameTypeID
 DataQualityRuleStatus  →  NameAlias[].AliasNameTypeID
 DataRuleDimensionType  →  NameAlias[].AliasNameTypeID
 DataRulePurposeType  →  NameAlias[].AliasNameTypeID
+DecisionApprovalStatus  →  NameAlias[].AliasNameTypeID
+DecisionLevel  →  NameAlias[].AliasNameTypeID
 DepositionGeometryType  →  NameAlias[].AliasNameTypeID
 DepositionalEnvironment  →  NameAlias[].AliasNameTypeID
 DepositionalGrossEnvironment  →  NameAlias[].AliasNameTypeID

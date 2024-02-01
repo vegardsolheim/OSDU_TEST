@@ -43,6 +43,7 @@ BHARun  →  GeoContexts[].GeoTypeID
 Basin  →  GeoContexts[].GeoTypeID
 BoundaryFeature  →  GeoContexts[].GeoTypeID
 BusinessAssociate  →  GeoContexts[].GeoTypeID
+BusinessDecision  →  GeoContexts[].GeoTypeID
 CasingDesign  →  GeoContexts[].GeoTypeID
 ConnectedSourceDataJob  →  GeoContexts[].GeoTypeID
 ConnectedSourceRegistryEntry  →  GeoContexts[].GeoTypeID

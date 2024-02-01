@@ -38,6 +38,7 @@ BHARun  →  GeoContexts[].PlayID
 Basin  →  GeoContexts[].PlayID
 BoundaryFeature  →  GeoContexts[].PlayID
 BusinessAssociate  →  GeoContexts[].PlayID
+BusinessDecision  →  GeoContexts[].PlayID
 CasingDesign  →  GeoContexts[].PlayID
 ConnectedSourceDataJob  →  GeoContexts[].PlayID
 ConnectedSourceRegistryEntry  →  GeoContexts[].PlayID

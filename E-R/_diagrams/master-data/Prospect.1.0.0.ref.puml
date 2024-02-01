@@ -38,6 +38,7 @@ BHARun  →  GeoContexts[].ProspectID
 Basin  →  GeoContexts[].ProspectID
 BoundaryFeature  →  GeoContexts[].ProspectID
 BusinessAssociate  →  GeoContexts[].ProspectID
+BusinessDecision  →  GeoContexts[].ProspectID
 CasingDesign  →  GeoContexts[].ProspectID
 ConnectedSourceDataJob  →  GeoContexts[].ProspectID
 ConnectedSourceRegistryEntry  →  GeoContexts[].ProspectID

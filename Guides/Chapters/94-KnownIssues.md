@@ -87,6 +87,10 @@ and/or the specific relationship to, e.g. a given country, are desired. For succ
 **_good idea_** to treat `GeoTypeID` and the master-data relationships to either `GeoPoliticalEntityID`, `BasinID`, 
 `FieldID`, `PlayID` or `ProspectID`. 
 
+---
+
+Return to the [Beginning of the Chapter](#TOC)
+
 ## Appendix E.2 Relationships
 
 Relationships in OSDU are defined as string properties. The values are constrained by a `pattern`. OSDU relationships
@@ -125,6 +129,46 @@ Examples for versioned and un-versioned relationships in OSDU records:
   "VersionedRelatedObjectID":   "partition-id:group-type--EntityTypeName:78577d30-dda7-4ad3-a5ca-5cb1c1c56354:1704779151123456"
 }
 ```
+---
+
+Return to the [Beginning of the Chapter](#TOC)
+
+## Appendix E.3 Impacts due to Core Service Issues
+
+This section lists known issues or limitations impacting the use of OSDU datastructures.
+
+### Appendix E.3.1 Record id Constraints
+
+OSDU record `id`s must follow a particular pattern, see the section about 
+[6.1.1 Record `id`](06-LifecycleProperties.md#611-record-id). In addition, it has been found in
+[Storage issue #213](https://community.opengroup.org/osdu/platform/system/storage/-/issues/213) that trailing `.` in
+record `id`s can cause data corruption under certain conditions.
+
+> **_Recommendation_**
+>
+> * It is therefore stringly recommended to avoid creating record `id`s with a trailing `.` (dot or period). For
+    example, avoid `"id": "partition-id:master-data--Well:FullStop."`.
+
+From M23 on OSDU Data Definition do no longer distribute reference value record manifests with record `id`s containing 
+trailing `.`.
+
+### Appendix E.3.2 Normalization
+
+1. **Coordinates**<br>
+   The Storage service performs normalization of data records, e.g., while indexing. Details are described in 
+   [4.3.2 FoR in Records](04-FrameOfReference.md#432-for-in-records).
+   <br>
+   <br>AsIngestedCoordinates carry both 
+   <br>
+   1. `CoordinateReferenceSystemID` (historically optional, but intended to be prioritized/preferred over 2.)
+   2. `persistableReferenceCrs` (historically mandatory)
+   <br><br>
+      Platform deployments prior to M23, however, still require the `persistableReferenceCrs` fully populated for
+      successful normalizations.
+2. **Numerical Values**<br>
+   Multi-level, nested arrays of objects,
+   e.g., `CementStages[].CementingFluid[].ThickeningTimeTest[].ThickeningTestElapsedTime`
+   in [CementJob](../../E-R/work-product-component/CementJob.1.1.0.md) are **_not_** normalized.
 
 ---
 

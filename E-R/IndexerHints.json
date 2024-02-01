@@ -37,6 +37,9 @@
     "Columns[].FacetIDs[]": "object",
     "ColumnValues[]": "object"
   },
+  "osdu:wks:AbstractDecisionQualityElement:1.0.0": {
+    "Remarks[]": "flattened"
+  },
   "osdu:wks:AbstractFacility:1.0.0": {
     "FacilityOperators[]": "nested",
     "FacilityNameAliases[]": "object",
@@ -142,6 +145,9 @@
     "Reviewers[]": "flattened",
     "AcceptableUsage[]": "flattened",
     "UnacceptableUsage[]": "flattened"
+  },
+  "osdu:wks:AbstractTrigger:1.0.0": {
+    "Remarks[]": "flattened"
   },
   "osdu:wks:AbstractVectorHeaderMapping:1.0.0": {
     "VectorHeaderMapping[]": "object"
@@ -580,6 +586,38 @@
     "data.Authorities[]": "object",
     "data.Contacts[]": "object",
     "data.Services[]": "object"
+  },
+  "osdu:wks:master-data--BusinessDecision:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.ProjectNames[]": "object",
+    "data.FundsAuthorizations[]": "nested",
+    "data.Contractors[]": "nested",
+    "data.Personnel[]": "flattened",
+    "data.ProjectSpecifications[]": "flattened",
+    "data.ProjectStates[]": "flattened",
+    "data.Parameters[]": "nested",
+    "data.Parameters[].Keys[]": "object",
+    "data.ActivityStates[]": "flattened",
+    "data.Contributors[]": "nested",
+    "data.DecisionOwners[]": "nested",
+    "data.DecisionMakers[]": "nested",
+    "data.DecisionQualities.AppropriateFrame.Remarks[]": "flattened",
+    "data.DecisionQualities.DoableAlternatives[]": "nested",
+    "data.DecisionQualities.DoableAlternatives[].Triggers[]": "flattened",
+    "data.DecisionQualities.DoableAlternatives[].Triggers[].Remarks[]": "flattened",
+    "data.DecisionQualities.DoableAlternatives[].Remarks[]": "flattened",
+    "data.DecisionQualities.InformationReliability.Remarks[]": "flattened",
+    "data.DecisionQualities.TradeOffAnalysis.Remarks[]": "flattened",
+    "data.DecisionQualities.ReasoningCorrectness.Remarks[]": "flattened",
+    "data.DecisionQualities.CommitmentToAction.Remarks[]": "flattened",
+    "data.Remarks[]": "flattened",
+    "data.Triggers[]": "nested",
+    "data.Triggers[].Remarks[]": "flattened"
   },
   "osdu:wks:master-data--CasingDesign:1.0.0": {
     "data.NameAliases[]": "nested",
@@ -2216,6 +2254,9 @@
   "osdu:wks:reference-data--ArtificialLiftType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--AssessedDecisionQuality:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--AuthorityType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -2467,6 +2508,12 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--DataRulePurposeType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--DecisionApprovalStatus:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--DecisionLevel:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--DepositionGeometryType:1.0.0": {
