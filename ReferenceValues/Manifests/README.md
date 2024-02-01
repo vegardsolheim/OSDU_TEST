@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2024-01-31T18:03:51+00:00 UTC**
+**Youngest commit date for all manifests: 2024-02-01T07:32:30+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -102,7 +102,7 @@ There are some interdependencies between different reference value types, which 
 |DataQualityRuleStatus:1.0.0|FIXED|Published|3|`f38f7004`|Committed|&rarr; [DataQualityRuleStatus.1.0.0.xlsx](../Published/DataQualityRuleStatus.1.0.0.xlsx)|&rarr; [DataQualityRuleStatus.1.0.0.json](reference-data/FIXED/DataQualityRuleStatus.1.0.0.json) [97]|<tt>2023&#8209;06&#8209;20T16:41:18</tt>|
 |DataRuleDimensionType:1.0.0|OPEN|-|9|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quality_Data_Rule_Set)|&rarr; [DataRuleDimensionType.1.0.0.json](reference-data/OPEN/DataRuleDimensionType.1.0.0.json) [93]|<tt>2023&#8209;10&#8209;19T08:41:50</tt>|
 |DataRulePurposeType:1.0.0|FIXED|Published|4|`f38f7004`|Committed|&rarr; [DataRulePurposeType.1.0.0.xlsx](../Published/DataRulePurposeType.1.0.0.xlsx)|&rarr; [DataRulePurposeType.1.0.0.json](reference-data/FIXED/DataRulePurposeType.1.0.0.json) [95]|<tt>2023&#8209;06&#8209;20T16:41:18</tt>|
-|DecisionApprovalStatus:1.0.0|OPEN|Authoring|4|`bc4d1454`|Committed|&rarr; [DecisionApprovalStatus.1.0.0.xlsx](../Authoring/DecisionApprovalStatus.1.0.0.xlsx)|&rarr; [DecisionApprovalStatus.1.0.0.json](reference-data/OPEN/DecisionApprovalStatus.1.0.0.json) [98]|<tt>2023&#8209;10&#8209;01T13:33:36</tt>|
+|DecisionApprovalStatus:1.0.0|OPEN|Authoring|3|`13c91487`|Committed|&rarr; [DecisionApprovalStatus.1.0.0.xlsx](../Authoring/DecisionApprovalStatus.1.0.0.xlsx)|&rarr; [DecisionApprovalStatus.1.0.0.json](reference-data/OPEN/DecisionApprovalStatus.1.0.0.json) [98]|<tt>2024&#8209;02&#8209;01T07:32:30</tt>|
 |DecisionLevel:1.0.0|OPEN|Authoring|4|`d0a9255c`|Committed|&rarr; [DecisionLevel.1.0.0.xlsx](../Authoring/DecisionLevel.1.0.0.xlsx)|&rarr; [DecisionLevel.1.0.0.json](reference-data/OPEN/DecisionLevel.1.0.0.json) [99]|<tt>2023&#8209;10&#8209;01T14:22:00</tt>|
 |DepositionGeometryType:1.0.0|OPEN|Published|4|`ad1bf0bf`|Committed|&rarr; [DepositionGeometryType.1.0.0.xlsx](../Published/DepositionGeometryType.1.0.0.xlsx)|&rarr; [DepositionGeometryType.1.0.0.json](reference-data/OPEN/DepositionGeometryType.1.0.0.json) [100]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
 |DepositionalEnvironment:1.0.0|OPEN|Published|94|`4230ec65`|Committed|&rarr; [DepositionalEnvironment.1.0.0.xlsx](../Published/DepositionalEnvironment.1.0.0.xlsx)|&rarr; [DepositionalEnvironment.1.0.0.json](reference-data/OPEN/DepositionalEnvironment.1.0.0.json) [102]|<tt>2024&#8209;01&#8209;25T15:19:35</tt>|

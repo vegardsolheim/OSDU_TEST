@@ -38,7 +38,7 @@ parameters together with the approved expectations.
 
 <details>
 
-<summary markdown="span">Farm-In Decision Data references</summary>
+<summary markdown="span">Farm-In Decision Data References</summary>
 
 <OsduImportJSON>[Full BusinessDecision example record for Farm-In case](master-data/FarmIn-Delta.json#only.data.Parameters[])</OsduImportJSON>
 
@@ -108,8 +108,125 @@ parameters together with the approved expectations.
 ```
 
 </details>
+---
+
+[&rarr; Back to TOC](#TOC)
+
+## Mechanics
+
+What may seem ad-hoc in the `data.Parameters[]` can be organized by an
+[ActivityTemplate](../../../../E-R/master-data/ActivityTemplate.1.1.0.md). For a given data relationship or value, a
+parameter element matches a template prescription by `Title`.
+
+### Relationship to GeoLabelSet (Input)
+
+<details>
+
+<summary markdown="span">Farm-In BusinessDecision "External-DataPackage-As-GeoLabelSet" data.Parameter element</summary>
+
+<OsduImportJSON>[Full BusinessDecision example record for Farm-In case](master-data/FarmIn-Delta.json#only.data.Parameters[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "External-DataPackage-As-GeoLabelSet",
+        "Selection": "Data package as provided by Operator Blue",
+        "DataObjectParameter": "namespace:work-product-component--GeoLabelSet:WPC_GeoLabels_04Dec23_Delta:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">Farm-In ActivityTemplate "External-DataPackage-As-GeoLabelSet" data.Parameter element</summary>
+
+<OsduImportJSON>[Full ActivityTemplate example record for Farm-In case](master-data/FarmIn-Template.json#only.data.Parameters[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "External-DataPackage-As-GeoLabelSet",
+        "AllowedParameterKind": "partition-id:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "DataObjectContentType": [
+          "work-product-component--GeoLabelSet"
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 0
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+### Value Definition (Output)
+
+<details>
+
+<summary markdown="span">Farm-In BusinessDecision "OIIP-Volumes-Expectations (high)" data.Parameter element</summary>
+
+<OsduImportJSON>[Full BusinessDecision example record for Farm-In case](master-data/FarmIn-Delta.json#only.data.Parameters[6])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "OIIP-Volumes-Expectations (high)",
+        "Selection": "Estimated by Operator Green",
+        "DataQuantityParameter": 494604830,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:bbl:"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">Farm-In ActivityTemplate "OIIP-Volumes-Expectations (high)" data.Parameter element</summary>
+
+<OsduImportJSON>[Full ActivityTemplate example record for Farm-In case](master-data/FarmIn-Template.json#only.data.Parameters[6])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "OIIP-Volumes-Expectations (high)",
+        "AllowedParameterKind": "partition-id:reference-data--ParameterKind:Double:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 0,
+        "UnitQuantityID": "partition-id:reference-data--UnitQuantity:volume:"
+      }
+    ]
+  }
+}
+```
+
+</details>
 
 ---
+
+[&rarr; Back to TOC](#TOC)
 
 ## Discussion
 

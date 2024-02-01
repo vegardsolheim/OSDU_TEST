@@ -1,5 +1,5 @@
 {
-  "id": "namespace:master-data--BusinessDecision:OIIP.InitialCase-6ae244cd-3e28-467f-8a1a-0b1e4a075a63",
+  "id": "namespace:master-data--BusinessDecision:OIIP.InitialCase-Delta-6ae244cd-3e28-467f-8a1a-0b1e4a075a63",
   "kind": "osdu:wks:master-data--BusinessDecision:1.0.0",
   "version": 1562067689929332,
   "acl": {
@@ -84,12 +84,12 @@
       }
     ],
     "ProjectID": "Project Delta",
-    "ProjectName": "OIIP.InitialCase",
+    "ProjectName": "Delta OIIP.InitialCase",
     "Purpose": "Farm-In Decision",
     "ProjectBeginDate": "2020-02-13T09:13:15.55Z",
     "ProjectEndDate": "2020-02-13T09:13:15.55Z",
     "Operator": "namespace:master-data--Organisation:OperatorGreen:",
-    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:OIIP.InitialCase:",
+    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:ActivityTemplate:FarmIn_Template:",
     "ParentProjectID": "namespace:master-data--AnyMasterData:SomeUniqueAnyMasterDataID:",
     "Parameters": [
       {

@@ -304,7 +304,7 @@
     "RiskIDs": [
       "namespace:master-data--Risk:SomeUniqueRiskID:"
     ],
-    "ApprovalStatusID": "namespace:reference-data--DecisionApprovalStatus:TechnicalAuthority3:",
+    "ApprovalStatusID": "namespace:reference-data--DecisionApprovalStatus:Approved:",
     "DecisionLevelID": "namespace:reference-data--DecisionLevel:ManagementAuthority3:",
     "DecisionDueDate": "2020-02-13",
     "DecisionDate": "2020-02-13",

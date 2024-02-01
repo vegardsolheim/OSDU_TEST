@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--DecisionApprovalStatus:TechnicalAuthority3",
+      "id": "{{NAMESPACE}}:reference-data--DecisionApprovalStatus:Approved",
       "kind": "osdu:wks:reference-data--DecisionApprovalStatus:1.0.0",
       "acl": {
         "owners": [
@@ -21,20 +21,20 @@
         ]
       },
       "data": {
-        "Name": "Technical Authority 3",
+        "Name": "Approved",
         "NameAlias": [
           {
-            "AliasName": "TA3"
+            "AliasName": "App"
           }
         ],
-        "Description": "Technical Authority 3 - Peer review (mandated and documented review)",
-        "Code": "TechnicalAuthority3",
-        "Source": "Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA bc4d1454.",
-        "CommitDate": "2023-10-01T13:33:36+00:00"
+        "Description": "The decision was made to move forward",
+        "Code": "Approved",
+        "Source": "Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA 13c91487.",
+        "CommitDate": "2024-02-01T07:32:30+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--DecisionApprovalStatus:TechnicalAuthority2",
+      "id": "{{NAMESPACE}}:reference-data--DecisionApprovalStatus:ApprovedWithChanges",
       "kind": "osdu:wks:reference-data--DecisionApprovalStatus:1.0.0",
       "acl": {
         "owners": [
@@ -53,20 +53,20 @@
         ]
       },
       "data": {
-        "Name": "Technical Authority 2",
+        "Name": "Approved with changes",
         "NameAlias": [
           {
-            "AliasName": "TA2"
+            "AliasName": "AC"
           }
         ],
-        "Description": "Technical Authority 2 - Discipline Expert (SME/Principal) Review",
-        "Code": "TechnicalAuthority2",
-        "Source": "Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA bc4d1454.",
-        "CommitDate": "2023-10-01T13:33:36+00:00"
+        "Description": "The decision was made to move forward with some modifications required beforehand",
+        "Code": "ApprovedWithChanges",
+        "Source": "Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA 13c91487.",
+        "CommitDate": "2024-02-01T07:32:30+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--DecisionApprovalStatus:TechnicalAuthority1",
+      "id": "{{NAMESPACE}}:reference-data--DecisionApprovalStatus:Rejected",
       "kind": "osdu:wks:reference-data--DecisionApprovalStatus:1.0.0",
       "acl": {
         "owners": [
@@ -85,48 +85,16 @@
         ]
       },
       "data": {
-        "Name": "Technical Authority 1",
+        "Name": "Rejected",
         "NameAlias": [
           {
-            "AliasName": "TA1"
+            "AliasName": "Reject"
           }
         ],
-        "Description": "Technical Authority 1 - Holistic Integration SME / Senior Principals / Chiefs (Technical)",
-        "Code": "TechnicalAuthority1",
-        "Source": "Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA bc4d1454.",
-        "CommitDate": "2023-10-01T13:33:36+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--DecisionApprovalStatus:TechnicalAuthority0",
-      "kind": "osdu:wks:reference-data--DecisionApprovalStatus:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Technical Authority 0",
-        "NameAlias": [
-          {
-            "AliasName": "TA0"
-          }
-        ],
-        "Description": "Technical Authority 0 - Holistic Integration SME / Senior Principals / Chiefs (Technical + Commercial + Technology)",
-        "Code": "TechnicalAuthority0",
-        "Source": "Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA bc4d1454.",
-        "CommitDate": "2023-10-01T13:33:36+00:00"
+        "Description": "The decision was made to pause or stop",
+        "Code": "Rejected",
+        "Source": "Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA 13c91487.",
+        "CommitDate": "2024-02-01T07:32:30+00:00"
       }
     }
   ]

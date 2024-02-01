@@ -132,16 +132,15 @@ The technical approval level for decisions, e.g., Peer Review, Discipline Expert
 
 * Status: Authoring
 * Governance: OPEN
-* The table below shows all 4 values in the reference-values repository's manifest.
+* The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DecisionApprovalStatus](../../ReferenceValues/Manifests/reference-data/OPEN/DecisionApprovalStatus.1.0.0.json).
 * Link to the reference value workbook for &rarr; [DecisionApprovalStatus.1.0.0.xlsx](../../ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--DecisionApprovalStatus:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|TechnicalAuthority0|TechnicalAuthority0|Technical Authority 0|-|Technical Authority 0 - Holistic Integration SME / Senior Principals / Chiefs (Technical + Commercial + Technology)|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TA0"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA bc4d1454.|2023-10-01T13:33:36+00:00|
-|TechnicalAuthority1|TechnicalAuthority1|Technical Authority 1|-|Technical Authority 1 - Holistic Integration SME / Senior Principals / Chiefs (Technical)|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TA1"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA bc4d1454.|2023-10-01T13:33:36+00:00|
-|TechnicalAuthority2|TechnicalAuthority2|Technical Authority 2|-|Technical Authority 2 - Discipline Expert (SME/Principal) Review|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TA2"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA bc4d1454.|2023-10-01T13:33:36+00:00|
-|TechnicalAuthority3|TechnicalAuthority3|Technical Authority 3|-|Technical Authority 3 - Peer review (mandated and documented review)|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TA3"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA bc4d1454.|2023-10-01T13:33:36+00:00|
+|ApprovedWithChanges|ApprovedWithChanges|Approved with changes|-|The decision was made to move forward with some modifications required beforehand|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"AC"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA 13c91487.|2024-02-01T07:32:30+00:00|
+|Approved|Approved|Approved|-|The decision was made to move forward|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"App"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA 13c91487.|2024-02-01T07:32:30+00:00|
+|Rejected|Rejected|Rejected|-|The decision was made to pause or stop|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Reject"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA 13c91487.|2024-02-01T07:32:30+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

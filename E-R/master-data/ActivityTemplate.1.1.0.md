@@ -19,6 +19,7 @@ Description of one type of activity, e.g., a work-step in a workflow.
 * Link to worked examples in context &rarr; [Topic: 4D Seismic Definition & Examples](../../Examples/WorkedExamples/Seismic4D/README.md)
 * Link to worked examples in context &rarr; [Topic: Direct Hydrocarbon Indicator Chance of Validity (DHI COV)](../../Examples/WorkedExamples/BusinessDecisions/DHICOV/README.md)
 * Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
+* Link to worked examples in context &rarr; [Topic: Farm-In](../../Examples/WorkedExamples/BusinessDecisions/FarmIn/README.md)
 * Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
 * Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
 * Link to worked examples in context &rarr; [Topic: Seismic Well Tie](../../Examples/WorkedExamples/SeismicWellTie/README.md)
