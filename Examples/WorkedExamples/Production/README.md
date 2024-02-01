@@ -28,26 +28,30 @@ A worked example for production data
     * Production Water Volume [Column AO]
     * Production Water Rate [Column AP]
 
-## Example Records Explained
+---
 
-### 3 Usages
+[Back to TOC](#TOC)
 
-- There are three different example records - as the
-  [work-product-component--ProductionValues](../../../E-R/work-product-component/ProductionValues.1.0.0.md) can be used
-  in multiple ways:
-  1. The content can be stored in the Production DDMS.
-  2.  The content can be stored in a report file - attached the work-product-component (WPC).
-  3.  In the less favorable case - which may cause performance issues - the content can be directly stored with the WPC
-      schema itself.
+## Three Usages Demonstrated by Record Examples
 
-#### Common ProductionValuesObservationDescription
-- For all examples:
-  * Properties relevant for Search and Discovery will be filled up within the WPC
-  * On the two former cases (1. and 2., content stored outside the WPC) - the description of the recorded series will be hosted
-    within the _"ProductionValuesObservationDescription"_
-  * In the latter case, 3., - the series themselves will be contained _"
-    ProductionValuesObservationDescription.ColumnValues"_ array
+There are three different example records - as the
+[work-product-component--ProductionValues](../../../E-R/work-product-component/ProductionValues.1.0.0.md) can be used
+in multiple ways:
 
+1. The content can be stored in the Production DDMS.
+2. The content can be stored in a report file - attached the work-product-component (WPC).
+3. In the less favorable case - which may cause performance issues - the content can be directly stored with the WPC
+   schema itself.
+
+### Common ProductionValuesObservationDescription
+
+For all examples:
+
+* Properties relevant for Search and Discovery will be filled up within the WPC
+* On the two former cases (1. and 2., content stored outside the WPC) - the description of the recorded series will be hosted
+  within the _"ProductionValuesObservationDescription"_
+* In the latter case, 3., - the series themselves will be contained _"
+  ProductionValuesObservationDescription.ColumnValues"_ array
 
 <details>
 <summary markdown="span">Common ProductionValuesObservationDescription</summary>
@@ -296,21 +300,21 @@ A worked example for production data
 
 </details>
 
-- In that case - each individual property will be described individually in the attribute _"ProductionValuesObservationDescription"_ with:
-    * Its Name
-    * Its Type
-    * Its Count (number of value per individual record - in case of storing an array of arrays)
-    * Unit Quantity (the physical growth measured)
-    * Unit Of Measure
-    * Its Type - made of
-        + A property type from reference ProductionValues
-        + A name (such as 'Oil Production Volume)
-    * Its 'Facet' - eg. the "role" description - made of
-        + A Type (Here, mainly "What" as we're dealing with measurements of something)
-        + A Role (Here the measured fluid)
+Each individual property will be described individually in the attribute _"ProductionValuesObservationDescription"_ with:
+* Its Name
+* Its Type
+* Its Count (number of value per individual record - in case of storing an array of arrays)
+* Unit Quantity (the physical growth measured)
+* Unit Of Measure
+* Its Type - made of
+    + A property type from reference ProductionValues
+    + A name (such as 'Oil Production Volume)
+* Its 'Facet' - eg. the "role" description - made of
+    + A Type (Here, mainly "What" as we're dealing with measurements of something)
+    + A Role (Here the measured fluid)
 
 
-#### Content stored either in DDMS or in File
+### Content stored either in DDMS or in File
 
 <details>
 <summary markdown="span">ProductionValues in dataset--File.Generic</summary>
@@ -346,7 +350,7 @@ A worked example for production data
 
 </details>
 
-#### Content embedded in the Storage Record (WPC)
+### Content embedded in the Storage Record (WPC)
 
 In this specific case - we'll capture the measurement themselves, per column in the attribute 
 _"ProductionValuesObservationDescription"_.
@@ -486,3 +490,7 @@ _"ProductionValuesObservationDescription"_.
 ```
 
 </details>
+
+---
+
+[Back to TOC](#TOC)
