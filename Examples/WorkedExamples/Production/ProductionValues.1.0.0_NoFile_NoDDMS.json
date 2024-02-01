@@ -418,7 +418,7 @@
           ]
         }
       ],
-      "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:Production Measurements:"
+      "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:ProductionMeasurements:"
     },
     "ObservationInterval": "Oct-2003 till Feb-2004 hence 5 months",
     "ExtensionProperties": {}
