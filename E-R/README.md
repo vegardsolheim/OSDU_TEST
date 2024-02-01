@@ -26,7 +26,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 76
+Total number of schemas in this group-type: 78
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
@@ -43,6 +43,7 @@ Total number of schemas in this group-type: 76
 * [AbstractContent.1.0.0](abstract/AbstractContent.1.0.0.md) &mdash; _The common properties used in content schemas._
 * [AbstractCoordinates.1.0.0](abstract/AbstractCoordinates.1.0.0.md) &mdash; _A geographic position on the surface of the earth._
 * [AbstractDataset.1.0.0](abstract/AbstractDataset.1.0.0.md) &mdash; _Schema fragment holding properties common for all datasets._
+* [AbstractDecisionQualityElement.1.0.0](abstract/AbstractDecisionQualityElement.1.0.0.md) &mdash; _The context for a decision quality element according to https://www.decisionprofessionals.com, i.e., one of AppropriateFrame, DoableAlternatives, InformationReliability, TradeOffAnalysis, ReasoningCorrectness, CommitmentToAction._
 * [AbstractFacet.1.0.0](abstract/AbstractFacet.1.0.0.md) &mdash; _A tuple FacetType, FacetRole, both calling specific referencesFacetType: Enumeration of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics). FacetRole: Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as "maximum", "minimum" which apply to a lot of different property types._
 * [AbstractFacility.1.1.0](abstract/AbstractFacility.1.1.0.md) &mdash; _The schema fragment included by facilities. A facility is a grouping of equipment that is located within a specific geographic boundary or site and that is used in the context of energy-related activities such as exploration, extraction, generation, storage, processing, disposal, supply, or transfer. Clarifications: (1) A facility may be surface or subsurface located. (2) Usually facility equipment is commonly owned or operated. (3) Industry definitions may vary and differ from this one. This schema fragment is included by Well, Wellbore, Rig, as well as Tank Batteries, Compression Stations, Storage Facilities, Wind Farms, Wind Turbines, Mining Facilities, etc., once these types are included in to the OSDU._
 * [AbstractFacilityEvent.1.1.0](abstract/AbstractFacilityEvent.1.1.0.md) &mdash; _A significant occurrence in the life of a facility, which often changes its state, or the state of one of its components. It can describe a point-in-time (event) or a time interval of a specific type (FacilityEventType)._
@@ -92,6 +93,7 @@ Total number of schemas in this group-type: 76
 * [AbstractStorageLocation.1.0.0](abstract/AbstractStorageLocation.1.0.0.md) &mdash; _A record about the storage location of an item, e.g. a rock or fluid sample, seismic tape, where (facility), by whom (organisation), when (dates) and how (description)._
 * [AbstractSystemProperties.1.0.0](abstract/AbstractSystemProperties.1.0.0.md) &mdash; _System properties to be injected at root level by the OsduSchemaComposer script._
 * [AbstractTechnicalAssurance.1.2.0](abstract/AbstractTechnicalAssurance.1.2.0.md) &mdash; _Describes a record's overall suitability for general business consumption based on level of trust._
+* [AbstractTrigger.1.0.0](abstract/AbstractTrigger.1.0.0.md) &mdash; _A condition, which causes a re-evaluation of the decision and optionally the re-execution of a workflow._
 * [AbstractUnstructuredColumnLayerGridPatch.1.0.0](abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md) &mdash; _Definition of a collection of polyhedra which are only organized by column. Only an abstract group type in order to be reused in GPGrid._
 * [AbstractUnstructuredGridPatch.1.0.0](abstract/AbstractUnstructuredGridPatch.1.0.0.md) &mdash; _Definition of a collection of polyhedra which are not organized in any dimension. Only an abstract group type in order to be reused in GPGrid._
 * [AbstractVectorHeaderMapping.1.1.0](abstract/AbstractVectorHeaderMapping.1.1.0.md) &mdash; _Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header._
@@ -183,7 +185,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 62
+Total number of schemas in this group-type: 63
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -195,6 +197,7 @@ Total number of schemas in this group-type: 62
 * [BHARun.1.2.0](master-data/BHARun.1.2.0.md) &mdash; _A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole._
 * [BoundaryFeature.1.1.0](master-data/BoundaryFeature.1.1.0.md) &mdash; _An interface between two geological objects, such as horizons and faults. It is a surface object._
 * [BusinessAssociate.1.0.0](master-data/BusinessAssociate.1.0.0.md) &mdash; _A legal or administrative body, person, institution, or company, or any of its divisions._
+* [BusinessDecision.1.0.0](master-data/BusinessDecision.1.0.0.md) &mdash; _The record of a technical or business decision capturing the context of the decision._
 * [CasingDesign.1.2.0](master-data/CasingDesign.1.2.0.md) &mdash; _The design of the Casing in a wellbore_
 * [ConnectedSourceDataJob.1.4.0](master-data/ConnectedSourceDataJob.1.4.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceRegistryEntry.1.3.0](master-data/ConnectedSourceRegistryEntry.1.3.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
@@ -256,7 +259,7 @@ Total number of schemas in this group-type: 62
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 401
+Total number of schemas in this group-type: 404
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -280,6 +283,7 @@ Total number of schemas in this group-type: 401
 * [AquiferStrengthType.1.0.0](reference-data/AquiferStrengthType.1.0.0.md) &mdash; _A classification of how well an aquifer delivers recharge water to the reservoir. It also refers to how well the aquifer mitigates the reservoir's normal pressure decline._
 * [ArtefactRole.1.0.0](reference-data/ArtefactRole.1.0.0.md) &mdash; _A representation of some or all of an original product adapted to a purpose._ **(PPDM governed)**
 * [ArtificialLiftType.1.0.0](reference-data/ArtificialLiftType.1.0.0.md) &mdash; _Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 'Submersible Pump',..._
+* [AssessedDecisionQuality.1.0.0](reference-data/AssessedDecisionQuality.1.0.0.md) &mdash; _It is a measure of how well a decision is made, taking into account factors such as the information available, the logic applied, and the potential consequences._
 * [AuthorityType.1.0.0](reference-data/AuthorityType.1.0.0.md) &mdash; _The type of authority given to a business associate, often an employee of a company. Authority may be extended for purchase authorizations, to sign contracts or to enter into negotiations etc._
 * [AzimuthReferenceType.1.0.0](reference-data/AzimuthReferenceType.1.0.0.md) &mdash; _The definition of north in a spatial reference survey. A reference table identifying valid north references used in surveying to define angular measurements_ **(PPDM governed)**
 * [BasinType.1.0.0](reference-data/BasinType.1.0.0.md) &mdash; _A geologic region where an accumulation of deposited sediments has depressed or is preserved within the crust._ **(PPDM governed)**
@@ -350,6 +354,8 @@ Total number of schemas in this group-type: 401
 * [DataQualityRuleStatus.1.0.0](reference-data/DataQualityRuleStatus.1.0.0.md) &mdash; _The status of a DataQualityRule in assessments controlling whether or not the rule is evaluated or under development._
 * [DataRuleDimensionType.1.0.0](reference-data/DataRuleDimensionType.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._ **(PPDM governed)**
 * [DataRulePurposeType.1.0.0](reference-data/DataRulePurposeType.1.0.0.md) &mdash; _Reference value used by QualityDataRule to indicate the purpose and expected reaction on pass or failure._
+* [DecisionApprovalStatus.1.0.0](reference-data/DecisionApprovalStatus.1.0.0.md) &mdash; _The technical approval level for decisions, e.g., Peer Review, Discipline Expert, Holistic Integration._
+* [DecisionLevel.1.0.0](reference-data/DecisionLevel.1.0.0.md) &mdash; _The business authority level, e.g., Manager, Portfolio, Strategic._
 * [DepositionalEnvironment.1.0.0](reference-data/DepositionalEnvironment.1.0.0.md) &mdash; _DepositionalEnvironment describes the combination of physical, chemical, and biological processes associated with the deposition of a particular type of sediment and, therefore, the rock types that will be formed after lithification, if the sediment is preserved in the rock record. Depositional environments in ancient sediments are recognised using a combination of sedimentary facies, facies associations, sedimentary structures and fossils, particularly trace fossil assemblages._
 * [DepositionalGrossEnvironment.1.0.0](reference-data/DepositionalGrossEnvironment.1.0.0.md) &mdash; _The super class of Depositional Environment, referred to by DepositionalEnvironment and DepositionalSubEnvironment, which further detail the environment._
 * [DepositionalSubEnvironment.1.0.0](reference-data/DepositionalSubEnvironment.1.0.0.md) &mdash; _DepositionalSubEnvironment describes a DepositionalEnvironment or a subset thereof in more detail, such that specific features and related geobodies of relevance can be discriminated._

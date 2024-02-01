@@ -138,6 +138,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Artificial Lift Type**<br>
   (OSDU entity type **ArtificialLiftType** in group-type reference-data) Description: _Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 'Submersible Pump',..._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ArtificialLiftType](../../E-R/reference-data/ArtificialLiftType.1.0.0.md)
+<a name="Assessed-Decision-Quality"></a>
+* **Assessed Decision Quality**<br>
+  (OSDU entity type **AssessedDecisionQuality** in group-type reference-data) Description: _It is a measure of how well a decision is made, taking into account factors such as the information available, the logic applied, and the potential consequences._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--AssessedDecisionQuality](../../E-R/reference-data/AssessedDecisionQuality.1.0.0.md)
 <a name="Associated-State"></a>
 * **Associated State**<br>
   (GeoPoliticalEntityType) Area governed by a Associated State-like related system. Associated State is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -250,6 +254,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Business Associate Status Type**<br>
   (OSDU entity type **BusinessAssociateStatusType** in group-type reference-data) Description: _The current status of the Business Associate, such as Active, In Receivership, Sold, Merged._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--BusinessAssociateStatusType](../../E-R/reference-data/BusinessAssociateStatusType.1.0.0.md)
+<a name="Business-Decision"></a>
+* **Business Decision**<br>
+  (OSDU entity type **BusinessDecision** in group-type master-data) Description: _The record of a technical or business decision capturing the context of the decision._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--BusinessDecision](../../E-R/master-data/BusinessDecision.1.0.0.md)
 
 Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
@@ -644,6 +652,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     * Expose setters and getters in standard exchange schema [relate WKS with this point]
     * They can expose additional protocols/schemas for domain objects
     * Example: Wellbore DOMS, Seismic DOMS
+<a name="Decision-Approval-Status"></a>
+* **Decision Approval Status**<br>
+  (OSDU entity type **DecisionApprovalStatus** in group-type reference-data) Description: _The technical approval level for decisions, e.g., Peer Review, Discipline Expert, Holistic Integration._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DecisionApprovalStatus](../../E-R/reference-data/DecisionApprovalStatus.1.0.0.md)
+<a name="Decision-Level"></a>
+* **Decision Level**<br>
+  (OSDU entity type **DecisionLevel** in group-type reference-data) Description: _The business authority level, e.g., Manager, Portfolio, Strategic._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DecisionLevel](../../E-R/reference-data/DecisionLevel.1.0.0.md)
 <a name="Delta"></a>
 * **Delta**<br>
   (ProspectType) Reservoir is river deposits at the marine margin. Delta is represented as ProspectType in OSDU.<br>

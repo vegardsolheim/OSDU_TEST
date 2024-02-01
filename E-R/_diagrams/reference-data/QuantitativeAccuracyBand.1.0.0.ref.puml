@@ -42,6 +42,7 @@ BHARun  →  SpatialLocation.QuantitativeAccuracyBandID
 Basin  →  SpatialLocation.QuantitativeAccuracyBandID
 BoundaryFeature  →  SpatialLocation.QuantitativeAccuracyBandID
 BusinessAssociate  →  SpatialLocation.QuantitativeAccuracyBandID
+BusinessDecision  →  SpatialLocation.QuantitativeAccuracyBandID
 CasingDesign  →  SpatialLocation.QuantitativeAccuracyBandID
 ConnectedSourceDataJob  →  SpatialLocation.QuantitativeAccuracyBandID
 ConnectedSourceRegistryEntry  →  SpatialLocation.QuantitativeAccuracyBandID

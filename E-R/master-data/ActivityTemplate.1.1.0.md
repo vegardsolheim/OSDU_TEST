@@ -17,7 +17,9 @@ Description of one type of activity, e.g., a work-step in a workflow.
 * Link to &rarr; [Community Schema Registration Resource ActivityTemplate.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/ActivityTemplate.1.1.0.json)
 * Link to &rarr; [Example Record ActivityTemplate.1.1.0.json](../../Examples/master-data/ActivityTemplate.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: 4D Seismic Definition & Examples](../../Examples/WorkedExamples/Seismic4D/README.md)
+* Link to worked examples in context &rarr; [Topic: Direct Hydrocarbon Indicator Chance of Validity (DHI COV)](../../Examples/WorkedExamples/BusinessDecisions/DHICOV/README.md)
 * Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
+* Link to worked examples in context &rarr; [Topic: Farm-In](../../Examples/WorkedExamples/BusinessDecisions/FarmIn/README.md)
 * Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
 * Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
 * Link to worked examples in context &rarr; [Topic: Seismic Well Tie](../../Examples/WorkedExamples/SeismicWellTie/README.md)
@@ -238,6 +240,7 @@ Description of one type of activity, e.g., a work-step in a workflow.
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ActivityTemplateID | one |  |
 | Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractTrigger.1.0.0](../abstract/AbstractTrigger.1.0.0.md) | WorkflowIDs[] | many (as array) |  |
 | Referred to by | [AbstractWPCActivity.1.0.0](../abstract/AbstractWPCActivity.1.0.0.md) | ActivityTemplateID | one |  |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ActivityTemplateID | one |  |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |

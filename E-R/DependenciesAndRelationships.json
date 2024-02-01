@@ -727,6 +727,45 @@
       }
     ]
   },
+  "abstract--AbstractDecisionQualityElement.1.0.0": {
+    "dependencies": [
+      "AbstractRemark.1.0.0"
+    ],
+    "entity_name": "AbstractDecisionQualityElement",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractDecisionQualityElement:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "EvidenceDocumentID",
+        "targetEntity": "Document",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EvidenceDataCollectionID",
+        "targetEntity": "PersistedCollection",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "AssessmentID",
+        "targetEntity": "AssessedDecisionQuality",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "abstract--AbstractFacet.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractFacet",
@@ -3051,6 +3090,31 @@
       }
     ],
     "superseded_by_latest": "abstract--AbstractTechnicalAssurance.1.2.0"
+  },
+  "abstract--AbstractTrigger.1.0.0": {
+    "dependencies": [
+      "AbstractRemark.1.0.0"
+    ],
+    "entity_name": "AbstractTrigger",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractTrigger:1.0.0",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "WorkflowIDs[]",
+        "targetEntity": "ActivityTemplate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
   },
   "abstract--AbstractUnstructuredColumnLayerGridPatch.1.0.0": {
     "dependencies": [
@@ -7526,6 +7590,172 @@
         "name": "SuccessorID",
         "targetEntity": "BusinessAssociate",
         "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "master-data--BusinessDecision.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0",
+      "AbstractProject.1.0.0",
+      "AbstractProjectActivity.1.2.0",
+      "AbstractContactUserProfile.1.0.0",
+      "AbstractDecisionQualityElement.1.0.0",
+      "AbstractTrigger.1.0.0",
+      "AbstractRemark.1.0.0"
+    ],
+    "entity_name": "BusinessDecision",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
+      },
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.2.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:master-data--BusinessDecision:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "RiskAssessmentDocument",
+        "targetEntity": "Document",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "RiskIDs[]",
+        "targetEntity": "Risk",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ApprovalStatusID",
+        "targetEntity": "DecisionApprovalStatus",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DecisionLevelID",
+        "targetEntity": "DecisionLevel",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Contributors[]",
+        "targetEntity": "AbstractContactUserProfile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "DecisionOwners[]",
+        "targetEntity": "AbstractContactUserProfile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "DecisionMakers[]",
+        "targetEntity": "AbstractContactUserProfile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "AppropriateFrame",
+        "targetEntity": "AbstractDecisionQualityElement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Triggers[]",
+        "targetEntity": "AbstractTrigger.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DoableAlternatives[].allOf",
+        "targetEntity": "AbstractDecisionQualityElement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "InformationReliability",
+        "targetEntity": "AbstractDecisionQualityElement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "TradeOffAnalysis",
+        "targetEntity": "AbstractDecisionQualityElement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReasoningCorrectness",
+        "targetEntity": "AbstractDecisionQualityElement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "CommitmentToAction",
+        "targetEntity": "AbstractDecisionQualityElement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Triggers[]",
+        "targetEntity": "AbstractTrigger.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "PriorActivityIDs[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "any-group-type",
         "type": "relation"
       }
     ]
@@ -20310,6 +20540,29 @@
       }
     ]
   },
+  "reference-data--AssessedDecisionQuality.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "AssessedDecisionQuality",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--AssessedDecisionQuality:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--AuthorityType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -22450,6 +22703,52 @@
       }
     ],
     "kind": "osdu:wks:reference-data--DataRulePurposeType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--DecisionApprovalStatus.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DecisionApprovalStatus",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DecisionApprovalStatus:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--DecisionLevel.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DecisionLevel",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DecisionLevel:1.0.0",
     "relations": [
       {
         "cardinality": "1",

@@ -98,6 +98,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [AquiferStrengthType.1.0.0](../reference-data/AquiferStrengthType.1.0.0.md) | allOf | one |  |
 | Included by | [ArtefactRole.1.0.0](../reference-data/ArtefactRole.1.0.0.md) | allOf | one |  |
 | Included by | [ArtificialLiftType.1.0.0](../reference-data/ArtificialLiftType.1.0.0.md) | allOf | one |  |
+| Included by | [AssessedDecisionQuality.1.0.0](../reference-data/AssessedDecisionQuality.1.0.0.md) | allOf | one |  |
 | Included by | [AuthorityType.1.0.0](../reference-data/AuthorityType.1.0.0.md) | allOf | one |  |
 | Included by | [AzimuthReferenceType.1.0.0](../reference-data/AzimuthReferenceType.1.0.0.md) | allOf | one |  |
 | Included by | [BasinType.1.0.0](../reference-data/BasinType.1.0.0.md) | allOf | one |  |
@@ -177,6 +178,8 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [DataQualityRuleStatus.1.0.0](../reference-data/DataQualityRuleStatus.1.0.0.md) | allOf | one |  |
 | Included by | [DataRuleDimensionType.1.0.0](../reference-data/DataRuleDimensionType.1.0.0.md) | allOf | one |  |
 | Included by | [DataRulePurposeType.1.0.0](../reference-data/DataRulePurposeType.1.0.0.md) | allOf | one |  |
+| Included by | [DecisionApprovalStatus.1.0.0](../reference-data/DecisionApprovalStatus.1.0.0.md) | allOf | one |  |
+| Included by | [DecisionLevel.1.0.0](../reference-data/DecisionLevel.1.0.0.md) | allOf | one |  |
 | Included by | [DepositionalEnvironment.1.0.0](../reference-data/DepositionalEnvironment.1.0.0.md) | allOf | one |  |
 | Included by | [DepositionalGrossEnvironment.1.0.0](../reference-data/DepositionalGrossEnvironment.1.0.0.md) | allOf | one |  |
 | Included by | [DepositionalSubEnvironment.1.0.0](../reference-data/DepositionalSubEnvironment.1.0.0.md) | allOf | one |  |

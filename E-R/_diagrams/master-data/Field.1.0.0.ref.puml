@@ -38,6 +38,7 @@ BHARun  →  GeoContexts[].FieldID
 Basin  →  GeoContexts[].FieldID
 BoundaryFeature  →  GeoContexts[].FieldID
 BusinessAssociate  →  GeoContexts[].FieldID
+BusinessDecision  →  GeoContexts[].FieldID
 CasingDesign  →  GeoContexts[].FieldID
 ConnectedSourceDataJob  →  GeoContexts[].FieldID
 ConnectedSourceRegistryEntry  →  GeoContexts[].FieldID
