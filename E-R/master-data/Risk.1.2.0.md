@@ -289,6 +289,7 @@ The exposure to the possibility of loss, injury, or other adverse or unwelcome c
 | Referred to by | [ActivityPlan.1.0.0](ActivityPlan.1.0.0.md) | WellPlanningActivities[].RiskIDs[] | many (as array) |  |
 | Referred to by | [ActivityPlan.1.1.0](ActivityPlan.1.1.0.md) | WellPlanningActivities[].RiskIDs[] | many (as array) |  |
 | Referred to by | [ActivityPlan.1.2.0](ActivityPlan.1.2.0.md) | WellPlanningActivities[].RiskIDs[] | many (as array) |  |
+| Referred to by | [BusinessDecision.1.0.0](BusinessDecision.1.0.0.md) | RiskIDs[] | many (as array) |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

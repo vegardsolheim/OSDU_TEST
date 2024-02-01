@@ -1783,7 +1783,7 @@ Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-20
 Detailed report of changes _after_ [2023-11-24](./_ChangeReports/ChangeReport-2023-11-24.md).
 
 1. Reference Value Lists
-    1. [SeismicPhase](./reference-data/SeismicPhase.1.0.0.md) received improved value descriptions as well as one more
+    1. [SeismicPhase](./reference-data/SeismicPhase.1.0.0.md) received improved value descriptions aas well as one more
        value. Details in the [migration report](../Guides/MigrationGuides/M23/reference-data--SeismicPhase.1.0.0.md).
     2. Governance for [TubularMaterialType](./reference-data/TubularMaterialType.1.0.0.md) is transferred back to OSDU.
        No changes in the reference values themselves except for setting the
@@ -1828,16 +1828,22 @@ Detailed report of changes _after_ [2023-11-24](./_ChangeReports/ChangeReport-20
        value type and value context. These records can use FacetType/FacetRole facets. A number of values have been
        added to FacetRole, see [change details](../Guides/MigrationGuides/M23/reference-data--FacetRole.1.1.0.md).
 4. **Well Delivery/Well Domain**
-    1. New [osdu:wks:work-product-component-WellMAASP:1.0.0](./work-product-component/WellMAASP.1.0.0.md) capturing '
-       Maximum Allowable Annular Surface Pressure' for a well. 
-    2. New properties were added to
+    1. New properties were added to
        [osdu:wks:master-data--TubularAssembly:2.1.0](./master-data/TubularAssembly.2.0.0.md); changes are summarised
        [here](../Guides/MigrationGuides/M23/master-data--TubularAssembly.2.0.0.md).
-    3. Similarly, new properties were added to
+    2. Similarly, new properties were added to
        [osdu:wks:master-data--TubularComponent:2.1.0](./master-data/TubularComponent.2.1.0.md); changes are summarized
        [here](../Guides/MigrationGuides/M23/master-data--TubularComponent.2.0.0.md).
-   4. It turned out that the `DrillingReasonTypeID` in Wellbore was still useful in addition to LaheeClass. The
-      deprecation decorator for this property (
-      in [AbstractWellboreDrillingReason](../Guides/MigrationGuides/M23/abstract--AbstractWellboreDrillingReason.1.1.0.md))
-      was therefore removed causing a patch version
-      of [Wellbore:1.5.1](../Guides/MigrationGuides/M23/master-data--Wellbore.1.5.0.md).
+5. **Generic Domain**
+    1. **New [master-data--BusinessDecision:1.0.0](./master-data/BusinessDecision.1.0.0.md)** capturing the
+       data foundation of business decisions and decision quality. Please refer to
+       the [worked examples section](../Examples/WorkedExamples/BusinessDecisions/README.md). The entity comes with
+       three sets of reference value lists:
+    2. Business Decision specific reference-data entities:
+        1. [reference-data--AssessedDecisionQuality:1.0.0](./reference-data/AssessedDecisionQuality.1.0.0.md)
+           _It is a measure of how well a decision is made, taking into account factors such as the information
+           available, the logic applied, and the potential consequences._
+        2. [reference-data--DecisionApprovalStatus:1.0.0](./reference-data/DecisionApprovalStatus.1.0.0.md)
+           _The technical approval level for decisions, e.g., Peer Review, Discipline Expert, Holistic Integration._
+        3. [reference-data--DecisionLevel:1.0.0](./reference-data/DecisionLevel.1.0.0.md) _The business
+           authority level, e.g., Manager, Portfolio, Strategic._

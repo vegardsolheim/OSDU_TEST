@@ -43,6 +43,9 @@ abstract "AbstractContactUserProfile" <<abstract>> {
 BusinessAssociate  →  Addresses[].PrimaryContact.OrganisationID
 BusinessAssociate  →  Contacts[].OrganisationID
 BusinessAssociate  →  Person.OrganisationID
+BusinessDecision  →  Contributors[].OrganisationID
+BusinessDecision  →  DecisionMakers[].OrganisationID
+BusinessDecision  →  DecisionOwners[].OrganisationID
 WellOperationsReport  →  JobContact[].OrganisationID
 }
 abstract "AbstractFacility" <<abstract>> {
@@ -88,6 +91,8 @@ BoundaryFeature  →  NameAliases[].DefinitionOrganisationID
 BoundaryFeature  →  TechnicalAssurances[].Reviewers[].OrganisationID
 BusinessAssociate  →  NameAliases[].DefinitionOrganisationID
 BusinessAssociate  →  TechnicalAssurances[].Reviewers[].OrganisationID
+BusinessDecision  →  NameAliases[].DefinitionOrganisationID
+BusinessDecision  →  TechnicalAssurances[].Reviewers[].OrganisationID
 CasingDesign  →  NameAliases[].DefinitionOrganisationID
 CasingDesign  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ConnectedSourceDataJob  →  NameAliases[].DefinitionOrganisationID
@@ -208,6 +213,9 @@ ActivityPlan  →  Personnel[].CompanyOrganisationID
 BHARun  →  Contractors[].ContractorOrganisationID
 BHARun  →  Operator
 BHARun  →  Personnel[].CompanyOrganisationID
+BusinessDecision  →  Contractors[].ContractorOrganisationID
+BusinessDecision  →  Operator
+BusinessDecision  →  Personnel[].CompanyOrganisationID
 ConnectedSourceDataJob  →  Contractors[].ContractorOrganisationID
 ConnectedSourceDataJob  →  Operator
 ConnectedSourceDataJob  →  Personnel[].CompanyOrganisationID
@@ -271,6 +279,7 @@ AnnularFluidType  →  NameAlias[].DefinitionOrganisationID
 AquiferStrengthType  →  NameAlias[].DefinitionOrganisationID
 ArtefactRole  →  NameAlias[].DefinitionOrganisationID
 ArtificialLiftType  →  NameAlias[].DefinitionOrganisationID
+AssessedDecisionQuality  →  NameAlias[].DefinitionOrganisationID
 AuthorityType  →  NameAlias[].DefinitionOrganisationID
 AzimuthReferenceType  →  NameAlias[].DefinitionOrganisationID
 BasinType  →  NameAlias[].DefinitionOrganisationID
@@ -340,6 +349,8 @@ DataQualityRuleSet  →  NameAlias[].DefinitionOrganisationID
 DataQualityRuleStatus  →  NameAlias[].DefinitionOrganisationID
 DataRuleDimensionType  →  NameAlias[].DefinitionOrganisationID
 DataRulePurposeType  →  NameAlias[].DefinitionOrganisationID
+DecisionApprovalStatus  →  NameAlias[].DefinitionOrganisationID
+DecisionLevel  →  NameAlias[].DefinitionOrganisationID
 DepositionGeometryType  →  NameAlias[].DefinitionOrganisationID
 DepositionalEnvironment  →  NameAlias[].DefinitionOrganisationID
 DepositionalGrossEnvironment  →  NameAlias[].DefinitionOrganisationID

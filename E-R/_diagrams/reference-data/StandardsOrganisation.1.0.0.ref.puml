@@ -32,6 +32,7 @@ package "abstract Entities" as Abstract <<frame>>
 abstract "AbstractAliasNames" <<abstract>> {
 ActivityPlan  →  ProjectNames[].DefinitionOrganisationID
 BHARun  →  ProjectNames[].DefinitionOrganisationID
+BusinessDecision  →  ProjectNames[].DefinitionOrganisationID
 ConnectedSourceDataJob  →  ProjectNames[].DefinitionOrganisationID
 ConnectedSourceRegistryEntry  →  ProjectNames[].DefinitionOrganisationID
 EvaluationPlan  →  ProjectNames[].DefinitionOrganisationID
@@ -63,6 +64,7 @@ BHARun  →  NameAliases[].DefinitionOrganisationID
 Basin  →  NameAliases[].DefinitionOrganisationID
 BoundaryFeature  →  NameAliases[].DefinitionOrganisationID
 BusinessAssociate  →  NameAliases[].DefinitionOrganisationID
+BusinessDecision  →  NameAliases[].DefinitionOrganisationID
 CasingDesign  →  NameAliases[].DefinitionOrganisationID
 ConnectedSourceDataJob  →  NameAliases[].DefinitionOrganisationID
 ConnectedSourceRegistryEntry  →  NameAliases[].DefinitionOrganisationID
@@ -140,6 +142,7 @@ AnnularFluidType  →  NameAlias[].DefinitionOrganisationID
 AquiferStrengthType  →  NameAlias[].DefinitionOrganisationID
 ArtefactRole  →  NameAlias[].DefinitionOrganisationID
 ArtificialLiftType  →  NameAlias[].DefinitionOrganisationID
+AssessedDecisionQuality  →  NameAlias[].DefinitionOrganisationID
 AuthorityType  →  NameAlias[].DefinitionOrganisationID
 AzimuthReferenceType  →  NameAlias[].DefinitionOrganisationID
 BasinType  →  NameAlias[].DefinitionOrganisationID
@@ -209,6 +212,8 @@ DataQualityRuleSet  →  NameAlias[].DefinitionOrganisationID
 DataQualityRuleStatus  →  NameAlias[].DefinitionOrganisationID
 DataRuleDimensionType  →  NameAlias[].DefinitionOrganisationID
 DataRulePurposeType  →  NameAlias[].DefinitionOrganisationID
+DecisionApprovalStatus  →  NameAlias[].DefinitionOrganisationID
+DecisionLevel  →  NameAlias[].DefinitionOrganisationID
 DepositionGeometryType  →  NameAlias[].DefinitionOrganisationID
 DepositionalEnvironment  →  NameAlias[].DefinitionOrganisationID
 DepositionalGrossEnvironment  →  NameAlias[].DefinitionOrganisationID

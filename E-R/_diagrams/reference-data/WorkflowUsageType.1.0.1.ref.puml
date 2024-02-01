@@ -62,6 +62,10 @@ BusinessAssociate  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 BusinessAssociate  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 BusinessAssociate  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 BusinessAssociate  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+BusinessDecision  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+BusinessDecision  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+BusinessDecision  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+BusinessDecision  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 CasingDesign  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
