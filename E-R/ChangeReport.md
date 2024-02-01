@@ -1834,3 +1834,16 @@ Detailed report of changes _after_ [2023-11-24](./_ChangeReports/ChangeReport-20
     2. Similarly, new properties were added to
        [osdu:wks:master-data--TubularComponent:2.1.0](./master-data/TubularComponent.2.1.0.md); changes are summarized
        [here](../Guides/MigrationGuides/M23/master-data--TubularComponent.2.0.0.md).
+5. **Generic Domain**
+    1. **New [master-data--BusinessDecision:1.0.0](./master-data/BusinessDecision.1.0.0.md)** capturing the
+       data foundation of business decisions and decision quality. Please refer to
+       the [worked examples section](../Examples/WorkedExamples/BusinessDecisions/README.md). The entity comes with
+       three sets of reference value lists:
+    2. Business Decision specific reference-data entities:
+        1. [reference-data--AssessedDecisionQuality:1.0.0](./reference-data/AssessedDecisionQuality.1.0.0.md)
+           _It is a measure of how well a decision is made, taking into account factors such as the information
+           available, the logic applied, and the potential consequences._
+        2. [reference-data--DecisionApprovalStatus:1.0.0](./reference-data/DecisionApprovalStatus.1.0.0.md)
+           _The technical approval level for decisions, e.g., Peer Review, Discipline Expert, Holistic Integration._
+        3. [reference-data--DecisionLevel:1.0.0](./reference-data/DecisionLevel.1.0.0.md) _The business
+           authority level, e.g., Manager, Portfolio, Strategic._
