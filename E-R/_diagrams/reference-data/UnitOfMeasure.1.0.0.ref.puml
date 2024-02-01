@@ -37,6 +37,8 @@ GeoReferencedImage  →  EmbeddedBinGrid.ABCDBinGridSpatialLocation.AsIngestedCo
 SeismicBinGrid  →  ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalUnitID
 }
 abstract "AbstractColumnBasedTable" <<abstract>> {
+ProductionValues  →  ProductionValuesObservationDescription.Columns[].UnitOfMeasureID
+ProductionValues  →  ProductionValuesObservationDescription.KeyColumns[].UnitOfMeasureID
 ReservoirEstimatedVolumes  →  Volumes.Columns[].UnitOfMeasureID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].UnitOfMeasureID
 WellboreIntervalSet  →  IntervalProperties.Columns[].UnitOfMeasureID

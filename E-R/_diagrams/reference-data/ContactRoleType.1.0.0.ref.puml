@@ -55,6 +55,7 @@ CasingDesign  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ConnectedSourceDataJob  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ConnectedSourceRegistryEntry  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Coring  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+DowntimeEvent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 EvaluationPlan  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Field  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 FluidsProgram  →  TechnicalAssurances[].Reviewers[].RoleTypeID

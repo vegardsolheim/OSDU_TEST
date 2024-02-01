@@ -547,6 +547,7 @@ Document  →  NameAliases[].AliasNameTypeID
 EarthModelInterpretation  →  NameAliases[].AliasNameTypeID
 FaultInterpretation  →  NameAliases[].AliasNameTypeID
 FaultSystem  →  NameAliases[].AliasNameTypeID
+FlowTest  →  NameAliases[].AliasNameTypeID
 FluidBoundaryInterpretation  →  NameAliases[].AliasNameTypeID
 FormationIntegrityTest  →  NameAliases[].AliasNameTypeID
 GenericImage  →  NameAliases[].AliasNameTypeID
@@ -571,6 +572,7 @@ PPFGDataset  →  NameAliases[].AliasNameTypeID
 PersistedCollection  →  NameAliases[].AliasNameTypeID
 PlannedLithology  →  NameAliases[].AliasNameTypeID
 ProcessedInSAR  →  NameAliases[].AliasNameTypeID
+ProductionValues  →  NameAliases[].AliasNameTypeID
 ReservoirCompartmentInterpretation  →  NameAliases[].AliasNameTypeID
 ReservoirEstimatedVolumes  →  NameAliases[].AliasNameTypeID
 ReservoirModelScenario  →  NameAliases[].AliasNameTypeID

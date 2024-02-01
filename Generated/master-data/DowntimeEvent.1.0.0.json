@@ -94,11 +94,16 @@
           "$ref": "../abstract/AbstractCommonResources.1.0.0.json"
         },
         {
-          "$ref": "../abstract/AbstractMaster.1.1.0.json"
+          "$ref": "../abstract/AbstractMaster.1.2.0.json"
         },
         {
           "type": "object",
           "properties": {
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "The name of this downtime event."
+            },
             "ReportingEntityID": {
               "type": "string",
               "title": "Reporting Entity",

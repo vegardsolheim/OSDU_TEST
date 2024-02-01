@@ -67,6 +67,7 @@ ConnectedSourceRegistryEntry  →  TechnicalAssurances[].TechnicalAssuranceTypeI
 Coring  →  TechnicalAssuranceTypeID
 Coring  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 DowntimeEvent  →  TechnicalAssuranceTypeID
+DowntimeEvent  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 EvaluationPlan  →  TechnicalAssuranceTypeID
 EvaluationPlan  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 Field  →  TechnicalAssuranceTypeID

@@ -54,6 +54,8 @@ ConnectedSourceRegistryEntry  →  TechnicalAssurances[].AcceptableUsage[].DataQ
 ConnectedSourceRegistryEntry  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 Coring  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 Coring  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+DowntimeEvent  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+DowntimeEvent  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 EvaluationPlan  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 EvaluationPlan  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 Field  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
@@ -178,6 +180,8 @@ FaultInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 FaultInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 FaultSystem  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 FaultSystem  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+FlowTest  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+FlowTest  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 FluidBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 FluidBoundaryInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 FormationIntegrityTest  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
@@ -226,6 +230,8 @@ PlannedLithology  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 PlannedLithology  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 ProcessedInSAR  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 ProcessedInSAR  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+ProductionValues  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+ProductionValues  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 ReservoirEstimatedVolumes  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID

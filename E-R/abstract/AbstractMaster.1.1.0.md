@@ -105,7 +105,6 @@ Properties shared with all master-data schema instances.
 | Included by | [ConnectedSourceRegistryEntry.1.1.0](../master-data/ConnectedSourceRegistryEntry.1.1.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceRegistryEntry.1.2.0](../master-data/ConnectedSourceRegistryEntry.1.2.0.md) | allOf | one |  |
 | Included by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | allOf | one |  |
-| Included by | [DowntimeEvent.1.0.0](../master-data/DowntimeEvent.1.0.0.md) | allOf | one |  |
 | Included by | [HoleSection.1.1.0](../master-data/HoleSection.1.1.0.md) | allOf | one |  |
 | Included by | [HoleSection.1.2.0](../master-data/HoleSection.1.2.0.md) | allOf | one |  |
 | Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | allOf | one |  |

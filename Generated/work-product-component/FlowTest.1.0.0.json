@@ -94,7 +94,7 @@
           "$ref": "../abstract/AbstractCommonResources.1.0.0.json"
         },
         {
-          "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+          "$ref": "../abstract/AbstractWPCGroupType.1.2.0.json"
         },
         {
           "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
@@ -388,7 +388,7 @@
   "x-osdu-inheriting-from-kind": [
     {
       "name": "WorkProductComponent",
-      "kind": "osdu:wks:AbstractWPCGroupType:1.0.0"
+      "kind": "osdu:wks:AbstractWPCGroupType:1.2.0"
     }
   ]
 }

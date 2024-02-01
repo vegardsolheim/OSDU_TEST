@@ -547,6 +547,7 @@ Document  →  NameAliases[].DefinitionOrganisationID
 EarthModelInterpretation  →  NameAliases[].DefinitionOrganisationID
 FaultInterpretation  →  NameAliases[].DefinitionOrganisationID
 FaultSystem  →  NameAliases[].DefinitionOrganisationID
+FlowTest  →  NameAliases[].DefinitionOrganisationID
 FluidBoundaryInterpretation  →  NameAliases[].DefinitionOrganisationID
 FormationIntegrityTest  →  NameAliases[].DefinitionOrganisationID
 GenericImage  →  NameAliases[].DefinitionOrganisationID
@@ -571,6 +572,7 @@ PPFGDataset  →  NameAliases[].DefinitionOrganisationID
 PersistedCollection  →  NameAliases[].DefinitionOrganisationID
 PlannedLithology  →  NameAliases[].DefinitionOrganisationID
 ProcessedInSAR  →  NameAliases[].DefinitionOrganisationID
+ProductionValues  →  NameAliases[].DefinitionOrganisationID
 ReservoirCompartmentInterpretation  →  NameAliases[].DefinitionOrganisationID
 ReservoirEstimatedVolumes  →  NameAliases[].DefinitionOrganisationID
 ReservoirModelScenario  →  NameAliases[].DefinitionOrganisationID

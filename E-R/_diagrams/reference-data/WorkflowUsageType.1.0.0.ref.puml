@@ -78,6 +78,10 @@ Coring  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 Coring  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 Coring  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 Coring  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+DowntimeEvent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+DowntimeEvent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+DowntimeEvent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+DowntimeEvent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 EvaluationPlan  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 EvaluationPlan  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 EvaluationPlan  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
@@ -331,7 +335,9 @@ FaultSystem  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 FaultSystem  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 FaultSystem  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 FlowTest  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+FlowTest  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 FlowTest  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+FlowTest  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 FluidBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 FluidBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 FluidBoundaryInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
@@ -429,7 +435,9 @@ ProcessedInSAR  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 ProcessedInSAR  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 ProcessedInSAR  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 ProductionValues  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+ProductionValues  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 ProductionValues  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+ProductionValues  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage

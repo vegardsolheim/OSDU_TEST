@@ -62,6 +62,10 @@
     "Datasets": [
       "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
     ],
+    "DDMSDatasets": [
+      "urn://wddms-3/uuid:20840361-adc0-4842-999b-5639bd07bb38",
+      "eml://rddms-1/dataspace('demo/Volve')/resqml20.obj_ContinuousProperty(1615d8d2-2a2d-482c-885e-14225b89e90c)"
+    ],
     "Artefacts": [
       {
         "RoleID": "namespace:reference-data--ArtefactRole:AdaptedContent:",
@@ -77,24 +81,41 @@
         "Reviewers": [
           {
             "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
+            "DataGovernanceRoleTypeID": "namespace:reference-data--DataGovernanceRoleType:SME:",
+            "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
             "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-            "Name": "Example Name"
+            "Name": "John Smith"
           }
         ],
         "AcceptableUsage": [
           {
-            "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
-            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:"
+            "WorkflowUsageTypeID": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
+            "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:",
+            "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:SeismicProcessingQCRuleSet:",
+            "DataQualityID": "namespace:work-product-component--DataQuality:6a433d16-07c8-4f4d-9ddc-5608e2ec4234:1562066077849221",
+            "ValueChainStatusTypeID": "namespace:reference-data--ValueChainStatusType:Exploration:"
           }
         ],
         "UnacceptableUsage": [
           {
-            "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
-            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:"
+            "WorkflowUsageTypeID": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
+            "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:",
+            "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:SeismicInterpretationQCRuleSet:",
+            "DataQualityID": "namespace:work-product-component--DataQuality:d79bf97c-ff7c-4b82-89b5-c88520c15017:1562066009929332",
+            "ValueChainStatusTypeID": "namespace:reference-data--ValueChainStatusType:FieldDevelopment:"
           }
         ],
         "EffectiveDate": "2020-02-13",
         "Comment": "This is free form text from reviewer, e.g. restrictions on use"
+      }
+    ],
+    "NameAliases": [
+      {
+        "AliasName": "Example AliasName",
+        "AliasNameTypeID": "namespace:reference-data--AliasNameType:RegulatoryIdentifier:",
+        "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
       }
     ],
     "Name": "Example Name",

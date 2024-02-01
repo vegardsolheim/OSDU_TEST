@@ -8383,7 +8383,7 @@
   },
   "master-data--DowntimeEvent.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.1.0"
+      "AbstractMaster.1.2.0"
     ],
     "entity_name": "DowntimeEvent",
     "group": "master-data",
@@ -8393,7 +8393,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractMaster.1.1.0",
+        "targetEntity": "AbstractMaster.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -35288,7 +35288,7 @@
   },
   "work-product-component--FlowTest.1.0.0": {
     "dependencies": [
-      "AbstractWPCGroupType.1.0.0",
+      "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
       "AbstractPTCondition.1.1.0"
     ],
@@ -35296,7 +35296,7 @@
     "group": "work-product-component",
     "inherited_from": [
       {
-        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
         "name": "WorkProductComponent"
       }
     ],
@@ -35305,7 +35305,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -40567,17 +40567,17 @@
   },
   "work-product-component--ProductionValues.1.0.0": {
     "dependencies": [
-      "AbstractWPCGroupType.1.0.0",
+      "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
       "AbstractDowntimeContext.1.0.0",
       "AbstractPTCondition.1.1.0",
-      "AbstractColumnBasedTable.1.0.0"
+      "AbstractColumnBasedTable.1.1.0"
     ],
     "entity_name": "ProductionValues",
     "group": "work-product-component",
     "inherited_from": [
       {
-        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
         "name": "WorkProductComponent"
       }
     ],
@@ -40586,7 +40586,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -40726,7 +40726,7 @@
       {
         "cardinality": "1",
         "name": "ProductionValuesObservationDescription",
-        "targetEntity": "AbstractColumnBasedTable.1.0.0",
+        "targetEntity": "AbstractColumnBasedTable.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       }

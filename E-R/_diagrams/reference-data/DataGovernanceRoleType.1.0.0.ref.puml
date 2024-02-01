@@ -55,6 +55,7 @@ CasingDesign  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ConnectedSourceDataJob  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ConnectedSourceRegistryEntry  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Coring  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+DowntimeEvent  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 EvaluationPlan  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Field  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 FluidsProgram  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
@@ -118,6 +119,7 @@ Document  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 EarthModelInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 FaultInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 FaultSystem  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+FlowTest  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 FluidBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 FormationIntegrityTest  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GenericImage  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
@@ -142,6 +144,7 @@ PPFGDataset  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 PersistedCollection  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 PlannedLithology  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+ProductionValues  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ReservoirEstimatedVolumes  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ReservoirModelScenario  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

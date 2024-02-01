@@ -97,6 +97,7 @@ ConnectedSourceRegistryEntry  →  TechnicalAssurances[].Reviewers[].Organisatio
 Coring  →  NameAliases[].DefinitionOrganisationID
 Coring  →  TechnicalAssurances[].Reviewers[].OrganisationID
 DowntimeEvent  →  NameAliases[].DefinitionOrganisationID
+DowntimeEvent  →  TechnicalAssurances[].Reviewers[].OrganisationID
 EvaluationPlan  →  NameAliases[].DefinitionOrganisationID
 EvaluationPlan  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Field  →  NameAliases[].DefinitionOrganisationID
@@ -698,6 +699,7 @@ FaultInterpretation  →  NameAliases[].DefinitionOrganisationID
 FaultInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 FaultSystem  →  NameAliases[].DefinitionOrganisationID
 FaultSystem  →  TechnicalAssurances[].Reviewers[].OrganisationID
+FlowTest  →  NameAliases[].DefinitionOrganisationID
 FlowTest  →  TechnicalAssurances[].Reviewers[].OrganisationID
 FluidBoundaryInterpretation  →  NameAliases[].DefinitionOrganisationID
 FluidBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
@@ -747,6 +749,7 @@ PlannedLithology  →  NameAliases[].DefinitionOrganisationID
 PlannedLithology  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ProcessedInSAR  →  NameAliases[].DefinitionOrganisationID
 ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].OrganisationID
+ProductionValues  →  NameAliases[].DefinitionOrganisationID
 ProductionValues  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ReservoirCompartmentInterpretation  →  NameAliases[].DefinitionOrganisationID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID

@@ -94,7 +94,7 @@
           "$ref": "../abstract/AbstractCommonResources.1.0.0.json"
         },
         {
-          "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+          "$ref": "../abstract/AbstractWPCGroupType.1.2.0.json"
         },
         {
           "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
@@ -361,7 +361,7 @@
               "description": "Used to capture the conditions at which measurement have been made/computed"
             },
             "ProductionValuesObservationDescription": {
-              "$ref": "../abstract/AbstractColumnBasedTable.1.0.0.json",
+              "$ref": "../abstract/AbstractColumnBasedTable.1.1.0.json",
               "title": "Production Values Observation Stream Description",
               "description": "Table describing the observations (estimations or measurements) captured from this WPC. \nIt can either be restricted to \"Properties Descriptions\" only when we have a separated content storage OR used to capture the stream content itself whenever required"
             },
@@ -420,7 +420,7 @@
   "x-osdu-inheriting-from-kind": [
     {
       "name": "WorkProductComponent",
-      "kind": "osdu:wks:AbstractWPCGroupType:1.0.0"
+      "kind": "osdu:wks:AbstractWPCGroupType:1.2.0"
     }
   ]
 }

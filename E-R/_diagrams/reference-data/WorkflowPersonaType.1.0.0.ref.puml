@@ -103,6 +103,11 @@ Coring  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 Coring  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 Coring  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 Coring  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+DowntimeEvent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+DowntimeEvent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+DowntimeEvent  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+DowntimeEvent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+DowntimeEvent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 EvaluationPlan  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 EvaluationPlan  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 EvaluationPlan  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
@@ -417,7 +422,10 @@ FaultSystem  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 FaultSystem  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 FaultSystem  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 FlowTest  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+FlowTest  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+FlowTest  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 FlowTest  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+FlowTest  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 FluidBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 FluidBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 FluidBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
@@ -539,7 +547,10 @@ ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 ProcessedInSAR  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 ProcessedInSAR  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 ProductionValues  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+ProductionValues  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+ProductionValues  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 ProductionValues  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+ProductionValues  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
