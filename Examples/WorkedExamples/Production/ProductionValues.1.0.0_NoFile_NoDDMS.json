@@ -103,12 +103,6 @@
       "KeyColumns": [],
       "Columns": [
         {
-          "ValueType": "string",
-          "ValueCount": 1,
-          "ColumnName": "ProductionValuesStream",
-          "PropertyType": {}
-        },
-        {
           "ColumnName": "DateTime",
           "ValueType": "number",
           "ValueCount": 1,
@@ -393,7 +387,7 @@
             732,
             739,
             723
-	  ]
+          ]
         },
         {
           "NumberColumn": [
@@ -402,52 +396,52 @@
             0.83388968,
             0.84186403,
             0.88043948
-	  ]
+          ]
         },
-	{
+        {
           "NumberColumn": [
             0.795,
             0.795,
             0.795,
             0.795,
             0.795
-	  ]
+          ]
         },
-	{
+        {
           "NumberColumn": [
             627,
             595,
             527,
             721,
             575
-	  ]
+          ]
         },
-	{
+        {
           "NumberColumn": [
             0.12722032,
             0.12475167,
             0.10693,
             0.14629323,
             0.12471552
-	  ]
+          ]
         },
-	{
+        {
           "NumberColumn": [
             541,
             602,
             528,
             515,
             490
-	  ]
+          ]
         },
-	{
+        {
           "NumberColumn": [
             0.10977065,
             0.12621933,
             0.1071329,
             0.10449516,
             0.10627931
-	  ]
+          ]
         }
       ],
       "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:ProductionMeasurements:"

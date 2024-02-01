@@ -65,12 +65,6 @@ For all examples:
       "KeyColumns": [],
       "Columns": [
         {
-          "ValueType": "string",
-          "ValueCount": 1,
-          "ColumnName": "ProductionValuesStream",
-          "PropertyType": {}
-        },
-        {
           "ColumnName": "DateTime",
           "ValueType": "number",
           "ValueCount": 1,
@@ -352,7 +346,7 @@ Each individual property will be described individually in the attribute _"Produ
 
 ### Content embedded in the Storage Record (WPC)
 
-In this specific case - we'll capture the measurement themselves, per column in the attribute 
+In this specific case - we'll capture the measurement themselves, per column in the attribute
 _"ProductionValuesObservationDescription"_.
 
 

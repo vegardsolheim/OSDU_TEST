@@ -106,12 +106,6 @@
       "KeyColumns": [],
       "Columns": [
         {
-          "ValueType": "string",
-          "ValueCount": 1,
-          "ColumnName": "ProductionValuesStream",
-          "PropertyType": {}
-        },
-        {
           "ColumnName": "DateTime",
           "ValueType": "number",
           "ValueCount": 1,
