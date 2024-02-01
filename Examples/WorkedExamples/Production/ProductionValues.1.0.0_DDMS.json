@@ -214,14 +214,14 @@
           ]
         },
         {
-          "ColumnName": "GasProductionVolume - KiloStandardCubicMeter",
+          "ColumnName": "AssociatedGasProductionVolume - KiloStandardCubicMeter",
           "ValueType": "number",
           "ValueCount": 1,
           "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:",
           "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3:",
           "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:",
-            "Name": "Oil Production Volume in KiloStandardCubicMeter"
+            "Name": "Associated Gas Production Volume in KiloStandardCubicMeter"
           },
           "FacetIDs": [
             {
@@ -231,14 +231,14 @@
           ]
         },
         {
-          "ColumnName": "GasProductionRate",
+          "ColumnName": "AssociatedGasProductionRate",
           "ValueType": "number",
           "ValueCount": 1,
           "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume%20per%20time:",
           "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:1E6%20ft3%2Fd:",
           "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:",
-            "Name": "Gas Production Flow Rate"
+            "Name": "Associated Gas Production Flow Rate"
           },
           "FacetIDs": [
             {
@@ -248,14 +248,14 @@
           ]
         },
         {
-          "ColumnName": "OilProductionDensity",
+          "ColumnName": "AssociatedGasProductionDensity",
           "ValueType": "number",
           "ValueCount": 1,
           "UnitQuantityID": "namespace:reference-data--UnitQuantity:mass%20per%20volume:",
           "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fm3:",
           "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:fd8a4e2e-63d7-43d9-926a-a23da337dc6c:",
-            "Name": "Gas Production Density"
+            "Name": "Associated Gas Production Density"
           },
           "FacetIDs": [
             {
