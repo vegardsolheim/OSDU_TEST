@@ -46,6 +46,9 @@
     }
   ],
   "data": {
+    "Datasets": [
+      "osduprod-opendes:dataset--File.Generic:fc189cd0-3a49-486e-a6da-a38dddaa8433:"
+    ],
     "Source": "North Sea NSTA Public site",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "IsExtendedLoad": true,
@@ -66,12 +69,28 @@
     "ReportingEntityID": "namespace:master-data--Field:Singleton:",
     "StartDateTime": "2003-10-01",
     "EndDateTime": "2004-02-01",
-    "NominalPeriodIDs": ["namespace:reference-data--ReportingPeriod:Month:"],
-    "QuantityMethodIDs": ["namespace:reference-data--QuantityMethod:Allocated:"],
-    "DurationContextIDs": ["namespace:reference-data--DurationContext:Calendar Days:"],
-    "PropertyIDs": ["namespace:reference-data--ProductionProperty:Mass:","namespace:reference-data--ProductionProperty:Volume:","namespace:reference-data--ProductionProperty:Density:"  ],
-    "ProductIDs": ["namespace:reference-data--ProductionKind:Oil:","namespace:reference-data--ProductionKind:AssociatedGas:","namespace:reference-data--ProductionKind:Water:"],
-    "DispositionIDs": ["namespace:reference-data--Disposition:Transferred:"],
+    "NominalPeriodIDs": [
+      "namespace:reference-data--ReportingPeriod:Month:"
+    ],
+    "QuantityMethodIDs": [
+      "namespace:reference-data--QuantityMethod:Allocated:"
+    ],
+    "DurationContextIDs": [
+      "namespace:reference-data--DurationContext:CalendarDays:"
+    ],
+    "PropertyIDs": [
+      "namespace:reference-data--ProductionPropertyType:Mass:",
+      "namespace:reference-data--ProductionPropertyType:Volume:",
+      "namespace:reference-data--ProductionPropertyType:Density:"
+    ],
+    "ProductIDs": [
+      "namespace:reference-data--ProductKind:Oil:",
+      "namespace:reference-data--ProductKind:AssociatedGas:",
+      "namespace:reference-data--ProductKind:Water:"
+    ],
+    "DispositionIDs": [
+      "namespace:reference-data--DispositionType:Transferred:"
+    ],
     "ValueContexts": [
       {
         "DowntimeEventID": "namespace:master-data--DowntimeEvent:SomeUniqueDowntimeEventID:",
@@ -93,10 +112,10 @@
           "PropertyType": {}
         },
         {
-          "ColumnName": "DateTime",  
-	  "ValueType": "number",
+          "ColumnName": "DateTime",
+          "ValueType": "number",
           "ValueCount": 1,
-          "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:second:",
+          "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:s:",
           "UnitQuantityID": "namespace:reference-data--UnitQuantity:T:",
           "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:Time:",
@@ -110,16 +129,15 @@
           ]
         },
         {
-          "ColumnName": "OilProductionMass",  
+          "ColumnName": "OilProductionMass",
           "ValueType": "number",
           "ValueCount": 1,
           "UnitQuantityID": "namespace:reference-data--UnitQuantity:mass:",
           "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:t:",
-          "PropertyType": {  
-            "PropertyTypeID": "namespace:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:", 
+          "PropertyType": {
+            "PropertyTypeID": "namespace:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:",
             "Name": "OIL Production Mass"
           },
-
           "FacetIDs": [
             {
               "FacetTypeID": "namespace:reference-data--FacetType:what:",
@@ -129,11 +147,11 @@
         },
         {
           "ColumnName": "OilProductionVolume",
-          "ValueType": "number",  
+          "ValueType": "number",
           "ValueCount": 1,
-          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:", 
+          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:",
           "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3:",
-          "PropertyType": {  
+          "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:",
             "Name": "Oil Production Volume"
           },
@@ -146,11 +164,11 @@
         },
         {
           "ColumnName": "OilProductionRate",
-          "ValueType": "number",  
+          "ValueType": "number",
           "ValueCount": 1,
-          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume per time:", 
-          "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:1E6 bbl/d:",
-          "PropertyType": {  
+          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume%20per%20time:",
+          "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:1E6%20bbl%2Fd:",
+          "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:",
             "Name": "Oil Production Flow Rate"
           },
@@ -163,11 +181,11 @@
         },
         {
           "ColumnName": "OilProductionDensity",
-          "ValueType": "number",  
+          "ValueType": "number",
           "ValueCount": 1,
-          "UnitQuantityID": "namespace:reference-data--UnitQuantity:mass per volume:", 
-          "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg/m3:",
-          "PropertyType": {  
+          "UnitQuantityID": "namespace:reference-data--UnitQuantity:mass%20per%20volume:",
+          "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fm3:",
+          "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:fd8a4e2e-63d7-43d9-926a-a23da337dc6c:",
             "Name": "Oil Production Density"
           },
@@ -179,16 +197,15 @@
           ]
         },
         {
-          "ColumnName": "AssociatedGasProductionMass", 
+          "ColumnName": "AssociatedGasProductionMass",
           "ValueType": "number",
           "ValueCount": 1,
           "UnitQuantityID": "namespace:reference-data--UnitQuantity:mass:",
           "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:t:",
-          "PropertyType": {  
-            "PropertyTypeID": "namespace:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:", 
+          "PropertyType": {
+            "PropertyTypeID": "namespace:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:",
             "Name": "Associated Gas Production Mass"
           },
-
           "FacetIDs": [
             {
               "FacetTypeID": "namespace:reference-data--FacetType:what:",
@@ -198,11 +215,11 @@
         },
         {
           "ColumnName": "GasProductionVolume - KiloStandardCubicMeter",
-          "ValueType": "number",  
+          "ValueType": "number",
           "ValueCount": 1,
-          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:", 
-          "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure::",
-          "PropertyType": {  
+          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:",
+          "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3:",
+          "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:",
             "Name": "Oil Production Volume in KiloStandardCubicMeter"
           },
@@ -215,11 +232,11 @@
         },
         {
           "ColumnName": "GasProductionRate",
-          "ValueType": "number",  
+          "ValueType": "number",
           "ValueCount": 1,
-          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume per time:", 
-          "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:1E6 ft3/d:",
-          "PropertyType": {  
+          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume%20per%20time:",
+          "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:1E6%20ft3%2Fd:",
+          "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:",
             "Name": "Gas Production Flow Rate"
           },
@@ -232,11 +249,11 @@
         },
         {
           "ColumnName": "OilProductionDensity",
-          "ValueType": "number",  
+          "ValueType": "number",
           "ValueCount": 1,
-          "UnitQuantityID": "namespace:reference-data--UnitQuantity:mass per volume:", 
-          "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg/m3:",
-          "PropertyType": {  
+          "UnitQuantityID": "namespace:reference-data--UnitQuantity:mass%20per%20volume:",
+          "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fm3:",
+          "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:fd8a4e2e-63d7-43d9-926a-a23da337dc6c:",
             "Name": "Gas Production Density"
           },
@@ -249,11 +266,11 @@
         },
         {
           "ColumnName": "InjectionWaterVolume",
-          "ValueType": "number",  
+          "ValueType": "number",
           "ValueCount": 1,
-          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:", 
+          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:",
           "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3:",
-          "PropertyType": {  
+          "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:",
             "Name": "Water Production Volume"
           },
@@ -266,11 +283,11 @@
         },
         {
           "ColumnName": "InjectionWaterRate",
-          "ValueType": "number",  
+          "ValueType": "number",
           "ValueCount": 1,
-          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume per time:", 
-          "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:1E6 bbl/d:",
-          "PropertyType": {  
+          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume%20per%20time:",
+          "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:1E6%20bbl%2Fd:",
+          "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:",
             "Name": "Water Injection Flow Rate"
           },
@@ -281,13 +298,13 @@
             }
           ]
         },
-         {
+        {
           "ColumnName": "ProductionWaterVolume",
-          "ValueType": "number",  
+          "ValueType": "number",
           "ValueCount": 1,
-          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:", 
+          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume:",
           "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3:",
-          "PropertyType": {  
+          "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:",
             "Name": "Water Production Volume"
           },
@@ -300,11 +317,11 @@
         },
         {
           "ColumnName": "ProductionWaterRate",
-          "ValueType": "number",  
+          "ValueType": "number",
           "ValueCount": 1,
-          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume per time:", 
-          "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:1E6 bbl/d:",
-          "PropertyType": {  
+          "UnitQuantityID": "namespace:reference-data--UnitQuantity:volume%20per%20time:",
+          "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:1E6%20bbl%2Fd:",
+          "PropertyType": {
             "PropertyTypeID": "namespace:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:",
             "Name": "Water Production Flow Rate"
           },
@@ -314,14 +331,11 @@
               "FacetRoleID": "namespace:reference-data--FacetRole:water:"
             }
           ]
-        }       
+        }
       ],
-      "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:Production Measurements:"
+      "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:ProductionMeasurements:"
     },
     "ObservationInterval": "Oct-2003 till Feb-2004 hence 5 months",
     "ExtensionProperties": {}
-    "Datasets": [
-      "osduprod-opendes:dataset--File.Generic:fc189cd0-3a49-486e-a6da-a38dddaa8433:"
-    ]
   }
 }
