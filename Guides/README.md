@@ -249,6 +249,9 @@
     * [Appendix E.1.2 `date-time` Validation](Chapters/94-KnownIssues.md#appendix-e12-date-time-validation)
     * [Appendix E.1.3 GeoContexts](Chapters/94-KnownIssues.md#appendix-e13-geocontexts)
   * [Appendix E.2 Relationships](Chapters/94-KnownIssues.md#appendix-e2-relationships)
+  * [Appendix E.3 Impacts due to Core Service Issues](Chapters/94-KnownIssues.md#appendix-e3-impacts-due-to-core-service-issues)
+    * [Appendix E.3.1 Record id Constraints](Chapters/94-KnownIssues.md#appendix-e31-record-id-constraints)
+    * [Appendix E.3.2 Normalization](Chapters/94-KnownIssues.md#appendix-e32-normalization)
 
 # Appendix
 
