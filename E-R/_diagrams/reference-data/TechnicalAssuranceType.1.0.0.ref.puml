@@ -68,8 +68,6 @@ ConnectedSourceRegistryEntry  →  TechnicalAssuranceTypeID
 ConnectedSourceRegistryEntry  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 Coring  →  TechnicalAssuranceTypeID
 Coring  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-DowntimeEvent  →  TechnicalAssuranceTypeID
-DowntimeEvent  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 EvaluationPlan  →  TechnicalAssuranceTypeID
 EvaluationPlan  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 Field  →  TechnicalAssuranceTypeID
@@ -186,6 +184,7 @@ CementJob  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ColumnBasedTable  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 DataQuality  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 Document  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+DowntimeEvent  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 EarthModelInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 FaultInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 FaultSystem  →  TechnicalAssurances[].TechnicalAssuranceTypeID

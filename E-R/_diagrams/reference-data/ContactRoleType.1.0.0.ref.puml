@@ -59,7 +59,6 @@ CasingDesign  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ConnectedSourceDataJob  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ConnectedSourceRegistryEntry  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Coring  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-DowntimeEvent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 EvaluationPlan  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Field  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 FluidsProgram  →  TechnicalAssurances[].Reviewers[].RoleTypeID
@@ -124,6 +123,7 @@ CementJob  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ColumnBasedTable  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 DataQuality  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Document  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+DowntimeEvent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 EarthModelInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 FaultInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 FaultSystem  →  TechnicalAssurances[].Reviewers[].RoleTypeID

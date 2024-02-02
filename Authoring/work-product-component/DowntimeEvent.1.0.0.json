@@ -1,6 +1,6 @@
 {
   "x-osdu-review-status": "Accepted",
-  "$id": "https://schema.osdu.opengroup.org/json/master-data/DowntimeEvent.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/DowntimeEvent.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Downtime Event",
   "description": "A downtime event is an event that spans a discrete period that negatively affects the production or processing of hydrocarbon products (e.g. produced oil, processed diesel, etc.) at different levels of the operations (e.g. well, facility, operating unit). The event  information includes a descriptions of the event, why it occurred, etc., and free format comments that further expand on the incident. An associated record recording deferred volumes due to the event may also exist referencing this event.",
@@ -25,7 +25,10 @@
   },
   "allOf": [
     {
-      "$ref": "../abstract/AbstractMaster.1.2.0.json"
+      "$ref": "../abstract/AbstractWPCGroupType.1.2.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
     },
     {
       "type": "object",
@@ -117,7 +120,7 @@
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "OSDU data platform",
           "x-osdu-attribution-revision": "Evergreen",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-DowntimeEvent:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-DowntimeEvent:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "DownTimeTypeID": {
           "type": "string",

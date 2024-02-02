@@ -94,7 +94,6 @@ CasingDesign  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 ConnectedSourceDataJob  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 ConnectedSourceRegistryEntry  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Coring  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-DowntimeEvent  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 EvaluationPlan  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Field  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 FluidsProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -236,6 +235,8 @@ DataQuality  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 DataQuality  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 Document  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 Document  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+DowntimeEvent  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+DowntimeEvent  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 EarthModelInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 EarthModelInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 FaultInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID

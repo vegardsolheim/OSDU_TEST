@@ -249,7 +249,7 @@ A reservoir is a subsurface rock formation which 1) is a volume of porous and pe
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DowntimeEvent.1.0.0](DowntimeEvent.1.0.0.md) | ReportingEntityID | one |  |
+| Referred to by | [DowntimeEvent.1.0.0](../work-product-component/DowntimeEvent.1.0.0.md) | ReportingEntityID | one |  |
 | Referred to by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | ReportingEntityID | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |

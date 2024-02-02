@@ -69,7 +69,6 @@ CasingDesign  →  NameAliases[].AliasNameTypeID
 ConnectedSourceDataJob  →  NameAliases[].AliasNameTypeID
 ConnectedSourceRegistryEntry  →  NameAliases[].AliasNameTypeID
 Coring  →  NameAliases[].AliasNameTypeID
-DowntimeEvent  →  NameAliases[].AliasNameTypeID
 EvaluationPlan  →  NameAliases[].AliasNameTypeID
 Field  →  NameAliases[].AliasNameTypeID
 FluidsProgram  →  NameAliases[].AliasNameTypeID
@@ -549,6 +548,7 @@ CementJob  →  NameAliases[].AliasNameTypeID
 ColumnBasedTable  →  NameAliases[].AliasNameTypeID
 DataQuality  →  NameAliases[].AliasNameTypeID
 Document  →  NameAliases[].AliasNameTypeID
+DowntimeEvent  →  NameAliases[].AliasNameTypeID
 EarthModelInterpretation  →  NameAliases[].AliasNameTypeID
 FaultInterpretation  →  NameAliases[].AliasNameTypeID
 FaultSystem  →  NameAliases[].AliasNameTypeID

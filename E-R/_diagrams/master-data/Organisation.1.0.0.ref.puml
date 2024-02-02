@@ -101,8 +101,6 @@ ConnectedSourceRegistryEntry  →  NameAliases[].DefinitionOrganisationID
 ConnectedSourceRegistryEntry  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Coring  →  NameAliases[].DefinitionOrganisationID
 Coring  →  TechnicalAssurances[].Reviewers[].OrganisationID
-DowntimeEvent  →  NameAliases[].DefinitionOrganisationID
-DowntimeEvent  →  TechnicalAssurances[].Reviewers[].OrganisationID
 EvaluationPlan  →  NameAliases[].DefinitionOrganisationID
 EvaluationPlan  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Field  →  NameAliases[].DefinitionOrganisationID
@@ -704,6 +702,8 @@ DataQuality  →  NameAliases[].DefinitionOrganisationID
 DataQuality  →  TechnicalAssurances[].Reviewers[].OrganisationID
 Document  →  NameAliases[].DefinitionOrganisationID
 Document  →  TechnicalAssurances[].Reviewers[].OrganisationID
+DowntimeEvent  →  NameAliases[].DefinitionOrganisationID
+DowntimeEvent  →  TechnicalAssurances[].Reviewers[].OrganisationID
 EarthModelInterpretation  →  NameAliases[].DefinitionOrganisationID
 EarthModelInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 FaultInterpretation  →  NameAliases[].DefinitionOrganisationID

@@ -43,7 +43,6 @@ CasingDesign  →  GeoContexts[].PlayID
 ConnectedSourceDataJob  →  GeoContexts[].PlayID
 ConnectedSourceRegistryEntry  →  GeoContexts[].PlayID
 Coring  →  GeoContexts[].PlayID
-DowntimeEvent  →  GeoContexts[].PlayID
 EvaluationPlan  →  GeoContexts[].PlayID
 Field  →  GeoContexts[].PlayID
 FluidsProgram  →  GeoContexts[].PlayID
@@ -104,6 +103,7 @@ CementJob  →  GeoContexts[].PlayID
 ColumnBasedTable  →  GeoContexts[].PlayID
 DataQuality  →  GeoContexts[].PlayID
 Document  →  GeoContexts[].PlayID
+DowntimeEvent  →  GeoContexts[].PlayID
 EarthModelInterpretation  →  GeoContexts[].PlayID
 FaultInterpretation  →  GeoContexts[].PlayID
 FaultSystem  →  GeoContexts[].PlayID

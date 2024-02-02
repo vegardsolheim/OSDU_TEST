@@ -111,11 +111,6 @@ Coring  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 Coring  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 Coring  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 Coring  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
-DowntimeEvent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
-DowntimeEvent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
-DowntimeEvent  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
-DowntimeEvent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
-DowntimeEvent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 EvaluationPlan  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 EvaluationPlan  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 EvaluationPlan  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
@@ -414,6 +409,11 @@ Document  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 Document  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 Document  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 Document  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+DowntimeEvent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+DowntimeEvent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+DowntimeEvent  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+DowntimeEvent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+DowntimeEvent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 EarthModelInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 EarthModelInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 EarthModelInterpretation  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID

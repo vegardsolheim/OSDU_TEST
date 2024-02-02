@@ -47,7 +47,6 @@ CasingDesign  →  SpatialLocation.SpatialGeometryTypeID
 ConnectedSourceDataJob  →  SpatialLocation.SpatialGeometryTypeID
 ConnectedSourceRegistryEntry  →  SpatialLocation.SpatialGeometryTypeID
 Coring  →  SpatialLocation.SpatialGeometryTypeID
-DowntimeEvent  →  SpatialLocation.SpatialGeometryTypeID
 EvaluationPlan  →  SpatialLocation.SpatialGeometryTypeID
 Field  →  SpatialLocation.SpatialGeometryTypeID
 FluidsProgram  →  SpatialLocation.SpatialGeometryTypeID
@@ -131,6 +130,8 @@ DataQuality  →  SpatialArea.SpatialGeometryTypeID
 DataQuality  →  SpatialPoint.SpatialGeometryTypeID
 Document  →  SpatialArea.SpatialGeometryTypeID
 Document  →  SpatialPoint.SpatialGeometryTypeID
+DowntimeEvent  →  SpatialArea.SpatialGeometryTypeID
+DowntimeEvent  →  SpatialPoint.SpatialGeometryTypeID
 EarthModelInterpretation  →  SpatialArea.SpatialGeometryTypeID
 EarthModelInterpretation  →  SpatialPoint.SpatialGeometryTypeID
 FaultInterpretation  →  SpatialArea.SpatialGeometryTypeID

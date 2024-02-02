@@ -25,7 +25,7 @@ skinparam class {
 package "AbstractDowntimeContext Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractDowntimeContext</size>" as AbstractDowntimeContext <<abstract>>
-class "DowntimeEvent" <<master-data>>
+class "DowntimeEvent" <<work-product-component>>
 "AbstractDowntimeContext" --> "1" "DowntimeEvent" : "DowntimeEventID"
 }
 @enduml

@@ -38,10 +38,6 @@ class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "ProductionValues" *-- "*" "GeoContexts[]"
 "GeoContexts[]" --> "1" "Basin" : "BasinID"
-class "DowntimeEvent" <<master-data>>
-abstract "ValueContexts[]" <<nested array>>
-"ProductionValues" *-- "*" "ValueContexts[]"
-"ValueContexts[]" --> "1" "DowntimeEvent" : "DowntimeEventID"
 class "Field" <<master-data>>
 "GeoContexts[]" --> "1" "Field" : "FieldID"
 "ProductionValues" --> "1" "Field" : "ReportingEntityID"
@@ -79,6 +75,10 @@ abstract "AcceptableUsage[]" <<nested array>>
 abstract "UnacceptableUsage[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
 "UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+class "DowntimeEvent" <<work-product-component>>
+abstract "ValueContexts[]" <<nested array>>
+"ProductionValues" *-- "*" "ValueContexts[]"
+"ValueContexts[]" --> "1" "DowntimeEvent" : "DowntimeEventID"
 class "ReservoirModelScenario" <<work-product-component>>
 "ProductionValues" --> "1" "ReservoirModelScenario" : "ReservoirModelScenarioID"
 

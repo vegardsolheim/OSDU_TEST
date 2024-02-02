@@ -36,6 +36,7 @@ CementJob  →  LineageAssertions[].LineageRelationshipType
 ColumnBasedTable  →  LineageAssertions[].LineageRelationshipType
 DataQuality  →  LineageAssertions[].LineageRelationshipType
 Document  →  LineageAssertions[].LineageRelationshipType
+DowntimeEvent  →  LineageAssertions[].LineageRelationshipType
 EarthModelInterpretation  →  LineageAssertions[].LineageRelationshipType
 FaultInterpretation  →  LineageAssertions[].LineageRelationshipType
 FaultSystem  →  LineageAssertions[].LineageRelationshipType

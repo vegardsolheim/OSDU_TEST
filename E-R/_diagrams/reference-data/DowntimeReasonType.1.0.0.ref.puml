@@ -27,13 +27,13 @@ package "DowntimeReasonType Referenced-by View" <<rectangle>>
 class "<size:16>DowntimeReasonType</size>" as DowntimeReasonType <<reference-data>>
 left to right direction
 class "DowntimeReasonType" <<reference-data>>
-package "master-data Entities" as MasterData <<frame>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
-class "DowntimeEvent" <<master-data>> {
+class "DowntimeEvent" <<work-product-component>> {
 DowntimeReasonID
 }
 }
-"MasterData" -->  "DowntimeReasonType"
+"WorkProductComponent" -->  "DowntimeReasonType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "DowntimeReasonType" -right-|>  "AbstractReferenceType"
 }

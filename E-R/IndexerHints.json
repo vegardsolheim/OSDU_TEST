@@ -746,14 +746,6 @@
     "data.ConventionalCoring.CoreSections[]": "flattened",
     "data.SidewallCoring.SidewallCores[]": "nested"
   },
-  "osdu:wks:master-data--DowntimeEvent:1.0.0": {
-    "data.NameAliases[]": "nested",
-    "data.GeoContexts[]": "nested",
-    "data.TechnicalAssurances[]": "nested",
-    "data.TechnicalAssurances[].Reviewers[]": "flattened",
-    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
-    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
-  },
   "osdu:wks:master-data--EvaluationPlan:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -3936,6 +3928,16 @@
     "data.LineageAssertions[]": "flattened"
   },
   "osdu:wks:work-product-component--Document:1.2.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened"
+  },
+  "osdu:wks:work-product-component--DowntimeEvent:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "flattened",

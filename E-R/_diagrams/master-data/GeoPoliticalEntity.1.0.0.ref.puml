@@ -48,7 +48,6 @@ CasingDesign  →  GeoContexts[].GeoPoliticalEntityID
 ConnectedSourceDataJob  →  GeoContexts[].GeoPoliticalEntityID
 ConnectedSourceRegistryEntry  →  GeoContexts[].GeoPoliticalEntityID
 Coring  →  GeoContexts[].GeoPoliticalEntityID
-DowntimeEvent  →  GeoContexts[].GeoPoliticalEntityID
 EvaluationPlan  →  GeoContexts[].GeoPoliticalEntityID
 Field  →  GeoContexts[].GeoPoliticalEntityID
 FluidsProgram  →  GeoContexts[].GeoPoliticalEntityID
@@ -109,6 +108,7 @@ CementJob  →  GeoContexts[].GeoPoliticalEntityID
 ColumnBasedTable  →  GeoContexts[].GeoPoliticalEntityID
 DataQuality  →  GeoContexts[].GeoPoliticalEntityID
 Document  →  GeoContexts[].GeoPoliticalEntityID
+DowntimeEvent  →  GeoContexts[].GeoPoliticalEntityID
 EarthModelInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 FaultInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 FaultSystem  →  GeoContexts[].GeoPoliticalEntityID

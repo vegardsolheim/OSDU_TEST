@@ -47,7 +47,6 @@ CasingDesign  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 ConnectedSourceDataJob  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 ConnectedSourceRegistryEntry  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Coring  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
-DowntimeEvent  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 EvaluationPlan  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Field  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 FluidsProgram  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
@@ -131,6 +130,8 @@ DataQuality  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 DataQuality  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 Document  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 Document  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+DowntimeEvent  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+DowntimeEvent  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 EarthModelInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 EarthModelInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 FaultInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID

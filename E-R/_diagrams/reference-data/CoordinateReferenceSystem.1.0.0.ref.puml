@@ -90,8 +90,6 @@ ConnectedSourceRegistryEntry  →  SpatialLocation.AsIngestedCoordinates.Coordin
 ConnectedSourceRegistryEntry  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Coring  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 Coring  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
-DowntimeEvent  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
-DowntimeEvent  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 EvaluationPlan  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 EvaluationPlan  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Field  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
@@ -276,6 +274,10 @@ Document  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 Document  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Document  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 Document  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+DowntimeEvent  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+DowntimeEvent  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+DowntimeEvent  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+DowntimeEvent  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 EarthModelInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 EarthModelInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 EarthModelInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID

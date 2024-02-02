@@ -777,7 +777,7 @@
         "cardinality": "1",
         "name": "DowntimeEventID",
         "targetEntity": "DowntimeEvent",
-        "targetGroup": "master-data",
+        "targetGroup": "work-product-component",
         "type": "relation"
       }
     ]
@@ -8610,115 +8610,6 @@
       }
     ],
     "superseded_by_latest": "master-data--Coring.1.1.0"
-  },
-  "master-data--DowntimeEvent.1.0.0": {
-    "dependencies": [
-      "AbstractMaster.1.2.0"
-    ],
-    "entity_name": "DowntimeEvent",
-    "group": "master-data",
-    "inherited_from": [],
-    "kind": "osdu:wks:master-data--DowntimeEvent:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.2.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "ReportingEntityID",
-        "targetEntity": "Field",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ReportingEntityID",
-        "targetEntity": "Reservoir",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ReportingEntityID",
-        "targetEntity": "ReservoirSegment",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ReportingEntityID",
-        "targetEntity": "Well",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ReportingEntityID",
-        "targetEntity": "Wellbore",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ReportingEntityID",
-        "targetEntity": "IsolatedInterval",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ReportingEntityID",
-        "targetEntity": "WellboreOpening",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "DowntimeComponentID",
-        "targetEntity": "DowntimeComponentType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "DowntimeReasonID",
-        "targetEntity": "DowntimeReasonType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "DowntimeReasonDetailID",
-        "targetEntity": "DowntimeReasonDetailType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ParentDowntimeEventID",
-        "targetEntity": "DowntimeEvent",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "DownTimeTypeID",
-        "targetEntity": "DownTimeType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "EventStatusID",
-        "targetEntity": "EventStatus",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      }
-    ]
   },
   "master-data--EvaluationPlan.1.0.0": {
     "dependencies": [
@@ -34357,6 +34248,128 @@
       }
     ],
     "superseded_by_latest": "work-product-component--Document.1.2.0"
+  },
+  "work-product-component--DowntimeEvent.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0"
+    ],
+    "entity_name": "DowntimeEvent",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--DowntimeEvent:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "Field",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "Reservoir",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "ReservoirSegment",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "IsolatedInterval",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "WellboreOpening",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DowntimeComponentID",
+        "targetEntity": "DowntimeComponentType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DowntimeReasonID",
+        "targetEntity": "DowntimeReasonType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DowntimeReasonDetailID",
+        "targetEntity": "DowntimeReasonDetailType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentDowntimeEventID",
+        "targetEntity": "DowntimeEvent",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DownTimeTypeID",
+        "targetEntity": "DownTimeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EventStatusID",
+        "targetEntity": "EventStatus",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
   },
   "work-product-component--EarthModelInterpretation.1.0.0": {
     "dependencies": [

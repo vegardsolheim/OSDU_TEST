@@ -43,7 +43,6 @@ CasingDesign  →  GeoContexts[].FieldID
 ConnectedSourceDataJob  →  GeoContexts[].FieldID
 ConnectedSourceRegistryEntry  →  GeoContexts[].FieldID
 Coring  →  GeoContexts[].FieldID
-DowntimeEvent  →  GeoContexts[].FieldID
 EvaluationPlan  →  GeoContexts[].FieldID
 Field  →  GeoContexts[].FieldID
 FluidsProgram  →  GeoContexts[].FieldID
@@ -104,6 +103,7 @@ CementJob  →  GeoContexts[].FieldID
 ColumnBasedTable  →  GeoContexts[].FieldID
 DataQuality  →  GeoContexts[].FieldID
 Document  →  GeoContexts[].FieldID
+DowntimeEvent  →  GeoContexts[].FieldID
 EarthModelInterpretation  →  GeoContexts[].FieldID
 FaultInterpretation  →  GeoContexts[].FieldID
 FaultSystem  →  GeoContexts[].FieldID
@@ -176,14 +176,11 @@ WellboreMarkerSet  →  GeoContexts[].FieldID
 WellboreTrajectory  →  GeoContexts[].FieldID
 }
 }
-package "master-data Entities" as MasterData <<frame>>
-{
-class "DowntimeEvent" <<master-data>> {
-ReportingEntityID
-}
-}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "DowntimeEvent" <<work-product-component>> {
+ReportingEntityID
+}
 class "FlowTest" <<work-product-component>> {
 ReportingEntityID
 }
@@ -198,7 +195,6 @@ ParentObjectID
 }
 }
 "Abstract" -->  "Field"
-"MasterData" -->  "Field"
 "WorkProductComponent" -->  "Field"
 abstract "AbstractMaster" <<Abstraction>>
 "Field" -right-|>  "AbstractMaster"

@@ -50,8 +50,8 @@ A single, typed downtime event reference, which is 'abstracted' to AbstractProdu
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|DowntimeEventID<br> &rarr; [DowntimeEvent](../master-data/DowntimeEvent.1.0.0.md)| |string|required|Downtime Event|Reference to DowntimeEvent.|<code>^[\w\-\.]+:master-data\-\-DowntimeEvent:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DowntimeEvent](../master-data/DowntimeEvent.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|ContextType| |const string|required|Context Type|The fixed type 'Downtime Event' for this AbstractDowntimeContext|<code>Downtime Event</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Downtime Event|
+|DowntimeEventID<br> &rarr; [DowntimeEvent](../work-product-component/DowntimeEvent.1.0.0.md)| |string|required|Downtime Event|Reference to DowntimeEvent.|<code>^[\w\-\.]+:work-product-component\-\-DowntimeEvent:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DowntimeEvent](../work-product-component/DowntimeEvent.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|ContextType| |enum string|required|Context Type|The fixed type 'Downtime Event' for this AbstractDowntimeContext|<code>Downtime Event</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Downtime Event|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

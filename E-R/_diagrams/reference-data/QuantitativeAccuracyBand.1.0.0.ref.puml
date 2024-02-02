@@ -47,7 +47,6 @@ CasingDesign  →  SpatialLocation.QuantitativeAccuracyBandID
 ConnectedSourceDataJob  →  SpatialLocation.QuantitativeAccuracyBandID
 ConnectedSourceRegistryEntry  →  SpatialLocation.QuantitativeAccuracyBandID
 Coring  →  SpatialLocation.QuantitativeAccuracyBandID
-DowntimeEvent  →  SpatialLocation.QuantitativeAccuracyBandID
 EvaluationPlan  →  SpatialLocation.QuantitativeAccuracyBandID
 Field  →  SpatialLocation.QuantitativeAccuracyBandID
 FluidsProgram  →  SpatialLocation.QuantitativeAccuracyBandID
@@ -131,6 +130,8 @@ DataQuality  →  SpatialArea.QuantitativeAccuracyBandID
 DataQuality  →  SpatialPoint.QuantitativeAccuracyBandID
 Document  →  SpatialArea.QuantitativeAccuracyBandID
 Document  →  SpatialPoint.QuantitativeAccuracyBandID
+DowntimeEvent  →  SpatialArea.QuantitativeAccuracyBandID
+DowntimeEvent  →  SpatialPoint.QuantitativeAccuracyBandID
 EarthModelInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
 EarthModelInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
 FaultInterpretation  →  SpatialArea.QuantitativeAccuracyBandID

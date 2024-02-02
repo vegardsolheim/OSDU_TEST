@@ -36,6 +36,7 @@ CementJob  →  Artefacts[].RoleID
 ColumnBasedTable  →  Artefacts[].RoleID
 DataQuality  →  Artefacts[].RoleID
 Document  →  Artefacts[].RoleID
+DowntimeEvent  →  Artefacts[].RoleID
 EarthModelInterpretation  →  Artefacts[].RoleID
 FaultInterpretation  →  Artefacts[].RoleID
 FaultSystem  →  Artefacts[].RoleID

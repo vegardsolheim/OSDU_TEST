@@ -24,24 +24,24 @@ skinparam class {
 }
 package "DowntimeEvent Referenced-by View" <<rectangle>>
 {
-class "<size:16>DowntimeEvent</size>" as DowntimeEvent <<master-data>>
+class "<size:16>DowntimeEvent</size>" as DowntimeEvent <<work-product-component>>
 left to right direction
-class "DowntimeEvent" <<master-data>>
+class "DowntimeEvent" <<work-product-component>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractDowntimeContext" <<abstract>> {
 ProductionValues  →  ValueContexts[].DowntimeEventID
 }
 }
-package "master-data Entities" as MasterData <<frame>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
-class "DowntimeEvent" <<master-data>> {
+class "DowntimeEvent" <<work-product-component>> {
 ParentDowntimeEventID
 }
 }
 "Abstract" -->  "DowntimeEvent"
-"MasterData" -->  "DowntimeEvent"
-abstract "AbstractMaster" <<Abstraction>>
-"DowntimeEvent" -right-|>  "AbstractMaster"
+"WorkProductComponent" -->  "DowntimeEvent"
+abstract "AbstractWPCGroupType" <<Abstraction>>
+"DowntimeEvent" -right-|>  "AbstractWPCGroupType"
 }
 @enduml

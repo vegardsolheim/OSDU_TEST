@@ -43,7 +43,6 @@ CasingDesign  →  GeoContexts[].BasinID
 ConnectedSourceDataJob  →  GeoContexts[].BasinID
 ConnectedSourceRegistryEntry  →  GeoContexts[].BasinID
 Coring  →  GeoContexts[].BasinID
-DowntimeEvent  →  GeoContexts[].BasinID
 EvaluationPlan  →  GeoContexts[].BasinID
 Field  →  GeoContexts[].BasinID
 FluidsProgram  →  GeoContexts[].BasinID
@@ -104,6 +103,7 @@ CementJob  →  GeoContexts[].BasinID
 ColumnBasedTable  →  GeoContexts[].BasinID
 DataQuality  →  GeoContexts[].BasinID
 Document  →  GeoContexts[].BasinID
+DowntimeEvent  →  GeoContexts[].BasinID
 EarthModelInterpretation  →  GeoContexts[].BasinID
 FaultInterpretation  →  GeoContexts[].BasinID
 FaultSystem  →  GeoContexts[].BasinID

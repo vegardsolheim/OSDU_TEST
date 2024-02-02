@@ -56,8 +56,6 @@ ConnectedSourceRegistryEntry  →  TechnicalAssurances[].AcceptableUsage[].DataQ
 ConnectedSourceRegistryEntry  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 Coring  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 Coring  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
-DowntimeEvent  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
-DowntimeEvent  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 EvaluationPlan  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 EvaluationPlan  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 Field  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
@@ -176,6 +174,8 @@ DataQuality  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 DataQuality  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 Document  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 Document  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+DowntimeEvent  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+DowntimeEvent  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 EarthModelInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 EarthModelInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 FaultInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID

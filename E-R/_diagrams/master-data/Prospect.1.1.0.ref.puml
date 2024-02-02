@@ -43,7 +43,6 @@ CasingDesign  →  GeoContexts[].ProspectID
 ConnectedSourceDataJob  →  GeoContexts[].ProspectID
 ConnectedSourceRegistryEntry  →  GeoContexts[].ProspectID
 Coring  →  GeoContexts[].ProspectID
-DowntimeEvent  →  GeoContexts[].ProspectID
 EvaluationPlan  →  GeoContexts[].ProspectID
 Field  →  GeoContexts[].ProspectID
 FluidsProgram  →  GeoContexts[].ProspectID
@@ -104,6 +103,7 @@ CementJob  →  GeoContexts[].ProspectID
 ColumnBasedTable  →  GeoContexts[].ProspectID
 DataQuality  →  GeoContexts[].ProspectID
 Document  →  GeoContexts[].ProspectID
+DowntimeEvent  →  GeoContexts[].ProspectID
 EarthModelInterpretation  →  GeoContexts[].ProspectID
 FaultInterpretation  →  GeoContexts[].ProspectID
 FaultSystem  →  GeoContexts[].ProspectID

@@ -1,8 +1,8 @@
 {
   "x-osdu-license": "Copyright 2024, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
-  "$id": "https://schema.osdu.opengroup.org/json/master-data/DowntimeEvent.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/DowntimeEvent.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "x-osdu-schema-source": "osdu:wks:master-data--DowntimeEvent:1.0.0",
+  "x-osdu-schema-source": "osdu:wks:work-product-component--DowntimeEvent:1.0.0",
   "title": "DowntimeEvent",
   "description": "A downtime event is an event that spans a discrete period that negatively affects the production or processing of hydrocarbon products (e.g. produced oil, processed diesel, etc.) at different levels of the operations (e.g. well, facility, operating unit). The event  information includes a descriptions of the event, why it occurred, etc., and free format comments that further expand on the incident. An associated record recording deferred volumes due to the event may also exist referencing this event.",
   "type": "object",
@@ -11,15 +11,15 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-DowntimeEvent:[\\w\\-\\.\\:\\%]+$",
-      "example": "namespace:master-data--DowntimeEvent:083f7da6-cd9c-559b-bb3e-dc446414ccfc"
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-DowntimeEvent:[\\w\\-\\.\\:\\%]+$",
+      "example": "namespace:work-product-component--DowntimeEvent:b1b85a4f-b601-56c4-99fc-aacab57ec449"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
       "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
-      "example": "osdu:wks:master-data--DowntimeEvent:1.0.0"
+      "example": "osdu:wks:work-product-component--DowntimeEvent:1.0.0"
     },
     "version": {
       "description": "The version number of this OSDU resource; set by the framework.",
@@ -94,7 +94,10 @@
           "$ref": "../abstract/AbstractCommonResources.1.0.0.json"
         },
         {
-          "$ref": "../abstract/AbstractMaster.1.2.0.json"
+          "$ref": "../abstract/AbstractWPCGroupType.1.2.0.json"
+        },
+        {
+          "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
         },
         {
           "type": "object",
@@ -234,10 +237,10 @@
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "OSDU data platform",
               "x-osdu-attribution-revision": "Evergreen",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-DowntimeEvent:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-DowntimeEvent:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
-                  "GroupType": "master-data",
+                  "GroupType": "work-product-component",
                   "EntityType": "DowntimeEvent"
                 }
               ]
@@ -310,5 +313,10 @@
       ]
     }
   },
-  "x-osdu-inheriting-from-kind": []
+  "x-osdu-inheriting-from-kind": [
+    {
+      "name": "WorkProductComponent",
+      "kind": "osdu:wks:AbstractWPCGroupType:1.2.0"
+    }
+  ]
 }

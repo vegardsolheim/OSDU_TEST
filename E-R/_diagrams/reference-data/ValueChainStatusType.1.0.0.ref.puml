@@ -56,8 +56,6 @@ ConnectedSourceRegistryEntry  →  TechnicalAssurances[].AcceptableUsage[].Value
 ConnectedSourceRegistryEntry  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 Coring  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 Coring  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
-DowntimeEvent  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
-DowntimeEvent  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 EvaluationPlan  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 EvaluationPlan  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 Field  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
@@ -176,6 +174,8 @@ DataQuality  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 DataQuality  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 Document  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 Document  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+DowntimeEvent  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+DowntimeEvent  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 EarthModelInterpretation  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 EarthModelInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 FaultInterpretation  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID

@@ -756,8 +756,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--DowntimeComponentType](../../E-R/reference-data/DowntimeComponentType.1.0.0.md)
 <a name="Downtime-Event"></a>
 * **Downtime Event**<br>
-  (OSDU entity type **DowntimeEvent** in group-type master-data) Description: _A downtime event is an event that spans a discrete period that negatively affects the production or processing of hydrocarbon products (e.g. produced oil, processed diesel, etc.) at different levels of the operations (e.g. well, facility, operating unit). The event  information includes a descriptions of the event, why it occurred, etc., and free format comments that further expand on the incident. An associated record recording deferred volumes due to the event may also exist referencing this event._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--DowntimeEvent](../../E-R/master-data/DowntimeEvent.1.0.0.md)
+  (OSDU entity type **DowntimeEvent** in group-type work-product-component) Description: _A downtime event is an event that spans a discrete period that negatively affects the production or processing of hydrocarbon products (e.g. produced oil, processed diesel, etc.) at different levels of the operations (e.g. well, facility, operating unit). The event  information includes a descriptions of the event, why it occurred, etc., and free format comments that further expand on the incident. An associated record recording deferred volumes due to the event may also exist referencing this event._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--DowntimeEvent](../../E-R/work-product-component/DowntimeEvent.1.0.0.md)
 <a name="Downtime-Reason-Detail-Type"></a>
 * **Downtime Reason Detail Type**<br>
   (OSDU entity type **DowntimeReasonDetailType** in group-type reference-data) Description: _Identifies the "Why" condition of the downtime event; i.e. why did it occur? These are the basic reasons for, or causes of the event_<br>

@@ -30,18 +30,21 @@
       "type": "string",
       "title": "Downtime Event",
       "description": "Reference to DowntimeEvent.",
-      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-DowntimeEvent:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-DowntimeEvent:[\\w\\-\\.\\:\\%]+:[0-9]*$",
       "x-osdu-relationship": [
         {
-          "GroupType": "master-data",
+          "GroupType": "work-product-component",
           "EntityType": "DowntimeEvent"
         }
       ]
     },
     "ContextType": {
-      "const": "Downtime Event",
+      "type": "string",
       "title": "Context Type",
-      "description": "The fixed type 'Downtime Event' for this AbstractDowntimeContext"
+      "description": "The fixed type 'Downtime Event' for this AbstractDowntimeContext",
+      "enum": [
+        "Downtime Event"
+      ]
     }
   },
   "required": [

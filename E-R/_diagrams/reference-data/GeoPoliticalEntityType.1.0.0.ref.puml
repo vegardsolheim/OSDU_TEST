@@ -48,7 +48,6 @@ CasingDesign  →  GeoContexts[].GeoTypeID
 ConnectedSourceDataJob  →  GeoContexts[].GeoTypeID
 ConnectedSourceRegistryEntry  →  GeoContexts[].GeoTypeID
 Coring  →  GeoContexts[].GeoTypeID
-DowntimeEvent  →  GeoContexts[].GeoTypeID
 EvaluationPlan  →  GeoContexts[].GeoTypeID
 Field  →  GeoContexts[].GeoTypeID
 FluidsProgram  →  GeoContexts[].GeoTypeID
@@ -109,6 +108,7 @@ CementJob  →  GeoContexts[].GeoTypeID
 ColumnBasedTable  →  GeoContexts[].GeoTypeID
 DataQuality  →  GeoContexts[].GeoTypeID
 Document  →  GeoContexts[].GeoTypeID
+DowntimeEvent  →  GeoContexts[].GeoTypeID
 EarthModelInterpretation  →  GeoContexts[].GeoTypeID
 FaultInterpretation  →  GeoContexts[].GeoTypeID
 FaultSystem  →  GeoContexts[].GeoTypeID
