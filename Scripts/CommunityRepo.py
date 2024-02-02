@@ -200,7 +200,7 @@ class CommunityRepo(object):
                 prefix = 'M' if major == 0 else f'M{major}.'
                 offset = -2 if major == 0 else 1
                 return f'{prefix}{minor + offset}'
-            return f'v{major}.{minor}.0'
+            return f'v{major}.{minor+1}.0'
         return ''
 
     def __milestone_tags(self) -> dict[str, TagInfo]:

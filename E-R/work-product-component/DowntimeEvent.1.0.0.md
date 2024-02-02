@@ -8,7 +8,7 @@
 A downtime event is an event that spans a discrete period that negatively affects the production or processing of hydrocarbon products (e.g. produced oil, processed diesel, etc.) at different levels of the operations (e.g. well, facility, operating unit). The event  information includes a descriptions of the event, why it occurred, etc., and free format comments that further expand on the incident. An associated record recording deferred volumes due to the event may also exist referencing this event.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--DowntimeEvent:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23, tag v0.26.0
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [DowntimeEvent.1.0.0.xlsx](../../Proposals/work-product-component/DowntimeEvent.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DowntimeEvent.1.0.0.json](../../Authoring/work-product-component/DowntimeEvent.1.0.0.json)

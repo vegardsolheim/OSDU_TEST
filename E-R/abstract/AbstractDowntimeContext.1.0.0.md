@@ -8,7 +8,7 @@
 A single, typed downtime event reference, which is 'abstracted' to AbstractProductionValueContext and then aggregated by ValueContexts properties.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractDowntimeContext:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23, tag v0.26.0
 * Link to &rarr; Proposal workbook [AbstractDowntimeContext.1.0.0.xlsx](../../Proposals/abstract/AbstractDowntimeContext.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractDowntimeContext.1.0.0.json](../../Authoring/abstract/AbstractDowntimeContext.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractDowntimeContext.1.0.0.json](../../Generated/abstract/AbstractDowntimeContext.1.0.0.json)

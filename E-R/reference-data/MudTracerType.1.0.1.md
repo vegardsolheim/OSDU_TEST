@@ -8,7 +8,7 @@
 A mud-additive with a unique signature or traceability to help understand mud-movement and/or contamination in subsequent rock, fluid, and subsurface tests.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--MudTracerType:1.0.1`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [MudTracerType.1.0.1.xlsx](../../ReferenceValues/Published/MudTracerType.1.0.1.xlsx)

@@ -8,7 +8,7 @@
 One LabelType, e.g., GeoLabelType, associated with a value. The value type (number, integer, boolean, string, relationship) is implied by the label type (related via LabelTypeID). If the label type's ValueCount is greater than 1, then arrays of number, integer, boolean, string or relationships are expected to be populated.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractLabelAndValue:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23, tag v0.26.0
 * Link to &rarr; Proposal workbook [AbstractLabelAndValue.1.0.0.xlsx](../../Proposals/abstract/AbstractLabelAndValue.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractLabelAndValue.1.0.0.json](../../Authoring/abstract/AbstractLabelAndValue.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractLabelAndValue.1.0.0.json](../../Generated/abstract/AbstractLabelAndValue.1.0.0.json)

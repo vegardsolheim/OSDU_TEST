@@ -8,7 +8,7 @@
 A set of data quality rules to assess specific aspects of the trustworthiness of data. It can aggregate references to individual DataQualityRule records as well as other DataQualityRuleSet  records. It is not permitted to create cyclic references.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DataQualityRuleSet:1.0.1`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23, tag v0.26.0
 * Governance Authorities: SomeAuthority
 * Reference value type, governance model: LOCAL
 * Reference value workbook [DataQualityRuleSet.1.0.1.xlsx](../../ReferenceValues/Published/DataQualityRuleSet.1.0.1.xlsx)

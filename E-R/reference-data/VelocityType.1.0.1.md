@@ -8,7 +8,7 @@
 A descriptive term applied to a seismic velocity to indicate the type of calculation applied to the seismic data.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--VelocityType:1.0.1`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23, tag v0.26.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema VelocityType.1.0.1.json](../../Authoring/reference-data/VelocityType.1.0.1.json)

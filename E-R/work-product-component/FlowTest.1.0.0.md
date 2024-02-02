@@ -8,7 +8,7 @@
 A flow measurement captured for a discrete period using a test measurement vessel or other measurement device (well test separator, wellhead MPFM, etc.) to obtain individual flow rates. During the testing period pressure, temperature, and fluid samples may be obtained so that an estimated 24-hour flow rate at standard conditions can be calculated. This theoretical volume will typically be used for hydrocarbon allocation and well surveillance purposes.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--FlowTest:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23, tag v0.26.0
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [FlowTest.1.0.0.xlsx](../../Proposals/work-product-component/FlowTest.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FlowTest.1.0.0.json](../../Authoring/work-product-component/FlowTest.1.0.0.json)

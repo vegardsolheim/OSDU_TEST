@@ -8,7 +8,7 @@
 The orientation of the long axis of a rock sample, relative to the bedding in the source or to the wellbore path.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleOrientationType:1.0.1`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23, tag v0.26.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: FIXED
 * Link to &rarr; Proposal workbook [schema-SampleOrientationType.1.0.1.xlsx](../../Proposals/reference-data/schema-SampleOrientationType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
