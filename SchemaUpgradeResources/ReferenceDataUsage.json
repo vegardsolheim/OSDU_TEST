@@ -212,6 +212,16 @@
     ]
   },
   "ActivityStatus": {
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
+      {
+        "Path": "data.ActivityStates[].ActivityStatusID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.LastActivityState.ActivityStatusID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:master-data--ConnectedSourceDataJob:1.3.0": [
       {
         "Path": "data.ActivityStates[].ActivityStatusID",
@@ -719,6 +729,16 @@
       {
         "Path": "data.NameAliases[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
+      {
+        "Path": "data.NameAliases[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      },
+      {
+        "Path": "data.ProjectNames[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
     "osdu:wks:master-data--CasingDesign:1.0.0": [
@@ -1569,7 +1589,19 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.NameAliases[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.NameAliases[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.NameAliases[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -1801,6 +1833,16 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
+      {
+        "Path": "data.NameAliases[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      },
+      {
+        "Path": "data.FacilityNameAliases[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
     "osdu:wks:master-data--WellboreArchitecture:1.0.0": [
       {
         "Path": "data.NameAliases[].AliasNameTypeID",
@@ -1957,6 +1999,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--AquiferStrengthType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--ArtefactRole:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -1964,6 +2012,12 @@
       }
     ],
     "osdu:wks:reference-data--ArtificialLiftType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--AssessedDecisionQuality:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -2293,6 +2347,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--ColumnBasedTableType:1.1.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--ColumnShapeType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -2432,6 +2492,18 @@
       }
     ],
     "osdu:wks:reference-data--DataRulePurposeType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--DecisionApprovalStatus:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--DecisionLevel:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -2743,6 +2815,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--GeoLabelType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -2810,6 +2888,12 @@
       }
     ],
     "osdu:wks:reference-data--HeaderKeyName:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--HydrocarbonSealType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -2912,6 +2996,12 @@
       }
     ],
     "osdu:wks:reference-data--KDirectionType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--KerogenType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -3058,7 +3148,7 @@
     "osdu:wks:reference-data--MudTracerType:1.0.1": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:reference-data--OAuth2FlowType:1.0.0": [
@@ -3421,6 +3511,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--ProspectType:1.1.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--PumpOpType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -3505,6 +3601,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--ReservoirDriveMechanismType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -3524,6 +3626,12 @@
       }
     ],
     "osdu:wks:reference-data--ReservoirStatusType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--ReservoirTrappingMechanismType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -4076,6 +4184,12 @@
       }
     ],
     "osdu:wks:reference-data--StringClass:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -4753,6 +4867,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
+      {
+        "Path": "data.NameAliases[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:work-product-component--GeoReferencedImage:1.2.0": [
       {
         "Path": "data.NameAliases[].AliasNameTypeID",
@@ -5401,6 +5521,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
+      {
+        "Path": "data.NameAliases[].AliasNameTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.NameAliases[].AliasNameTypeID",
@@ -5498,6 +5624,7 @@
       }
     ]
   },
+  "AquiferStrengthType": {},
   "ArtefactRole": {
     "osdu:wks:work-product-component--Activity:1.0.0": [
       {
@@ -5782,6 +5909,12 @@
       }
     ],
     "osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0": [
+      {
+        "Path": "data.Artefacts[].RoleID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
       {
         "Path": "data.Artefacts[].RoleID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -6795,6 +6928,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
+      {
+        "Path": "data.Artefacts[].RoleID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
     "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.Artefacts[].RoleID",
@@ -6887,6 +7026,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.ArtificialLiftTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:work-product-component--TubularAssembly:1.0.0": [
       {
         "Path": "data.ArtificialLiftTypeID",
@@ -6908,6 +7053,34 @@
     "osdu:wks:work-product-component--TubularAssembly:1.3.0": [
       {
         "Path": "data.ArtificialLiftTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ]
+  },
+  "AssessedDecisionQuality": {
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
+      {
+        "Path": "data.AppropriateFrame.AssessmentID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.DoableAlternatives[].AssessmentID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      },
+      {
+        "Path": "data.InformationReliability.AssessmentID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.TradeOffAnalysis.AssessmentID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.ReasoningCorrectness.AssessmentID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.CommitmentToAction.AssessmentID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ]
@@ -7080,6 +7253,12 @@
       }
     ],
     "osdu:wks:master-data--BusinessAssociate:1.0.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -7745,7 +7924,19 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -7896,6 +8087,12 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -8214,6 +8411,12 @@
       }
     ],
     "osdu:wks:work-product-component--GenericRepresentation:1.2.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -9222,6 +9425,12 @@
       }
     ],
     "osdu:wks:work-product-component--WellLog:1.4.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -10384,6 +10593,24 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.Contributors[].RoleTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      },
+      {
+        "Path": "data.DecisionOwners[].RoleTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      },
+      {
+        "Path": "data.DecisionMakers[].RoleTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:master-data--CasingDesign:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
@@ -10792,7 +11019,19 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -10875,6 +11114,12 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -11184,6 +11429,12 @@
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
     "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": [
@@ -12194,6 +12445,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
     "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
@@ -12315,6 +12572,12 @@
       }
     ],
     "osdu:wks:master-data--BHARun:1.2.0": [
+      {
+        "Path": "data.Contractors[].ContractorTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
       {
         "Path": "data.Contractors[].ContractorTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -12783,6 +13046,16 @@
       }
     ],
     "osdu:wks:master-data--BusinessAssociate:1.0.0": [
+      {
+        "Path": "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
       {
         "Path": "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -14034,7 +14307,31 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.VerticalMeasurement.VerticalCRSID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -14451,6 +14748,36 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.VerticalMeasurements[].VerticalCRSID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      },
+      {
+        "Path": "data.ProjectedBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.GeographicBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -15554,6 +15881,24 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
+      {
+        "Path": "data.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": [
       {
         "Path": "data.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID",
@@ -18922,6 +19267,24 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
+      {
+        "Path": "data.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID",
@@ -19360,6 +19723,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
+      {
+        "Path": "data.FundsAuthorizations[].CurrencyID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:master-data--ConnectedSourceDataJob:1.4.0": [
       {
         "Path": "data.FundsAuthorizations[].CurrencyID",
@@ -19665,6 +20034,24 @@
       {
         "Path": "data.Person.DataGovernanceRoleTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.Contributors[].DataGovernanceRoleTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      },
+      {
+        "Path": "data.DecisionOwners[].DataGovernanceRoleTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      },
+      {
+        "Path": "data.DecisionMakers[].DataGovernanceRoleTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:master-data--CasingDesign:1.1.0": [
@@ -20039,7 +20426,19 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -20122,6 +20521,12 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -20320,6 +20725,12 @@
       }
     ],
     "osdu:wks:work-product-component--GenericRepresentation:1.2.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -20973,6 +21384,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
     "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
@@ -21132,6 +21549,16 @@
       }
     ],
     "osdu:wks:master-data--BusinessAssociate:1.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -21691,7 +22118,27 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -21822,6 +22269,16 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -22028,6 +22485,16 @@
       }
     ],
     "osdu:wks:work-product-component--GenericRepresentation:1.2.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -22637,6 +23104,16 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
     "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID",
@@ -22751,6 +23228,22 @@
       {
         "Path": "data.DataRules[].DataRulePurposeTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ]
+  },
+  "DecisionApprovalStatus": {
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
+      {
+        "Path": "data.ApprovalStatusID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ]
+  },
+  "DecisionLevel": {
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
+      {
+        "Path": "data.DecisionLevelID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ]
   },
@@ -23312,6 +23805,12 @@
         "Path": "data.DrillingReasons[].DrillingReasonTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
+      {
+        "Path": "data.DrillingReasons[].DrillingReasonTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
     ]
   },
   "EncodingFormatType": {
@@ -23722,6 +24221,22 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
+    "osdu:wks:reference-data--ColumnBasedTableType:1.1.0": [
+      {
+        "Path": "data.KeyColumns[].FacetIDs[].FacetRoleID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      },
+      {
+        "Path": "data.Columns[].FacetIDs[].FacetRoleID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
+    "osdu:wks:reference-data--GeoLabelType:1.0.0": [
+      {
+        "Path": "data.FacetIDs[].FacetRoleID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
     "osdu:wks:work-product-component--ColumnBasedTable:1.0.0": [
       {
         "Path": "data.KeyColumns[].FacetIDs[].FacetRoleID",
@@ -23822,10 +24337,26 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
+    "osdu:wks:reference-data--ColumnBasedTableType:1.1.0": [
+      {
+        "Path": "data.KeyColumns[].FacetIDs[].FacetTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      },
+      {
+        "Path": "data.Columns[].FacetIDs[].FacetTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
     "osdu:wks:reference-data--FacetRole:1.1.0": [
       {
         "Path": "data.FacetTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:reference-data--GeoLabelType:1.0.0": [
+      {
+        "Path": "data.FacetIDs[].FacetTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
     "osdu:wks:work-product-component--ColumnBasedTable:1.0.0": [
@@ -24043,6 +24574,12 @@
         "Path": "data.FacilityEvents[].FacilityEventTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
+      {
+        "Path": "data.FacilityEvents[].FacilityEventTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
     ]
   },
   "FacilityStateType": {
@@ -24167,6 +24704,12 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.FacilityStates[].FacilityStateTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.FacilityStates[].FacilityStateTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -24301,6 +24844,12 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.FacilityTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.FacilityTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -24815,6 +25364,14 @@
       }
     ]
   },
+  "GeoLabelType": {
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
+      {
+        "Path": "data.LabelAndValues[].LabelTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ]
+  },
   "GeoPoliticalEntityType": {
     "osdu:wks:master-data--ActivityPlan:1.0.0": [
       {
@@ -24934,6 +25491,12 @@
       {
         "Path": "data.Addresses[].Country.GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:master-data--CasingDesign:1.0.0": [
@@ -25604,7 +26167,19 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -25755,6 +26330,12 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -26073,6 +26654,12 @@
       }
     ],
     "osdu:wks:work-product-component--GenericRepresentation:1.2.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -27086,6 +27673,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
@@ -27313,6 +27906,12 @@
         "Path": "data.TargetFormation",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
+      {
+        "Path": "data.TargetFormation",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
     ]
   },
   "GrainDensityMeasurementType": {
@@ -27499,6 +28098,7 @@
       }
     ]
   },
+  "HydrocarbonSealType": {},
   "IjkCellFace": {
     "osdu:wks:work-product-component--IjkGridNumericalAquiferRepresentation:1.0.0": [
       {
@@ -28082,6 +28682,7 @@
       }
     ]
   },
+  "KerogenType": {},
   "LaheeClass": {
     "osdu:wks:master-data--Wellbore:1.2.0": [
       {
@@ -28102,6 +28703,12 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.DrillingReasons[].LaheeClassID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.DrillingReasons[].LaheeClassID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
@@ -28400,6 +29007,12 @@
       }
     ],
     "osdu:wks:work-product-component--GenericRepresentation:1.2.0": [
+      {
+        "Path": "data.LineageAssertions[].LineageRelationshipType",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
       {
         "Path": "data.LineageAssertions[].LineageRelationshipType",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -29413,6 +30026,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
+      {
+        "Path": "data.LineageAssertions[].LineageRelationshipType",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
     "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.LineageAssertions[].LineageRelationshipType",
@@ -29500,6 +30119,12 @@
   },
   "LinerType": {
     "osdu:wks:master-data--TubularAssembly:2.0.0": [
+      {
+        "Path": "data.LinerTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
       {
         "Path": "data.LinerTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -29965,6 +30590,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
+      {
+        "Path": "data.PrimaryMaterialID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:work-product-component--TubularComponent:1.0.0": [
       {
         "Path": "data.TubularComponentMaterialTypeID",
@@ -30363,6 +30994,12 @@
         "Path": "data.OperatingEnvironmentID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
+      {
+        "Path": "data.OperatingEnvironmentID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
     ]
   },
   "OrderingCriteriaType": {
@@ -30642,6 +31279,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
+      {
+        "Path": "data.Parameters[].ParameterKindID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:master-data--ConnectedSourceDataJob:1.3.0": [
       {
         "Path": "data.Parameters[].ParameterKindID",
@@ -30845,6 +31488,12 @@
     "osdu:wks:master-data--ActivityTemplate:1.1.0": [
       {
         "Path": "data.Parameters[].DefaultValue.ParameterRoleID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
+      {
+        "Path": "data.Parameters[].ParameterRoleID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
@@ -31073,6 +31722,12 @@
       }
     ],
     "osdu:wks:master-data--BHARun:1.2.0": [
+      {
+        "Path": "data.ProjectSpecifications[].ParameterTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
       {
         "Path": "data.ProjectSpecifications[].ParameterTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -31403,6 +32058,12 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.FacilitySpecifications[].ParameterTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.FacilitySpecifications[].ParameterTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -31985,6 +32646,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:master-data--CasingDesign:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
@@ -32653,7 +33320,19 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -32804,6 +33483,12 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -33133,6 +33818,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
@@ -34141,6 +34832,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
@@ -34398,6 +35095,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
+      {
+        "Path": "data.Personnel[].ProjectRoleID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
     "osdu:wks:master-data--ConnectedSourceDataJob:1.4.0": [
       {
         "Path": "data.Personnel[].ProjectRoleID",
@@ -34635,6 +35338,12 @@
       }
     ],
     "osdu:wks:master-data--BHARun:1.2.0": [
+      {
+        "Path": "data.ProjectStates[].ProjectStateTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
       {
         "Path": "data.ProjectStates[].ProjectStateTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -34920,6 +35629,22 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
+    "osdu:wks:reference-data--ColumnBasedTableType:1.1.0": [
+      {
+        "Path": "data.KeyColumns[].PropertyType.PropertyTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      },
+      {
+        "Path": "data.Columns[].PropertyType.PropertyTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
+    "osdu:wks:reference-data--GeoLabelType:1.0.0": [
+      {
+        "Path": "data.PropertyType.PropertyTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:reference-data--LogCurveFamily:1.1.0": [
       {
         "Path": "data.PropertyType.PropertyTypeID",
@@ -35149,6 +35874,12 @@
       }
     ],
     "osdu:wks:master-data--BusinessAssociate:1.0.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -35822,7 +36553,19 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -35973,6 +36716,12 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -36296,6 +37045,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
@@ -37304,6 +38059,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
@@ -37537,6 +38298,12 @@
       }
     ],
     "osdu:wks:master-data--BusinessAssociate:1.0.0": [
+      {
+        "Path": "data.SpatialLocation.QualitativeSpatialAccuracyTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
       {
         "Path": "data.SpatialLocation.QualitativeSpatialAccuracyTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -38218,7 +38985,19 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.SpatialLocation.QualitativeSpatialAccuracyTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.SpatialLocation.QualitativeSpatialAccuracyTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.SpatialLocation.QualitativeSpatialAccuracyTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -38417,6 +39196,20 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.SpatialLocation.QualitativeSpatialAccuracyTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.ProjectedBottomHoleLocation.QualitativeSpatialAccuracyTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.GeographicBottomHoleLocation.QualitativeSpatialAccuracyTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.SpatialLocation.QualitativeSpatialAccuracyTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -38956,6 +39749,16 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
+      {
+        "Path": "data.SpatialPoint.QualitativeSpatialAccuracyTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.SpatialArea.QualitativeSpatialAccuracyTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": [
       {
         "Path": "data.SpatialPoint.QualitativeSpatialAccuracyTypeID",
@@ -40719,6 +41522,16 @@
       }
     ],
     "osdu:wks:work-product-component--WellLog:1.4.0": [
+      {
+        "Path": "data.SpatialPoint.QualitativeSpatialAccuracyTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.SpatialArea.QualitativeSpatialAccuracyTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
       {
         "Path": "data.SpatialPoint.QualitativeSpatialAccuracyTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -41030,6 +41843,16 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
     "osdu:wks:master-data--CasingDesign:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID",
@@ -41580,7 +42403,27 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -41711,6 +42554,16 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -42061,6 +42914,16 @@
       }
     ],
     "osdu:wks:work-product-component--GenericRepresentation:1.2.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -43150,6 +44013,16 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
     "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID",
@@ -43331,6 +44204,12 @@
       }
     ],
     "osdu:wks:master-data--BusinessAssociate:1.0.0": [
+      {
+        "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
       {
         "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -44012,7 +44891,19 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -44211,6 +45102,20 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.ProjectedBottomHoleLocation.QuantitativeAccuracyBandID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.GeographicBottomHoleLocation.QuantitativeAccuracyBandID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -44741,6 +45646,16 @@
       }
     ],
     "osdu:wks:work-product-component--GenericRepresentation:1.2.0": [
+      {
+        "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
       {
         "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -46513,6 +47428,16 @@
       }
     ],
     "osdu:wks:work-product-component--WellLog:1.4.0": [
+      {
+        "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
       {
         "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -46856,6 +47781,7 @@
       }
     ]
   },
+  "ReservoirDriveMechanismType": {},
   "ReservoirEstimatedVolumePropertyType": {},
   "ReservoirEstimatedVolumeType": {
     "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.0.0": [
@@ -46931,6 +47857,7 @@
       }
     ]
   },
+  "ReservoirTrappingMechanismType": {},
   "ReservoirType": {
     "osdu:wks:master-data--Reservoir:1.0.0": [
       {
@@ -49198,6 +50125,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
+      {
+        "Path": "data.SpatialLocation.SpatialGeometryTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:master-data--CasingDesign:1.0.0": [
       {
         "Path": "data.SpatialLocation.SpatialGeometryTypeID",
@@ -49874,7 +50807,19 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.SpatialLocation.SpatialGeometryTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.SpatialLocation.SpatialGeometryTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.SpatialLocation.SpatialGeometryTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -50073,6 +51018,20 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.SpatialLocation.SpatialGeometryTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.ProjectedBottomHoleLocation.SpatialGeometryTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.GeographicBottomHoleLocation.SpatialGeometryTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.SpatialLocation.SpatialGeometryTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -50603,6 +51562,16 @@
       }
     ],
     "osdu:wks:work-product-component--GenericRepresentation:1.2.0": [
+      {
+        "Path": "data.SpatialPoint.SpatialGeometryTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.SpatialArea.SpatialGeometryTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
       {
         "Path": "data.SpatialPoint.SpatialGeometryTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -52375,6 +53344,16 @@
       }
     ],
     "osdu:wks:work-product-component--WellLog:1.4.0": [
+      {
+        "Path": "data.SpatialPoint.SpatialGeometryTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.SpatialArea.SpatialGeometryTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
       {
         "Path": "data.SpatialPoint.SpatialGeometryTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -52640,6 +53619,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
+      {
+        "Path": "data.SpatialLocation.SpatialParameterTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:master-data--CasingDesign:1.0.0": [
       {
         "Path": "data.SpatialLocation.SpatialParameterTypeID",
@@ -53316,7 +54301,19 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.SpatialLocation.SpatialParameterTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.SpatialLocation.SpatialParameterTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.SpatialLocation.SpatialParameterTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -53515,6 +54512,20 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.SpatialLocation.SpatialParameterTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.ProjectedBottomHoleLocation.SpatialParameterTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.GeographicBottomHoleLocation.SpatialParameterTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.SpatialLocation.SpatialParameterTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -54045,6 +55056,16 @@
       }
     ],
     "osdu:wks:work-product-component--GenericRepresentation:1.2.0": [
+      {
+        "Path": "data.SpatialPoint.SpatialParameterTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.SpatialArea.SpatialParameterTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
       {
         "Path": "data.SpatialPoint.SpatialParameterTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -55817,6 +56838,16 @@
       }
     ],
     "osdu:wks:work-product-component--WellLog:1.4.0": [
+      {
+        "Path": "data.SpatialPoint.SpatialParameterTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.SpatialArea.SpatialParameterTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
       {
         "Path": "data.SpatialPoint.SpatialParameterTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -56118,6 +57149,16 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
+      {
+        "Path": "data.NameAliases[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      },
+      {
+        "Path": "data.ProjectNames[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
     "osdu:wks:master-data--CasingDesign:1.0.0": [
       {
         "Path": "data.NameAliases[].DefinitionOrganisationID",
@@ -56966,7 +58007,19 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.NameAliases[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.NameAliases[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.NameAliases[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -57198,6 +58251,16 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
+      {
+        "Path": "data.NameAliases[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      },
+      {
+        "Path": "data.FacilityNameAliases[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
     "osdu:wks:master-data--WellboreArchitecture:1.0.0": [
       {
         "Path": "data.NameAliases[].DefinitionOrganisationID",
@@ -57354,6 +58417,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--AquiferStrengthType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--ArtefactRole:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -57361,6 +58430,12 @@
       }
     ],
     "osdu:wks:reference-data--ArtificialLiftType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--AssessedDecisionQuality:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -57690,6 +58765,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--ColumnBasedTableType:1.1.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--ColumnShapeType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -57829,6 +58910,18 @@
       }
     ],
     "osdu:wks:reference-data--DataRulePurposeType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--DecisionApprovalStatus:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--DecisionLevel:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -58144,6 +59237,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--GeoLabelType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -58211,6 +59310,12 @@
       }
     ],
     "osdu:wks:reference-data--HeaderKeyName:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--HydrocarbonSealType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -58313,6 +59418,12 @@
       }
     ],
     "osdu:wks:reference-data--KDirectionType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--KerogenType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -58463,7 +59574,7 @@
     "osdu:wks:reference-data--MudTracerType:1.0.1": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
-        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:reference-data--OAuth2FlowType:1.0.0": [
@@ -58826,6 +59937,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--ProspectType:1.1.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--PumpOpType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -58910,6 +60027,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:reference-data--ReservoirDriveMechanismType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -58929,6 +60052,12 @@
       }
     ],
     "osdu:wks:reference-data--ReservoirStatusType:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--ReservoirTrappingMechanismType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -59481,6 +60610,12 @@
       }
     ],
     "osdu:wks:reference-data--StringClass:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -60158,6 +61293,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
+      {
+        "Path": "data.NameAliases[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:work-product-component--GeoReferencedImage:1.2.0": [
       {
         "Path": "data.NameAliases[].DefinitionOrganisationID",
@@ -60806,6 +61947,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
+      {
+        "Path": "data.NameAliases[].DefinitionOrganisationID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.NameAliases[].DefinitionOrganisationID",
@@ -61012,6 +62159,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.StringClassID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:work-product-component--TubularAssembly:1.0.0": [
       {
         "Path": "data.StringClassID",
@@ -61037,6 +62190,7 @@
       }
     ]
   },
+  "SubjectiveClassificationRating": {},
   "SurveyToolType": {
     "osdu:wks:master-data--SurveyProgram:1.0.0": [
       {
@@ -61249,6 +62403,16 @@
       }
     ],
     "osdu:wks:master-data--BusinessAssociate:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].TechnicalAssuranceTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -62144,7 +63308,27 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.TechnicalAssuranceTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].TechnicalAssuranceTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].TechnicalAssuranceTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.TechnicalAssuranceTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -62347,6 +63531,16 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.TechnicalAssuranceTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].TechnicalAssuranceTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.TechnicalAssuranceTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -62703,6 +63897,12 @@
         "Path": "data.TechnicalAssuranceID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       },
+      {
+        "Path": "data.TechnicalAssurances[].TechnicalAssuranceTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].TechnicalAssuranceTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -63716,6 +64916,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].TechnicalAssuranceTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].TechnicalAssuranceTypeID",
@@ -63906,6 +65112,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.ActivityTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:work-product-component--TubularAssembly:1.3.0": [
       {
         "Path": "data.ActivityTypeID",
@@ -63915,6 +65127,16 @@
   },
   "TubularAssemblyStatusType": {
     "osdu:wks:master-data--TubularAssembly:2.0.0": [
+      {
+        "Path": "data.StatusTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.TubularAssemblyStates[].StatusTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
       {
         "Path": "data.StatusTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -63970,6 +65192,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.TubularAssemblyTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:work-product-component--TubularAssembly:1.0.0": [
       {
         "Path": "data.TubularAssemblyTypeID",
@@ -63997,6 +65225,16 @@
   },
   "TubularComponentConnectionType": {
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.TubularComponentTopConnectionTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.TubularComponentBottomConnectionTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.TubularComponentTopConnectionTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -64054,6 +65292,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
+      {
+        "Path": "data.TubularComponentTubingGradeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:work-product-component--TubularComponent:1.0.0": [
       {
         "Path": "data.TubularComponentTubingGradeID",
@@ -64081,6 +65325,12 @@
   },
   "TubularComponentPinBoxType": {
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.TubularComponentBoxPinConfigID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.TubularComponentBoxPinConfigID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -64118,6 +65368,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
+      {
+        "Path": "data.TubularComponentTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:work-product-component--TubularComponent:1.0.0": [
       {
         "Path": "data.TubularComponentTypeID",
@@ -64145,6 +65401,12 @@
   },
   "TubularDirection": {
     "osdu:wks:master-data--TubularAssembly:2.0.0": [
+      {
+        "Path": "data.TubularDirectionID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
       {
         "Path": "data.TubularDirectionID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -64218,6 +65480,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
+      {
+        "Path": "data.TubularComponentMaterialTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:work-product-component--TubularComponent:1.1.0": [
       {
         "Path": "data.TubularComponentMaterialTypeID",
@@ -64239,6 +65507,12 @@
   },
   "TubularSectionType": {
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.SectionTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.SectionTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -64886,6 +66160,20 @@
       {
         "Path": "data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
+      {
+        "Path": "data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.ProjectSpecifications[].UnitOfMeasureID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.Parameters[].DataQuantityParameterUOMID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:master-data--CasingDesign:1.1.0": [
@@ -65752,7 +67040,23 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.VerticalMeasurement.VerticalMeasurementUnitOfMeasureID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -66086,6 +67390,28 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
+      {
+        "Path": "data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.FacilitySpecifications[].UnitOfMeasureID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      },
+      {
+        "Path": "data.ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:master-data--WellboreArchitecture:1.1.0": [
       {
         "Path": "data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID",
@@ -66128,6 +67454,16 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:reference-data--ColumnBasedTableType:1.1.0": [
+      {
+        "Path": "data.KeyColumns[].UnitOfMeasureID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      },
+      {
+        "Path": "data.Columns[].UnitOfMeasureID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
     "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0": [
       {
         "Path": "data.HorizontalAxisUnitID",
@@ -66158,6 +67494,12 @@
       {
         "Path": "data.meta[].unitOfMeasureID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
+    "osdu:wks:reference-data--GeoLabelType:1.0.0": [
+      {
+        "Path": "data.UnitOfMeasureID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
     "osdu:wks:reference-data--ParameterType:1.0.0": [
@@ -66750,6 +68092,16 @@
       {
         "Path": "data.meta[].unitOfMeasureID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
+      {
+        "Path": "data.SpatialPoint.AsIngestedCoordinates.VerticalUnitID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.SpatialArea.AsIngestedCoordinates.VerticalUnitID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
     "osdu:wks:work-product-component--GeoReferencedImage:1.1.0": [
@@ -68314,6 +69666,16 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
+      {
+        "Path": "data.SpatialPoint.AsIngestedCoordinates.VerticalUnitID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.SpatialArea.AsIngestedCoordinates.VerticalUnitID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.SpatialPoint.AsIngestedCoordinates.VerticalUnitID",
@@ -68540,6 +69902,16 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
       }
     ],
+    "osdu:wks:reference-data--ColumnBasedTableType:1.1.0": [
+      {
+        "Path": "data.KeyColumns[].UnitQuantityID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      },
+      {
+        "Path": "data.Columns[].UnitQuantityID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
     "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0": [
       {
         "Path": "data.UnitQuantityID",
@@ -68547,6 +69919,12 @@
       }
     ],
     "osdu:wks:reference-data--ExternalUnitQuantity:1.0.0": [
+      {
+        "Path": "data.UnitQuantityID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:reference-data--GeoLabelType:1.0.0": [
       {
         "Path": "data.UnitQuantityID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -68781,6 +70159,16 @@
       }
     ],
     "osdu:wks:master-data--BusinessAssociate:1.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -69340,7 +70728,27 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -69471,6 +70879,16 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -69801,6 +71219,16 @@
       }
     ],
     "osdu:wks:work-product-component--GenericRepresentation:1.2.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -70904,6 +72332,16 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
     "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID",
@@ -71204,6 +72642,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:master-data--Well:1.0.0": [
       {
         "Path": "data.VerticalMeasurements[].VerticalMeasurementPathID",
@@ -71283,6 +72727,12 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.VerticalMeasurements[].VerticalMeasurementPathID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.VerticalMeasurements[].VerticalMeasurementPathID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -71702,6 +73152,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.VerticalMeasurement.VerticalMeasurementSourceID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:master-data--Well:1.0.0": [
       {
         "Path": "data.VerticalMeasurements[].VerticalMeasurementSourceID",
@@ -71781,6 +73237,12 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.VerticalMeasurements[].VerticalMeasurementSourceID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.VerticalMeasurements[].VerticalMeasurementSourceID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -72200,6 +73662,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:master-data--Well:1.0.0": [
       {
         "Path": "data.VerticalMeasurements[].VerticalMeasurementTypeID",
@@ -72279,6 +73747,12 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.VerticalMeasurements[].VerticalMeasurementTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.VerticalMeasurements[].VerticalMeasurementTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -72802,6 +74276,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
+      {
+        "Path": "data.WellboreCosts[].ActivityTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
     "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
       {
         "Path": "data.Cost[].ActivityPhaseID",
@@ -72843,6 +74323,12 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.WellboreCosts[].ActivityTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.WellboreCosts[].ActivityTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -72899,6 +74385,12 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.BusinessIntentionID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.BusinessIntentionID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -72965,6 +74457,12 @@
         "Path": "data.OutcomeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
+      {
+        "Path": "data.OutcomeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
     ]
   },
   "WellCondition": {
@@ -73022,6 +74520,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
+      {
+        "Path": "data.ConditionID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:reference-data--WellStatusSummary:1.0.0": [
       {
         "Path": "data.ConditionID",
@@ -73066,6 +74570,12 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
+      {
+        "Path": "data.FluidDirectionID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:reference-data--WellStatusSummary:1.0.0": [
       {
         "Path": "data.FluidDirectionID",
@@ -73086,6 +74596,12 @@
       {
         "Path": "data.FluidIntervals[].FluidTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.FluidBehindTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
     "osdu:wks:master-data--WellBarrierElementTest:1.2.0": [
@@ -73189,6 +74705,16 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.InterestTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.HistoricalInterests[].InterestTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.InterestTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -73448,6 +74974,24 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
     ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
+      {
+        "Path": "data.PrimaryProductTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.SecondaryProductTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.TertiaryProductTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.ShowProductTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
     "osdu:wks:reference-data--WellStatusSummary:1.0.0": [
       {
         "Path": "data.PrimaryProductTypeID",
@@ -73529,6 +75073,12 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.RoleID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.RoleID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -73633,6 +75183,12 @@
         "Path": "data.StatusSummaryID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
+      {
+        "Path": "data.StatusSummaryID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
     ]
   },
   "WellTechnologyApplied": {
@@ -73721,6 +75277,12 @@
         "Path": "data.WellboreReasonID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
       }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
+      {
+        "Path": "data.WellboreReasonID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
     ]
   },
   "WellboreTrajectoryType": {
@@ -73781,6 +75343,16 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.TrajectoryTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      },
+      {
+        "Path": "data.WellboreTrajectoryTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.TrajectoryTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -74176,6 +75748,40 @@
       {
         "Path": "data.Person.WorkflowPersonaTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+      }
+    ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.Contributors[].WorkflowPersonaTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      },
+      {
+        "Path": "data.DecisionOwners[].WorkflowPersonaTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+      },
+      {
+        "Path": "data.DecisionMakers[].WorkflowPersonaTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
       }
     ],
     "osdu:wks:master-data--CasingDesign:1.1.0": [
@@ -75430,7 +77036,51 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -75721,6 +77371,28 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -76529,6 +78201,28 @@
     "osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
@@ -79107,6 +80801,28 @@
       }
     ],
     "osdu:wks:work-product-component--WellLog:1.4.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -79514,6 +81230,24 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
+    "osdu:wks:master-data--BusinessDecision:1.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
     "osdu:wks:master-data--CasingDesign:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID",
@@ -80504,7 +82238,43 @@
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       }
     ],
+    "osdu:wks:master-data--TubularAssembly:2.1.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
     "osdu:wks:master-data--TubularComponent:2.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:master-data--TubularComponent:2.1.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -80739,6 +82509,24 @@
       }
     ],
     "osdu:wks:master-data--Wellbore:1.5.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:master-data--Wellbore:1.5.1": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
@@ -81411,6 +83199,24 @@
     "osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
       },
       {
@@ -83561,6 +85367,24 @@
       }
     ],
     "osdu:wks:work-product-component--WellLog:1.4.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage",
+        "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+      }
+    ],
+    "osdu:wks:work-product-component--WellMAASP:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID",
         "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"

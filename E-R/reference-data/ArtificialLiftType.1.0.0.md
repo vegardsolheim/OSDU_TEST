@@ -161,6 +161,7 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
 | Referred to by | [TubularAssembly.1.2.0](../work-product-component/TubularAssembly.1.2.0.md) | ArtificialLiftTypeID | one |  |
 | Referred to by | [TubularAssembly.1.3.0](../work-product-component/TubularAssembly.1.3.0.md) | ArtificialLiftTypeID | one |  |
 | Referred to by | [TubularAssembly.2.0.0](../master-data/TubularAssembly.2.0.0.md) | ArtificialLiftTypeID | one |  |
+| Referred to by | [TubularAssembly.2.1.0](../master-data/TubularAssembly.2.1.0.md) | ArtificialLiftTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

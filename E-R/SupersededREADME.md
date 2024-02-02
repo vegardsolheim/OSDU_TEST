@@ -26,7 +26,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 33
+Total number of schemas in this group-type: 34
 * [AbstractActivityParameter.1.0.0](abstract/AbstractActivityParameter.1.0.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractAnyCrsFeatureCollection.1.0.0](abstract/AbstractAnyCrsFeatureCollection.1.0.0.md) &mdash; _A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude/Easting/Westing/X first, followed by Latitude/Northing/Southing/Y, optionally height as third coordinate._
 * [AbstractBinGrid.1.0.0](abstract/AbstractBinGrid.1.0.0.md) &mdash; _The shared properties for a bin grid._
@@ -54,6 +54,7 @@ Total number of schemas in this group-type: 33
 * [AbstractTechnicalAssurance.1.1.0](abstract/AbstractTechnicalAssurance.1.1.0.md) &mdash; _Describes a record's overall suitability for general business consumption based on level of trust._
 * [AbstractVectorHeaderMapping.1.0.0](abstract/AbstractVectorHeaderMapping.1.0.0.md) &mdash; _Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header._
 * [AbstractWellboreDrillingReason.1.0.0](abstract/AbstractWellboreDrillingReason.1.0.0.md) &mdash; _Purpose for drilling a wellbore, which often is an indication of the level of risk._
+* [AbstractWellboreDrillingReason.1.1.0](abstract/AbstractWellboreDrillingReason.1.1.0.md) &mdash; _Purpose for drilling a wellbore, which often is an indication of the level of risk._
 * [AbstractWorkProductComponent.1.0.0](abstract/AbstractWorkProductComponent.1.0.0.md) &mdash; _Generic reference object containing the universal properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
 * [AbstractWPCActivity.1.0.0](abstract/AbstractWPCActivity.1.0.0.md) &mdash; _The activity abstraction included by projects (master-data) and work-product-component group-type specialisations._
 * [AbstractWPCActivity.1.1.0](abstract/AbstractWPCActivity.1.1.0.md) &mdash; _The activity abstraction included by projects (master-data) and work-product-component group-type specialisations._
@@ -83,7 +84,7 @@ Total number of schemas in this group-type: 5
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 100
+Total number of schemas in this group-type: 103
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -167,6 +168,8 @@ Total number of schemas in this group-type: 100
 * [StorageFacility.1.1.0](master-data/StorageFacility.1.1.0.md) &mdash; _A generic storage facility for e.g., core and rock or fluid samples, seismic tapes, etc._
 * [SurveyProgram.1.0.0](master-data/SurveyProgram.1.0.0.md) &mdash; _Describes the non-contextual content of an OSDU Survey Program object._
 * [SurveyProgram.1.1.0](master-data/SurveyProgram.1.1.0.md) &mdash; _Describes the non-contextual content of an OSDU Survey Program object._
+* [TubularAssembly.2.0.0](master-data/TubularAssembly.2.0.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
+* [TubularComponent.2.0.0](master-data/TubularComponent.2.0.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
 * [Well.1.0.0](master-data/Well.1.0.0.md) &mdash; _The origin of a set of wellbores._
 * [Well.1.1.0](master-data/Well.1.1.0.md) &mdash; _The origin of a set of wellbores._
 * [Well.1.2.0](master-data/Well.1.2.0.md) &mdash; _The origin of a set of wellbores._
@@ -181,6 +184,7 @@ Total number of schemas in this group-type: 100
 * [Wellbore.1.2.0](master-data/Wellbore.1.2.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [Wellbore.1.3.0](master-data/Wellbore.1.3.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [Wellbore.1.4.0](master-data/Wellbore.1.4.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
+* [Wellbore.1.5.0](master-data/Wellbore.1.5.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [WellboreArchitecture.1.0.0](master-data/WellboreArchitecture.1.0.0.md) &mdash; _Describes the physical structures for a borehole_
 * [WellboreArchitecture.1.1.0](master-data/WellboreArchitecture.1.1.0.md) &mdash; _Describes the physical structures for a borehole_
 * [WellboreOpening.1.0.0](master-data/WellboreOpening.1.0.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._
@@ -194,7 +198,7 @@ Total number of schemas in this group-type: 100
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 63
+Total number of schemas in this group-type: 65
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -204,6 +208,7 @@ Total number of schemas in this group-type: 63
 * [BitType.1.0.0](reference-data/BitType.1.0.0.md) &mdash; _The IADC list of Bit Types_
 * [BitType.1.0.1](reference-data/BitType.1.0.1.md) &mdash; _The general type of drilling bit used to create a wellbore interval._
 * [ChronoStratigraphy.1.0.0](reference-data/ChronoStratigraphy.1.0.0.md) &mdash; _The reference value type for Chronostratigraphic classification. The purpose of chronostratigraphic classification is to organize systematically the rocks forming the Earth's crust into named units (chronostratigraphic units) that represent intervals of geologic time (geochronologic units) to serve as references in narratives about Earth history including the evolution of life. Records of this kind represent chronostratigraphic units, i.e., bodies of rocks that include all rocks representative of a specific interval of geologic time, and only this time span. Chronostratigraphic units are bounded by isochronous horizons which mark specific moments of geological time. The rank (via data.ChronostratigraphicHierarchy) and relative magnitude of the units in the chronostratigraphic hierarchy are a function of the durations they represent._
+* [ColumnBasedTableType.1.0.0](reference-data/ColumnBasedTableType.1.0.0.md) &mdash; _ColumnBasedTableType holds the values for the various possible and non exhaustive column based table types._
 * [ConventionalCoreType.1.0.0](reference-data/ConventionalCoreType.1.0.0.md) &mdash; _A reference value type for Conventional Cores._
 * [CoordinateReferenceSystem.1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md) &mdash; _Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
 * [CoordinateTransformation.1.0.0](reference-data/CoordinateTransformation.1.0.0.md) &mdash; _Used to describe a coordinate operation between two geodetic CRSs. The type is identified by CoordinateTransformationType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
@@ -227,6 +232,7 @@ Total number of schemas in this group-type: 63
 * [PermeabilityMeasurementType.1.0.0](reference-data/PermeabilityMeasurementType.1.0.0.md) &mdash; _The kind of permeability measurement applied in, e.g., routine core analysis._
 * [PlugType.1.0.0](reference-data/PlugType.1.0.0.md) &mdash; _Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off._
 * [PorosityMeasurementType.1.0.0](reference-data/PorosityMeasurementType.1.0.0.md) &mdash; _The kind of porosity measurement applied in, e.g., routine core analysis._
+* [ProspectType.1.0.0](reference-data/ProspectType.1.0.0.md) &mdash; _A kind of potential trap that must be evaluated by drilling to determine whether it contains commercial quantities of petroleum._
 * [QualityDataRule.1.0.0](reference-data/QualityDataRule.1.0.0.md) &mdash; _Generic reference object quality rule_
 * [QualityDataRule.1.1.0](reference-data/QualityDataRule.1.1.0.md) &mdash; _Generic reference object quality rule_
 * [QualityDataRuleSet.1.0.0](reference-data/QualityDataRuleSet.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._

@@ -53,6 +53,7 @@ class Constants(object):
     REFERENCE_VALUES = 'ReferenceValues'
     REFERENCE_VALUES_REPO = os.path.join(SCHEMA_ROOT, REFERENCE_VALUES)
     REFERENCE_VALUES_RESOURCES = 'Resources'
+    REFERENCE_DATA_WITHOUT_VALUES = ['IndexPropertyPathConfiguration', 'QualityDataRuleSet']
     WORKED_EXAMPLES_FOLDER = ['Examples', 'WorkedExamples']
     WORKED_EXAMPLES_GUIDE_FOLDER = [*WORKED_EXAMPLES_FOLDER, '_Guide']
     MIGRATION_FOLDER = ['Guides', 'MigrationGuides']

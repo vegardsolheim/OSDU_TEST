@@ -170,6 +170,8 @@ Used to describe the type of tubular component connections.
 | Referred to by | [TubularComponent.1.3.0](../work-product-component/TubularComponent.1.3.0.md) | TubularComponentBottomConnectionTypeID | one |  |
 | Referred to by | [TubularComponent.2.0.0](../master-data/TubularComponent.2.0.0.md) | TubularComponentTopConnectionTypeID | one |  |
 | Referred to by | [TubularComponent.2.0.0](../master-data/TubularComponent.2.0.0.md) | TubularComponentBottomConnectionTypeID | one |  |
+| Referred to by | [TubularComponent.2.1.0](../master-data/TubularComponent.2.1.0.md) | TubularComponentTopConnectionTypeID | one |  |
+| Referred to by | [TubularComponent.2.1.0](../master-data/TubularComponent.2.1.0.md) | TubularComponentBottomConnectionTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

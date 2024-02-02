@@ -38,6 +38,7 @@ BHARun  →  GeoContexts[].PlayID
 Basin  →  GeoContexts[].PlayID
 BoundaryFeature  →  GeoContexts[].PlayID
 BusinessAssociate  →  GeoContexts[].PlayID
+BusinessDecision  →  GeoContexts[].PlayID
 CasingDesign  →  GeoContexts[].PlayID
 ConnectedSourceDataJob  →  GeoContexts[].PlayID
 ConnectedSourceRegistryEntry  →  GeoContexts[].PlayID
@@ -110,6 +111,7 @@ FormationIntegrityTest  →  GeoContexts[].PlayID
 GenericImage  →  GeoContexts[].PlayID
 GenericProperty  →  GeoContexts[].PlayID
 GenericRepresentation  →  GeoContexts[].PlayID
+GeoLabelSet  →  GeoContexts[].PlayID
 GeoReferencedImage  →  GeoContexts[].PlayID
 GeobodyBoundaryInterpretation  →  GeoContexts[].PlayID
 GeobodyInterpretation  →  GeoContexts[].PlayID
@@ -164,6 +166,7 @@ VelocityModeling  →  GeoContexts[].PlayID
 VoidageGroupInterpretation  →  GeoContexts[].PlayID
 WellFluidsReport  →  GeoContexts[].PlayID
 WellLog  →  GeoContexts[].PlayID
+WellMAASP  →  GeoContexts[].PlayID
 WellOperationsReport  →  GeoContexts[].PlayID
 WellboreIntervalSet  →  GeoContexts[].PlayID
 WellboreMarkerSet  →  GeoContexts[].PlayID

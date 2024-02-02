@@ -62,6 +62,10 @@ BusinessAssociate  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 BusinessAssociate  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 BusinessAssociate  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 BusinessAssociate  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+BusinessDecision  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+BusinessDecision  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+BusinessDecision  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+BusinessDecision  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 CasingDesign  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
@@ -350,6 +354,10 @@ GenericRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsag
 GenericRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 GenericRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 GenericRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+GeoLabelSet  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+GeoLabelSet  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+GeoLabelSet  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+GeoLabelSet  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 GeoReferencedImage  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 GeoReferencedImage  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 GeoReferencedImage  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
@@ -566,6 +574,10 @@ WellLog  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 WellLog  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 WellLog  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 WellLog  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+WellMAASP  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+WellMAASP  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+WellMAASP  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+WellMAASP  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage

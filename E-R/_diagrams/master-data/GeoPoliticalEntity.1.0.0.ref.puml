@@ -43,6 +43,7 @@ BHARun  →  GeoContexts[].GeoPoliticalEntityID
 Basin  →  GeoContexts[].GeoPoliticalEntityID
 BoundaryFeature  →  GeoContexts[].GeoPoliticalEntityID
 BusinessAssociate  →  GeoContexts[].GeoPoliticalEntityID
+BusinessDecision  →  GeoContexts[].GeoPoliticalEntityID
 CasingDesign  →  GeoContexts[].GeoPoliticalEntityID
 ConnectedSourceDataJob  →  GeoContexts[].GeoPoliticalEntityID
 ConnectedSourceRegistryEntry  →  GeoContexts[].GeoPoliticalEntityID
@@ -115,6 +116,7 @@ FormationIntegrityTest  →  GeoContexts[].GeoPoliticalEntityID
 GenericImage  →  GeoContexts[].GeoPoliticalEntityID
 GenericProperty  →  GeoContexts[].GeoPoliticalEntityID
 GenericRepresentation  →  GeoContexts[].GeoPoliticalEntityID
+GeoLabelSet  →  GeoContexts[].GeoPoliticalEntityID
 GeoReferencedImage  →  GeoContexts[].GeoPoliticalEntityID
 GeobodyBoundaryInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 GeobodyInterpretation  →  GeoContexts[].GeoPoliticalEntityID
@@ -169,6 +171,7 @@ VelocityModeling  →  GeoContexts[].GeoPoliticalEntityID
 VoidageGroupInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 WellFluidsReport  →  GeoContexts[].GeoPoliticalEntityID
 WellLog  →  GeoContexts[].GeoPoliticalEntityID
+WellMAASP  →  GeoContexts[].GeoPoliticalEntityID
 WellOperationsReport  →  GeoContexts[].GeoPoliticalEntityID
 WellboreIntervalSet  →  GeoContexts[].GeoPoliticalEntityID
 WellboreMarkerSet  →  GeoContexts[].GeoPoliticalEntityID

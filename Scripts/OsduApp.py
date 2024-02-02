@@ -1015,11 +1015,10 @@ class OsduApp(wx.Frame):
             args = ManifestGenerator.external_arguments()
             args.report_community = path
             ManifestGenerator(args)
-            result = ManifestGenerator.CHANGE_REPORT
             Logger.stage_info_pop()
         else:
             result = 'No comparison possible. No path to the "Local OSDU Community Mirror Repository" selected.'
-        return result
+        return ''
 
     def __schema_generator_arguments(self) -> argparse.Namespace:
         args = OsduSchemaComposer.arguments() if self.ARGUMENTS is None else self.ARGUMENTS

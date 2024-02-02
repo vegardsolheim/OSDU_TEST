@@ -47,6 +47,7 @@ ColumnBasedTable  →  KeyColumns[].PropertyType.PropertyTypeID
 ColumnBasedTableType  →  Columns[].PropertyType.PropertyTypeID
 ColumnBasedTableType  →  KeyColumns[].PropertyType.PropertyTypeID
 GenericProperty  →  PropertyType.PropertyTypeID
+GeoLabelType  →  PropertyType.PropertyTypeID
 MarkerPropertyType  →  PropertyType.PropertyTypeID
 TrajectoryStationPropertyType  →  PropertyType.PropertyTypeID
 }

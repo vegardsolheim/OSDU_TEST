@@ -42,6 +42,7 @@ BHARun  →  SpatialLocation.SpatialParameterTypeID
 Basin  →  SpatialLocation.SpatialParameterTypeID
 BoundaryFeature  →  SpatialLocation.SpatialParameterTypeID
 BusinessAssociate  →  SpatialLocation.SpatialParameterTypeID
+BusinessDecision  →  SpatialLocation.SpatialParameterTypeID
 CasingDesign  →  SpatialLocation.SpatialParameterTypeID
 ConnectedSourceDataJob  →  SpatialLocation.SpatialParameterTypeID
 ConnectedSourceRegistryEntry  →  SpatialLocation.SpatialParameterTypeID
@@ -145,6 +146,8 @@ GenericProperty  →  SpatialArea.SpatialParameterTypeID
 GenericProperty  →  SpatialPoint.SpatialParameterTypeID
 GenericRepresentation  →  SpatialArea.SpatialParameterTypeID
 GenericRepresentation  →  SpatialPoint.SpatialParameterTypeID
+GeoLabelSet  →  SpatialArea.SpatialParameterTypeID
+GeoLabelSet  →  SpatialPoint.SpatialParameterTypeID
 GeoReferencedImage  →  SpatialArea.SpatialParameterTypeID
 GeoReferencedImage  →  SpatialPoint.SpatialParameterTypeID
 GeobodyBoundaryInterpretation  →  SpatialArea.SpatialParameterTypeID
@@ -253,6 +256,8 @@ WellFluidsReport  →  SpatialArea.SpatialParameterTypeID
 WellFluidsReport  →  SpatialPoint.SpatialParameterTypeID
 WellLog  →  SpatialArea.SpatialParameterTypeID
 WellLog  →  SpatialPoint.SpatialParameterTypeID
+WellMAASP  →  SpatialArea.SpatialParameterTypeID
+WellMAASP  →  SpatialPoint.SpatialParameterTypeID
 WellOperationsReport  →  SpatialArea.SpatialParameterTypeID
 WellOperationsReport  →  SpatialPoint.SpatialParameterTypeID
 WellboreIntervalSet  →  SpatialArea.SpatialParameterTypeID

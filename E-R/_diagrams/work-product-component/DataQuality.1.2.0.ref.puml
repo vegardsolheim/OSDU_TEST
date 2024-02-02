@@ -46,6 +46,8 @@ BoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 BoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 BusinessAssociate  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 BusinessAssociate  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+BusinessDecision  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+BusinessDecision  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 CasingDesign  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 ConnectedSourceDataJob  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
@@ -188,6 +190,8 @@ GenericProperty  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 GenericProperty  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 GenericRepresentation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 GenericRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+GeoLabelSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+GeoLabelSet  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 GeoReferencedImage  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 GeoReferencedImage  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 GeobodyBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
@@ -296,6 +300,8 @@ WellFluidsReport  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 WellFluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 WellLog  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 WellLog  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+WellMAASP  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+WellMAASP  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 WellboreIntervalSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID

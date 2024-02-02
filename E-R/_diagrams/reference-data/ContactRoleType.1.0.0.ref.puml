@@ -40,6 +40,9 @@ abstract "AbstractContactUserProfile" <<abstract>> {
 BusinessAssociate  →  Addresses[].PrimaryContact.RoleTypeID
 BusinessAssociate  →  Contacts[].RoleTypeID
 BusinessAssociate  →  Person.RoleTypeID
+BusinessDecision  →  Contributors[].RoleTypeID
+BusinessDecision  →  DecisionMakers[].RoleTypeID
+BusinessDecision  →  DecisionOwners[].RoleTypeID
 WellOperationsReport  →  JobContact[].RoleTypeID
 }
 abstract "AbstractMaster" <<Abstraction>> {
@@ -51,6 +54,7 @@ BHARun  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Basin  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 BoundaryFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 BusinessAssociate  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+BusinessDecision  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 CasingDesign  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ConnectedSourceDataJob  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ConnectedSourceRegistryEntry  →  TechnicalAssurances[].Reviewers[].RoleTypeID
@@ -127,6 +131,7 @@ FormationIntegrityTest  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GenericImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GenericProperty  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GenericRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+GeoLabelSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GeoReferencedImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GeobodyBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GeobodyInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
@@ -181,6 +186,7 @@ VelocityModeling  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 VoidageGroupInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellFluidsReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellLog  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+WellMAASP  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellOperationsReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellboreIntervalSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellboreMarkerSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID

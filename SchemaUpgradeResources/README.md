@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 329 configurations defined.
+There are 334 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -91,7 +91,9 @@ There are 329 configurations defined.
 |[osdu:wks:master-data--SurveyProgram:1.1.0](master-data/SurveyProgram.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--SurveyProgram:1.2.0](master-data/SurveyProgram.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--TubularAssembly:2.0.0](master-data/TubularAssembly.2.0.0.json)|**Customized**|
+|[osdu:wks:master-data--TubularAssembly:2.1.0](master-data/TubularAssembly.2.1.0.json)|_Default_|
 |[osdu:wks:master-data--TubularComponent:2.0.0](master-data/TubularComponent.2.0.0.json)|_Default_|
+|[osdu:wks:master-data--TubularComponent:2.1.0](master-data/TubularComponent.2.1.0.json)|_Default_|
 |[osdu:wks:master-data--TubularExternalComponent:2.0.0](master-data/TubularExternalComponent.2.0.0.json)|_Default_|
 |[osdu:wks:master-data--TubularUmbilical:2.0.0](master-data/TubularUmbilical.2.0.0.json)|_Default_|
 |[osdu:wks:master-data--Well:1.1.0](master-data/Well.1.1.0.json)|_Default_|
@@ -110,6 +112,7 @@ There are 329 configurations defined.
 |[osdu:wks:master-data--Wellbore:1.3.0](master-data/Wellbore.1.3.0.json)|_Default_|
 |[osdu:wks:master-data--Wellbore:1.4.0](master-data/Wellbore.1.4.0.json)|_Default_|
 |[osdu:wks:master-data--Wellbore:1.5.0](master-data/Wellbore.1.5.0.json)|_Default_|
+|[osdu:wks:master-data--Wellbore:1.5.1](master-data/Wellbore.1.5.1.json)|_Default_|
 |[osdu:wks:master-data--WellboreArchitecture:1.1.0](master-data/WellboreArchitecture.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--WellboreArchitecture:1.2.0](master-data/WellboreArchitecture.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--WellboreOpening:1.1.0](master-data/WellboreOpening.1.1.0.json)|_Default_|
@@ -120,6 +123,7 @@ There are 329 configurations defined.
 |[osdu:wks:reference-data--BitType:1.0.1](reference-data/BitType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--BitType:1.0.2](reference-data/BitType.1.0.2.json)|_Default_|
 |[osdu:wks:reference-data--ChronoStratigraphy:1.1.0](reference-data/ChronoStratigraphy.1.1.0.json)|_Default_|
+|[osdu:wks:reference-data--ColumnBasedTableType:1.1.0](reference-data/ColumnBasedTableType.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--ConventionalCoreType:1.0.1](reference-data/ConventionalCoreType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0](reference-data/CoordinateReferenceSystem.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--CoordinateTransformation:1.1.0](reference-data/CoordinateTransformation.1.1.0.json)|_Default_|
@@ -143,6 +147,7 @@ There are 329 configurations defined.
 |[osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1](reference-data/PermeabilityMeasurementType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--PlugType:1.0.1](reference-data/PlugType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--PorosityMeasurementType:1.0.1](reference-data/PorosityMeasurementType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--ProspectType:1.1.0](reference-data/ProspectType.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--QualityDataRule:1.1.0](reference-data/QualityDataRule.1.1.0.json)|_Default_|
 |[osdu:wks:reference-data--QualityDataRule:1.1.1](reference-data/QualityDataRule.1.1.1.json)|_Default_|
 |[osdu:wks:reference-data--QualityDataRuleSet:2.0.0](reference-data/QualityDataRuleSet.2.0.0.json)|**Customized**|

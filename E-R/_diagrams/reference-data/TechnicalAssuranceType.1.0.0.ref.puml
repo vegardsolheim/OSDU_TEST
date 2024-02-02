@@ -58,6 +58,8 @@ BoundaryFeature  →  TechnicalAssuranceTypeID
 BoundaryFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 BusinessAssociate  →  TechnicalAssuranceTypeID
 BusinessAssociate  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+BusinessDecision  →  TechnicalAssuranceTypeID
+BusinessDecision  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 CasingDesign  →  TechnicalAssuranceTypeID
 CasingDesign  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ConnectedSourceDataJob  →  TechnicalAssuranceTypeID
@@ -190,6 +192,7 @@ FormationIntegrityTest  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GenericImage  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GenericProperty  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GenericRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+GeoLabelSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GeoReferencedImage  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GeobodyBoundaryInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GeobodyInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
@@ -244,6 +247,7 @@ VelocityModeling  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 VoidageGroupInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellFluidsReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellLog  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+WellMAASP  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellOperationsReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellboreIntervalSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellboreMarkerSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID

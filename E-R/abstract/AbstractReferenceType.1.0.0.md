@@ -95,8 +95,10 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [AliasNameTypeClass.1.0.0](../reference-data/AliasNameTypeClass.1.0.0.md) | allOf | one |  |
 | Included by | [AnisotropyType.1.0.0](../reference-data/AnisotropyType.1.0.0.md) | allOf | one |  |
 | Included by | [AnnularFluidType.1.0.0](../reference-data/AnnularFluidType.1.0.0.md) | allOf | one |  |
+| Included by | [AquiferStrengthType.1.0.0](../reference-data/AquiferStrengthType.1.0.0.md) | allOf | one |  |
 | Included by | [ArtefactRole.1.0.0](../reference-data/ArtefactRole.1.0.0.md) | allOf | one |  |
 | Included by | [ArtificialLiftType.1.0.0](../reference-data/ArtificialLiftType.1.0.0.md) | allOf | one |  |
+| Included by | [AssessedDecisionQuality.1.0.0](../reference-data/AssessedDecisionQuality.1.0.0.md) | allOf | one |  |
 | Included by | [AuthorityType.1.0.0](../reference-data/AuthorityType.1.0.0.md) | allOf | one |  |
 | Included by | [AzimuthReferenceType.1.0.0](../reference-data/AzimuthReferenceType.1.0.0.md) | allOf | one |  |
 | Included by | [BasinType.1.0.0](../reference-data/BasinType.1.0.0.md) | allOf | one |  |
@@ -151,6 +153,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ChronoStratigraphy.1.1.0](../reference-data/ChronoStratigraphy.1.1.0.md) | allOf | one |  |
 | Included by | [CollectionPurpose.1.0.0](../reference-data/CollectionPurpose.1.0.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTableType.1.0.0](../reference-data/ColumnBasedTableType.1.0.0.md) | allOf | one |  |
+| Included by | [ColumnBasedTableType.1.1.0](../reference-data/ColumnBasedTableType.1.1.0.md) | allOf | one |  |
 | Included by | [ColumnShapeType.1.0.0](../reference-data/ColumnShapeType.1.0.0.md) | allOf | one |  |
 | Included by | [CompressionMethodType.1.0.0](../reference-data/CompressionMethodType.1.0.0.md) | allOf | one |  |
 | Included by | [ContactRoleType.1.0.0](../reference-data/ContactRoleType.1.0.0.md) | allOf | one |  |
@@ -175,6 +178,8 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [DataQualityRuleStatus.1.0.0](../reference-data/DataQualityRuleStatus.1.0.0.md) | allOf | one |  |
 | Included by | [DataRuleDimensionType.1.0.0](../reference-data/DataRuleDimensionType.1.0.0.md) | allOf | one |  |
 | Included by | [DataRulePurposeType.1.0.0](../reference-data/DataRulePurposeType.1.0.0.md) | allOf | one |  |
+| Included by | [DecisionApprovalStatus.1.0.0](../reference-data/DecisionApprovalStatus.1.0.0.md) | allOf | one |  |
+| Included by | [DecisionLevel.1.0.0](../reference-data/DecisionLevel.1.0.0.md) | allOf | one |  |
 | Included by | [DepositionalEnvironment.1.0.0](../reference-data/DepositionalEnvironment.1.0.0.md) | allOf | one |  |
 | Included by | [DepositionalGrossEnvironment.1.0.0](../reference-data/DepositionalGrossEnvironment.1.0.0.md) | allOf | one |  |
 | Included by | [DepositionalSubEnvironment.1.0.0](../reference-data/DepositionalSubEnvironment.1.0.0.md) | allOf | one |  |
@@ -226,6 +231,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [FossilPreservation.1.0.0](../reference-data/FossilPreservation.1.0.0.md) | allOf | one |  |
 | Included by | [FossilRecovery.1.0.0](../reference-data/FossilRecovery.1.0.0.md) | allOf | one |  |
 | Included by | [GasReadingType.1.0.0](../reference-data/GasReadingType.1.0.0.md) | allOf | one |  |
+| Included by | [GeoLabelType.1.0.0](../reference-data/GeoLabelType.1.0.0.md) | allOf | one |  |
 | Included by | [GeologicalFormation.1.0.0](../reference-data/GeologicalFormation.1.0.0.md) | allOf | one |  |
 | Included by | [GeologicUnitShapeType.1.0.0](../reference-data/GeologicUnitShapeType.1.0.0.md) | allOf | one |  |
 | Included by | [GeoPoliticalEntityType.1.0.0](../reference-data/GeoPoliticalEntityType.1.0.0.md) | allOf | one |  |
@@ -238,6 +244,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [GravityMagneticAcquisitionPlatform.1.0.0](../reference-data/GravityMagneticAcquisitionPlatform.1.0.0.md) | allOf | one |  |
 | Included by | [GravityMagneticDataAcquisitionType.1.0.0](../reference-data/GravityMagneticDataAcquisitionType.1.0.0.md) | allOf | one |  |
 | Included by | [HeaderKeyName.1.0.0](../reference-data/HeaderKeyName.1.0.0.md) | allOf | one |  |
+| Included by | [HydrocarbonSealType.1.0.0](../reference-data/HydrocarbonSealType.1.0.0.md) | allOf | one |  |
 | Included by | [IjkCellFace.1.0.0](../reference-data/IjkCellFace.1.0.0.md) | allOf | one |  |
 | Included by | [ImageLightingCondition.1.0.0](../reference-data/ImageLightingCondition.1.0.0.md) | allOf | one |  |
 | Included by | [ImageLightingCondition.1.0.1](../reference-data/ImageLightingCondition.1.0.1.md) | allOf | one |  |
@@ -255,6 +262,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [IsolatedIntervalType.1.0.0](../reference-data/IsolatedIntervalType.1.0.0.md) | allOf | one |  |
 | Included by | [IsolatedIntervalZoneAccessMechanism.1.0.0](../reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.md) | allOf | one |  |
 | Included by | [KDirectionType.1.0.0](../reference-data/KDirectionType.1.0.0.md) | allOf | one |  |
+| Included by | [KerogenType.1.0.0](../reference-data/KerogenType.1.0.0.md) | allOf | one |  |
 | Included by | [LaheeClass.1.0.0](../reference-data/LaheeClass.1.0.0.md) | allOf | one |  |
 | Included by | [LegalStatus.1.0.0](../reference-data/LegalStatus.1.0.0.md) | allOf | one |  |
 | Included by | [LicenseState.1.0.0](../reference-data/LicenseState.1.0.0.md) | allOf | one |  |
@@ -339,6 +347,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [PropertyNameType.1.0.0](../reference-data/PropertyNameType.1.0.0.md) | allOf | one |  |
 | Included by | [PropertyType.1.0.0](../reference-data/PropertyType.1.0.0.md) | allOf | one |  |
 | Included by | [ProspectType.1.0.0](../reference-data/ProspectType.1.0.0.md) | allOf | one |  |
+| Included by | [ProspectType.1.1.0](../reference-data/ProspectType.1.1.0.md) | allOf | one |  |
 | Included by | [PumpOpType.1.0.0](../reference-data/PumpOpType.1.0.0.md) | allOf | one |  |
 | Included by | [QualitativeSpatialAccuracyType.1.0.0](../reference-data/QualitativeSpatialAccuracyType.1.0.0.md) | allOf | one |  |
 | Included by | [QualityAssessmentMethod.1.0.0](../reference-data/QualityAssessmentMethod.1.0.0.md) | allOf | one |  |
@@ -353,10 +362,12 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ReferenceValueUpgradeLookUp.1.0.0](../reference-data/ReferenceValueUpgradeLookUp.1.0.0.md) | allOf | one |  |
 | Included by | [RepresentationRole.1.0.0](../reference-data/RepresentationRole.1.0.0.md) | allOf | one |  |
 | Included by | [RepresentationType.1.0.0](../reference-data/RepresentationType.1.0.0.md) | allOf | one |  |
+| Included by | [ReservoirDriveMechanismType.1.0.0](../reference-data/ReservoirDriveMechanismType.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirEstimatedVolumePropertyType.1.0.0](../reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirEstimatedVolumeType.1.0.0](../reference-data/ReservoirEstimatedVolumeType.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirSegmentType.1.0.0](../reference-data/ReservoirSegmentType.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirStatusType.1.0.0](../reference-data/ReservoirStatusType.1.0.0.md) | allOf | one |  |
+| Included by | [ReservoirTrappingMechanismType.1.0.0](../reference-data/ReservoirTrappingMechanismType.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirType.1.0.0](../reference-data/ReservoirType.1.0.0.md) | allOf | one |  |
 | Included by | [ResourceCurationStatus.1.0.0](../reference-data/ResourceCurationStatus.1.0.0.md) | allOf | one |  |
 | Included by | [ResourceLifecycleStatus.1.0.0](../reference-data/ResourceLifecycleStatus.1.0.0.md) | allOf | one |  |
@@ -449,6 +460,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [StratigraphicColumnValidityAreaType.1.0.0](../reference-data/StratigraphicColumnValidityAreaType.1.0.0.md) | allOf | one |  |
 | Included by | [StratigraphicRoleType.1.0.0](../reference-data/StratigraphicRoleType.1.0.0.md) | allOf | one |  |
 | Included by | [StringClass.1.0.0](../reference-data/StringClass.1.0.0.md) | allOf | one |  |
+| Included by | [SubjectiveClassificationRating.1.0.0](../reference-data/SubjectiveClassificationRating.1.0.0.md) | allOf | one |  |
 | Included by | [SurveyToolType.1.0.0](../reference-data/SurveyToolType.1.0.0.md) | allOf | one |  |
 | Included by | [TargetShape.1.0.0](../reference-data/TargetShape.1.0.0.md) | allOf | one |  |
 | Included by | [TargetType.1.0.0](../reference-data/TargetType.1.0.0.md) | allOf | one |  |

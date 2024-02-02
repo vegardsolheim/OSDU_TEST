@@ -1370,6 +1370,41 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:BusinessDecision",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BusinessDecision",
+        "Description": "The record of a technical or business decision capturing the context of the decision.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/BusinessDecision.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--BusinessDecision:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.ProjectName"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:CasingDesign",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -2735,10 +2770,10 @@
       },
       "data": {
         "Name": "TubularAssembly",
-        "Description": "Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out.",
+        "Description": "Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). Tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out e.g. a drillstring or workstring.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/TubularAssembly.2.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--TubularAssembly:2.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/TubularAssembly.2.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--TubularAssembly:2.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -2769,8 +2804,8 @@
         "Name": "TubularComponent",
         "Description": "Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/TubularComponent.2.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--TubularComponent:2.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/TubularComponent.2.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--TubularComponent:2.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -3130,8 +3165,8 @@
         "Name": "Wellbore",
         "Description": "A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Wellbore.1.5.0.json",
-        "SchemaKind": "osdu:wks:master-data--Wellbore:1.5.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Wellbore.1.5.1.json",
+        "SchemaKind": "osdu:wks:master-data--Wellbore:1.5.1",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -3833,6 +3868,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:AquiferStrengthType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AquiferStrengthType",
+        "Description": "A classification of how well an aquifer delivers recharge water to the reservoir. It also refers to how well the aquifer mitigates the reservoir's normal pressure decline.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/AquiferStrengthType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--AquiferStrengthType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:ArtefactRole",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -3904,6 +3976,43 @@
           "data.Name"
         ],
         "GovernanceModel": "LOCAL"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:AssessedDecisionQuality",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AssessedDecisionQuality",
+        "Description": "It is a measure of how well a decision is made, taking into account factors such as the information available, the logic applied, and the potential consequences.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/AssessedDecisionQuality.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--AssessedDecisionQuality:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -5779,8 +5888,8 @@
         "Name": "ColumnBasedTableType",
         "Description": "ColumnBasedTableType holds the values for the various possible and non exhaustive column based table types.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ColumnBasedTableType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ColumnBasedTableType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ColumnBasedTableType.1.1.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -5790,7 +5899,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "OPEN"
+        "GovernanceModel": "LOCAL"
       }
     },
     {
@@ -6494,6 +6603,80 @@
           "data.Name"
         ],
         "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:DecisionApprovalStatus",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DecisionApprovalStatus",
+        "Description": "The technical approval level for decisions, e.g., Peer Review, Discipline Expert, Holistic Integration.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DecisionApprovalStatus.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--DecisionApprovalStatus:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:DecisionLevel",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DecisionLevel",
+        "Description": "The business authority level, e.g., Manager, Portfolio, Strategic.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DecisionLevel.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--DecisionLevel:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -8203,6 +8386,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:GeoLabelType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GeoLabelType",
+        "Description": "A reference value list to categorize GeoLabels (used by work-product-component--GeoLabelSet). Labels can be numerical, Boolean, textual or relational. Numerical labels can be associated with physical properties (via PWLS3 codes via PropertyType). Labels holding relationships to other reference-data can also be defined. GeoLabels are further classified by facets, which narrow the scope of the labels.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/GeoLabelType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:GeoPoliticalEntityType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -8598,6 +8818,43 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/HeaderKeyName.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--HeaderKeyName:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:HydrocarbonSealType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "HydrocarbonSealType",
+        "Description": "A classification of hydrocarbon seals based on their geological characteristics and sealing mechanisms. A hydrocarbon seal is a geological barrier that prevents the upward migration of hydrocarbons (such as oil and gas) from a subsurface reservoir.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/HydrocarbonSealType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--HydrocarbonSealType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -9201,6 +9458,43 @@
           "data.Name"
         ],
         "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:KerogenType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "KerogenType",
+        "Description": "The type of solid, insoluble organic matter in sedimentary rocks.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/KerogenType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--KerogenType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -11890,18 +12184,18 @@
         "Name": "ProspectType",
         "Description": "A kind of potential trap that must be evaluated by drilling to determine whether it contains commercial quantities of petroleum.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ProspectType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ProspectType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ProspectType.1.1.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ProspectType:1.1.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "None"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "LOCAL"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -12312,6 +12606,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:ReservoirDriveMechanismType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ReservoirDriveMechanismType",
+        "Description": "A reservoir drive mechanism refers to the energy source that helps displace hydrocarbons from a subsurface reservoir and push them toward the production well. The drive mechanism is crucial for designing effective reservoir management strategies and optimizing hydrocarbon recovery.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirDriveMechanismType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ReservoirDriveMechanismType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:ReservoirEstimatedVolumePropertyType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -12451,6 +12782,43 @@
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
           "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ReservoirTrappingMechanismType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ReservoirTrappingMechanismType",
+        "Description": "A reservoir trapping mechanism refers to the geological processes and conditions that lead to the retention of hydrocarbons (oil and gas) within a subsurface reservoir. The presence of an effective trapping mechanism enhances the chances of discovering and exploiting economically viable hydrocarbon reserves.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirTrappingMechanismType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ReservoirTrappingMechanismType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -15158,6 +15526,43 @@
           "data.Name"
         ],
         "GovernanceModel": "LOCAL"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:SubjectiveClassificationRating",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SubjectiveClassificationRating",
+        "Description": "SubjectiveClassificationRating is used for the categorization of ratings, degrees or interpretations that are subjective and dependent on context, often employed to convey relative qualities or degrees. The meanings of these classifications can fluctuate depending on the context they are used in and may be founded on personal beliefs, individual viewpoints, or experiences, rather than on objective, quantifiable criteria.\nThese classifications are utilized to categorize ratings based on their intended purpose, which could be quantity/size, quality/desirability, strength/intensity, or confidence/certainty.\nIt\u2019s important to note that these classifications are not designed for use when describing data or interpretations through statistical or data distribution analysis. Furthermore, they are intended to be distinct from data assurance, which strives for a more objective and confident position, typically adhering to standard operating procedures or control and assurance frameworks.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SubjectiveClassificationRating.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -18272,6 +18677,38 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:GeoLabelSet",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GeoLabelSet",
+        "Description": "The GeoLabelSet acts as an object for collecting consolidated geological properties or information related to a labelled master entity, which could be a Reservoir, Reservoir Segment, Field, Prospect, etc. Individual labels are name-value pairs categorised by a GeoLabelType which allows for specifying characteristics such as: the average porosity of a Reservoir as 20%, the average initial reservoir pressure for Reservoir Segment as at 8000 psi, or identifying the predominant depositional environment of a Field as \u201cmarine shallow\u201d. The content may have been identified through various methods, including measurement, interpretation, estimation, data collection from reports, delivered data packages, data mining etc.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GeoLabelSet.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--GeoLabelSet:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:GeoReferencedImage",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -19865,6 +20302,38 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellLog.1.4.0.json",
         "SchemaKind": "osdu:wks:work-product-component--WellLog:1.4.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:WellMAASP",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellMAASP",
+        "Description": "Calculated Maximum Allowable Annulus Surface Pressures for a set of Wellhead Annuli appropriate for a specific timeframe of the well to support Well integrity Annular pressure management.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellMAASP.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellMAASP:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

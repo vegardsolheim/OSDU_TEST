@@ -123,6 +123,7 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [GeobodyBoundaryInterpretation.1.2.0](../work-product-component/GeobodyBoundaryInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [GeobodyInterpretation.1.2.0](../work-product-component/GeobodyInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [GeobodyInterpretation.1.3.0](../work-product-component/GeobodyInterpretation.1.3.0.md) | allOf | one |  |
+| Included by | [GeoLabelSet.1.0.0](../work-product-component/GeoLabelSet.1.0.0.md) | allOf | one |  |
 | Included by | [GeologicUnitOccurrenceInterpretation.1.2.0](../work-product-component/GeologicUnitOccurrenceInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [GeoReferencedImage.1.3.0](../work-product-component/GeoReferencedImage.1.3.0.md) | allOf | one |  |
 | Included by | [GpGridRepresentation.1.2.0](../work-product-component/GpGridRepresentation.1.2.0.md) | allOf | one |  |
@@ -183,6 +184,7 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [WellboreTrajectory.1.3.0](../work-product-component/WellboreTrajectory.1.3.0.md) | allOf | one |  |
 | Included by | [WellFluidsReport.2.0.0](../work-product-component/WellFluidsReport.2.0.0.md) | allOf | one |  |
 | Included by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | allOf | one |  |
+| Included by | [WellMAASP.1.0.0](../work-product-component/WellMAASP.1.0.0.md) | allOf | one |  |
 | Included by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

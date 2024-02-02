@@ -94,7 +94,7 @@ which aims to offer support for 2.0.1 and 2.2.
 | [obj_TectonicBoundaryFeature](http://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-041-0-R-sv2010.html)                                                                                                         | [LocalBoundaryFeature](../../E-R/work-product-component/LocalBoundaryFeature.1.2.0.md)                                   |
 | [obj_TimeSeries](http://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-018-0-R-sv2010.html)                                                                                                                      | [TimeSeries](../../E-R/work-product-component/TimeSeries.1.2.0.md)                                                       |
 | [obj_UnstructuredGridRepresentation](http://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-241-0-R-sv2010.html)                                                                                                  | [UnstructuredGridRepresentation](../../E-R/work-product-component/UnstructuredGridRepresentation.1.2.0.md)               |
-| [obj_WellboreFeature](http://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-050-0-R-sv2010.html)                                                                                                                 | [Wellbore](../../E-R/master-data/Wellbore.1.5.0.md)                                                                      |
+| [obj_WellboreFeature](http://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-050-0-R-sv2010.html)                                                                                                                 | [Wellbore](../../E-R/master-data/Wellbore.1.5.1.md)                                                                      |
 | [obj_WellboreFrameRepresentation](http://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-283-0-R-sv2010.html)                                                                                                     | (MD values) part of [WellLog](../../E-R/work-product-component/WellLog.1.4.0.md)                                         |
 | [obj_WellboreInterpretation](http://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-116-0-R-sv2010.html)                                                                                                          |                                                                                                                          |
 | [obj_CategoricalProperty](http://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-134-0-R-sv2010.html) [obj_CommentProperty](http://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-135-0-R-sv2010.html) [obj_ContinuousProperty](http://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-136-0-R-sv2010.html) [obj_DiscreteProperty](http://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-137-0-R-sv2010.html) (if on [obj_WellboreFrameRepresentation](http://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-283-0-R-sv2010.html))     | (sample values) part of [WellLog](../../E-R/work-product-component/WellLog.1.4.0.md)                                     |
@@ -109,7 +109,7 @@ which aims to offer support for 2.0.1 and 2.2.
 ## Links
 
 1. Return to the [Beginning of the Chapter](#TOC)
-2. Next Chapter: [Appendix A References](90-References.md)
+2. Next Chapter: [14 Reservoir Management](14-ReservoirManagement.md)
 3. Browse to the [Schema Usage Guide Table of Contents](../README.md)
 
 ---

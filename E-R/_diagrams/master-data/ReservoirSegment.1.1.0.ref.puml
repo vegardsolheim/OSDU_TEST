@@ -24,7 +24,7 @@ skinparam class {
 }
 package "ReservoirSegment Referenced-by View" <<rectangle>>
 {
-class "<size:16>ReservoirSegment</size>" as ReservoirSegment <<master-data>>
+class "<size:24>ReservoirSegment</size>" as ReservoirSegment <<master-data>>
 left to right direction
 class "ReservoirSegment" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
@@ -45,6 +45,9 @@ ReservoirSegmentIDs[]
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "GeoLabelSet" <<work-product-component>> {
+LabelledEntityID
+}
 class "ReservoirEstimatedVolumes" <<work-product-component>> {
 ParentObjectID
 }

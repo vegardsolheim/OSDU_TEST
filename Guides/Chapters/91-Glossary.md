@@ -114,6 +114,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Aquifer Interpretation**<br>
   (OSDU entity type **AquiferInterpretation** in group-type work-product-component) Description: _An interpretation of a RockVolumeFeature as water-bearing rocks_<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--AquiferInterpretation](../../E-R/work-product-component/AquiferInterpretation.1.2.0.md)
+<a name="Aquifer-Strength-Type"></a>
+* **Aquifer Strength Type**<br>
+  (OSDU entity type **AquiferStrengthType** in group-type reference-data) Description: _A classification of how well an aquifer delivers recharge water to the reservoir. It also refers to how well the aquifer mitigates the reservoir's normal pressure decline._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--AquiferStrengthType](../../E-R/reference-data/AquiferStrengthType.1.0.0.md)
 <a name="Arc-Wrench-Ocean-Continent"></a>
 * **Arc Wrench Ocean-Continent**<br>
   (BasinType) Pullapart (strike slip) basin developed on margin of continental crust that is obliquely overriding subducting oceanic plate. Arc Wrench Ocean-Continent is represented as BasinType in OSDU.<br>
@@ -134,6 +138,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Artificial Lift Type**<br>
   (OSDU entity type **ArtificialLiftType** in group-type reference-data) Description: _Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 'Submersible Pump',..._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ArtificialLiftType](../../E-R/reference-data/ArtificialLiftType.1.0.0.md)
+<a name="Assessed-Decision-Quality"></a>
+* **Assessed Decision Quality**<br>
+  (OSDU entity type **AssessedDecisionQuality** in group-type reference-data) Description: _It is a measure of how well a decision is made, taking into account factors such as the information available, the logic applied, and the potential consequences._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--AssessedDecisionQuality](../../E-R/reference-data/AssessedDecisionQuality.1.0.0.md)
 <a name="Associated-State"></a>
 * **Associated State**<br>
   (GeoPoliticalEntityType) Area governed by a Associated State-like related system. Associated State is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -246,6 +254,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Business Associate Status Type**<br>
   (OSDU entity type **BusinessAssociateStatusType** in group-type reference-data) Description: _The current status of the Business Associate, such as Active, In Receivership, Sold, Merged._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--BusinessAssociateStatusType](../../E-R/reference-data/BusinessAssociateStatusType.1.0.0.md)
+<a name="Business-Decision"></a>
+* **Business Decision**<br>
+  (OSDU entity type **BusinessDecision** in group-type master-data) Description: _The record of a technical or business decision capturing the context of the decision._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--BusinessDecision](../../E-R/master-data/BusinessDecision.1.0.0.md)
 
 Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
@@ -450,7 +462,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Column-Based-Table-Type"></a>
 * **Column Based Table Type**<br>
   (OSDU entity type **ColumnBasedTableType** in group-type reference-data) Description: _ColumnBasedTableType holds the values for the various possible and non exhaustive column based table types._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ColumnBasedTableType](../../E-R/reference-data/ColumnBasedTableType.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--ColumnBasedTableType](../../E-R/reference-data/ColumnBasedTableType.1.1.0.md)
 <a name="Column-Shape-Type"></a>
 * **Column Shape Type**<br>
   (OSDU entity type **ColumnShapeType** in group-type reference-data) Description: _An enumeration for column shape types based on RESQML, i.e. triangular, quadrilateral, polygonal._<br>
@@ -640,6 +652,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     * Expose setters and getters in standard exchange schema [relate WKS with this point]
     * They can expose additional protocols/schemas for domain objects
     * Example: Wellbore DOMS, Seismic DOMS
+<a name="Decision-Approval-Status"></a>
+* **Decision Approval Status**<br>
+  (OSDU entity type **DecisionApprovalStatus** in group-type reference-data) Description: _The technical approval level for decisions, e.g., Peer Review, Discipline Expert, Holistic Integration._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DecisionApprovalStatus](../../E-R/reference-data/DecisionApprovalStatus.1.0.0.md)
+<a name="Decision-Level"></a>
+* **Decision Level**<br>
+  (OSDU entity type **DecisionLevel** in group-type reference-data) Description: _The business authority level, e.g., Manager, Portfolio, Strategic._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DecisionLevel](../../E-R/reference-data/DecisionLevel.1.0.0.md)
 <a name="Delta"></a>
 * **Delta**<br>
   (ProspectType) Reservoir is river deposits at the marine margin. Delta is represented as ProspectType in OSDU.<br>
@@ -824,7 +844,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Facility"></a>
 * **Facility**<br>
   (OSDU) In current OSDU definitions Well, Wellbore and Rig are "facilities". Surface facilities like, e.g., compressors, pumps, pipelines, are currently not modelled.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractFacility](../../E-R/abstract/AbstractFacility.1.1.0.md), [master-data--Rig](../../E-R/master-data/Rig.1.2.0.md), [master-data--Well](../../E-R/master-data/Well.1.3.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.5.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractFacility](../../E-R/abstract/AbstractFacility.1.1.0.md), [master-data--Rig](../../E-R/master-data/Rig.1.2.0.md), [master-data--Well](../../E-R/master-data/Well.1.3.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.5.1.md)
 <a name="Facility-Event-Type"></a>
 * **Facility Event Type**<br>
   (OSDU entity type **FacilityEventType** in group-type reference-data) Description: _Used to describe the type of facility events._<br>
@@ -1131,6 +1151,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Geo Context**<br>
   (OSDU) A standardised mechanism to associate master-data and work-product-component data records with one or many GeoPoliticalEntity, Basin, Field, Play and Prospect records.<br>
     &rarr; _Schema Usage Guide:_ [8.3 GeoContexts](08-GeographicEntities.md#83-geocontexts), [Appendix E.1.3 GeoContexts](94-KnownIssues.md#appendix-e13-geocontexts)   <br>&rarr; _OSDU types/schemas:_ [AbstractGeoContext](../../E-R/abstract/AbstractGeoContext.1.0.0.md), [AbstractMaster](../../E-R/abstract/AbstractMaster.1.2.0.md), [AbstractWorkProductComponent](../../E-R/abstract/AbstractWorkProductComponent.1.1.0.md)
+<a name="Geo-Label-Set"></a>
+* **Geo Label Set**<br>
+  (OSDU entity type **GeoLabelSet** in group-type work-product-component) Description: _The GeoLabelSet acts as an object for collecting consolidated geological properties or information related to a labelled master entity, which could be a Reservoir, Reservoir Segment, Field, Prospect, etc. Individual labels are name-value pairs categorised by a GeoLabelType which allows for specifying characteristics such as: the average porosity of a Reservoir as 20%, the average initial reservoir pressure for Reservoir Segment as at 8000 psi, or identifying the predominant depositional environment of a Field as “marine shallow”. The content may have been identified through various methods, including measurement, interpretation, estimation, data collection from reports, delivered data packages, data mining etc._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--GeoLabelSet](../../E-R/work-product-component/GeoLabelSet.1.0.0.md)
+<a name="Geo-Label-Type"></a>
+* **Geo Label Type**<br>
+  (OSDU entity type **GeoLabelType** in group-type reference-data) Description: _A reference value list to categorize GeoLabels (used by work-product-component--GeoLabelSet). Labels can be numerical, Boolean, textual or relational. Numerical labels can be associated with physical properties (via PWLS3 codes via PropertyType). Labels holding relationships to other reference-data can also be defined. GeoLabels are further classified by facets, which narrow the scope of the labels._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--GeoLabelType](../../E-R/reference-data/GeoLabelType.1.0.0.md)
 <a name="Geo-Political-Entity"></a>
 * **Geo Political Entity**<br>
   (OSDU entity type **GeoPoliticalEntity** in group-type master-data) Description: _A named geographical area which is defined and administered by an official entity._<br>
@@ -1250,6 +1278,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Hybrid Trap**<br>
   (ProspectType) Prospect involves more than one trapping constraint. Hybrid Trap is represented as ProspectType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoProspectContext](../../E-R/abstract/AbstractGeoProspectContext.1.0.0.md), [master-data--Prospect](../../E-R/master-data/Prospect.1.1.0.md)
+<a name="Hydrocarbon-Seal-Type"></a>
+* **Hydrocarbon Seal Type**<br>
+  (OSDU entity type **HydrocarbonSealType** in group-type reference-data) Description: _A classification of hydrocarbon seals based on their geological characteristics and sealing mechanisms. A hydrocarbon seal is a geological barrier that prevents the upward migration of hydrocarbons (such as oil and gas) from a subsurface reservoir._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--HydrocarbonSealType](../../E-R/reference-data/HydrocarbonSealType.1.0.0.md)
 <a name="Hydrodynamic-Trap"></a>
 * **Hydrodynamic Trap**<br>
   (ProspectType) Hydrocarbons trapped by a flowing aquifer in reservoir. Hydrodynamic Trap is represented as ProspectType in OSDU.<br>
@@ -1381,6 +1413,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **K Direction Type**<br>
   (OSDU entity type **KDirectionType** in group-type reference-data) Description: _An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not monotonic._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--KDirectionType](../../E-R/reference-data/KDirectionType.1.0.0.md)
+<a name="Kerogen-Type"></a>
+* **Kerogen Type**<br>
+  (OSDU entity type **KerogenType** in group-type reference-data) Description: _The type of solid, insoluble organic matter in sedimentary rocks._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--KerogenType](../../E-R/reference-data/KerogenType.1.0.0.md)
 <a name="kind"></a>
 * **kind**<br>
   A schema identifier for an OSDU resource. It consists of four components separated by colon `:`
@@ -1973,7 +2009,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Prospect-Type"></a>
 * **Prospect Type**<br>
   (OSDU entity type **ProspectType** in group-type reference-data) Description: _A kind of potential trap that must be evaluated by drilling to determine whether it contains commercial quantities of petroleum._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ProspectType](../../E-R/reference-data/ProspectType.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--ProspectType](../../E-R/reference-data/ProspectType.1.1.0.md)
 <a name="Province"></a>
 * **Province**<br>
   (GeoPoliticalEntityType) Area governed by a Province-like related system. Province is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -2079,6 +2115,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Reservoir Compartment Interpretation**<br>
   (OSDU entity type **ReservoirCompartmentInterpretation** in group-type work-product-component) Description: _A portion of a reservoir rock which is differentiated laterally from other portions of the same reservoir stratum. This differentiation could be due to being in a different fault block or a different channel or other stratigraphic or structural aspect. A reservoir compartment may or may not be in contact with other reservoir compartments._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--ReservoirCompartmentInterpretation](../../E-R/work-product-component/ReservoirCompartmentInterpretation.1.2.0.md)
+<a name="Reservoir-Drive-Mechanism-Type"></a>
+* **Reservoir Drive Mechanism Type**<br>
+  (OSDU entity type **ReservoirDriveMechanismType** in group-type reference-data) Description: _A reservoir drive mechanism refers to the energy source that helps displace hydrocarbons from a subsurface reservoir and push them toward the production well. The drive mechanism is crucial for designing effective reservoir management strategies and optimizing hydrocarbon recovery._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ReservoirDriveMechanismType](../../E-R/reference-data/ReservoirDriveMechanismType.1.0.0.md)
 <a name="Reservoir-Estimated-Volume-Property-Type"></a>
 * **Reservoir Estimated Volume Property Type**<br>
   (OSDU entity type **ReservoirEstimatedVolumePropertyType** in group-type reference-data) Description: _The list of estimated in-place or technical recoverable volume property types. Used by ReservoirEstimatedVolume._<br>
@@ -2108,6 +2148,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Reservoir Status Type**<br>
   (OSDU entity type **ReservoirStatusType** in group-type reference-data) Description: _List of reservoir status values, describing past and current state of the reservoir entity (Active / Abandoned / First Production / Discovery / First Injection)._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ReservoirStatusType](../../E-R/reference-data/ReservoirStatusType.1.0.0.md)
+<a name="Reservoir-Trapping-Mechanism-Type"></a>
+* **Reservoir Trapping Mechanism Type**<br>
+  (OSDU entity type **ReservoirTrappingMechanismType** in group-type reference-data) Description: _A reservoir trapping mechanism refers to the geological processes and conditions that lead to the retention of hydrocarbons (oil and gas) within a subsurface reservoir. The presence of an effective trapping mechanism enhances the chances of discovering and exploiting economically viable hydrocarbon reserves._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ReservoirTrappingMechanismType](../../E-R/reference-data/ReservoirTrappingMechanismType.1.0.0.md)
 <a name="Reservoir-Type"></a>
 * **Reservoir Type**<br>
   (OSDU entity type **ReservoirType** in group-type reference-data) Description: _The type of hydrocarbon reservoir described (Could be conventional or oil sands deposit - Could also refers to the reason: administrative reasons or for geologic definitions._<br>
@@ -2567,7 +2611,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Side-car"></a>
 * **Side-car**<br>
   (OSDU) A OSDU design pattern to define domain specific extensions to frequently used, cross-domain relevant schemas. An example is WellPlanningWellbore extending (=being the side-car) Wellbore ('motorbike').<br>
-    &rarr; _Schema Usage Guide:_ [Appendix D.3.4 `x-osdu-side-car-type-to` Side-Car Relationship](93-OSDU-Schemas.md#appendix-d34-x-osdu-side-car-type-to-side-car-relationship)   <br>&rarr; _OSDU types/schemas:_ [master-data--WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.1.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.5.0.md)
+    &rarr; _Schema Usage Guide:_ [Appendix D.3.4 `x-osdu-side-car-type-to` Side-Car Relationship](93-OSDU-Schemas.md#appendix-d34-x-osdu-side-car-type-to-side-car-relationship)   <br>&rarr; _OSDU types/schemas:_ [master-data--WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.1.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.5.1.md)
 <a name="Sidewall-Core-Type"></a>
 * **Sidewall Core Type**<br>
   (OSDU entity type **SidewallCoreType** in group-type reference-data) Description: _A type of sidewall core based on the method of collection._<br>
@@ -2688,6 +2732,12 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Sub-salt**<br>
   (PlayType) An intention or development to produce hydrocarbons from beneath a salt layer. Sub-salt is represented as PlayType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPlayContext](../../E-R/abstract/AbstractGeoPlayContext.1.0.0.md), [master-data--Play](../../E-R/master-data/Play.1.1.0.md)
+<a name="Subjective-Classification-Rating"></a>
+* **Subjective Classification Rating**<br>
+  (OSDU entity type **SubjectiveClassificationRating** in group-type reference-data) Description: _SubjectiveClassificationRating is used for the categorization of ratings, degrees or interpretations that are subjective and dependent on context, often employed to convey relative qualities or degrees. The meanings of these classifications can fluctuate depending on the context they are used in and may be founded on personal beliefs, individual viewpoints, or experiences, rather than on objective, quantifiable criteria.<br>
+  These classifications are utilized to categorize ratings based on their intended purpose, which could be quantity/size, quality/desirability, strength/intensity, or confidence/certainty.<br>
+  It’s important to note that these classifications are not designed for use when describing data or interpretations through statistical or data distribution analysis. Furthermore, they are intended to be distinct from data assurance, which strives for a more objective and confident position, typically adhering to standard operating procedures or control and assurance frameworks._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SubjectiveClassificationRating](../../E-R/reference-data/SubjectiveClassificationRating.1.0.0.md)
 <a name="Subsalt"></a>
 * **Subsalt**<br>
   (ProspectType) Reservoir is tilted or deformed porous sediments beneath a salt layer. Subsalt is represented as ProspectType in OSDU<br>
@@ -2784,8 +2834,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Tubular-Assembly"></a>
 * **Tubular Assembly**
   * **Tubular Assembly**<br>
-    (OSDU entity type **TubularAssembly** in group-type master-data) Description: _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._<br>
-      &rarr; _OSDU types/schemas:_ [master-data--TubularAssembly](../../E-R/master-data/TubularAssembly.2.0.0.md)
+    (OSDU entity type **TubularAssembly** in group-type master-data) Description: _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). Tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out e.g. a drillstring or workstring._<br>
+      &rarr; _OSDU types/schemas:_ [master-data--TubularAssembly](../../E-R/master-data/TubularAssembly.2.1.0.md)
   * **Tubular Assembly**<br>
     (OSDU entity type **TubularAssembly** in group-type work-product-component) Description: _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._<br>
       &rarr; _OSDU types/schemas:_ [work-product-component--TubularAssembly](../../E-R/work-product-component/TubularAssembly.1.3.0.md)
@@ -2805,7 +2855,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Tubular Component**
   * **Tubular Component**<br>
     (OSDU entity type **TubularComponent** in group-type master-data) Description: _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._<br>
-      &rarr; _OSDU types/schemas:_ [master-data--TubularComponent](../../E-R/master-data/TubularComponent.2.0.0.md)
+      &rarr; _OSDU types/schemas:_ [master-data--TubularComponent](../../E-R/master-data/TubularComponent.2.1.0.md)
   * **Tubular Component**<br>
     (OSDU entity type **TubularComponent** in group-type work-product-component) Description: _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._<br>
       &rarr; _OSDU types/schemas:_ [work-product-component--TubularComponent](../../E-R/work-product-component/TubularComponent.1.3.0.md)
@@ -3124,6 +3174,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Log Sampling Domain Type**<br>
   (OSDU entity type **WellLogSamplingDomainType** in group-type reference-data) Description: _The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellLogSamplingDomainType](../../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md)
+<a name="Well-MAASP"></a>
+* **Well MAASP**<br>
+  (OSDU entity type **WellMAASP** in group-type work-product-component) Description: _Calculated Maximum Allowable Annulus Surface Pressures for a set of Wellhead Annuli appropriate for a specific timeframe of the well to support Well integrity Annular pressure management._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellMAASP](../../E-R/work-product-component/WellMAASP.1.0.0.md)
 <a name="Well-Operations-Report"></a>
 * **Well Operations Report**<br>
   (OSDU entity type **WellOperationsReport** in group-type work-product-component) Description: _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone._<br>
@@ -3162,7 +3216,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Wellbore"></a>
 * **Wellbore**<br>
   (OSDU entity type **Wellbore** in group-type master-data) Description: _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--Wellbore](../../E-R/master-data/Wellbore.1.5.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--Wellbore](../../E-R/master-data/Wellbore.1.5.1.md)
 <a name="Wellbore-Architecture"></a>
 * **Wellbore Architecture**<br>
   (OSDU entity type **WellboreArchitecture** in group-type master-data) Description: _Describes the physical structures for a borehole_<br>

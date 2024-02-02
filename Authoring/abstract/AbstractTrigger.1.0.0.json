@@ -1,0 +1,35 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractTrigger.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractTrigger",
+  "description": "A condition, which causes a re-evaluation of the decision and optionally the re-execution of a workflow.",
+  "type": "object",
+  "properties": {
+    "Condition": {
+      "type": "string",
+      "title": "Condition",
+      "description": "The condition expressed as human readable text, which triggers the re-evaluation of the decision."
+    },
+    "Remarks": {
+      "type": "array",
+      "title": "Remarks",
+      "description": "An array of free remarks or annotations.",
+      "x-osdu-indexing": {
+        "type": "flattened"
+      },
+      "items": {
+        "$ref": "../abstract/AbstractRemark.1.0.0.json"
+      }
+    },
+    "WorkflowIDs": {
+      "type": "array",
+      "title": "Workflow IDs",
+      "description": "Relationships to zero or more activity templates representing workflows, which need to be executed when the condition is met.",
+      "items": {
+        "type": "string",
+        "pattern": "^[\\w\\-\\.]+:master-data\\-\\-ActivityTemplate:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+      }
+    }
+  }
+}

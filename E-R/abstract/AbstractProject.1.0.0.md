@@ -104,6 +104,7 @@ A Project is a business activity that consumes financial and human resources and
 | Included by | [BHARun.1.0.0](../master-data/BHARun.1.0.0.md) | allOf | one |  |
 | Included by | [BHARun.1.1.0](../master-data/BHARun.1.1.0.md) | allOf | one |  |
 | Included by | [BHARun.1.2.0](../master-data/BHARun.1.2.0.md) | allOf | one |  |
+| Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceDataJob.1.4.0](../master-data/ConnectedSourceDataJob.1.4.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceRegistryEntry.1.3.0](../master-data/ConnectedSourceRegistryEntry.1.3.0.md) | allOf | one |  |
 | Included by | [EvaluationPlan.1.0.0](../master-data/EvaluationPlan.1.0.0.md) | allOf | one |  |

@@ -38,6 +38,7 @@ BHARun  →  GeoContexts[].BasinID
 Basin  →  GeoContexts[].BasinID
 BoundaryFeature  →  GeoContexts[].BasinID
 BusinessAssociate  →  GeoContexts[].BasinID
+BusinessDecision  →  GeoContexts[].BasinID
 CasingDesign  →  GeoContexts[].BasinID
 ConnectedSourceDataJob  →  GeoContexts[].BasinID
 ConnectedSourceRegistryEntry  →  GeoContexts[].BasinID
@@ -110,6 +111,7 @@ FormationIntegrityTest  →  GeoContexts[].BasinID
 GenericImage  →  GeoContexts[].BasinID
 GenericProperty  →  GeoContexts[].BasinID
 GenericRepresentation  →  GeoContexts[].BasinID
+GeoLabelSet  →  GeoContexts[].BasinID
 GeoReferencedImage  →  GeoContexts[].BasinID
 GeobodyBoundaryInterpretation  →  GeoContexts[].BasinID
 GeobodyInterpretation  →  GeoContexts[].BasinID
@@ -164,6 +166,7 @@ VelocityModeling  →  GeoContexts[].BasinID
 VoidageGroupInterpretation  →  GeoContexts[].BasinID
 WellFluidsReport  →  GeoContexts[].BasinID
 WellLog  →  GeoContexts[].BasinID
+WellMAASP  →  GeoContexts[].BasinID
 WellOperationsReport  →  GeoContexts[].BasinID
 WellboreIntervalSet  →  GeoContexts[].BasinID
 WellboreMarkerSet  →  GeoContexts[].BasinID
@@ -176,8 +179,15 @@ class "Basin" <<master-data>> {
 ParentBasinID
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "GeoLabelSet" <<work-product-component>> {
+LabelledEntityID
+}
+}
 "Abstract" -->  "Basin"
 "MasterData" -->  "Basin"
+"WorkProductComponent" -->  "Basin"
 abstract "AbstractMaster" <<Abstraction>>
 "Basin" -right-|>  "AbstractMaster"
 }

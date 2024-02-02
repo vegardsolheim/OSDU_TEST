@@ -38,6 +38,7 @@ BHARun  →  GeoContexts[].GeoTypeID
 Basin  →  GeoContexts[].GeoTypeID
 BoundaryFeature  →  GeoContexts[].GeoTypeID
 BusinessAssociate  →  GeoContexts[].GeoTypeID
+BusinessDecision  →  GeoContexts[].GeoTypeID
 CasingDesign  →  GeoContexts[].GeoTypeID
 ConnectedSourceDataJob  →  GeoContexts[].GeoTypeID
 ConnectedSourceRegistryEntry  →  GeoContexts[].GeoTypeID
@@ -110,6 +111,7 @@ FormationIntegrityTest  →  GeoContexts[].GeoTypeID
 GenericImage  →  GeoContexts[].GeoTypeID
 GenericProperty  →  GeoContexts[].GeoTypeID
 GenericRepresentation  →  GeoContexts[].GeoTypeID
+GeoLabelSet  →  GeoContexts[].GeoTypeID
 GeoReferencedImage  →  GeoContexts[].GeoTypeID
 GeobodyBoundaryInterpretation  →  GeoContexts[].GeoTypeID
 GeobodyInterpretation  →  GeoContexts[].GeoTypeID
@@ -164,6 +166,7 @@ VelocityModeling  →  GeoContexts[].GeoTypeID
 VoidageGroupInterpretation  →  GeoContexts[].GeoTypeID
 WellFluidsReport  →  GeoContexts[].GeoTypeID
 WellLog  →  GeoContexts[].GeoTypeID
+WellMAASP  →  GeoContexts[].GeoTypeID
 WellOperationsReport  →  GeoContexts[].GeoTypeID
 WellboreIntervalSet  →  GeoContexts[].GeoTypeID
 WellboreMarkerSet  →  GeoContexts[].GeoTypeID

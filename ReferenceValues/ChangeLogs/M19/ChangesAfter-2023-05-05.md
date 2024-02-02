@@ -108,3 +108,33 @@
 |Vertical|2023-11-27|Suggestion to use the superseded values|VerticalToBedding|VerticalToBorehole|
 
 [Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--ProspectType:1.0.0`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Structural.Duplex|2024-01-26|New value added| |
+|Structural.Horst|2024-01-26|New value added| |
+|Structural.NormalFault|2024-01-26|New value added| |
+|Structural.SaltWall|2024-01-26|New value added| |
+|Structural.StrikeSlipFault|2024-01-26|New value added| |
+|Structural.Syncline|2024-01-26|New value added| |
+|Structural.ThrustFault|2024-01-26|New value added| |
+|Structural.ThrustSheet|2024-01-26|New value added| |
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--ProspectType:1.1.0`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Structural.Duplex|2024-01-26|New value added| |
+|Structural.Horst|2024-01-26|New value added| |
+|Structural.NormalFault|2024-01-26|New value added| |
+|Structural.SaltWall|2024-01-26|New value added| |
+|Structural.StrikeSlipFault|2024-01-26|New value added| |
+|Structural.Syncline|2024-01-26|New value added| |
+|Structural.ThrustFault|2024-01-26|New value added| |
+|Structural.ThrustSheet|2024-01-26|New value added| |
+
+[Back to TOC](#TOC)

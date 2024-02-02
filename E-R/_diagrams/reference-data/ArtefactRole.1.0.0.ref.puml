@@ -44,6 +44,7 @@ FormationIntegrityTest  →  Artefacts[].RoleID
 GenericImage  →  Artefacts[].RoleID
 GenericProperty  →  Artefacts[].RoleID
 GenericRepresentation  →  Artefacts[].RoleID
+GeoLabelSet  →  Artefacts[].RoleID
 GeoReferencedImage  →  Artefacts[].RoleID
 GeobodyBoundaryInterpretation  →  Artefacts[].RoleID
 GeobodyInterpretation  →  Artefacts[].RoleID
@@ -98,6 +99,7 @@ VelocityModeling  →  Artefacts[].RoleID
 VoidageGroupInterpretation  →  Artefacts[].RoleID
 WellFluidsReport  →  Artefacts[].RoleID
 WellLog  →  Artefacts[].RoleID
+WellMAASP  →  Artefacts[].RoleID
 WellOperationsReport  →  Artefacts[].RoleID
 WellboreIntervalSet  →  Artefacts[].RoleID
 WellboreMarkerSet  →  Artefacts[].RoleID

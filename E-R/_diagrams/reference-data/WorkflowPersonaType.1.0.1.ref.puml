@@ -40,6 +40,9 @@ abstract "AbstractContactUserProfile" <<abstract>> {
 BusinessAssociate  →  Addresses[].PrimaryContact.WorkflowPersonaTypeID
 BusinessAssociate  →  Contacts[].WorkflowPersonaTypeID
 BusinessAssociate  →  Person.WorkflowPersonaTypeID
+BusinessDecision  →  Contributors[].WorkflowPersonaTypeID
+BusinessDecision  →  DecisionMakers[].WorkflowPersonaTypeID
+BusinessDecision  →  DecisionOwners[].WorkflowPersonaTypeID
 WellOperationsReport  →  JobContact[].WorkflowPersonaTypeID
 }
 abstract "AbstractMaster" <<Abstraction>> {
@@ -83,6 +86,11 @@ BusinessAssociate  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaT
 BusinessAssociate  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 BusinessAssociate  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 BusinessAssociate  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+BusinessDecision  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+BusinessDecision  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+BusinessDecision  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+BusinessDecision  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+BusinessDecision  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 CasingDesign  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
@@ -441,6 +449,11 @@ GenericRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPers
 GenericRepresentation  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 GenericRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 GenericRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+GeoLabelSet  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+GeoLabelSet  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+GeoLabelSet  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+GeoLabelSet  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+GeoLabelSet  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 GeoReferencedImage  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 GeoReferencedImage  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 GeoReferencedImage  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
@@ -711,6 +724,11 @@ WellLog  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 WellLog  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 WellLog  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 WellLog  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+WellMAASP  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+WellMAASP  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+WellMAASP  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+WellMAASP  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+WellMAASP  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 WellOperationsReport  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID

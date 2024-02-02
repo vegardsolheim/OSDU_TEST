@@ -41,6 +41,7 @@ ColumnBasedTable  →  KeyColumns[].UnitQuantityID
 ColumnBasedTableType  →  Columns[].UnitQuantityID
 ColumnBasedTableType  →  KeyColumns[].UnitQuantityID
 GenericProperty  →  UnitQuantityID
+GeoLabelType  →  UnitQuantityID
 MarkerPropertyType  →  UnitQuantityID
 TrajectoryStationPropertyType  →  UnitQuantityID
 }

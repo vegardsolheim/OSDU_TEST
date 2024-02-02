@@ -1,6 +1,6 @@
 [
   {
-    "id": "opendes:reference-data--IndexPropertyPathConfiguration:work-product-component--WellLog:1.",
+    "id": "opendes:reference-data--IndexPropertyPathConfiguration:work-product-component--WellLog:1",
     "kind": "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0",
     "acl": {
       "owners": [
@@ -124,7 +124,7 @@
     }
   },
   {
-    "id": "opendes:reference-data--IndexPropertyPathConfiguration:work-product-component--WellboreTrajectory:1.",
+    "id": "opendes:reference-data--IndexPropertyPathConfiguration:work-product-component--WellboreTrajectory:1",
     "kind": "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0",
     "acl": {
       "owners": [
@@ -220,7 +220,7 @@
     }
   },
   {
-    "id": "opendes:reference-data--IndexPropertyPathConfiguration:work-product-component--WellboreMarkerSet:1.",
+    "id": "opendes:reference-data--IndexPropertyPathConfiguration:work-product-component--WellboreMarkerSet:1",
     "kind": "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0",
     "acl": {
       "owners": [
@@ -312,7 +312,7 @@
     }
   },
   {
-    "id": "opendes:reference-data--IndexPropertyPathConfiguration:wks:master-data--Well:1.",
+    "id": "opendes:reference-data--IndexPropertyPathConfiguration:wks:master-data--Well:1",
     "kind": "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0",
     "acl": {
       "owners": [

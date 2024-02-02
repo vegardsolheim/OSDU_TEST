@@ -42,6 +42,7 @@ BHARun  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Basin  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 BoundaryFeature  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 BusinessAssociate  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+BusinessDecision  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 CasingDesign  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 ConnectedSourceDataJob  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 ConnectedSourceRegistryEntry  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
@@ -145,6 +146,8 @@ GenericProperty  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 GenericProperty  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 GenericRepresentation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 GenericRepresentation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+GeoLabelSet  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+GeoLabelSet  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 GeoReferencedImage  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 GeoReferencedImage  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 GeobodyBoundaryInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
@@ -253,6 +256,8 @@ WellFluidsReport  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 WellFluidsReport  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 WellLog  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 WellLog  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+WellMAASP  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+WellMAASP  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 WellOperationsReport  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 WellOperationsReport  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 WellboreIntervalSet  →  SpatialArea.QualitativeSpatialAccuracyTypeID

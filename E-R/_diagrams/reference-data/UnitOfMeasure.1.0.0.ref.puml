@@ -87,6 +87,7 @@ BHARun  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Basin  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 BoundaryFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 BusinessAssociate  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+BusinessDecision  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 CasingDesign  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 ConnectedSourceDataJob  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 ConnectedSourceRegistryEntry  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -159,6 +160,7 @@ Manifest  →  WorkProductComponents[].meta[].unitOfMeasureID
 abstract "AbstractProject" <<Abstraction>> {
 ActivityPlan  →  ProjectSpecifications[].UnitOfMeasureID
 BHARun  →  ProjectSpecifications[].UnitOfMeasureID
+BusinessDecision  →  ProjectSpecifications[].UnitOfMeasureID
 ConnectedSourceDataJob  →  ProjectSpecifications[].UnitOfMeasureID
 ConnectedSourceRegistryEntry  →  ProjectSpecifications[].UnitOfMeasureID
 EvaluationPlan  →  ProjectSpecifications[].UnitOfMeasureID
@@ -175,6 +177,7 @@ WellActivityProgram  →  ProjectSpecifications[].UnitOfMeasureID
 WellBarrierElementTest  →  ProjectSpecifications[].UnitOfMeasureID
 }
 abstract "AbstractProjectActivity" <<Abstraction>> {
+BusinessDecision  →  Parameters[].DataQuantityParameterUOMID
 ConnectedSourceDataJob  →  Parameters[].DataQuantityParameterUOMID
 ConnectedSourceRegistryEntry  →  Parameters[].DataQuantityParameterUOMID
 Coring  →  Parameters[].DataQuantityParameterUOMID
@@ -189,6 +192,9 @@ WellActivity  →  Parameters[].DataQuantityParameterUOMID
 abstract "AbstractReferencePropertyType" <<abstract>> {
 ColumnBasedTable  →  Columns[].UnitOfMeasureID
 ColumnBasedTable  →  KeyColumns[].UnitOfMeasureID
+ColumnBasedTableType  →  Columns[].UnitOfMeasureID
+ColumnBasedTableType  →  KeyColumns[].UnitOfMeasureID
+GeoLabelType  →  UnitOfMeasureID
 }
 abstract "AbstractSpatialLocation" <<abstract>> {
 GeometricTargetSet  →  Targets[].Geometry.GeometrySections[].Location.AsIngestedCoordinates.VerticalUnitID
@@ -243,6 +249,8 @@ GenericProperty  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 GenericProperty  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 GenericRepresentation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 GenericRepresentation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+GeoLabelSet  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+GeoLabelSet  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 GeoReferencedImage  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 GeoReferencedImage  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 GeobodyBoundaryInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
@@ -351,6 +359,8 @@ WellFluidsReport  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 WellFluidsReport  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 WellLog  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 WellLog  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+WellMAASP  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+WellMAASP  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 WellOperationsReport  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 WellOperationsReport  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 WellboreIntervalSet  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID

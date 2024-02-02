@@ -38,6 +38,7 @@ BHARun  →  GeoContexts[].FieldID
 Basin  →  GeoContexts[].FieldID
 BoundaryFeature  →  GeoContexts[].FieldID
 BusinessAssociate  →  GeoContexts[].FieldID
+BusinessDecision  →  GeoContexts[].FieldID
 CasingDesign  →  GeoContexts[].FieldID
 ConnectedSourceDataJob  →  GeoContexts[].FieldID
 ConnectedSourceRegistryEntry  →  GeoContexts[].FieldID
@@ -110,6 +111,7 @@ FormationIntegrityTest  →  GeoContexts[].FieldID
 GenericImage  →  GeoContexts[].FieldID
 GenericProperty  →  GeoContexts[].FieldID
 GenericRepresentation  →  GeoContexts[].FieldID
+GeoLabelSet  →  GeoContexts[].FieldID
 GeoReferencedImage  →  GeoContexts[].FieldID
 GeobodyBoundaryInterpretation  →  GeoContexts[].FieldID
 GeobodyInterpretation  →  GeoContexts[].FieldID
@@ -164,6 +166,7 @@ VelocityModeling  →  GeoContexts[].FieldID
 VoidageGroupInterpretation  →  GeoContexts[].FieldID
 WellFluidsReport  →  GeoContexts[].FieldID
 WellLog  →  GeoContexts[].FieldID
+WellMAASP  →  GeoContexts[].FieldID
 WellOperationsReport  →  GeoContexts[].FieldID
 WellboreIntervalSet  →  GeoContexts[].FieldID
 WellboreMarkerSet  →  GeoContexts[].FieldID
@@ -172,6 +175,9 @@ WellboreTrajectory  →  GeoContexts[].FieldID
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "GeoLabelSet" <<work-product-component>> {
+LabelledEntityID
+}
 class "ReservoirEstimatedVolumes" <<work-product-component>> {
 ParentObjectID
 }
