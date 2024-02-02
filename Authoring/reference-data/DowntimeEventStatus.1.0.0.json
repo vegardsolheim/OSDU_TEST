@@ -1,10 +1,10 @@
 {
   "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "OPEN",
-  "$id": "https://schema.osdu.opengroup.org/json/reference-data/EventStatus.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/DowntimeEventStatus.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "Event Status",
-  "description": "Specifies the event status, such as is suspended'' or complete''.",
+  "title": "Downtime Event Status",
+  "description": "Specifies the downtime event status, such as is 'suspended' or 'complete'.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

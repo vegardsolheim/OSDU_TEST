@@ -19,6 +19,25 @@ A downtime event is an event that spans a discrete period that negatively affect
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for work-product-component--DowntimeEvent
+
+* Governing Domain: &rarr; [Production ProductionAccounting](../_SubDomains/Domain-Production.ProductionAccounting.md)
+* Consuming Domains:
+  * &rarr; [Subsurface](../_SubDomains/Domain-Subsurface.md)
+  * &rarr; [Subsurface Reservoir](../_SubDomains/Domain-Subsurface.Reservoir.md)
+  * &rarr; [Well](../_SubDomains/Domain-Well.md)
+  * &rarr; [Well Well](../_SubDomains/Domain-Well.Well.md)
+  * &rarr; [Well Wellbore](../_SubDomains/Domain-Well.Wellbore.md)
+  * &rarr; [Well Completion](../_SubDomains/Domain-Well.Completion.md)
+  * &rarr; [Well WellEquipment](../_SubDomains/Domain-Well.WellEquipment.md)
+  * &rarr; [Production ProductionOptimization](../_SubDomains/Domain-Production.ProductionOptimization.md)
+  * &rarr; [Production ProductionForecast](../_SubDomains/Domain-Production.ProductionForecast.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams DowntimeEvent
 
 
@@ -212,7 +231,7 @@ A downtime event is an event that spans a discrete period that negatively affect
 |data.WorkOrderIdentifier| |string|optional|Work Order Identifier|The identifier of a work order which is associated with an event caused by a piece of equipment. This is an identifier to an external system, not an OSDU resource.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ParentDowntimeEventID<br> &rarr; [DowntimeEvent](DowntimeEvent.1.0.0.md)| |string|optional|Parent Downtime Event|If there is a parent downtime event which has caused this event (e.g. a production processing facility is down, causing downtime for connected wells), then this attribute specifies the unique identifier of the entity associated with the parent event. If there is no parent event then this value is null|<code>^[\w\-\.]+:work-product-component\-\-DowntimeEvent:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DowntimeEvent](DowntimeEvent.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DownTimeTypeID<br> &rarr; [DownTimeType](../reference-data/DownTimeType.1.0.0.md)| |string|optional|Down Time Type ID|Identifier of the record that specifies the loss caused by this event, or the type of the down time event is Planned, Unplanned or External.|<code>^[\w\-\.]+:reference-data\-\-DownTimeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DownTimeType](../reference-data/DownTimeType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.EventStatusID<br> &rarr; [EventStatus](../reference-data/EventStatus.1.0.0.md)| |string|optional|Event Status ID|Identifier of the record that specifies the event status, such as is suspended'' or complete''.|<code>^[\w\-\.]+:reference-data\-\-EventStatus:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [EventStatus](../reference-data/EventStatus.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.EventStatusID<br> &rarr; [DowntimeEventStatus](../reference-data/DowntimeEventStatus.1.0.0.md)| |string|optional|Event Status ID|Identifier of the record that specifies the event status, such as is suspended'' or complete''.|<code>^[\w\-\.]+:reference-data\-\-DowntimeEventStatus:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DowntimeEventStatus](../reference-data/DowntimeEventStatus.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

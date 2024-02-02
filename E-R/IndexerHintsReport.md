@@ -1894,6 +1894,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--DocumentType:1.0.0](reference-data/DocumentType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DomainType:1.0.0](reference-data/DomainType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DowntimeComponentType:1.0.0](reference-data/DowntimeComponentType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--DowntimeEventStatus:1.0.0](reference-data/DowntimeEventStatus.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DowntimeReasonDetailType:1.0.0](reference-data/DowntimeReasonDetailType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DowntimeReasonDetailType:1.0.0](reference-data/DowntimeReasonDetailType.1.0.0.md)|data.ComponentReasonIDs[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--DowntimeReasonType:1.0.0](reference-data/DowntimeReasonType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -1902,7 +1903,6 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--DrillingReasonType:1.0.0](reference-data/DrillingReasonType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DurationContext:1.0.0](reference-data/DurationContext.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--EncodingFormatType:1.0.0](reference-data/EncodingFormatType.1.0.0.md)|data.NameAlias[]|nested|-|
-|&rarr; [osdu:wks:reference-data--EventStatus:1.0.0](reference-data/EventStatus.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ExistenceKind:1.0.0](reference-data/ExistenceKind.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ExternalCatalogNamespace:1.0.0](reference-data/ExternalCatalogNamespace.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0](reference-data/ExternalReferenceValueMapping.1.0.0.md)|data.NameAlias[]|nested|-|

@@ -678,6 +678,12 @@
     "LastCommitDate": "2024-01-30T13:36:33+00:00"
   },
   {
+    "kind": "reference-data--DowntimeEventStatus:1.0.0",
+    "Key": "DowntimeEventStatus.1.0.0",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DowntimeEventStatus.1.0.0.json",
+    "LastCommitDate": "2024-02-02T09:57:24+00:00"
+  },
+  {
     "kind": "reference-data--DowntimeReasonDetailType:1.0.0",
     "Key": "DowntimeReasonDetailType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/DowntimeReasonDetailType.1.0.0.json",
@@ -712,12 +718,6 @@
     "Key": "EncodingFormatType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/EncodingFormatType.1.0.0.json",
     "LastCommitDate": "2023-04-04T16:53:19+00:00"
-  },
-  {
-    "kind": "reference-data--EventStatus:1.0.0",
-    "Key": "EventStatus.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/EventStatus.1.0.0.json",
-    "LastCommitDate": "2024-01-29T19:18:55+00:00"
   },
   {
     "kind": "reference-data--ExistenceKind:1.0.0",
@@ -2499,6 +2499,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2024-01-30T17:41:37+00:00"
+    "LastCommitDate": "2024-02-02T10:09:11+00:00"
   }
 ]

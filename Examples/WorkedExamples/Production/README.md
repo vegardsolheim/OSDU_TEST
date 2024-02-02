@@ -56,7 +56,7 @@ For all examples:
 <details>
 <summary markdown="span">Common ProductionValuesObservationDescription</summary>
 
-<OsduImportJSON>[Open the full record.](./ProductionValues.1.0.0_File.json#only.data.ProductionValuesObservationDescription)</OsduImportJSON>
+<OsduImportJSON>[Open the full record.](records/ProductionValues.1.0.0_File.json#only.data.ProductionValuesObservationDescription)</OsduImportJSON>
 
 ```json
 {
@@ -313,7 +313,7 @@ Each individual property will be described individually in the attribute _"Produ
 <details>
 <summary markdown="span">ProductionValues in dataset--File.Generic</summary>
 
-<OsduImportJSON>[Open the full record.](./ProductionValues.1.0.0_File.json#only.data.Datasets)</OsduImportJSON>
+<OsduImportJSON>[Open the full record.](records/ProductionValues.1.0.0_File.json#only.data.Datasets)</OsduImportJSON>
 
 ```json
 {
@@ -330,7 +330,7 @@ Each individual property will be described individually in the attribute _"Produ
 <details>
 <summary markdown="span">ProductionValues in DDMS</summary>
 
-<OsduImportJSON>[Open the full record.](./ProductionValues.1.0.0_DDMS.json#only.data.DDMSDatasets)</OsduImportJSON>
+<OsduImportJSON>[Open the full record.](records/ProductionValues.1.0.0_DDMS.json#only.data.DDMSDatasets)</OsduImportJSON>
 
 ```json
 {
@@ -353,7 +353,7 @@ _"ProductionValuesObservationDescription"_.
 <details>
 <summary markdown="span">ProductionValues embedded in record</summary>
 
-<OsduImportJSON>[Open the full record.](./ProductionValues.1.0.0_NoFile_NoDDMS.json#only.data.ProductionValuesObservationDescription.ColumnValues)</OsduImportJSON>
+<OsduImportJSON>[Open the full record.](records/ProductionValues.1.0.0_NoFile_NoDDMS.json#only.data.ProductionValuesObservationDescription.ColumnValues)</OsduImportJSON>
 
 ```json
 {

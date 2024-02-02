@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--EventStatus:Suspended",
-      "kind": "osdu:wks:reference-data--EventStatus:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DowntimeEventStatus:Suspended",
+      "kind": "osdu:wks:reference-data--DowntimeEventStatus:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -25,13 +25,13 @@
         "ID": "Suspended",
         "Code": "Suspended",
         "AttributionAuthority": "HAL",
-        "Source": "Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.",
-        "CommitDate": "2024-01-29T19:18:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx; commit SHA 8bd53391.",
+        "CommitDate": "2024-02-02T09:57:24+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--EventStatus:Complete",
-      "kind": "osdu:wks:reference-data--EventStatus:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DowntimeEventStatus:Complete",
+      "kind": "osdu:wks:reference-data--DowntimeEventStatus:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -53,13 +53,13 @@
         "ID": "Complete",
         "Code": "Complete",
         "AttributionAuthority": "HAL",
-        "Source": "Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.",
-        "CommitDate": "2024-01-29T19:18:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx; commit SHA 8bd53391.",
+        "CommitDate": "2024-02-02T09:57:24+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--EventStatus:Evaluation",
-      "kind": "osdu:wks:reference-data--EventStatus:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DowntimeEventStatus:Evaluation",
+      "kind": "osdu:wks:reference-data--DowntimeEventStatus:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -81,13 +81,13 @@
         "ID": "Evaluation",
         "Code": "Evaluation",
         "AttributionAuthority": "HAL",
-        "Source": "Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.",
-        "CommitDate": "2024-01-29T19:18:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx; commit SHA 8bd53391.",
+        "CommitDate": "2024-02-02T09:57:24+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--EventStatus:Open",
-      "kind": "osdu:wks:reference-data--EventStatus:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DowntimeEventStatus:Open",
+      "kind": "osdu:wks:reference-data--DowntimeEventStatus:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -109,13 +109,13 @@
         "ID": "Open",
         "Code": "Open",
         "AttributionAuthority": "HAL",
-        "Source": "Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.",
-        "CommitDate": "2024-01-29T19:18:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx; commit SHA 8bd53391.",
+        "CommitDate": "2024-02-02T09:57:24+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--EventStatus:Shut%20In",
-      "kind": "osdu:wks:reference-data--EventStatus:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DowntimeEventStatus:ShutIn",
+      "kind": "osdu:wks:reference-data--DowntimeEventStatus:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -134,16 +134,16 @@
       },
       "data": {
         "Name": "Shut In",
-        "ID": "Shut In",
-        "Code": "Shut In",
+        "ID": "ShutIn",
+        "Code": "ShutIn",
         "AttributionAuthority": "HAL",
-        "Source": "Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.",
-        "CommitDate": "2024-01-29T19:18:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx; commit SHA 8bd53391.",
+        "CommitDate": "2024-02-02T09:57:24+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--EventStatus:Testing",
-      "kind": "osdu:wks:reference-data--EventStatus:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--DowntimeEventStatus:Testing",
+      "kind": "osdu:wks:reference-data--DowntimeEventStatus:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -165,8 +165,8 @@
         "ID": "Testing",
         "Code": "Testing",
         "AttributionAuthority": "HAL",
-        "Source": "Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.",
-        "CommitDate": "2024-01-29T19:18:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx; commit SHA 8bd53391.",
+        "CommitDate": "2024-02-02T09:57:24+00:00"
       }
     }
   ]

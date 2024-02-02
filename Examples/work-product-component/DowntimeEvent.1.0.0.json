@@ -330,7 +330,7 @@
     "WorkOrderIdentifier": "Example Work Order Identifier",
     "ParentDowntimeEventID": "namespace:work-product-component--DowntimeEvent:DowntimeEvent-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "DownTimeTypeID": "namespace:reference-data--DownTimeType:Planned:",
-    "EventStatusID": "namespace:reference-data--EventStatus:Suspended:",
+    "EventStatusID": "namespace:reference-data--DowntimeEventStatus:Suspended:",
     "ExtensionProperties": {}
   }
 }

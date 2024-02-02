@@ -46,8 +46,8 @@
     }
   ],
   "data": {
-    "Datasets": [
-      "osduprod-opendes:dataset--File.Generic:fc189cd0-3a49-486e-a6da-a38dddaa8433:"
+    "DDMSDatasets": [
+      "urn://pddms/uuid:97e1447a-85b7-40c4-bd46-7209caec8203"
     ],
     "Source": "North Sea NSTA Public site",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
@@ -93,7 +93,7 @@
     ],
     "ValueContexts": [
       {
-        "DowntimeEventID": "namespace:master-data--DowntimeEvent:SomeUniqueDowntimeEventID:",
+        "DowntimeEventID": "namespace:work-product-component--DowntimeEvent:SomeUniqueDowntimeEventID:",
         "ContextType": "Downtime Event"
       }
     ],

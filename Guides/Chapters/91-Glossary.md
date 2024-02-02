@@ -758,6 +758,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Downtime Event**<br>
   (OSDU entity type **DowntimeEvent** in group-type work-product-component) Description: _A downtime event is an event that spans a discrete period that negatively affects the production or processing of hydrocarbon products (e.g. produced oil, processed diesel, etc.) at different levels of the operations (e.g. well, facility, operating unit). The event  information includes a descriptions of the event, why it occurred, etc., and free format comments that further expand on the incident. An associated record recording deferred volumes due to the event may also exist referencing this event._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--DowntimeEvent](../../E-R/work-product-component/DowntimeEvent.1.0.0.md)
+<a name="Downtime-Event-Status"></a>
+* **Downtime Event Status**<br>
+  (OSDU entity type **DowntimeEventStatus** in group-type reference-data) Description: _Specifies the downtime event status, such as is 'suspended' or 'complete'._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DowntimeEventStatus](../../E-R/reference-data/DowntimeEventStatus.1.0.0.md)
 <a name="Downtime-Reason-Detail-Type"></a>
 * **Downtime Reason Detail Type**<br>
   (OSDU entity type **DowntimeReasonDetailType** in group-type reference-data) Description: _Identifies the "Why" condition of the downtime event; i.e. why did it occur? These are the basic reasons for, or causes of the event_<br>
@@ -822,10 +826,6 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Event-Sourcing"></a>
 * **Event Sourcing**<br>
   The Event Sourcing pattern defines an approach to handling operations on data that is driven by a sequence of events, each of which is recorded in an append-only store. Application code sends a series of events that imperatively describe each action that has occurred on the data to the event store, where they are persisted. Each event represents a set of changes to the data. The events are persisted in an event store that acts as the source of truth or system of record (the authoritative data source for a given data element or piece of information) about the current state of the data. The event store typically publishes these events so that consumers can be notified and can handle them if needed. Consumers could, for example, initiate tasks that apply the operations in the events to other systems, or perform any other associated action that is required to complete the operation. (More at http://martinfowler.com/eaaDev/EventSourcing.html)
-<a name="Event-Status"></a>
-* **Event Status**<br>
-  (OSDU entity type **EventStatus** in group-type reference-data) Description: _Specifies the event status, such as is suspended'' or complete''._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--EventStatus](../../E-R/reference-data/EventStatus.1.0.0.md)
 <a name="Eventual-Consistency"></a>
 * **Eventual Consistency**<br>
   Eventual consistency is a consistency model used in distributed computing to achieve high availability that informally guarantees that, if no new updates are made to a given data item, eventually all accesses to that item will return the last updated value.<br>

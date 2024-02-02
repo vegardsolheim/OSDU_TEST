@@ -364,13 +364,13 @@ DocumentType  →  NameAlias[].DefinitionOrganisationID
 DomainType  →  NameAlias[].DefinitionOrganisationID
 DownTimeType  →  NameAlias[].DefinitionOrganisationID
 DowntimeComponentType  →  NameAlias[].DefinitionOrganisationID
+DowntimeEventStatus  →  NameAlias[].DefinitionOrganisationID
 DowntimeReasonDetailType  →  NameAlias[].DefinitionOrganisationID
 DowntimeReasonType  →  NameAlias[].DefinitionOrganisationID
 DrillingActivityClassType  →  NameAlias[].DefinitionOrganisationID
 DrillingReasonType  →  NameAlias[].DefinitionOrganisationID
 DurationContext  →  NameAlias[].DefinitionOrganisationID
 EncodingFormatType  →  NameAlias[].DefinitionOrganisationID
-EventStatus  →  NameAlias[].DefinitionOrganisationID
 ExistenceKind  →  NameAlias[].DefinitionOrganisationID
 ExternalCatalogNamespace  →  NameAlias[].DefinitionOrganisationID
 ExternalReferenceValueMapping  →  NameAlias[].DefinitionOrganisationID

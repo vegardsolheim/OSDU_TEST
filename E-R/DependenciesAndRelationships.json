@@ -23099,6 +23099,29 @@
       }
     ]
   },
+  "reference-data--DowntimeEventStatus.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DowntimeEventStatus",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DowntimeEventStatus:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--DowntimeReasonDetailType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -23234,29 +23257,6 @@
       }
     ],
     "kind": "osdu:wks:reference-data--EncodingFormatType:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
-  "reference-data--EventStatus.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "EventStatus",
-    "group": "reference-data",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
-        "name": "ReferenceType"
-      }
-    ],
-    "kind": "osdu:wks:reference-data--EventStatus:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -34365,7 +34365,7 @@
       {
         "cardinality": "1",
         "name": "EventStatusID",
-        "targetEntity": "EventStatus",
+        "targetEntity": "DowntimeEventStatus",
         "targetGroup": "reference-data",
         "type": "relation"
       }

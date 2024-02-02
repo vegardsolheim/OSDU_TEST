@@ -227,13 +227,13 @@ DocumentType  →  NameAlias[].AliasNameTypeID
 DomainType  →  NameAlias[].AliasNameTypeID
 DownTimeType  →  NameAlias[].AliasNameTypeID
 DowntimeComponentType  →  NameAlias[].AliasNameTypeID
+DowntimeEventStatus  →  NameAlias[].AliasNameTypeID
 DowntimeReasonDetailType  →  NameAlias[].AliasNameTypeID
 DowntimeReasonType  →  NameAlias[].AliasNameTypeID
 DrillingActivityClassType  →  NameAlias[].AliasNameTypeID
 DrillingReasonType  →  NameAlias[].AliasNameTypeID
 DurationContext  →  NameAlias[].AliasNameTypeID
 EncodingFormatType  →  NameAlias[].AliasNameTypeID
-EventStatus  →  NameAlias[].AliasNameTypeID
 ExistenceKind  →  NameAlias[].AliasNameTypeID
 ExternalCatalogNamespace  →  NameAlias[].AliasNameTypeID
 ExternalReferenceValueMapping  →  NameAlias[].AliasNameTypeID

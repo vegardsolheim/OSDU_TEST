@@ -86,7 +86,7 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.DowntimeComponentID" → DowntimeComponentType
 "data.DowntimeReasonDetailID" → DowntimeReasonDetailType
 "data.DowntimeReasonID" → DowntimeReasonType
-"data.EventStatusID" → EventStatus
+"data.EventStatusID" → DowntimeEventStatus
 ==
 "data.GeoContexts[].GeoTypeID" → BasinType
 "data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType

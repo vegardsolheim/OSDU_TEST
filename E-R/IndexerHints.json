@@ -2544,6 +2544,9 @@
   "osdu:wks:reference-data--DowntimeComponentType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--DowntimeEventStatus:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--DowntimeReasonDetailType:1.0.0": {
     "data.NameAlias[]": "nested",
     "data.ComponentReasonIDs[]": "object"
@@ -2561,9 +2564,6 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--EncodingFormatType:1.0.0": {
-    "data.NameAlias[]": "nested"
-  },
-  "osdu:wks:reference-data--EventStatus:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ExistenceKind:1.0.0": {

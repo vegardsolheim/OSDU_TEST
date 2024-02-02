@@ -90,7 +90,7 @@
     ],
     "ValueContexts": [
       {
-        "DowntimeEventID": "namespace:master-data--DowntimeEvent:SomeUniqueDowntimeEventID:",
+        "DowntimeEventID": "namespace:work-product-component--DowntimeEvent:SomeUniqueDowntimeEventID:",
         "ContextType": "Downtime Event"
       }
     ],

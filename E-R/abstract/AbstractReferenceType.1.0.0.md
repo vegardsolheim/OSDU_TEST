@@ -192,6 +192,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [DocumentType.1.0.0](../reference-data/DocumentType.1.0.0.md) | allOf | one |  |
 | Included by | [DomainType.1.0.0](../reference-data/DomainType.1.0.0.md) | allOf | one |  |
 | Included by | [DowntimeComponentType.1.0.0](../reference-data/DowntimeComponentType.1.0.0.md) | allOf | one |  |
+| Included by | [DowntimeEventStatus.1.0.0](../reference-data/DowntimeEventStatus.1.0.0.md) | allOf | one |  |
 | Included by | [DowntimeReasonDetailType.1.0.0](../reference-data/DowntimeReasonDetailType.1.0.0.md) | allOf | one |  |
 | Included by | [DowntimeReasonType.1.0.0](../reference-data/DowntimeReasonType.1.0.0.md) | allOf | one |  |
 | Included by | [DownTimeType.1.0.0](../reference-data/DownTimeType.1.0.0.md) | allOf | one |  |
@@ -199,7 +200,6 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [DrillingReasonType.1.0.0](../reference-data/DrillingReasonType.1.0.0.md) | allOf | one |  |
 | Included by | [DurationContext.1.0.0](../reference-data/DurationContext.1.0.0.md) | allOf | one |  |
 | Included by | [EncodingFormatType.1.0.0](../reference-data/EncodingFormatType.1.0.0.md) | allOf | one |  |
-| Included by | [EventStatus.1.0.0](../reference-data/EventStatus.1.0.0.md) | allOf | one |  |
 | Included by | [ExistenceKind.1.0.0](../reference-data/ExistenceKind.1.0.0.md) | allOf | one |  |
 | Included by | [ExternalCatalogNamespace.1.0.0](../reference-data/ExternalCatalogNamespace.1.0.0.md) | allOf | one |  |
 | Included by | [ExternalReferenceValueMapping.1.0.0](../reference-data/ExternalReferenceValueMapping.1.0.0.md) | allOf | one |  |

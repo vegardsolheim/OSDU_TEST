@@ -132,7 +132,7 @@
           "type": "string",
           "title": "Event Status ID",
           "description": "Identifier of the record that specifies the event status, such as is suspended'' or complete''.",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-EventStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DowntimeEventStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       },
       "required": [

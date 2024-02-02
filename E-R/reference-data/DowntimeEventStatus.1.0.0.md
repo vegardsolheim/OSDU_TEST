@@ -4,37 +4,37 @@
 
 [[_TOC_]]
 
-# EventStatus [Status: Accepted]
-Specifies the event status, such as is suspended'' or complete''.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--EventStatus:1.0.0`
+# DowntimeEventStatus [Status: Accepted]
+Specifies the downtime event status, such as is 'suspended' or 'complete'.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DowntimeEventStatus:1.0.0`
 * Schema status: PUBLISHED
 * First deployed with milestone M23, tag v0.25.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [EventStatus.1.0.0.xlsx](../../ReferenceValues/Authoring/EventStatus.1.0.0.xlsx)
-* Link to &rarr; Proposal workbook [schema-EventStatus.1.0.0.xlsx](../../Proposals/reference-data/schema-EventStatus.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema EventStatus.1.0.0.json](../../Authoring/reference-data/EventStatus.1.0.0.json)
-* Link to &rarr; [Generated Schema EventStatus.1.0.0.json](../../Generated/reference-data/EventStatus.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource EventStatus.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/EventStatus.1.0.0.json)
-* Link to &rarr; [Example Record EventStatus.1.0.0.json](../../Examples/reference-data/EventStatus.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Reference value workbook [DowntimeEventStatus.1.0.0.xlsx](../../ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx)
+* Link to &rarr; Proposal workbook [schema-DowntimeEventStatus.1.0.0.xlsx](../../Proposals/reference-data/schema-DowntimeEventStatus.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema DowntimeEventStatus.1.0.0.json](../../Authoring/reference-data/DowntimeEventStatus.1.0.0.json)
+* Link to &rarr; [Generated Schema DowntimeEventStatus.1.0.0.json](../../Generated/reference-data/DowntimeEventStatus.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource DowntimeEventStatus.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/DowntimeEventStatus.1.0.0.json)
+* Link to &rarr; [Example Record DowntimeEventStatus.1.0.0.json](../../Examples/reference-data/DowntimeEventStatus.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# E-R Diagrams EventStatus
+# E-R Diagrams DowntimeEventStatus
 
 
-## Outgoing Relationships for EventStatus
+## Outgoing Relationships for DowntimeEventStatus
 
-![EventStatus](../_diagrams/reference-data/EventStatus.1.0.0.png)
+![DowntimeEventStatus](../_diagrams/reference-data/DowntimeEventStatus.1.0.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## EventStatus Referenced by other Entities
+## DowntimeEventStatus Referenced by other Entities
 
-![EventStatus](../_diagrams/reference-data/EventStatus.1.0.0.ref.png)
+![DowntimeEventStatus](../_diagrams/reference-data/DowntimeEventStatus.1.0.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -48,14 +48,14 @@ Specifies the event status, such as is suspended'' or complete''.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# EventStatus Properties
+# DowntimeEventStatus Properties
 
-## 1. Table of EventStatus System Properties (Version 1.0.0)
+## 1. Table of DowntimeEventStatus System Properties (Version 1.0.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-EventStatus:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--EventStatus:f761571e-1e87-5f60-bf4e-2f8a6ff17877|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:reference-data--EventStatus:1.0.0|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-DowntimeEventStatus:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--DowntimeEventStatus:7d69f68f-a33b-5956-9321-5148d36df2ce|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:reference-data--DowntimeEventStatus:1.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -77,7 +77,7 @@ Specifies the event status, such as is suspended'' or complete''.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of EventStatus Data Properties, Section AbstractCommonResources
+## 2. Table of DowntimeEventStatus Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -86,7 +86,7 @@ Specifies the event status, such as is suspended'' or complete''.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 3. Table of EventStatus Data Properties, Section AbstractReferenceType
+## 3. Table of DowntimeEventStatus Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -110,7 +110,7 @@ Specifies the event status, such as is suspended'' or complete''.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 4. Table of EventStatus Data Properties, Section IndividualProperties
+## 4. Table of DowntimeEventStatus Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -119,7 +119,7 @@ Specifies the event status, such as is suspended'' or complete''.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of EventStatus Data Properties, Section ExtensionProperties
+## 5. Table of DowntimeEventStatus Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -128,28 +128,28 @@ Specifies the event status, such as is suspended'' or complete''.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for EventStatus.1.0.0
+# Reference Values for DowntimeEventStatus.1.0.0
 
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [EventStatus](../../ReferenceValues/Manifests/reference-data/OPEN/EventStatus.1.0.0.json).
-* Link to the reference value workbook for &rarr; [EventStatus.1.0.0.xlsx](../../ReferenceValues/Authoring/EventStatus.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DowntimeEventStatus](../../ReferenceValues/Manifests/reference-data/OPEN/DowntimeEventStatus.1.0.0.json).
+* Link to the reference value workbook for &rarr; [DowntimeEventStatus.1.0.0.xlsx](../../ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx).
 
-|`id` with prefix `namespace:reference-data--EventStatus:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--DowntimeEventStatus:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Complete|Complete|Complete|-|-|Complete|HAL|Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
-|Evaluation|Evaluation|Evaluation|-|-|Evaluation|HAL|Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
-|Open|Open|Open|-|-|Open|HAL|Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
-|Shut%20In|Shut In|Shut In|-|-|Shut In|HAL|Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
-|Suspended|Suspended|Suspended|-|-|Suspended|HAL|Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
-|Testing|Testing|Testing|-|-|Testing|HAL|Workbook ReferenceValues/Authoring/EventStatus.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|Complete|Complete|Complete|-|-|Complete|HAL|Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx; commit SHA 8bd53391.|2024-02-02T09:57:24+00:00|
+|Evaluation|Evaluation|Evaluation|-|-|Evaluation|HAL|Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx; commit SHA 8bd53391.|2024-02-02T09:57:24+00:00|
+|Open|Open|Open|-|-|Open|HAL|Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx; commit SHA 8bd53391.|2024-02-02T09:57:24+00:00|
+|ShutIn|ShutIn|Shut In|-|-|ShutIn|HAL|Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx; commit SHA 8bd53391.|2024-02-02T09:57:24+00:00|
+|Suspended|Suspended|Suspended|-|-|Suspended|HAL|Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx; commit SHA 8bd53391.|2024-02-02T09:57:24+00:00|
+|Testing|Testing|Testing|-|-|Testing|HAL|Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx; commit SHA 8bd53391.|2024-02-02T09:57:24+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# EventStatus.1.0.0 Usage
+# DowntimeEventStatus.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

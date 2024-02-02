@@ -10,6 +10,16 @@
 * Back to [Domain overview](../Domains.md).
 * Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 
+## Types Governed by the "Production Accounting" Data Domain
+
+* **work-product-component--DowntimeEvent** &mdash; [osdu:wks:work-product-component--DowntimeEvent:1.0.0](../work-product-component/DowntimeEvent.1.0.0.md)<br>_A downtime event is an event that spans a discrete period that negatively affects the production or processing of hydrocarbon products (e.g. produced oil, processed diesel, etc.) at different levels of the operations (e.g. well, facility, operating unit). The event  information includes a descriptions of the event, why it occurred, etc., and free format comments that further expand on the incident. An associated record recording deferred volumes due to the event may also exist referencing this event._
+* **work-product-component--FlowTest** &mdash; [osdu:wks:work-product-component--FlowTest:1.0.0](../work-product-component/FlowTest.1.0.0.md)<br>_A flow measurement captured for a discrete period using a test measurement vessel or other measurement device (well test separator, wellhead MPFM, etc.) to obtain individual flow rates. During the testing period pressure, temperature, and fluid samples may be obtained so that an estimated 24-hour flow rate at standard conditions can be calculated. This theoretical volume will typically be used for hydrocarbon allocation and well surveillance purposes._
+* **work-product-component--ProductionValues** &mdash; [osdu:wks:work-product-component--ProductionValues:1.0.0](../work-product-component/ProductionValues.1.0.0.md)<br>_The result of activities or events that result in production metric values, the distinct instances of which reside within the DDMS and/or dataset itself._
+
+[Back to TOC](#TOC)
+
+---
+
 ## Types Consumed by the "Production Accounting" Data Domain
 
 * **master-data--Agreement** &mdash; [osdu:wks:master-data--Agreement:1.1.0](../master-data/Agreement.1.1.0.md)<br>_A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data._

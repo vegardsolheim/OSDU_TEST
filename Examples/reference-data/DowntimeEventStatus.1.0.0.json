@@ -1,6 +1,6 @@
 {
-  "id": "namespace:reference-data--EventStatus:f761571e-1e87-5f60-bf4e-2f8a6ff17877",
-  "kind": "osdu:wks:reference-data--EventStatus:1.0.0",
+  "id": "namespace:reference-data--DowntimeEventStatus:7d69f68f-a33b-5956-9321-5148d36df2ce",
+  "kind": "osdu:wks:reference-data--DowntimeEventStatus:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
