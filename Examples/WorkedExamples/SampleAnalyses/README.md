@@ -6,21 +6,15 @@
 
 The Unified Sample model provides a means to harmonize the “sample” concept for both rock and fluid sample types as well as associated processes used to acquire, create, store, analyze and characterize samples. It leverages the commonalities available between both rock and fluid samples as well as accounting for the differences between both sample types. A key deliverable for this approach is establishing the relationship, where applicable, between rock and fluid samples which are acquired from a single source e.g. fluid samples extracted from core samples acquired from target formations.
 
-The ERD diagram showing the relationships between the different objects as well as the list of all objects defined for tne Unified Sample Model can be seen below :
+The E-R diagram showing the relationships between the different objects as well as the list of all objects defined for tne Unified Sample Model can be seen below :
 
-## ERD Diagram 
-
-|              ![WellboreSample](./Illustrations/WellboreSample.drawio.png)              |
-|:--------------------------------------------------------------------------------------:|
-| A Sample acquired in a Wellbore (**The png image has embedded draw.io instructions!**) |
+## E-R Diagram 
 
 
 | ![RockFluidSampleUnifiedWKS_OSDU_ERD_2024Jan25](./Illustrations/RockFluidSampleUnifiedERD.drawio.png) |
 |:-----------------------------------------------------------------------------------------------------:|
-|                       **The complete E-R Diagram**  (This is also a drawio png)                       |
+|         **The complete E-R Diagram**  (This png image has embedded draw.io instructions)              |
 
-- Placeholder for High Level ERD diagram
-- Link to Detailed ERD (provided as a PDF link)
 
 ## Master Data Schema 
  
@@ -257,6 +251,10 @@ Sample Acquisition Job Data Model and usage can be seen below:
 
 
 # MODELLING THE SAMPLE 
+
+|            ![WellboreSample](./Illustrations/WellboreSample.drawio.png)            |
+|:----------------------------------------------------------------------------------:|
+| A Sample acquired in a Wellbore (This png image has embedded draw.io instructions) |
 
 
 ## SAMPLE CREATION PROCESS 
