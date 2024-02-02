@@ -8,7 +8,7 @@
 Identifies the "Why" condition of the downtime event; i.e. why did it occur? These are the basic reasons for, or causes of the event
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DowntimeReasonDetailType:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [DowntimeReasonDetailType.1.0.0.xlsx](../../ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx)

@@ -8,7 +8,7 @@
 Purpose for drilling a wellbore, which often is an indication of the level of risk.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWellboreDrillingReason:1.1.1`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23, tag v0.26.0
 * **Migration Guide (M23)** [`osdu:wks:AbstractWellboreDrillingReason:1.1.0` &rarr; `osdu:wks:AbstractWellboreDrillingReason:1.1.1`](../../Guides/MigrationGuides/M23/abstract--AbstractWellboreDrillingReason.1.1.0.md)
 * Link to &rarr; Proposal workbook [AbstractWellboreDrillingReason.1.1.1.xlsx](../../Proposals/abstract/AbstractWellboreDrillingReason.1.1.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractWellboreDrillingReason.1.1.1.json](../../Authoring/abstract/AbstractWellboreDrillingReason.1.1.1.json)

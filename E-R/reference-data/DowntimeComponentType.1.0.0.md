@@ -8,7 +8,7 @@
 Identifies the "Where" condition of the downtime event; i.e. which component of the system was affected? The downtime component values are further sorted into Surface and Subsurface components
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DowntimeComponentType:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [DowntimeComponentType.1.0.0.xlsx](../../ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx)

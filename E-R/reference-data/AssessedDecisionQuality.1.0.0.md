@@ -8,7 +8,7 @@
 It is a measure of how well a decision is made, taking into account factors such as the information available, the logic applied, and the potential consequences.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AssessedDecisionQuality:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [AssessedDecisionQuality.1.0.0.xlsx](../../ReferenceValues/Authoring/AssessedDecisionQuality.1.0.0.xlsx)

@@ -8,7 +8,7 @@
 The method used in routine core analysis to measure the ability of gas or fluid to flow through a sample.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23, tag v0.26.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Link to &rarr; Proposal workbook [schema-PermeabilityMeasurementType.1.0.1.xlsx](../../Proposals/reference-data/schema-PermeabilityMeasurementType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

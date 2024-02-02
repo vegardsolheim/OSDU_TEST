@@ -8,7 +8,7 @@
 The method of porosity measurement used to determine basic rock properties by routine core analysis (RCA) and crushed rock analysis. Not for special core analysis.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PorosityMeasurementType:1.0.1`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23, tag v0.26.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Link to &rarr; Proposal workbook [schema-PorosityMeasurementType.1.0.1.xlsx](../../Proposals/reference-data/schema-PorosityMeasurementType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

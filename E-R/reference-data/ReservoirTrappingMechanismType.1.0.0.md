@@ -8,7 +8,7 @@
 A reservoir trapping mechanism refers to the geological processes and conditions that lead to the retention of hydrocarbons (oil and gas) within a subsurface reservoir. The presence of an effective trapping mechanism enhances the chances of discovering and exploiting economically viable hydrocarbon reserves.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReservoirTrappingMechanismType:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [ReservoirTrappingMechanismType.1.0.0.xlsx](../../ReferenceValues/Authoring/ReservoirTrappingMechanismType.1.0.0.xlsx)

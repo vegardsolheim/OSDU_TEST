@@ -10,7 +10,7 @@ OR
 HAL : "This table is used to store information for the types of volumes flow . Ex. Open Inventory , Closing Inventory, Production, Injection Disposition."
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--VolumeFlowMeasurementType:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [VolumeFlowMeasurementType.1.0.0.xlsx](../../ReferenceValues/Authoring/VolumeFlowMeasurementType.1.0.0.xlsx)

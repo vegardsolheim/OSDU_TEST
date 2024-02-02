@@ -8,7 +8,7 @@
 Identifies the "What" condition of the downtime event; i.e. what general type of activity or issue was involved? The downtime reason codes are grouped into Planned and Unplanned categories
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DowntimeReasonType:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [DowntimeReasonType.1.0.0.xlsx](../../ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx)
