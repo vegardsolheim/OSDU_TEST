@@ -119,9 +119,11 @@ CementJob  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ColumnBasedTable  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 DataQuality  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 Document  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+DowntimeEvent  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 EarthModelInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 FaultInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 FaultSystem  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+FlowTest  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 FluidBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 FormationIntegrityTest  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 GenericImage  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
@@ -146,6 +148,7 @@ PPFGDataset  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 PersistedCollection  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 PlannedLithology  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
+ProductionValues  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ReservoirEstimatedVolumes  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID
 ReservoirModelScenario  →  TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID

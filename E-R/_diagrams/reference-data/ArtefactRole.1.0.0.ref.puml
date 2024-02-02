@@ -36,9 +36,11 @@ CementJob  →  Artefacts[].RoleID
 ColumnBasedTable  →  Artefacts[].RoleID
 DataQuality  →  Artefacts[].RoleID
 Document  →  Artefacts[].RoleID
+DowntimeEvent  →  Artefacts[].RoleID
 EarthModelInterpretation  →  Artefacts[].RoleID
 FaultInterpretation  →  Artefacts[].RoleID
 FaultSystem  →  Artefacts[].RoleID
+FlowTest  →  Artefacts[].RoleID
 FluidBoundaryInterpretation  →  Artefacts[].RoleID
 FormationIntegrityTest  →  Artefacts[].RoleID
 GenericImage  →  Artefacts[].RoleID
@@ -63,6 +65,7 @@ PPFGDataset  →  Artefacts[].RoleID
 PersistedCollection  →  Artefacts[].RoleID
 PlannedLithology  →  Artefacts[].RoleID
 ProcessedInSAR  →  Artefacts[].RoleID
+ProductionValues  →  Artefacts[].RoleID
 ReservoirCompartmentInterpretation  →  Artefacts[].RoleID
 ReservoirEstimatedVolumes  →  Artefacts[].RoleID
 ReservoirModelScenario  →  Artefacts[].RoleID

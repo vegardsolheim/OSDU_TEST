@@ -36,9 +36,11 @@ CementJob  →  LineageAssertions[].LineageRelationshipType
 ColumnBasedTable  →  LineageAssertions[].LineageRelationshipType
 DataQuality  →  LineageAssertions[].LineageRelationshipType
 Document  →  LineageAssertions[].LineageRelationshipType
+DowntimeEvent  →  LineageAssertions[].LineageRelationshipType
 EarthModelInterpretation  →  LineageAssertions[].LineageRelationshipType
 FaultInterpretation  →  LineageAssertions[].LineageRelationshipType
 FaultSystem  →  LineageAssertions[].LineageRelationshipType
+FlowTest  →  LineageAssertions[].LineageRelationshipType
 FluidBoundaryInterpretation  →  LineageAssertions[].LineageRelationshipType
 FormationIntegrityTest  →  LineageAssertions[].LineageRelationshipType
 GenericImage  →  LineageAssertions[].LineageRelationshipType
@@ -63,6 +65,7 @@ PPFGDataset  →  LineageAssertions[].LineageRelationshipType
 PersistedCollection  →  LineageAssertions[].LineageRelationshipType
 PlannedLithology  →  LineageAssertions[].LineageRelationshipType
 ProcessedInSAR  →  LineageAssertions[].LineageRelationshipType
+ProductionValues  →  LineageAssertions[].LineageRelationshipType
 ReservoirCompartmentInterpretation  →  LineageAssertions[].LineageRelationshipType
 ReservoirEstimatedVolumes  →  LineageAssertions[].LineageRelationshipType
 ReservoirModelScenario  →  LineageAssertions[].LineageRelationshipType

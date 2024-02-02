@@ -174,12 +174,16 @@ DataQuality  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 DataQuality  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 Document  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 Document  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+DowntimeEvent  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+DowntimeEvent  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 EarthModelInterpretation  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 EarthModelInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 FaultInterpretation  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 FaultInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 FaultSystem  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 FaultSystem  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+FlowTest  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+FlowTest  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 FluidBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 FluidBoundaryInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 FormationIntegrityTest  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
@@ -228,6 +232,8 @@ PlannedLithology  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusT
 PlannedLithology  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 ProcessedInSAR  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 ProcessedInSAR  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+ProductionValues  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+ProductionValues  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 ReservoirEstimatedVolumes  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID

@@ -123,9 +123,11 @@ CementJob  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ColumnBasedTable  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 DataQuality  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Document  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+DowntimeEvent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 EarthModelInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 FaultInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 FaultSystem  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+FlowTest  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 FluidBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 FormationIntegrityTest  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GenericImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID
@@ -150,6 +152,7 @@ PPFGDataset  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 PersistedCollection  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 PlannedLithology  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+ProductionValues  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ReservoirEstimatedVolumes  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ReservoirModelScenario  →  TechnicalAssurances[].Reviewers[].RoleTypeID

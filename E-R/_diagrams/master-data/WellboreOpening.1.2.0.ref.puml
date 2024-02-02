@@ -24,7 +24,7 @@ skinparam class {
 }
 package "WellboreOpening Referenced-by View" <<rectangle>>
 {
-class "<size:16>WellboreOpening</size>" as WellboreOpening <<master-data>>
+class "<size:24>WellboreOpening</size>" as WellboreOpening <<master-data>>
 left to right direction
 class "WellboreOpening" <<master-data>>
 package "master-data Entities" as MasterData <<frame>>
@@ -40,6 +40,15 @@ package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "CementJob" <<work-product-component>> {
 SqueezeWellboreOpeningID[]
+}
+class "DowntimeEvent" <<work-product-component>> {
+ReportingEntityID
+}
+class "FlowTest" <<work-product-component>> {
+ReportingEntityID
+}
+class "ProductionValues" <<work-product-component>> {
+ReportingEntityID
 }
 }
 "MasterData" -->  "WellboreOpening"

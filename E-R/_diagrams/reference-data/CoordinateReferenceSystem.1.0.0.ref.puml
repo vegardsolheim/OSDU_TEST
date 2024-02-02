@@ -274,6 +274,10 @@ Document  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 Document  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Document  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 Document  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+DowntimeEvent  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+DowntimeEvent  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+DowntimeEvent  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+DowntimeEvent  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 EarthModelInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 EarthModelInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 EarthModelInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
@@ -286,6 +290,10 @@ FaultSystem  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 FaultSystem  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 FaultSystem  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 FaultSystem  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+FlowTest  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+FlowTest  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+FlowTest  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+FlowTest  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 FluidBoundaryInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 FluidBoundaryInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 FluidBoundaryInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
@@ -382,6 +390,10 @@ ProcessedInSAR  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystem
 ProcessedInSAR  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 ProcessedInSAR  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 ProcessedInSAR  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ProductionValues  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+ProductionValues  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ProductionValues  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+ProductionValues  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 ReservoirCompartmentInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 ReservoirCompartmentInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 ReservoirCompartmentInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID

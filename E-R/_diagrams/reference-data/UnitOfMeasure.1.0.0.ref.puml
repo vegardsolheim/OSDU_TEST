@@ -37,6 +37,8 @@ GeoReferencedImage  →  EmbeddedBinGrid.ABCDBinGridSpatialLocation.AsIngestedCo
 SeismicBinGrid  →  ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalUnitID
 }
 abstract "AbstractColumnBasedTable" <<abstract>> {
+ProductionValues  →  ProductionValuesObservationDescription.Columns[].UnitOfMeasureID
+ProductionValues  →  ProductionValuesObservationDescription.KeyColumns[].UnitOfMeasureID
 ReservoirEstimatedVolumes  →  Volumes.Columns[].UnitOfMeasureID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].UnitOfMeasureID
 WellboreIntervalSet  →  IntervalProperties.Columns[].UnitOfMeasureID
@@ -233,12 +235,16 @@ DataQuality  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 DataQuality  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 Document  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 Document  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+DowntimeEvent  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+DowntimeEvent  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 EarthModelInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 EarthModelInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 FaultInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 FaultInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 FaultSystem  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 FaultSystem  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+FlowTest  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+FlowTest  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 FluidBoundaryInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 FluidBoundaryInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 FormationIntegrityTest  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
@@ -287,6 +293,8 @@ PlannedLithology  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 PlannedLithology  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 ProcessedInSAR  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 ProcessedInSAR  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+ProductionValues  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+ProductionValues  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 ReservoirCompartmentInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 ReservoirCompartmentInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 ReservoirEstimatedVolumes  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID

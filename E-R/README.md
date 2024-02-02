@@ -26,7 +26,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 78
+Total number of schemas in this group-type: 79
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
@@ -44,6 +44,7 @@ Total number of schemas in this group-type: 78
 * [AbstractCoordinates.1.0.0](abstract/AbstractCoordinates.1.0.0.md) &mdash; _A geographic position on the surface of the earth._
 * [AbstractDataset.1.0.0](abstract/AbstractDataset.1.0.0.md) &mdash; _Schema fragment holding properties common for all datasets._
 * [AbstractDecisionQualityElement.1.0.0](abstract/AbstractDecisionQualityElement.1.0.0.md) &mdash; _The context for a decision quality element according to https://www.decisionprofessionals.com, i.e., one of AppropriateFrame, DoableAlternatives, InformationReliability, TradeOffAnalysis, ReasoningCorrectness, CommitmentToAction._
+* [AbstractDowntimeContext.1.0.0](abstract/AbstractDowntimeContext.1.0.0.md) &mdash; _A single, typed downtime event reference, which is 'abstracted' to AbstractProductionValueContext and then aggregated by ValueContexts properties._
 * [AbstractFacet.1.0.0](abstract/AbstractFacet.1.0.0.md) &mdash; _A tuple FacetType, FacetRole, both calling specific referencesFacetType: Enumeration of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics). FacetRole: Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as "maximum", "minimum" which apply to a lot of different property types._
 * [AbstractFacility.1.1.0](abstract/AbstractFacility.1.1.0.md) &mdash; _The schema fragment included by facilities. A facility is a grouping of equipment that is located within a specific geographic boundary or site and that is used in the context of energy-related activities such as exploration, extraction, generation, storage, processing, disposal, supply, or transfer. Clarifications: (1) A facility may be surface or subsurface located. (2) Usually facility equipment is commonly owned or operated. (3) Industry definitions may vary and differ from this one. This schema fragment is included by Well, Wellbore, Rig, as well as Tank Batteries, Compression Stations, Storage Facilities, Wind Farms, Wind Turbines, Mining Facilities, etc., once these types are included in to the OSDU._
 * [AbstractFacilityEvent.1.1.0](abstract/AbstractFacilityEvent.1.1.0.md) &mdash; _A significant occurrence in the life of a facility, which often changes its state, or the state of one of its components. It can describe a point-in-time (event) or a time interval of a specific type (FacilityEventType)._
@@ -78,7 +79,7 @@ Total number of schemas in this group-type: 78
 * [AbstractProject.1.0.0](abstract/AbstractProject.1.0.0.md) &mdash; _A Project is a business activity that consumes financial and human resources and produces (digital) work products._
 * [AbstractProjectActivity.1.2.0](abstract/AbstractProjectActivity.1.2.0.md) &mdash; _The activity abstraction for projects and surveys (master-data)._
 * [AbstractPropertyType.1.0.0](abstract/AbstractPropertyType.1.0.0.md) &mdash; _A nested object holding the relationship to a PropertyType by id (uuid) and a derived, human-readable name._
-* [AbstractPTCondition.1.0.0](abstract/AbstractPTCondition.1.0.0.md) &mdash; _The pair of absolute pressure and temperature values describing the condition for a particular volume measurement or estimation. The unit of measure context is defined via the meta[] block in the record. Search responses will return pressure in Pa (Pascal) and temperature in K (Kelvin)._
+* [AbstractPTCondition.1.1.0](abstract/AbstractPTCondition.1.1.0.md) &mdash; _The pair of absolute pressure and temperature values describing the condition for a particular volume measurement or estimation. The unit of measure context is defined via the meta[] block in the record. Search responses will return pressure in Pa (Pascal) and temperature in K (Kelvin)._
 * [AbstractQualityMetric.1.1.0](abstract/AbstractQualityMetric.1.1.0.md) &mdash; _Generic quality metric schema fragment containing the universal properties for data profiling and data metrics of OSDU objects._
 * [AbstractReferenceLevel.1.0.0](abstract/AbstractReferenceLevel.1.0.0.md) &mdash; _A reference level or horizontal reference surface definition, which can be used embedded in other schemas._
 * [AbstractReferencePropertyType.1.2.0](abstract/AbstractReferencePropertyType.1.2.0.md) &mdash; _The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type._
@@ -259,7 +260,7 @@ Total number of schemas in this group-type: 63
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 404
+Total number of schemas in this group-type: 420
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -278,6 +279,7 @@ Total number of schemas in this group-type: 404
 * [AirborneInstrumentation.1.0.0](reference-data/AirborneInstrumentation.1.0.0.md) &mdash; _The instruments or equipment used to measure the specified flying height. This can be one or several different types of equipment, for example, laser scanner, GPS, radar altimeter._
 * [AliasNameType.1.0.0](reference-data/AliasNameType.1.0.0.md) &mdash; _Used to describe the type of name aliases._
 * [AliasNameTypeClass.1.0.0](reference-data/AliasNameTypeClass.1.0.0.md) &mdash; _Used to describe the type of alias name types. AliasNameTypeClass is intended to be used to categorize alias name types by their general purpose, with values like "Standard Identifier", "System Identifier", and "Moniker". Combined with the AliasNameType, and DefinitionOrganisation one can define a complete context for a particular identifier or name. For example, a standard identifier of type Regulatory ID, from API, is the US standards regulatory ID; a standard identifier of type company ID, from BigOil, is BigOil's Standard ID; System Identifiers would be particular to systems of record, or other systems, and Monikers, things like display names, plot labels, etc._
+* [AmendReason.1.0.0](reference-data/AmendReason.1.0.0.md) &mdash; _The reason why a production amendment was posted, such as instrument calibration, calculation error or volume balancing._
 * [AnisotropyType.1.0.0](reference-data/AnisotropyType.1.0.0.md) &mdash; _Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HTI, TTI, Orthorhombic._
 * [AnnularFluidType.1.0.0](reference-data/AnnularFluidType.1.0.0.md) &mdash; _Type of fluid in wellbore at time of perforation job._
 * [AquiferStrengthType.1.0.0](reference-data/AquiferStrengthType.1.0.0.md) &mdash; _A classification of how well an aquifer delivers recharge water to the reservoir. It also refers to how well the aquifer mitigates the reservoir's normal pressure decline._
@@ -363,10 +365,17 @@ Total number of schemas in this group-type: 404
 * [DimensionType.1.0.0](reference-data/DimensionType.1.0.0.md) &mdash; _Geometry along which a velocity model is defined, such as line (could be checkshot), surface, volume, time series (for 4D/time lapse). Ex. 1D, 2D, 3D, 1D_TL, 2D_TL, and 3D_TL._
 * [DiscoverabilityBySearch.1.0.0](reference-data/DiscoverabilityBySearch.1.0.0.md) &mdash; _The enumeration of different levels of query discoverability from simple queries, flattened array queries, nested array queries or no discoverability at all (no-indexed arrays of objects)._
 * [DiscretisationSchemeType.1.0.0](reference-data/DiscretisationSchemeType.1.0.0.md) &mdash; _Describes geometrically where in a discretised cell representation of a velocity number field the value applies, such as vertex, cell center, average across cell._
+* [DispositionType.1.0.0](reference-data/DispositionType.1.0.0.md) &mdash; _Describes the interim or final stages of movement, or use, of product within the value stream._
 * [DocumentType.1.0.0](reference-data/DocumentType.1.0.0.md) &mdash; _A piece of printed or electronic material containing communication or evidence that is intended for persistent or permanent record._ **(PPDM governed)**
 * [DomainType.1.0.0](reference-data/DomainType.1.0.0.md) &mdash; _The vertical domain type of models, interpretations and representations._
+* [DowntimeComponentType.1.0.0](reference-data/DowntimeComponentType.1.0.0.md) &mdash; _Identifies the "Where" condition of the downtime event; i.e. which component of the system was affected? The downtime component values are further sorted into Surface and Subsurface components_
+* [DowntimeEventStatus.1.0.0](reference-data/DowntimeEventStatus.1.0.0.md) &mdash; _Specifies the downtime event status, such as is 'suspended' or 'complete'._
+* [DowntimeReasonDetailType.1.0.0](reference-data/DowntimeReasonDetailType.1.0.0.md) &mdash; _Identifies the "Why" condition of the downtime event; i.e. why did it occur? These are the basic reasons for, or causes of the event_
+* [DowntimeReasonType.1.0.0](reference-data/DowntimeReasonType.1.0.0.md) &mdash; _Identifies the "What" condition of the downtime event; i.e. what general type of activity or issue was involved? The downtime reason codes are grouped into Planned and Unplanned categories_
+* [DownTimeType.1.0.0](reference-data/DownTimeType.1.0.0.md) &mdash; _Specifies the loss caused by this event, or the type of the down time event is Planned, Unplanned or External._
 * [DrillingActivityClassType.1.0.0](reference-data/DrillingActivityClassType.1.0.0.md) &mdash; _The type of drilling activity classes_
 * [DrillingReasonType.1.0.0](reference-data/DrillingReasonType.1.0.0.md) &mdash; _Used to describe the type of drilling reasons._
+* [DurationContext.1.0.0](reference-data/DurationContext.1.0.0.md) &mdash; _The explicit duration of activity within a nominal reporting period._
 * [EncodingFormatType.1.0.0](reference-data/EncodingFormatType.1.0.0.md) &mdash; _Used to describe the type of encoding formats._
 * [ExistenceKind.1.0.0](reference-data/ExistenceKind.1.0.0.md) &mdash; _ExistenceKind describes at which stage the instance is in the cradle-to-grave span of its existence. Typical values are: "Proposed", "Planned", "Active", "Inactive", "Marked for Disposal"._
 * [ExternalCatalogNamespace.1.0.0](reference-data/ExternalCatalogNamespace.1.0.0.md) &mdash; _A namespace for a group of catalog records. This is used in conjunction with external catalogs to group records of a particular kind belonging together to achieve unique code and name look-ups._
@@ -380,6 +389,8 @@ Total number of schemas in this group-type: 404
 * [FacilityType.1.0.0](reference-data/FacilityType.1.0.0.md) &mdash; _Used to identify and describe the type of facility. A facility is a grouping of equipment that is located within a specific geographic boundary or site and that is used in the context of energy-related activities such as exploration, extraction, generation, storage, processing, disposal, supply, or transfer. Clarifications: (1) A facility may be surface or subsurface located. (2) Usually facility equipment is commonly owned or operated. (3) Industry definitions may vary and differ from this one._
 * [FaultThrowType.1.0.0](reference-data/FaultThrowType.1.0.0.md) &mdash; _Classification of the fault throw type, e.g. reverse, normal etc._
 * [FeatureType.1.0.0](reference-data/FeatureType.1.0.0.md) &mdash; _Used to describe the type of features._
+* [FlowTestMeasurementType.1.0.0](reference-data/FlowTestMeasurementType.1.0.0.md) &mdash; _The kinds of quantities recorded for an instance of a flow test record._
+* [FlowTestType.1.0.0](reference-data/FlowTestType.1.0.0.md) &mdash; _The method used to produce an instance of a flow test record_
 * [FluidAdditiveConcentrationType.1.0.0](reference-data/FluidAdditiveConcentrationType.1.0.0.md) &mdash; _Fluid Additive Concentration Type - Percentage concentration of additive in fluid and basis for that percentage representation._
 * [FluidAdditiveConcUnitOfMeasure.1.0.0](reference-data/FluidAdditiveConcUnitOfMeasure.1.0.0.md) &mdash; _Fluid Additive Concentration Unit of Measure - Unit of measurement for the selected Additive concentration._
 * [FluidAdditiveFormulationType.1.0.0](reference-data/FluidAdditiveFormulationType.1.0.0.md) &mdash; _Fluid Additive Formulation Type - Whether wet or dry._
@@ -499,6 +510,8 @@ Total number of schemas in this group-type: 404
 * [PreferredSchemaVersion.1.0.0](reference-data/PreferredSchemaVersion.1.0.0.md) &mdash; _A configuration record to identify a minimum, maximum and a preferred schema version for a given schema kind fragment defined by major version number, e.g., `osdu:wks:group-type--EntityType:2.`. This kind fragment is the `data.Code` and part of the `id`  of the reference-data--PreferredSchemaVersion record._
 * [PressureMeasurementType.1.0.0](reference-data/PressureMeasurementType.1.0.0.md) &mdash; _The enumeration for PressureMeasurement types like Ambient or Overburden._
 * [ProcessingParameterType.1.0.0](reference-data/ProcessingParameterType.1.0.0.md) &mdash; _A variable that can be changed independently and often arbitrarily between calculations but which remains constant during any calculation. (SEG)_ **(PPDM governed)**
+* [ProductionPropertyType.1.0.0](reference-data/ProductionPropertyType.1.0.0.md) &mdash; _The kind of quantity being recorded for a product._
+* [ProductKind.1.0.0](reference-data/ProductKind.1.0.0.md) &mdash; _The kind of fluid or substance values are recorded for._
 * [ProjectRole.1.0.0](reference-data/ProjectRole.1.0.0.md) &mdash; _The role of an individual supporting a Project, such as Project Manager, Party Chief, Client Representative, Senior Observer._
 * [ProjectStateType.1.0.0](reference-data/ProjectStateType.1.0.0.md) &mdash; _The Project life cycle state from planning to completion._
 * [PropertyFieldRepresentationType.1.0.0](reference-data/PropertyFieldRepresentationType.1.0.0.md) &mdash; _The type of topology used to represent the discrete velocity observations, such as Grid or Mesh._
@@ -512,8 +525,10 @@ Total number of schemas in this group-type: 404
 * [QualityDataRule.1.1.1](reference-data/QualityDataRule.1.1.1.md) &mdash; _~~DEPRECATED: superseded by DataQualityRule. Generic reference object quality rule~~_
 * [QualityDataRuleSet.2.0.1](reference-data/QualityDataRuleSet.2.0.1.md) &mdash; _~~DEPRECATED: superseded by DataQualityRuleSet. A set of data quality rules to assess a specific aspect in the trustworthiness of data.~~_
 * [QuantitativeAccuracyBand.1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md) &mdash; _A number to express the proximity of a measurement to the true value._ **(PPDM governed)**
+* [QuantityMethod.1.0.0](reference-data/QuantityMethod.1.0.0.md) &mdash; _The context as to how a production metric value was captured or created and the appropriateness of its use for analytics and reporting._
 * [ReasonTripType.1.0.0](reference-data/ReasonTripType.1.0.0.md) &mdash; _BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Drill Stem Failure_
 * [ReferenceValueUpgradeLookUp.1.0.0](reference-data/ReferenceValueUpgradeLookUp.1.0.0.md) &mdash; _ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated to a look-up table from deprecated to superseded reference values._
+* [ReportingPeriod.1.0.0](reference-data/ReportingPeriod.1.0.0.md) &mdash; _The time period covered by a production value record. Examples include Day, Month, Year._
 * [RepresentationRole.1.0.0](reference-data/RepresentationRole.1.0.0.md) &mdash; _A specification of the role, which the representation in context plays. For example: 'Map', 'Pick', 'FaultCenterLine', 'InnerRing', 'OuterRing'._
 * [RepresentationType.1.0.0](reference-data/RepresentationType.1.0.0.md) &mdash; _The type of a representation, such as, for example, 'PointSet', 'Polyline', 'PolylineSet', 'TriangulatedSurface', etc._
 * [ReservoirDriveMechanismType.1.0.0](reference-data/ReservoirDriveMechanismType.1.0.0.md) &mdash; _A reservoir drive mechanism refers to the energy source that helps displace hydrocarbons from a subsurface reservoir and push them toward the production well. The drive mechanism is crucial for designing effective reservoir management strategies and optimizing hydrocarbon recovery._
@@ -601,6 +616,7 @@ Total number of schemas in this group-type: 404
 * [TargetType.1.0.0](reference-data/TargetType.1.0.0.md) &mdash; _Target Category such as geological target or driller target_
 * [TechnicalAssuranceType.1.0.0](reference-data/TechnicalAssuranceType.1.0.0.md) &mdash; _The reference value type describing a record's overall suitability for general business consumption based on data quality. Clarifications: Since Certified is the highest classification of suitable quality, any further change or versioning of a Certified record should be carefully considered and justified. If a Technical Assurance value is not populated then one can assume the data has not been evaluated or its quality is unknown  (=Unevaluated). Technical Assurance values are not intended to be used for the identification of a single "preferred" or "definitive" record by comparison with other records._
 * [TectonicSettingType.1.0.0](reference-data/TectonicSettingType.1.0.0.md) &mdash; _Reference object to offer a list of values to describe the Tectonic Setting - which is a scenario used for Planning and Pore Pressure Practitioners - such as 'Strike Slip'_
+* [TestApprovalStatus.1.0.0](reference-data/TestApprovalStatus.1.0.0.md) &mdash; _The acceptance status of an instance of a volume well test record_
 * [TestSubType.1.0.0](reference-data/TestSubType.1.0.0.md) &mdash; _Well Barrier Element test sub-types for the barrier component being tested such as Subsea BOP interval test, Surface BOP test, Surface PCE test, Wireline PCE Test_
 * [TestType.1.0.0](reference-data/TestType.1.0.0.md) &mdash; _Well Barrier Element test types_
 * [TrajectoryStationPropertyType.1.0.0](reference-data/TrajectoryStationPropertyType.1.0.0.md) &mdash; _The trajectory station property catalog for e.g. WellboreTrajectory AvailableTrajectoryStationProperties. Similar to LogCurveType the TrajectoryStationPropertyType describes well-known properties (or curves or channels in an array view), which can be accessed via the Wellbore Domain Data Management Services._
@@ -629,6 +645,7 @@ Total number of schemas in this group-type: 404
 * [VerticalMeasurementPath.1.0.1](reference-data/VerticalMeasurementPath.1.0.1.md) &mdash; _The type of distance of a point relative to a defined reference point._ **(PPDM governed)**
 * [VerticalMeasurementSource.1.0.0](reference-data/VerticalMeasurementSource.1.0.0.md) &mdash; _Used to describe the type of vertical measurement sources._
 * [VerticalMeasurementType.1.0.2](reference-data/VerticalMeasurementType.1.0.2.md) &mdash; _A horizontal plane of reference for well depth and elevation measurements._ **(PPDM governed)**
+* [VolumeFlowMeasurementType.1.0.0](reference-data/VolumeFlowMeasurementType.1.0.0.md) &mdash; _The direction of flow into, or out of the entity to which a production value recorded is associatedORHAL : "This table is used to store information for the types of volumes flow . Ex. Open Inventory , Closing Inventory, Production, Injection Disposition."_
 * [WeatherType.1.0.0](reference-data/WeatherType.1.0.0.md) &mdash; _Type of weather observed during the operations reporting period_
 * [WellActivityPhaseType.1.0.0](reference-data/WellActivityPhaseType.1.0.0.md) &mdash; _Key milestones in a well activity program, usually based on the major sections of the well or non well-related work_
 * [WellActivityProgramType.1.0.0](reference-data/WellActivityProgramType.1.0.0.md) &mdash; _Type of well activity program. Can be "Primary" or "Contingency"_
@@ -683,7 +700,7 @@ Total number of schemas in this group-type: 1
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 70
+Total number of schemas in this group-type: 73
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -693,9 +710,11 @@ Total number of schemas in this group-type: 70
 * [ColumnBasedTable.1.2.0](work-product-component/ColumnBasedTable.1.2.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [DataQuality.2.0.0](work-product-component/DataQuality.2.0.0.md) &mdash; _This is used to store the result from a run of a Data Quality Metric Evaluation engine. Captures summary information, such as which rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed results may be associated with a dataset._
 * [Document.1.2.0](work-product-component/Document.1.2.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
+* [DowntimeEvent.1.0.0](work-product-component/DowntimeEvent.1.0.0.md) &mdash; _A downtime event is an event that spans a discrete period that negatively affects the production or processing of hydrocarbon products (e.g. produced oil, processed diesel, etc.) at different levels of the operations (e.g. well, facility, operating unit). The event  information includes a descriptions of the event, why it occurred, etc., and free format comments that further expand on the incident. An associated record recording deferred volumes due to the event may also exist referencing this event._
 * [EarthModelInterpretation.1.2.0](work-product-component/EarthModelInterpretation.1.2.0.md) &mdash; _A single, consistent interpretation of an entire earth model._
 * [FaultInterpretation.1.2.0](work-product-component/FaultInterpretation.1.2.0.md) &mdash; _Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)_
 * [FaultSystem.1.4.0](work-product-component/FaultSystem.1.4.0.md) &mdash; _A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items._
+* [FlowTest.1.0.0](work-product-component/FlowTest.1.0.0.md) &mdash; _A flow measurement captured for a discrete period using a test measurement vessel or other measurement device (well test separator, wellhead MPFM, etc.) to obtain individual flow rates. During the testing period pressure, temperature, and fluid samples may be obtained so that an estimated 24-hour flow rate at standard conditions can be calculated. This theoretical volume will typically be used for hydrocarbon allocation and well surveillance purposes._
 * [FluidBoundaryInterpretation.1.2.0](work-product-component/FluidBoundaryInterpretation.1.2.0.md) &mdash; _FluidBoundary information  associated to Fluid boundary-related objects  (planes, triangulated surfaces)_
 * [FormationIntegrityTest.1.2.0](work-product-component/FormationIntegrityTest.1.2.0.md) &mdash; _A downhole pressure test performed in open hole to measure formation strength._
 * [GenericImage.1.2.0](work-product-component/GenericImage.1.2.0.md) &mdash; _A generic image work-product-component, which associates an image dataset, typically a JPEG, PNG or TIFF file to a master-data or work-product-component item. GenericImage should not be used for geo-referenced images or core images, which have their own dedicated types._
@@ -720,6 +739,7 @@ Total number of schemas in this group-type: 70
 * [PlannedLithology.1.2.0](work-product-component/PlannedLithology.1.2.0.md) &mdash; _Describes the sequence of expected lithologic intervals for the Wellbore_
 * [PPFGDataset.1.2.0](work-product-component/PPFGDataset.1.2.0.md) &mdash; _Pore Pressure and Fracture (Pressure) Gradient (PPFG) data describes the predicted (Pre-drill) and actual (Post-drill) depth-related variations in overburden stress, pore pressure, fracture pressure and minimum principal stress within a wellbore and conveys the range of uncertainty in these values given various plausible geological scenarios. PPFG predictions are fundamental inputs for well design and construction and estimates of pore and fracture pressure are typically provided to the well planning and execution teams._
 * [ProcessedInSAR.1.2.0](work-product-component/ProcessedInSAR.1.2.0.md) &mdash; _Interferometric Synthetic Aperture Radar (InSAR) is a representation of surface or ground deformation from satellite radar image data over time_
+* [ProductionValues.1.0.0](work-product-component/ProductionValues.1.0.0.md) &mdash; _The result of activities or events that result in production metric values, the distinct instances of which reside within the DDMS and/or dataset itself._
 * [ReservoirCompartmentInterpretation.1.2.0](work-product-component/ReservoirCompartmentInterpretation.1.2.0.md) &mdash; _A portion of a reservoir rock which is differentiated laterally from other portions of the same reservoir stratum. This differentiation could be due to being in a different fault block or a different channel or other stratigraphic or structural aspect. A reservoir compartment may or may not be in contact with other reservoir compartments._
 * [ReservoirEstimatedVolumes.1.0.0](work-product-component/ReservoirEstimatedVolumes.1.0.0.md) &mdash; _Details on hydrocarbons estimated in place or estimated ultimate technical recoverables at some reservoir entity level. The scope is given by the related ParentObjectID, which is either a Field, Reservoir or ReservoirSegment._
 * [ReservoirModelScenario.1.0.0](work-product-component/ReservoirModelScenario.1.0.0.md) &mdash; _Represents a comprehensive set of objects – aiming to represent a specific model hypothesis from a real studied reservoir context_

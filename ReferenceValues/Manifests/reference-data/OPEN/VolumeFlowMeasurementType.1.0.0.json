@@ -1,0 +1,57 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeFlowMeasurementType:Production",
+      "kind": "osdu:wks:reference-data--VolumeFlowMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Production",
+        "Code": "Production",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeFlowMeasurementType.1.0.0.xlsx; commit SHA f3febe6f.",
+        "CommitDate": "2024-01-30T08:51:10+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VolumeFlowMeasurementType:Injection",
+      "kind": "osdu:wks:reference-data--VolumeFlowMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Injection",
+        "Code": "Injection",
+        "Source": "Workbook ReferenceValues/Authoring/VolumeFlowMeasurementType.1.0.0.xlsx; commit SHA f3febe6f.",
+        "CommitDate": "2024-01-30T08:51:10+00:00"
+      }
+    }
+  ]
+}

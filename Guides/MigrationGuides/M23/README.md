@@ -6,6 +6,7 @@
 
 ## abstract Group Type
 
+* [Migration from osdu:wks:AbstractPTCondition:1.0.0 &rarr; osdu:wks:AbstractPTCondition:1.1.0](abstract--AbstractPTCondition.1.0.0.md)
 * [Migration from osdu:wks:AbstractSampleProperties:1.0.0 &rarr; osdu:wks:AbstractSampleProperties:1.1.0](abstract--AbstractSampleProperties.1.0.0.md)
 * [Migration from osdu:wks:AbstractWellboreDrillingReason:1.1.0 &rarr; osdu:wks:AbstractWellboreDrillingReason:1.1.1](abstract--AbstractWellboreDrillingReason.1.1.0.md)
 

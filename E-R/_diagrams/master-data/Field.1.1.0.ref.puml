@@ -24,7 +24,7 @@ skinparam class {
 }
 package "Field Referenced-by View" <<rectangle>>
 {
-class "<size:16>Field</size>" as Field <<master-data>>
+class "<size:24>Field</size>" as Field <<master-data>>
 left to right direction
 class "Field" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
@@ -103,9 +103,11 @@ CementJob  →  GeoContexts[].FieldID
 ColumnBasedTable  →  GeoContexts[].FieldID
 DataQuality  →  GeoContexts[].FieldID
 Document  →  GeoContexts[].FieldID
+DowntimeEvent  →  GeoContexts[].FieldID
 EarthModelInterpretation  →  GeoContexts[].FieldID
 FaultInterpretation  →  GeoContexts[].FieldID
 FaultSystem  →  GeoContexts[].FieldID
+FlowTest  →  GeoContexts[].FieldID
 FluidBoundaryInterpretation  →  GeoContexts[].FieldID
 FormationIntegrityTest  →  GeoContexts[].FieldID
 GenericImage  →  GeoContexts[].FieldID
@@ -130,6 +132,7 @@ PPFGDataset  →  GeoContexts[].FieldID
 PersistedCollection  →  GeoContexts[].FieldID
 PlannedLithology  →  GeoContexts[].FieldID
 ProcessedInSAR  →  GeoContexts[].FieldID
+ProductionValues  →  GeoContexts[].FieldID
 ReservoirCompartmentInterpretation  →  GeoContexts[].FieldID
 ReservoirEstimatedVolumes  →  GeoContexts[].FieldID
 ReservoirModelScenario  →  GeoContexts[].FieldID
@@ -175,8 +178,17 @@ WellboreTrajectory  →  GeoContexts[].FieldID
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "DowntimeEvent" <<work-product-component>> {
+ReportingEntityID
+}
+class "FlowTest" <<work-product-component>> {
+ReportingEntityID
+}
 class "GeoLabelSet" <<work-product-component>> {
 LabelledEntityID
+}
+class "ProductionValues" <<work-product-component>> {
+ReportingEntityID
 }
 class "ReservoirEstimatedVolumes" <<work-product-component>> {
 ParentObjectID

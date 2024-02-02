@@ -103,9 +103,11 @@ CementJob  →  GeoContexts[].PlayID
 ColumnBasedTable  →  GeoContexts[].PlayID
 DataQuality  →  GeoContexts[].PlayID
 Document  →  GeoContexts[].PlayID
+DowntimeEvent  →  GeoContexts[].PlayID
 EarthModelInterpretation  →  GeoContexts[].PlayID
 FaultInterpretation  →  GeoContexts[].PlayID
 FaultSystem  →  GeoContexts[].PlayID
+FlowTest  →  GeoContexts[].PlayID
 FluidBoundaryInterpretation  →  GeoContexts[].PlayID
 FormationIntegrityTest  →  GeoContexts[].PlayID
 GenericImage  →  GeoContexts[].PlayID
@@ -130,6 +132,7 @@ PPFGDataset  →  GeoContexts[].PlayID
 PersistedCollection  →  GeoContexts[].PlayID
 PlannedLithology  →  GeoContexts[].PlayID
 ProcessedInSAR  →  GeoContexts[].PlayID
+ProductionValues  →  GeoContexts[].PlayID
 ReservoirCompartmentInterpretation  →  GeoContexts[].PlayID
 ReservoirEstimatedVolumes  →  GeoContexts[].PlayID
 ReservoirModelScenario  →  GeoContexts[].PlayID

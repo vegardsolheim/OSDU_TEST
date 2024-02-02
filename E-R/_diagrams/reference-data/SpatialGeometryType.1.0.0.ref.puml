@@ -130,12 +130,16 @@ DataQuality  →  SpatialArea.SpatialGeometryTypeID
 DataQuality  →  SpatialPoint.SpatialGeometryTypeID
 Document  →  SpatialArea.SpatialGeometryTypeID
 Document  →  SpatialPoint.SpatialGeometryTypeID
+DowntimeEvent  →  SpatialArea.SpatialGeometryTypeID
+DowntimeEvent  →  SpatialPoint.SpatialGeometryTypeID
 EarthModelInterpretation  →  SpatialArea.SpatialGeometryTypeID
 EarthModelInterpretation  →  SpatialPoint.SpatialGeometryTypeID
 FaultInterpretation  →  SpatialArea.SpatialGeometryTypeID
 FaultInterpretation  →  SpatialPoint.SpatialGeometryTypeID
 FaultSystem  →  SpatialArea.SpatialGeometryTypeID
 FaultSystem  →  SpatialPoint.SpatialGeometryTypeID
+FlowTest  →  SpatialArea.SpatialGeometryTypeID
+FlowTest  →  SpatialPoint.SpatialGeometryTypeID
 FluidBoundaryInterpretation  →  SpatialArea.SpatialGeometryTypeID
 FluidBoundaryInterpretation  →  SpatialPoint.SpatialGeometryTypeID
 FormationIntegrityTest  →  SpatialArea.SpatialGeometryTypeID
@@ -184,6 +188,8 @@ PlannedLithology  →  SpatialArea.SpatialGeometryTypeID
 PlannedLithology  →  SpatialPoint.SpatialGeometryTypeID
 ProcessedInSAR  →  SpatialArea.SpatialGeometryTypeID
 ProcessedInSAR  →  SpatialPoint.SpatialGeometryTypeID
+ProductionValues  →  SpatialArea.SpatialGeometryTypeID
+ProductionValues  →  SpatialPoint.SpatialGeometryTypeID
 ReservoirCompartmentInterpretation  →  SpatialArea.SpatialGeometryTypeID
 ReservoirCompartmentInterpretation  →  SpatialPoint.SpatialGeometryTypeID
 ReservoirEstimatedVolumes  →  SpatialArea.SpatialGeometryTypeID

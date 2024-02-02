@@ -174,12 +174,16 @@ DataQuality  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 DataQuality  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 Document  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 Document  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+DowntimeEvent  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+DowntimeEvent  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 EarthModelInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 EarthModelInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 FaultInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 FaultInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 FaultSystem  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 FaultSystem  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+FlowTest  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+FlowTest  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 FluidBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 FluidBoundaryInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 FormationIntegrityTest  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
@@ -228,6 +232,8 @@ PlannedLithology  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSe
 PlannedLithology  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 ProcessedInSAR  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 ProcessedInSAR  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+ProductionValues  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+ProductionValues  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 ReservoirEstimatedVolumes  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID

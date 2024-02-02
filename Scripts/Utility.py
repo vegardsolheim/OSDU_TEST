@@ -3,7 +3,8 @@ import os
 import fnmatch
 import json
 import copy
-import urllib
+from urllib import request
+import ssl
 from typing import Union
 
 from Scripts.Constants import Constants
@@ -232,9 +233,10 @@ class Utility(object):
     def url_retrieve_file(url: str, target_file_path: str):
         n = 0
         msg = ''
+        ssl._create_default_https_context = ssl._create_unverified_context
         while n < 3:
             try:
-                urllib.request.urlretrieve(url, target_file_path)
+                request.urlretrieve(url, target_file_path) #, context=ctx, timeout=10)
                 return
             except Exception as err:
                 msg = str(err)

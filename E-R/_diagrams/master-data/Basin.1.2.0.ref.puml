@@ -103,9 +103,11 @@ CementJob  →  GeoContexts[].BasinID
 ColumnBasedTable  →  GeoContexts[].BasinID
 DataQuality  →  GeoContexts[].BasinID
 Document  →  GeoContexts[].BasinID
+DowntimeEvent  →  GeoContexts[].BasinID
 EarthModelInterpretation  →  GeoContexts[].BasinID
 FaultInterpretation  →  GeoContexts[].BasinID
 FaultSystem  →  GeoContexts[].BasinID
+FlowTest  →  GeoContexts[].BasinID
 FluidBoundaryInterpretation  →  GeoContexts[].BasinID
 FormationIntegrityTest  →  GeoContexts[].BasinID
 GenericImage  →  GeoContexts[].BasinID
@@ -130,6 +132,7 @@ PPFGDataset  →  GeoContexts[].BasinID
 PersistedCollection  →  GeoContexts[].BasinID
 PlannedLithology  →  GeoContexts[].BasinID
 ProcessedInSAR  →  GeoContexts[].BasinID
+ProductionValues  →  GeoContexts[].BasinID
 ReservoirCompartmentInterpretation  →  GeoContexts[].BasinID
 ReservoirEstimatedVolumes  →  GeoContexts[].BasinID
 ReservoirModelScenario  →  GeoContexts[].BasinID

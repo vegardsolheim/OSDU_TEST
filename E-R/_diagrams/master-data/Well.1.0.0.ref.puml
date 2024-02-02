@@ -66,9 +66,6 @@ WellLicense  →  LicenseViolations[].WellID
 }
 package "master-data Entities" as MasterData <<frame>>
 {
-class "DowntimeEvent" <<master-data>> {
-ReportingEntityID
-}
 class "WellActivity" <<master-data>> {
 WellID
 }
@@ -84,6 +81,9 @@ WellID
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "DowntimeEvent" <<work-product-component>> {
+ReportingEntityID
+}
 class "FlowTest" <<work-product-component>> {
 ReportingEntityID
 }
