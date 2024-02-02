@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2024-02-02T10:09:11+00:00 UTC**
+**Youngest commit date for all manifests: 2024-02-02T13:40:20+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -253,7 +253,7 @@ There are some interdependencies between different reference value types, which 
 |PlayType:1.0.0|OPEN|-|14|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Play_Type)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)|&rarr; [PlayType.1.0.0.json](reference-data/OPEN/PlayType.1.0.0.json) [243]|<tt>2023&#8209;10&#8209;19T08:29:50</tt>|
 |PlugType:1.0.1|OPEN|Published|4|`09ebadc9`|Committed|&rarr; [PlugType.1.0.1.xlsx](../Published/PlugType.1.0.1.xlsx)|&rarr; [PlugType.1.0.1.json](reference-data/OPEN/PlugType.1.0.1.json) [244]|<tt>2023&#8209;03&#8209;08T16:54:27</tt>|
 |PorosityMeasurementType:1.0.1|OPEN|-|4|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Porosity_Measurement_Method)|&rarr; [PorosityMeasurementType.1.0.1.json](reference-data/OPEN/PorosityMeasurementType.1.0.1.json) [245]|<tt>2023&#8209;11&#8209;09T08:23:57</tt>|
-|PreferredSchemaVersion:1.0.0|LOCAL|Authoring|565|`bf8ec23b`|Committed|&rarr; [PreferredSchemaVersion.1.0.0.xlsx](../Authoring/PreferredSchemaVersion.1.0.0.xlsx)|&rarr; [PreferredSchemaVersion.1.0.0.json](reference-data/LOCAL/PreferredSchemaVersion.1.0.0.json) [246]|<tt>2024&#8209;01&#8209;25T15:20:00</tt>|
+|PreferredSchemaVersion:1.0.0|LOCAL|Authoring|597|`f7ae09cb`|Committed|&rarr; [PreferredSchemaVersion.1.0.0.xlsx](../Authoring/PreferredSchemaVersion.1.0.0.xlsx)|&rarr; [PreferredSchemaVersion.1.0.0.json](reference-data/LOCAL/PreferredSchemaVersion.1.0.0.json) [246]|<tt>2024&#8209;02&#8209;02T13:40:20</tt>|
 |PressureMeasurementType:1.0.0|OPEN|Published|2|`ad1bf0bf`|Committed|&rarr; [PressureMeasurementType.1.0.0.xlsx](../Published/PressureMeasurementType.1.0.0.xlsx)|&rarr; [PressureMeasurementType.1.0.0.json](reference-data/OPEN/PressureMeasurementType.1.0.0.json) [247]|<tt>2022&#8209;05&#8209;19T13:16:22</tt>|
 |ProcessingParameterType:1.0.0|LOCAL|-|19|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Processing_Parameter_Type)|&rarr; [ProcessingParameterType.1.0.0.json](reference-data/LOCAL/ProcessingParameterType.1.0.0.json) [248]|<tt>2023&#8209;10&#8209;19T08:33:49</tt>|
 |ProductKind:1.0.0|OPEN|Authoring|6|`34349145`|Committed|&rarr; [ProductKind.1.0.0.xlsx](../Authoring/ProductKind.1.0.0.xlsx)|&rarr; [ProductKind.1.0.0.json](reference-data/OPEN/ProductKind.1.0.0.json) [249]|<tt>2024&#8209;01&#8209;29T19:18:55</tt>|
