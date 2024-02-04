@@ -38,7 +38,7 @@ class TagInfo(object):
             self.commit_user = commit_user
             self.commit_sha = commit_sha
             m_prefix = '' if self.major == 0 else f'{self.major}.'
-            if self.minor < 26:  # starting with incremental M23/v0.26.0
+            if self.minor < 26:  # starting with incremental M23.0/v0.26.0
                 self.short_key = f'{major}.{minor}'
                 self.milestone = f'M{m_prefix}{self.minor - 3}'
                 self.sequence_file_name = f'{tag_name}{TagInfo.__FILE_SUFFIX}'

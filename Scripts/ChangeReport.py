@@ -126,7 +126,10 @@ class MigrationGuide(object):
         for read_me in read_mes:
             folder = os.path.basename(os.path.dirname(read_me))
             with contextlib.suppress(ValueError):
-                milestone = int(folder[1:])
+                if '.' in folder:
+                    milestone = float(folder[1:])
+                else:
+                    milestone = int(folder[1:])
                 m_dict[milestone] = os.path.dirname(read_me)
         if m_dict:
             milestones = sorted(m_dict.keys())
@@ -471,7 +474,7 @@ class MigrationGuide(object):
 
     @staticmethod
     def __milestone_readme_header(milestone: str) -> list[str]:
-        return ['<a name="TOC"></a>', '', '[[_TOC_]]', '', f'# Milestone {milestone[1:]} Migration']
+        return ['<a name="TOC"></a>', '', '[[_TOC_]]', '', f'# Milestone {milestone} Migration']
 
     @staticmethod
     def __milestone_readme_footer() -> list[str]:

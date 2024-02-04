@@ -850,7 +850,7 @@ class ReferenceCatalogs(object):
                 l_records = self.__load_catalog(l_path)
                 one_catalog = {}
                 for sys_id_c, c_record in c_records.items():
-                    # Storage in Azure doesn't permit trailing dots; in M23 we removed them
+                    # Storage in Azure doesn't permit trailing dots; in M23.0 we removed them
                     sys_id = sys_id_c[:-1] if sys_id_c.endswith('.') else sys_id_c
                     if sys_id not in l_records:
                         missing = one_catalog.get(self.DROPPED, {self.COUNT: 0, values: []})
