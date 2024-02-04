@@ -10,7 +10,7 @@ These classifications are utilized to categorize ratings based on their intended
 It’s important to note that these classifications are not designed for use when describing data or interpretations through statistical or data distribution analysis. Furthermore, they are intended to be distinct from data assurance, which strives for a more objective and confident position, typically adhering to standard operating procedures or control and assurance frameworks.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SubjectiveClassificationRating:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.26.0
+* First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SubjectiveClassificationRating.1.0.0.xlsx](../../ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx)

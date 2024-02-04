@@ -12,7 +12,7 @@ ColumnBasedTableType holds the values for the various possible and non exhaustiv
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--ColumnBasedTableType:1.1.0`](ColumnBasedTableType.1.1.0.md)
-* **Migration Guide (M23)** [`osdu:wks:reference-data--ColumnBasedTableType:1.0.0` &rarr; `osdu:wks:reference-data--ColumnBasedTableType:1.1.0`](../../Guides/MigrationGuides/M23/reference-data--ColumnBasedTableType.1.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--ColumnBasedTableType:1.0.0` &rarr; `osdu:wks:reference-data--ColumnBasedTableType:1.1.0`](../../Guides/MigrationGuides/M23.0/reference-data--ColumnBasedTableType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ColumnBasedTableType.1.0.0.xlsx](../../Proposals/reference-data/schema-ColumnBasedTableType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ColumnBasedTableType.1.0.0.json](../../Authoring/reference-data/ColumnBasedTableType.1.0.0.json)
 * Link to &rarr; [Generated Schema ColumnBasedTableType.1.0.0.json](../../Generated/reference-data/ColumnBasedTableType.1.0.0.json)

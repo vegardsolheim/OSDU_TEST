@@ -8,7 +8,7 @@
 Describes the interim or final stages of movement, or use, of product within the value stream.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DispositionType:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.26.0
+* First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [DispositionType.1.0.0.xlsx](../../ReferenceValues/Authoring/DispositionType.1.0.0.xlsx)

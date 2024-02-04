@@ -11,7 +11,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 * First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--Wellbore:1.5.1`](Wellbore.1.5.1.md)
-* **Migration Guide (M23)** [`osdu:wks:master-data--Wellbore:1.5.0` &rarr; `osdu:wks:master-data--Wellbore:1.5.1`](../../Guides/MigrationGuides/M23/master-data--Wellbore.1.5.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:master-data--Wellbore:1.5.0` &rarr; `osdu:wks:master-data--Wellbore:1.5.1`](../../Guides/MigrationGuides/M23.0/master-data--Wellbore.1.5.0.md)
 * **Migration Guide (M21)** [`osdu:wks:master-data--Wellbore:1.4.0` &rarr; `osdu:wks:master-data--Wellbore:1.5.0`](../../Guides/MigrationGuides/M21/master-data--Wellbore.1.4.0.md)
 * Link to &rarr; Proposal workbook [Wellbore.1.5.0.xlsx](../../Proposals/master-data/Wellbore.1.5.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Wellbore.1.5.0.json](../../Authoring/master-data/Wellbore.1.5.0.json)

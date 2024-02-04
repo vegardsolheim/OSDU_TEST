@@ -8,7 +8,7 @@
 The GeoLabelSet acts as an object for collecting consolidated geological properties or information related to a labelled master entity, which could be a Reservoir, Reservoir Segment, Field, Prospect, etc. Individual labels are name-value pairs categorised by a GeoLabelType which allows for specifying characteristics such as: the average porosity of a Reservoir as 20%, the average initial reservoir pressure for Reservoir Segment as at 8000 psi, or identifying the predominant depositional environment of a Field as “marine shallow”. The content may have been identified through various methods, including measurement, interpretation, estimation, data collection from reports, delivered data packages, data mining etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--GeoLabelSet:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.26.0
+* First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [GeoLabelSet.1.0.0.xlsx](../../Proposals/work-product-component/GeoLabelSet.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GeoLabelSet.1.0.0.json](../../Authoring/work-product-component/GeoLabelSet.1.0.0.json)

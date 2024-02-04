@@ -12,7 +12,7 @@ The role of a facet, e.g. maximum threshold, cumulative, surface condition, rese
 * Governance Authorities: Energistics, OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [FacetRole.1.1.0.xlsx](../../ReferenceValues/Published/FacetRole.1.1.0.xlsx)
-* **Migration Guide (M23)** [`osdu:wks:reference-data--FacetRole:1.1.0`](../../Guides/MigrationGuides/M23/reference-data--FacetRole.1.1.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--FacetRole:1.1.0`](../../Guides/MigrationGuides/M23.0/reference-data--FacetRole.1.1.0.md)
 * **Migration Guide (M21)** [`osdu:wks:reference-data--FacetRole:1.0.0` &rarr; `osdu:wks:reference-data--FacetRole:1.1.0`](../../Guides/MigrationGuides/M21/reference-data--FacetRole.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-FacetRole.1.1.0.xlsx](../../Proposals/reference-data/schema-FacetRole.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FacetRole.1.1.0.json](../../Authoring/reference-data/FacetRole.1.1.0.json)

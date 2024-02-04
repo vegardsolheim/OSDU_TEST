@@ -8,7 +8,7 @@
 The record of a technical or business decision capturing the context of the decision.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--BusinessDecision:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.26.0
+* First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [BusinessDecision.1.0.0.xlsx](../../Proposals/master-data/BusinessDecision.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BusinessDecision.1.0.0.json](../../Authoring/master-data/BusinessDecision.1.0.0.json)

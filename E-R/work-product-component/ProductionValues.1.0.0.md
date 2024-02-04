@@ -8,7 +8,7 @@
 The result of activities or events that result in production metric values, the distinct instances of which reside within the DDMS and/or dataset itself.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--ProductionValues:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.26.0
+* First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [ProductionValues.1.0.0.xlsx](../../Proposals/work-product-component/ProductionValues.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ProductionValues.1.0.0.json](../../Authoring/work-product-component/ProductionValues.1.0.0.json)

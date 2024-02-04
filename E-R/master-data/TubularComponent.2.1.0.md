@@ -8,9 +8,9 @@
 Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--TubularComponent:2.1.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.26.0
+* First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
-* **Migration Guide (M23)** [`osdu:wks:master-data--TubularComponent:2.0.0` &rarr; `osdu:wks:master-data--TubularComponent:2.1.0`](../../Guides/MigrationGuides/M23/master-data--TubularComponent.2.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:master-data--TubularComponent:2.0.0` &rarr; `osdu:wks:master-data--TubularComponent:2.1.0`](../../Guides/MigrationGuides/M23.0/master-data--TubularComponent.2.0.0.md)
 * Link to &rarr; Proposal workbook [TubularComponent.2.1.0.xlsx](../../Proposals/master-data/TubularComponent.2.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularComponent.2.1.0.json](../../Authoring/master-data/TubularComponent.2.1.0.json)
 * Link to &rarr; [Generated Schema TubularComponent.2.1.0.json](../../Generated/master-data/TubularComponent.2.1.0.json)

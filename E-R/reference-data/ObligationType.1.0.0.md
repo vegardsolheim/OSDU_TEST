@@ -11,7 +11,7 @@ An article or clause [OSDU calls this Obligation Type] that introduces a conditi
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: LOCAL
-* **Migration Guide (M23)** [`osdu:wks:reference-data--ObligationType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--ObligationType.1.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--ObligationType:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--ObligationType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--ObligationType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--ObligationType.1.0.0.md)
 * Link to &rarr; [Authoring Schema ObligationType.1.0.0.json](../../Authoring/reference-data/ObligationType.1.0.0.json)
 * Link to &rarr; [Generated Schema ObligationType.1.0.0.json](../../Generated/reference-data/ObligationType.1.0.0.json)
