@@ -8,11 +8,11 @@
 A set of data quality rules to assess specific aspects of the trustworthiness of data. It can aggregate references to individual DataQualityRule records as well as other DataQualityRuleSet  records. It is not permitted to create cyclic references.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DataQualityRuleSet:1.0.1`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: SomeAuthority
 * Reference value type, governance model: LOCAL
 * Reference value workbook [DataQualityRuleSet.1.0.1.xlsx](../../ReferenceValues/Published/DataQualityRuleSet.1.0.1.xlsx)
-* **Migration Guide (M23)** [`osdu:wks:reference-data--DataQualityRuleSet:1.0.0` &rarr; `osdu:wks:reference-data--DataQualityRuleSet:1.0.1`](../../Guides/MigrationGuides/M23/reference-data--DataQualityRuleSet.1.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--DataQualityRuleSet:1.0.0` &rarr; `osdu:wks:reference-data--DataQualityRuleSet:1.0.1`](../../Guides/MigrationGuides/M23.0/reference-data--DataQualityRuleSet.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-DataQualityRuleSet.1.0.1.xlsx](../../Proposals/reference-data/schema-DataQualityRuleSet.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DataQualityRuleSet.1.0.1.json](../../Authoring/reference-data/DataQualityRuleSet.1.0.1.json)
 * Link to &rarr; [Generated Schema DataQualityRuleSet.1.0.1.json](../../Generated/reference-data/DataQualityRuleSet.1.0.1.json)

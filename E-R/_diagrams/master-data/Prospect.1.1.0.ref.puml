@@ -38,6 +38,7 @@ BHARun  →  GeoContexts[].ProspectID
 Basin  →  GeoContexts[].ProspectID
 BoundaryFeature  →  GeoContexts[].ProspectID
 BusinessAssociate  →  GeoContexts[].ProspectID
+BusinessDecision  →  GeoContexts[].ProspectID
 CasingDesign  →  GeoContexts[].ProspectID
 ConnectedSourceDataJob  →  GeoContexts[].ProspectID
 ConnectedSourceRegistryEntry  →  GeoContexts[].ProspectID
@@ -102,9 +103,11 @@ CementJob  →  GeoContexts[].ProspectID
 ColumnBasedTable  →  GeoContexts[].ProspectID
 DataQuality  →  GeoContexts[].ProspectID
 Document  →  GeoContexts[].ProspectID
+DowntimeEvent  →  GeoContexts[].ProspectID
 EarthModelInterpretation  →  GeoContexts[].ProspectID
 FaultInterpretation  →  GeoContexts[].ProspectID
 FaultSystem  →  GeoContexts[].ProspectID
+FlowTest  →  GeoContexts[].ProspectID
 FluidBoundaryInterpretation  →  GeoContexts[].ProspectID
 FormationIntegrityTest  →  GeoContexts[].ProspectID
 GenericImage  →  GeoContexts[].ProspectID
@@ -129,6 +132,7 @@ PPFGDataset  →  GeoContexts[].ProspectID
 PersistedCollection  →  GeoContexts[].ProspectID
 PlannedLithology  →  GeoContexts[].ProspectID
 ProcessedInSAR  →  GeoContexts[].ProspectID
+ProductionValues  →  GeoContexts[].ProspectID
 ReservoirCompartmentInterpretation  →  GeoContexts[].ProspectID
 ReservoirEstimatedVolumes  →  GeoContexts[].ProspectID
 ReservoirModelScenario  →  GeoContexts[].ProspectID

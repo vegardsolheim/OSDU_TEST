@@ -78,6 +78,7 @@ abfd
 abfr
 abhc
 abnd
+abrasives
 absc
 absor
 absoravg
@@ -2407,6 +2408,7 @@ constructandlinereservepits
 constructcellar
 constructenvironmentalberms
 constructional
+contam
 contbi
 contourite
 contourites
@@ -3110,6 +3112,7 @@ ddvolsrc
 ddx
 ddy
 deadtime
+debasis
 debias
 debonding
 debrites
@@ -3140,6 +3143,7 @@ decipascal
 decipoise
 decisecond
 decisiemens
+decisionprofessionals
 decitesla
 decivolt
 deciwatt
@@ -4410,6 +4414,7 @@ epwa
 eqlz
 eqmw
 eqn
+eqp
 equalising
 equilibrated
 equilibration
@@ -5074,9 +5079,12 @@ flojet
 florate
 florateavg
 flosetpnt
+flowback
+flowbacks
 flowin
 flowindex
 flowline
+flowlines
 flowmeter
 flowmeters
 flowout
@@ -5286,6 +5294,7 @@ fpu
 fpv
 fpxx
 fq
+fqtd
 fr
 frac
 fractionated
@@ -5500,6 +5509,7 @@ fx
 fxod
 fxodgt
 fxodimg
+fytd
 fz
 fzc
 fzcdl
@@ -6963,7 +6973,9 @@ instantiated
 instantiations
 insulance
 int32
+integ
 integrals
+integrators
 inteq
 interbedded
 interbeds
@@ -6994,6 +7006,7 @@ intg
 intid
 intraclast
 intracratonic
+intrafacility
 intramontane
 intrasediment
 intraslope
@@ -8313,6 +8326,7 @@ mgf
 mgff
 mgl
 mgmk
+mgmt
 mgn
 mgopt
 mgr
@@ -8586,6 +8600,7 @@ moldova
 moldovan
 molm
 molodensky
+mols
 monatomic
 monazite
 monel
@@ -8626,6 +8641,7 @@ mpdbp
 mpdi
 mpdp
 mperm
+mpfm
 mph
 mphe
 mphea
@@ -8760,6 +8776,7 @@ mspf
 mspi
 mspp
 msps
+msr
 mss
 mssp
 mssv
@@ -8784,6 +8801,7 @@ mtbvmcx
 mtbwcx
 mtcbwcx
 mtcbwline
+mtd
 mtdistcx
 mtem
 mtep
@@ -8859,6 +8877,7 @@ multiplexed
 multiplexer
 multiplicative
 multiprobe
+multirate
 multishot
 multistrand
 mup
@@ -9158,6 +9177,7 @@ neumn
 neumx
 neut
 nevis
+newinstall
 newlocationacceptance
 newx
 newz
@@ -9640,6 +9660,7 @@ ooid
 ooilitic
 opb
 opc
+opec
 opendownholeisolationvalve
 opengroup
 openhole
@@ -10341,7 +10362,9 @@ plpr
 plql
 pls
 plsu
+plt
 plugback
+plung
 plurinational
 plusdensity
 plusn
@@ -10712,9 +10735,11 @@ pressuretestcasingpatch
 pressuretestchristmastree
 pressuretestsurfaceequipment
 prestack
+presv
 pretensioned
 pretest
 pretests
+prev
 preventions
 previsional
 prew
@@ -10871,6 +10896,7 @@ psum
 psup
 psur
 psus
+psv
 psw
 pswc
 psx
@@ -11905,6 +11931,7 @@ regex
 regr
 reigber
 reim
+reinjected
 relaxivity
 releasecrossflowtool
 releaselinerhangerrunningtool
@@ -12138,6 +12165,7 @@ ricx
 ricxc
 ricxr
 riel
+riely
 rigacceptance
 rigdown
 rigdownaftercasingrun
@@ -12660,6 +12688,7 @@ rsts
 rstt
 rsv
 rsvl
+rsvr
 rsw
 rswa
 rswb
@@ -12951,6 +12980,7 @@ sandbian
 sandface
 sandflat
 sandflats
+sandfree
 sandreg
 sandres
 sandsheet
@@ -12990,6 +13020,7 @@ satb
 satc
 satdensity
 satdev
+satell
 satf
 satg
 satn
@@ -13568,6 +13599,7 @@ siltstones
 silu
 silv
 silverjet
+simops
 sincl
 sinemurian
 singlestringcompletionrunotheractivities
@@ -14114,6 +14146,7 @@ ssptim
 ssr
 ssrh
 ssrr
+ssscv
 sssp
 ssspm
 sssv
@@ -14279,6 +14312,7 @@ strl
 strn
 strr
 strs
+struct
 structureless
 strvd
 strvp
@@ -14384,6 +14418,7 @@ svlvpos
 svlvsta
 svno
 svol
+svp
 svy
 sw
 swaco
@@ -15567,6 +15602,7 @@ undl
 undn
 undrilled
 undx
+unecon
 unevaluated
 unflagged
 unfr
@@ -15652,6 +15688,7 @@ uprpresvolt
 uprs
 upsd
 upsi
+upsize
 upsx
 upthrown
 upuf
@@ -16393,6 +16430,7 @@ wtbh
 wtbhhr
 wtcl
 wtcyc
+wtd
 wtemp
 wtep
 wtfl
@@ -16690,6 +16728,7 @@ ysbp
 ysh
 ysi
 ysl
+ytd
 ytem
 ytho
 yti

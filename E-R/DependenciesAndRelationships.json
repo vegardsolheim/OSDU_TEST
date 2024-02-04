@@ -727,6 +727,61 @@
       }
     ]
   },
+  "abstract--AbstractDecisionQualityElement.1.0.0": {
+    "dependencies": [
+      "AbstractRemark.1.0.0"
+    ],
+    "entity_name": "AbstractDecisionQualityElement",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractDecisionQualityElement:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "EvidenceDocumentID",
+        "targetEntity": "Document",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EvidenceDataCollectionID",
+        "targetEntity": "PersistedCollection",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "AssessmentID",
+        "targetEntity": "AssessedDecisionQuality",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "abstract--AbstractDowntimeContext.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractDowntimeContext",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractDowntimeContext:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "DowntimeEventID",
+        "targetEntity": "DowntimeEvent",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ]
+  },
   "abstract--AbstractFacet.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractFacet",
@@ -1966,7 +2021,18 @@
     "group": "abstract",
     "inherited_from": [],
     "kind": "osdu:wks:AbstractPTCondition:1.0.0",
-    "relations": []
+    "relations": [],
+    "superseded_by": "abstract--AbstractPTCondition.1.1.0",
+    "superseded_by_latest": "abstract--AbstractPTCondition.1.1.0"
+  },
+  "abstract--AbstractPTCondition.1.1.0": {
+    "dependencies": [],
+    "entity_name": "AbstractPTCondition",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractPTCondition:1.1.0",
+    "relations": [],
+    "superseded_by_latest": "abstract--AbstractPTCondition.1.1.0"
   },
   "abstract--AbstractPersistableReference.1.0.0": {
     "dependencies": [],
@@ -3051,6 +3117,31 @@
       }
     ],
     "superseded_by_latest": "abstract--AbstractTechnicalAssurance.1.2.0"
+  },
+  "abstract--AbstractTrigger.1.0.0": {
+    "dependencies": [
+      "AbstractRemark.1.0.0"
+    ],
+    "entity_name": "AbstractTrigger",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractTrigger:1.0.0",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "WorkflowIDs[]",
+        "targetEntity": "ActivityTemplate",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
   },
   "abstract--AbstractUnstructuredColumnLayerGridPatch.1.0.0": {
     "dependencies": [
@@ -7526,6 +7617,172 @@
         "name": "SuccessorID",
         "targetEntity": "BusinessAssociate",
         "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "master-data--BusinessDecision.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0",
+      "AbstractProject.1.0.0",
+      "AbstractProjectActivity.1.2.0",
+      "AbstractContactUserProfile.1.0.0",
+      "AbstractDecisionQualityElement.1.0.0",
+      "AbstractTrigger.1.0.0",
+      "AbstractRemark.1.0.0"
+    ],
+    "entity_name": "BusinessDecision",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
+      },
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.2.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:master-data--BusinessDecision:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "RiskAssessmentDocument",
+        "targetEntity": "Document",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "RiskIDs[]",
+        "targetEntity": "Risk",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ApprovalStatusID",
+        "targetEntity": "DecisionApprovalStatus",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DecisionLevelID",
+        "targetEntity": "DecisionLevel",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Contributors[]",
+        "targetEntity": "AbstractContactUserProfile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "DecisionOwners[]",
+        "targetEntity": "AbstractContactUserProfile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "DecisionMakers[]",
+        "targetEntity": "AbstractContactUserProfile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "AppropriateFrame",
+        "targetEntity": "AbstractDecisionQualityElement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Triggers[]",
+        "targetEntity": "AbstractTrigger.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DoableAlternatives[].allOf",
+        "targetEntity": "AbstractDecisionQualityElement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "InformationReliability",
+        "targetEntity": "AbstractDecisionQualityElement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "TradeOffAnalysis",
+        "targetEntity": "AbstractDecisionQualityElement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReasoningCorrectness",
+        "targetEntity": "AbstractDecisionQualityElement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "CommitmentToAction",
+        "targetEntity": "AbstractDecisionQualityElement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Triggers[]",
+        "targetEntity": "AbstractTrigger.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "PriorActivityIDs[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "any-group-type",
         "type": "relation"
       }
     ]
@@ -20195,6 +20452,29 @@
       }
     ]
   },
+  "reference-data--AmendReason.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "AmendReason",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--AmendReason:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--AnisotropyType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -20300,6 +20580,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--ArtificialLiftType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--AssessedDecisionQuality.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "AssessedDecisionQuality",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--AssessedDecisionQuality:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -22460,6 +22763,52 @@
       }
     ]
   },
+  "reference-data--DecisionApprovalStatus.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DecisionApprovalStatus",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DecisionApprovalStatus:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--DecisionLevel.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DecisionLevel",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DecisionLevel:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--DepositionGeometryType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -22635,6 +22984,29 @@
       }
     ]
   },
+  "reference-data--DispositionType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DispositionType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DispositionType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--DocumentType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -22681,6 +23053,128 @@
       }
     ]
   },
+  "reference-data--DownTimeType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DownTimeType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DownTimeType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--DowntimeComponentType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DowntimeComponentType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DowntimeComponentType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--DowntimeEventStatus.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DowntimeEventStatus",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DowntimeEventStatus:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--DowntimeReasonDetailType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DowntimeReasonDetailType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DowntimeReasonDetailType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--DowntimeReasonType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DowntimeReasonType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DowntimeReasonType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "DowntimeComponentIDs[]",
+        "targetEntity": "DowntimeComponentType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "reference-data--DrillingActivityClassType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -22717,6 +23211,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--DrillingReasonType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--DurationContext.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DurationContext",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DurationContext:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -23140,6 +23657,60 @@
       }
     ],
     "kind": "osdu:wks:reference-data--FeatureType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--FlowTestMeasurementType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0",
+      "AbstractPropertyType.1.0.0"
+    ],
+    "entity_name": "FlowTestMeasurementType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--FlowTestMeasurementType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "PropertyType",
+        "targetEntity": "AbstractPropertyType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--FlowTestType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "FlowTestType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--FlowTestType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -26456,6 +27027,60 @@
       }
     ]
   },
+  "reference-data--ProductKind.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ProductKind",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ProductKind:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--ProductionPropertyType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0",
+      "AbstractPropertyType.1.0.0"
+    ],
+    "entity_name": "ProductionPropertyType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ProductionPropertyType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "PropertyType",
+        "targetEntity": "AbstractPropertyType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--ProjectRole.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -26943,6 +27568,29 @@
       }
     ]
   },
+  "reference-data--QuantityMethod.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "QuantityMethod",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--QuantityMethod:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--ReasonTripType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -26992,6 +27640,29 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceValueUpgrade.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--ReportingPeriod.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ReportingPeriod",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ReportingPeriod:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -29621,6 +30292,29 @@
       }
     ]
   },
+  "reference-data--TestApprovalStatus.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "TestApprovalStatus",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--TestApprovalStatus:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--TestSubType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -30529,6 +31223,29 @@
       }
     ],
     "superseded_by_latest": "reference-data--VerticalMeasurementType.1.0.2"
+  },
+  "reference-data--VolumeFlowMeasurementType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "VolumeFlowMeasurementType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--VolumeFlowMeasurementType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
   },
   "reference-data--WeatherType.1.0.0": {
     "dependencies": [
@@ -33566,6 +34283,128 @@
     ],
     "superseded_by_latest": "work-product-component--Document.1.2.0"
   },
+  "work-product-component--DowntimeEvent.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0"
+    ],
+    "entity_name": "DowntimeEvent",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--DowntimeEvent:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "Field",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "Reservoir",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "ReservoirSegment",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "IsolatedInterval",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "WellboreOpening",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DowntimeComponentID",
+        "targetEntity": "DowntimeComponentType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DowntimeReasonID",
+        "targetEntity": "DowntimeReasonType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DowntimeReasonDetailID",
+        "targetEntity": "DowntimeReasonDetailType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentDowntimeEventID",
+        "targetEntity": "DowntimeEvent",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DownTimeTypeID",
+        "targetEntity": "DownTimeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EventStatusID",
+        "targetEntity": "DowntimeEventStatus",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "work-product-component--EarthModelInterpretation.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
@@ -34792,6 +35631,150 @@
       }
     ],
     "superseded_by_latest": "work-product-component--FaultSystem.1.4.0"
+  },
+  "work-product-component--FlowTest.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractPTCondition.1.1.0"
+    ],
+    "entity_name": "FlowTest",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--FlowTest:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "Field",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "Reservoir",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "ReservoirSegment",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "IsolatedInterval",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "WellboreOpening",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TestApprovalStatusID",
+        "targetEntity": "TestApprovalStatus",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FlowTestTypeID",
+        "targetEntity": "FlowTestType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TestedByID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Disposition",
+        "targetEntity": "DispositionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "TestMeasurementIDs[]",
+        "targetEntity": "FlowTestMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "TestVariableIDs[]",
+        "targetEntity": "FlowTestMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "VolumeFlowMeasurementTypeIDs[]",
+        "targetEntity": "VolumeFlowMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ProductIDs[]",
+        "targetEntity": "ProductKind",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "MeasurementConditions",
+        "targetEntity": "AbstractPTCondition.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
   },
   "work-product-component--FluidBoundaryInterpretation.1.0.0": {
     "dependencies": [
@@ -39927,6 +40910,173 @@
       }
     ],
     "superseded_by_latest": "work-product-component--ProcessedInSAR.1.2.0"
+  },
+  "work-product-component--ProductionValues.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractDowntimeContext.1.0.0",
+      "AbstractPTCondition.1.1.0",
+      "AbstractColumnBasedTable.1.1.0"
+    ],
+    "entity_name": "ProductionValues",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--ProductionValues:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "Field",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "Reservoir",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "ReservoirSegment",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "IsolatedInterval",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReportingEntityID",
+        "targetEntity": "WellboreOpening",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "NominalPeriodIDs[]",
+        "targetEntity": "ReportingPeriod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "QuantityMethodIDs[]",
+        "targetEntity": "QuantityMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DurationContextIDs[]",
+        "targetEntity": "DurationContext",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "PropertyIDs[]",
+        "targetEntity": "ProductionPropertyType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ProductIDs[]",
+        "targetEntity": "ProductKind",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "VolumeFlowMeasurementTypeIDs[]",
+        "targetEntity": "VolumeFlowMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DispositionIDs[]",
+        "targetEntity": "DispositionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ValueContexts[]",
+        "targetEntity": "AbstractDowntimeContext.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReservoirModelScenarioID",
+        "targetEntity": "ReservoirModelScenario",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AmendReasonID",
+        "targetEntity": "AmendReason",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "MeasurementConditions",
+        "targetEntity": "AbstractPTCondition.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ProductionValuesObservationDescription",
+        "targetEntity": "AbstractColumnBasedTable.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
   },
   "work-product-component--ReservoirCompartmentInterpretation.1.0.0": {
     "dependencies": [

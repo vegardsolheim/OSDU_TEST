@@ -1,4 +1,4 @@
-<a name="TOC"></a> Previous Chapter: [13 Earth Modelling (Static Subsurface Model Data, Geomodelling)](13-EarthModelling.md)
+<a name="TOC"></a> Previous Chapter: [15 Production](15-Production.md)
 
 # Appendix A References
 
@@ -14,7 +14,7 @@ The following documents are referenced in this Guide.
   to: https://www.iogp.org/bookstore/product/ogp-p611-seismic-bin-grid-data-exchange-format/
 - **SEGY Rev 0 Digital Tape Format**; refer
   to: https://seg.org/Portals/0/SEG/News%20and%20Resources/Technical%20Standards/seg_y_rev0.pdf
-- **SEG-Y revision 2.0 Data Exchange format**; 
+- **SEG-Y revision 2.0 Data Exchange format**;
   refer to https://seg.org/Portals/0/SEG/News%20and%20Resources/Technical%20Standards/seg_y_rev2_0-mar2017.pdf
 - Semantic Versioning, https://semver.org
 

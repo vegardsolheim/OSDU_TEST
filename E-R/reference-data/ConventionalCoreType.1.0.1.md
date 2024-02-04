@@ -11,7 +11,7 @@ An interval of rock core extracted from the bottom of a wellbore.
 * First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* **Migration Guide (M23)** [`osdu:wks:reference-data--ConventionalCoreType:1.0.1`](../../Guides/MigrationGuides/M23/reference-data--ConventionalCoreType.1.0.1.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--ConventionalCoreType:1.0.1`](../../Guides/MigrationGuides/M23.0/reference-data--ConventionalCoreType.1.0.1.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--ConventionalCoreType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--ConventionalCoreType.1.0.1.md)
 * **Migration Guide (M16)** [`osdu:wks:reference-data--ConventionalCoreType:1.0.0` &rarr; `osdu:wks:reference-data--ConventionalCoreType:1.0.1`](../../Guides/MigrationGuides/M16/ConventionalCoreType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ConventionalCoreType.1.0.1.xlsx](../../Proposals/reference-data/schema-ConventionalCoreType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

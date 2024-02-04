@@ -11,7 +11,7 @@ A number to express the proximity of a measurement to the true value.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* **Migration Guide (M23)** [`osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--QuantitativeAccuracyBand.1.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--QuantitativeAccuracyBand.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--QuantitativeAccuracyBand.1.0.0.md)
 * **Migration Guide (M18)** [`osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`](../../Guides/MigrationGuides/M18/QuantitativeAccuracyBand.1.0.0.md)
 * Link to &rarr; [Authoring Schema QuantitativeAccuracyBand.1.0.0.json](../../Authoring/reference-data/QuantitativeAccuracyBand.1.0.0.json)

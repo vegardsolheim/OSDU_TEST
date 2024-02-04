@@ -11,7 +11,7 @@ The kind of elastic wave resulting from a seismic energy impulse.
 * First deployed with milestone M13, tag v0.16.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* **Migration Guide (M23)** [`osdu:wks:reference-data--SeismicWaveType:1.0.1`](../../Guides/MigrationGuides/M23/reference-data--SeismicWaveType.1.0.1.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--SeismicWaveType:1.0.1`](../../Guides/MigrationGuides/M23.0/reference-data--SeismicWaveType.1.0.1.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--SeismicWaveType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--SeismicWaveType.1.0.1.md)
 * **Migration Guide (M13)** [`osdu:wks:reference-data--SeismicWaveType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicWaveType:1.0.1`](../../Guides/MigrationGuides/M13/SeismicWaveType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicWaveType.1.0.1.json](../../Authoring/reference-data/SeismicWaveType.1.0.1.json)

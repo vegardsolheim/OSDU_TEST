@@ -8,7 +8,7 @@
 A classification of hydrocarbon seals based on their geological characteristics and sealing mechanisms. A hydrocarbon seal is a geological barrier that prevents the upward migration of hydrocarbons (such as oil and gas) from a subsurface reservoir.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--HydrocarbonSealType:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [HydrocarbonSealType.1.0.0.xlsx](../../ReferenceValues/Authoring/HydrocarbonSealType.1.0.0.xlsx)

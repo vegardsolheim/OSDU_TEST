@@ -43,6 +43,7 @@ BHARun  →  GeoContexts[].GeoPoliticalEntityID
 Basin  →  GeoContexts[].GeoPoliticalEntityID
 BoundaryFeature  →  GeoContexts[].GeoPoliticalEntityID
 BusinessAssociate  →  GeoContexts[].GeoPoliticalEntityID
+BusinessDecision  →  GeoContexts[].GeoPoliticalEntityID
 CasingDesign  →  GeoContexts[].GeoPoliticalEntityID
 ConnectedSourceDataJob  →  GeoContexts[].GeoPoliticalEntityID
 ConnectedSourceRegistryEntry  →  GeoContexts[].GeoPoliticalEntityID
@@ -107,9 +108,11 @@ CementJob  →  GeoContexts[].GeoPoliticalEntityID
 ColumnBasedTable  →  GeoContexts[].GeoPoliticalEntityID
 DataQuality  →  GeoContexts[].GeoPoliticalEntityID
 Document  →  GeoContexts[].GeoPoliticalEntityID
+DowntimeEvent  →  GeoContexts[].GeoPoliticalEntityID
 EarthModelInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 FaultInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 FaultSystem  →  GeoContexts[].GeoPoliticalEntityID
+FlowTest  →  GeoContexts[].GeoPoliticalEntityID
 FluidBoundaryInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 FormationIntegrityTest  →  GeoContexts[].GeoPoliticalEntityID
 GenericImage  →  GeoContexts[].GeoPoliticalEntityID
@@ -134,6 +137,7 @@ PPFGDataset  →  GeoContexts[].GeoPoliticalEntityID
 PersistedCollection  →  GeoContexts[].GeoPoliticalEntityID
 PlannedLithology  →  GeoContexts[].GeoPoliticalEntityID
 ProcessedInSAR  →  GeoContexts[].GeoPoliticalEntityID
+ProductionValues  →  GeoContexts[].GeoPoliticalEntityID
 ReservoirCompartmentInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 ReservoirEstimatedVolumes  →  GeoContexts[].GeoPoliticalEntityID
 ReservoirModelScenario  →  GeoContexts[].GeoPoliticalEntityID

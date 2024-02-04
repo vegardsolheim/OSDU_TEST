@@ -42,6 +42,7 @@ BHARun  →  SpatialLocation.QuantitativeAccuracyBandID
 Basin  →  SpatialLocation.QuantitativeAccuracyBandID
 BoundaryFeature  →  SpatialLocation.QuantitativeAccuracyBandID
 BusinessAssociate  →  SpatialLocation.QuantitativeAccuracyBandID
+BusinessDecision  →  SpatialLocation.QuantitativeAccuracyBandID
 CasingDesign  →  SpatialLocation.QuantitativeAccuracyBandID
 ConnectedSourceDataJob  →  SpatialLocation.QuantitativeAccuracyBandID
 ConnectedSourceRegistryEntry  →  SpatialLocation.QuantitativeAccuracyBandID
@@ -129,12 +130,16 @@ DataQuality  →  SpatialArea.QuantitativeAccuracyBandID
 DataQuality  →  SpatialPoint.QuantitativeAccuracyBandID
 Document  →  SpatialArea.QuantitativeAccuracyBandID
 Document  →  SpatialPoint.QuantitativeAccuracyBandID
+DowntimeEvent  →  SpatialArea.QuantitativeAccuracyBandID
+DowntimeEvent  →  SpatialPoint.QuantitativeAccuracyBandID
 EarthModelInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
 EarthModelInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
 FaultInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
 FaultInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
 FaultSystem  →  SpatialArea.QuantitativeAccuracyBandID
 FaultSystem  →  SpatialPoint.QuantitativeAccuracyBandID
+FlowTest  →  SpatialArea.QuantitativeAccuracyBandID
+FlowTest  →  SpatialPoint.QuantitativeAccuracyBandID
 FluidBoundaryInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
 FluidBoundaryInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
 FormationIntegrityTest  →  SpatialArea.QuantitativeAccuracyBandID
@@ -183,6 +188,8 @@ PlannedLithology  →  SpatialArea.QuantitativeAccuracyBandID
 PlannedLithology  →  SpatialPoint.QuantitativeAccuracyBandID
 ProcessedInSAR  →  SpatialArea.QuantitativeAccuracyBandID
 ProcessedInSAR  →  SpatialPoint.QuantitativeAccuracyBandID
+ProductionValues  →  SpatialArea.QuantitativeAccuracyBandID
+ProductionValues  →  SpatialPoint.QuantitativeAccuracyBandID
 ReservoirCompartmentInterpretation  →  SpatialArea.QuantitativeAccuracyBandID
 ReservoirCompartmentInterpretation  →  SpatialPoint.QuantitativeAccuracyBandID
 ReservoirEstimatedVolumes  →  SpatialArea.QuantitativeAccuracyBandID

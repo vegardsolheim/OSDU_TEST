@@ -11,7 +11,7 @@ A kind of document, record or other publication containing the terms of an agree
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* **Migration Guide (M23)** [`osdu:wks:reference-data--AgreementType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--AgreementType.1.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--AgreementType:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--AgreementType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--AgreementType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--AgreementType.1.0.0.md)
 * Link to &rarr; [Authoring Schema AgreementType.1.0.0.json](../../Authoring/reference-data/AgreementType.1.0.0.json)
 * Link to &rarr; [Generated Schema AgreementType.1.0.0.json](../../Generated/reference-data/AgreementType.1.0.0.json)

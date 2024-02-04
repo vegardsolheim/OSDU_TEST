@@ -8,7 +8,7 @@
 Calculated Maximum Allowable Annulus Surface Pressures for a set of Wellhead Annuli appropriate for a specific timeframe of the well to support Well integrity Annular pressure management.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--WellMAASP:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [WellMAASP.1.0.0.xlsx](../../Proposals/work-product-component/WellMAASP.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellMAASP.1.0.0.json](../../Authoring/work-product-component/WellMAASP.1.0.0.json)

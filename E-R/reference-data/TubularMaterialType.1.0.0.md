@@ -12,7 +12,7 @@ The general or specific description of the material used to make tubular goods (
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [TubularMaterialType.1.0.0.xlsx](../../ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx)
-* **Migration Guide (M23)** [`osdu:wks:reference-data--TubularMaterialType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--TubularMaterialType.1.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--TubularMaterialType:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--TubularMaterialType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--TubularMaterialType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--TubularMaterialType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-TubularMaterialType.1.0.0.xlsx](../../Proposals/reference-data/schema-TubularMaterialType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularMaterialType.1.0.0.json](../../Authoring/reference-data/TubularMaterialType.1.0.0.json)

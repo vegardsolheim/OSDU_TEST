@@ -11,7 +11,7 @@ The geographic environment in which operations occur or data is collected.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* **Migration Guide (M23)** [`osdu:wks:reference-data--OperatingEnvironment:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--OperatingEnvironment.1.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--OperatingEnvironment:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--OperatingEnvironment.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--OperatingEnvironment:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--OperatingEnvironment.1.0.0.md)
 * Link to &rarr; [Authoring Schema OperatingEnvironment.1.0.0.json](../../Authoring/reference-data/OperatingEnvironment.1.0.0.json)
 * Link to &rarr; [Generated Schema OperatingEnvironment.1.0.0.json](../../Generated/reference-data/OperatingEnvironment.1.0.0.json)

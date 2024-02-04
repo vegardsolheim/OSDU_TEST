@@ -12,7 +12,7 @@ The sample orientation direction, which describes the core sample's relationship
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * **Superseded by** &rarr; [`osdu:wks:reference-data--SampleOrientationType:1.0.1`](SampleOrientationType.1.0.1.md)
-* **Migration Guide (M23)** [`osdu:wks:reference-data--SampleOrientationType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--SampleOrientationType.1.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--SampleOrientationType:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--SampleOrientationType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SampleOrientationType.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleOrientationType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleOrientationType.1.0.0.json](../../Authoring/reference-data/SampleOrientationType.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleOrientationType.1.0.0.json](../../Generated/reference-data/SampleOrientationType.1.0.0.json)

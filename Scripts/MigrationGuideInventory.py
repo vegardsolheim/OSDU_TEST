@@ -147,11 +147,13 @@ class MigrationGuideInventory(object):
         self.kinds[to_kind] = list_of_migrations
 
     @staticmethod
-    def __milestone_from_md(path: str) -> int:
+    def __milestone_from_md(path: str) -> Union[int, float]:
         dir_name = os.path.dirname(path)
         while dir_name:
             base_name = os.path.basename(dir_name)
             if base_name.startswith('M') and base_name[-1].isdigit():
+                if '.' in base_name:
+                    return float(base_name[1:])
                 return int(base_name[1:])
             if dir_name == os.path.dirname(dir_name):
                 return -1

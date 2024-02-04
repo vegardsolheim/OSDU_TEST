@@ -12,7 +12,7 @@ DepositionalEnvironment describes the combination of physical, chemical, and bio
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [DepositionalEnvironment.1.0.0.xlsx](../../ReferenceValues/Published/DepositionalEnvironment.1.0.0.xlsx)
-* **Migration Guide (M23)** [`osdu:wks:reference-data--DepositionalEnvironment:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--DepositionalEnvironment.1.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--DepositionalEnvironment:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--DepositionalEnvironment.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-DepositionalEnvironment.1.0.0.xlsx](../../Proposals/reference-data/schema-DepositionalEnvironment.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DepositionalEnvironment.1.0.0.json](../../Authoring/reference-data/DepositionalEnvironment.1.0.0.json)
 * Link to &rarr; [Generated Schema DepositionalEnvironment.1.0.0.json](../../Generated/reference-data/DepositionalEnvironment.1.0.0.json)

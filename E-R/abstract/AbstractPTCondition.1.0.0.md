@@ -9,6 +9,8 @@ The pair of absolute pressure and temperature values describing the condition fo
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractPTCondition:1.0.0`
 * Schema status: DEVELOPMENT
 * First deployed with milestone M21, tag v0.24.1
+* **Superseded by** &rarr; [`osdu:wks:AbstractPTCondition:1.1.0`](AbstractPTCondition.1.1.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:AbstractPTCondition:1.0.0` &rarr; `osdu:wks:AbstractPTCondition:1.1.0`](../../Guides/MigrationGuides/M23.0/abstract--AbstractPTCondition.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractPTCondition.1.0.0.xlsx](../../Proposals/abstract/AbstractPTCondition.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractPTCondition.1.0.0.json](../../Authoring/abstract/AbstractPTCondition.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractPTCondition.1.0.0.json](../../Generated/abstract/AbstractPTCondition.1.0.0.json)

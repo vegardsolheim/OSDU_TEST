@@ -8,9 +8,9 @@
 A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Wellbore:1.5.1`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
-* **Migration Guide (M23)** [`osdu:wks:master-data--Wellbore:1.5.0` &rarr; `osdu:wks:master-data--Wellbore:1.5.1`](../../Guides/MigrationGuides/M23/master-data--Wellbore.1.5.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:master-data--Wellbore:1.5.0` &rarr; `osdu:wks:master-data--Wellbore:1.5.1`](../../Guides/MigrationGuides/M23.0/master-data--Wellbore.1.5.0.md)
 * Link to &rarr; Proposal workbook [Wellbore.1.5.1.xlsx](../../Proposals/master-data/Wellbore.1.5.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Wellbore.1.5.1.json](../../Authoring/master-data/Wellbore.1.5.1.json)
 * Link to &rarr; [Generated Schema Wellbore.1.5.1.json](../../Generated/master-data/Wellbore.1.5.1.json)
@@ -367,8 +367,10 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DowntimeEvent.1.0.0](../work-product-component/DowntimeEvent.1.0.0.md) | ReportingEntityID | one |  |
 | Referred to by | [EvaluationPlan.1.0.0](EvaluationPlan.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [EvaluationPlan.1.1.0](EvaluationPlan.1.1.0.md) | WellboreID | one |  |
+| Referred to by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | ReportingEntityID | one |  |
 | Referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [FluidsProgram.1.1.0](FluidsProgram.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [FluidsProgram.1.2.0](FluidsProgram.1.2.0.md) | WellboreID | one |  |
@@ -418,6 +420,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [PPFGDataset.1.1.0](../work-product-component/PPFGDataset.1.1.0.md) | OffsetWellboreIDs[] | many (as array) |  |
 | Referred to by | [PPFGDataset.1.2.0](../work-product-component/PPFGDataset.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [PPFGDataset.1.2.0](../work-product-component/PPFGDataset.1.2.0.md) | OffsetWellboreIDs[] | many (as array) |  |
+| Referred to by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | ReportingEntityID | one |  |
 | Referred to by | [Risk.1.0.0](Risk.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [Risk.1.1.0](Risk.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [Risk.1.2.0](Risk.1.2.0.md) | WellboreID | one |  |

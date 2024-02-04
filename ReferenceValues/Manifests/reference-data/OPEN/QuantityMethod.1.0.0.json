@@ -1,0 +1,253 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantityMethod:Allocated",
+      "kind": "osdu:wks:reference-data--QuantityMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Allocated",
+        "Description": "Indicates product characteristics based on a calculation to assign a portion of an aggregate quantity to an entity from another entity further along the value chain.",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PRODML",
+        "AttributionRevision": "v2.1",
+        "(COMPANY: insert comment)": "Proposed alternative description from Chevron:\n\"Indicates product characteristics based on a calculation to assign a portion of an aggregate quantity to an entity from another entity further along the value chain.\"\nRationale: avoids self referencing use of the word allocated and reference relative to another value in the list (measured). Removes specific reference to well to be more widely applicable",
+        "Code": "Allocated",
+        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 9ddf8d3f.",
+        "CommitDate": "2024-01-31T14:11:19+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantityMethod:Allowed",
+      "kind": "osdu:wks:reference-data--QuantityMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Allowed",
+        "Description": "Indicates product characteristics based on what is permissible by some governing authority (company or regulatory for example).",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PRODML",
+        "AttributionRevision": "v2.1",
+        "(COMPANY: insert comment)": "Proposed description from Chevron:\n\"Indicates product characteristics based on what is permissible by some governing authority (company or regulatory for example).\"\nRationale: No description so far provided",
+        "Code": "Allowed",
+        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 9ddf8d3f.",
+        "CommitDate": "2024-01-31T14:11:19+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantityMethod:Estimated",
+      "kind": "osdu:wks:reference-data--QuantityMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Estimated",
+        "Description": "Indicates product characteristics based on calculated performance equivalents often derived from comparable model-based methods including virtual flow meters, phase behavior models, process models, etc.",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PRODML",
+        "AttributionRevision": "v2.1",
+        "(COMPANY: insert comment)": "Proposed alternative description from Patrick Riely:\n\"Calculated performance equivalents often derived from comparable model-based methods including virtual flow meters, phase behavior models, process models, etc.\"\nRationale:  not sure whether the explicit exclusion of reservoir simulation results made sense given that simulation results may be involved in some of the examples I provided [on prior call].\nProposed amendment from Chevron:\n\"Indicates product characteristics based on calculated performance... [as above from Patrick]\"\nRationale: conforms the description to the same wording as others",
+        "Code": "Estimated",
+        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 9ddf8d3f.",
+        "CommitDate": "2024-01-31T14:11:19+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantityMethod:Targeted",
+      "kind": "osdu:wks:reference-data--QuantityMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Targeted",
+        "Description": "Indicates product characteristics based on a desired value in order to meet a business or other organisational objectives.",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PRODML",
+        "AttributionRevision": "v2.1",
+        "(COMPANY: insert comment)": "Proposed alternative description from Chevron:\n\"Indicates product characteristics based on a desired value in order to meet a business or other organisational objectives.\"\nRationale: conforms the description to the same wording as others",
+        "Code": "Targeted",
+        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 34349145.",
+        "CommitDate": "2024-01-29T19:18:55+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantityMethod:Measured",
+      "kind": "osdu:wks:reference-data--QuantityMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Measured",
+        "Description": "Indicates product characteristics based on an observable method of accurately quantifying product using meters or other equipment.",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PRODML",
+        "AttributionRevision": "v2.1",
+        "(COMPANY: insert comment)": "Proposed alternative description from Chevron:\n\"Indicates product characteristics based on an observable method of accurately quantifying product using meters or other equipment.\"\nRationale: avoids self referencing use of the word measured. Removes specific reference to port to be more widely applicable",
+        "Code": "Measured",
+        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 34349145.",
+        "CommitDate": "2024-01-29T19:18:55+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantityMethod:Budgeted",
+      "kind": "osdu:wks:reference-data--QuantityMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Budgeted",
+        "Description": "Indicates product characteristics based on a predetermined quantity allowed for in planning.",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PRODML",
+        "AttributionRevision": "v2.1",
+        "(COMPANY: insert comment)": "Proposed description from Chevron:\n\"Indicates product characteristics based on a predetermined quantity allowed for in planning.\"\nRationale: No description so far provided",
+        "Code": "Budgeted",
+        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 34349145.",
+        "CommitDate": "2024-01-29T19:18:55+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantityMethod:Constrained",
+      "kind": "osdu:wks:reference-data--QuantityMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Constrained",
+        "Description": "Indicates product characteristics based on a limitation to productive capability either by system design, or extenuating circumstance.",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PRODML",
+        "AttributionRevision": "v2.1",
+        "(COMPANY: insert comment)": "Proposed description from Chevron:\n\"Indicates product characteristics based on a limitation to productive capability either by system design, or extenuating circumstance.\"\nRationale: No description so far provided",
+        "Code": "Constrained",
+        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 34349145.",
+        "CommitDate": "2024-01-29T19:18:55+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--QuantityMethod:Forecasted",
+      "kind": "osdu:wks:reference-data--QuantityMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Forecasted",
+        "Description": "Indicates product characteristics based on calculated values projected into the future.",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PRODML",
+        "AttributionRevision": "v2.1",
+        "(COMPANY: insert comment)": "Proposed alternative description from Chevron:\n\"Indicates product characteristics based on calculated values projected into the future.\"\nRationale:  more descriptive, and avoids self referencing use of the word forecast\nFeedback: remove specific reference to being based on model based approaches.",
+        "Code": "Forecasted",
+        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 34349145.",
+        "CommitDate": "2024-01-29T19:18:55+00:00"
+      }
+    }
+  ]
+}

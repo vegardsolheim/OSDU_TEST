@@ -37,6 +37,8 @@ GeoReferencedImage  →  EmbeddedBinGrid.ABCDBinGridSpatialLocation.AsIngestedCo
 SeismicBinGrid  →  ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalUnitID
 }
 abstract "AbstractColumnBasedTable" <<abstract>> {
+ProductionValues  →  ProductionValuesObservationDescription.Columns[].UnitOfMeasureID
+ProductionValues  →  ProductionValuesObservationDescription.KeyColumns[].UnitOfMeasureID
 ReservoirEstimatedVolumes  →  Volumes.Columns[].UnitOfMeasureID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].UnitOfMeasureID
 WellboreIntervalSet  →  IntervalProperties.Columns[].UnitOfMeasureID
@@ -87,6 +89,7 @@ BHARun  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Basin  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 BoundaryFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 BusinessAssociate  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+BusinessDecision  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 CasingDesign  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 ConnectedSourceDataJob  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 ConnectedSourceRegistryEntry  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -159,6 +162,7 @@ Manifest  →  WorkProductComponents[].meta[].unitOfMeasureID
 abstract "AbstractProject" <<Abstraction>> {
 ActivityPlan  →  ProjectSpecifications[].UnitOfMeasureID
 BHARun  →  ProjectSpecifications[].UnitOfMeasureID
+BusinessDecision  →  ProjectSpecifications[].UnitOfMeasureID
 ConnectedSourceDataJob  →  ProjectSpecifications[].UnitOfMeasureID
 ConnectedSourceRegistryEntry  →  ProjectSpecifications[].UnitOfMeasureID
 EvaluationPlan  →  ProjectSpecifications[].UnitOfMeasureID
@@ -175,6 +179,7 @@ WellActivityProgram  →  ProjectSpecifications[].UnitOfMeasureID
 WellBarrierElementTest  →  ProjectSpecifications[].UnitOfMeasureID
 }
 abstract "AbstractProjectActivity" <<Abstraction>> {
+BusinessDecision  →  Parameters[].DataQuantityParameterUOMID
 ConnectedSourceDataJob  →  Parameters[].DataQuantityParameterUOMID
 ConnectedSourceRegistryEntry  →  Parameters[].DataQuantityParameterUOMID
 Coring  →  Parameters[].DataQuantityParameterUOMID
@@ -230,12 +235,16 @@ DataQuality  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 DataQuality  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 Document  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 Document  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+DowntimeEvent  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+DowntimeEvent  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 EarthModelInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 EarthModelInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 FaultInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 FaultInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 FaultSystem  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 FaultSystem  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+FlowTest  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+FlowTest  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 FluidBoundaryInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 FluidBoundaryInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 FormationIntegrityTest  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
@@ -284,6 +293,8 @@ PlannedLithology  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 PlannedLithology  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 ProcessedInSAR  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 ProcessedInSAR  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+ProductionValues  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+ProductionValues  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 ReservoirCompartmentInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 ReservoirCompartmentInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 ReservoirEstimatedVolumes  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID

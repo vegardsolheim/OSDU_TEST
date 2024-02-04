@@ -8,7 +8,7 @@
 A reservoir drive mechanism refers to the energy source that helps displace hydrocarbons from a subsurface reservoir and push them toward the production well. The drive mechanism is crucial for designing effective reservoir management strategies and optimizing hydrocarbon recovery.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReservoirDriveMechanismType:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [ReservoirDriveMechanismType.1.0.0.xlsx](../../ReferenceValues/Authoring/ReservoirDriveMechanismType.1.0.0.xlsx)
