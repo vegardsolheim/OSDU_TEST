@@ -2,7 +2,7 @@
 
 [[_TOC_]]
 
-# Milestone 23 Migration
+# Milestone M23.0 Migration
 
 ## abstract Group Type
 
@@ -31,17 +31,17 @@
 * [Content change in osdu:wks:reference-data--BitType:1.0.2](reference-data--BitType.1.0.2.md)
 * [Content change in osdu:wks:reference-data--CalculationMethodType:1.0.0](reference-data--CalculationMethodType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--CementConstantGasMethod:1.0.0](reference-data--CementConstantGasMethod.1.0.0.md)
-* [Migration from osdu:wks:reference-data--ColumnBasedTableType:1.0.0 &rarr; osdu:wks:reference-data--ColumnBasedTableType:1.1.0](reference-data--ColumnBasedTableType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--ColumnBasedTableType:1.1.0](reference-data--ColumnBasedTableType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--CompressionMethodType:1.0.0](reference-data--CompressionMethodType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ConventionalCoreType:1.0.1](reference-data--ConventionalCoreType.1.0.1.md)
 * [Content change in osdu:wks:reference-data--CorePreservationType:1.0.1](reference-data--CorePreservationType.1.0.1.md)
-* [Migration from osdu:wks:reference-data--DataQualityRuleSet:1.0.0 &rarr; osdu:wks:reference-data--DataQualityRuleSet:1.0.1](reference-data--DataQualityRuleSet.1.0.0.md)
+* [Content change in osdu:wks:reference-data--DataQualityRuleSet:1.0.1](reference-data--DataQualityRuleSet.1.0.0.md)
 * [Content change in osdu:wks:reference-data--DepositionalEnvironment:1.0.0](reference-data--DepositionalEnvironment.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0](reference-data--ExternalUnitOfMeasure.1.0.0.md)
 * [Content change in osdu:wks:reference-data--FacetRole:1.1.0](reference-data--FacetRole.1.1.0.md)
 * [Content change in osdu:wks:reference-data--LogCurveType:1.1.0](reference-data--LogCurveType.1.1.0.md)
 * [Content change in osdu:wks:reference-data--MarkerType:1.0.1](reference-data--MarkerType.1.0.1.md)
-* [Migration from osdu:wks:reference-data--MudTracerType:1.0.0 &rarr; osdu:wks:reference-data--MudTracerType:1.0.1](reference-data--MudTracerType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--MudTracerType:1.0.1](reference-data--MudTracerType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ObligationType:1.0.0](reference-data--ObligationType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--OperatingEnvironment:1.0.0](reference-data--OperatingEnvironment.1.0.0.md)
 * [Content change in osdu:wks:reference-data--OrganisationType:1.0.0](reference-data--OrganisationType.1.0.0.md)

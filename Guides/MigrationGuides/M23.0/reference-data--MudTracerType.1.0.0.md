@@ -21,7 +21,16 @@ Changes between [osdu:wks:reference-data--MudTracerType:1.0.0](../../../E-R/refe
 
 # Reference Data Changes
 
-**_No manifest available to compare to._**
+**_No Reference Value Changes._**
+
+# Value Spreadsheet and Manifest
+
+* &rarr; [Reference value workbook MudTracerType.1.0.1.xlsx](../../../ReferenceValues/Published/MudTracerType.1.0.1.xlsx)
+* &rarr; [Manifest record MudTracerType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/MudTracerType.1.0.1.json)
+
+[Back to TOC](#TOC)
+
+---
 
 [//]: # "End of section Reference Data Changes"
 
