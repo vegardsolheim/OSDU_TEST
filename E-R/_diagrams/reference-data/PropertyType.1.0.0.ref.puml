@@ -43,6 +43,7 @@ FlowTestMeasurementType  →  PropertyType.PropertyTypeID
 LogCurveFamily  →  PropertyType.PropertyTypeID
 LogCurveType  →  PropertyType.PropertyTypeID
 ProductionPropertyType  →  PropertyType.PropertyTypeID
+SeismicAttributeType  →  PropertyType.PropertyTypeID
 UnitOfMeasureConfiguration  →  Configurations[].PropertyType.PropertyTypeID
 }
 abstract "AbstractReferencePropertyType" <<abstract>> {

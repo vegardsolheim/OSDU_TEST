@@ -8,11 +8,11 @@
 Describes the meaning of the seismic sample measurements such as amplitude, phase, dip, azimuth.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicAttributeType:1.1.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: SEG,OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SeismicAttributeType.1.1.0.xlsx](../../ReferenceValues/Published/SeismicAttributeType.1.1.0.xlsx)
-* **Migration Guide (M23)** [`osdu:wks:reference-data--SeismicAttributeType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicAttributeType:1.1.0`](../../Guides/MigrationGuides/M23/reference-data--SeismicAttributeType.1.0.0.md)
+* **Migration Guide (M23.1)** [`osdu:wks:reference-data--SeismicAttributeType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicAttributeType:1.1.0`](../../Guides/MigrationGuides/M23.1/reference-data--SeismicAttributeType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SeismicAttributeType.1.1.0.xlsx](../../Proposals/reference-data/schema-SeismicAttributeType.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicAttributeType.1.1.0.json](../../Authoring/reference-data/SeismicAttributeType.1.1.0.json)
 * Link to &rarr; [Generated Schema SeismicAttributeType.1.1.0.json](../../Generated/reference-data/SeismicAttributeType.1.1.0.json)

@@ -12,6 +12,7 @@ ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated
 * Governance Authorities: osdu
 * Reference value type, governance model: LOCAL
 * Reference value workbook [ReferenceValueUpgradeLookUp.1.0.0.xlsx](../../ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx)
+* **Migration Guide (M23.1)** [`osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0`](../../Guides/MigrationGuides/M23.1/reference-data--ReferenceValueUpgradeLookUp.1.0.0.md)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--ReferenceValueUpgradeLookUp.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--ReferenceValueUpgradeLookUp.1.0.0.md)
 * **Migration Guide (M21)** [`osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0`](../../Guides/MigrationGuides/M21/reference-data--ReferenceValueUpgradeLookUp.1.0.0.md)

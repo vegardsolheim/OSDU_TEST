@@ -12,7 +12,7 @@ Describes the meaning of the seismic sample measurements such as amplitude, phas
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * **Superseded by** &rarr; [`osdu:wks:reference-data--SeismicAttributeType:1.1.0`](SeismicAttributeType.1.1.0.md)
-* **Migration Guide (M23)** [`osdu:wks:reference-data--SeismicAttributeType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicAttributeType:1.1.0`](../../Guides/MigrationGuides/M23/reference-data--SeismicAttributeType.1.0.0.md)
+* **Migration Guide (M23.1)** [`osdu:wks:reference-data--SeismicAttributeType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicAttributeType:1.1.0`](../../Guides/MigrationGuides/M23.1/reference-data--SeismicAttributeType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicAttributeType.1.0.0.json](../../Authoring/reference-data/SeismicAttributeType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicAttributeType.1.0.0.json](../../Generated/reference-data/SeismicAttributeType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SeismicAttributeType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicAttributeType.1.0.0.json)
