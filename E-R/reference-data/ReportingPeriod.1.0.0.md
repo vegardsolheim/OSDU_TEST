@@ -8,7 +8,7 @@
 The time period covered by a production value record. Examples include Day, Month, Year.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReportingPeriod:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.26.0
+* First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
 * Reference value workbook [ReportingPeriod.1.0.0.xlsx](../../ReferenceValues/Authoring/ReportingPeriod.1.0.0.xlsx)

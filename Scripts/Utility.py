@@ -14,6 +14,13 @@ from Scripts.Logger import Logger
 class Utility(object):
     """Utility methods find, load and write JSON files and a lot of other stuff."""
     EPSILON = 1e-07
+    # Milestone status
+    __MILESTONE_NEXT_TYPE = 'NextMilestoneType'
+    __MILESTONE_LAST_NAME = 'LastMilestoneName'
+    __MILESTONE_LAST_TAG = 'LastMilestoneTag'
+    __MILESTONE_LAST_DATE = 'LastMilestoneDate'
+    __MILESTONE_NEXT_NAME = 'NextMilestoneName'
+    __MILESTONE_NEXT_TAG = 'NextMilestoneTag'
 
     @staticmethod
     def find_file(file_name, directory_parts=None, root=os.path.dirname(os.path.abspath(__file__))) -> Union[str, None]:
@@ -228,6 +235,54 @@ class Utility(object):
                     return 1
                 else:
                     return 0
+
+    @staticmethod
+    def milestone_status() -> bool:
+        if not Constants.MILESTONE_STATE:
+            if os.path.isfile(Constants.MILESTONE_STATE_FILE):
+                state = Utility.load_json(Constants.MILESTONE_STATE_FILE)
+                if Utility.__is_milestone_state_ok(state):
+                    Constants.MILESTONE_STATE = state
+                    Constants.MILESTONE_NEXT_NAME = state[Utility.__MILESTONE_NEXT_NAME]
+                    Constants.MILESTONE_NEXT_TAG = state[Utility.__MILESTONE_NEXT_TAG]
+                    Constants.MILESTONE_LAST_DATE = state[Utility.__MILESTONE_LAST_DATE]
+        return Utility.__is_milestone_state_ok(Constants.MILESTONE_STATE)
+
+    @staticmethod
+    def last_saved_milestone_tag() -> str:
+        if Utility.milestone_status():
+            return Constants.MILESTONE_STATE.get(Utility.__MILESTONE_LAST_TAG, '')
+        return ''
+
+    @staticmethod
+    def __is_milestone_state_ok(state: dict) -> bool:
+        ok = isinstance(state, dict)
+        ok = ok and Utility.__MILESTONE_NEXT_TYPE in state
+        ok = ok and Utility.__MILESTONE_NEXT_NAME in state
+        ok = ok and Utility.__MILESTONE_NEXT_TAG in state
+        ok = ok and Utility.__MILESTONE_LAST_NAME in state
+        ok = ok and Utility.__MILESTONE_LAST_TAG in state
+        ok = ok and Utility.__MILESTONE_LAST_DATE in state
+        return ok
+
+    @staticmethod
+    def save_milestone_status(m_type: str, next_name: str, next_tag: str, last_name: str, last_tag: str, last_date: str):
+        state = {}
+        if isinstance(m_type, str) and m_type:
+            state[Utility.__MILESTONE_NEXT_TYPE] = m_type
+        if isinstance(next_name, str) and next_name:
+            state[Utility.__MILESTONE_NEXT_NAME] = next_name
+        if isinstance(next_tag, str) and next_tag:
+            state[Utility.__MILESTONE_NEXT_TAG] = next_tag
+        if isinstance(last_name, str) and last_name:
+            state[Utility.__MILESTONE_LAST_NAME] = last_name
+        if isinstance(last_tag, str) and last_tag:
+            state[Utility.__MILESTONE_LAST_TAG] = last_tag
+        if isinstance(last_date, str) and last_date:
+            state[Utility.__MILESTONE_LAST_DATE] = last_date
+        if Utility.__is_milestone_state_ok(state):
+            Constants.MILESTONE_STATE = state
+            Utility.save_json(Constants.MILESTONE_STATE, Constants.MILESTONE_STATE_FILE)
 
     @staticmethod
     def url_retrieve_file(url: str, target_file_path: str):

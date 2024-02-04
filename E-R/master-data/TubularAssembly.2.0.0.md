@@ -11,7 +11,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--TubularAssembly:2.1.0`](TubularAssembly.2.1.0.md)
-* **Migration Guide (M23)** [`osdu:wks:master-data--TubularAssembly:2.0.0` &rarr; `osdu:wks:master-data--TubularAssembly:2.1.0`](../../Guides/MigrationGuides/M23/master-data--TubularAssembly.2.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:master-data--TubularAssembly:2.0.0` &rarr; `osdu:wks:master-data--TubularAssembly:2.1.0`](../../Guides/MigrationGuides/M23.0/master-data--TubularAssembly.2.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:work-product-component--TubularAssembly:1.3.0` &rarr; `osdu:wks:master-data--TubularAssembly:2.0.0`](../../Guides/MigrationGuides/M22/work-product-component--TubularAssembly.1.3.0.md)
 * Link to &rarr; Proposal workbook [TubularAssembly.2.0.0.xlsx](../../Proposals/master-data/TubularAssembly.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularAssembly.2.0.0.json](../../Authoring/master-data/TubularAssembly.2.0.0.json)

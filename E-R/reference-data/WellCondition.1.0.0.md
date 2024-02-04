@@ -11,7 +11,7 @@ Condition [Well Condition] is the operational state of a well component relative
 * First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* **Migration Guide (M23)** [`osdu:wks:reference-data--WellCondition:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--WellCondition.1.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--WellCondition:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--WellCondition.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--WellCondition:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--WellCondition.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellCondition.1.0.0.xlsx](../../Proposals/reference-data/schema-WellCondition.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellCondition.1.0.0.json](../../Authoring/reference-data/WellCondition.1.0.0.json)

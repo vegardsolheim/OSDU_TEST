@@ -8,7 +8,7 @@
 Specifies the loss caused by this event, or the type of the down time event is Planned, Unplanned or External.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DownTimeType:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.26.0
+* First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [DownTimeType.1.0.0.xlsx](../../ReferenceValues/Authoring/DownTimeType.1.0.0.xlsx)

@@ -13,7 +13,7 @@ DEPRECATED: superseded by DataQualityRule. Generic reference object quality rule
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [QualityDataRule.1.1.1.xlsx](../../ReferenceValues/Published/QualityDataRule.1.1.1.xlsx)
-* **Migration Guide (M23)** [`osdu:wks:reference-data--QualityDataRule:1.1.1`](../../Guides/MigrationGuides/M23/reference-data--QualityDataRule.1.1.1.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--QualityDataRule:1.1.1`](../../Guides/MigrationGuides/M23.0/reference-data--QualityDataRule.1.1.1.md)
 * **Migration Guide (M19)** [`osdu:wks:reference-data--QualityDataRule:1.1.0` &rarr; `osdu:wks:reference-data--QualityDataRule:1.1.1`](../../Guides/MigrationGuides/M19/reference-data--QualityDataRule.1.1.0.md)
 * Link to &rarr; Proposal workbook [schema-QualityDataRule.1.1.1.xlsx](../../Proposals/reference-data/schema-QualityDataRule.1.1.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema QualityDataRule.1.1.1.json](../../Authoring/reference-data/QualityDataRule.1.1.1.json)

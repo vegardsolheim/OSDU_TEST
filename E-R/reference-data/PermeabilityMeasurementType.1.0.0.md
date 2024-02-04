@@ -12,7 +12,7 @@ The kind of permeability measurement applied in, e.g., routine core analysis.
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1`](PermeabilityMeasurementType.1.0.1.md)
-* **Migration Guide (M23)** [`osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--PermeabilityMeasurementType.1.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--PermeabilityMeasurementType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-PermeabilityMeasurementType.1.0.0.xlsx](../../Proposals/reference-data/schema-PermeabilityMeasurementType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PermeabilityMeasurementType.1.0.0.json](../../Authoring/reference-data/PermeabilityMeasurementType.1.0.0.json)
 * Link to &rarr; [Generated Schema PermeabilityMeasurementType.1.0.0.json](../../Generated/reference-data/PermeabilityMeasurementType.1.0.0.json)

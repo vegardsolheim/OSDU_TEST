@@ -8,7 +8,7 @@
 The kinds of quantities recorded for an instance of a flow test record.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FlowTestMeasurementType:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.26.0
+* First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [FlowTestMeasurementType.1.0.0.xlsx](../../ReferenceValues/Authoring/FlowTestMeasurementType.1.0.0.xlsx)

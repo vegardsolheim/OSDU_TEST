@@ -31,9 +31,7 @@ Changes between [osdu:wks:reference-data--ColumnBasedTableType:1.0.0](../../../E
 
 # Reference Data Changes
 
-| `id` | Name | Description | Change Notes |
-| ----- | ----- | ----- | ----- |
-| partition-id:reference-data--ColumnBasedTableType:SaturationFunction | Saturation Function | Relative permeability and capillary pressure as a function of saturation. The table is defined with one key column 'saturation' and three value columns, two 'relative permeability' columns and one 'capillary pressure' column. The fluid/gas types involved are not prescribed in the data.Columns[].FacetIDs; this definition is left to the individual table instantiations. | Value added. |
+**_No Reference Value Changes._**
 
 # Value Spreadsheet and Manifest
 

@@ -21,12 +21,7 @@ Changes between [osdu:wks:reference-data--PorosityMeasurementType:1.0.0](../../.
 
 # Reference Data Changes
 
-| `id` | Name | Description | Change Notes |
-| ----- | ----- | ----- | ----- |
-| partition-id:reference-data--PorosityMeasurementType:BrineSaturation | Brine saturation | Brine fills the connected pore volume. Porosity is determined as brine volume divided by bulk volume. | Changes in Name, NameAlias, Description, AttributionAuthority |
-| partition-id:reference-data--PorosityMeasurementType:HeliumInjection | Helium injection | Helium fills the connected pore volume. Porosity is determined as helium volume divided by bulk volume. | Changes in Name, NameAlias, Description, AttributionAuthority |
-| partition-id:reference-data--PorosityMeasurementType:Other | Other | Historical or unusual method; details should be captured in remarks | Value added. |
-| partition-id:reference-data--PorosityMeasurementType:SummationOfFluids | Summation of fluids | The pore volume is computed by measuring and summing oil, gas, and water volumes present in a freshly recovered core sample. Porosity is determined by dividing pore volume by bulk volume of the rock sample. | Value added. |
+**_No Reference Value Changes._**
 
 # Value Spreadsheet and Manifest
 

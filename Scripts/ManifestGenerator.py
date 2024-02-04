@@ -850,7 +850,7 @@ class ReferenceCatalogs(object):
                 l_records = self.__load_catalog(l_path)
                 one_catalog = {}
                 for sys_id_c, c_record in c_records.items():
-                    # Storage in Azure doesn't permit trailing dots; in M23 we removed them
+                    # Storage in Azure doesn't permit trailing dots; in M23.0 we removed them
                     sys_id = sys_id_c[:-1] if sys_id_c.endswith('.') else sys_id_c
                     if sys_id not in l_records:
                         missing = one_catalog.get(self.DROPPED, {self.COUNT: 0, values: []})
@@ -1042,8 +1042,9 @@ class ManifestGenerator(object):
         community_ref_path = os.getenv('COMMUNITY_SCHEMA_REPO')
         community_ref_path = os.path.join(community_ref_path, Constants.REFERENCE_VALUES) if community_ref_path \
             else None
-        community = ReferenceCatalogs(community_ref_path)
-        community.scan_and_compare()
+        if community_ref_path:  # only if community repo is defined
+            community = ReferenceCatalogs(community_ref_path)
+            community.scan_and_compare()
         Logger.report()
         RvConstants.SPELL.export()
         RvConstants.prn('Reference Value Manifest Generation Completed')

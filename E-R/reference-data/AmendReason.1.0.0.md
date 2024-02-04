@@ -8,7 +8,7 @@
 The reason why a production amendment was posted, such as instrument calibration, calculation error or volume balancing.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AmendReason:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.26.0
+* First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [AmendReason.1.0.0.xlsx](../../ReferenceValues/Authoring/AmendReason.1.0.0.xlsx)

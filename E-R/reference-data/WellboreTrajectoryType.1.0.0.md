@@ -11,7 +11,7 @@ Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geomet
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* **Migration Guide (M23)** [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--WellboreTrajectoryType.1.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--WellboreTrajectoryType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--WellboreTrajectoryType.1.0.0.md)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../../Guides/MigrationGuides/M12/WellboreTrajectoryType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellboreTrajectoryType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellboreTrajectoryType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

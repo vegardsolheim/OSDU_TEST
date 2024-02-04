@@ -11,7 +11,7 @@ The angle between shots of a well perforation tool.
 * First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* **Migration Guide (M23)** [`osdu:wks:reference-data--PerforationGunPhasingType:1.0.1`](../../Guides/MigrationGuides/M23/reference-data--PerforationGunPhasingType.1.0.1.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--PerforationGunPhasingType:1.0.1`](../../Guides/MigrationGuides/M23.0/reference-data--PerforationGunPhasingType.1.0.1.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--PerforationGunPhasingType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--PerforationGunPhasingType.1.0.1.md)
 * **Migration Guide (M18)** [`osdu:wks:reference-data--PerforationGunPhasingType:1.0.0` &rarr; `osdu:wks:reference-data--PerforationGunPhasingType:1.0.1`](../../Guides/MigrationGuides/M18/PerforationGunPhasingType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-PerforationGunPhasingType.1.0.1.xlsx](../../Proposals/reference-data/schema-PerforationGunPhasingType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

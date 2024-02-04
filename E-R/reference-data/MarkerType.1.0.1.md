@@ -11,7 +11,7 @@ Type of stratigraphic body for which a geologist picks a wellbore intersection d
 * First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* **Migration Guide (M23)** [`osdu:wks:reference-data--MarkerType:1.0.1`](../../Guides/MigrationGuides/M23/reference-data--MarkerType.1.0.1.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--MarkerType:1.0.1`](../../Guides/MigrationGuides/M23.0/reference-data--MarkerType.1.0.1.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--MarkerType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--MarkerType.1.0.1.md)
 * **Migration Guide (M16)** [`osdu:wks:reference-data--MarkerType:1.0.0` &rarr; `osdu:wks:reference-data--MarkerType:1.0.1`](../../Guides/MigrationGuides/M16/MarkerType.1.0.0.md)
 * Link to &rarr; [Authoring Schema MarkerType.1.0.1.json](../../Authoring/reference-data/MarkerType.1.0.1.json)

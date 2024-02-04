@@ -12,7 +12,7 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * **Superseded by** &rarr; [`osdu:wks:reference-data--ProspectType:1.1.0`](ProspectType.1.1.0.md)
-* **Migration Guide (M23)** [`osdu:wks:reference-data--ProspectType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--ProspectType.1.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--ProspectType:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--ProspectType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--ProspectType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--ProspectType.1.0.0.md)
 * Link to &rarr; [Authoring Schema ProspectType.1.0.0.json](../../Authoring/reference-data/ProspectType.1.0.0.json)
 * Link to &rarr; [Generated Schema ProspectType.1.0.0.json](../../Generated/reference-data/ProspectType.1.0.0.json)

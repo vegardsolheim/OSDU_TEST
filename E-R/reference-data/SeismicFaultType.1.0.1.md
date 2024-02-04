@@ -11,7 +11,7 @@ The geological type of fault that creates a seismic reflection.
 * First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* **Migration Guide (M23)** [`osdu:wks:reference-data--SeismicFaultType:1.0.1`](../../Guides/MigrationGuides/M23/reference-data--SeismicFaultType.1.0.1.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--SeismicFaultType:1.0.1`](../../Guides/MigrationGuides/M23.0/reference-data--SeismicFaultType.1.0.1.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--SeismicFaultType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--SeismicFaultType.1.0.1.md)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--SeismicFaultType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicFaultType:1.0.1`](../../Guides/MigrationGuides/M17/SeismicFaultType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicFaultType.1.0.1.json](../../Authoring/reference-data/SeismicFaultType.1.0.1.json)
