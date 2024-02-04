@@ -1847,3 +1847,23 @@ Detailed report of changes _after_ [2023-11-24](./_ChangeReports/ChangeReport-20
            _The technical approval level for decisions, e.g., Peer Review, Discipline Expert, Holistic Integration._
         3. [reference-data--DecisionLevel:1.0.0](./reference-data/DecisionLevel.1.0.0.md) _The business
            authority level, e.g., Manager, Portfolio, Strategic._
+6. **Production MVP 1**<br>
+   Supporting [Production Reporting (worked examples)](../Examples/WorkedExamples/Production/README.md) the following
+   production related entities are added:
+    1. [work-product-component--ProductionValues:1.0.0](./work-product-component/ProductionValues.1.0.0.md)
+    2. [work-product-component--DowntimeEvent:1.0.0](./work-product-component/DowntimeEvent.1.0.0.md)
+    3. [work-product-component--FlowTest:1.0.0](./work-product-component/FlowTest.1.0.0.md)
+    4. Associated reference data lists:
+        1. [reference-data--AmendReason:1.0.0](./reference-data/AmendReason.1.0.0.md)
+        2. [reference-data--DispositionType:1.0.0](./reference-data/DispositionType.1.0.0.md)
+        3. [reference-data--DowntimeComponentType:1.0.0](./reference-data/DowntimeComponentType.1.0.0.md)
+        4. [reference-data--DowntimeEventStatus:1.0.0](./reference-data/DowntimeEventStatus.1.0.0.md)
+        5. [reference-data--DowntimeReasonDetailType:1.0.0](./reference-data/DowntimeReasonDetailType.1.0.0.md)
+        6. [reference-data--DowntimeReasonType:1.0.0](./reference-data/DowntimeReasonType.1.0.0.md)
+        7. [reference-data--DownTimeType:1.0.0](./reference-data/DownTimeType.1.0.0.md)
+        8. [reference-data--DurationContext:1.0.0](./reference-data/DurationContext.1.0.0.md)
+        9. [reference-data--ProductionPropertyType:1.0.0](./reference-data/ProductionPropertyType.1.0.0.md)
+        10. [reference-data--ProductKind:1.0.0](./reference-data/ProductKind.1.0.0.md)
+        11. [reference-data--QuantityMethod:1.0.0](./reference-data/QuantityMethod.1.0.0.md)
+        12. [reference-data--ReportingPeriod:1.0.0](./reference-data/ReportingPeriod.1.0.0.md)
+        13. [reference-data--VolumeFlowMeasurementType:1.0.0](./reference-data/VolumeFlowMeasurementType.1.0.0.md)
