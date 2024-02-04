@@ -247,7 +247,10 @@ class Constants(object):
     LOAD_SEQUENCE = 'load_sequence.1.0.0.json'  # schema registration resource file - containing all schemas
     REPORT_COLUMNS = ['Cumulative Name', 'Parent Type', 'Value Type', 'Required?', 'Title', 'Description', 'Pattern',
                       'Format', 'Frame of Reference', 'Indexing hint', 'Derived', 'Natural key', 'Example']
-
+    # Milestone related constants
+    MILESTONE_STATE_FILE = os.path.join(SCHEMA_ROOT, '_doc','_MilestoneSettings.json')
+    MILESTONE_TYPES = ['Incremental Milestone', 'Platform Milestone']
+    MILESTONE_STATE = {}
 
     @staticmethod
     def create_virtual_property_structure(p_type: str, priority: list) -> dict:
