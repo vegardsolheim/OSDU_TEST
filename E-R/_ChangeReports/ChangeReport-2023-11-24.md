@@ -4,10 +4,10 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 617-Production-wpc</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
-|Last updated|2023-11-24 19:11:02+00:00|_To be updated manually when publishing to the community repository._|
-|Last changed by|Thomas Gehrmann [slb]|_To be updated manually when publishing to the community repository._|
-|Commit SHA|45bc5bea03e7c15b0afa71f7ab635bc141e05974|_To be updated manually when publishing to the community repository._|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : master</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Last updated|2023-11-24 19:11:02+00:00|2024-02-02 13:51:20+00:00|
+|Last changed by|Thomas Gehrmann [slb]|Thomas Gehrmann [slb]|
+|Commit SHA|45bc5bea03e7c15b0afa71f7ab635bc141e05974|7fbdebb7ffcfb7afdd9d98d1d20ac13fde182fb6|
 
 
 # `abstract` Schemas
