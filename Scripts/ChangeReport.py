@@ -689,7 +689,7 @@ class ChangeReport(object):
         self.COMMUNITY = os.getenv('COMMUNITY_SCHEMA_REPO')
         print(f'ChangeReport.COMMUNITY: {str(self.COMMUNITY)}')
         self.report_dir = os.path.dirname(self.get_change_report_path())
-        self.last_upd = None
+        self.last_upd = Constants.MILESTONE_LAST_DATE
         self.report_dir_w_date = None
         self.__count = 0
         self.__parent_key = ''
@@ -703,7 +703,7 @@ class ChangeReport(object):
             if community_repo.ok:
                 self.lines.extend(community_repo.report())
                 self.last_upd = community_repo.last_update_date()
-                self.next_milestone = community_repo.next_milestone_tag('Milestone')
+                self.next_milestone = Constants.MILESTONE_NEXT_NAME
                 self.report_dir_w_date = os.path.dirname(self.__get_change_report_path_with_date(self.last_upd))
             self.__load_reference_schema_paths()
             self.__load_local_schema_paths()
@@ -847,7 +847,7 @@ class ChangeReport(object):
         Utility.save_md(self.lines, path)
         path = self.get_change_report_path()
         content = Utility.load_md(path)
-        search_hdr = f'# Snapshot {self.last_upd}'
+        search_hdr = f'# Milestone {self.next_milestone}'
         search_lnk = f'Detailed report of changes _after_ ' \
                      f'[{self.last_upd}](./{Constants.CHANGE_REPORTS_FOLDER}/ChangeReport-{self.last_upd}.md).'
         for i, line in enumerate(content):
@@ -857,7 +857,7 @@ class ChangeReport(object):
                 return  # we found a header already
         # New milestone case
         content.extend(
-            ['\n', '\n', f'{search_hdr} (towards {self.next_milestone})' + '\n',
+            ['\n', '\n', f'{search_hdr} Tag {Constants.MILESTONE_NEXT_TAG}' + '\n',
              '\n', search_lnk + '\n'])  # add a header and link to the new change report
         Utility.save_md(content, path)
         change_report_paths = community_repo.remote_change_report_paths()

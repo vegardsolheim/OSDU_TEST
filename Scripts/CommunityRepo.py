@@ -25,7 +25,7 @@ class TagInfo(object):
     __SEQUENCE_FILE_NAME = 'SequenceFileName'
     __FILE_SUFFIX = '_load_sequence.json'
 
-    def __init__(self, tag_name: str, commit_sha: str, date: str):
+    def __init__(self, tag_name: str, commit_user: str, commit_sha: str, date: str):
         sem_vers = self.__TAG_PATTERN_RE.findall(tag_name)
         if sem_vers and len(sem_vers[0]) == 3:
             major, minor, patch = sem_vers[0]
@@ -33,7 +33,9 @@ class TagInfo(object):
             self.key = f'{major}.{minor}.{self.patch}'
             self.major = int(major)
             self.minor = int(minor)
-            self.tag_name = f'{major}.{minor}.{int(self.patch)}'
+            self.tag_no = f'{major}.{minor}.{int(self.patch)}'
+            self.tag_name = f'v{self.tag_no}'
+            self.commit_user = commit_user
             self.commit_sha = commit_sha
             m_prefix = '' if self.major == 0 else f'{self.major}.'
             if self.minor < 26:  # starting with incremental M23/v0.26.0
@@ -41,7 +43,7 @@ class TagInfo(object):
                 self.milestone = f'M{m_prefix}{self.minor - 3}'
                 self.sequence_file_name = f'{tag_name}{TagInfo.__FILE_SUFFIX}'
             else:
-                self.short_key = self.tag_name
+                self.short_key = self.tag_no
                 self.milestone = f'M{m_prefix}{self.minor - 3}.{int(self.patch)}'
                 self.sequence_file_name = f'{self.tag_name}{TagInfo.__FILE_SUFFIX}'
             self.date = date
@@ -85,9 +87,6 @@ class CommunityRepo(object):
     __COMMUNITY_LOAD_SEQUENCE_PATH = 'SchemaRegistrationResources/shared-schemas/osdu/load_sequence.1.0.0.json'
     __INCREMENTAL_LOAD_SEQUENCES = 'SchemaRegistrationResources/shared-schemas/osdu/_IncrementalLoadSequences'
     __KIND_TO_MILESTONE = {}
-    __NEXT_MILESTONE = ''
-    __NEXT_MILESTONE_TAG = ''
-    __NEXT_MILESTONE_TYPE = Constants.MILESTONE_TYPES[0]
 
     def __init__(self, path=None):
         self.__m_tags = {}
@@ -147,6 +146,9 @@ class CommunityRepo(object):
         local = f'Data Definitions : {repo.branch_name}</br>url: {link.format(dd_url, dd_url)}'
 
         update_time, update_author, update_sha = self.__local_repo_info()
+        ti = self.last_milestone_tag()
+        commit_user = ti.commit_user if ti else ''
+        commit_sha = ti.commit_sha if ti else ''
         return [
             '\n',
             *(
@@ -157,13 +159,13 @@ class CommunityRepo(object):
                 fmt.format('Repository', community, local),
                 fmt.format(
                     'Last updated',
-                    str(self.commit.committed_datetime),
+                    str(Constants.MILESTONE_LAST_DATE),
                     update_time,
                 ),
                 fmt.format(
-                    'Last changed by', self.commit.author.name, update_author
+                    'Last changed by', commit_user, update_author
                 ),
-                fmt.format('Commit SHA', self.commit.hexsha, update_sha),
+                fmt.format('Commit SHA', commit_sha, update_sha),
                 '\n',
             ),
         ]
@@ -179,10 +181,8 @@ class CommunityRepo(object):
         return upd, upd, upd
 
     def last_update_date(self) -> str:
-        if not self.ok:
-            return ''
-        last_upd = self.commit.committed_datetime
-        return last_upd.date().isoformat()
+        self.last_milestone_tag()
+        return Constants.MILESTONE_LAST_DATE
 
     def last_milestone_tag(self) -> Union[TagInfo, None]:
         if self.__milestone_tags():
@@ -221,7 +221,7 @@ class CommunityRepo(object):
             prepare = {}
             for tag in self.community_repo.tags:
                 dt = str(tag.commit.committed_datetime.date())
-                ti = TagInfo(tag.name, tag.commit.hexsha, dt)
+                ti = TagInfo(tag.name, tag.commit.author.name, tag.commit.hexsha, dt)
                 if ti.ok:
                     prepare[ti.key] = ti
             last_key = ''
@@ -240,6 +240,7 @@ class CommunityRepo(object):
             self.__m_tags = result
             if keys:
                 self.__latest_m_tag = result.get(last_key)
+                Constants.MILESTONE_LAST_DATE = self.__latest_m_tag.date
         return self.__m_tags
 
     def __get_tag_info(self, tag: str) -> Union[TagInfo, None]:
@@ -270,8 +271,6 @@ class CommunityRepo(object):
     @staticmethod
     def reset():
         CommunityRepo.__KIND_TO_MILESTONE = {}
-        CommunityRepo.__NEXT_MILESTONE = ''
-        CommunityRepo.__NEXT_MILESTONE_TAG = ''
 
     @classmethod
     def milestone_for_kind(cls, kind: str) -> Tuple[str, str]:
@@ -280,15 +279,12 @@ class CommunityRepo(object):
             if not me.ok:
                 return '', ''
             CommunityRepo.__KIND_TO_MILESTONE = me.__kind_to_milestone_lup()
-            CommunityRepo.__NEXT_MILESTONE = me.next_milestone_tag('Milestone')
-            CommunityRepo.__NEXT_MILESTONE_TAG = me.next_milestone_tag('')
-
         if CommunityRepo.__KIND_TO_MILESTONE:
             if kind in CommunityRepo.__KIND_TO_MILESTONE:
                 ms = CommunityRepo.__KIND_TO_MILESTONE[kind]
                 return ms.get('Milestone', ''), ms.get('Tag', '')
             else:
-                return CommunityRepo.__NEXT_MILESTONE, CommunityRepo.__NEXT_MILESTONE_TAG
+                return Constants.MILESTONE_NEXT_NAME, Constants.MILESTONE_NEXT_TAG
         return '', ''
 
     def __kind_to_milestone_lup(self) -> dict[str: dict[str,str]]:
@@ -325,7 +321,7 @@ class CommunityRepo(object):
     def new_in_current_milestone(kind: str) -> bool:
         ms, _ = CommunityRepo.milestone_for_kind(kind)
         if ms:
-            return CommunityRepo.__NEXT_MILESTONE == ms
+            return Constants.MILESTONE_NEXT_NAME == ms
         return True
 
 

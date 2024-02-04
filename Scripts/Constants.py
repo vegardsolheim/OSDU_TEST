@@ -251,6 +251,9 @@ class Constants(object):
     MILESTONE_STATE_FILE = os.path.join(SCHEMA_ROOT, '_doc','_MilestoneSettings.json')
     MILESTONE_TYPES = ['Incremental Milestone', 'Platform Milestone']
     MILESTONE_STATE = {}
+    MILESTONE_NEXT_NAME = ''
+    MILESTONE_NEXT_TAG = ''
+    MILESTONE_LAST_DATE = ''
 
     @staticmethod
     def create_virtual_property_structure(p_type: str, priority: list) -> dict:

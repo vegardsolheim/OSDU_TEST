@@ -18,6 +18,7 @@ class Utility(object):
     __MILESTONE_NEXT_TYPE = 'NextMilestoneType'
     __MILESTONE_LAST_NAME = 'LastMilestoneName'
     __MILESTONE_LAST_TAG = 'LastMilestoneTag'
+    __MILESTONE_LAST_DATE = 'LastMilestoneDate'
     __MILESTONE_NEXT_NAME = 'NextMilestoneName'
     __MILESTONE_NEXT_TAG = 'NextMilestoneTag'
 
@@ -242,7 +243,9 @@ class Utility(object):
                 state = Utility.load_json(Constants.MILESTONE_STATE_FILE)
                 if Utility.__is_milestone_state_ok(state):
                     Constants.MILESTONE_STATE = state
-                    return True
+                    Constants.MILESTONE_NEXT_NAME = state[Utility.__MILESTONE_NEXT_NAME]
+                    Constants.MILESTONE_NEXT_TAG = state[Utility.__MILESTONE_NEXT_TAG]
+                    Constants.MILESTONE_LAST_DATE = state[Utility.__MILESTONE_LAST_DATE]
         return Utility.__is_milestone_state_ok(Constants.MILESTONE_STATE)
 
     @staticmethod
@@ -259,10 +262,11 @@ class Utility(object):
         ok = ok and Utility.__MILESTONE_NEXT_TAG in state
         ok = ok and Utility.__MILESTONE_LAST_NAME in state
         ok = ok and Utility.__MILESTONE_LAST_TAG in state
+        ok = ok and Utility.__MILESTONE_LAST_DATE in state
         return ok
 
     @staticmethod
-    def save_milestone_status(m_type: str, next_name: str, next_tag: str, last_name: str, last_tag: str):
+    def save_milestone_status(m_type: str, next_name: str, next_tag: str, last_name: str, last_tag: str, last_date: str):
         state = {}
         if isinstance(m_type, str) and m_type:
             state[Utility.__MILESTONE_NEXT_TYPE] = m_type
@@ -274,6 +278,8 @@ class Utility(object):
             state[Utility.__MILESTONE_LAST_NAME] = last_name
         if isinstance(last_tag, str) and last_tag:
             state[Utility.__MILESTONE_LAST_TAG] = last_tag
+        if isinstance(last_date, str) and last_date:
+            state[Utility.__MILESTONE_LAST_DATE] = last_date
         if Utility.__is_milestone_state_ok(state):
             Constants.MILESTONE_STATE = state
             Utility.save_json(Constants.MILESTONE_STATE, Constants.MILESTONE_STATE_FILE)

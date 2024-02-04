@@ -167,8 +167,10 @@ class NewMilestone(wx.Dialog):
         self.SetMinSize(size)
         self.panel = wx.Panel(self)
         self.buttonOk = wx.Button(self, wx.ID_OK)
+        self.buttonCancel = wx.Button(self, wx.ID_CANCEL)
         self.sizerB = wx.StdDialogButtonSizer()
         self.sizerB.AddButton(self.buttonOk)
+        self.sizerB.AddButton(self.buttonCancel)
         self.sizerB.Realize()
         self.sizer = wx.BoxSizer(wx.VERTICAL)
         panel_sizer = wx.BoxSizer(wx.VERTICAL)
@@ -221,17 +223,20 @@ class NewMilestone(wx.Dialog):
         self.tag_txt_ctrl.ChangeValue(self.milestone_tag)
 
     @staticmethod
-    def launch(parent: wx.Panel, repo: CommunityRepo):
+    def launch(parent: wx.Panel, repo: CommunityRepo) -> bool:
         popup = not Utility.milestone_status()
         ti = repo.last_milestone_tag()
         popup = popup or ti.tag_name != Utility.last_saved_milestone_tag()
         if popup:
             with NewMilestone(parent, repo) as dlg:
-                dlg.ShowModal()
-                if dlg.milestone_name and dlg.milestone_tag:
-                    Utility.save_milestone_status(dlg.milestone_type,
-                                                  dlg.milestone_name, dlg.milestone_tag,
-                                                  ti.milestone, ti.tag_name)
+                if dlg.ShowModal() == wx.ID_OK:
+                    if dlg.milestone_name and dlg.milestone_tag:
+                        Utility.save_milestone_status(dlg.milestone_type,
+                                                      dlg.milestone_name, dlg.milestone_tag,
+                                                      ti.milestone, ti.tag_name, ti.date)
+                        return True
+            return False
+        return True
 
 
 class ProposalSelector(wx.Dialog):
@@ -414,7 +419,9 @@ class OsduApp(wx.Frame):
         self.__log_window()
         repo = CommunityRepo()
         if repo.ok:
-            NewMilestone.launch(self.panel, repo)
+            ok = NewMilestone.launch(self.panel, repo)
+            if not ok:
+                exit('The next milestone type must be set. Exit')
 
     @staticmethod
     def on_windows() -> bool:
@@ -848,7 +855,9 @@ class OsduApp(wx.Frame):
                         self.community.AppendText(pathname)
                         self.paired_repos.set_community_mirror(pathname)
                         community_repo = CommunityRepo(pathname)
-                        NewMilestone.launch(self.panel, community_repo)
+                        ok = NewMilestone.launch(self.panel, community_repo)
+                        if not ok:
+                            exit('The next milestone type must be set. Exit')
                 except git.InvalidGitRepositoryError as err:
                     msg = f'GitLab error:\n{str(err)}'
             if msg is not None:
@@ -859,6 +868,7 @@ class OsduApp(wx.Frame):
         OsduSpellChecker.reset()  # clear the word list
         Progress.reset()
         Logger.reset()
+        status = Utility.milestone_status()
         self.__update_branch_name()
         self.__start_and_finish_logging(start=True)
         if isinstance(Logger.WIDGET, wx.TextCtrl):
