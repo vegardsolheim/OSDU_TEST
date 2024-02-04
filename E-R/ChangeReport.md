@@ -1777,8 +1777,8 @@ Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-20
          &rarr; [reference-data--WellFluidRole](./reference-data/WellFluidRole.1.0.0.md). Types previously referring to
          FluidRole are updated to also permit relationships to the new WellFluidRole.
 
-
-# Snapshot 2023-11-24 (towards M23)
+<a name="snapshot-2023-11-24-towards-m23"></a>
+# Milestone M23.0 Tag v0.26.0
 
 Detailed report of changes _after_ [2023-11-24](./_ChangeReports/ChangeReport-2023-11-24.md).
 
