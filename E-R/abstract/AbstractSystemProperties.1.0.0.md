@@ -8,7 +8,6 @@
 System properties to be injected at root level by the OsduSchemaComposer script.
 * Source `kind` (`x-osdu-schema-source`): `schema-namespace:source-context:entity-type:0.0.0`
 * Schema status: Never bootstrapped (not deployed)
-* First deployed with milestone M23.1, tag v0.26.1
 * Link to &rarr; [Authoring Schema AbstractSystemProperties.1.0.0.json](../../Authoring/abstract/AbstractSystemProperties.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractSystemProperties.1.0.0.json](../../Generated/abstract/AbstractSystemProperties.1.0.0.json)
 * Link to &rarr; [Example Record AbstractSystemProperties.1.0.0.json](../../Examples/abstract/AbstractSystemProperties.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

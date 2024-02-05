@@ -259,7 +259,7 @@ class Report(object):
                 if major == "0" else ''
             lines.append(f'* Schema status: {status}{is_experimental}')
             milestone, tag = CommunityRepo.milestone_for_kind(kind)
-            if milestone and tag:
+            if milestone and tag and kind != Constants.SYSTEM_PROPERTIES_KIND:
                 lines.append(f'* First deployed with milestone {milestone}, tag {tag}')
         governance_model = Constants.get_governance_model(schema)
         governance_authorities = Constants.get_governance_authorities(schema)
