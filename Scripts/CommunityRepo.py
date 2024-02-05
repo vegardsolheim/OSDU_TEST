@@ -2,7 +2,7 @@ import contextlib
 import json
 import os
 import re
-from git import Repo, IndexFile, Remote, GitCommandError
+from git import Repo, IndexFile, Remote, Commit, GitCommandError
 from typing import Tuple, Union
 
 from Scripts.Logger import Logger
@@ -17,6 +17,7 @@ class TagInfo(object):
     __KEY = 'Key'
     __SHORT_KEY = 'ShortKey'
     __DATE = 'Date'
+    __DATE_TIME = 'DateTime'
     __COMMIT_SHA = 'CommitSHA'
     __MAJOR = 'Major'
     __MINOR = 'Minor'
@@ -25,9 +26,13 @@ class TagInfo(object):
     __SEQUENCE_FILE_NAME = 'SequenceFileName'
     __FILE_SUFFIX = '_load_sequence.json'
 
-    def __init__(self, tag_name: str, commit_user: str, commit_sha: str, date: str):
+    def __init__(self, tag_name: str, commit: Commit):
         sem_vers = self.__TAG_PATTERN_RE.findall(tag_name)
         if sem_vers and len(sem_vers[0]) == 3:
+            commit_user = commit.author.name
+            commit_sha = commit.hexsha
+            self.date = commit.committed_datetime.date().isoformat()
+            self.commit_date_time = commit.committed_datetime.isoformat()
             major, minor, patch = sem_vers[0]
             self.patch = float(patch)
             self.key = f'{major}.{minor}.{self.patch}'
@@ -46,7 +51,6 @@ class TagInfo(object):
                 self.short_key = self.tag_no
                 self.milestone = f'M{m_prefix}{self.minor - 3}.{int(self.patch)}'
                 self.sequence_file_name = f'{self.tag_name}{TagInfo.__FILE_SUFFIX}'
-            self.date = date
             self.ok = True
         else:
             self.ok = False
@@ -149,6 +153,7 @@ class CommunityRepo(object):
         ti = self.last_milestone_tag()
         commit_user = ti.commit_user if ti else ''
         commit_sha = ti.commit_sha if ti else ''
+        commit_time = ti.commit_date_time
         return [
             '\n',
             *(
@@ -159,7 +164,7 @@ class CommunityRepo(object):
                 fmt.format('Repository', community, local),
                 fmt.format(
                     'Last updated',
-                    str(Constants.MILESTONE_LAST_DATE),
+                    commit_time,
                     update_time,
                 ),
                 fmt.format(
@@ -174,7 +179,7 @@ class CommunityRepo(object):
     def __local_repo_info() -> Tuple[str, str, str]:
         repo = LocalRepo()
         if repo.branch_name == 'master':
-            return str(repo.repo.active_branch.commit.committed_datetime), \
+            return repo.repo.active_branch.commit.committed_datetime.isoformat(), \
                 repo.repo.active_branch.commit.committer.name, \
                 repo.repo.active_branch.commit.hexsha
         upd = '_To be updated manually when publishing to the community repository._'
@@ -220,8 +225,7 @@ class CommunityRepo(object):
         if not self.__m_tags:
             prepare = {}
             for tag in self.community_repo.tags:
-                dt = str(tag.commit.committed_datetime.date())
-                ti = TagInfo(tag.name, tag.commit.author.name, tag.commit.hexsha, dt)
+                ti = TagInfo(tag.name, tag.commit)
                 if ti.ok:
                     prepare[ti.key] = ti
             last_key = ''
