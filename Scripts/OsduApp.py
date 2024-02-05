@@ -160,7 +160,7 @@ class NewMilestone(wx.Dialog):
         last_milestone = f'Name: {ti.milestone} Tag: {ti.tag_name}'
         self.milestone_name, self.milestone_tag = self.repo.next_milestone_default(None)
         title = 'New Milestone type required'
-        size = wx.Size(350, 200)
+        size = wx.Size(350, 230)
         super().__init__(parent=parent, title=title,
                          size=size,
                          style=wx.DEFAULT_DIALOG_STYLE | wx.RESIZE_BORDER)
@@ -179,18 +179,18 @@ class NewMilestone(wx.Dialog):
         label_name = wx.StaticText(self.panel, label="Milestone Name:", style=wx.ALIGN_RIGHT)
         l_size = label_name.GetSize()
         style = 0 if OsduApp.on_windows() else wx.CB_READONLY
-        combo = wx.ComboBox(self.panel, choices=Constants.MILESTONE_TYPES, style=style, name='MilestoneType')
+        combo = wx.Choice(self.panel, choices=Constants.MILESTONE_TYPES, style=style, name='MilestoneType')
         self.milestone_type = Constants.MILESTONE_TYPES[0]
-        combo.ChangeValue(self.milestone_type)
+        combo.SetSelection(0)
         bs0.Add(combo, 2, wx.EXPAND | wx.ALL, 5)
         panel_sizer.Add(bs0, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
-        combo.Bind(wx.EVT_COMBOBOX, self.__on_milestone_type_select)
+        combo.Bind(wx.EVT_CHOICE, self.__on_milestone_type_select)
         # Milestone Last
         bs1 = wx.BoxSizer(wx.HORIZONTAL)
         label_last = wx.StaticText(self.panel, label="Last Milestone:", style=wx.ALIGN_RIGHT, size=l_size)
         bs1.Add(label_last, 1, wx.EXPAND | wx.ALL, 5)
         self.last_txt_ctrl = wx.TextCtrl(self.panel, id=-1, value=last_milestone, pos=wx.DefaultPosition,
-                                        style=wx.TE_DONTWRAP | wx.SUNKEN_BORDER | wx.TE_READONLY)
+                                        style=wx.SUNKEN_BORDER | wx.TE_READONLY)
         bs1.Add(self.last_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
         panel_sizer.Add(bs1, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
 
@@ -198,7 +198,7 @@ class NewMilestone(wx.Dialog):
         bs2 = wx.BoxSizer(wx.HORIZONTAL)
         bs2.Add(label_name, 1, wx.EXPAND | wx.ALL, 5)
         self.nam_txt_ctrl = wx.TextCtrl(self.panel, id=-1, value=self.milestone_name, pos=wx.DefaultPosition,
-                                        style=wx.TE_DONTWRAP | wx.SUNKEN_BORDER | wx.TE_READONLY)
+                                        style=wx.SUNKEN_BORDER | wx.TE_READONLY)
         bs2.Add(self.nam_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
         panel_sizer.Add(bs2, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
 
@@ -206,7 +206,7 @@ class NewMilestone(wx.Dialog):
         bs3 = wx.BoxSizer(wx.HORIZONTAL)
         bs3.Add(label_tag, 1, wx.EXPAND | wx.ALL, 5)
         self.tag_txt_ctrl = wx.TextCtrl(self.panel, id=-1, value=self.milestone_tag, pos=wx.DefaultPosition,
-                                        style=wx.TE_DONTWRAP | wx.SUNKEN_BORDER | wx.TE_READONLY)
+                                        style=wx.SUNKEN_BORDER | wx.TE_READONLY)
         bs3.Add(self.tag_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
         panel_sizer.Add(bs3, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
 
@@ -216,7 +216,7 @@ class NewMilestone(wx.Dialog):
         self.SetSizer(self.sizer)
 
     def __on_milestone_type_select(self, event):
-        self.milestone_type = event.EventObject.GetValue()
+        self.milestone_type = Constants.MILESTONE_TYPES[event.EventObject.CurrentSelection]
         self.milestone_name, self.milestone_tag = self.repo.next_milestone_default(self.milestone_type)
         print(f'Got {self.milestone_type}:  Updating {self.milestone_name} {self.milestone_tag}')
         self.nam_txt_ctrl.ChangeValue(self.milestone_name)
