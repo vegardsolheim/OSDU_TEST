@@ -828,7 +828,7 @@ can be specified. Searching for commonly used names or terms should resolve to t
 
 # 5. Geographical Placement
 
-To enable discovery by spatial search it is necessary to associate some kind of geographic location. Theis can be done
+To enable discovery by spatial search it is necessary to associate some kind of geographic location. This can be done
 via the `data.SpatialArea` property. In the worked examples only the WGS 84 coordinates are populated, but in principle
 also original, e.g. projected map coordinates, can be used in `data.AsIngestedCoordinates`.
 
