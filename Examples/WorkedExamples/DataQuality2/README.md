@@ -6,7 +6,7 @@
 
 Here the entity relationship diagram for the items involved in the use case below:
 
-![OSDU DataQuality Entities](EntityRelationships/OSDU_DataQuality_Entities.png)
+![OSDU DataQuality Entities](EntityRelationships/OSDU_DataQuality_Entities.drawio.png)
 
 [Back to TOC](#TOC)
 
