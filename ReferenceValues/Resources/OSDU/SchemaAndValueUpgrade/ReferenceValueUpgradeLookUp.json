@@ -891,6 +891,37 @@
       ]
     }
   },
+  "FluidContactType": {
+    "Code": "FluidContactType",
+    "Description": "Reference value upgrade look-up table and usage references for FluidContactType.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--FluidContactType:WaterOilContact:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--FluidContactType:OilWaterContact:"
+      }
+    },
+    "Name": "FluidContactType",
+    "UsingKinds": {
+      "osdu:wks:work-product-component--FluidBoundaryInterpretation:1.0.0": [
+        {
+          "Path": "data.FluidContactTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product-component--FluidBoundaryInterpretation:1.1.0": [
+        {
+          "Path": "data.FluidContactTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:work-product-component--FluidBoundaryInterpretation:1.2.0": [
+        {
+          "Path": "data.FluidContactTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ]
+    }
+  },
   "FluidRole": {
     "Code": "FluidRole",
     "Description": "Reference value upgrade look-up table and usage references for FluidRole.",
