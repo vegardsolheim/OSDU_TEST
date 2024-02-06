@@ -819,7 +819,7 @@
     "kind": "reference-data--FluidContactType:1.0.0",
     "Key": "FluidContactType.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/FluidContactType.1.0.0.json",
-    "LastCommitDate": "2023-01-27T11:34:12+00:00"
+    "LastCommitDate": "2024-02-06T16:07:03+00:00"
   },
   {
     "kind": "reference-data--FluidDensityMeasurementMethod:1.0.0",
@@ -2499,6 +2499,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2024-02-02T10:09:11+00:00"
+    "LastCommitDate": "2024-02-06T16:13:59+00:00"
   }
 ]
