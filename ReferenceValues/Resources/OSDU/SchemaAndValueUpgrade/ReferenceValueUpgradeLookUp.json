@@ -14678,6 +14678,37 @@
       ]
     }
   },
+  "WellboreOpeningType": {
+    "Code": "WellboreOpeningType",
+    "Description": "Reference value upgrade look-up table and usage references for WellboreOpeningType.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--WellboreOpeningType:Perforated:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellboreOpeningType:Perforation:"
+      },
+      "{{NAMESPACE}}:reference-data--WellboreOpeningType:Slotted:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellboreOpeningType:Preperforated:"
+      },
+      "{{NAMESPACE}}:reference-data--WellboreOpeningType:TubingPunch:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--WellboreOpeningType:Punch:"
+      }
+    },
+    "Name": "WellboreOpeningType",
+    "UsingKinds": {
+      "osdu:wks:master-data--WellboreOpening:1.1.0": [
+        {
+          "Path": "data.WellboreOpeningTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:master-data--WellboreOpening:1.2.0": [
+        {
+          "Path": "data.WellboreOpeningTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ]
+    }
+  },
   "WellboreTrajectoryType": {
     "Code": "WellboreTrajectoryType",
     "Description": "Reference value upgrade look-up table and usage references for WellboreTrajectoryType.",
