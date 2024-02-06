@@ -144,7 +144,10 @@ class MigrationGuide(object):
         for file in files:
             folder = os.path.basename(os.path.dirname(file))
             with contextlib.suppress(ValueError):
-                milestone = int(folder[1:])
+                if '.' in folder:
+                    milestone = float(folder[1:])
+                else:
+                    milestone = int(folder[1:])
                 m_dict[milestone] = file
         return [m_dict[key] for key in sorted(m_dict.keys())] if m_dict else []
 
