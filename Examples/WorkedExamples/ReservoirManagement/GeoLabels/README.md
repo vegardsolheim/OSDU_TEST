@@ -103,7 +103,7 @@ into an [OSDU GeoLabelSet record](./records/GeoLabelSet-BLOK-F-SAND-1.json).
 | NetToGrossRatio                       | 0.67                 | Euc  |
 | ---                                   | ---                  | ---  |
 | Temperature Max                       | 160                  | degC |
-| AverageMaturityOil                    | 55.48                | Euc  |
+| AverageMaturityOil                    | 55.48                | %    |
 | AveragePermeability                   | 0.6                  | mD   |
 | AveragePorosity                       | 25                   | %    |
 | IsFractured                           | TRUE                 |      |
@@ -173,7 +173,7 @@ calculation”. The output of the in-place-estimated-volumes will be represented
 | **Average Net pay thickness**      | **25**              | **ft** |
 | **Net pay (low case)**             | **20**              | **ft** |
 | **Net pay (high case)**            | **30**              | **ft** |
-| Initial Gas/Oil Ratio              | 60                  | Euc    |
+| Initial Gas/Oil Ratio              | 60                  | %      |
 | Reservoir Average Depth            | 1500                | ft     |
 |                                    |                     |        |
 | **Permeability**                   | **0.6**             | **mD** |
