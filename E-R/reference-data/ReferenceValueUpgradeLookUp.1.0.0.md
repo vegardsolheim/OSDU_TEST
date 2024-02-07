@@ -154,7 +154,7 @@ ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated
 
 * Status: Authoring
 * Governance: LOCAL
-* The table below shows all 45 values in the reference-values repository's manifest.
+* The table below shows all 46 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ReferenceValueUpgradeLookUp](../../ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json).
 * Link to the reference value workbook for &rarr; [ReferenceValueUpgradeLookUp.1.0.0.xlsx](../../ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx).
 

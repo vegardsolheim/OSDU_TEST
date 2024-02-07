@@ -1,6 +1,6 @@
 # Reference Value Migration Resources
 
-In total 39 reference-value lists provide migration configurations:
+In total 40 reference-value lists provide migration configurations:
 
 | `kind` with Migration Configurations | Number of Configurations |
 |---|---:|
