@@ -169,7 +169,7 @@ calculation”. The output of the in-place-estimated-volumes will be represented
 |                                    |                     |        |
 | Initial Hydrocarbon Column (oil)   | 50                  | m      |
 | Net pay to Gross pay ratio         | 0.67                | Euc    |
-| Gross sand thickness               | 0.67                | ft     |
+| Gross sand thickness               | 38                  | ft     |
 | **Average Net pay thickness**      | **25**              | **ft** |
 | **Net pay (low case)**             | **20**              | **ft** |
 | **Net pay (high case)**            | **30**              | **ft** |

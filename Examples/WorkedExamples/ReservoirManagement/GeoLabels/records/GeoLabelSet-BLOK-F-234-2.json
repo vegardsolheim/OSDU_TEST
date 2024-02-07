@@ -52,7 +52,7 @@
       },
       {
         "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Sand.Thickness.TrueVertical:",
-        "ValueAsNumber": 0.67
+        "ValueAsNumber": 37.0
       },
       {
         "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Pay.Thickness.TrueVertical.Average.Net:",
