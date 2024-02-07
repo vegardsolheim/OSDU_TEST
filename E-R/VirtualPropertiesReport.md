@@ -698,6 +698,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--WellboreFluidType:1.0.0](reference-data/WellboreFluidType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--WellboreOpeningStateType:1.0.0](reference-data/WellboreOpeningStateType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--WellboreOpeningType:1.0.0](reference-data/WellboreOpeningType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--WellboreOpeningType:1.0.1](reference-data/WellboreOpeningType.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--WellboreReason:1.0.0](reference-data/WellboreReason.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--WellboreReason:1.0.1](reference-data/WellboreReason.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--WellboreTrajectoryType:1.0.0](reference-data/WellboreTrajectoryType.1.0.0.md) |  - | data.Name | No location defined in schema|

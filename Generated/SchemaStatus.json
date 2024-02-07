@@ -792,6 +792,7 @@
   "osdu:wks:reference-data--WellboreFluidType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--WellboreOpeningStateType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--WellboreOpeningType:1.0.0": "PUBLISHED",
+  "osdu:wks:reference-data--WellboreOpeningType:1.0.1": "PUBLISHED",
   "osdu:wks:reference-data--WellboreReason:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--WellboreReason:1.0.1": "PUBLISHED",
   "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0": "PUBLISHED",
