@@ -525,6 +525,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [WellboreFluidType.1.0.0](../reference-data/WellboreFluidType.1.0.0.md) | allOf | one |  |
 | Included by | [WellboreOpeningStateType.1.0.0](../reference-data/WellboreOpeningStateType.1.0.0.md) | allOf | one |  |
 | Included by | [WellboreOpeningType.1.0.0](../reference-data/WellboreOpeningType.1.0.0.md) | allOf | one |  |
+| Included by | [WellboreOpeningType.1.0.1](../reference-data/WellboreOpeningType.1.0.1.md) | allOf | one |  |
 | Included by | [WellboreReason.1.0.0](../reference-data/WellboreReason.1.0.0.md) | allOf | one |  |
 | Included by | [WellboreReason.1.0.1](../reference-data/WellboreReason.1.0.1.md) | allOf | one |  |
 | Included by | [WellboreTrajectoryType.1.0.0](../reference-data/WellboreTrajectoryType.1.0.0.md) | allOf | one |  |
