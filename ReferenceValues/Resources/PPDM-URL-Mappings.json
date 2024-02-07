@@ -189,6 +189,12 @@
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Role",
     "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx"
   ],
+  "WellboreOpeningType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Reservoir_Contact_Type"
+  ],
+  "WellboreOpeningType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Reservoir_Contact_Type"
+  ],
   "WellboreReason.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Wellbore_Reason"
   ],

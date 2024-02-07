@@ -15627,6 +15627,59 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:WellboreOpeningType",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Code": "WellboreOpeningType",
+        "Description": "Reference value upgrade look-up table and usage references for WellboreOpeningType.",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--WellboreOpeningType:Perforated:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--WellboreOpeningType:Perforation:"
+          },
+          "{{NAMESPACE}}:reference-data--WellboreOpeningType:Slotted:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--WellboreOpeningType:Preperforated:"
+          },
+          "{{NAMESPACE}}:reference-data--WellboreOpeningType:TubingPunch:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--WellboreOpeningType:Punch:"
+          }
+        },
+        "Name": "WellboreOpeningType",
+        "UsingKinds": {
+          "osdu:wks:master-data--WellboreOpening:1.1.0": [
+            {
+              "Path": "data.WellboreOpeningTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:master-data--WellboreOpening:1.2.0": [
+            {
+              "Path": "data.WellboreOpeningTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 3d96f2a3.",
+        "CommitDate": "2024-02-06T17:45:12+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:WellboreTrajectoryType",
       "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
       "acl": {

@@ -138,3 +138,35 @@
 |Structural.ThrustSheet|2024-01-26|New value added| |
 
 [Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--WellboreOpeningType:1.0.0`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|OpenHole|2024-01-29|Revised the definition| |
+|Perforation|2024-01-29|New value| |
+|Preperforated|2024-01-29|New value| |
+|Punch|2024-01-29|New value| |
+|Perforated|2024-01-29|-|Perforation|
+|Screen|2024-01-29|Does not create the reservoir contact| |
+|SlidingSleeve|2024-01-29|Does not create the reservoir contact| |
+|Slotted|2024-01-29|Use superseded value and values in alias.|Preperforated|
+|TubingPunch|2024-01-19|Use superseded value|Punch|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--WellboreOpeningType:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|OpenHole|2024-01-29|Revised the definition| |
+|Perforation|2024-01-29|New value| |
+|Preperforated|2024-01-29|New value| |
+|Punch|2024-01-29|New value| |
+|Perforated|2024-01-29|-|Perforation|
+|Screen|2024-01-29|Does not create the reservoir contact| |
+|SlidingSleeve|2024-01-29|Does not create the reservoir contact| |
+|Slotted|2024-01-29|Use superseded value and values in alias.|Preperforated|
+|TubingPunch|2024-01-19|Use superseded value|Punch|
+
+[Back to TOC](#TOC)

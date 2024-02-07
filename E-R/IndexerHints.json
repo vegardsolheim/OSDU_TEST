@@ -3637,6 +3637,9 @@
   "osdu:wks:reference-data--WellboreOpeningType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--WellboreOpeningType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--WellboreReason:1.0.0": {
     "data.NameAlias[]": "nested"
   },

@@ -1857,13 +1857,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
-    "LastCommitDate": "2024-01-30T16:41:16+00:00"
+    "LastCommitDate": "2024-02-06T17:45:12+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
-    "LastCommitDate": "2024-01-30T16:41:16+00:00"
+    "LastCommitDate": "2024-02-06T17:45:12+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2454,10 +2454,10 @@
     "LastCommitDate": "2022-09-14T11:28:34+02:00"
   },
   {
-    "kind": "reference-data--WellboreOpeningType:1.0.0",
-    "Key": "WellboreOpeningType.1.0.0",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellboreOpeningType.1.0.0.json",
-    "LastCommitDate": "2023-02-13T15:50:51+00:00"
+    "kind": "reference-data--WellboreOpeningType:1.0.1",
+    "Key": "WellboreOpeningType.1.0.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellboreOpeningType.1.0.1.json",
+    "LastCommitDate": "2024-02-06T07:17:49+00:00"
   },
   {
     "kind": "reference-data--WellboreReason:1.0.1",
@@ -2499,6 +2499,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1.0.0",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json",
-    "LastCommitDate": "2024-02-02T10:09:11+00:00"
+    "LastCommitDate": "2024-02-06T17:45:12+00:00"
   }
 ]

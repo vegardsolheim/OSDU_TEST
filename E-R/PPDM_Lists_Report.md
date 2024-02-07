@@ -2,7 +2,7 @@
 
 # List of PPDM Governed Reference Value Lists
 
-Total number of PPDM governed reference value lists: 54.
+Total number of PPDM governed reference value lists: 55.
 
 * [AdditiveRole.1.0.0](reference-data/AdditiveRole.1.0.0.md) &mdash; _The chief purpose or reason for adding a substance to a fluid used in a downhole operation._
 * [AdditiveType.1.0.1](reference-data/AdditiveType.1.0.1.md) &mdash; _A liquid, solid or gaseous substance used to manipulate the function or properties of a fluid._
@@ -49,6 +49,7 @@ Total number of PPDM governed reference value lists: 54.
 * [VelocityType.1.0.1](reference-data/VelocityType.1.0.1.md) &mdash; _A descriptive term applied to a seismic velocity to indicate the type of calculation applied to the seismic data._
 * [VerticalMeasurementPath.1.0.1](reference-data/VerticalMeasurementPath.1.0.1.md) &mdash; _The type of distance of a point relative to a defined reference point._
 * [VerticalMeasurementType.1.0.2](reference-data/VerticalMeasurementType.1.0.2.md) &mdash; _A horizontal plane of reference for well depth and elevation measurements._
+* [WellboreOpeningType.1.0.1](reference-data/WellboreOpeningType.1.0.1.md) &mdash; _The type of opening to enable flow between the wellbore and the reservoir._
 * [WellboreReason.1.0.1](reference-data/WellboreReason.1.0.1.md) &mdash; _A general description of the technical or operational reason for drilling a wellbore._
 * [WellboreTrajectoryType.1.0.0](reference-data/WellboreTrajectoryType.1.0.0.md) &mdash; _Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geometry of the wellbore relative to the vertical plane. The specific criteria may vary by operator or regulator. The facet value may change if conditions encountered during drilling are not what was planned or permitted._
 * [WellBusinessIntention.1.0.0](reference-data/WellBusinessIntention.1.0.0.md) &mdash; _Business Intention [Well Business Intention] is the general purpose for which resources are approved for drilling a new well or subsequent wellbore(s)._
