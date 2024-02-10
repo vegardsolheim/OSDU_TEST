@@ -434,7 +434,7 @@ All cost units contain `DisplayName` alias definitions, which use the currency s
 ### Example values for US Dollar
 
 Units for the other currencies are defined accordingly. All units are provided as 
-[UnitOfMeasure manifest](../../Manifests/reference-data/OPEN/UnitOfMeasure.1.0.0.CostUnits.json). The list below is 
+[UnitOfMeasure manifest](../../Manifests/reference-data/OPEN/UnitOfMeasure.1.CostUnits.json). The list below is 
 sorted alphabetically.
 
 | `id`                                                                              | Name                                                              | Description                                                             |
