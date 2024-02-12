@@ -41,9 +41,7 @@
     }
   },
   "IngestionSequence": [
-    "AliasNameTypeClass.1",
-    "AliasNameType.1",
-    "StandardsOrganisation.1",
+    "ANT_ANTC_SO",
     "ActivityLevel.1",
     "ActivityCode.1",
     "ActivityOutcome.1",
@@ -128,8 +126,7 @@
     "ContractorType.1",
     "ConventionalCoreType.1",
     "ConveyanceMethod.1",
-    "CoordinateTransformation.1",
-    "CoordinateReferenceSystem.1",
+    "CRS_CT",
     "CorePreservationType.1",
     "Currency.1",
     "CurveIndexDimensionType.1",
@@ -463,13 +460,10 @@
     "ReferenceValueUpgradeLookUp.1"
   ],
   "ManifestsToBeInternallyOrdered": [
-    "AliasNameTypeClass.1",
-    "AliasNameType.1",
-    "StandardsOrganisation.1",
+    "ANT_ANTC_SO",
     "ChronoStratigraphy.1",
     "PropertyType.1",
-    "CoordinateTransformation.1",
-    "CoordinateReferenceSystem.1",
+    "CRS_CT",
     "DataQualityRuleSet.1",
     "ExternalUnitOfMeasure.1",
     "OsduDomain.1",
