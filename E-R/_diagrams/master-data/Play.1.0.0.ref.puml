@@ -169,6 +169,7 @@ VelocityModeling  →  GeoContexts[].PlayID
 VoidageGroupInterpretation  →  GeoContexts[].PlayID
 WellFluidsReport  →  GeoContexts[].PlayID
 WellLog  →  GeoContexts[].PlayID
+WellLogProcessing  →  GeoContexts[].PlayID
 WellMAASP  →  GeoContexts[].PlayID
 WellOperationsReport  →  GeoContexts[].PlayID
 WellboreIntervalSet  →  GeoContexts[].PlayID

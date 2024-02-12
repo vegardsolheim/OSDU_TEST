@@ -96,6 +96,7 @@ The activity abstraction included by work-product-component group-type entities,
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [SamplesAnalysis.1.0.0](../work-product-component/SamplesAnalysis.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogProcessing.1.0.0](../work-product-component/WellLogProcessing.1.0.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

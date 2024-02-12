@@ -6032,6 +6032,20 @@
     "data.LineageAssertions[]": "flattened",
     "data.Curves[]": "nested"
   },
+  "osdu:wks:work-product-component--WellLogProcessing:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.Parameters[]": "nested",
+    "data.Parameters[].Keys[]": "object",
+    "data.SoftwareSpecifications[]": "flattened",
+    "data.ActivityStates[]": "flattened"
+  },
   "osdu:wks:work-product-component--WellMAASP:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",

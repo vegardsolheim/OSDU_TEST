@@ -221,6 +221,7 @@ abstract "AbstractWPCActivity" <<Abstraction>> {
 Activity  →  Parameters[].DataQuantityParameterUOMID
 RockSampleAnalysis  →  Parameters[].DataQuantityParameterUOMID
 SamplesAnalysis  →  Parameters[].DataQuantityParameterUOMID
+WellLogProcessing  →  Parameters[].DataQuantityParameterUOMID
 }
 abstract "AbstractWorkProductComponent" <<abstract>> {
 Activity  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
@@ -367,6 +368,8 @@ WellFluidsReport  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 WellFluidsReport  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 WellLog  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 WellLog  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+WellLogProcessing  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+WellLogProcessing  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 WellMAASP  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 WellMAASP  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 WellOperationsReport  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID

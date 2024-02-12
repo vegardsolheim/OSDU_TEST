@@ -27,7 +27,7 @@
         "AttributionPublication": "https://wiki.seg.org",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:57:49+00:00"
+        "CommitDate": "2023-10-24T07:57:49+00:00"
       }
     },
     {
@@ -56,7 +56,7 @@
         "AttributionPublication": "https://wiki.seg.org",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:57:49+00:00"
+        "CommitDate": "2023-10-24T07:57:49+00:00"
       }
     },
     {
@@ -85,7 +85,7 @@
         "AttributionPublication": "https://wiki.seg.org",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:57:49+00:00"
+        "CommitDate": "2023-10-24T07:57:49+00:00"
       }
     },
     {
@@ -114,7 +114,7 @@
         "Description": "DEPRECATED: Please use Code=\"Automatic\" with Name=\"Automatic\" instead. Seismic picking performed using autotracking method",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:57:49+00:00"
+        "CommitDate": "2023-10-24T07:57:49+00:00"
       }
     },
     {
@@ -143,7 +143,7 @@
         "Description": "DEPRECATED: Please use Code=\"Mixed\" with Name=\"Mixed\" instead. Interpolated Seed used as Seismic picking method",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:57:49+00:00"
+        "CommitDate": "2023-10-24T07:57:49+00:00"
       }
     },
     {
@@ -172,7 +172,7 @@
         "Description": "DEPRECATED: Please use Code=\"Automatic\" with Name=\"Automatic\" instead. Primary Seed used as Seismic picking method",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:57:49+00:00"
+        "CommitDate": "2023-10-24T07:57:49+00:00"
       }
     }
   ]

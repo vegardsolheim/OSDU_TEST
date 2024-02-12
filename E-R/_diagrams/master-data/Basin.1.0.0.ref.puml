@@ -169,6 +169,7 @@ VelocityModeling  →  GeoContexts[].BasinID
 VoidageGroupInterpretation  →  GeoContexts[].BasinID
 WellFluidsReport  →  GeoContexts[].BasinID
 WellLog  →  GeoContexts[].BasinID
+WellLogProcessing  →  GeoContexts[].BasinID
 WellMAASP  →  GeoContexts[].BasinID
 WellOperationsReport  →  GeoContexts[].BasinID
 WellboreIntervalSet  →  GeoContexts[].BasinID
