@@ -14,7 +14,6 @@ from Scripts.Logger import Logger
 class SchemaServiceBootstrapper(object):
     PUBLISHED_SEQUENCES = [*Constants.LOAD_PATH[:2], '_PublishedLoadSequences']
     INCREMENTAL_SEQUENCES = [*Constants.LOAD_PATH, '_IncrementalLoadSequences']
-    OSDU_WKS = 'osdu:wks:'
     SKIP = ['abstract--AbstractSystemProperties.1.0.0.json', 'AbstractSystemProperties.1.0.0.json',
             'SchemaStatus.json', 'Proposal_Template.1.0.0.json']
 
@@ -67,7 +66,7 @@ class SchemaServiceBootstrapper(object):
         if kind is None:
             print('Could not find kind in schema.')
             exit(-1)
-        kind = kind.replace(self.OSDU_WKS, self.custom_wks)
+        kind = kind.replace(Constants.OSDU_WKS, self.custom_wks)
         return SchemaInfo(kind).get_info()
 
     def __build_dependency_list(self):
@@ -252,7 +251,7 @@ class SchemaServiceBootstrapper(object):
                 assert (dep is not None)
                 kind = dep.get(Constants.SYS_KIND)
                 assert (kind is not None)
-                kind = kind.replace(self.OSDU_WKS, self.custom_wks)
+                kind = kind.replace(Constants.OSDU_WKS, self.custom_wks)
                 schema[key] = kind
             elif isinstance(value, dict):
                 self.__swap_file_reference_with_kind(value)

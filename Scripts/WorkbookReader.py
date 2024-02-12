@@ -9,6 +9,8 @@ import warnings
 from Scripts.Logger import Logger
 from Scripts.Utility import Utility
 from Scripts.Constants import Constants
+from Scripts.TypeCatalog import TypeCatalog
+
 from Scripts.SchemaUpgradeConfiguration import CreateReferenceValueUpgradeResources
 
 
@@ -47,18 +49,16 @@ class PPDMUtility(object):
     @staticmethod
     def get_url_mappings() -> dict:
         if not PPDMUtility.__MAPPING_CACHE:
-            path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                                PPDMUtility.RESOURCES, PPDMUtility.PPDM_URL_MAPPINGS_PATH)
+            path = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                                    PPDMUtility.RESOURCES, PPDMUtility.PPDM_URL_MAPPINGS_PATH))
             PPDMUtility.__MAPPING_CACHE = Utility.load_json(path) if os.path.exists(path) else {}
         return PPDMUtility.__MAPPING_CACHE
 
     @staticmethod
     def base_type(path: str) -> str:
-        name = os.path.splitext(os.path.basename(path))[0]
-        if not name.split('.')[-1].isdigit():
-            part = '.'.join(name.split('.')[:-1])
-            name = part if part else name
-        return name
+        if name := TypeCatalog.extract_name(path):
+            return name
+        return os.path.splitext(os.path.basename(path))[0]
 
     @staticmethod
     def __merge_one_mapping_into_mappings(one_mapping: dict, mappings: dict):
@@ -150,7 +150,8 @@ class PPDMWorkbook(object):
         self.wb = wb
         self.ok = self.is_ppdm()
         self.osdu_entity_file_name = osdu_entity_file_name
-        osdu_entity_type_name = '.'.join(osdu_entity_file_name.split('.')[:-3])
+        key = f'{osdu_entity_file_name}{Constants.EXCEL_EXTENSION}'
+        osdu_entity_type_name = TypeCatalog.extract_name(key)
         self.alias_split = ',' if osdu_entity_type_name in self.ALIAS_WITH_COMMAS else self.ALIAS_SPLIT_DEFAULT
         self.osdu_entity_type_name = osdu_entity_type_name
         self.entity_type_name = ''
@@ -411,6 +412,7 @@ class WorkbookReader(object):
         self.entity_description = entity_description
         self.wb = None
         self.entity = None
+        self.entity_major = None
         self.state = None
         self.headers = None
         self.header_set = None
@@ -424,6 +426,7 @@ class WorkbookReader(object):
         warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
         self.wb = openpyxl.load_workbook(filename=file_path, data_only=True)
         self.entity = PPDMUtility.base_type(file_path)
+        self.entity_major = TypeCatalog.entity_major(file_path)
         self.state = os.path.basename(os.path.dirname(file_path))
         self.headers = []
         self.header_set = set()

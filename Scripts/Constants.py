@@ -174,6 +174,7 @@ class Constants(object):
         '{{ISO_3166_ALPHA_2_CODE}}']  # same as in reference-values repository (ManifestGenerator.py)
     MANIFEST_NAMESPACE = 'osdu'  # Namespace or authority
     WKS = 'wks'
+    OSDU_WKS = f'{MANIFEST_NAMESPACE}:{WKS}:'
     MANIFEST_SRN_NAMESPACE = '{{NAMESPACE}}'  # same as in reference-values repository (ManifestGenerator.py)
     DEFAULT_AUTHORITY = ['OSDU']
     DEFAULT_SRN_NAMESPACE = 'namespace'

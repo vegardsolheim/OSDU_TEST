@@ -138,7 +138,7 @@ class PPDMLists(object):
             kind = data.get('SchemaKind')
             name = data.get('Name')
             entity = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
-            version = kind.split(':')[-1]
+            version = kind.split(':')[-1].split('.')[0]
             if data.get(Constants.GROUP_TYPE_LABEL, '') == Constants.REFERENCE_DATA_GROUP_TYPE and kind and name:
                 self.__ref_data_versions[name] = f'{entity}.{version}'
 
