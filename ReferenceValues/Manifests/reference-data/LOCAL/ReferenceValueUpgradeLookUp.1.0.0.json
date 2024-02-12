@@ -1158,6 +1158,59 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:FluidContactType",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Code": "FluidContactType",
+        "Description": "Reference value upgrade look-up table and usage references for FluidContactType.",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--FluidContactType:WaterOilContact:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--FluidContactType:OilWaterContact:"
+          }
+        },
+        "Name": "FluidContactType",
+        "UsingKinds": {
+          "osdu:wks:work-product-component--FluidBoundaryInterpretation:1.0.0": [
+            {
+              "Path": "data.FluidContactTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:work-product-component--FluidBoundaryInterpretation:1.1.0": [
+            {
+              "Path": "data.FluidContactTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:work-product-component--FluidBoundaryInterpretation:1.2.0": [
+            {
+              "Path": "data.FluidContactTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA cd49885d.",
+        "CommitDate": "2024-02-06T16:13:59+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:FluidRole",
       "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
       "acl": {

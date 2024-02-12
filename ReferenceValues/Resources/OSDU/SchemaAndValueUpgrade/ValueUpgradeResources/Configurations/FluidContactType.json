@@ -1,0 +1,5 @@
+{
+  "{{NAMESPACE}}:reference-data--FluidContactType:WaterOilContact:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--FluidContactType:OilWaterContact:"
+  }
+}
