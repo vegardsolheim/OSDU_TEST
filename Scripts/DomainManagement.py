@@ -153,7 +153,7 @@ class EntityDomainAssignments(object):
                   f'{Constants.SEPARATOR_UNESCAPED}{g_t.get(EntityDependencies.ENTITY_NAME, "")}'
             self.__active_entities_list.append(key)
         if self.ok:
-            with open(self.__path, newline='', encoding=Constants.UTF8) as csvfile:
+            with open(self.__path, newline='', encoding='utf-8-sig') as csvfile:  # suppress byte order mark (BOM)
                 csv_reader = csv.reader(csvfile)
                 for row in csv_reader:
                     if not self.__header:
