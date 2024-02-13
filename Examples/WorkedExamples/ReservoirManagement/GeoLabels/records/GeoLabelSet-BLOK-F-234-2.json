@@ -52,7 +52,7 @@
       },
       {
         "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Sand.Thickness.TrueVertical:",
-        "ValueAsNumber": 0.67
+        "ValueAsNumber": 37.0
       },
       {
         "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Pay.Thickness.TrueVertical.Average.Net:",
@@ -201,8 +201,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "osdu:reference-data--UnitOfMeasure:Euc:",
       "propertyNames": [
-        "LabelAndValues[6].ValueAsNumber",
-        "LabelAndValues[11].ValueAsNumber"
+        "LabelAndValues[6].ValueAsNumber"
       ]
     },
     {
@@ -235,6 +234,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.01,\"c\":1.0,\"d\":0.0},\"symbol\":\"%\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "osdu:reference-data--UnitOfMeasure:%:",
       "propertyNames": [
+        "LabelAndValues[11].ValueAsNumber",
         "LabelAndValues[16].ValueAsNumber",
         "LabelAndValues[17].ValueAsNumber",
         "LabelAndValues[18].ValueAsNumber",
