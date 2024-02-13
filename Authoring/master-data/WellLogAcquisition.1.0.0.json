@@ -1,0 +1,227 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/WellLogAcquisition.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WellLogAcquisition",
+  "description": "A well log acquisition project includes the mobilization of resources i.e. financial, equipment and people, to the well site to conduct a well logging activity and acquisition of well log information. May be referred to as a Logging Job.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.2.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractProject.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractProjectActivity.1.2.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellboreID": {
+          "type": "string",
+          "title": "Wellbore ID",
+          "description": "The Wellbore where the well log acquisition was recorded",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "VerticalMeasurement": {
+          "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+          "title": "VerticalMeasurement",
+          "description": "The vertical measurement reference for this well logging acquisition activity. This object defines the vertical reference datum for the measured depths. \nPopulate only if the vertical measurements, for example the elevations, are different from the wellbore vertical measurements populated in the Wellbore record."
+        },
+        "LogClassID": {
+          "type": "string",
+          "title": "LogClass ID",
+          "description": "The classification of the well log activity undertaken, for example Raw, Petrophysical, Production, Mud logs.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogClass:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "SampleAcquisitionJobIDs": {
+          "type": "array",
+          "title": "Sample Acquisition Job IDs",
+          "description": "A reference to the Sample Acquisition Jobs for samples acquired in the same Wellbore. This can be one or more Sample Acquisition Jobs",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-SampleAcquisitionJob:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "LogRuns": {
+          "type": "array",
+          "title": "Log Runs",
+          "description": "The tools run in the hole for the purpose of acquiring well log measurements. Defined as a single tool string run below the reference datum e.g. KB, RT. A log run may consist of one or many Log Passes.",
+          "items": {
+            "type": "object",
+            "title": "LogRuns",
+            "description": "LogRuns",
+            "properties": {
+              "LogRunID": {
+                "type": "string"
+              },
+              "ToolMnemonicIDs": {
+                "type": "array",
+                "title": "Tool Mnemonic IDs",
+                "description": "An array of reference values containing the tool type + the tool code or tool model from PWLS. For example, DEN.UltraHighPressureDensity or NEU.PulsedNeutronDensityTool",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogToolMnemonic:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                }
+              },
+              "MinimumDepth": {
+                "type": "number",
+                "title": "Minimum Depth",
+                "description": "The minimum depth of the log run",
+                "x-osdu-frame-of-reference": "UOM:length"
+              },
+              "MaximumDepth": {
+                "type": "number",
+                "title": "Maximum Depth",
+                "description": "The maximum depth of the log run",
+                "x-osdu-frame-of-reference": "UOM:length"
+              },
+              "StartTime": {
+                "type": "string",
+                "title": "Start Time",
+                "description": "The start time of the log run",
+                "format": "date-time",
+                "x-osdu-frame-of-reference": "DateTime"
+              },
+              "EndTime": {
+                "type": "string",
+                "title": "End Time",
+                "description": "The end time of the log run",
+                "format": "date-time",
+                "x-osdu-frame-of-reference": "DateTime"
+              },
+              "WellboreFluidTypeID": {
+                "type": "string",
+                "title": "Wellbore Fluid Type ID",
+                "description": "The type of fluid in the wellbore at time of logging \ne.g. oil based mud, water based mud, water",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellboreFluidType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "ConveyanceMethodID": {
+                "type": "string",
+                "title": "Conveyance Method ID",
+                "description": "The conveyance method used to acquire the log data e.g. wireline, LWD, pipe conveyed",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ConveyanceMethod:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "SensorOffsetDocumentID": {
+                "type": "string",
+                "title": "Sensor Offset Document ID",
+                "description": "A relationship to the document record within the OSDU Platform containing the tool sensor offsets, for example a tool string diagram or report",
+                "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Document:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "Remarks": {
+                "type": "array",
+                "title": "Remarks",
+                "description": "Remarks specific to this log run",
+                "items": {
+                  "$ref": "../abstract/AbstractRemark.1.0.0.json"
+                }
+              },
+              "LogPasses": {
+                "type": "array",
+                "title": "LogPasses",
+                "description": "Data acquisition passes within a single logging run",
+                "items": {
+                  "type": "object",
+                  "title": "LogPasses",
+                  "description": "LogPasses",
+                  "properties": {
+                    "LogPassID": {
+                      "type": "string"
+                    },
+                    "PassTypeID": {
+                      "type": "string",
+                      "title": "Pass Type ID",
+                      "description": "The type of log pass such as Calibration Pass, Main Pass, Repeated Pass",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogPassType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                    },
+                    "LoggingDirectionID": {
+                      "type": "string",
+                      "title": "Logging Direction ID",
+                      "description": "The direction of logging for this log pass.\nSpecifies whether the logging information was collected in an downward or upward direction or stationary",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogDirection:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                    },
+                    "SampleDomainTypeID": {
+                      "type": "string",
+                      "title": "Sample Domain Type ID",
+                      "description": "The sample reference type for this log pass e.g. depth, time, counter, calendar time",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogSamplingDomainType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                    },
+                    "Flowing ConditionID": {
+                      "type": "string",
+                      "title": "Flowing Condition ID",
+                      "description": "The flowing condition of the Wellbore during the log acquisition e.g. Static or Dynamic",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogFlowingCondition:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                    },
+                    "MinimumDepth": {
+                      "type": "number",
+                      "title": "Minimum Depth",
+                      "description": "The minimum depth of the log pass",
+                      "x-osdu-frame-of-reference": "UOM:length"
+                    },
+                    "MaximumDepth": {
+                      "type": "number",
+                      "title": "Maximum Depth",
+                      "description": "The maximum depth of the log pass",
+                      "x-osdu-frame-of-reference": "UOM:length"
+                    },
+                    "StartTime": {
+                      "type": "number",
+                      "title": "Start Time",
+                      "description": "The start time of the log pass",
+                      "x-osdu-frame-of-reference": "DateTime"
+                    },
+                    "EndTime": {
+                      "type": "number",
+                      "title": "End Time",
+                      "description": "The end time of the log pass",
+                      "x-osdu-frame-of-reference": "DateTime"
+                    },
+                    "WellboreFluidTypeID": {
+                      "type": "string",
+                      "title": "Wellbore Fluid Type ID",
+                      "description": "The type of fluid in the wellbore at time of logging e.g. oil based mud, water based mud, water.\nOnly populate this if the wellbore fluid is different to the LogRun wellbore fluid.",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellboreFluidType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                    },
+                    "HoleTypeID": {
+                      "type": "string",
+                      "title": "Hole Type ID",
+                      "description": "Description of the hole at type of logging this pass, for example, open hole,  cased hole, cemented hole.",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogHoleType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                    },
+                    "Remarks": {
+                      "type": "array",
+                      "title": "Remarks",
+                      "description": "Remarks specific to this log pass",
+                      "items": {
+                        "$ref": "../abstract/AbstractRemark.1.0.0.json"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

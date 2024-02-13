@@ -17528,6 +17528,163 @@
       }
     ]
   },
+  "master-data--WellLogAcquisition.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0",
+      "AbstractProject.1.0.0",
+      "AbstractProjectActivity.1.2.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0",
+      "AbstractRemark.1.0.0"
+    ],
+    "entity_name": "WellLogAcquisition",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
+      },
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.2.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:master-data--WellLogAcquisition:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "LogClassID",
+        "targetEntity": "WellLogClass",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SampleAcquisitionJobIDs[]",
+        "targetEntity": "SampleAcquisitionJob",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "LogRuns[].ToolMnemonicIDs[]",
+        "targetEntity": "WellLogToolMnemonic",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "LogRuns[].WellboreFluidTypeID",
+        "targetEntity": "WellboreFluidType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "LogRuns[].ConveyanceMethodID",
+        "targetEntity": "ConveyanceMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "LogRuns[].SensorOffsetDocumentID",
+        "targetEntity": "Document",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "LogRuns[].Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "LogRuns[].LogPasses[].PassTypeID",
+        "targetEntity": "WellLogPassType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "LogRuns[].LogPasses[].LoggingDirectionID",
+        "targetEntity": "WellLogDirection",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "LogRuns[].LogPasses[].SampleDomainTypeID",
+        "targetEntity": "WellLogSamplingDomainType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "LogRuns[].LogPasses[].Flowing ConditionID",
+        "targetEntity": "WellLogFlowingCondition",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "LogRuns[].LogPasses[].WellboreFluidTypeID",
+        "targetEntity": "WellboreFluidType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "LogRuns[].LogPasses[].HoleTypeID",
+        "targetEntity": "WellLogHoleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "LogRuns[].LogPasses[].Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "master-data--WellPlanningWell.1.0.0": {
     "dependencies": [],
     "entity_name": "WellPlanningWell",
@@ -49357,7 +49514,7 @@
       }
     ],
     "superseded_by": "work-product-component--WellLog.1.1.0",
-    "superseded_by_latest": "work-product-component--WellLog.1.4.0"
+    "superseded_by_latest": "work-product-component--WellLog.1.5.0"
   },
   "work-product-component--WellLog.1.1.0": {
     "dependencies": [
@@ -49482,7 +49639,7 @@
       }
     ],
     "superseded_by": "work-product-component--WellLog.1.2.0",
-    "superseded_by_latest": "work-product-component--WellLog.1.4.0"
+    "superseded_by_latest": "work-product-component--WellLog.1.5.0"
   },
   "work-product-component--WellLog.1.2.0": {
     "dependencies": [
@@ -49614,7 +49771,7 @@
       }
     ],
     "superseded_by": "work-product-component--WellLog.1.3.0",
-    "superseded_by_latest": "work-product-component--WellLog.1.4.0"
+    "superseded_by_latest": "work-product-component--WellLog.1.5.0"
   },
   "work-product-component--WellLog.1.3.0": {
     "dependencies": [
@@ -49760,7 +49917,7 @@
       }
     ],
     "superseded_by": "work-product-component--WellLog.1.4.0",
-    "superseded_by_latest": "work-product-component--WellLog.1.4.0"
+    "superseded_by_latest": "work-product-component--WellLog.1.5.0"
   },
   "work-product-component--WellLog.1.4.0": {
     "dependencies": [
@@ -49905,7 +50062,167 @@
         "type": "composition"
       }
     ],
-    "superseded_by_latest": "work-product-component--WellLog.1.4.0"
+    "superseded_by": "work-product-component--WellLog.1.5.0",
+    "superseded_by_latest": "work-product-component--WellLog.1.5.0"
+  },
+  "work-product-component--WellLog.1.5.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "WellLog",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--WellLog:1.5.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellLogTypeID",
+        "targetEntity": "LogType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ServiceCompanyID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreFluidTypeID",
+        "targetEntity": "WellboreFluidType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ConveyanceMethodID",
+        "targetEntity": "ConveyanceMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "Curves[].DepthUnit",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Curves[].CurveUnit",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Curves[].LogCurveTypeID",
+        "targetEntity": "LogCurveType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Curves[].LogCurveBusinessValueID",
+        "targetEntity": "LogCurveBusinessValue",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Curves[].LogCurveMainFamilyID",
+        "targetEntity": "LogCurveMainFamily",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Curves[].LogCurveFamilyID",
+        "targetEntity": "LogCurveFamily",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Curves[].CurveSampleTypeID",
+        "targetEntity": "CurveSampleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SamplingDomainTypeID",
+        "targetEntity": "WellLogSamplingDomainType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CompanyID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicReferenceElevation",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellLogAcquisitionID",
+        "targetEntity": "WellLogAcquisition",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "WellLogProcessingIDs[]",
+        "targetEntity": "WellLogProcessing",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "work-product-component--WellLog.1.5.0"
   },
   "work-product-component--WellOperationsReport.2.0.0": {
     "SupersedingKind": "osdu:wks:master-data--OperationsReport:1.4.0",

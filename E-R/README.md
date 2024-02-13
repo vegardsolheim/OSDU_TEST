@@ -182,7 +182,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 62
+Total number of schemas in this group-type: 63
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -246,6 +246,7 @@ Total number of schemas in this group-type: 62
 * [WellboreArchitecture.1.2.0](master-data/WellboreArchitecture.1.2.0.md) &mdash; _Describes the physical structures for a borehole_
 * [WellboreOpening.1.2.0](master-data/WellboreOpening.1.2.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._
 * [WellLicense.1.0.0](master-data/WellLicense.1.0.0.md) &mdash; _The relationship between a well license and the geographic or geopolitical areas that contain this license provides useful insight into which legislation may be relevant, what environmental controls may be in place, what citizens require notification and more.  This subset primarily provides a place to describe the intersections between the license and areas._
+* [WellLogAcquisition.1.0.0](master-data/WellLogAcquisition.1.0.0.md) &mdash; _A well log acquisition project includes the mobilization of resources i.e. financial, equipment and people, to the well site to conduct a well logging activity and acquisition of well log information. May be referred to as a Logging Job._
 * [WellPlanningWell.1.1.0](master-data/WellPlanningWell.1.1.0.md) &mdash; _Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources._
 * [WellPlanningWellbore.1.1.0](master-data/WellPlanningWellbore.1.1.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 
@@ -739,7 +740,7 @@ Total number of schemas in this group-type: 68
 * [WellboreMarkerSet.1.4.0](work-product-component/WellboreMarkerSet.1.4.0.md) &mdash; _Wellbore Markers identify the depth in a wellbore, measured below a reference elevation, at which a person or an automated process identifies a noteworthy observation, which is usually a change in the rock that intersects that wellbore. Formation Marker data includes attributes/properties that put these depths in context. Formation Markers are sometimes known as picks or formation tops._
 * [WellboreTrajectory.1.3.0](work-product-component/WellboreTrajectory.1.3.0.md) &mdash; _Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space._
 * [WellFluidsReport.2.0.0](work-product-component/WellFluidsReport.2.0.0.md) &mdash; _Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured via data.Artefacts[]._
-* [WellLog.1.4.0](work-product-component/WellLog.1.4.0.md) &mdash; _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._
+* [WellLog.1.5.0](work-product-component/WellLog.1.5.0.md) &mdash; _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._
 * [WellOperationsReport.2.0.0](work-product-component/WellOperationsReport.2.0.0.md) &mdash; _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone._
 
 ---

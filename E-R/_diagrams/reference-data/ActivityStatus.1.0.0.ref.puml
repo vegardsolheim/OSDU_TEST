@@ -48,6 +48,8 @@ SeismicProcessingProject  →  ActivityStates[].ActivityStatusID
 SeismicProcessingProject  →  LastActivityState.ActivityStatusID
 WellActivity  →  ActivityStates[].ActivityStatusID
 WellActivity  →  LastActivityState.ActivityStatusID
+WellLogAcquisition  →  ActivityStates[].ActivityStatusID
+WellLogAcquisition  →  LastActivityState.ActivityStatusID
 }
 abstract "AbstractWPCActivity" <<Abstraction>> {
 Activity  →  ActivityStates[].ActivityStatusID

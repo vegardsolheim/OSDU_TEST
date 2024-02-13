@@ -1,0 +1,56 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "WellLog Referenced-by View" <<rectangle>>
+{
+class "<size:24>WellLog</size>" as WellLog <<work-product-component>>
+left to right direction
+class "WellLog" <<work-product-component>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "Coring" <<master-data>> {
+PreferredDepthShiftsID
+}
+class "PerforationJob" <<master-data>> {
+ReferenceLogID
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "CementJob" <<work-product-component>> {
+LogEvaluation[].LogID
+}
+class "RockImage" <<work-product-component>> {
+DepthShiftID
+}
+class "RockSampleAnalysis" <<work-product-component>> {
+DepthShiftsID
+}
+}
+"MasterData" -->  "WellLog"
+"WorkProductComponent" -->  "WellLog"
+abstract "AbstractWPCGroupType" <<Abstraction>>
+"WellLog" -right-|>  "AbstractWPCGroupType"
+}
+@enduml

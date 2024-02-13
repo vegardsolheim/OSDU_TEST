@@ -46,6 +46,7 @@ SurveyProgram  →  Personnel[].ProjectRoleID
 WellActivity  →  Personnel[].ProjectRoleID
 WellActivityProgram  →  Personnel[].ProjectRoleID
 WellBarrierElementTest  →  Personnel[].ProjectRoleID
+WellLogAcquisition  →  Personnel[].ProjectRoleID
 }
 }
 "Abstract" -->  "ProjectRole"

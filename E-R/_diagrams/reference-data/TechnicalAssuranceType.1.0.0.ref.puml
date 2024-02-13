@@ -158,6 +158,8 @@ WellFluidsReport  →  TechnicalAssuranceTypeID
 WellFluidsReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellLicense  →  TechnicalAssuranceTypeID
 WellLicense  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+WellLogAcquisition  →  TechnicalAssuranceTypeID
+WellLogAcquisition  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellOperationsReport  →  TechnicalAssuranceTypeID
 WellOperationsReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellPlanningWell  →  TechnicalAssuranceTypeID

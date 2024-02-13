@@ -71,6 +71,7 @@ Well  →  VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID
 WellLicense  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellLog  →  SeismicReferenceElevation.VerticalMeasurementUnitOfMeasureID
 WellLog  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+WellLogAcquisition  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 Wellbore  →  VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID
 WellboreIntervalSet  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
@@ -137,6 +138,7 @@ WellActivityProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellBarrierElementTest  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellFluidsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellLicense  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+WellLogAcquisition  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellOperationsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellPlanningWell  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 WellPlanningWellbore  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
@@ -173,6 +175,7 @@ SurveyProgram  →  ProjectSpecifications[].UnitOfMeasureID
 WellActivity  →  ProjectSpecifications[].UnitOfMeasureID
 WellActivityProgram  →  ProjectSpecifications[].UnitOfMeasureID
 WellBarrierElementTest  →  ProjectSpecifications[].UnitOfMeasureID
+WellLogAcquisition  →  ProjectSpecifications[].UnitOfMeasureID
 }
 abstract "AbstractProjectActivity" <<Abstraction>> {
 ConnectedSourceDataJob  →  Parameters[].DataQuantityParameterUOMID
@@ -185,6 +188,7 @@ Seismic3DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID
 SeismicAcquisitionSurvey  →  Parameters[].DataQuantityParameterUOMID
 SeismicProcessingProject  →  Parameters[].DataQuantityParameterUOMID
 WellActivity  →  Parameters[].DataQuantityParameterUOMID
+WellLogAcquisition  →  Parameters[].DataQuantityParameterUOMID
 }
 abstract "AbstractReferencePropertyType" <<abstract>> {
 ColumnBasedTable  →  Columns[].UnitOfMeasureID

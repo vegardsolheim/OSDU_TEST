@@ -11,6 +11,8 @@ A well log is a data type that correlates a particular measurement or multiple m
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `DLIS`, `LIS`, `LAS2`, `LAS3`, `csv`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--WellLog:1.5.0`](WellLog.1.5.0.md)
+* **Migration Guide (M24)** [`osdu:wks:work-product-component--WellLog:1.4.0` &rarr; `osdu:wks:work-product-component--WellLog:1.5.0`](../../Guides/MigrationGuides/M24/work-product-component--WellLog.1.4.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--WellLog:1.3.0` &rarr; `osdu:wks:work-product-component--WellLog:1.4.0`](../../Guides/MigrationGuides/M19/work-product-component--WellLog.1.3.0.md)
 * Link to &rarr; Proposal workbook [WellLog.1.4.0.xlsx](../../Proposals/work-product-component/WellLog.1.4.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLog.1.4.0.json](../../Authoring/work-product-component/WellLog.1.4.0.json)

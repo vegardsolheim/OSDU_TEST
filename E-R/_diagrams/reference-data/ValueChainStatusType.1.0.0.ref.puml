@@ -146,6 +146,8 @@ WellFluidsReport  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusT
 WellFluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 WellLicense  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 WellLicense  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+WellLogAcquisition  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+WellLogAcquisition  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 WellPlanningWell  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID

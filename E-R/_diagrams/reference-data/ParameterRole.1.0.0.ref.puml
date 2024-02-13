@@ -43,6 +43,7 @@ Seismic3DInterpretationSet  →  Parameters[].ParameterRoleID
 SeismicAcquisitionSurvey  →  Parameters[].ParameterRoleID
 SeismicProcessingProject  →  Parameters[].ParameterRoleID
 WellActivity  →  Parameters[].ParameterRoleID
+WellLogAcquisition  →  Parameters[].ParameterRoleID
 }
 abstract "AbstractWPCActivity" <<Abstraction>> {
 Activity  →  Parameters[].ParameterRoleID

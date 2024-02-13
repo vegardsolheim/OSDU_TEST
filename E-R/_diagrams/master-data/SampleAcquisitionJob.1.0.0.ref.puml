@@ -32,6 +32,9 @@ package "master-data Entities" as MasterData <<frame>>
 class "Sample" <<master-data>> {
 SampleAcquisitionJobID
 }
+class "WellLogAcquisition" <<master-data>> {
+SampleAcquisitionJobIDs[]
+}
 }
 "MasterData" -->  "SampleAcquisitionJob"
 abstract "AbstractMaster" <<Abstraction>>

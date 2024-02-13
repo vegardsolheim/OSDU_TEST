@@ -166,6 +166,8 @@ The conveyance method captures the method used to acquire and convey the log inf
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | ConveyanceMethodID | one |  |
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | ConveyanceMethodID | one |  |
+| Referred to by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | ConveyanceMethodID | one |  |
+| Referred to by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | LogRuns[].ConveyanceMethodID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

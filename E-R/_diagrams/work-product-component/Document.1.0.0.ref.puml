@@ -38,6 +38,9 @@ ContainerCertifications[].TransportCertificateDocumentID
 class "WellBarrierElementTest" <<master-data>> {
 TestSteps[].SchematicID
 }
+class "WellLogAcquisition" <<master-data>> {
+LogRuns[].SensorOffsetDocumentID
+}
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {

@@ -159,6 +159,7 @@ Used to describe the log curve business values.
 | Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | Curves[].LogCurveBusinessValueID | many (as array) |  |
 | Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | Curves[].LogCurveBusinessValueID | many (as array) |  |
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | Curves[].LogCurveBusinessValueID | many (as array) |  |
+| Referred to by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | Curves[].LogCurveBusinessValueID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

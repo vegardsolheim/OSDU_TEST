@@ -46,6 +46,7 @@ SurveyProgram  →  Contractors[].ContractorTypeID
 WellActivity  →  Contractors[].ContractorTypeID
 WellActivityProgram  →  Contractors[].ContractorTypeID
 WellBarrierElementTest  →  Contractors[].ContractorTypeID
+WellLogAcquisition  →  Contractors[].ContractorTypeID
 }
 }
 "Abstract" -->  "ContractorType"

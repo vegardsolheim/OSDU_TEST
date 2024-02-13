@@ -46,6 +46,7 @@ SurveyProgram  →  FundsAuthorizations[].CurrencyID
 WellActivity  →  FundsAuthorizations[].CurrencyID
 WellActivityProgram  →  FundsAuthorizations[].CurrencyID
 WellBarrierElementTest  →  FundsAuthorizations[].CurrencyID
+WellLogAcquisition  →  FundsAuthorizations[].CurrencyID
 }
 }
 "Abstract" -->  "Currency"

@@ -46,6 +46,7 @@ SurveyProgram  →  ContractIDs[]
 WellActivity  →  ContractIDs[]
 WellActivityProgram  →  ContractIDs[]
 WellBarrierElementTest  →  ContractIDs[]
+WellLogAcquisition  →  ContractIDs[]
 }
 }
 package "master-data Entities" as MasterData <<frame>>

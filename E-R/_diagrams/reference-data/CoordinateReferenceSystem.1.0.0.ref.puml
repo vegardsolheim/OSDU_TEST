@@ -56,6 +56,7 @@ Well  →  VerticalMeasurements[].VerticalCRSID
 WellLicense  →  VerticalMeasurement.VerticalCRSID
 WellLog  →  SeismicReferenceElevation.VerticalCRSID
 WellLog  →  VerticalMeasurement.VerticalCRSID
+WellLogAcquisition  →  VerticalMeasurement.VerticalCRSID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalCRSID
 Wellbore  →  VerticalMeasurements[].VerticalCRSID
 WellboreIntervalSet  →  VerticalMeasurement.VerticalCRSID
@@ -180,6 +181,8 @@ WellFluidsReport  →  SpatialLocation.AsIngestedCoordinates.CoordinateReference
 WellFluidsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 WellLicense  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 WellLicense  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellLogAcquisition  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellLogAcquisition  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 WellOperationsReport  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 WellOperationsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 WellPlanningWell  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID

@@ -92,6 +92,7 @@ WellActivityProgram  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellBarrierElementTest  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellFluidsReport  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellLicense  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+WellLogAcquisition  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellOperationsReport  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellPlanningWell  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 WellPlanningWellbore  →  SpatialLocation.QualitativeSpatialAccuracyTypeID

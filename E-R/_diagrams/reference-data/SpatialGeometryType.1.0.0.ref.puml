@@ -92,6 +92,7 @@ WellActivityProgram  →  SpatialLocation.SpatialGeometryTypeID
 WellBarrierElementTest  →  SpatialLocation.SpatialGeometryTypeID
 WellFluidsReport  →  SpatialLocation.SpatialGeometryTypeID
 WellLicense  →  SpatialLocation.SpatialGeometryTypeID
+WellLogAcquisition  →  SpatialLocation.SpatialGeometryTypeID
 WellOperationsReport  →  SpatialLocation.SpatialGeometryTypeID
 WellPlanningWell  →  SpatialLocation.SpatialGeometryTypeID
 WellPlanningWellbore  →  SpatialLocation.SpatialGeometryTypeID

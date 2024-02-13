@@ -52,6 +52,7 @@ Well  →  FacilityNameAliases[].AliasNameTypeID
 WellActivity  →  ProjectNames[].AliasNameTypeID
 WellActivityProgram  →  ProjectNames[].AliasNameTypeID
 WellBarrierElementTest  →  ProjectNames[].AliasNameTypeID
+WellLogAcquisition  →  ProjectNames[].AliasNameTypeID
 Wellbore  →  FacilityNameAliases[].AliasNameTypeID
 }
 abstract "AbstractMaster" <<Abstraction>> {
@@ -113,6 +114,7 @@ WellActivityProgram  →  NameAliases[].AliasNameTypeID
 WellBarrierElementTest  →  NameAliases[].AliasNameTypeID
 WellFluidsReport  →  NameAliases[].AliasNameTypeID
 WellLicense  →  NameAliases[].AliasNameTypeID
+WellLogAcquisition  →  NameAliases[].AliasNameTypeID
 WellOperationsReport  →  NameAliases[].AliasNameTypeID
 WellPlanningWell  →  NameAliases[].AliasNameTypeID
 WellPlanningWellbore  →  NameAliases[].AliasNameTypeID

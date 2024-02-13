@@ -101,6 +101,7 @@ WellActivityProgram  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellBarrierElementTest  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellFluidsReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellLicense  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+WellLogAcquisition  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellOperationsReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellPlanningWell  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 WellPlanningWellbore  →  TechnicalAssurances[].Reviewers[].RoleTypeID

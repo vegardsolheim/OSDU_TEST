@@ -46,6 +46,7 @@ SurveyProgram  →  ProjectStates[].ProjectStateTypeID
 WellActivity  →  ProjectStates[].ProjectStateTypeID
 WellActivityProgram  →  ProjectStates[].ProjectStateTypeID
 WellBarrierElementTest  →  ProjectStates[].ProjectStateTypeID
+WellLogAcquisition  →  ProjectStates[].ProjectStateTypeID
 }
 }
 "Abstract" -->  "ProjectStateType"

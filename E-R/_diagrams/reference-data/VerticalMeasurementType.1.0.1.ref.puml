@@ -50,6 +50,7 @@ Well  →  VerticalMeasurements[].VerticalMeasurementTypeID
 WellLicense  →  VerticalMeasurement.VerticalMeasurementTypeID
 WellLog  →  SeismicReferenceElevation.VerticalMeasurementTypeID
 WellLog  →  VerticalMeasurement.VerticalMeasurementTypeID
+WellLogAcquisition  →  VerticalMeasurement.VerticalMeasurementTypeID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalMeasurementTypeID
 Wellbore  →  VerticalMeasurements[].VerticalMeasurementTypeID
 WellboreIntervalSet  →  VerticalMeasurement.VerticalMeasurementTypeID

@@ -43,6 +43,7 @@ Seismic3DInterpretationSet  →  Parameters[].ParameterKindID
 SeismicAcquisitionSurvey  →  Parameters[].ParameterKindID
 SeismicProcessingProject  →  Parameters[].ParameterKindID
 WellActivity  →  Parameters[].ParameterKindID
+WellLogAcquisition  →  Parameters[].ParameterKindID
 }
 abstract "AbstractWPCActivity" <<Abstraction>> {
 Activity  →  Parameters[].ParameterKindID

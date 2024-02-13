@@ -333,6 +333,11 @@ WellLicense  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 WellLicense  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 WellLicense  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 WellLicense  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+WellLogAcquisition  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+WellLogAcquisition  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+WellLogAcquisition  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+WellLogAcquisition  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+WellLogAcquisition  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 WellOperationsReport  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID

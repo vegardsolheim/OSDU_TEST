@@ -54,6 +54,7 @@ SurveyProgram  →  ProjectSpecifications[].ParameterTypeID
 WellActivity  →  ProjectSpecifications[].ParameterTypeID
 WellActivityProgram  →  ProjectSpecifications[].ParameterTypeID
 WellBarrierElementTest  →  ProjectSpecifications[].ParameterTypeID
+WellLogAcquisition  →  ProjectSpecifications[].ParameterTypeID
 }
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>

@@ -262,6 +262,10 @@ WellLicense  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 WellLicense  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 WellLicense  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 WellLicense  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
+WellLogAcquisition  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+WellLogAcquisition  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
+WellLogAcquisition  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+WellLogAcquisition  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID
 WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage

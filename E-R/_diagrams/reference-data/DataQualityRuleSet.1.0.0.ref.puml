@@ -146,6 +146,8 @@ WellFluidsReport  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSe
 WellFluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 WellLicense  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 WellLicense  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+WellLogAcquisition  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+WellLogAcquisition  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 WellPlanningWell  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID

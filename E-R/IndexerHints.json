@@ -1967,6 +1967,27 @@
     "data.LicenseStates[]": "object",
     "data.LicenseViolations[]": "object"
   },
+  "osdu:wks:master-data--WellLogAcquisition:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.ProjectNames[]": "object",
+    "data.FundsAuthorizations[]": "nested",
+    "data.Contractors[]": "nested",
+    "data.Personnel[]": "flattened",
+    "data.ProjectSpecifications[]": "flattened",
+    "data.ProjectStates[]": "flattened",
+    "data.Parameters[]": "nested",
+    "data.Parameters[].Keys[]": "object",
+    "data.ActivityStates[]": "flattened",
+    "data.LogRuns[]": "object",
+    "data.LogRuns[].Remarks[]": "object",
+    "data.LogRuns[].LogPasses[]": "object",
+    "data.LogRuns[].LogPasses[].Remarks[]": "object"
+  },
   "osdu:wks:master-data--WellPlanningWell:1.1.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -5834,6 +5855,17 @@
     "data.Curves[]": "nested"
   },
   "osdu:wks:work-product-component--WellLog:1.4.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.Curves[]": "nested"
+  },
+  "osdu:wks:work-product-component--WellLog:1.5.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "flattened",

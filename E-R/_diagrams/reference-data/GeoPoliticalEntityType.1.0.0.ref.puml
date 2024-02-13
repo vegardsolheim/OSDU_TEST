@@ -93,6 +93,7 @@ WellActivityProgram  →  GeoContexts[].GeoTypeID
 WellBarrierElementTest  →  GeoContexts[].GeoTypeID
 WellFluidsReport  →  GeoContexts[].GeoTypeID
 WellLicense  →  GeoContexts[].GeoTypeID
+WellLogAcquisition  →  GeoContexts[].GeoTypeID
 WellOperationsReport  →  GeoContexts[].GeoTypeID
 WellPlanningWell  →  GeoContexts[].GeoTypeID
 WellPlanningWellbore  →  GeoContexts[].GeoTypeID

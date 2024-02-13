@@ -12,6 +12,7 @@ The reference value type defining a column position in a stratigraphic chart, wh
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [StratigraphicColumnRankUnitType.1.1.0.xlsx](../../ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx)
+* **Migration Guide (M24)** [`osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0`](../../Guides/MigrationGuides/M24/reference-data--StratigraphicColumnRankUnitType.1.1.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0` &rarr; `osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0`](../../Guides/MigrationGuides/M20/reference-data--StratigraphicColumnRankUnitType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-StratigraphicColumnRankUnitType.1.1.0.xlsx](../../Proposals/reference-data/schema-StratigraphicColumnRankUnitType.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema StratigraphicColumnRankUnitType.1.1.0.json](../../Authoring/reference-data/StratigraphicColumnRankUnitType.1.1.0.json)
