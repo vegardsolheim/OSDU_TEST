@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Accepted",
+  "x-osdu-review-status": "Pending",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceDataJob.1.5.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ConnectedSourceDataJob",
@@ -303,6 +303,11 @@
           "type": "boolean",
           "title": "Is Dummy Parent Mapping Enabled",
           "description": "Indicates if the dummy parent data mapping should be considered or not, by default it will be false (and false if absent), if true ParentDataMappingDummyMasterIDs should be set."
+        },
+        "EdsIngestWaitTime": {
+          "type": "number",
+          "title": "EDS Ingest Wait Time",
+          "description": "The wait time, in seconds, for the eds_Ingest DAG run upon completion of the Manifest Ingestion (osdu_ingest) DAG run, used to retrieve details from the XCom summary."
         }
       },
       "required": [

@@ -341,6 +341,7 @@
       "master-data--Wellbore:DummyWellbore"
     ],
     "IsDummyParentMappingEnabled": true,
+    "EdsIngestWaitTime": 12345.6,
     "ExtensionProperties": {}
   }
 }

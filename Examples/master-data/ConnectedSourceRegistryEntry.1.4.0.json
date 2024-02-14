@@ -351,6 +351,7 @@
     "ReferenceValueMappings": {},
     "DatasetURL": "https://ww.api.enterprise.com/api/dataset/v2/",
     "SearchURL": "https://ww.api.enterprise.com/api/search/v3/",
+    "StorageURL": "https://ww.api.enterprise.com/api/storage/v2/",
     "ExtensionProperties": {}
   }
 }

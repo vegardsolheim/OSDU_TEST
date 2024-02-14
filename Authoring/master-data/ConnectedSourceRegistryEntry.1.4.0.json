@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Accepted",
+  "x-osdu-review-status": "Pending",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceRegistryEntry.1.4.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ConnectedSourceRegistryEntry",
@@ -435,6 +435,12 @@
           "title": "Search URL",
           "description": "A placeholder to store the data provider Search service URL.",
           "example": "https://ww.api.enterprise.com/api/search/v3/"
+        },
+        "StorageURL": {
+          "type": "string",
+          "title": "Storage URL",
+          "description": "A Placeholder to keep the data provider Storage service URL.",
+          "example": "https://ww.api.enterprise.com/api/storage/v2/"
         }
       },
       "required": [
