@@ -79,6 +79,8 @@ abstract "AcceptableUsage[]" <<nested array>>
 abstract "UnacceptableUsage[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
 "UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+class "WellLogProcessing" <<work-product-component>>
+"WellLog" --> "*" "WellLogProcessing" : "WellLogProcessingIDs[]"
 class "WellboreTrajectory" <<work-product-component>>
 "SeismicReferenceElevation" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
 "VerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"

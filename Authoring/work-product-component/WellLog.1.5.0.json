@@ -343,13 +343,13 @@
         "WellLogAcquisitionID": {
           "type": "string",
           "title": "Well Log Acquisition ID",
-          "description": "The relationship to the Well Log Acquisition record within in the OSDU Platform related to this Well Log.",
+          "description": "The Well Log Acquisition related to this Well Log. The Well Log Acquisition object captures information related to the well log acquisition.",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellLogAcquisition:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "WellLogProcessingIDs": {
           "type": "array",
           "title": "Well Log Processing IDs",
-          "description": "The relationship to the Well Log Processing IDs related to this Well Log. This object captures the processing inputs, outputs and parameters used in the processing of this well log. There may be one or more Well Log Processing records associated.",
+          "description": "The Well Log Processing IDs related to this Well Log. The Well Log Processing object captures the processing inputs, outputs and parameters used in the processing of this well log. There may be one or more Well Log Processing records associated.",
           "items": {
             "type": "string",
             "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellLogProcessing:[\\w\\-\\.\\:\\%]+:[0-9]*$"

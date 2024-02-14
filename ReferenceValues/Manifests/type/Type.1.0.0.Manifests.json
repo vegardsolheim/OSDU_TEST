@@ -19908,6 +19908,38 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:WellLogProcessing",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellLogProcessing",
+        "Description": "Enter a meaningful description for WellLogProcessing.\n\nPlease do  this. \nThis is an Activity",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellLogProcessing.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellLogProcessing:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:WellOperationsReport",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {

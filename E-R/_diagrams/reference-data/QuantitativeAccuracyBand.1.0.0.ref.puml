@@ -254,6 +254,8 @@ WellFluidsReport  →  SpatialArea.QuantitativeAccuracyBandID
 WellFluidsReport  →  SpatialPoint.QuantitativeAccuracyBandID
 WellLog  →  SpatialArea.QuantitativeAccuracyBandID
 WellLog  →  SpatialPoint.QuantitativeAccuracyBandID
+WellLogProcessing  →  SpatialArea.QuantitativeAccuracyBandID
+WellLogProcessing  →  SpatialPoint.QuantitativeAccuracyBandID
 WellOperationsReport  →  SpatialArea.QuantitativeAccuracyBandID
 WellOperationsReport  →  SpatialPoint.QuantitativeAccuracyBandID
 WellboreIntervalSet  →  SpatialArea.QuantitativeAccuracyBandID

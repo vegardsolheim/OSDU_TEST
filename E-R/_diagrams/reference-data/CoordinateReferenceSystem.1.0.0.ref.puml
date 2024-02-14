@@ -523,6 +523,10 @@ WellLog  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 WellLog  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 WellLog  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 WellLog  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellLogProcessing  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellLogProcessing  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellLogProcessing  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellLogProcessing  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 WellOperationsReport  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 WellOperationsReport  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 WellOperationsReport  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID

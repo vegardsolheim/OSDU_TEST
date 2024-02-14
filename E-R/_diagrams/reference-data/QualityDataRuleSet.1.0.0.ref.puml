@@ -301,6 +301,8 @@ WellFluidsReport  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSe
 WellFluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 WellLog  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 WellLog  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+WellLogProcessing  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+WellLogProcessing  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 WellboreIntervalSet  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID

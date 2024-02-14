@@ -797,6 +797,8 @@ WellFluidsReport  →  NameAliases[].DefinitionOrganisationID
 WellFluidsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellLog  →  NameAliases[].DefinitionOrganisationID
 WellLog  →  TechnicalAssurances[].Reviewers[].OrganisationID
+WellLogProcessing  →  NameAliases[].DefinitionOrganisationID
+WellLogProcessing  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellOperationsReport  →  NameAliases[].DefinitionOrganisationID
 WellOperationsReport  →  TechnicalAssurances[].Reviewers[].OrganisationID
 WellboreIntervalSet  →  NameAliases[].DefinitionOrganisationID

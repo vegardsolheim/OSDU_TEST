@@ -254,6 +254,8 @@ WellFluidsReport  →  SpatialArea.SpatialGeometryTypeID
 WellFluidsReport  →  SpatialPoint.SpatialGeometryTypeID
 WellLog  →  SpatialArea.SpatialGeometryTypeID
 WellLog  →  SpatialPoint.SpatialGeometryTypeID
+WellLogProcessing  →  SpatialArea.SpatialGeometryTypeID
+WellLogProcessing  →  SpatialPoint.SpatialGeometryTypeID
 WellOperationsReport  →  SpatialArea.SpatialGeometryTypeID
 WellOperationsReport  →  SpatialPoint.SpatialGeometryTypeID
 WellboreIntervalSet  →  SpatialArea.SpatialGeometryTypeID

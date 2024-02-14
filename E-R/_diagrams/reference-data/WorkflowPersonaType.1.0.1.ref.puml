@@ -716,6 +716,11 @@ WellLog  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 WellLog  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 WellLog  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 WellLog  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+WellLogProcessing  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+WellLogProcessing  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+WellLogProcessing  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+WellLogProcessing  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+WellLogProcessing  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 WellOperationsReport  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID

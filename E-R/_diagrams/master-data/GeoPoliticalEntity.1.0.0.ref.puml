@@ -170,6 +170,7 @@ VelocityModeling  →  GeoContexts[].GeoPoliticalEntityID
 VoidageGroupInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 WellFluidsReport  →  GeoContexts[].GeoPoliticalEntityID
 WellLog  →  GeoContexts[].GeoPoliticalEntityID
+WellLogProcessing  →  GeoContexts[].GeoPoliticalEntityID
 WellOperationsReport  →  GeoContexts[].GeoPoliticalEntityID
 WellboreIntervalSet  →  GeoContexts[].GeoPoliticalEntityID
 WellboreMarkerSet  →  GeoContexts[].GeoPoliticalEntityID

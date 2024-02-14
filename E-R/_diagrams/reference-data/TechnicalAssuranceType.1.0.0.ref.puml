@@ -246,6 +246,7 @@ VelocityModeling  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 VoidageGroupInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellFluidsReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellLog  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+WellLogProcessing  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellOperationsReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellboreIntervalSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellboreMarkerSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID

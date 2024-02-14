@@ -24,8 +24,8 @@ Changes between [osdu:wks:work-product-component--WellLog:1.4.0](../../../E-R/wo
 |~~data.WellboreFluidTypeID<br> &rarr; [WellboreFluidType](../../../E-R/reference-data/WellboreFluidType.1.0.0.md)~~|~~string~~|~~Wellbore Fluid Type ID~~|~~DEPRECATED: Use Well Log Acquisition. Type of fluid in the wellbore at time of logging (oil, water based mud, water, ...)~~|Deprecated|
 |~~data.ConveyanceMethodID<br> &rarr; [ConveyanceMethod](../../../E-R/reference-data/ConveyanceMethod.1.0.0.md)~~|~~string~~|~~Conveyance Method ID~~|~~DEPRECATED: Use Well Log Acquisition. The conveyance method used to acquire the log data - if not an acquired log leave empty/absent.~~|Deprecated|
 |~~data.HoleTypeLogging~~|~~string~~|~~Hole Type Logging~~|~~DEPRECATED: Use Well Log Acquisition. Description of the hole related type of logging - POSSIBLE VALUE : OpenHole / CasedHole / CementedHole~~|Deprecated|
-|data.WellLogAcquisitionID|string|Well Log Acquisition ID|The relationship to the Well Log Acquisition record within in the OSDU Platform related to this Well Log.|Added property|
-|data.WellLogProcessingIDs[]|string|Well Log Processing IDs|The relationship to the Well Log Processing IDs related to this Well Log. This object captures the processing inputs, outputs and parameters used in the processing of this well log. There may be one or more Well Log Processing records associated.|Added property|
+|data.WellLogAcquisitionID<br> &rarr; [WellLogAcquisition](../../../E-R/master-data/WellLogAcquisition.1.0.0.md)|string|Well Log Acquisition ID|The Well Log Acquisition related to this Well Log. The Well Log Acquisition object captures information related to the well log acquisition.|Added property|
+|data.WellLogProcessingIDs[]<br> &rarr; [WellLogProcessing](../../../E-R/work-product-component/WellLogProcessing.1.0.0.md)|string|Well Log Processing IDs|The Well Log Processing IDs related to this Well Log. The Well Log Processing object captures the processing inputs, outputs and parameters used in the processing of this well log. There may be one or more Well Log Processing records associated.|Added property|
 
 [Back to TOC](#TOC)
 

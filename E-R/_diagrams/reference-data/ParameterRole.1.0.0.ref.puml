@@ -49,6 +49,7 @@ abstract "AbstractWPCActivity" <<Abstraction>> {
 Activity  →  Parameters[].ParameterRoleID
 RockSampleAnalysis  →  Parameters[].ParameterRoleID
 SamplesAnalysis  →  Parameters[].ParameterRoleID
+WellLogProcessing  →  Parameters[].ParameterRoleID
 }
 }
 "Abstract" -->  "ParameterRole"

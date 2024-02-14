@@ -49,6 +49,7 @@ abstract "AbstractWPCActivity" <<Abstraction>> {
 Activity  →  Parameters[].ParameterKindID
 RockSampleAnalysis  →  Parameters[].ParameterKindID
 SamplesAnalysis  →  Parameters[].ParameterKindID
+WellLogProcessing  →  Parameters[].ParameterKindID
 }
 }
 package "master-data Entities" as MasterData <<frame>>
