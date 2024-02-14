@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceDataJob.1.5.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ConnectedSourceDataJob",
@@ -290,7 +290,7 @@
         "ParentDataMappingDummyMasterIDs": {
           "type": "array",
           "title": "Parent Data Mapping Dummy Master IDs",
-          "description": "A fixed dummy master ID is set in advance and will be used if the master record is unavailable in the consumer system. multiple master ids can be defined with comma seperated without data-partition example: 'master-data--Well:DummyWell'.",
+          "description": "A fixed dummy master ID is set in advance and will be used if the master record is unavailable in the consumer system. Multiple master ids can be defined as array members; ids are defined without data-partition example: 'master-data--Well:DummyWell'.",
           "example": [
             "master-data--Well:DummyWell",
             "master-data--Wellbore:DummyWellbore"

@@ -16,7 +16,7 @@ Changes between [osdu:wks:master-data--ConnectedSourceDataJob:1.4.0](../../../E-
 |data.ConnectedSourceSchemaAuthority|string|Connected Source Schema Authority|Source system schema authority.|Added property|
 |data.FetchStartDateTime|string|Fetch Start Date Time|Start time of the records to be fetched from the source system.|Added property|
 |data.FetchEndDateTime|string|Fetch End Date Time|End time of the records to be fetched from the source system.|Added property|
-|data.ParentDataMappingDummyMasterIDs[]|string|Parent Data Mapping Dummy Master IDs|A fixed dummy master ID is set in advance and will be used if the master record is unavailable in the consumer system. multiple master ids can be defined with comma seperated without dataparition example: 'master-data--Well:DummyWell'.|Added property|
+|data.ParentDataMappingDummyMasterIDs[]|string|Parent Data Mapping Dummy Master IDs|A fixed dummy master ID is set in advance and will be used if the master record is unavailable in the consumer system. multiple master ids can be defined with comma seperated without data-partition example: 'master-data--Well:DummyWell'.|Added property|
 |data.IsDummyParentMappingEnabled|boolean|Is Dummy Parent Mapping Enabled|Indicates if the dummy parent data mapping should be considered or not, by default it will be false (and false if absent), if true ParentDataMappingDummyMasterIDs should be set.|Added property|
 
 [Back to TOC](#TOC)
