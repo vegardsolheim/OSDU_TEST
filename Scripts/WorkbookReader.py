@@ -27,8 +27,8 @@ class PPDMUtility(object):
 
     @staticmethod
     def add_url_mapping(mapping: dict):
-        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                            PPDMUtility.RESOURCES, PPDMUtility.PPDM_URL_MAPPINGS_PATH)
+        path = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                                PPDMUtility.RESOURCES, PPDMUtility.PPDM_URL_MAPPINGS_PATH))
         mappings = Utility.load_json(path) if os.path.exists(path) else {}
         for key, value in mapping.items():
             mappings[key] = value
@@ -37,8 +37,8 @@ class PPDMUtility(object):
 
     @staticmethod
     def add_type_mapping(mapping: dict):
-        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                            PPDMUtility.RESOURCES, PPDMUtility.TYPE_MAPPINGS_PATH)
+        path = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                                PPDMUtility.RESOURCES, PPDMUtility.TYPE_MAPPINGS_PATH))
         mappings = Utility.load_json(path) if os.path.exists(path) else {}
         for key in mapping:
             if key != 'No PPDM Table':
@@ -431,7 +431,7 @@ class WorkbookReader(object):
         self.headers = []
         self.header_set = set()
         self.table = []
-        ppdm = PPDMWorkbook(self.wb, self.entity, self.entity_description)
+        ppdm = PPDMWorkbook(self.wb, self.entity_major, self.entity_description)
         if ppdm.is_ppdm():
             self.table = ppdm.parse_workbook()
         else:

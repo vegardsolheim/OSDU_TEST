@@ -191,8 +191,8 @@ class RvConstants(object):
     @staticmethod
     def is_under_ppdm_governance(list_name: str) -> list[str]:
         response = []
-        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                            RvConstants.RESOURCES, RvConstants.TYPE_MAPPINGS_PATH)
+        path = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                                RvConstants.RESOURCES, RvConstants.TYPE_MAPPINGS_PATH))
         mappings = Utility.load_json(path) if os.path.exists(path) else {}
         url_mappings = PPDMUtility.get_url_mappings()
         ppdm_urls = []
