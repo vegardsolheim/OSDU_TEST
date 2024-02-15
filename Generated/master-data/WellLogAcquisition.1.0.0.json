@@ -120,12 +120,12 @@
             "VerticalMeasurement": {
               "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
               "title": "VerticalMeasurement",
-              "description": "The vertical measurement reference for this well logging acquisition activity. This object defines the vertical reference datum for the measured depths. \nPopulate only if the vertical measurements, for example the elevations, are different from the wellbore vertical measurements populated in the Wellbore record."
+              "description": "The vertical measurement reference for this well logging acquisition activity. This object defines the vertical reference datum for the measured depths."
             },
             "LogClassID": {
               "type": "string",
               "title": "LogClass ID",
-              "description": "The classification of the well log activity undertaken, for example Raw, Petrophysical, Production, Mud logs.",
+              "description": "The classification of the well log as acquired, for example Raw, Checkshot, Production, Mud logs.",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogClass:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -133,21 +133,6 @@
                   "EntityType": "WellLogClass"
                 }
               ]
-            },
-            "SampleAcquisitionJobIDs": {
-              "type": "array",
-              "title": "Sample Acquisition Job IDs",
-              "description": "A reference to the Sample Acquisition Jobs for samples acquired in the same Wellbore. This can be one or more Sample Acquisition Jobs",
-              "items": {
-                "type": "string",
-                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-SampleAcquisitionJob:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                "x-osdu-relationship": [
-                  {
-                    "GroupType": "master-data",
-                    "EntityType": "SampleAcquisitionJob"
-                  }
-                ]
-              }
             },
             "LogRuns": {
               "type": "array",
@@ -159,7 +144,8 @@
                 "description": "LogRuns",
                 "properties": {
                   "LogRunID": {
-                    "type": "string"
+                    "type": "string",
+                    "description": "A unique identifier for a specific log run. This can be a number or alphanumeric"
                   },
                   "ToolMnemonicIDs": {
                     "type": "array",
@@ -360,6 +346,21 @@
                           "description": "Remarks specific to this log pass",
                           "items": {
                             "$ref": "../abstract/AbstractRemark.1.0.0.json"
+                          }
+                        },
+                        "SampleAcquisitionJobID": {
+                          "type": "array",
+                          "title": "Sample Acquisition Job ID",
+                          "description": "A reference to the Sample Acquisition Job for samples acquired in the same Wellbore.",
+                          "items": {
+                            "type": "string",
+                            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-SampleAcquisitionJob:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                            "x-osdu-relationship": [
+                              {
+                                "GroupType": "master-data",
+                                "EntityType": "SampleAcquisitionJob"
+                              }
+                            ]
                           }
                         }
                       }

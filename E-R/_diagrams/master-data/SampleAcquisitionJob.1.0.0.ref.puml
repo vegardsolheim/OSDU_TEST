@@ -33,7 +33,7 @@ class "Sample" <<master-data>> {
 SampleAcquisitionJobID
 }
 class "WellLogAcquisition" <<master-data>> {
-SampleAcquisitionJobIDs[]
+LogRuns[].LogPasses[].SampleAcquisitionJobID[]
 }
 }
 "MasterData" -->  "SampleAcquisitionJob"

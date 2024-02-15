@@ -71,7 +71,11 @@ abstract "VerticalMeasurement" <<nested>>
 "WellLogAcquisition" *-- "1" "VerticalMeasurement"
 "VerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
 class "SampleAcquisitionJob" <<master-data>>
-"WellLogAcquisition" --> "*" "SampleAcquisitionJob" : "SampleAcquisitionJobIDs[]"
+abstract "LogRuns[]" <<nested array>>
+"WellLogAcquisition" *-- "*" "LogRuns[]"
+abstract "LogPasses[]" <<nested array>>
+"LogRuns[]" *-- "*" "LogPasses[]"
+"LogPasses[]" --> "*" "SampleAcquisitionJob" : "SampleAcquisitionJobID[]"
 class "Well" <<master-data>>
 "VerticalMeasurement" --> "1" "Well" : "VerticalReferenceEntityID"
 class "Wellbore" <<master-data>>
@@ -85,8 +89,6 @@ abstract "UnacceptableUsage[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
 "UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
 class "Document" <<work-product-component>>
-abstract "LogRuns[]" <<nested array>>
-"WellLogAcquisition" *-- "*" "LogRuns[]"
 "LogRuns[]" --> "1" "Document" : "SensorOffsetDocumentID"
 class "WellboreTrajectory" <<work-product-component>>
 "VerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"

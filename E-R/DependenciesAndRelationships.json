@@ -17594,13 +17594,6 @@
       },
       {
         "cardinality": "*",
-        "name": "SampleAcquisitionJobIDs[]",
-        "targetEntity": "SampleAcquisitionJob",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
         "name": "LogRuns[].ToolMnemonicIDs[]",
         "targetEntity": "WellLogToolMnemonic",
         "targetGroup": "reference-data",
@@ -17682,6 +17675,13 @@
         "targetEntity": "AbstractRemark.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "LogRuns[].LogPasses[].SampleAcquisitionJobID[]",
+        "targetEntity": "SampleAcquisitionJob",
+        "targetGroup": "master-data",
+        "type": "relation"
       }
     ]
   },

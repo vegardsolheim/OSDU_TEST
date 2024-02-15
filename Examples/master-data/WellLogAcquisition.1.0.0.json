@@ -320,9 +320,6 @@
       "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
     },
     "LogClassID": "namespace:reference-data--WellLogClass:SomeUniqueWellLogClassID:",
-    "SampleAcquisitionJobIDs": [
-      "namespace:master-data--SampleAcquisitionJob:SomeUniqueSampleAcquisitionJobID:"
-    ],
     "LogRuns": [
       {
         "LogRunID": "Example LogRunID",
@@ -364,6 +361,9 @@
                 "RemarkSource": "Example Remark Source",
                 "RemarkDate": "2020-02-13"
               }
+            ],
+            "SampleAcquisitionJobID": [
+              "namespace:master-data--SampleAcquisitionJob:SomeUniqueSampleAcquisitionJobID:"
             ]
           }
         ]
