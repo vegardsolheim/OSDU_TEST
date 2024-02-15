@@ -11,7 +11,7 @@ The type of well activity being conducted.
 * First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
-* Reference value workbook [WellActivityType.1.0.0.xlsx](../../ReferenceValues/Published/WellActivityType.1.0.0.xlsx)
+* Reference value workbook [WellActivityType.1.xlsx](../../ReferenceValues/Published/WellActivityType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellActivityType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellActivityType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellActivityType.1.0.0.json](../../Authoring/reference-data/WellActivityType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellActivityType.1.0.0.json](../../Generated/reference-data/WellActivityType.1.0.0.json)
@@ -128,13 +128,13 @@ The type of well activity being conducted.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellActivityType.1.0.0
+# Reference Values for WellActivityType
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 12 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellActivityType](../../ReferenceValues/Manifests/reference-data/FIXED/WellActivityType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WellActivityType.1.0.0.xlsx](../../ReferenceValues/Published/WellActivityType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [WellActivityType](../../ReferenceValues/Manifests/reference-data/FIXED/WellActivityType.1.json).
+* Link to the reference value workbook for &rarr; [WellActivityType.1.xlsx](../../ReferenceValues/Published/WellActivityType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellActivityType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

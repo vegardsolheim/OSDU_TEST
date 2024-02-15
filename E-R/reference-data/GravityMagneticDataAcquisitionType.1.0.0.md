@@ -12,7 +12,7 @@ This could be one or several acquisition types that were acquired simultaneously
 * First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [GravityMagneticDataAcquisitionType.1.0.0.xlsx](../../ReferenceValues/Published/GravityMagneticDataAcquisitionType.1.0.0.xlsx)
+* Reference value workbook [GravityMagneticDataAcquisitionType.1.xlsx](../../ReferenceValues/Published/GravityMagneticDataAcquisitionType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-GravityMagneticDataAcquisitionType.1.0.0.xlsx](../../Proposals/reference-data/schema-GravityMagneticDataAcquisitionType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GravityMagneticDataAcquisitionType.1.0.0.json](../../Authoring/reference-data/GravityMagneticDataAcquisitionType.1.0.0.json)
 * Link to &rarr; [Generated Schema GravityMagneticDataAcquisitionType.1.0.0.json](../../Generated/reference-data/GravityMagneticDataAcquisitionType.1.0.0.json)
@@ -129,13 +129,13 @@ This could be one or several acquisition types that were acquired simultaneously
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for GravityMagneticDataAcquisitionType.1.0.0
+# Reference Values for GravityMagneticDataAcquisitionType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [GravityMagneticDataAcquisitionType](../../ReferenceValues/Manifests/reference-data/OPEN/GravityMagneticDataAcquisitionType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [GravityMagneticDataAcquisitionType.1.0.0.xlsx](../../ReferenceValues/Published/GravityMagneticDataAcquisitionType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [GravityMagneticDataAcquisitionType](../../ReferenceValues/Manifests/reference-data/OPEN/GravityMagneticDataAcquisitionType.1.json).
+* Link to the reference value workbook for &rarr; [GravityMagneticDataAcquisitionType.1.xlsx](../../ReferenceValues/Published/GravityMagneticDataAcquisitionType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--GravityMagneticDataAcquisitionType:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

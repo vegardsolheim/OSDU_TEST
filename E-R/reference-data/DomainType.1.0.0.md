@@ -11,7 +11,7 @@ The vertical domain type of models, interpretations and representations.
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [DomainType.1.0.0.xlsx](../../ReferenceValues/Published/DomainType.1.0.0.xlsx)
+* Reference value workbook [DomainType.1.xlsx](../../ReferenceValues/Published/DomainType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-DomainType.1.0.0.xlsx](../../Proposals/reference-data/schema-DomainType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DomainType.1.0.0.json](../../Authoring/reference-data/DomainType.1.0.0.json)
 * Link to &rarr; [Generated Schema DomainType.1.0.0.json](../../Generated/reference-data/DomainType.1.0.0.json)
@@ -128,13 +128,13 @@ The vertical domain type of models, interpretations and representations.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DomainType.1.0.0
+# Reference Values for DomainType
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DomainType](../../ReferenceValues/Manifests/reference-data/FIXED/DomainType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DomainType.1.0.0.xlsx](../../ReferenceValues/Published/DomainType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DomainType](../../ReferenceValues/Manifests/reference-data/FIXED/DomainType.1.json).
+* Link to the reference value workbook for &rarr; [DomainType.1.xlsx](../../ReferenceValues/Published/DomainType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DomainType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

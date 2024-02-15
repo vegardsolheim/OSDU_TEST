@@ -11,6 +11,7 @@ The reference value type for Chronostratigraphic classification. The purpose of 
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
+* Reference value workbook [ChronoStratigraphy.1.xlsx](../../ReferenceValues/Published/ChronoStratigraphy.1.xlsx)
 * **Superseded by** &rarr; [`osdu:wks:reference-data--ChronoStratigraphy:1.1.0`](ChronoStratigraphy.1.1.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--ChronoStratigraphy:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--ChronoStratigraphy.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ChronoStratigraphy.1.0.0.xlsx](../../Proposals/reference-data/schema-ChronoStratigraphy.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -150,14 +151,14 @@ The reference value type for Chronostratigraphic classification. The purpose of 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ChronoStratigraphy.1.1.0
+# Reference Values for ChronoStratigraphy
 
-* **Note:** The example records refer to a newer schema version ChronoStratigraphy.1.1.0.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--ChronoStratigraphy:1.1.0`.
 * Status: Published
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 1370 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ChronoStratigraphy](../../ReferenceValues/Manifests/reference-data/OPEN/ChronoStratigraphy.1.1.0.json).
-* Link to the reference value workbook for &rarr; [ChronoStratigraphy.1.1.0.xlsx](../../ReferenceValues/Published/ChronoStratigraphy.1.1.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ChronoStratigraphy](../../ReferenceValues/Manifests/reference-data/OPEN/ChronoStratigraphy.1.json).
+* Link to the reference value workbook for &rarr; [ChronoStratigraphy.1.xlsx](../../ReferenceValues/Published/ChronoStratigraphy.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ChronoStratigraphy:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|AgeBegin|AgeEnd|ChronoStratigraphicSchemeID|ChildCodes[]|Colour|StratigraphicColumnRankUnitTypeID|ParentIDs|Source|CommitDate|ParentIDs[]|ChildCodes|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

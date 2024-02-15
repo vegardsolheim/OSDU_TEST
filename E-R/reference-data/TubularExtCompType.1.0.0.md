@@ -11,7 +11,7 @@ List of tubular assembly external component (equipment) types for drilling, casi
 * First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [TubularExtCompType.1.0.0.xlsx](../../ReferenceValues/Published/TubularExtCompType.1.0.0.xlsx)
+* Reference value workbook [TubularExtCompType.1.xlsx](../../ReferenceValues/Published/TubularExtCompType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-TubularExtCompType.1.0.0.xlsx](../../Proposals/reference-data/schema-TubularExtCompType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularExtCompType.1.0.0.json](../../Authoring/reference-data/TubularExtCompType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularExtCompType.1.0.0.json](../../Generated/reference-data/TubularExtCompType.1.0.0.json)
@@ -128,13 +128,13 @@ List of tubular assembly external component (equipment) types for drilling, casi
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for TubularExtCompType.1.0.0
+# Reference Values for TubularExtCompType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 18 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [TubularExtCompType](../../ReferenceValues/Manifests/reference-data/OPEN/TubularExtCompType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [TubularExtCompType.1.0.0.xlsx](../../ReferenceValues/Published/TubularExtCompType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [TubularExtCompType](../../ReferenceValues/Manifests/reference-data/OPEN/TubularExtCompType.1.json).
+* Link to the reference value workbook for &rarr; [TubularExtCompType.1.xlsx](../../ReferenceValues/Published/TubularExtCompType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--TubularExtCompType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

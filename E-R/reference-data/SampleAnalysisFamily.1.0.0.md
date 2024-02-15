@@ -11,7 +11,7 @@ The higher level of the hierarchy in organising sample analysis data for the pur
 * First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SampleAnalysisFamily.1.0.0.xlsx](../../ReferenceValues/Published/SampleAnalysisFamily.1.0.0.xlsx)
+* Reference value workbook [SampleAnalysisFamily.1.xlsx](../../ReferenceValues/Published/SampleAnalysisFamily.1.xlsx)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--SampleAnalysisFamily:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--SampleAnalysisFamily.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SampleAnalysisFamily.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleAnalysisFamily.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleAnalysisFamily.1.0.0.json](../../Authoring/reference-data/SampleAnalysisFamily.1.0.0.json)
@@ -129,13 +129,13 @@ The higher level of the hierarchy in organising sample analysis data for the pur
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SampleAnalysisFamily.1.0.0
+# Reference Values for SampleAnalysisFamily
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 26 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SampleAnalysisFamily](../../ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisFamily.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SampleAnalysisFamily.1.0.0.xlsx](../../ReferenceValues/Published/SampleAnalysisFamily.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SampleAnalysisFamily](../../ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisFamily.1.json).
+* Link to the reference value workbook for &rarr; [SampleAnalysisFamily.1.xlsx](../../ReferenceValues/Published/SampleAnalysisFamily.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SampleAnalysisFamily:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

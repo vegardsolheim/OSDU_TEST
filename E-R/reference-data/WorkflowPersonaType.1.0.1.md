@@ -11,7 +11,7 @@ Name of the role or personas that the record is technical assurance value is val
 * First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [WorkflowPersonaType.1.0.1.xlsx](../../ReferenceValues/Published/WorkflowPersonaType.1.0.1.xlsx)
+* Reference value workbook [WorkflowPersonaType.1.xlsx](../../ReferenceValues/Published/WorkflowPersonaType.1.xlsx)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--WorkflowPersonaType:1.0.0` &rarr; `osdu:wks:reference-data--WorkflowPersonaType:1.0.1`](../../Guides/MigrationGuides/M17/WorkflowPersonaType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WorkflowPersonaType.1.0.1.xlsx](../../Proposals/reference-data/schema-WorkflowPersonaType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WorkflowPersonaType.1.0.1.json](../../Authoring/reference-data/WorkflowPersonaType.1.0.1.json)
@@ -129,13 +129,13 @@ Name of the role or personas that the record is technical assurance value is val
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WorkflowPersonaType.1.0.1
+# Reference Values for WorkflowPersonaType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 41 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WorkflowPersonaType](../../ReferenceValues/Manifests/reference-data/OPEN/WorkflowPersonaType.1.0.1.json).
-* Link to the reference value workbook for &rarr; [WorkflowPersonaType.1.0.1.xlsx](../../ReferenceValues/Published/WorkflowPersonaType.1.0.1.xlsx).
+* Link to the full reference value manifest for &rarr; [WorkflowPersonaType](../../ReferenceValues/Manifests/reference-data/OPEN/WorkflowPersonaType.1.json).
+* Link to the reference value workbook for &rarr; [WorkflowPersonaType.1.xlsx](../../ReferenceValues/Published/WorkflowPersonaType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WorkflowPersonaType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

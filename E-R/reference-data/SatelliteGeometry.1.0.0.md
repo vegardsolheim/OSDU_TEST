@@ -11,7 +11,7 @@ the reference value type defining the orbit or flight direction of the satellite
 * First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SatelliteGeometry.1.0.0.xlsx](../../ReferenceValues/Published/SatelliteGeometry.1.0.0.xlsx)
+* Reference value workbook [SatelliteGeometry.1.xlsx](../../ReferenceValues/Published/SatelliteGeometry.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SatelliteGeometry.1.0.0.xlsx](../../Proposals/reference-data/schema-SatelliteGeometry.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SatelliteGeometry.1.0.0.json](../../Authoring/reference-data/SatelliteGeometry.1.0.0.json)
 * Link to &rarr; [Generated Schema SatelliteGeometry.1.0.0.json](../../Generated/reference-data/SatelliteGeometry.1.0.0.json)
@@ -128,13 +128,13 @@ the reference value type defining the orbit or flight direction of the satellite
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SatelliteGeometry.1.0.0
+# Reference Values for SatelliteGeometry
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SatelliteGeometry](../../ReferenceValues/Manifests/reference-data/OPEN/SatelliteGeometry.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SatelliteGeometry.1.0.0.xlsx](../../ReferenceValues/Published/SatelliteGeometry.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SatelliteGeometry](../../ReferenceValues/Manifests/reference-data/OPEN/SatelliteGeometry.1.json).
+* Link to the reference value workbook for &rarr; [SatelliteGeometry.1.xlsx](../../ReferenceValues/Published/SatelliteGeometry.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SatelliteGeometry:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

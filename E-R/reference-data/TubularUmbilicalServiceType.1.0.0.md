@@ -11,7 +11,7 @@ Used to describe the service the umbilical is designed for (such as "Standard", 
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [TubularUmbilicalServiceType.1.0.0.xlsx](../../ReferenceValues/Published/TubularUmbilicalServiceType.1.0.0.xlsx)
+* Reference value workbook [TubularUmbilicalServiceType.1.xlsx](../../ReferenceValues/Published/TubularUmbilicalServiceType.1.xlsx)
 * Link to &rarr; [Authoring Schema TubularUmbilicalServiceType.1.0.0.json](../../Authoring/reference-data/TubularUmbilicalServiceType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularUmbilicalServiceType.1.0.0.json](../../Generated/reference-data/TubularUmbilicalServiceType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource TubularUmbilicalServiceType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/TubularUmbilicalServiceType.1.0.0.json)
@@ -118,13 +118,13 @@ Used to describe the service the umbilical is designed for (such as "Standard", 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for TubularUmbilicalServiceType.1.0.0
+# Reference Values for TubularUmbilicalServiceType
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 10 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [TubularUmbilicalServiceType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularUmbilicalServiceType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [TubularUmbilicalServiceType.1.0.0.xlsx](../../ReferenceValues/Published/TubularUmbilicalServiceType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [TubularUmbilicalServiceType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularUmbilicalServiceType.1.json).
+* Link to the reference value workbook for &rarr; [TubularUmbilicalServiceType.1.xlsx](../../ReferenceValues/Published/TubularUmbilicalServiceType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--TubularUmbilicalServiceType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

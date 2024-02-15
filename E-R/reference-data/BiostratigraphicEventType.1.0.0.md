@@ -11,7 +11,7 @@ Definitions of various types of biostratigraphic events, such as the first downh
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [BiostratigraphicEventType.1.0.0.xlsx](../../ReferenceValues/Published/BiostratigraphicEventType.1.0.0.xlsx)
+* Reference value workbook [BiostratigraphicEventType.1.xlsx](../../ReferenceValues/Published/BiostratigraphicEventType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-BiostratigraphicEventType.1.0.0.xlsx](../../Proposals/reference-data/schema-BiostratigraphicEventType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BiostratigraphicEventType.1.0.0.json](../../Authoring/reference-data/BiostratigraphicEventType.1.0.0.json)
 * Link to &rarr; [Generated Schema BiostratigraphicEventType.1.0.0.json](../../Generated/reference-data/BiostratigraphicEventType.1.0.0.json)
@@ -128,13 +128,13 @@ Definitions of various types of biostratigraphic events, such as the first downh
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for BiostratigraphicEventType.1.0.0
+# Reference Values for BiostratigraphicEventType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 8 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [BiostratigraphicEventType](../../ReferenceValues/Manifests/reference-data/OPEN/BiostratigraphicEventType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [BiostratigraphicEventType.1.0.0.xlsx](../../ReferenceValues/Published/BiostratigraphicEventType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [BiostratigraphicEventType](../../ReferenceValues/Manifests/reference-data/OPEN/BiostratigraphicEventType.1.json).
+* Link to the reference value workbook for &rarr; [BiostratigraphicEventType.1.xlsx](../../ReferenceValues/Published/BiostratigraphicEventType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--BiostratigraphicEventType:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

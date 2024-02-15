@@ -11,7 +11,7 @@ Describes the status of the action such as In progress, done, cancelled…
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
-* Reference value workbook [RiskResponseStatus.1.0.0.xlsx](../../ReferenceValues/Published/RiskResponseStatus.1.0.0.xlsx)
+* Reference value workbook [RiskResponseStatus.1.xlsx](../../ReferenceValues/Published/RiskResponseStatus.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-RiskResponseStatus.1.0.0.xlsx](../../Proposals/reference-data/schema-RiskResponseStatus.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RiskResponseStatus.1.0.0.json](../../Authoring/reference-data/RiskResponseStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema RiskResponseStatus.1.0.0.json](../../Generated/reference-data/RiskResponseStatus.1.0.0.json)
@@ -128,13 +128,13 @@ Describes the status of the action such as In progress, done, cancelled…
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for RiskResponseStatus.1.0.0
+# Reference Values for RiskResponseStatus
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [RiskResponseStatus](../../ReferenceValues/Manifests/reference-data/OPEN/RiskResponseStatus.1.0.0.json).
-* Link to the reference value workbook for &rarr; [RiskResponseStatus.1.0.0.xlsx](../../ReferenceValues/Published/RiskResponseStatus.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [RiskResponseStatus](../../ReferenceValues/Manifests/reference-data/OPEN/RiskResponseStatus.1.json).
+* Link to the reference value workbook for &rarr; [RiskResponseStatus.1.xlsx](../../ReferenceValues/Published/RiskResponseStatus.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--RiskResponseStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

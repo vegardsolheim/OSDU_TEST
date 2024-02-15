@@ -11,7 +11,7 @@ Used to describe the OSDU regions.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [OSDURegion.1.0.0.xlsx](../../ReferenceValues/Published/OSDURegion.1.0.0.xlsx)
+* Reference value workbook [OSDURegion.1.xlsx](../../ReferenceValues/Published/OSDURegion.1.xlsx)
 * Link to &rarr; [Authoring Schema OSDURegion.1.0.0.json](../../Authoring/reference-data/OSDURegion.1.0.0.json)
 * Link to &rarr; [Generated Schema OSDURegion.1.0.0.json](../../Generated/reference-data/OSDURegion.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource OSDURegion.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/OSDURegion.1.0.0.json)
@@ -118,13 +118,13 @@ Used to describe the OSDU regions.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for OSDURegion.1.0.0
+# Reference Values for OSDURegion
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [OSDURegion](../../ReferenceValues/Manifests/reference-data/LOCAL/OSDURegion.1.0.0.json).
-* Link to the reference value workbook for &rarr; [OSDURegion.1.0.0.xlsx](../../ReferenceValues/Published/OSDURegion.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [OSDURegion](../../ReferenceValues/Manifests/reference-data/LOCAL/OSDURegion.1.json).
+* Link to the reference value workbook for &rarr; [OSDURegion.1.xlsx](../../ReferenceValues/Published/OSDURegion.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--OSDURegion:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

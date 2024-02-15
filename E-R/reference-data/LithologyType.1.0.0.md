@@ -11,6 +11,7 @@ Geological description for the type of lithology
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
+* Reference value workbook [LithologyType.1.xlsx](../../ReferenceValues/Published/LithologyType.1.xlsx)
 * **Superseded by** &rarr; [`osdu:wks:reference-data--LithologyType:1.1.0`](LithologyType.1.1.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--LithologyType:1.0.0` &rarr; `osdu:wks:reference-data--LithologyType:1.1.0`](../../Guides/MigrationGuides/M22/reference-data--LithologyType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-LithologyType.1.0.0.xlsx](../../Proposals/reference-data/schema-LithologyType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -129,14 +130,14 @@ Geological description for the type of lithology
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for LithologyType.1.1.0
+# Reference Values for LithologyType
 
-* **Note:** The example records refer to a newer schema version LithologyType.1.1.0.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--LithologyType:1.1.0`.
 * Status: Published
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 139 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [LithologyType](../../ReferenceValues/Manifests/reference-data/OPEN/LithologyType.1.1.0.json).
-* Link to the reference value workbook for &rarr; [LithologyType.1.1.0.xlsx](../../ReferenceValues/Published/LithologyType.1.1.0.xlsx).
+* Link to the full reference value manifest for &rarr; [LithologyType](../../ReferenceValues/Manifests/reference-data/OPEN/LithologyType.1.json).
+* Link to the reference value workbook for &rarr; [LithologyType.1.xlsx](../../ReferenceValues/Published/LithologyType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--LithologyType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|LithologyCategory|Source|CommitDate|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ The type of topology used to represent the discrete velocity observations, such 
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [PropertyFieldRepresentationType.1.0.0.xlsx](../../ReferenceValues/Published/PropertyFieldRepresentationType.1.0.0.xlsx)
+* Reference value workbook [PropertyFieldRepresentationType.1.xlsx](../../ReferenceValues/Published/PropertyFieldRepresentationType.1.xlsx)
 * Link to &rarr; [Authoring Schema PropertyFieldRepresentationType.1.0.0.json](../../Authoring/reference-data/PropertyFieldRepresentationType.1.0.0.json)
 * Link to &rarr; [Generated Schema PropertyFieldRepresentationType.1.0.0.json](../../Generated/reference-data/PropertyFieldRepresentationType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource PropertyFieldRepresentationType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PropertyFieldRepresentationType.1.0.0.json)
@@ -118,13 +118,13 @@ The type of topology used to represent the discrete velocity observations, such 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PropertyFieldRepresentationType.1.0.0
+# Reference Values for PropertyFieldRepresentationType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PropertyFieldRepresentationType](../../ReferenceValues/Manifests/reference-data/OPEN/PropertyFieldRepresentationType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [PropertyFieldRepresentationType.1.0.0.xlsx](../../ReferenceValues/Published/PropertyFieldRepresentationType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [PropertyFieldRepresentationType](../../ReferenceValues/Manifests/reference-data/OPEN/PropertyFieldRepresentationType.1.json).
+* Link to the reference value workbook for &rarr; [PropertyFieldRepresentationType.1.xlsx](../../ReferenceValues/Published/PropertyFieldRepresentationType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--PropertyFieldRepresentationType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ GeologicUnitShapeType holds the values for 3D shape classifications correspondin
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU, Energistics
 * Reference value type, governance model: OPEN
-* Reference value workbook [GeologicUnitShapeType.1.0.0.xlsx](../../ReferenceValues/Published/GeologicUnitShapeType.1.0.0.xlsx)
+* Reference value workbook [GeologicUnitShapeType.1.xlsx](../../ReferenceValues/Published/GeologicUnitShapeType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-GeologicUnitShapeType.1.0.0.xlsx](../../Proposals/reference-data/schema-GeologicUnitShapeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GeologicUnitShapeType.1.0.0.json](../../Authoring/reference-data/GeologicUnitShapeType.1.0.0.json)
 * Link to &rarr; [Generated Schema GeologicUnitShapeType.1.0.0.json](../../Generated/reference-data/GeologicUnitShapeType.1.0.0.json)
@@ -128,13 +128,13 @@ GeologicUnitShapeType holds the values for 3D shape classifications correspondin
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for GeologicUnitShapeType.1.0.0
+# Reference Values for GeologicUnitShapeType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 10 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [GeologicUnitShapeType](../../ReferenceValues/Manifests/reference-data/OPEN/GeologicUnitShapeType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [GeologicUnitShapeType.1.0.0.xlsx](../../ReferenceValues/Published/GeologicUnitShapeType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [GeologicUnitShapeType](../../ReferenceValues/Manifests/reference-data/OPEN/GeologicUnitShapeType.1.json).
+* Link to the reference value workbook for &rarr; [GeologicUnitShapeType.1.xlsx](../../ReferenceValues/Published/GeologicUnitShapeType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--GeologicUnitShapeType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

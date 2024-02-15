@@ -11,7 +11,7 @@ Key milestones in a well activity program, usually based on the major sections o
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellActivityPhaseType.1.0.0.xlsx](../../ReferenceValues/Published/WellActivityPhaseType.1.0.0.xlsx)
+* Reference value workbook [WellActivityPhaseType.1.xlsx](../../ReferenceValues/Published/WellActivityPhaseType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellActivityPhaseType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellActivityPhaseType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellActivityPhaseType.1.0.0.json](../../Authoring/reference-data/WellActivityPhaseType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellActivityPhaseType.1.0.0.json](../../Generated/reference-data/WellActivityPhaseType.1.0.0.json)
@@ -128,13 +128,13 @@ Key milestones in a well activity program, usually based on the major sections o
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellActivityPhaseType.1.0.0
+# Reference Values for WellActivityPhaseType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 23 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellActivityPhaseType](../../ReferenceValues/Manifests/reference-data/OPEN/WellActivityPhaseType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WellActivityPhaseType.1.0.0.xlsx](../../ReferenceValues/Published/WellActivityPhaseType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [WellActivityPhaseType](../../ReferenceValues/Manifests/reference-data/OPEN/WellActivityPhaseType.1.json).
+* Link to the reference value workbook for &rarr; [WellActivityPhaseType.1.xlsx](../../ReferenceValues/Published/WellActivityPhaseType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellActivityPhaseType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

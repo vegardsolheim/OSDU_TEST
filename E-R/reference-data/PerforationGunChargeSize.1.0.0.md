@@ -11,7 +11,7 @@ The Perforating Gun Charge Size used in a perforation interval. The value is a n
 * First deployed with milestone M13, tag v0.16.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [PerforationGunChargeSize.1.0.0.xlsx](../../ReferenceValues/Published/PerforationGunChargeSize.1.0.0.xlsx)
+* Reference value workbook [PerforationGunChargeSize.1.xlsx](../../ReferenceValues/Published/PerforationGunChargeSize.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-PerforationGunChargeSize.1.0.0.xlsx](../../Proposals/reference-data/schema-PerforationGunChargeSize.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PerforationGunChargeSize.1.0.0.json](../../Authoring/reference-data/PerforationGunChargeSize.1.0.0.json)
 * Link to &rarr; [Generated Schema PerforationGunChargeSize.1.0.0.json](../../Generated/reference-data/PerforationGunChargeSize.1.0.0.json)
@@ -128,13 +128,13 @@ The Perforating Gun Charge Size used in a perforation interval. The value is a n
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PerforationGunChargeSize.1.0.0
+# Reference Values for PerforationGunChargeSize
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 38 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PerforationGunChargeSize](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationGunChargeSize.1.0.0.json).
-* Link to the reference value workbook for &rarr; [PerforationGunChargeSize.1.0.0.xlsx](../../ReferenceValues/Published/PerforationGunChargeSize.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [PerforationGunChargeSize](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationGunChargeSize.1.json).
+* Link to the reference value workbook for &rarr; [PerforationGunChargeSize.1.xlsx](../../ReferenceValues/Published/PerforationGunChargeSize.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--PerforationGunChargeSize:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

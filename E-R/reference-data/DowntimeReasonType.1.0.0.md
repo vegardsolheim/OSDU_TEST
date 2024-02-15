@@ -11,7 +11,7 @@ Identifies the "What" condition of the downtime event; i.e. what general type of
 * First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [DowntimeReasonType.1.0.0.xlsx](../../ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx)
+* Reference value workbook [DowntimeReasonType.1.xlsx](../../ReferenceValues/Authoring/DowntimeReasonType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-DowntimeReasonType.1.0.0.xlsx](../../Proposals/reference-data/schema-DowntimeReasonType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DowntimeReasonType.1.0.0.json](../../Authoring/reference-data/DowntimeReasonType.1.0.0.json)
 * Link to &rarr; [Generated Schema DowntimeReasonType.1.0.0.json](../../Generated/reference-data/DowntimeReasonType.1.0.0.json)
@@ -131,13 +131,13 @@ Identifies the "What" condition of the downtime event; i.e. what general type of
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DowntimeReasonType.1.0.0
+# Reference Values for DowntimeReasonType
 
 * Status: Authoring
 * Governance: LOCAL
 * The table below shows all 21 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DowntimeReasonType](../../ReferenceValues/Manifests/reference-data/LOCAL/DowntimeReasonType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DowntimeReasonType.1.0.0.xlsx](../../ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DowntimeReasonType](../../ReferenceValues/Manifests/reference-data/LOCAL/DowntimeReasonType.1.json).
+* Link to the reference value workbook for &rarr; [DowntimeReasonType.1.xlsx](../../ReferenceValues/Authoring/DowntimeReasonType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DowntimeReasonType:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

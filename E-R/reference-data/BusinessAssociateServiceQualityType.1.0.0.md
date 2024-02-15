@@ -11,7 +11,7 @@ Service Quality is the perspective of the customer on the reliability or other f
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [BusinessAssociateServiceQualityType.1.0.0.xlsx](../../ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.0.0.xlsx)
+* Reference value workbook [BusinessAssociateServiceQualityType.1.xlsx](../../ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-BusinessAssociateServiceQualityType.1.0.0.xlsx](../../Proposals/reference-data/schema-BusinessAssociateServiceQualityType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BusinessAssociateServiceQualityType.1.0.0.json](../../Authoring/reference-data/BusinessAssociateServiceQualityType.1.0.0.json)
 * Link to &rarr; [Generated Schema BusinessAssociateServiceQualityType.1.0.0.json](../../Generated/reference-data/BusinessAssociateServiceQualityType.1.0.0.json)
@@ -128,13 +128,13 @@ Service Quality is the perspective of the customer on the reliability or other f
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for BusinessAssociateServiceQualityType.1.0.0
+# Reference Values for BusinessAssociateServiceQualityType
 
 * Status: Authoring
 * Governance: LOCAL
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [BusinessAssociateServiceQualityType](../../ReferenceValues/Manifests/reference-data/LOCAL/BusinessAssociateServiceQualityType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [BusinessAssociateServiceQualityType.1.0.0.xlsx](../../ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [BusinessAssociateServiceQualityType](../../ReferenceValues/Manifests/reference-data/LOCAL/BusinessAssociateServiceQualityType.1.json).
+* Link to the reference value workbook for &rarr; [BusinessAssociateServiceQualityType.1.xlsx](../../ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--BusinessAssociateServiceQualityType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

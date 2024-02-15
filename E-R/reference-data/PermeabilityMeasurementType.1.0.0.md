@@ -129,15 +129,14 @@ The kind of permeability measurement applied in, e.g., routine core analysis.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PermeabilityMeasurementType.1.0.1
+# Reference Values for PermeabilityMeasurementType
 
-* **Note:** The example records refer to a newer schema version PermeabilityMeasurementType.1.0.1.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1`.
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Permeability Measurement Method**"
-  * [PPDM Association "Permeability_Measurement_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Permeability_Measurement_Method)
 * The table below shows all 7 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PermeabilityMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/PermeabilityMeasurementType.1.0.1.json).
+* Link to the full reference value manifest for &rarr; [PermeabilityMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/PermeabilityMeasurementType.1.json).
 
 |`id` with prefix `namespace:reference-data--PermeabilityMeasurementType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

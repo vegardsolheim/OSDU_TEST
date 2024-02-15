@@ -11,6 +11,7 @@ Type of drilling or completions fluid
 * First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [FluidType.1.xlsx](../../ReferenceValues/Published/FluidType.1.xlsx)
 * **Superseded by** &rarr; [`osdu:wks:reference-data--FluidType:1.0.2`](FluidType.1.0.2.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--FluidType:1.0.1`](../../Guides/MigrationGuides/M22/reference-data--FluidType.1.0.1.md)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--FluidType:1.0.0` &rarr; `osdu:wks:reference-data--FluidType:1.0.1`](../../Guides/MigrationGuides/M17/FluidType.1.0.0.md)
@@ -130,14 +131,14 @@ Type of drilling or completions fluid
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for FluidType.1.0.2
+# Reference Values for FluidType
 
-* **Note:** The example records refer to a newer schema version FluidType.1.0.2.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--FluidType:1.0.2`.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 27 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [FluidType](../../ReferenceValues/Manifests/reference-data/OPEN/FluidType.1.0.2.json).
-* Link to the reference value workbook for &rarr; [FluidType.1.0.2.xlsx](../../ReferenceValues/Published/FluidType.1.0.2.xlsx).
+* Link to the full reference value manifest for &rarr; [FluidType](../../ReferenceValues/Manifests/reference-data/OPEN/FluidType.1.json).
+* Link to the reference value workbook for &rarr; [FluidType.1.xlsx](../../ReferenceValues/Published/FluidType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--FluidType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

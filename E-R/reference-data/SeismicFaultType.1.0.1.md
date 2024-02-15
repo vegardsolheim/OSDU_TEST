@@ -120,14 +120,13 @@ The geological type of fault that creates a seismic reflection.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SeismicFaultType.1.0.1
+# Reference Values for SeismicFaultType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Fault Type**", PPDM Table Name "**R_FAULT_TYPE**"
-  * [PPDM Association "Seismic_Fault_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Fault_Type)
 * The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SeismicFaultType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicFaultType.1.0.1.json).
+* Link to the full reference value manifest for &rarr; [SeismicFaultType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicFaultType.1.json).
 
 |`id` with prefix `namespace:reference-data--SeismicFaultType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

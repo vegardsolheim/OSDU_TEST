@@ -11,7 +11,7 @@ An enumeration of the face of a cell in an IJK grid.
 * First deployed with milestone M11, tag v0.14.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [IjkCellFace.1.0.0.xlsx](../../ReferenceValues/Published/IjkCellFace.1.0.0.xlsx)
+* Reference value workbook [IjkCellFace.1.xlsx](../../ReferenceValues/Published/IjkCellFace.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-IjkCellFace.1.0.0.xlsx](../../Proposals/reference-data/schema-IjkCellFace.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema IjkCellFace.1.0.0.json](../../Authoring/reference-data/IjkCellFace.1.0.0.json)
 * Link to &rarr; [Generated Schema IjkCellFace.1.0.0.json](../../Generated/reference-data/IjkCellFace.1.0.0.json)
@@ -128,13 +128,13 @@ An enumeration of the face of a cell in an IJK grid.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for IjkCellFace.1.0.0
+# Reference Values for IjkCellFace
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [IjkCellFace](../../ReferenceValues/Manifests/reference-data/FIXED/IjkCellFace.1.0.0.json).
-* Link to the reference value workbook for &rarr; [IjkCellFace.1.0.0.xlsx](../../ReferenceValues/Published/IjkCellFace.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [IjkCellFace](../../ReferenceValues/Manifests/reference-data/FIXED/IjkCellFace.1.json).
+* Link to the reference value workbook for &rarr; [IjkCellFace.1.xlsx](../../ReferenceValues/Published/IjkCellFace.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--IjkCellFace:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

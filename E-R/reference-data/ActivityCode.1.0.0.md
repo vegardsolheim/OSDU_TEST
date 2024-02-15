@@ -11,6 +11,7 @@ ActivityCode for Well Construction and Intervention (for L1), Construct well (fo
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
+* Reference value workbook [ActivityCode.1.xlsx](../../ReferenceValues/Published/ActivityCode.1.xlsx)
 * **Superseded by** &rarr; [`osdu:wks:reference-data--ActivityCode:1.0.1`](ActivityCode.1.0.1.md)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--ActivityCode:1.0.0` &rarr; `osdu:wks:reference-data--ActivityCode:1.0.1`](../../Guides/MigrationGuides/M17/ActivityCode.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ActivityCode.1.0.0.xlsx](../../Proposals/reference-data/schema-ActivityCode.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -130,14 +131,14 @@ ActivityCode for Well Construction and Intervention (for L1), Construct well (fo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ActivityCode.1.0.1
+# Reference Values for ActivityCode
 
-* **Note:** The example records refer to a newer schema version ActivityCode.1.0.1.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--ActivityCode:1.0.1`.
 * Status: Published
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 7394 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ActivityCode](../../ReferenceValues/Manifests/reference-data/OPEN/ActivityCode.1.0.1.json).
-* Link to the reference value workbook for &rarr; [ActivityCode.1.0.1.xlsx](../../ReferenceValues/Published/ActivityCode.1.0.1.xlsx).
+* Link to the full reference value manifest for &rarr; [ActivityCode](../../ReferenceValues/Manifests/reference-data/OPEN/ActivityCode.1.json).
+* Link to the reference value workbook for &rarr; [ActivityCode.1.xlsx](../../ReferenceValues/Published/ActivityCode.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ActivityCode:`|Code|Name|Alias|Description|ActivityLevelID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ Isolated interval classification, for example, Single Completion, Dual Completio
 * First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [IsolatedIntervalClassification.1.0.0.xlsx](../../ReferenceValues/Published/IsolatedIntervalClassification.1.0.0.xlsx)
+* Reference value workbook [IsolatedIntervalClassification.1.xlsx](../../ReferenceValues/Published/IsolatedIntervalClassification.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-IsolatedIntervalClassification.1.0.0.xlsx](../../Proposals/reference-data/schema-IsolatedIntervalClassification.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema IsolatedIntervalClassification.1.0.0.json](../../Authoring/reference-data/IsolatedIntervalClassification.1.0.0.json)
 * Link to &rarr; [Generated Schema IsolatedIntervalClassification.1.0.0.json](../../Generated/reference-data/IsolatedIntervalClassification.1.0.0.json)
@@ -128,13 +128,13 @@ Isolated interval classification, for example, Single Completion, Dual Completio
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for IsolatedIntervalClassification.1.0.0
+# Reference Values for IsolatedIntervalClassification
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 9 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [IsolatedIntervalClassification](../../ReferenceValues/Manifests/reference-data/OPEN/IsolatedIntervalClassification.1.0.0.json).
-* Link to the reference value workbook for &rarr; [IsolatedIntervalClassification.1.0.0.xlsx](../../ReferenceValues/Published/IsolatedIntervalClassification.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [IsolatedIntervalClassification](../../ReferenceValues/Manifests/reference-data/OPEN/IsolatedIntervalClassification.1.json).
+* Link to the reference value workbook for &rarr; [IsolatedIntervalClassification.1.xlsx](../../ReferenceValues/Published/IsolatedIntervalClassification.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--IsolatedIntervalClassification:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

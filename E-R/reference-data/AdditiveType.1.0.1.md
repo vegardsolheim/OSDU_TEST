@@ -129,15 +129,13 @@ A liquid, solid or gaseous substance used to manipulate the function or properti
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for AdditiveType.1.0.1
+# Reference Values for AdditiveType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Additive Type**", PPDM Table Name "**R_ADDITIVE_TYPE**"
-  * [PPDM Association "Additive_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Additive_Type)
-  * [Additional External Reference oil-gas-reference-materials.html](https://ihsmarkit.com/products/oil-gas-reference-materials.html)
 * The table below shows all 55 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [AdditiveType](../../ReferenceValues/Manifests/reference-data/OPEN/AdditiveType.1.0.1.json).
+* Link to the full reference value manifest for &rarr; [AdditiveType](../../ReferenceValues/Manifests/reference-data/OPEN/AdditiveType.1.json).
 
 |`id` with prefix `namespace:reference-data--AdditiveType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|InactiveIndicator|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

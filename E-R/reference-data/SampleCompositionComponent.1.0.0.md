@@ -11,7 +11,7 @@ The list of sample components that make up a sample.
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SampleCompositionComponent.1.0.0.xlsx](../../ReferenceValues/Published/SampleCompositionComponent.1.0.0.xlsx)
+* Reference value workbook [SampleCompositionComponent.1.xlsx](../../ReferenceValues/Published/SampleCompositionComponent.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SampleCompositionComponent.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleCompositionComponent.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleCompositionComponent.1.0.0.json](../../Authoring/reference-data/SampleCompositionComponent.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleCompositionComponent.1.0.0.json](../../Generated/reference-data/SampleCompositionComponent.1.0.0.json)
@@ -128,13 +128,13 @@ The list of sample components that make up a sample.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SampleCompositionComponent.1.0.0
+# Reference Values for SampleCompositionComponent
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 85 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SampleCompositionComponent](../../ReferenceValues/Manifests/reference-data/OPEN/SampleCompositionComponent.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SampleCompositionComponent.1.0.0.xlsx](../../ReferenceValues/Published/SampleCompositionComponent.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SampleCompositionComponent](../../ReferenceValues/Manifests/reference-data/OPEN/SampleCompositionComponent.1.json).
+* Link to the reference value workbook for &rarr; [SampleCompositionComponent.1.xlsx](../../ReferenceValues/Published/SampleCompositionComponent.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SampleCompositionComponent:`|Code|Name|Alias|Description|NameAlias|AliasName_2|AliasNameTypeID_2|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

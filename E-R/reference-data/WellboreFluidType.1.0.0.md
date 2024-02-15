@@ -11,7 +11,7 @@ The type of fluid present in the wellbore at the time of the wellbore activity, 
 * First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellboreFluidType.1.0.0.xlsx](../../ReferenceValues/Published/WellboreFluidType.1.0.0.xlsx)
+* Reference value workbook [WellboreFluidType.1.xlsx](../../ReferenceValues/Published/WellboreFluidType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellboreFluidType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellboreFluidType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreFluidType.1.0.0.json](../../Authoring/reference-data/WellboreFluidType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreFluidType.1.0.0.json](../../Generated/reference-data/WellboreFluidType.1.0.0.json)
@@ -128,13 +128,13 @@ The type of fluid present in the wellbore at the time of the wellbore activity, 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellboreFluidType.1.0.0
+# Reference Values for WellboreFluidType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellboreFluidType](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreFluidType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WellboreFluidType.1.0.0.xlsx](../../ReferenceValues/Published/WellboreFluidType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [WellboreFluidType](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreFluidType.1.json).
+* Link to the reference value workbook for &rarr; [WellboreFluidType.1.xlsx](../../ReferenceValues/Published/WellboreFluidType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellboreFluidType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ Type of Chain of Custody Action
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CustodyEventType.1.0.0.xlsx](../../ReferenceValues/Published/CustodyEventType.1.0.0.xlsx)
+* Reference value workbook [CustodyEventType.1.xlsx](../../ReferenceValues/Published/CustodyEventType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-CustodyEventType.1.0.0.xlsx](../../Proposals/reference-data/schema-CustodyEventType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CustodyEventType.1.0.0.json](../../Authoring/reference-data/CustodyEventType.1.0.0.json)
 * Link to &rarr; [Generated Schema CustodyEventType.1.0.0.json](../../Generated/reference-data/CustodyEventType.1.0.0.json)
@@ -128,13 +128,13 @@ Type of Chain of Custody Action
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CustodyEventType.1.0.0
+# Reference Values for CustodyEventType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CustodyEventType](../../ReferenceValues/Manifests/reference-data/OPEN/CustodyEventType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CustodyEventType.1.0.0.xlsx](../../ReferenceValues/Published/CustodyEventType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [CustodyEventType](../../ReferenceValues/Manifests/reference-data/OPEN/CustodyEventType.1.json).
+* Link to the reference value workbook for &rarr; [CustodyEventType.1.xlsx](../../ReferenceValues/Published/CustodyEventType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CustodyEventType:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ The data governance role a persona in data management can play as defined by the
 * First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU/DAMA
 * Reference value type, governance model: FIXED
-* Reference value workbook [DataGovernanceRoleType.1.0.0.xlsx](../../ReferenceValues/Published/DataGovernanceRoleType.1.0.0.xlsx)
+* Reference value workbook [DataGovernanceRoleType.1.xlsx](../../ReferenceValues/Published/DataGovernanceRoleType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-DataGovernanceRoleType.1.0.0.xlsx](../../Proposals/reference-data/schema-DataGovernanceRoleType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DataGovernanceRoleType.1.0.0.json](../../Authoring/reference-data/DataGovernanceRoleType.1.0.0.json)
 * Link to &rarr; [Generated Schema DataGovernanceRoleType.1.0.0.json](../../Generated/reference-data/DataGovernanceRoleType.1.0.0.json)
@@ -128,13 +128,13 @@ The data governance role a persona in data management can play as defined by the
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DataGovernanceRoleType.1.0.0
+# Reference Values for DataGovernanceRoleType
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 9 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DataGovernanceRoleType](../../ReferenceValues/Manifests/reference-data/FIXED/DataGovernanceRoleType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DataGovernanceRoleType.1.0.0.xlsx](../../ReferenceValues/Published/DataGovernanceRoleType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DataGovernanceRoleType](../../ReferenceValues/Manifests/reference-data/FIXED/DataGovernanceRoleType.1.json).
+* Link to the reference value workbook for &rarr; [DataGovernanceRoleType.1.xlsx](../../ReferenceValues/Published/DataGovernanceRoleType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DataGovernanceRoleType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

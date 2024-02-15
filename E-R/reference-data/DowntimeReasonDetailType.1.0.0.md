@@ -11,7 +11,7 @@ Identifies the "Why" condition of the downtime event; i.e. why did it occur? The
 * First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [DowntimeReasonDetailType.1.0.0.xlsx](../../ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx)
+* Reference value workbook [DowntimeReasonDetailType.1.xlsx](../../ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-DowntimeReasonDetailType.1.0.0.xlsx](../../Proposals/reference-data/schema-DowntimeReasonDetailType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DowntimeReasonDetailType.1.0.0.json](../../Authoring/reference-data/DowntimeReasonDetailType.1.0.0.json)
 * Link to &rarr; [Generated Schema DowntimeReasonDetailType.1.0.0.json](../../Generated/reference-data/DowntimeReasonDetailType.1.0.0.json)
@@ -131,13 +131,13 @@ Identifies the "Why" condition of the downtime event; i.e. why did it occur? The
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DowntimeReasonDetailType.1.0.0
+# Reference Values for DowntimeReasonDetailType
 
 * Status: Authoring
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 111 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DowntimeReasonDetailType](../../ReferenceValues/Manifests/reference-data/LOCAL/DowntimeReasonDetailType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DowntimeReasonDetailType.1.0.0.xlsx](../../ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DowntimeReasonDetailType](../../ReferenceValues/Manifests/reference-data/LOCAL/DowntimeReasonDetailType.1.json).
+* Link to the reference value workbook for &rarr; [DowntimeReasonDetailType.1.xlsx](../../ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DowntimeReasonDetailType:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

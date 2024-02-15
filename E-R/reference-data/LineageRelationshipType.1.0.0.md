@@ -11,7 +11,7 @@ Used by LineageAssertion to describe the nature of the line of descent of a work
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [LineageRelationshipType.1.0.0.xlsx](../../ReferenceValues/Published/LineageRelationshipType.1.0.0.xlsx)
+* Reference value workbook [LineageRelationshipType.1.xlsx](../../ReferenceValues/Published/LineageRelationshipType.1.xlsx)
 * Link to &rarr; [Authoring Schema LineageRelationshipType.1.0.0.json](../../Authoring/reference-data/LineageRelationshipType.1.0.0.json)
 * Link to &rarr; [Generated Schema LineageRelationshipType.1.0.0.json](../../Generated/reference-data/LineageRelationshipType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource LineageRelationshipType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/LineageRelationshipType.1.0.0.json)
@@ -118,13 +118,13 @@ Used by LineageAssertion to describe the nature of the line of descent of a work
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for LineageRelationshipType.1.0.0
+# Reference Values for LineageRelationshipType
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [LineageRelationshipType](../../ReferenceValues/Manifests/reference-data/FIXED/LineageRelationshipType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [LineageRelationshipType.1.0.0.xlsx](../../ReferenceValues/Published/LineageRelationshipType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [LineageRelationshipType](../../ReferenceValues/Manifests/reference-data/FIXED/LineageRelationshipType.1.json).
+* Link to the reference value workbook for &rarr; [LineageRelationshipType.1.xlsx](../../ReferenceValues/Published/LineageRelationshipType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--LineageRelationshipType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

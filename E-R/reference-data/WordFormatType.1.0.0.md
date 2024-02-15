@@ -11,7 +11,7 @@ Reference data for primitive data format types which describe the computer inter
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [WordFormatType.1.0.0.xlsx](../../ReferenceValues/Published/WordFormatType.1.0.0.xlsx)
+* Reference value workbook [WordFormatType.1.xlsx](../../ReferenceValues/Published/WordFormatType.1.xlsx)
 * Link to &rarr; [Authoring Schema WordFormatType.1.0.0.json](../../Authoring/reference-data/WordFormatType.1.0.0.json)
 * Link to &rarr; [Generated Schema WordFormatType.1.0.0.json](../../Generated/reference-data/WordFormatType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource WordFormatType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/WordFormatType.1.0.0.json)
@@ -118,13 +118,13 @@ Reference data for primitive data format types which describe the computer inter
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WordFormatType.1.0.0
+# Reference Values for WordFormatType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 13 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WordFormatType](../../ReferenceValues/Manifests/reference-data/OPEN/WordFormatType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WordFormatType.1.0.0.xlsx](../../ReferenceValues/Published/WordFormatType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [WordFormatType](../../ReferenceValues/Manifests/reference-data/OPEN/WordFormatType.1.json).
+* Link to the reference value workbook for &rarr; [WordFormatType.1.xlsx](../../ReferenceValues/Published/WordFormatType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WordFormatType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

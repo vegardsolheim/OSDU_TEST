@@ -11,6 +11,7 @@ Used to describe the resource security classifications.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [ResourceSecurityClassification.1.xlsx](../../ReferenceValues/Published/ResourceSecurityClassification.1.xlsx)
 * **Superseded by** &rarr; [`osdu:wks:reference-data--ResourceSecurityClassification:1.0.1`](ResourceSecurityClassification.1.0.1.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--ResourceSecurityClassification:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--ResourceSecurityClassification.1.0.0.md)
 * Link to &rarr; [Authoring Schema ResourceSecurityClassification.1.0.0.json](../../Authoring/reference-data/ResourceSecurityClassification.1.0.0.json)
@@ -119,14 +120,14 @@ Used to describe the resource security classifications.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ResourceSecurityClassification.1.0.1
+# Reference Values for ResourceSecurityClassification
 
-* **Note:** The example records refer to a newer schema version ResourceSecurityClassification.1.0.1.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--ResourceSecurityClassification:1.0.1`.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 8 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ResourceSecurityClassification](../../ReferenceValues/Manifests/reference-data/LOCAL/ResourceSecurityClassification.1.0.1.json).
-* Link to the reference value workbook for &rarr; [ResourceSecurityClassification.1.0.1.xlsx](../../ReferenceValues/Published/ResourceSecurityClassification.1.0.1.xlsx).
+* Link to the full reference value manifest for &rarr; [ResourceSecurityClassification](../../ReferenceValues/Manifests/reference-data/LOCAL/ResourceSecurityClassification.1.json).
+* Link to the reference value workbook for &rarr; [ResourceSecurityClassification.1.xlsx](../../ReferenceValues/Published/ResourceSecurityClassification.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ResourceSecurityClassification:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

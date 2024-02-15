@@ -11,7 +11,7 @@ Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole C
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellFluidRole.1.0.0.xlsx](../../ReferenceValues/Published/WellFluidRole.1.0.0.xlsx)
+* Reference value workbook [WellFluidRole.1.xlsx](../../ReferenceValues/Published/WellFluidRole.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellFluidRole.1.0.0.xlsx](../../Proposals/reference-data/schema-WellFluidRole.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellFluidRole.1.0.0.json](../../Authoring/reference-data/WellFluidRole.1.0.0.json)
 * Link to &rarr; [Generated Schema WellFluidRole.1.0.0.json](../../Generated/reference-data/WellFluidRole.1.0.0.json)
@@ -128,13 +128,13 @@ Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole C
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellFluidRole.1.0.0
+# Reference Values for WellFluidRole
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 11 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellFluidRole](../../ReferenceValues/Manifests/reference-data/OPEN/WellFluidRole.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WellFluidRole.1.0.0.xlsx](../../ReferenceValues/Published/WellFluidRole.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [WellFluidRole](../../ReferenceValues/Manifests/reference-data/OPEN/WellFluidRole.1.json).
+* Link to the reference value workbook for &rarr; [WellFluidRole.1.xlsx](../../ReferenceValues/Published/WellFluidRole.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellFluidRole:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

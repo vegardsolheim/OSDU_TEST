@@ -119,14 +119,13 @@ The geographic environment in which operations occur or data is collected.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for OperatingEnvironment.1.0.0
+# Reference Values for OperatingEnvironment
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Environment**", PPDM List Name "**Operating Environment**", PPDM Table Name "**R_ENVIRONMENT**"
-  * [PPDM Association "Operating_Environment" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Operating_Environment)
 * The table below shows all 12 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [OperatingEnvironment](../../ReferenceValues/Manifests/reference-data/OPEN/OperatingEnvironment.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [OperatingEnvironment](../../ReferenceValues/Manifests/reference-data/OPEN/OperatingEnvironment.1.json).
 
 |`id` with prefix `namespace:reference-data--OperatingEnvironment:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -11,6 +11,7 @@ Used to describe the type of sections.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [SectionType.1.xlsx](../../ReferenceValues/Published/SectionType.1.xlsx)
 * **Superseded by** &rarr; [`osdu:wks:reference-data--SectionType:1.0.1`](SectionType.1.0.1.md)
 * **Migration Guide (M19)** [`osdu:wks:reference-data--SectionType:1.0.0` &rarr; `osdu:wks:reference-data--SectionType:1.0.1`](../../Guides/MigrationGuides/M19/reference-data--SectionType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SectionType.1.0.0.json](../../Authoring/reference-data/SectionType.1.0.0.json)
@@ -119,14 +120,14 @@ Used to describe the type of sections.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SectionType.1.0.1
+# Reference Values for SectionType
 
-* **Note:** The example records refer to a newer schema version SectionType.1.0.1.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--SectionType:1.0.1`.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 8 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SectionType](../../ReferenceValues/Manifests/reference-data/LOCAL/SectionType.1.0.1.json).
-* Link to the reference value workbook for &rarr; [SectionType.1.0.1.xlsx](../../ReferenceValues/Published/SectionType.1.0.1.xlsx).
+* Link to the full reference value manifest for &rarr; [SectionType](../../ReferenceValues/Manifests/reference-data/LOCAL/SectionType.1.json).
+* Link to the reference value workbook for &rarr; [SectionType.1.xlsx](../../ReferenceValues/Published/SectionType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SectionType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

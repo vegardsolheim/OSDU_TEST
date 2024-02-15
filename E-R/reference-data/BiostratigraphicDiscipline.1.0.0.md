@@ -11,7 +11,7 @@ List of biostratigraphic disciplines which are defined by the fossil group analy
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [BiostratigraphicDiscipline.1.0.0.xlsx](../../ReferenceValues/Published/BiostratigraphicDiscipline.1.0.0.xlsx)
+* Reference value workbook [BiostratigraphicDiscipline.1.xlsx](../../ReferenceValues/Published/BiostratigraphicDiscipline.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-BiostratigraphicDiscipline.1.0.0.xlsx](../../Proposals/reference-data/schema-BiostratigraphicDiscipline.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BiostratigraphicDiscipline.1.0.0.json](../../Authoring/reference-data/BiostratigraphicDiscipline.1.0.0.json)
 * Link to &rarr; [Generated Schema BiostratigraphicDiscipline.1.0.0.json](../../Generated/reference-data/BiostratigraphicDiscipline.1.0.0.json)
@@ -128,13 +128,13 @@ List of biostratigraphic disciplines which are defined by the fossil group analy
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for BiostratigraphicDiscipline.1.0.0
+# Reference Values for BiostratigraphicDiscipline
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [BiostratigraphicDiscipline](../../ReferenceValues/Manifests/reference-data/OPEN/BiostratigraphicDiscipline.1.0.0.json).
-* Link to the reference value workbook for &rarr; [BiostratigraphicDiscipline.1.0.0.xlsx](../../ReferenceValues/Published/BiostratigraphicDiscipline.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [BiostratigraphicDiscipline](../../ReferenceValues/Manifests/reference-data/OPEN/BiostratigraphicDiscipline.1.json).
+* Link to the reference value workbook for &rarr; [BiostratigraphicDiscipline.1.xlsx](../../ReferenceValues/Published/BiostratigraphicDiscipline.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--BiostratigraphicDiscipline:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

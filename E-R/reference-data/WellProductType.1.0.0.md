@@ -130,15 +130,13 @@ Product Type [Well Product Type] is the physical product(s) that can be attribut
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellProductType.1.0.0
+# Reference Values for WellProductType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Fluid Type**", PPDM Alias/Alternate Name "**Product Type**", PPDM List Name "**Well Product Type**", PPDM Table Name "**R_WELL_STATUS**"
-  * [PPDM Association "Well_Product_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Product_Type)
-  * [PPDM Association "Well_Status_Classification" URL _(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)
 * The table below shows all 50 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellProductType](../../ReferenceValues/Manifests/reference-data/OPEN/WellProductType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [WellProductType](../../ReferenceValues/Manifests/reference-data/OPEN/WellProductType.1.json).
 
 |`id` with prefix `namespace:reference-data--WellProductType:`|Code|Name|Alias|Description|NameAlias|AttributionPublication|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

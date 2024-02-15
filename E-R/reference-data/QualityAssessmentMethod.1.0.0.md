@@ -11,7 +11,7 @@ Platform-known assessment method types with their descriptions.
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [QualityAssessmentMethod.1.0.0.xlsx](../../ReferenceValues/Published/QualityAssessmentMethod.1.0.0.xlsx)
+* Reference value workbook [QualityAssessmentMethod.1.xlsx](../../ReferenceValues/Published/QualityAssessmentMethod.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-QualityAssessmentMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-QualityAssessmentMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema QualityAssessmentMethod.1.0.0.json](../../Authoring/reference-data/QualityAssessmentMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema QualityAssessmentMethod.1.0.0.json](../../Generated/reference-data/QualityAssessmentMethod.1.0.0.json)
@@ -128,13 +128,13 @@ Platform-known assessment method types with their descriptions.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for QualityAssessmentMethod.1.0.0
+# Reference Values for QualityAssessmentMethod
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [QualityAssessmentMethod](../../ReferenceValues/Manifests/reference-data/LOCAL/QualityAssessmentMethod.1.0.0.json).
-* Link to the reference value workbook for &rarr; [QualityAssessmentMethod.1.0.0.xlsx](../../ReferenceValues/Published/QualityAssessmentMethod.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [QualityAssessmentMethod](../../ReferenceValues/Manifests/reference-data/LOCAL/QualityAssessmentMethod.1.json).
+* Link to the reference value workbook for &rarr; [QualityAssessmentMethod.1.xlsx](../../ReferenceValues/Published/QualityAssessmentMethod.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--QualityAssessmentMethod:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

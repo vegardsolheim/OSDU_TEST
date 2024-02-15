@@ -11,7 +11,7 @@ Constant gas ratio method for measuring average density.
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementConstantGasMethod.1.0.0.xlsx](../../ReferenceValues/Published/CementConstantGasMethod.1.0.0.xlsx)
+* Reference value workbook [CementConstantGasMethod.1.xlsx](../../ReferenceValues/Published/CementConstantGasMethod.1.xlsx)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--CementConstantGasMethod:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--CementConstantGasMethod.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-CementConstantGasMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-CementConstantGasMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementConstantGasMethod.1.0.0.json](../../Authoring/reference-data/CementConstantGasMethod.1.0.0.json)
@@ -129,13 +129,13 @@ Constant gas ratio method for measuring average density.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CementConstantGasMethod.1.0.0
+# Reference Values for CementConstantGasMethod
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CementConstantGasMethod](../../ReferenceValues/Manifests/reference-data/OPEN/CementConstantGasMethod.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementConstantGasMethod.1.0.0.xlsx](../../ReferenceValues/Published/CementConstantGasMethod.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [CementConstantGasMethod](../../ReferenceValues/Manifests/reference-data/OPEN/CementConstantGasMethod.1.json).
+* Link to the reference value workbook for &rarr; [CementConstantGasMethod.1.xlsx](../../ReferenceValues/Published/CementConstantGasMethod.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementConstantGasMethod:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

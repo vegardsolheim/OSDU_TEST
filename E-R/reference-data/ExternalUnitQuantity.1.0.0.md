@@ -11,7 +11,7 @@ An external unit quantity definition to map to a platform standard UnitQuantity 
 * First deployed with milestone M11, tag v0.14.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [ExternalUnitQuantity.1.0.0.xlsx](../../ReferenceValues/Published/ExternalUnitQuantity.1.0.0.xlsx)
+* Reference value workbook [ExternalUnitQuantity.1.xlsx](../../ReferenceValues/Published/ExternalUnitQuantity.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-ExternalUnitQuantity.1.0.0.xlsx](../../Proposals/reference-data/schema-ExternalUnitQuantity.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ExternalUnitQuantity.1.0.0.json](../../Authoring/reference-data/ExternalUnitQuantity.1.0.0.json)
 * Link to &rarr; [Generated Schema ExternalUnitQuantity.1.0.0.json](../../Generated/reference-data/ExternalUnitQuantity.1.0.0.json)
@@ -136,13 +136,13 @@ An external unit quantity definition to map to a platform standard UnitQuantity 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ExternalUnitQuantity.1.0.0
+# Reference Values for ExternalUnitQuantity
 
 * Status: Published
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 164 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ExternalUnitQuantity](../../ReferenceValues/Manifests/reference-data/LOCAL/ExternalUnitQuantity.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ExternalUnitQuantity.1.0.0.xlsx](../../ReferenceValues/Published/ExternalUnitQuantity.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ExternalUnitQuantity](../../ReferenceValues/Manifests/reference-data/LOCAL/ExternalUnitQuantity.1.json).
+* Link to the reference value workbook for &rarr; [ExternalUnitQuantity.1.xlsx](../../ReferenceValues/Published/ExternalUnitQuantity.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ExternalUnitQuantity:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionRevision|MapStateID|NamespaceID|PersistableReference|UnitQuantityID|UnitDimension|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

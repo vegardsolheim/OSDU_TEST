@@ -11,6 +11,7 @@ Proposed reference values: hydraulics, mechanical, time related, wellbore stabil
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
+* Reference value workbook [RiskCategory.1.xlsx](../../ReferenceValues/Published/RiskCategory.1.xlsx)
 * **Superseded by** &rarr; [`osdu:wks:reference-data--RiskCategory:1.0.1`](RiskCategory.1.0.1.md)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--RiskCategory:1.0.0` &rarr; `osdu:wks:reference-data--RiskCategory:1.0.1`](../../Guides/MigrationGuides/M17/RiskCategory.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-RiskCategory.1.0.0.xlsx](../../Proposals/reference-data/schema-RiskCategory.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -129,14 +130,14 @@ Proposed reference values: hydraulics, mechanical, time related, wellbore stabil
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for RiskCategory.1.0.1
+# Reference Values for RiskCategory
 
-* **Note:** The example records refer to a newer schema version RiskCategory.1.0.1.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--RiskCategory:1.0.1`.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 11 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [RiskCategory](../../ReferenceValues/Manifests/reference-data/OPEN/RiskCategory.1.0.1.json).
-* Link to the reference value workbook for &rarr; [RiskCategory.1.0.1.xlsx](../../ReferenceValues/Published/RiskCategory.1.0.1.xlsx).
+* Link to the full reference value manifest for &rarr; [RiskCategory](../../ReferenceValues/Manifests/reference-data/OPEN/RiskCategory.1.json).
+* Link to the reference value workbook for &rarr; [RiskCategory.1.xlsx](../../ReferenceValues/Published/RiskCategory.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--RiskCategory:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

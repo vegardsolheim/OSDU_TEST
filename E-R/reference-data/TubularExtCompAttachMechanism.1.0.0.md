@@ -11,7 +11,7 @@ List of methods used to attach external components to a tubular assembly.
 * First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [TubularExtCompAttachMechanism.1.0.0.xlsx](../../ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx)
+* Reference value workbook [TubularExtCompAttachMechanism.1.xlsx](../../ReferenceValues/Published/TubularExtCompAttachMechanism.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-TubularExtCompAttachMechanism.1.0.0.xlsx](../../Proposals/reference-data/schema-TubularExtCompAttachMechanism.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularExtCompAttachMechanism.1.0.0.json](../../Authoring/reference-data/TubularExtCompAttachMechanism.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularExtCompAttachMechanism.1.0.0.json](../../Generated/reference-data/TubularExtCompAttachMechanism.1.0.0.json)
@@ -128,13 +128,13 @@ List of methods used to attach external components to a tubular assembly.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for TubularExtCompAttachMechanism.1.0.0
+# Reference Values for TubularExtCompAttachMechanism
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [TubularExtCompAttachMechanism](../../ReferenceValues/Manifests/reference-data/OPEN/TubularExtCompAttachMechanism.1.0.0.json).
-* Link to the reference value workbook for &rarr; [TubularExtCompAttachMechanism.1.0.0.xlsx](../../ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [TubularExtCompAttachMechanism](../../ReferenceValues/Manifests/reference-data/OPEN/TubularExtCompAttachMechanism.1.json).
+* Link to the reference value workbook for &rarr; [TubularExtCompAttachMechanism.1.xlsx](../../ReferenceValues/Published/TubularExtCompAttachMechanism.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--TubularExtCompAttachMechanism:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

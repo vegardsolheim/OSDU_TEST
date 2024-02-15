@@ -11,7 +11,7 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 * First deployed with milestone M8, tag v0.11.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CollectionPurpose.1.0.0.xlsx](../../ReferenceValues/Published/CollectionPurpose.1.0.0.xlsx)
+* Reference value workbook [CollectionPurpose.1.xlsx](../../ReferenceValues/Published/CollectionPurpose.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-CollectionPurpose.1.0.0.xlsx](../../Proposals/reference-data/schema-CollectionPurpose.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CollectionPurpose.1.0.0.json](../../Authoring/reference-data/CollectionPurpose.1.0.0.json)
 * Link to &rarr; [Generated Schema CollectionPurpose.1.0.0.json](../../Generated/reference-data/CollectionPurpose.1.0.0.json)
@@ -128,13 +128,13 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CollectionPurpose.1.0.0
+# Reference Values for CollectionPurpose
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CollectionPurpose](../../ReferenceValues/Manifests/reference-data/OPEN/CollectionPurpose.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CollectionPurpose.1.0.0.xlsx](../../ReferenceValues/Published/CollectionPurpose.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [CollectionPurpose](../../ReferenceValues/Manifests/reference-data/OPEN/CollectionPurpose.1.json).
+* Link to the reference value workbook for &rarr; [CollectionPurpose.1.xlsx](../../ReferenceValues/Published/CollectionPurpose.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CollectionPurpose:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [PPFGCurveMainFamily.1.0.0.xlsx](../../ReferenceValues/Published/PPFGCurveMainFamily.1.0.0.xlsx)
+* Reference value workbook [PPFGCurveMainFamily.1.xlsx](../../ReferenceValues/Published/PPFGCurveMainFamily.1.xlsx)
 * Link to &rarr; [Authoring Schema PPFGCurveMainFamily.1.0.0.json](../../Authoring/reference-data/PPFGCurveMainFamily.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGCurveMainFamily.1.0.0.json](../../Generated/reference-data/PPFGCurveMainFamily.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource PPFGCurveMainFamily.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PPFGCurveMainFamily.1.0.0.json)
@@ -118,13 +118,13 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PPFGCurveMainFamily.1.0.0
+# Reference Values for PPFGCurveMainFamily
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 21 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PPFGCurveMainFamily](../../ReferenceValues/Manifests/reference-data/LOCAL/PPFGCurveMainFamily.1.0.0.json).
-* Link to the reference value workbook for &rarr; [PPFGCurveMainFamily.1.0.0.xlsx](../../ReferenceValues/Published/PPFGCurveMainFamily.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [PPFGCurveMainFamily](../../ReferenceValues/Manifests/reference-data/LOCAL/PPFGCurveMainFamily.1.json).
+* Link to the reference value workbook for &rarr; [PPFGCurveMainFamily.1.xlsx](../../ReferenceValues/Published/PPFGCurveMainFamily.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--PPFGCurveMainFamily:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

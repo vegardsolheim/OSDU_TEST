@@ -11,7 +11,7 @@ Cement slurry classes from Class A-H and unique blends like Diacell, Microsphere
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementSlurryClass.1.0.0.xlsx](../../ReferenceValues/Published/CementSlurryClass.1.0.0.xlsx)
+* Reference value workbook [CementSlurryClass.1.xlsx](../../ReferenceValues/Published/CementSlurryClass.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementSlurryClass.1.0.0.xlsx](../../Proposals/reference-data/schema-CementSlurryClass.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementSlurryClass.1.0.0.json](../../Authoring/reference-data/CementSlurryClass.1.0.0.json)
 * Link to &rarr; [Generated Schema CementSlurryClass.1.0.0.json](../../Generated/reference-data/CementSlurryClass.1.0.0.json)
@@ -128,13 +128,13 @@ Cement slurry classes from Class A-H and unique blends like Diacell, Microsphere
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CementSlurryClass.1.0.0
+# Reference Values for CementSlurryClass
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 16 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CementSlurryClass](../../ReferenceValues/Manifests/reference-data/OPEN/CementSlurryClass.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementSlurryClass.1.0.0.xlsx](../../ReferenceValues/Published/CementSlurryClass.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [CementSlurryClass](../../ReferenceValues/Manifests/reference-data/OPEN/CementSlurryClass.1.json).
+* Link to the reference value workbook for &rarr; [CementSlurryClass.1.xlsx](../../ReferenceValues/Published/CementSlurryClass.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementSlurryClass:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

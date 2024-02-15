@@ -11,7 +11,7 @@ Used to describe the type of geopolitical entities.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [GeoPoliticalEntityType.1.0.0.xlsx](../../ReferenceValues/Published/GeoPoliticalEntityType.1.0.0.xlsx)
+* Reference value workbook [GeoPoliticalEntityType.1.xlsx](../../ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--GeoPoliticalEntityType.1.0.0.md)
 * Link to &rarr; [Authoring Schema GeoPoliticalEntityType.1.0.0.json](../../Authoring/reference-data/GeoPoliticalEntityType.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoPoliticalEntityType.1.0.0.json](../../Generated/reference-data/GeoPoliticalEntityType.1.0.0.json)
@@ -119,13 +119,13 @@ Used to describe the type of geopolitical entities.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for GeoPoliticalEntityType.1.0.0
+# Reference Values for GeoPoliticalEntityType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 52 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [GeoPoliticalEntityType](../../ReferenceValues/Manifests/reference-data/OPEN/GeoPoliticalEntityType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [GeoPoliticalEntityType.1.0.0.xlsx](../../ReferenceValues/Published/GeoPoliticalEntityType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [GeoPoliticalEntityType](../../ReferenceValues/Manifests/reference-data/OPEN/GeoPoliticalEntityType.1.json).
+* Link to the reference value workbook for &rarr; [GeoPoliticalEntityType.1.xlsx](../../ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--GeoPoliticalEntityType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ DepositionalEnvironment describes the combination of physical, chemical, and bio
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [DepositionalEnvironment.1.0.0.xlsx](../../ReferenceValues/Published/DepositionalEnvironment.1.0.0.xlsx)
+* Reference value workbook [DepositionalEnvironment.1.xlsx](../../ReferenceValues/Published/DepositionalEnvironment.1.xlsx)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--DepositionalEnvironment:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--DepositionalEnvironment.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-DepositionalEnvironment.1.0.0.xlsx](../../Proposals/reference-data/schema-DepositionalEnvironment.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DepositionalEnvironment.1.0.0.json](../../Authoring/reference-data/DepositionalEnvironment.1.0.0.json)
@@ -130,13 +130,13 @@ DepositionalEnvironment describes the combination of physical, chemical, and bio
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DepositionalEnvironment.1.0.0
+# Reference Values for DepositionalEnvironment
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 94 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DepositionalEnvironment](../../ReferenceValues/Manifests/reference-data/OPEN/DepositionalEnvironment.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DepositionalEnvironment.1.0.0.xlsx](../../ReferenceValues/Published/DepositionalEnvironment.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DepositionalEnvironment](../../ReferenceValues/Manifests/reference-data/OPEN/DepositionalEnvironment.1.json).
+* Link to the reference value workbook for &rarr; [DepositionalEnvironment.1.xlsx](../../ReferenceValues/Published/DepositionalEnvironment.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DepositionalEnvironment:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|DepositionalGrossEnvironmentID|Source|CommitDate|(COMPANY: insert comment)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

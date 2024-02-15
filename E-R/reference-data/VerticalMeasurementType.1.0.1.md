@@ -120,15 +120,14 @@ The horizontal plane of reference for well depth and elevation measurements, whe
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for VerticalMeasurementType.1.0.2
+# Reference Values for VerticalMeasurementType
 
-* **Note:** The example records refer to a newer schema version VerticalMeasurementType.1.0.2.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--VerticalMeasurementType:1.0.2`.
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Vertical Measurement Type**", PPDM Alias/Alternate Name "**Zero Depth Point**", PPDM List Name "**Well Datum Type**", PPDM Table Name "**R_VERTICAL_DATUM_TYPE**"
-  * [PPDM Association "Well_Datum_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Datum_Type)
 * The table below shows all 55 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [VerticalMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementType.1.0.2.json).
+* Link to the full reference value manifest for &rarr; [VerticalMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementType.1.json).
 
 |`id` with prefix `namespace:reference-data--VerticalMeasurementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

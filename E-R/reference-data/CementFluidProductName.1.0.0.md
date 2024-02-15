@@ -11,7 +11,7 @@ The vendor product name of the Cementing Fluid.
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [CementFluidProductName.1.0.0.xlsx](../../ReferenceValues/Published/CementFluidProductName.1.0.0.xlsx)
+* Reference value workbook [CementFluidProductName.1.xlsx](../../ReferenceValues/Published/CementFluidProductName.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementFluidProductName.1.0.0.xlsx](../../Proposals/reference-data/schema-CementFluidProductName.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementFluidProductName.1.0.0.json](../../Authoring/reference-data/CementFluidProductName.1.0.0.json)
 * Link to &rarr; [Generated Schema CementFluidProductName.1.0.0.json](../../Generated/reference-data/CementFluidProductName.1.0.0.json)
@@ -129,13 +129,13 @@ The vendor product name of the Cementing Fluid.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CementFluidProductName.1.0.0
+# Reference Values for CementFluidProductName
 
 * Status: Published
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 231 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CementFluidProductName](../../ReferenceValues/Manifests/reference-data/LOCAL/CementFluidProductName.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementFluidProductName.1.0.0.xlsx](../../ReferenceValues/Published/CementFluidProductName.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [CementFluidProductName](../../ReferenceValues/Manifests/reference-data/LOCAL/CementFluidProductName.1.json).
+* Link to the reference value workbook for &rarr; [CementFluidProductName.1.xlsx](../../ReferenceValues/Published/CementFluidProductName.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementFluidProductName:`|Code|Name|Alias|Description|CementMudTypeID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

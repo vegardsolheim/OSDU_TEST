@@ -11,7 +11,7 @@ The airborne survey ground clearance method, for example, constant or drape.
 * First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [AirborneClearanceMethod.1.0.0.xlsx](../../ReferenceValues/Published/AirborneClearanceMethod.1.0.0.xlsx)
+* Reference value workbook [AirborneClearanceMethod.1.xlsx](../../ReferenceValues/Published/AirborneClearanceMethod.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-AirborneClearanceMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-AirborneClearanceMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AirborneClearanceMethod.1.0.0.json](../../Authoring/reference-data/AirborneClearanceMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema AirborneClearanceMethod.1.0.0.json](../../Generated/reference-data/AirborneClearanceMethod.1.0.0.json)
@@ -128,13 +128,13 @@ The airborne survey ground clearance method, for example, constant or drape.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for AirborneClearanceMethod.1.0.0
+# Reference Values for AirborneClearanceMethod
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [AirborneClearanceMethod](../../ReferenceValues/Manifests/reference-data/OPEN/AirborneClearanceMethod.1.0.0.json).
-* Link to the reference value workbook for &rarr; [AirborneClearanceMethod.1.0.0.xlsx](../../ReferenceValues/Published/AirborneClearanceMethod.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [AirborneClearanceMethod](../../ReferenceValues/Manifests/reference-data/OPEN/AirborneClearanceMethod.1.json).
+* Link to the reference value workbook for &rarr; [AirborneClearanceMethod.1.xlsx](../../ReferenceValues/Published/AirborneClearanceMethod.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--AirborneClearanceMethod:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ Area within organisation where risks will be most applicable, includes Well-leve
 * First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [RiskHierarchyLevel.1.0.1.xlsx](../../ReferenceValues/Published/RiskHierarchyLevel.1.0.1.xlsx)
+* Reference value workbook [RiskHierarchyLevel.1.xlsx](../../ReferenceValues/Published/RiskHierarchyLevel.1.xlsx)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--RiskHierarchyLevel:1.0.0` &rarr; `osdu:wks:reference-data--RiskHierarchyLevel:1.0.1`](../../Guides/MigrationGuides/M17/RiskHierarchyLevel.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-RiskHierarchyLevel.1.0.1.xlsx](../../Proposals/reference-data/schema-RiskHierarchyLevel.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RiskHierarchyLevel.1.0.1.json](../../Authoring/reference-data/RiskHierarchyLevel.1.0.1.json)
@@ -129,13 +129,13 @@ Area within organisation where risks will be most applicable, includes Well-leve
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for RiskHierarchyLevel.1.0.1
+# Reference Values for RiskHierarchyLevel
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [RiskHierarchyLevel](../../ReferenceValues/Manifests/reference-data/OPEN/RiskHierarchyLevel.1.0.1.json).
-* Link to the reference value workbook for &rarr; [RiskHierarchyLevel.1.0.1.xlsx](../../ReferenceValues/Published/RiskHierarchyLevel.1.0.1.xlsx).
+* Link to the full reference value manifest for &rarr; [RiskHierarchyLevel](../../ReferenceValues/Manifests/reference-data/OPEN/RiskHierarchyLevel.1.json).
+* Link to the reference value workbook for &rarr; [RiskHierarchyLevel.1.xlsx](../../ReferenceValues/Published/RiskHierarchyLevel.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--RiskHierarchyLevel:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

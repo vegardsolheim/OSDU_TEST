@@ -11,7 +11,7 @@ The types of sorting orders for pre-stack seismic datasets. It describes the tra
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SeismicTraceSortOrder.1.0.0.xlsx](../../ReferenceValues/Published/SeismicTraceSortOrder.1.0.0.xlsx)
+* Reference value workbook [SeismicTraceSortOrder.1.xlsx](../../ReferenceValues/Published/SeismicTraceSortOrder.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SeismicTraceSortOrder.1.0.0.xlsx](../../Proposals/reference-data/schema-SeismicTraceSortOrder.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicTraceSortOrder.1.0.0.json](../../Authoring/reference-data/SeismicTraceSortOrder.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicTraceSortOrder.1.0.0.json](../../Generated/reference-data/SeismicTraceSortOrder.1.0.0.json)
@@ -129,13 +129,13 @@ The types of sorting orders for pre-stack seismic datasets. It describes the tra
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SeismicTraceSortOrder.1.0.0
+# Reference Values for SeismicTraceSortOrder
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 10 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SeismicTraceSortOrder](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicTraceSortOrder.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SeismicTraceSortOrder.1.0.0.xlsx](../../ReferenceValues/Published/SeismicTraceSortOrder.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SeismicTraceSortOrder](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicTraceSortOrder.1.json).
+* Link to the reference value workbook for &rarr; [SeismicTraceSortOrder.1.xlsx](../../ReferenceValues/Published/SeismicTraceSortOrder.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicTraceSortOrder:`|Code|Name|Alias|Description|Source|CommitDate|NameAlias|AttributionAuthority|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ The set of outcome types from a completed Formation Integrity Test.
 * First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [FormationIntegrityTestResult.1.0.0.xlsx](../../ReferenceValues/Published/FormationIntegrityTestResult.1.0.0.xlsx)
+* Reference value workbook [FormationIntegrityTestResult.1.xlsx](../../ReferenceValues/Published/FormationIntegrityTestResult.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-FormationIntegrityTestResult.1.0.0.xlsx](../../Proposals/reference-data/schema-FormationIntegrityTestResult.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FormationIntegrityTestResult.1.0.0.json](../../Authoring/reference-data/FormationIntegrityTestResult.1.0.0.json)
 * Link to &rarr; [Generated Schema FormationIntegrityTestResult.1.0.0.json](../../Generated/reference-data/FormationIntegrityTestResult.1.0.0.json)
@@ -128,13 +128,13 @@ The set of outcome types from a completed Formation Integrity Test.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for FormationIntegrityTestResult.1.0.0
+# Reference Values for FormationIntegrityTestResult
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [FormationIntegrityTestResult](../../ReferenceValues/Manifests/reference-data/OPEN/FormationIntegrityTestResult.1.0.0.json).
-* Link to the reference value workbook for &rarr; [FormationIntegrityTestResult.1.0.0.xlsx](../../ReferenceValues/Published/FormationIntegrityTestResult.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [FormationIntegrityTestResult](../../ReferenceValues/Manifests/reference-data/OPEN/FormationIntegrityTestResult.1.json).
+* Link to the reference value workbook for &rarr; [FormationIntegrityTestResult.1.xlsx](../../ReferenceValues/Published/FormationIntegrityTestResult.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--FormationIntegrityTestResult:`|Code|Name|Alias|Description|AttributionAuthority|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

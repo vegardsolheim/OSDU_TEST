@@ -11,7 +11,7 @@ A single unit quantity class representing a superclass of mutually comparable qu
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
-* Reference value workbook [UnitQuantity.1.0.0.xlsx](../../ReferenceValues/Published/UnitQuantity.1.0.0.xlsx)
+* Reference value workbook [UnitQuantity.1.xlsx](../../ReferenceValues/Published/UnitQuantity.1.xlsx)
 * Link to &rarr; [Authoring Schema UnitQuantity.1.0.0.json](../../Authoring/reference-data/UnitQuantity.1.0.0.json)
 * Link to &rarr; [Generated Schema UnitQuantity.1.0.0.json](../../Generated/reference-data/UnitQuantity.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource UnitQuantity.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/UnitQuantity.1.0.0.json)
@@ -161,13 +161,13 @@ A single unit quantity class representing a superclass of mutually comparable qu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for UnitQuantity.1.0.0
+# Reference Values for UnitQuantity
 
 * Status: Published
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 305 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [UnitQuantity](../../ReferenceValues/Manifests/reference-data/OPEN/UnitQuantity.1.0.0.json).
-* Link to the reference value workbook for &rarr; [UnitQuantity.1.0.0.xlsx](../../ReferenceValues/Published/UnitQuantity.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [UnitQuantity](../../ReferenceValues/Manifests/reference-data/OPEN/UnitQuantity.1.json).
+* Link to the reference value workbook for &rarr; [UnitQuantity.1.xlsx](../../ReferenceValues/Published/UnitQuantity.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--UnitQuantity:`|Code|Name|Alias|Description|ID|InactiveIndicator|AttributionAuthority|AttributionPublication|AttributionRevision|BaseForConversion|ParentUnitQuantity|PersistableReference|UnitDimension|Source|CommitDate|NameAlias|MemberUnits[]|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ Id of tubing grade - eg. the tensile strength of the tubing material. A system o
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [TubularComponentGrade.1.0.0.xlsx](../../ReferenceValues/Published/TubularComponentGrade.1.0.0.xlsx)
+* Reference value workbook [TubularComponentGrade.1.xlsx](../../ReferenceValues/Published/TubularComponentGrade.1.xlsx)
 * Link to &rarr; [Authoring Schema TubularComponentGrade.1.0.0.json](../../Authoring/reference-data/TubularComponentGrade.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularComponentGrade.1.0.0.json](../../Generated/reference-data/TubularComponentGrade.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource TubularComponentGrade.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/TubularComponentGrade.1.0.0.json)
@@ -118,13 +118,13 @@ Id of tubing grade - eg. the tensile strength of the tubing material. A system o
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for TubularComponentGrade.1.0.0
+# Reference Values for TubularComponentGrade
 
 * Status: Published
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 127 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [TubularComponentGrade](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentGrade.1.0.0.json).
-* Link to the reference value workbook for &rarr; [TubularComponentGrade.1.0.0.xlsx](../../ReferenceValues/Published/TubularComponentGrade.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [TubularComponentGrade](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentGrade.1.json).
+* Link to the reference value workbook for &rarr; [TubularComponentGrade.1.xlsx](../../ReferenceValues/Published/TubularComponentGrade.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--TubularComponentGrade:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

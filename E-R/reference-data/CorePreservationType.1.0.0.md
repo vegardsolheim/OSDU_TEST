@@ -129,15 +129,14 @@ The core preservation classification type, such as Wax-sealed, Resin-coated, Cli
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CorePreservationType.1.0.1
+# Reference Values for CorePreservationType
 
-* **Note:** The example records refer to a newer schema version CorePreservationType.1.0.1.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--CorePreservationType:1.0.1`.
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Core Preservation Method**", PPDM Table Name "**R_CORE_HANDLING**"
-  * [PPDM Association "Core_Preservation_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Core_Preservation_Method)
 * The table below shows all 19 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CorePreservationType](../../ReferenceValues/Manifests/reference-data/OPEN/CorePreservationType.1.0.1.json).
+* Link to the full reference value manifest for &rarr; [CorePreservationType](../../ReferenceValues/Manifests/reference-data/OPEN/CorePreservationType.1.json).
 
 |`id` with prefix `namespace:reference-data--CorePreservationType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -11,6 +11,7 @@ Used to describe the type of activity the data results - such as RunActivity, Pu
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [ActivityType.1.xlsx](../../ReferenceValues/Published/ActivityType.1.xlsx)
 * **Superseded by** &rarr; [`osdu:wks:reference-data--ActivityType:1.0.1`](ActivityType.1.0.1.md)
 * **Migration Guide (M19)** [`osdu:wks:reference-data--ActivityType:1.0.0` &rarr; `osdu:wks:reference-data--ActivityType:1.0.1`](../../Guides/MigrationGuides/M19/reference-data--ActivityType.1.0.0.md)
 * Link to &rarr; [Authoring Schema ActivityType.1.0.0.json](../../Authoring/reference-data/ActivityType.1.0.0.json)
@@ -119,14 +120,14 @@ Used to describe the type of activity the data results - such as RunActivity, Pu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ActivityType.1.0.1
+# Reference Values for ActivityType
 
-* **Note:** The example records refer to a newer schema version ActivityType.1.0.1.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--ActivityType:1.0.1`.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ActivityType](../../ReferenceValues/Manifests/reference-data/LOCAL/ActivityType.1.0.1.json).
-* Link to the reference value workbook for &rarr; [ActivityType.1.0.1.xlsx](../../ReferenceValues/Published/ActivityType.1.0.1.xlsx).
+* Link to the full reference value manifest for &rarr; [ActivityType](../../ReferenceValues/Manifests/reference-data/LOCAL/ActivityType.1.json).
+* Link to the reference value workbook for &rarr; [ActivityType.1.xlsx](../../ReferenceValues/Published/ActivityType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ActivityType:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -127,15 +127,13 @@ The method of porosity measurement used to determine basic rock properties by ro
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PorosityMeasurementType.1.0.1
+# Reference Values for PorosityMeasurementType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Porosity Measurement Method**"
-  * [PPDM Association " Porosity_Measurement_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname= Porosity_Measurement_Method)
-  * [PPDM Association "Porosity_Measurement_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Porosity_Measurement_Method)
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PorosityMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/PorosityMeasurementType.1.0.1.json).
+* Link to the full reference value manifest for &rarr; [PorosityMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/PorosityMeasurementType.1.json).
 
 |`id` with prefix `namespace:reference-data--PorosityMeasurementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -130,14 +130,13 @@ The angle between shots of a well perforation tool.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PerforationGunPhasingType.1.0.1
+# Reference Values for PerforationGunPhasingType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Perforating Phase Angle**", PPDM List Name "**Perforation Phase**", PPDM Table Name "**WELL_PERFORATION**"
-  * [PPDM Association "Perforation_Phase" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Perforation_Phase)
 * The table below shows all 18 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PerforationGunPhasingType](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationGunPhasingType.1.0.1.json).
+* Link to the full reference value manifest for &rarr; [PerforationGunPhasingType](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationGunPhasingType.1.json).
 
 |`id` with prefix `namespace:reference-data--PerforationGunPhasingType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

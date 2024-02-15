@@ -11,7 +11,7 @@ The Perforating Gun Carrier Type  used in a perforation interval.
 * First deployed with milestone M13, tag v0.16.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [PerforationGunCarrierType.1.0.0.xlsx](../../ReferenceValues/Published/PerforationGunCarrierType.1.0.0.xlsx)
+* Reference value workbook [PerforationGunCarrierType.1.xlsx](../../ReferenceValues/Published/PerforationGunCarrierType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-PerforationGunCarrierType.1.0.0.xlsx](../../Proposals/reference-data/schema-PerforationGunCarrierType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PerforationGunCarrierType.1.0.0.json](../../Authoring/reference-data/PerforationGunCarrierType.1.0.0.json)
 * Link to &rarr; [Generated Schema PerforationGunCarrierType.1.0.0.json](../../Generated/reference-data/PerforationGunCarrierType.1.0.0.json)
@@ -128,13 +128,13 @@ The Perforating Gun Carrier Type  used in a perforation interval.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PerforationGunCarrierType.1.0.0
+# Reference Values for PerforationGunCarrierType
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PerforationGunCarrierType](../../ReferenceValues/Manifests/reference-data/FIXED/PerforationGunCarrierType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [PerforationGunCarrierType.1.0.0.xlsx](../../ReferenceValues/Published/PerforationGunCarrierType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [PerforationGunCarrierType](../../ReferenceValues/Manifests/reference-data/FIXED/PerforationGunCarrierType.1.json).
+* Link to the reference value workbook for &rarr; [PerforationGunCarrierType.1.xlsx](../../ReferenceValues/Published/PerforationGunCarrierType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--PerforationGunCarrierType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ The reference value type defining a column position in a stratigraphic chart, wh
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [StratigraphicColumnRankUnitType.1.1.0.xlsx](../../ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx)
+* Reference value workbook [StratigraphicColumnRankUnitType.1.xlsx](../../ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0`](../../Guides/MigrationGuides/M23.0/reference-data--StratigraphicColumnRankUnitType.1.1.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0` &rarr; `osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0`](../../Guides/MigrationGuides/M20/reference-data--StratigraphicColumnRankUnitType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-StratigraphicColumnRankUnitType.1.1.0.xlsx](../../Proposals/reference-data/schema-StratigraphicColumnRankUnitType.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -134,13 +134,13 @@ The reference value type defining a column position in a stratigraphic chart, wh
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for StratigraphicColumnRankUnitType.1.1.0
+# Reference Values for StratigraphicColumnRankUnitType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 82 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [StratigraphicColumnRankUnitType](../../ReferenceValues/Manifests/reference-data/OPEN/StratigraphicColumnRankUnitType.1.1.0.json).
-* Link to the reference value workbook for &rarr; [StratigraphicColumnRankUnitType.1.1.0.xlsx](../../ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx).
+* Link to the full reference value manifest for &rarr; [StratigraphicColumnRankUnitType](../../ReferenceValues/Manifests/reference-data/OPEN/StratigraphicColumnRankUnitType.1.json).
+* Link to the reference value workbook for &rarr; [StratigraphicColumnRankUnitType.1.xlsx](../../ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--StratigraphicColumnRankUnitType:`|Code|Name|Alias|Description|NameAlias|AttributionPublication|ChronoStratigraphicSchemeID|Rank|StratigraphicRoleTypeID|Source|CommitDate|InactiveIndicator|ChronoStratigraphicScheme|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ Used to describe the type of spatial geometries.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SpatialGeometryType.1.0.0.xlsx](../../ReferenceValues/Published/SpatialGeometryType.1.0.0.xlsx)
+* Reference value workbook [SpatialGeometryType.1.xlsx](../../ReferenceValues/Published/SpatialGeometryType.1.xlsx)
 * Link to &rarr; [Authoring Schema SpatialGeometryType.1.0.0.json](../../Authoring/reference-data/SpatialGeometryType.1.0.0.json)
 * Link to &rarr; [Generated Schema SpatialGeometryType.1.0.0.json](../../Generated/reference-data/SpatialGeometryType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SpatialGeometryType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SpatialGeometryType.1.0.0.json)
@@ -118,13 +118,13 @@ Used to describe the type of spatial geometries.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SpatialGeometryType.1.0.0
+# Reference Values for SpatialGeometryType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 10 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SpatialGeometryType](../../ReferenceValues/Manifests/reference-data/OPEN/SpatialGeometryType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SpatialGeometryType.1.0.0.xlsx](../../ReferenceValues/Published/SpatialGeometryType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SpatialGeometryType](../../ReferenceValues/Manifests/reference-data/OPEN/SpatialGeometryType.1.json).
+* Link to the reference value workbook for &rarr; [SpatialGeometryType.1.xlsx](../../ReferenceValues/Published/SpatialGeometryType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SpatialGeometryType:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

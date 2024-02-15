@@ -119,15 +119,14 @@ Used to describe the type of markers.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for MarkerType.1.0.1
+# Reference Values for MarkerType
 
-* **Note:** The example records refer to a newer schema version MarkerType.1.0.1.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--MarkerType:1.0.1`.
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Wellbore Marker Type**", PPDM Table Name "**R_STRAT_TYPE**"
-  * [PPDM Association "Wellbore_Marker_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Wellbore_Marker_Type)
 * The table below shows all 12 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [MarkerType](../../ReferenceValues/Manifests/reference-data/OPEN/MarkerType.1.0.1.json).
+* Link to the full reference value manifest for &rarr; [MarkerType](../../ReferenceValues/Manifests/reference-data/OPEN/MarkerType.1.json).
 
 |`id` with prefix `namespace:reference-data--MarkerType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

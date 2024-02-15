@@ -11,7 +11,7 @@ Used to describe the type of logs.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [LogType.1.0.0.xlsx](../../ReferenceValues/Published/LogType.1.0.0.xlsx)
+* Reference value workbook [LogType.1.xlsx](../../ReferenceValues/Published/LogType.1.xlsx)
 * Link to &rarr; [Authoring Schema LogType.1.0.0.json](../../Authoring/reference-data/LogType.1.0.0.json)
 * Link to &rarr; [Generated Schema LogType.1.0.0.json](../../Generated/reference-data/LogType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource LogType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/LogType.1.0.0.json)
@@ -118,13 +118,13 @@ Used to describe the type of logs.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for LogType.1.0.0
+# Reference Values for LogType
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 5 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [LogType](../../ReferenceValues/Manifests/reference-data/LOCAL/LogType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [LogType.1.0.0.xlsx](../../ReferenceValues/Published/LogType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [LogType](../../ReferenceValues/Manifests/reference-data/LOCAL/LogType.1.json).
+* Link to the reference value workbook for &rarr; [LogType.1.xlsx](../../ReferenceValues/Published/LogType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--LogType:`|Code|Name|Alias|Description|Source|CommitDate|(COMPANY: insert comment)|
 |-----|-----|-----|-----|-----|-----|-----|-----|

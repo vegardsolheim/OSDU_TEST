@@ -11,7 +11,7 @@ Method of determining/measuring or estimating/calculating the Top Of Cement (TOC
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementTOCLocateMethod.1.0.0.xlsx](../../ReferenceValues/Published/CementTOCLocateMethod.1.0.0.xlsx)
+* Reference value workbook [CementTOCLocateMethod.1.xlsx](../../ReferenceValues/Published/CementTOCLocateMethod.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementTOCLocateMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-CementTOCLocateMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementTOCLocateMethod.1.0.0.json](../../Authoring/reference-data/CementTOCLocateMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema CementTOCLocateMethod.1.0.0.json](../../Generated/reference-data/CementTOCLocateMethod.1.0.0.json)
@@ -128,13 +128,13 @@ Method of determining/measuring or estimating/calculating the Top Of Cement (TOC
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CementTOCLocateMethod.1.0.0
+# Reference Values for CementTOCLocateMethod
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CementTOCLocateMethod](../../ReferenceValues/Manifests/reference-data/OPEN/CementTOCLocateMethod.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementTOCLocateMethod.1.0.0.xlsx](../../ReferenceValues/Published/CementTOCLocateMethod.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [CementTOCLocateMethod](../../ReferenceValues/Manifests/reference-data/OPEN/CementTOCLocateMethod.1.json).
+* Link to the reference value workbook for &rarr; [CementTOCLocateMethod.1.xlsx](../../ReferenceValues/Published/CementTOCLocateMethod.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementTOCLocateMethod:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ The current status of the Business Associate, such as Active, In Receivership, S
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [BusinessAssociateStatusType.1.0.0.xlsx](../../ReferenceValues/Authoring/BusinessAssociateStatusType.1.0.0.xlsx)
+* Reference value workbook [BusinessAssociateStatusType.1.xlsx](../../ReferenceValues/Authoring/BusinessAssociateStatusType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-BusinessAssociateStatusType.1.0.0.xlsx](../../Proposals/reference-data/schema-BusinessAssociateStatusType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BusinessAssociateStatusType.1.0.0.json](../../Authoring/reference-data/BusinessAssociateStatusType.1.0.0.json)
 * Link to &rarr; [Generated Schema BusinessAssociateStatusType.1.0.0.json](../../Generated/reference-data/BusinessAssociateStatusType.1.0.0.json)
@@ -128,13 +128,13 @@ The current status of the Business Associate, such as Active, In Receivership, S
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for BusinessAssociateStatusType.1.0.0
+# Reference Values for BusinessAssociateStatusType
 
 * Status: Authoring
 * Governance: LOCAL
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [BusinessAssociateStatusType](../../ReferenceValues/Manifests/reference-data/LOCAL/BusinessAssociateStatusType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [BusinessAssociateStatusType.1.0.0.xlsx](../../ReferenceValues/Authoring/BusinessAssociateStatusType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [BusinessAssociateStatusType](../../ReferenceValues/Manifests/reference-data/LOCAL/BusinessAssociateStatusType.1.json).
+* Link to the reference value workbook for &rarr; [BusinessAssociateStatusType.1.xlsx](../../ReferenceValues/Authoring/BusinessAssociateStatusType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--BusinessAssociateStatusType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

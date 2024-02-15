@@ -11,6 +11,7 @@ The role of a facet, e.g. maximum threshold, cumulative, surface condition, rese
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: Energistics, OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [FacetRole.1.xlsx](../../ReferenceValues/Published/FacetRole.1.xlsx)
 * **Superseded by** &rarr; [`osdu:wks:reference-data--FacetRole:1.1.0`](FacetRole.1.1.0.md)
 * **Migration Guide (M21)** [`osdu:wks:reference-data--FacetRole:1.0.0` &rarr; `osdu:wks:reference-data--FacetRole:1.1.0`](../../Guides/MigrationGuides/M21/reference-data--FacetRole.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-FacetRole.1.0.0.xlsx](../../Proposals/reference-data/schema-FacetRole.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -129,14 +130,14 @@ The role of a facet, e.g. maximum threshold, cumulative, surface condition, rese
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for FacetRole.1.1.0
+# Reference Values for FacetRole
 
-* **Note:** The example records refer to a newer schema version FacetRole.1.1.0.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--FacetRole:1.1.0`.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 88 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [FacetRole](../../ReferenceValues/Manifests/reference-data/OPEN/FacetRole.1.1.0.json).
-* Link to the reference value workbook for &rarr; [FacetRole.1.1.0.xlsx](../../ReferenceValues/Published/FacetRole.1.1.0.xlsx).
+* Link to the full reference value manifest for &rarr; [FacetRole](../../ReferenceValues/Manifests/reference-data/OPEN/FacetRole.1.json).
+* Link to the reference value workbook for &rarr; [FacetRole.1.xlsx](../../ReferenceValues/Published/FacetRole.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--FacetRole:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|FacetTypeID|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

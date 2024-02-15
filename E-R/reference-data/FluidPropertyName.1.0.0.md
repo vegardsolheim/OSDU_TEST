@@ -11,7 +11,7 @@ Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
-* Reference value workbook [FluidPropertyName.1.0.0.xlsx](../../ReferenceValues/Published/FluidPropertyName.1.0.0.xlsx)
+* Reference value workbook [FluidPropertyName.1.xlsx](../../ReferenceValues/Published/FluidPropertyName.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-FluidPropertyName.1.0.0.xlsx](../../Proposals/reference-data/schema-FluidPropertyName.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidPropertyName.1.0.0.json](../../Authoring/reference-data/FluidPropertyName.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidPropertyName.1.0.0.json](../../Generated/reference-data/FluidPropertyName.1.0.0.json)
@@ -128,13 +128,13 @@ Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for FluidPropertyName.1.0.0
+# Reference Values for FluidPropertyName
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 21 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [FluidPropertyName](../../ReferenceValues/Manifests/reference-data/OPEN/FluidPropertyName.1.0.0.json).
-* Link to the reference value workbook for &rarr; [FluidPropertyName.1.0.0.xlsx](../../ReferenceValues/Published/FluidPropertyName.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [FluidPropertyName](../../ReferenceValues/Manifests/reference-data/OPEN/FluidPropertyName.1.json).
+* Link to the reference value workbook for &rarr; [FluidPropertyName.1.xlsx](../../ReferenceValues/Published/FluidPropertyName.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--FluidPropertyName:`|Code|Name|Alias|Description|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

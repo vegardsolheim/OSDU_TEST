@@ -118,14 +118,13 @@ A piece of printed or electronic material containing communication or evidence t
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DocumentType.1.0.0
+# Reference Values for DocumentType
 
 * Status: Published by PPDM
 * Governance: LOCAL, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Document Type**", PPDM Table Name "**R_ITEM_CATEGORY**"
-  * [PPDM Association "Document_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Document_Type)
 * The table below shows all 27 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DocumentType](../../ReferenceValues/Manifests/reference-data/LOCAL/DocumentType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [DocumentType](../../ReferenceValues/Manifests/reference-data/LOCAL/DocumentType.1.json).
 
 |`id` with prefix `namespace:reference-data--DocumentType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

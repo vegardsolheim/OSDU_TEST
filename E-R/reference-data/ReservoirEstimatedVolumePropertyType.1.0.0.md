@@ -11,7 +11,7 @@ The list of estimated in-place or technical recoverable volume property types. U
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [ReservoirEstimatedVolumePropertyType.1.0.0.xlsx](../../ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx)
+* Reference value workbook [ReservoirEstimatedVolumePropertyType.1.xlsx](../../ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-ReservoirEstimatedVolumePropertyType.1.0.0.xlsx](../../Proposals/reference-data/schema-ReservoirEstimatedVolumePropertyType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirEstimatedVolumePropertyType.1.0.0.json](../../Authoring/reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.json)
 * Link to &rarr; [Generated Schema ReservoirEstimatedVolumePropertyType.1.0.0.json](../../Generated/reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.json)
@@ -129,13 +129,13 @@ The list of estimated in-place or technical recoverable volume property types. U
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ReservoirEstimatedVolumePropertyType.1.0.0
+# Reference Values for ReservoirEstimatedVolumePropertyType
 
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 20 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ReservoirEstimatedVolumePropertyType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirEstimatedVolumePropertyType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ReservoirEstimatedVolumePropertyType.1.0.0.xlsx](../../ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ReservoirEstimatedVolumePropertyType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirEstimatedVolumePropertyType.1.json).
+* Link to the reference value workbook for &rarr; [ReservoirEstimatedVolumePropertyType.1.xlsx](../../ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ReservoirEstimatedVolumePropertyType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

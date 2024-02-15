@@ -11,7 +11,7 @@ The base fluid type of the Mud/Drilling Fluid in well at time of the Formation I
 * First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [MudBaseType.1.0.0.xlsx](../../ReferenceValues/Published/MudBaseType.1.0.0.xlsx)
+* Reference value workbook [MudBaseType.1.xlsx](../../ReferenceValues/Published/MudBaseType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-MudBaseType.1.0.0.xlsx](../../Proposals/reference-data/schema-MudBaseType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema MudBaseType.1.0.0.json](../../Authoring/reference-data/MudBaseType.1.0.0.json)
 * Link to &rarr; [Generated Schema MudBaseType.1.0.0.json](../../Generated/reference-data/MudBaseType.1.0.0.json)
@@ -128,13 +128,13 @@ The base fluid type of the Mud/Drilling Fluid in well at time of the Formation I
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for MudBaseType.1.0.0
+# Reference Values for MudBaseType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [MudBaseType](../../ReferenceValues/Manifests/reference-data/OPEN/MudBaseType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [MudBaseType.1.0.0.xlsx](../../ReferenceValues/Published/MudBaseType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [MudBaseType](../../ReferenceValues/Manifests/reference-data/OPEN/MudBaseType.1.json).
+* Link to the reference value workbook for &rarr; [MudBaseType.1.xlsx](../../ReferenceValues/Published/MudBaseType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--MudBaseType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

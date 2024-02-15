@@ -11,7 +11,7 @@ The explicit duration of activity within a nominal reporting period.
 * First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [DurationContext.1.0.0.xlsx](../../ReferenceValues/Authoring/DurationContext.1.0.0.xlsx)
+* Reference value workbook [DurationContext.1.xlsx](../../ReferenceValues/Authoring/DurationContext.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-DurationContext.1.0.0.xlsx](../../Proposals/reference-data/schema-DurationContext.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DurationContext.1.0.0.json](../../Authoring/reference-data/DurationContext.1.0.0.json)
 * Link to &rarr; [Generated Schema DurationContext.1.0.0.json](../../Generated/reference-data/DurationContext.1.0.0.json)
@@ -128,13 +128,13 @@ The explicit duration of activity within a nominal reporting period.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DurationContext.1.0.0
+# Reference Values for DurationContext
 
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DurationContext](../../ReferenceValues/Manifests/reference-data/OPEN/DurationContext.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DurationContext.1.0.0.xlsx](../../ReferenceValues/Authoring/DurationContext.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DurationContext](../../ReferenceValues/Manifests/reference-data/OPEN/DurationContext.1.json).
+* Link to the reference value workbook for &rarr; [DurationContext.1.xlsx](../../ReferenceValues/Authoring/DurationContext.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DurationContext:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|(COMPANY: insert comment)|Source|CommitDate|ID|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

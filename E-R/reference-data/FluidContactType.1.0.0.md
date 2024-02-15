@@ -11,7 +11,7 @@ Describes the kind of contact of this boundary.
 * First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [FluidContactType.1.0.0.xlsx](../../ReferenceValues/Published/FluidContactType.1.0.0.xlsx)
+* Reference value workbook [FluidContactType.1.xlsx](../../ReferenceValues/Published/FluidContactType.1.xlsx)
 * **Migration Guide (M23.1)** [`osdu:wks:reference-data--FluidContactType:1.0.0`](../../Guides/MigrationGuides/M23.1/reference-data--FluidContactType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-FluidContactType.1.0.0.xlsx](../../Proposals/reference-data/schema-FluidContactType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidContactType.1.0.0.json](../../Authoring/reference-data/FluidContactType.1.0.0.json)
@@ -129,13 +129,13 @@ Describes the kind of contact of this boundary.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for FluidContactType.1.0.0
+# Reference Values for FluidContactType
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [FluidContactType](../../ReferenceValues/Manifests/reference-data/FIXED/FluidContactType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [FluidContactType.1.0.0.xlsx](../../ReferenceValues/Published/FluidContactType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [FluidContactType](../../ReferenceValues/Manifests/reference-data/FIXED/FluidContactType.1.json).
+* Link to the reference value workbook for &rarr; [FluidContactType.1.xlsx](../../ReferenceValues/Published/FluidContactType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--FluidContactType:`|Code|Name|Alias|Description|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|

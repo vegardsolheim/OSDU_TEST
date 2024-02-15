@@ -11,7 +11,7 @@ A reservoir drive mechanism refers to the energy source that helps displace hydr
 * First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [ReservoirDriveMechanismType.1.0.0.xlsx](../../ReferenceValues/Authoring/ReservoirDriveMechanismType.1.0.0.xlsx)
+* Reference value workbook [ReservoirDriveMechanismType.1.xlsx](../../ReferenceValues/Authoring/ReservoirDriveMechanismType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-ReservoirDriveMechanismType.1.0.0.xlsx](../../Proposals/reference-data/schema-ReservoirDriveMechanismType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirDriveMechanismType.1.0.0.json](../../Authoring/reference-data/ReservoirDriveMechanismType.1.0.0.json)
 * Link to &rarr; [Generated Schema ReservoirDriveMechanismType.1.0.0.json](../../Generated/reference-data/ReservoirDriveMechanismType.1.0.0.json)
@@ -128,13 +128,13 @@ A reservoir drive mechanism refers to the energy source that helps displace hydr
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ReservoirDriveMechanismType.1.0.0
+# Reference Values for ReservoirDriveMechanismType
 
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 39 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ReservoirDriveMechanismType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirDriveMechanismType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ReservoirDriveMechanismType.1.0.0.xlsx](../../ReferenceValues/Authoring/ReservoirDriveMechanismType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ReservoirDriveMechanismType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirDriveMechanismType.1.json).
+* Link to the reference value workbook for &rarr; [ReservoirDriveMechanismType.1.xlsx](../../ReferenceValues/Authoring/ReservoirDriveMechanismType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ReservoirDriveMechanismType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

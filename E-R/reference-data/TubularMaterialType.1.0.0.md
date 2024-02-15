@@ -11,7 +11,7 @@ The general or specific description of the material used to make tubular goods (
 * First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [TubularMaterialType.1.0.0.xlsx](../../ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx)
+* Reference value workbook [TubularMaterialType.1.xlsx](../../ReferenceValues/Published/TubularMaterialType.1.xlsx)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--TubularMaterialType:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--TubularMaterialType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--TubularMaterialType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--TubularMaterialType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-TubularMaterialType.1.0.0.xlsx](../../Proposals/reference-data/schema-TubularMaterialType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -130,13 +130,13 @@ The general or specific description of the material used to make tubular goods (
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for TubularMaterialType.1.0.0
+# Reference Values for TubularMaterialType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 42 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [TubularMaterialType](../../ReferenceValues/Manifests/reference-data/OPEN/TubularMaterialType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [TubularMaterialType.1.0.0.xlsx](../../ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [TubularMaterialType](../../ReferenceValues/Manifests/reference-data/OPEN/TubularMaterialType.1.json).
+* Link to the reference value workbook for &rarr; [TubularMaterialType.1.xlsx](../../ReferenceValues/Published/TubularMaterialType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--TubularMaterialType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

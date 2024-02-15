@@ -11,7 +11,7 @@ Type of pump operations performed in the operations report
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
-* Reference value workbook [PumpOpType.1.0.0.xlsx](../../ReferenceValues/Published/PumpOpType.1.0.0.xlsx)
+* Reference value workbook [PumpOpType.1.xlsx](../../ReferenceValues/Published/PumpOpType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-PumpOpType.1.0.0.xlsx](../../Proposals/reference-data/schema-PumpOpType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PumpOpType.1.0.0.json](../../Authoring/reference-data/PumpOpType.1.0.0.json)
 * Link to &rarr; [Generated Schema PumpOpType.1.0.0.json](../../Generated/reference-data/PumpOpType.1.0.0.json)
@@ -128,13 +128,13 @@ Type of pump operations performed in the operations report
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PumpOpType.1.0.0
+# Reference Values for PumpOpType
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PumpOpType](../../ReferenceValues/Manifests/reference-data/FIXED/PumpOpType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [PumpOpType.1.0.0.xlsx](../../ReferenceValues/Published/PumpOpType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [PumpOpType](../../ReferenceValues/Manifests/reference-data/FIXED/PumpOpType.1.json).
+* Link to the reference value workbook for &rarr; [PumpOpType.1.xlsx](../../ReferenceValues/Published/PumpOpType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--PumpOpType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

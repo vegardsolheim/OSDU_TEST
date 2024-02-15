@@ -11,7 +11,7 @@ Sequence Stratigraphic Schema type, valid if Stratigraphic Column role type is s
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [SequenceStratigraphicSchemaType.1.0.0.xlsx](../../ReferenceValues/Published/SequenceStratigraphicSchemaType.1.0.0.xlsx)
+* Reference value workbook [SequenceStratigraphicSchemaType.1.xlsx](../../ReferenceValues/Published/SequenceStratigraphicSchemaType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SequenceStratigraphicSchemaType.1.0.0.xlsx](../../Proposals/reference-data/schema-SequenceStratigraphicSchemaType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SequenceStratigraphicSchemaType.1.0.0.json](../../Authoring/reference-data/SequenceStratigraphicSchemaType.1.0.0.json)
 * Link to &rarr; [Generated Schema SequenceStratigraphicSchemaType.1.0.0.json](../../Generated/reference-data/SequenceStratigraphicSchemaType.1.0.0.json)
@@ -128,13 +128,13 @@ Sequence Stratigraphic Schema type, valid if Stratigraphic Column role type is s
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SequenceStratigraphicSchemaType.1.0.0
+# Reference Values for SequenceStratigraphicSchemaType
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SequenceStratigraphicSchemaType](../../ReferenceValues/Manifests/reference-data/FIXED/SequenceStratigraphicSchemaType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SequenceStratigraphicSchemaType.1.0.0.xlsx](../../ReferenceValues/Published/SequenceStratigraphicSchemaType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SequenceStratigraphicSchemaType](../../ReferenceValues/Manifests/reference-data/FIXED/SequenceStratigraphicSchemaType.1.json).
+* Link to the reference value workbook for &rarr; [SequenceStratigraphicSchemaType.1.xlsx](../../ReferenceValues/Published/SequenceStratigraphicSchemaType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SequenceStratigraphicSchemaType:`|Code|Name|Alias|Description|NameAlias|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

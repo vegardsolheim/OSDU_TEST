@@ -11,7 +11,7 @@ The acquisition platform method for this survey, for example, airborne, marine, 
 * First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [GravityMagneticAcquisitionPlatform.1.0.0.xlsx](../../ReferenceValues/Published/GravityMagneticAcquisitionPlatform.1.0.0.xlsx)
+* Reference value workbook [GravityMagneticAcquisitionPlatform.1.xlsx](../../ReferenceValues/Published/GravityMagneticAcquisitionPlatform.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-GravityMagneticAcquisitionPlatform.1.0.0.xlsx](../../Proposals/reference-data/schema-GravityMagneticAcquisitionPlatform.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GravityMagneticAcquisitionPlatform.1.0.0.json](../../Authoring/reference-data/GravityMagneticAcquisitionPlatform.1.0.0.json)
 * Link to &rarr; [Generated Schema GravityMagneticAcquisitionPlatform.1.0.0.json](../../Generated/reference-data/GravityMagneticAcquisitionPlatform.1.0.0.json)
@@ -128,13 +128,13 @@ The acquisition platform method for this survey, for example, airborne, marine, 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for GravityMagneticAcquisitionPlatform.1.0.0
+# Reference Values for GravityMagneticAcquisitionPlatform
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [GravityMagneticAcquisitionPlatform](../../ReferenceValues/Manifests/reference-data/OPEN/GravityMagneticAcquisitionPlatform.1.0.0.json).
-* Link to the reference value workbook for &rarr; [GravityMagneticAcquisitionPlatform.1.0.0.xlsx](../../ReferenceValues/Published/GravityMagneticAcquisitionPlatform.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [GravityMagneticAcquisitionPlatform](../../ReferenceValues/Manifests/reference-data/OPEN/GravityMagneticAcquisitionPlatform.1.json).
+* Link to the reference value workbook for &rarr; [GravityMagneticAcquisitionPlatform.1.xlsx](../../ReferenceValues/Published/GravityMagneticAcquisitionPlatform.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--GravityMagneticAcquisitionPlatform:`|Code|Name|Alias|Description|NameAlias|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

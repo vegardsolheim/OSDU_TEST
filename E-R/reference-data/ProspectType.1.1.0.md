@@ -117,14 +117,13 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ProspectType.1.1.0
+# Reference Values for ProspectType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Prospect Type**"
-  * [PPDM Association "Prospect_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Prospect_Type)
 * The table below shows all 31 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ProspectType](../../ReferenceValues/Manifests/reference-data/OPEN/ProspectType.1.1.0.json).
+* Link to the full reference value manifest for &rarr; [ProspectType](../../ReferenceValues/Manifests/reference-data/OPEN/ProspectType.1.json).
 
 |`id` with prefix `namespace:reference-data--ProspectType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|AttributionPublication|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ The enumeration for PressureMeasurement types like Ambient or Overburden.
 * First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [PressureMeasurementType.1.0.0.xlsx](../../ReferenceValues/Published/PressureMeasurementType.1.0.0.xlsx)
+* Reference value workbook [PressureMeasurementType.1.xlsx](../../ReferenceValues/Published/PressureMeasurementType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-PressureMeasurementType.1.0.0.xlsx](../../Proposals/reference-data/schema-PressureMeasurementType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PressureMeasurementType.1.0.0.json](../../Authoring/reference-data/PressureMeasurementType.1.0.0.json)
 * Link to &rarr; [Generated Schema PressureMeasurementType.1.0.0.json](../../Generated/reference-data/PressureMeasurementType.1.0.0.json)
@@ -128,13 +128,13 @@ The enumeration for PressureMeasurement types like Ambient or Overburden.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PressureMeasurementType.1.0.0
+# Reference Values for PressureMeasurementType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PressureMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/PressureMeasurementType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [PressureMeasurementType.1.0.0.xlsx](../../ReferenceValues/Published/PressureMeasurementType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [PressureMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/PressureMeasurementType.1.json).
+* Link to the reference value workbook for &rarr; [PressureMeasurementType.1.xlsx](../../ReferenceValues/Published/PressureMeasurementType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--PressureMeasurementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

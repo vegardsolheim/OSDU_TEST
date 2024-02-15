@@ -11,7 +11,7 @@ The status of a legal status evaluation. Typical values are "compliant" and "inc
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [LegalStatus.1.0.0.xlsx](../../ReferenceValues/Published/LegalStatus.1.0.0.xlsx)
+* Reference value workbook [LegalStatus.1.xlsx](../../ReferenceValues/Published/LegalStatus.1.xlsx)
 * Link to &rarr; [Authoring Schema LegalStatus.1.0.0.json](../../Authoring/reference-data/LegalStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema LegalStatus.1.0.0.json](../../Generated/reference-data/LegalStatus.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource LegalStatus.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/LegalStatus.1.0.0.json)
@@ -118,13 +118,13 @@ The status of a legal status evaluation. Typical values are "compliant" and "inc
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for LegalStatus.1.0.0
+# Reference Values for LegalStatus
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [LegalStatus](../../ReferenceValues/Manifests/reference-data/FIXED/LegalStatus.1.0.0.json).
-* Link to the reference value workbook for &rarr; [LegalStatus.1.0.0.xlsx](../../ReferenceValues/Published/LegalStatus.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [LegalStatus](../../ReferenceValues/Manifests/reference-data/FIXED/LegalStatus.1.json).
+* Link to the reference value workbook for &rarr; [LegalStatus.1.xlsx](../../ReferenceValues/Published/LegalStatus.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--LegalStatus:`|Code|Name|Alias|Description|AttributionAuthority|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

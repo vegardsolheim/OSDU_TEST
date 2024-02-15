@@ -11,7 +11,7 @@ Used to describe the type of currencies.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: ISO
 * Reference value type, governance model: OPEN
-* Reference value workbook [Currency.1.0.0.xlsx](../../ReferenceValues/Published/Currency.1.0.0.xlsx)
+* Reference value workbook [Currency.1.xlsx](../../ReferenceValues/Published/Currency.1.xlsx)
 * Link to &rarr; [Authoring Schema Currency.1.0.0.json](../../Authoring/reference-data/Currency.1.0.0.json)
 * Link to &rarr; [Generated Schema Currency.1.0.0.json](../../Generated/reference-data/Currency.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource Currency.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/Currency.1.0.0.json)
@@ -129,13 +129,13 @@ Used to describe the type of currencies.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for Currency.1.0.0
+# Reference Values for Currency
 
 * Status: Published
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 179 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [Currency](../../ReferenceValues/Manifests/reference-data/OPEN/Currency.1.0.0.json).
-* Link to the reference value workbook for &rarr; [Currency.1.0.0.xlsx](../../ReferenceValues/Published/Currency.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [Currency](../../ReferenceValues/Manifests/reference-data/OPEN/Currency.1.json).
+* Link to the reference value workbook for &rarr; [Currency.1.xlsx](../../ReferenceValues/Published/Currency.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--Currency:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|CurrencyCodeNumericNumber|CurrencySymbolText|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

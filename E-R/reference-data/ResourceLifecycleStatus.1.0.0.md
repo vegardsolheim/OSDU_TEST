@@ -11,7 +11,7 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [ResourceLifecycleStatus.1.0.0.xlsx](../../ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx)
+* Reference value workbook [ResourceLifecycleStatus.1.xlsx](../../ReferenceValues/Published/ResourceLifecycleStatus.1.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--ResourceLifecycleStatus.1.0.0.md)
 * Link to &rarr; [Authoring Schema ResourceLifecycleStatus.1.0.0.json](../../Authoring/reference-data/ResourceLifecycleStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema ResourceLifecycleStatus.1.0.0.json](../../Generated/reference-data/ResourceLifecycleStatus.1.0.0.json)
@@ -119,13 +119,13 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ResourceLifecycleStatus.1.0.0
+# Reference Values for ResourceLifecycleStatus
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 10 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ResourceLifecycleStatus](../../ReferenceValues/Manifests/reference-data/FIXED/ResourceLifecycleStatus.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ResourceLifecycleStatus.1.0.0.xlsx](../../ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ResourceLifecycleStatus](../../ReferenceValues/Manifests/reference-data/FIXED/ResourceLifecycleStatus.1.json).
+* Link to the reference value workbook for &rarr; [ResourceLifecycleStatus.1.xlsx](../../ReferenceValues/Published/ResourceLifecycleStatus.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ResourceLifecycleStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

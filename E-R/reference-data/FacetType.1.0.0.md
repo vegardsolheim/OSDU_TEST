@@ -11,7 +11,7 @@ Enumerations of the type of qualifier that applies to a property type to provide
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: Energistics
 * Reference value type, governance model: FIXED
-* Reference value workbook [FacetType.1.0.0.xlsx](../../ReferenceValues/Published/FacetType.1.0.0.xlsx)
+* Reference value workbook [FacetType.1.xlsx](../../ReferenceValues/Published/FacetType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-FacetType.1.0.0.xlsx](../../Proposals/reference-data/schema-FacetType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FacetType.1.0.0.json](../../Authoring/reference-data/FacetType.1.0.0.json)
 * Link to &rarr; [Generated Schema FacetType.1.0.0.json](../../Generated/reference-data/FacetType.1.0.0.json)
@@ -129,13 +129,13 @@ Enumerations of the type of qualifier that applies to a property type to provide
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for FacetType.1.0.0
+# Reference Values for FacetType
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [FacetType](../../ReferenceValues/Manifests/reference-data/FIXED/FacetType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [FacetType.1.0.0.xlsx](../../ReferenceValues/Published/FacetType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [FacetType](../../ReferenceValues/Manifests/reference-data/FIXED/FacetType.1.json).
+* Link to the reference value workbook for &rarr; [FacetType.1.xlsx](../../ReferenceValues/Published/FacetType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--FacetType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -130,15 +130,13 @@ Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discove
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PlayType.1.0.0
+# Reference Values for PlayType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Play Type**", PPDM Alias/Alternate Name "**Resource Play Type**", PPDM List Name "**Well Play Type**", PPDM Table Name "**R_WELL_STATUS**"
-  * [PPDM Association "Well_Play_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Play_Type)
-  * [PPDM Association "Well_Status_Classification" URL _(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)
 * The table below shows all 14 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PlayType](../../ReferenceValues/Manifests/reference-data/OPEN/PlayType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [PlayType](../../ReferenceValues/Manifests/reference-data/OPEN/PlayType.1.json).
 
 |`id` with prefix `namespace:reference-data--PlayType:`|Code|Name|Alias|Description|NameAlias|AttributionPublication|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

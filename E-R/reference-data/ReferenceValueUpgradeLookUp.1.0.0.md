@@ -11,7 +11,7 @@ ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated
 * First deployed with milestone M15, tag v0.18.1
 * Governance Authorities: osdu
 * Reference value type, governance model: LOCAL
-* Reference value workbook [ReferenceValueUpgradeLookUp.1.0.0.xlsx](../../ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx)
+* Reference value workbook [ReferenceValueUpgradeLookUp.1.xlsx](../../ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx)
 * **Migration Guide (M23.1)** [`osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0`](../../Guides/MigrationGuides/M23.1/reference-data--ReferenceValueUpgradeLookUp.1.0.0.md)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--ReferenceValueUpgradeLookUp.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--ReferenceValueUpgradeLookUp.1.0.0.md)
@@ -150,13 +150,13 @@ ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ReferenceValueUpgradeLookUp.1.0.0
+# Reference Values for ReferenceValueUpgradeLookUp
 
 * Status: Authoring
 * Governance: LOCAL
 * The table below shows all 46 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ReferenceValueUpgradeLookUp](../../ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ReferenceValueUpgradeLookUp.1.0.0.xlsx](../../ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ReferenceValueUpgradeLookUp](../../ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.json).
+* Link to the reference value workbook for &rarr; [ReferenceValueUpgradeLookUp.1.xlsx](../../ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ReferenceValueUpgradeLookUp:`|Code|Name|Alias|Description|IsComplexUpgrade|LookUp|UsingKinds|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

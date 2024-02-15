@@ -11,7 +11,7 @@ The technology used to support the base of the Plug slurry.
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementPlugBaseSupportType.1.0.0.xlsx](../../ReferenceValues/Published/CementPlugBaseSupportType.1.0.0.xlsx)
+* Reference value workbook [CementPlugBaseSupportType.1.xlsx](../../ReferenceValues/Published/CementPlugBaseSupportType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementPlugBaseSupportType.1.0.0.xlsx](../../Proposals/reference-data/schema-CementPlugBaseSupportType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementPlugBaseSupportType.1.0.0.json](../../Authoring/reference-data/CementPlugBaseSupportType.1.0.0.json)
 * Link to &rarr; [Generated Schema CementPlugBaseSupportType.1.0.0.json](../../Generated/reference-data/CementPlugBaseSupportType.1.0.0.json)
@@ -128,13 +128,13 @@ The technology used to support the base of the Plug slurry.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CementPlugBaseSupportType.1.0.0
+# Reference Values for CementPlugBaseSupportType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CementPlugBaseSupportType](../../ReferenceValues/Manifests/reference-data/OPEN/CementPlugBaseSupportType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementPlugBaseSupportType.1.0.0.xlsx](../../ReferenceValues/Published/CementPlugBaseSupportType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [CementPlugBaseSupportType](../../ReferenceValues/Manifests/reference-data/OPEN/CementPlugBaseSupportType.1.json).
+* Link to the reference value workbook for &rarr; [CementPlugBaseSupportType.1.xlsx](../../ReferenceValues/Published/CementPlugBaseSupportType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementPlugBaseSupportType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

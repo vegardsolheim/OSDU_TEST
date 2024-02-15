@@ -11,7 +11,7 @@ The lower level of the hierarchy in organising sample analysis data for the purp
 * First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SampleAnalysisSubFamily.1.0.0.xlsx](../../ReferenceValues/Published/SampleAnalysisSubFamily.1.0.0.xlsx)
+* Reference value workbook [SampleAnalysisSubFamily.1.xlsx](../../ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--SampleAnalysisSubFamily.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SampleAnalysisSubFamily.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleAnalysisSubFamily.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleAnalysisSubFamily.1.0.0.json](../../Authoring/reference-data/SampleAnalysisSubFamily.1.0.0.json)
@@ -129,13 +129,13 @@ The lower level of the hierarchy in organising sample analysis data for the purp
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SampleAnalysisSubFamily.1.0.0
+# Reference Values for SampleAnalysisSubFamily
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 97 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SampleAnalysisSubFamily](../../ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisSubFamily.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SampleAnalysisSubFamily.1.0.0.xlsx](../../ReferenceValues/Published/SampleAnalysisSubFamily.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SampleAnalysisSubFamily](../../ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisSubFamily.1.json).
+* Link to the reference value workbook for &rarr; [SampleAnalysisSubFamily.1.xlsx](../../ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SampleAnalysisSubFamily:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

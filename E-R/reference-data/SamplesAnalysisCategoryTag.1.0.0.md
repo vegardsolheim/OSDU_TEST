@@ -11,7 +11,7 @@ List of higher level grouping terms for rock and fluid sample analyses that are 
 * First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [SamplesAnalysisCategoryTag.1.0.0.xlsx](../../ReferenceValues/Published/SamplesAnalysisCategoryTag.1.0.0.xlsx)
+* Reference value workbook [SamplesAnalysisCategoryTag.1.xlsx](../../ReferenceValues/Published/SamplesAnalysisCategoryTag.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SamplesAnalysisCategoryTag.1.0.0.xlsx](../../Proposals/reference-data/schema-SamplesAnalysisCategoryTag.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SamplesAnalysisCategoryTag.1.0.0.json](../../Authoring/reference-data/SamplesAnalysisCategoryTag.1.0.0.json)
 * Link to &rarr; [Generated Schema SamplesAnalysisCategoryTag.1.0.0.json](../../Generated/reference-data/SamplesAnalysisCategoryTag.1.0.0.json)
@@ -128,13 +128,13 @@ List of higher level grouping terms for rock and fluid sample analyses that are 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SamplesAnalysisCategoryTag.1.0.0
+# Reference Values for SamplesAnalysisCategoryTag
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 1 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SamplesAnalysisCategoryTag](../../ReferenceValues/Manifests/reference-data/LOCAL/SamplesAnalysisCategoryTag.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SamplesAnalysisCategoryTag.1.0.0.xlsx](../../ReferenceValues/Published/SamplesAnalysisCategoryTag.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SamplesAnalysisCategoryTag](../../ReferenceValues/Manifests/reference-data/LOCAL/SamplesAnalysisCategoryTag.1.json).
+* Link to the reference value workbook for &rarr; [SamplesAnalysisCategoryTag.1.xlsx](../../ReferenceValues/Published/SamplesAnalysisCategoryTag.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SamplesAnalysisCategoryTag:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

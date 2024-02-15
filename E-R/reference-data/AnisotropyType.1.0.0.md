@@ -11,7 +11,7 @@ Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HT
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [AnisotropyType.1.0.0.xlsx](../../ReferenceValues/Published/AnisotropyType.1.0.0.xlsx)
+* Reference value workbook [AnisotropyType.1.xlsx](../../ReferenceValues/Published/AnisotropyType.1.xlsx)
 * Link to &rarr; [Authoring Schema AnisotropyType.1.0.0.json](../../Authoring/reference-data/AnisotropyType.1.0.0.json)
 * Link to &rarr; [Generated Schema AnisotropyType.1.0.0.json](../../Generated/reference-data/AnisotropyType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AnisotropyType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/AnisotropyType.1.0.0.json)
@@ -118,13 +118,13 @@ Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HT
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for AnisotropyType.1.0.0
+# Reference Values for AnisotropyType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [AnisotropyType](../../ReferenceValues/Manifests/reference-data/OPEN/AnisotropyType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [AnisotropyType.1.0.0.xlsx](../../ReferenceValues/Published/AnisotropyType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [AnisotropyType](../../ReferenceValues/Manifests/reference-data/OPEN/AnisotropyType.1.json).
+* Link to the reference value workbook for &rarr; [AnisotropyType.1.xlsx](../../ReferenceValues/Published/AnisotropyType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--AnisotropyType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

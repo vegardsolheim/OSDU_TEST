@@ -11,7 +11,7 @@ The textual label of a grain size classification interval. GrainSizeClassificati
 * First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [GrainSizeClassification.1.0.0.xlsx](../../ReferenceValues/Published/GrainSizeClassification.1.0.0.xlsx)
+* Reference value workbook [GrainSizeClassification.1.xlsx](../../ReferenceValues/Published/GrainSizeClassification.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-GrainSizeClassification.1.0.0.xlsx](../../Proposals/reference-data/schema-GrainSizeClassification.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GrainSizeClassification.1.0.0.json](../../Authoring/reference-data/GrainSizeClassification.1.0.0.json)
 * Link to &rarr; [Generated Schema GrainSizeClassification.1.0.0.json](../../Generated/reference-data/GrainSizeClassification.1.0.0.json)
@@ -128,13 +128,13 @@ The textual label of a grain size classification interval. GrainSizeClassificati
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for GrainSizeClassification.1.0.0
+# Reference Values for GrainSizeClassification
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 32 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [GrainSizeClassification](../../ReferenceValues/Manifests/reference-data/OPEN/GrainSizeClassification.1.0.0.json).
-* Link to the reference value workbook for &rarr; [GrainSizeClassification.1.0.0.xlsx](../../ReferenceValues/Published/GrainSizeClassification.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [GrainSizeClassification](../../ReferenceValues/Manifests/reference-data/OPEN/GrainSizeClassification.1.json).
+* Link to the reference value workbook for &rarr; [GrainSizeClassification.1.xlsx](../../ReferenceValues/Published/GrainSizeClassification.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--GrainSizeClassification:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ Sub-level type definition of one (of potentially several) mud systems used durin
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementMudType.1.0.0.xlsx](../../ReferenceValues/Published/CementMudType.1.0.0.xlsx)
+* Reference value workbook [CementMudType.1.xlsx](../../ReferenceValues/Published/CementMudType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementMudType.1.0.0.xlsx](../../Proposals/reference-data/schema-CementMudType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementMudType.1.0.0.json](../../Authoring/reference-data/CementMudType.1.0.0.json)
 * Link to &rarr; [Generated Schema CementMudType.1.0.0.json](../../Generated/reference-data/CementMudType.1.0.0.json)
@@ -128,13 +128,13 @@ Sub-level type definition of one (of potentially several) mud systems used durin
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CementMudType.1.0.0
+# Reference Values for CementMudType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 15 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CementMudType](../../ReferenceValues/Manifests/reference-data/OPEN/CementMudType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementMudType.1.0.0.xlsx](../../ReferenceValues/Published/CementMudType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [CementMudType](../../ReferenceValues/Manifests/reference-data/OPEN/CementMudType.1.json).
+* Link to the reference value workbook for &rarr; [CementMudType.1.xlsx](../../ReferenceValues/Published/CementMudType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementMudType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

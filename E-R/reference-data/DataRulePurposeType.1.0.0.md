@@ -11,7 +11,7 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [DataRulePurposeType.1.0.0.xlsx](../../ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx)
+* Reference value workbook [DataRulePurposeType.1.xlsx](../../ReferenceValues/Published/DataRulePurposeType.1.xlsx)
 * **Migration Guide (M19)** [`osdu:wks:reference-data--DataRulePurposeType:1.0.0`](../../Guides/MigrationGuides/M19/reference-data--DataRulePurposeType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-DataRulePurposeType.1.0.0.xlsx](../../Proposals/reference-data/schema-DataRulePurposeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DataRulePurposeType.1.0.0.json](../../Authoring/reference-data/DataRulePurposeType.1.0.0.json)
@@ -129,13 +129,13 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DataRulePurposeType.1.0.0
+# Reference Values for DataRulePurposeType
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DataRulePurposeType](../../ReferenceValues/Manifests/reference-data/FIXED/DataRulePurposeType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DataRulePurposeType.1.0.0.xlsx](../../ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DataRulePurposeType](../../ReferenceValues/Manifests/reference-data/FIXED/DataRulePurposeType.1.json).
+* Link to the reference value workbook for &rarr; [DataRulePurposeType.1.xlsx](../../ReferenceValues/Published/DataRulePurposeType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DataRulePurposeType:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

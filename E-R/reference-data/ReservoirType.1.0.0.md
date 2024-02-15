@@ -11,7 +11,7 @@ The type of hydrocarbon reservoir described (Could be conventional or oil sands 
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
-* Reference value workbook [ReservoirType.1.0.0.xlsx](../../ReferenceValues/Published/ReservoirType.1.0.0.xlsx)
+* Reference value workbook [ReservoirType.1.xlsx](../../ReferenceValues/Published/ReservoirType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-ReservoirType.1.0.0.xlsx](../../Proposals/reference-data/schema-ReservoirType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirType.1.0.0.json](../../Authoring/reference-data/ReservoirType.1.0.0.json)
 * Link to &rarr; [Generated Schema ReservoirType.1.0.0.json](../../Generated/reference-data/ReservoirType.1.0.0.json)
@@ -129,13 +129,13 @@ The type of hydrocarbon reservoir described (Could be conventional or oil sands 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ReservoirType.1.0.0
+# Reference Values for ReservoirType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ReservoirType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ReservoirType.1.0.0.xlsx](../../ReferenceValues/Published/ReservoirType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ReservoirType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirType.1.json).
+* Link to the reference value workbook for &rarr; [ReservoirType.1.xlsx](../../ReferenceValues/Published/ReservoirType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ReservoirType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

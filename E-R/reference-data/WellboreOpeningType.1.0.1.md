@@ -127,14 +127,13 @@ The type of opening to enable flow between the wellbore and the reservoir.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellboreOpeningType.1.0.1
+# Reference Values for WellboreOpeningType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Reservoir Contact Type**", PPDM Table Name "**R_PERFORATION_METHOD**"
-  * [PPDM Association "Reservoir_Contact_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Reservoir_Contact_Type)
 * The table below shows all 9 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellboreOpeningType](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreOpeningType.1.0.1.json).
+* Link to the full reference value manifest for &rarr; [WellboreOpeningType](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreOpeningType.1.json).
 
 |`id` with prefix `namespace:reference-data--WellboreOpeningType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

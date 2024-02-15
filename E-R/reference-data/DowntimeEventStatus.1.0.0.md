@@ -11,7 +11,7 @@ Specifies the downtime event status, such as is 'suspended' or 'complete'.
 * First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [DowntimeEventStatus.1.0.0.xlsx](../../ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx)
+* Reference value workbook [DowntimeEventStatus.1.xlsx](../../ReferenceValues/Authoring/DowntimeEventStatus.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-DowntimeEventStatus.1.0.0.xlsx](../../Proposals/reference-data/schema-DowntimeEventStatus.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DowntimeEventStatus.1.0.0.json](../../Authoring/reference-data/DowntimeEventStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema DowntimeEventStatus.1.0.0.json](../../Generated/reference-data/DowntimeEventStatus.1.0.0.json)
@@ -128,13 +128,13 @@ Specifies the downtime event status, such as is 'suspended' or 'complete'.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DowntimeEventStatus.1.0.0
+# Reference Values for DowntimeEventStatus
 
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DowntimeEventStatus](../../ReferenceValues/Manifests/reference-data/OPEN/DowntimeEventStatus.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DowntimeEventStatus.1.0.0.xlsx](../../ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DowntimeEventStatus](../../ReferenceValues/Manifests/reference-data/OPEN/DowntimeEventStatus.1.json).
+* Link to the reference value workbook for &rarr; [DowntimeEventStatus.1.xlsx](../../ReferenceValues/Authoring/DowntimeEventStatus.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DowntimeEventStatus:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ Reflects the lithological unit a PPFG curve is representing
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [PPFGCurveLithoType.1.0.0.xlsx](../../ReferenceValues/Published/PPFGCurveLithoType.1.0.0.xlsx)
+* Reference value workbook [PPFGCurveLithoType.1.xlsx](../../ReferenceValues/Published/PPFGCurveLithoType.1.xlsx)
 * Link to &rarr; [Authoring Schema PPFGCurveLithoType.1.0.0.json](../../Authoring/reference-data/PPFGCurveLithoType.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGCurveLithoType.1.0.0.json](../../Generated/reference-data/PPFGCurveLithoType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource PPFGCurveLithoType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PPFGCurveLithoType.1.0.0.json)
@@ -118,13 +118,13 @@ Reflects the lithological unit a PPFG curve is representing
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PPFGCurveLithoType.1.0.0
+# Reference Values for PPFGCurveLithoType
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PPFGCurveLithoType](../../ReferenceValues/Manifests/reference-data/LOCAL/PPFGCurveLithoType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [PPFGCurveLithoType.1.0.0.xlsx](../../ReferenceValues/Published/PPFGCurveLithoType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [PPFGCurveLithoType](../../ReferenceValues/Manifests/reference-data/LOCAL/PPFGCurveLithoType.1.json).
+* Link to the reference value workbook for &rarr; [PPFGCurveLithoType.1.xlsx](../../ReferenceValues/Published/PPFGCurveLithoType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--PPFGCurveLithoType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

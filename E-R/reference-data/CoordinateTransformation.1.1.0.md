@@ -11,7 +11,7 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 * First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [CoordinateTransformation.1.1.0.xlsx](../../ReferenceValues/Published/CoordinateTransformation.1.1.0.xlsx)
+* Reference value workbook [CoordinateTransformation.1.xlsx](../../ReferenceValues/Published/CoordinateTransformation.1.xlsx)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--CoordinateTransformation:1.0.0` &rarr; `osdu:wks:reference-data--CoordinateTransformation:1.1.0`](../../Guides/MigrationGuides/M12/CoordinateTransformation.1.0.0.md)
 * Link to &rarr; [Authoring Schema CoordinateTransformation.1.1.0.json](../../Authoring/reference-data/CoordinateTransformation.1.1.0.json)
 * Link to &rarr; [Generated Schema CoordinateTransformation.1.1.0.json](../../Generated/reference-data/CoordinateTransformation.1.1.0.json)
@@ -227,13 +227,13 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CoordinateTransformation.1.1.0
+# Reference Values for CoordinateTransformation
 
 * Status: Published
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 353 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CoordinateTransformation](../../ReferenceValues/Manifests/reference-data/LOCAL/CoordinateTransformation.1.1.0.json).
-* Link to the reference value workbook for &rarr; [CoordinateTransformation.1.1.0.xlsx](../../ReferenceValues/Published/CoordinateTransformation.1.1.0.xlsx).
+* Link to the full reference value manifest for &rarr; [CoordinateTransformation](../../ReferenceValues/Manifests/reference-data/LOCAL/CoordinateTransformation.1.json).
+* Link to the reference value workbook for &rarr; [CoordinateTransformation.1.xlsx](../../ReferenceValues/Published/CoordinateTransformation.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CoordinateTransformation:`|Code|Name|Alias|Description|CoordinateTransformationType|Kind|PreferredUsage|
 |-----|-----|-----|-----|-----|-----|-----|-----|

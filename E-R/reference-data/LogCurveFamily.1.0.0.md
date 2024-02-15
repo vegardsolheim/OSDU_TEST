@@ -11,6 +11,7 @@ LogCurveFamily is the detailed Geological Physical Quantity Measured - such as n
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [LogCurveFamily.1.xlsx](../../ReferenceValues/Published/LogCurveFamily.1.xlsx)
 * **Superseded by** &rarr; [`osdu:wks:reference-data--LogCurveFamily:1.1.0`](LogCurveFamily.1.1.0.md)
 * **Migration Guide (M10)** [`osdu:wks:reference-data--LogCurveFamily:1.0.0` &rarr; `osdu:wks:reference-data--LogCurveFamily:1.1.0`](../../Guides/MigrationGuides/M10/LogCurveFamily.1.0.0.md)
 * Link to &rarr; [Authoring Schema LogCurveFamily.1.0.0.json](../../Authoring/reference-data/LogCurveFamily.1.0.0.json)
@@ -119,14 +120,14 @@ LogCurveFamily is the detailed Geological Physical Quantity Measured - such as n
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for LogCurveFamily.1.1.0
+# Reference Values for LogCurveFamily
 
-* **Note:** The example records refer to a newer schema version LogCurveFamily.1.1.0.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--LogCurveFamily:1.1.0`.
 * Status: Published
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 2198 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [LogCurveFamily](../../ReferenceValues/Manifests/reference-data/LOCAL/LogCurveFamily.1.1.0.json).
-* Link to the reference value workbook for &rarr; [LogCurveFamily.1.1.0.xlsx](../../ReferenceValues/Published/LogCurveFamily.1.1.0.xlsx).
+* Link to the full reference value manifest for &rarr; [LogCurveFamily](../../ReferenceValues/Manifests/reference-data/LOCAL/LogCurveFamily.1.json).
+* Link to the reference value workbook for &rarr; [LogCurveFamily.1.xlsx](../../ReferenceValues/Published/LogCurveFamily.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--LogCurveFamily:`|Code|Name|Alias|Description|AttributionAuthority|AttributionRevision|PropertyType|UnitQuantityID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

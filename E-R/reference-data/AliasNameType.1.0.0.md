@@ -11,7 +11,7 @@ Used to describe the type of name aliases.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [AliasNameType.1.0.0.xlsx](../../ReferenceValues/Published/AliasNameType.1.0.0.xlsx)
+* Reference value workbook [AliasNameType.1.xlsx](../../ReferenceValues/Published/AliasNameType.1.xlsx)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--AliasNameType:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--AliasNameType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--AliasNameType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--AliasNameType.1.0.0.md)
 * Link to &rarr; [Authoring Schema AliasNameType.1.0.0.json](../../Authoring/reference-data/AliasNameType.1.0.0.json)
@@ -131,13 +131,13 @@ Used to describe the type of name aliases.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for AliasNameType.1.0.0
+# Reference Values for AliasNameType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 18 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [AliasNameType](../../ReferenceValues/Manifests/reference-data/OPEN/AliasNameType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [AliasNameType.1.0.0.xlsx](../../ReferenceValues/Published/AliasNameType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [AliasNameType](../../ReferenceValues/Manifests/reference-data/OPEN/AliasNameType.1.json).
+* Link to the reference value workbook for &rarr; [AliasNameType.1.xlsx](../../ReferenceValues/Published/AliasNameType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--AliasNameType:`|Code|Name|Alias|Description|AttributionAuthority|AliasNameUniqueValueIndicator|AliasNameTypeClassID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

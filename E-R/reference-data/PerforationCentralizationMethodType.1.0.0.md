@@ -11,7 +11,7 @@ The Perforating Gun Centralization Method Type used in a perforation interval.
 * First deployed with milestone M13, tag v0.16.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [PerforationCentralizationMethodType.1.0.0.xlsx](../../ReferenceValues/Published/PerforationCentralizationMethodType.1.0.0.xlsx)
+* Reference value workbook [PerforationCentralizationMethodType.1.xlsx](../../ReferenceValues/Published/PerforationCentralizationMethodType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-PerforationCentralizationMethodType.1.0.0.xlsx](../../Proposals/reference-data/schema-PerforationCentralizationMethodType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PerforationCentralizationMethodType.1.0.0.json](../../Authoring/reference-data/PerforationCentralizationMethodType.1.0.0.json)
 * Link to &rarr; [Generated Schema PerforationCentralizationMethodType.1.0.0.json](../../Generated/reference-data/PerforationCentralizationMethodType.1.0.0.json)
@@ -128,13 +128,13 @@ The Perforating Gun Centralization Method Type used in a perforation interval.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PerforationCentralizationMethodType.1.0.0
+# Reference Values for PerforationCentralizationMethodType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PerforationCentralizationMethodType](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationCentralizationMethodType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [PerforationCentralizationMethodType.1.0.0.xlsx](../../ReferenceValues/Published/PerforationCentralizationMethodType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [PerforationCentralizationMethodType](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationCentralizationMethodType.1.json).
+* Link to the reference value workbook for &rarr; [PerforationCentralizationMethodType.1.xlsx](../../ReferenceValues/Published/PerforationCentralizationMethodType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--PerforationCentralizationMethodType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

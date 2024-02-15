@@ -11,7 +11,7 @@ A configuration record to identify a minimum, maximum and a preferred schema ver
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [PreferredSchemaVersion.1.0.0.xlsx](../../ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx)
+* Reference value workbook [PreferredSchemaVersion.1.xlsx](../../ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--PreferredSchemaVersion.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--PreferredSchemaVersion.1.0.0.md)
 * **Migration Guide (M21)** [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../../Guides/MigrationGuides/M21/reference-data--PreferredSchemaVersion.1.0.0.md)
@@ -136,13 +136,13 @@ A configuration record to identify a minimum, maximum and a preferred schema ver
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PreferredSchemaVersion.1.0.0
+# Reference Values for PreferredSchemaVersion
 
 * Status: Authoring
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 597 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PreferredSchemaVersion](../../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.0.0.json).
-* Link to the reference value workbook for &rarr; [PreferredSchemaVersion.1.0.0.xlsx](../../ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [PreferredSchemaVersion](../../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json).
+* Link to the reference value workbook for &rarr; [PreferredSchemaVersion.1.xlsx](../../ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--PreferredSchemaVersion:`|Code|Name|Alias|Description|MinimumKindVersion|PreferredKindVersion|MaximumKindVersion|IsPreferredMajorVersion|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

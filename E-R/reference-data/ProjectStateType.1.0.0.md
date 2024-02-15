@@ -11,7 +11,7 @@ The Project life cycle state from planning to completion.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [ProjectStateType.1.0.0.xlsx](../../ReferenceValues/Published/ProjectStateType.1.0.0.xlsx)
+* Reference value workbook [ProjectStateType.1.xlsx](../../ReferenceValues/Published/ProjectStateType.1.xlsx)
 * Link to &rarr; [Authoring Schema ProjectStateType.1.0.0.json](../../Authoring/reference-data/ProjectStateType.1.0.0.json)
 * Link to &rarr; [Generated Schema ProjectStateType.1.0.0.json](../../Generated/reference-data/ProjectStateType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ProjectStateType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ProjectStateType.1.0.0.json)
@@ -118,13 +118,13 @@ The Project life cycle state from planning to completion.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ProjectStateType.1.0.0
+# Reference Values for ProjectStateType
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 8 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ProjectStateType](../../ReferenceValues/Manifests/reference-data/LOCAL/ProjectStateType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ProjectStateType.1.0.0.xlsx](../../ReferenceValues/Published/ProjectStateType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ProjectStateType](../../ReferenceValues/Manifests/reference-data/LOCAL/ProjectStateType.1.json).
+* Link to the reference value workbook for &rarr; [ProjectStateType.1.xlsx](../../ReferenceValues/Published/ProjectStateType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ProjectStateType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ Used to describe the type of tubular component connections.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [TubularComponentConnectionType.1.0.0.xlsx](../../ReferenceValues/Published/TubularComponentConnectionType.1.0.0.xlsx)
+* Reference value workbook [TubularComponentConnectionType.1.xlsx](../../ReferenceValues/Published/TubularComponentConnectionType.1.xlsx)
 * Link to &rarr; [Authoring Schema TubularComponentConnectionType.1.0.0.json](../../Authoring/reference-data/TubularComponentConnectionType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularComponentConnectionType.1.0.0.json](../../Generated/reference-data/TubularComponentConnectionType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource TubularComponentConnectionType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/TubularComponentConnectionType.1.0.0.json)
@@ -118,13 +118,13 @@ Used to describe the type of tubular component connections.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for TubularComponentConnectionType.1.0.0
+# Reference Values for TubularComponentConnectionType
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 10 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [TubularComponentConnectionType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentConnectionType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [TubularComponentConnectionType.1.0.0.xlsx](../../ReferenceValues/Published/TubularComponentConnectionType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [TubularComponentConnectionType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentConnectionType.1.json).
+* Link to the reference value workbook for &rarr; [TubularComponentConnectionType.1.xlsx](../../ReferenceValues/Published/TubularComponentConnectionType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--TubularComponentConnectionType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

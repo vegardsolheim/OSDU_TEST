@@ -118,14 +118,13 @@ The level of confidence that the spatial feature is correctly located.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for QualitativeSpatialAccuracyType.1.0.0
+# Reference Values for QualitativeSpatialAccuracyType
 
 * Status: Published by PPDM
 * Governance: LOCAL, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Spatial error**", PPDM List Name "**Qualitative Spatial Accuracy Type**", PPDM Table Name "**R_COORD_QUALITY**"
-  * [PPDM Association "Qualitative_Spatial_Accuracy_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Qualitative_Spatial_Accuracy_Type)
 * The table below shows all 5 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [QualitativeSpatialAccuracyType](../../ReferenceValues/Manifests/reference-data/LOCAL/QualitativeSpatialAccuracyType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [QualitativeSpatialAccuracyType](../../ReferenceValues/Manifests/reference-data/LOCAL/QualitativeSpatialAccuracyType.1.json).
 
 |`id` with prefix `namespace:reference-data--QualitativeSpatialAccuracyType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

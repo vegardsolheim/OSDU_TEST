@@ -11,7 +11,7 @@ A reservoir trapping mechanism refers to the geological processes and conditions
 * First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [ReservoirTrappingMechanismType.1.0.0.xlsx](../../ReferenceValues/Authoring/ReservoirTrappingMechanismType.1.0.0.xlsx)
+* Reference value workbook [ReservoirTrappingMechanismType.1.xlsx](../../ReferenceValues/Authoring/ReservoirTrappingMechanismType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-ReservoirTrappingMechanismType.1.0.0.xlsx](../../Proposals/reference-data/schema-ReservoirTrappingMechanismType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirTrappingMechanismType.1.0.0.json](../../Authoring/reference-data/ReservoirTrappingMechanismType.1.0.0.json)
 * Link to &rarr; [Generated Schema ReservoirTrappingMechanismType.1.0.0.json](../../Generated/reference-data/ReservoirTrappingMechanismType.1.0.0.json)
@@ -128,13 +128,13 @@ A reservoir trapping mechanism refers to the geological processes and conditions
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ReservoirTrappingMechanismType.1.0.0
+# Reference Values for ReservoirTrappingMechanismType
 
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ReservoirTrappingMechanismType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirTrappingMechanismType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ReservoirTrappingMechanismType.1.0.0.xlsx](../../ReferenceValues/Authoring/ReservoirTrappingMechanismType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ReservoirTrappingMechanismType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirTrappingMechanismType.1.json).
+* Link to the reference value workbook for &rarr; [ReservoirTrappingMechanismType.1.xlsx](../../ReferenceValues/Authoring/ReservoirTrappingMechanismType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ReservoirTrappingMechanismType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

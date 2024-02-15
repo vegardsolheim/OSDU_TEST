@@ -11,6 +11,7 @@ Generic reference object quality rule
 * First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
+* Reference value workbook [QualityDataRule.1.xlsx](../../ReferenceValues/Published/QualityDataRule.1.xlsx)
 * **Superseded by** &rarr; [`osdu:wks:reference-data--QualityDataRule:1.1.1`](QualityDataRule.1.1.1.md)
 * **Migration Guide (M19)** [`osdu:wks:reference-data--QualityDataRule:1.1.0` &rarr; `osdu:wks:reference-data--QualityDataRule:1.1.1`](../../Guides/MigrationGuides/M19/reference-data--QualityDataRule.1.1.0.md)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--QualityDataRule:1.0.0` &rarr; `osdu:wks:reference-data--QualityDataRule:1.1.0`](../../Guides/MigrationGuides/M12/QualityDataRule.1.0.0.md)
@@ -139,14 +140,14 @@ Generic reference object quality rule
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for QualityDataRule.1.1.1
+# Reference Values for QualityDataRule
 
-* **Note:** The example records refer to a newer schema version QualityDataRule.1.1.1.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--QualityDataRule:1.1.1`.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 24 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [QualityDataRule](../../ReferenceValues/Manifests/reference-data/LOCAL/QualityDataRule.1.1.1.json).
-* Link to the reference value workbook for &rarr; [QualityDataRule.1.1.1.xlsx](../../ReferenceValues/Published/QualityDataRule.1.1.1.xlsx).
+* Link to the full reference value manifest for &rarr; [QualityDataRule](../../ReferenceValues/Manifests/reference-data/LOCAL/QualityDataRule.1.json).
+* Link to the reference value workbook for &rarr; [QualityDataRule.1.xlsx](../../ReferenceValues/Published/QualityDataRule.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--QualityDataRule:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|AttributionPublication|DataRuleCreatedBy|DataRuleStatement|DataRuleStatus|ExternalRuleID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

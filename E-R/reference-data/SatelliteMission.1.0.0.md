@@ -11,7 +11,7 @@ The reference value type defining the satellite mission and the operational peri
 * First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [SatelliteMission.1.0.0.xlsx](../../ReferenceValues/Published/SatelliteMission.1.0.0.xlsx)
+* Reference value workbook [SatelliteMission.1.xlsx](../../ReferenceValues/Published/SatelliteMission.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SatelliteMission.1.0.0.xlsx](../../Proposals/reference-data/schema-SatelliteMission.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SatelliteMission.1.0.0.json](../../Authoring/reference-data/SatelliteMission.1.0.0.json)
 * Link to &rarr; [Generated Schema SatelliteMission.1.0.0.json](../../Generated/reference-data/SatelliteMission.1.0.0.json)
@@ -131,13 +131,13 @@ The reference value type defining the satellite mission and the operational peri
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SatelliteMission.1.0.0
+# Reference Values for SatelliteMission
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 11 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SatelliteMission](../../ReferenceValues/Manifests/reference-data/LOCAL/SatelliteMission.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SatelliteMission.1.0.0.xlsx](../../ReferenceValues/Published/SatelliteMission.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SatelliteMission](../../ReferenceValues/Manifests/reference-data/LOCAL/SatelliteMission.1.json).
+* Link to the reference value workbook for &rarr; [SatelliteMission.1.xlsx](../../ReferenceValues/Published/SatelliteMission.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SatelliteMission:`|Code|Name|Alias|Description|OperationalPeriod|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -118,14 +118,13 @@ A representation of some or all of an original product adapted to a purpose.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ArtefactRole.1.0.0
+# Reference Values for ArtefactRole
 
 * Status: Published by PPDM
 * Governance: LOCAL, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Artefact Type. Artifact is the alternate spelling esp. N. America**", PPDM List Name "**Artefact Role**"
-  * [PPDM Association "Artefact_Role" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Artefact_Role)
 * The table below shows all 16 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ArtefactRole](../../ReferenceValues/Manifests/reference-data/LOCAL/ArtefactRole.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [ArtefactRole](../../ReferenceValues/Manifests/reference-data/LOCAL/ArtefactRole.1.json).
 
 |`id` with prefix `namespace:reference-data--ArtefactRole:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

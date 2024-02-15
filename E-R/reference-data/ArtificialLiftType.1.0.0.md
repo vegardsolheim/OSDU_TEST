@@ -11,7 +11,7 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [ArtificialLiftType.1.0.0.xlsx](../../ReferenceValues/Published/ArtificialLiftType.1.0.0.xlsx)
+* Reference value workbook [ArtificialLiftType.1.xlsx](../../ReferenceValues/Published/ArtificialLiftType.1.xlsx)
 * Link to &rarr; [Authoring Schema ArtificialLiftType.1.0.0.json](../../Authoring/reference-data/ArtificialLiftType.1.0.0.json)
 * Link to &rarr; [Generated Schema ArtificialLiftType.1.0.0.json](../../Generated/reference-data/ArtificialLiftType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ArtificialLiftType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ArtificialLiftType.1.0.0.json)
@@ -118,13 +118,13 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ArtificialLiftType.1.0.0
+# Reference Values for ArtificialLiftType
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ArtificialLiftType](../../ReferenceValues/Manifests/reference-data/LOCAL/ArtificialLiftType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ArtificialLiftType.1.0.0.xlsx](../../ReferenceValues/Published/ArtificialLiftType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ArtificialLiftType](../../ReferenceValues/Manifests/reference-data/LOCAL/ArtificialLiftType.1.json).
+* Link to the reference value workbook for &rarr; [ArtificialLiftType.1.xlsx](../../ReferenceValues/Published/ArtificialLiftType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ArtificialLiftType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|Comment|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

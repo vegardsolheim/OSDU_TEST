@@ -11,7 +11,7 @@ Describes the interim or final stages of movement, or use, of product within the
 * First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [DispositionType.1.0.0.xlsx](../../ReferenceValues/Authoring/DispositionType.1.0.0.xlsx)
+* Reference value workbook [DispositionType.1.xlsx](../../ReferenceValues/Authoring/DispositionType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-DispositionType.1.0.0.xlsx](../../Proposals/reference-data/schema-DispositionType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DispositionType.1.0.0.json](../../Authoring/reference-data/DispositionType.1.0.0.json)
 * Link to &rarr; [Generated Schema DispositionType.1.0.0.json](../../Generated/reference-data/DispositionType.1.0.0.json)
@@ -128,13 +128,13 @@ Describes the interim or final stages of movement, or use, of product within the
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DispositionType.1.0.0
+# Reference Values for DispositionType
 
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 13 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DispositionType](../../ReferenceValues/Manifests/reference-data/OPEN/DispositionType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DispositionType.1.0.0.xlsx](../../ReferenceValues/Authoring/DispositionType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DispositionType](../../ReferenceValues/Manifests/reference-data/OPEN/DispositionType.1.json).
+* Link to the reference value workbook for &rarr; [DispositionType.1.xlsx](../../ReferenceValues/Authoring/DispositionType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DispositionType:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

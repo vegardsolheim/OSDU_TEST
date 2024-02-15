@@ -11,7 +11,7 @@ A status attribute of the Cement plug (whether it is installed in place or has s
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementPlugStatusType.1.0.0.xlsx](../../ReferenceValues/Published/CementPlugStatusType.1.0.0.xlsx)
+* Reference value workbook [CementPlugStatusType.1.xlsx](../../ReferenceValues/Published/CementPlugStatusType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementPlugStatusType.1.0.0.xlsx](../../Proposals/reference-data/schema-CementPlugStatusType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementPlugStatusType.1.0.0.json](../../Authoring/reference-data/CementPlugStatusType.1.0.0.json)
 * Link to &rarr; [Generated Schema CementPlugStatusType.1.0.0.json](../../Generated/reference-data/CementPlugStatusType.1.0.0.json)
@@ -128,13 +128,13 @@ A status attribute of the Cement plug (whether it is installed in place or has s
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CementPlugStatusType.1.0.0
+# Reference Values for CementPlugStatusType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CementPlugStatusType](../../ReferenceValues/Manifests/reference-data/OPEN/CementPlugStatusType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementPlugStatusType.1.0.0.xlsx](../../ReferenceValues/Published/CementPlugStatusType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [CementPlugStatusType](../../ReferenceValues/Manifests/reference-data/OPEN/CementPlugStatusType.1.json).
+* Link to the reference value workbook for &rarr; [CementPlugStatusType.1.xlsx](../../ReferenceValues/Published/CementPlugStatusType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementPlugStatusType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

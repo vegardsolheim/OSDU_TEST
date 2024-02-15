@@ -11,7 +11,7 @@ The type of authority given to a business associate, often an employee of a comp
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [AuthorityType.1.0.0.xlsx](../../ReferenceValues/Authoring/AuthorityType.1.0.0.xlsx)
+* Reference value workbook [AuthorityType.1.xlsx](../../ReferenceValues/Authoring/AuthorityType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-AuthorityType.1.0.0.xlsx](../../Proposals/reference-data/schema-AuthorityType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AuthorityType.1.0.0.json](../../Authoring/reference-data/AuthorityType.1.0.0.json)
 * Link to &rarr; [Generated Schema AuthorityType.1.0.0.json](../../Generated/reference-data/AuthorityType.1.0.0.json)
@@ -128,13 +128,13 @@ The type of authority given to a business associate, often an employee of a comp
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for AuthorityType.1.0.0
+# Reference Values for AuthorityType
 
 * Status: Authoring
 * Governance: LOCAL
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [AuthorityType](../../ReferenceValues/Manifests/reference-data/LOCAL/AuthorityType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [AuthorityType.1.0.0.xlsx](../../ReferenceValues/Authoring/AuthorityType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [AuthorityType](../../ReferenceValues/Manifests/reference-data/LOCAL/AuthorityType.1.json).
+* Link to the reference value workbook for &rarr; [AuthorityType.1.xlsx](../../ReferenceValues/Authoring/AuthorityType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--AuthorityType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

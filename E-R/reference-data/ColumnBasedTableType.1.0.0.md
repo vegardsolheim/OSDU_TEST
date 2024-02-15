@@ -11,6 +11,7 @@ ColumnBasedTableType holds the values for the various possible and non exhaustiv
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [ColumnBasedTableType.1.xlsx](../../ReferenceValues/Published/ColumnBasedTableType.1.xlsx)
 * **Superseded by** &rarr; [`osdu:wks:reference-data--ColumnBasedTableType:1.1.0`](ColumnBasedTableType.1.1.0.md)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--ColumnBasedTableType:1.0.0` &rarr; `osdu:wks:reference-data--ColumnBasedTableType:1.1.0`](../../Guides/MigrationGuides/M23.0/reference-data--ColumnBasedTableType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ColumnBasedTableType.1.0.0.xlsx](../../Proposals/reference-data/schema-ColumnBasedTableType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -151,14 +152,14 @@ ColumnBasedTableType holds the values for the various possible and non exhaustiv
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ColumnBasedTableType.1.1.0
+# Reference Values for ColumnBasedTableType
 
-* **Note:** The example records refer to a newer schema version ColumnBasedTableType.1.1.0.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--ColumnBasedTableType:1.1.0`.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ColumnBasedTableType](../../ReferenceValues/Manifests/reference-data/LOCAL/ColumnBasedTableType.1.1.0.json).
-* Link to the reference value workbook for &rarr; [ColumnBasedTableType.1.1.0.xlsx](../../ReferenceValues/Published/ColumnBasedTableType.1.1.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ColumnBasedTableType](../../ReferenceValues/Manifests/reference-data/LOCAL/ColumnBasedTableType.1.json).
+* Link to the reference value workbook for &rarr; [ColumnBasedTableType.1.xlsx](../../ReferenceValues/Published/ColumnBasedTableType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ColumnBasedTableType:`|Code|Name|Alias|Description|AttributionAuthority|Columns|KeyColumns|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

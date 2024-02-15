@@ -11,7 +11,7 @@ A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementJobType.1.0.0.xlsx](../../ReferenceValues/Published/CementJobType.1.0.0.xlsx)
+* Reference value workbook [CementJobType.1.xlsx](../../ReferenceValues/Published/CementJobType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementJobType.1.0.0.xlsx](../../Proposals/reference-data/schema-CementJobType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementJobType.1.0.0.json](../../Authoring/reference-data/CementJobType.1.0.0.json)
 * Link to &rarr; [Generated Schema CementJobType.1.0.0.json](../../Generated/reference-data/CementJobType.1.0.0.json)
@@ -128,13 +128,13 @@ A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CementJobType.1.0.0
+# Reference Values for CementJobType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CementJobType](../../ReferenceValues/Manifests/reference-data/OPEN/CementJobType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementJobType.1.0.0.xlsx](../../ReferenceValues/Published/CementJobType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [CementJobType](../../ReferenceValues/Manifests/reference-data/OPEN/CementJobType.1.json).
+* Link to the reference value workbook for &rarr; [CementJobType.1.xlsx](../../ReferenceValues/Published/CementJobType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementJobType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

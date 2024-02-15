@@ -11,7 +11,7 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [PetroleumSystemElementType.1.0.0.xlsx](../../ReferenceValues/Published/PetroleumSystemElementType.1.0.0.xlsx)
+* Reference value workbook [PetroleumSystemElementType.1.xlsx](../../ReferenceValues/Published/PetroleumSystemElementType.1.xlsx)
 * Link to &rarr; [Authoring Schema PetroleumSystemElementType.1.0.0.json](../../Authoring/reference-data/PetroleumSystemElementType.1.0.0.json)
 * Link to &rarr; [Generated Schema PetroleumSystemElementType.1.0.0.json](../../Generated/reference-data/PetroleumSystemElementType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource PetroleumSystemElementType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PetroleumSystemElementType.1.0.0.json)
@@ -118,13 +118,13 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PetroleumSystemElementType.1.0.0
+# Reference Values for PetroleumSystemElementType
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PetroleumSystemElementType](../../ReferenceValues/Manifests/reference-data/LOCAL/PetroleumSystemElementType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [PetroleumSystemElementType.1.0.0.xlsx](../../ReferenceValues/Published/PetroleumSystemElementType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [PetroleumSystemElementType](../../ReferenceValues/Manifests/reference-data/LOCAL/PetroleumSystemElementType.1.json).
+* Link to the reference value workbook for &rarr; [PetroleumSystemElementType.1.xlsx](../../ReferenceValues/Published/PetroleumSystemElementType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--PetroleumSystemElementType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

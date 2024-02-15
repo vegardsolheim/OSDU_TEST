@@ -11,6 +11,7 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [LogCurveType.1.xlsx](../../ReferenceValues/Published/LogCurveType.1.xlsx)
 * **Superseded by** &rarr; [`osdu:wks:reference-data--LogCurveType:1.1.0`](LogCurveType.1.1.0.md)
 * **Migration Guide (M10)** [`osdu:wks:reference-data--LogCurveType:1.0.0` &rarr; `osdu:wks:reference-data--LogCurveType:1.1.0`](../../Guides/MigrationGuides/M10/LogCurveType.1.0.0.md)
 * Link to &rarr; [Authoring Schema LogCurveType.1.0.0.json](../../Authoring/reference-data/LogCurveType.1.0.0.json)
@@ -119,14 +120,14 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for LogCurveType.1.1.0
+# Reference Values for LogCurveType
 
-* **Note:** The example records refer to a newer schema version LogCurveType.1.1.0.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--LogCurveType:1.1.0`.
 * Status: Published
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 42919 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [LogCurveType](../../ReferenceValues/Manifests/reference-data/LOCAL/LogCurveType.1.1.0.json).
-* Link to the reference value workbook for &rarr; [LogCurveType.1.1.0.xlsx](../../ReferenceValues/Published/LogCurveType.1.1.0.xlsx).
+* Link to the full reference value manifest for &rarr; [LogCurveType](../../ReferenceValues/Manifests/reference-data/LOCAL/LogCurveType.1.json).
+* Link to the reference value workbook for &rarr; [LogCurveType.1.xlsx](../../ReferenceValues/Published/LogCurveType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--LogCurveType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionRevision|AcquisitionCompanyID|PropertyType|UnitQuantityID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

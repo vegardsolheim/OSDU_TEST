@@ -11,7 +11,7 @@ These records build the catalog of OSDU JSON extensions tags, which are known to
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [OSDUJsonExtensions.1.0.0.xlsx](../../ReferenceValues/Published/OSDUJsonExtensions.1.0.0.xlsx)
+* Reference value workbook [OSDUJsonExtensions.1.xlsx](../../ReferenceValues/Published/OSDUJsonExtensions.1.xlsx)
 * **Migration Guide (M19)** [`osdu:wks:reference-data--OSDUJsonExtensions:1.0.0`](../../Guides/MigrationGuides/M19/reference-data--OSDUJsonExtensions.1.0.0.md)
 * Link to &rarr; [Authoring Schema OSDUJsonExtensions.1.0.0.json](../../Authoring/reference-data/OSDUJsonExtensions.1.0.0.json)
 * Link to &rarr; [Generated Schema OSDUJsonExtensions.1.0.0.json](../../Generated/reference-data/OSDUJsonExtensions.1.0.0.json)
@@ -119,13 +119,13 @@ These records build the catalog of OSDU JSON extensions tags, which are known to
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for OSDUJsonExtensions.1.0.0
+# Reference Values for OSDUJsonExtensions
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 19 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [OSDUJsonExtensions](../../ReferenceValues/Manifests/reference-data/FIXED/OSDUJsonExtensions.1.0.0.json).
-* Link to the reference value workbook for &rarr; [OSDUJsonExtensions.1.0.0.xlsx](../../ReferenceValues/Published/OSDUJsonExtensions.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [OSDUJsonExtensions](../../ReferenceValues/Manifests/reference-data/FIXED/OSDUJsonExtensions.1.json).
+* Link to the reference value workbook for &rarr; [OSDUJsonExtensions.1.xlsx](../../ReferenceValues/Published/OSDUJsonExtensions.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--OSDUJsonExtensions:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|NameAlias|InactiveIndicator|AttributionRevision|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

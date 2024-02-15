@@ -11,7 +11,7 @@ These services are specific to the license and its management.
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellLicenseServiceType.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseServiceType.1.0.0.xlsx)
+* Reference value workbook [WellLicenseServiceType.1.xlsx](../../ReferenceValues/Authoring/WellLicenseServiceType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellLicenseServiceType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLicenseServiceType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLicenseServiceType.1.0.0.json](../../Authoring/reference-data/WellLicenseServiceType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLicenseServiceType.1.0.0.json](../../Generated/reference-data/WellLicenseServiceType.1.0.0.json)
@@ -128,13 +128,13 @@ These services are specific to the license and its management.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellLicenseServiceType.1.0.0
+# Reference Values for WellLicenseServiceType
 
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellLicenseServiceType](../../ReferenceValues/Manifests/reference-data/OPEN/WellLicenseServiceType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WellLicenseServiceType.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseServiceType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [WellLicenseServiceType](../../ReferenceValues/Manifests/reference-data/OPEN/WellLicenseServiceType.1.json).
+* Link to the reference value workbook for &rarr; [WellLicenseServiceType.1.xlsx](../../ReferenceValues/Authoring/WellLicenseServiceType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellLicenseServiceType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

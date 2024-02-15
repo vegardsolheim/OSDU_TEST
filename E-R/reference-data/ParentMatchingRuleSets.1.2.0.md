@@ -11,7 +11,7 @@ Given a namespace, source and target schema kinds, provide matching rule sets to
 * First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: Platform Operators
 * Reference value type, governance model: LOCAL
-* Reference value workbook [ParentMatchingRuleSets.1.2.0.xlsx](../../ReferenceValues/Authoring/ParentMatchingRuleSets.1.2.0.xlsx)
+* Reference value workbook [ParentMatchingRuleSets.1.xlsx](../../ReferenceValues/Authoring/ParentMatchingRuleSets.1.xlsx)
 * **Migration Guide (M21)** [`osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0` &rarr; `osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0`](../../Guides/MigrationGuides/M21/reference-data--ParentMatchingRuleSets.1.1.0.md)
 * Link to &rarr; Proposal workbook [schema-ParentMatchingRuleSets.1.2.0.xlsx](../../Proposals/reference-data/schema-ParentMatchingRuleSets.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ParentMatchingRuleSets.1.2.0.json](../../Authoring/reference-data/ParentMatchingRuleSets.1.2.0.json)
@@ -147,13 +147,13 @@ Given a namespace, source and target schema kinds, provide matching rule sets to
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ParentMatchingRuleSets.1.2.0
+# Reference Values for ParentMatchingRuleSets
 
 * Status: Authoring
 * Governance: LOCAL
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ParentMatchingRuleSets](../../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.2.0.json).
-* Link to the reference value workbook for &rarr; [ParentMatchingRuleSets.1.2.0.xlsx](../../ReferenceValues/Authoring/ParentMatchingRuleSets.1.2.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ParentMatchingRuleSets](../../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.json).
+* Link to the reference value workbook for &rarr; [ParentMatchingRuleSets.1.xlsx](../../ReferenceValues/Authoring/ParentMatchingRuleSets.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ParentMatchingRuleSets:`|Code|Name|Alias|Description|NamespaceID|SourceKind|TargetKind|MatchingRuleSets|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ LogCurveMainFamily is the Geological Physical Quantity Measured - such as porosi
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [LogCurveMainFamily.1.0.0.xlsx](../../ReferenceValues/Published/LogCurveMainFamily.1.0.0.xlsx)
+* Reference value workbook [LogCurveMainFamily.1.xlsx](../../ReferenceValues/Published/LogCurveMainFamily.1.xlsx)
 * Link to &rarr; [Authoring Schema LogCurveMainFamily.1.0.0.json](../../Authoring/reference-data/LogCurveMainFamily.1.0.0.json)
 * Link to &rarr; [Generated Schema LogCurveMainFamily.1.0.0.json](../../Generated/reference-data/LogCurveMainFamily.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource LogCurveMainFamily.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/LogCurveMainFamily.1.0.0.json)
@@ -118,13 +118,13 @@ LogCurveMainFamily is the Geological Physical Quantity Measured - such as porosi
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for LogCurveMainFamily.1.0.0
+# Reference Values for LogCurveMainFamily
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 53 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [LogCurveMainFamily](../../ReferenceValues/Manifests/reference-data/LOCAL/LogCurveMainFamily.1.0.0.json).
-* Link to the reference value workbook for &rarr; [LogCurveMainFamily.1.0.0.xlsx](../../ReferenceValues/Published/LogCurveMainFamily.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [LogCurveMainFamily](../../ReferenceValues/Manifests/reference-data/LOCAL/LogCurveMainFamily.1.json).
+* Link to the reference value workbook for &rarr; [LogCurveMainFamily.1.xlsx](../../ReferenceValues/Published/LogCurveMainFamily.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--LogCurveMainFamily:`|Code|Name|Alias|Description|AttributionAuthority|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

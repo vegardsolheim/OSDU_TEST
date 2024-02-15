@@ -11,7 +11,7 @@ A two-level, hierarchical sample analysis classification combining a higher leve
 * First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SampleAnalysisType.1.0.0.xlsx](../../ReferenceValues/Published/SampleAnalysisType.1.0.0.xlsx)
+* Reference value workbook [SampleAnalysisType.1.xlsx](../../ReferenceValues/Published/SampleAnalysisType.1.xlsx)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--SampleAnalysisType:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--SampleAnalysisType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SampleAnalysisType.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleAnalysisType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleAnalysisType.1.0.0.json](../../Authoring/reference-data/SampleAnalysisType.1.0.0.json)
@@ -131,13 +131,13 @@ A two-level, hierarchical sample analysis classification combining a higher leve
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SampleAnalysisType.1.0.0
+# Reference Values for SampleAnalysisType
 
 * Status: Published
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 113 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SampleAnalysisType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SampleAnalysisType.1.0.0.xlsx](../../ReferenceValues/Published/SampleAnalysisType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SampleAnalysisType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisType.1.json).
+* Link to the reference value workbook for &rarr; [SampleAnalysisType.1.xlsx](../../ReferenceValues/Published/SampleAnalysisType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SampleAnalysisType:`|Code|Name|Alias|Description|FamilyID|SubFamilyID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

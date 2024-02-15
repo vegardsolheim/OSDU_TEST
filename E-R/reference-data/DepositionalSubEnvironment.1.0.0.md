@@ -11,7 +11,7 @@ DepositionalSubEnvironment describes a DepositionalEnvironment or a subset there
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [DepositionalSubEnvironment.1.0.0.xlsx](../../ReferenceValues/Published/DepositionalSubEnvironment.1.0.0.xlsx)
+* Reference value workbook [DepositionalSubEnvironment.1.xlsx](../../ReferenceValues/Published/DepositionalSubEnvironment.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-DepositionalSubEnvironment.1.0.0.xlsx](../../Proposals/reference-data/schema-DepositionalSubEnvironment.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DepositionalSubEnvironment.1.0.0.json](../../Authoring/reference-data/DepositionalSubEnvironment.1.0.0.json)
 * Link to &rarr; [Generated Schema DepositionalSubEnvironment.1.0.0.json](../../Generated/reference-data/DepositionalSubEnvironment.1.0.0.json)
@@ -129,13 +129,13 @@ DepositionalSubEnvironment describes a DepositionalEnvironment or a subset there
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DepositionalSubEnvironment.1.0.0
+# Reference Values for DepositionalSubEnvironment
 
 * Status: Published
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 111 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DepositionalSubEnvironment](../../ReferenceValues/Manifests/reference-data/OPEN/DepositionalSubEnvironment.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DepositionalSubEnvironment.1.0.0.xlsx](../../ReferenceValues/Published/DepositionalSubEnvironment.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DepositionalSubEnvironment](../../ReferenceValues/Manifests/reference-data/OPEN/DepositionalSubEnvironment.1.json).
+* Link to the reference value workbook for &rarr; [DepositionalSubEnvironment.1.xlsx](../../ReferenceValues/Published/DepositionalSubEnvironment.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DepositionalSubEnvironment:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|DepositionalGrossEnvironmentID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

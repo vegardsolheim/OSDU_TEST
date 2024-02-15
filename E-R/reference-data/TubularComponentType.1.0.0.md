@@ -11,6 +11,7 @@ Specifies the types of components that can be used in a tubular string. These ar
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [TubularComponentType.1.xlsx](../../ReferenceValues/Published/TubularComponentType.1.xlsx)
 * **Superseded by** &rarr; [`osdu:wks:reference-data--TubularComponentType:1.1.0`](TubularComponentType.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:reference-data--TubularComponentType:1.0.0` &rarr; `osdu:wks:reference-data--TubularComponentType:1.1.0`](../../Guides/MigrationGuides/M19/reference-data--TubularComponentType.1.0.0.md)
 * Link to &rarr; [Authoring Schema TubularComponentType.1.0.0.json](../../Authoring/reference-data/TubularComponentType.1.0.0.json)
@@ -119,14 +120,14 @@ Specifies the types of components that can be used in a tubular string. These ar
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for TubularComponentType.1.1.0
+# Reference Values for TubularComponentType
 
-* **Note:** The example records refer to a newer schema version TubularComponentType.1.1.0.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--TubularComponentType:1.1.0`.
 * Status: Published
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 207 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [TubularComponentType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentType.1.1.0.json).
-* Link to the reference value workbook for &rarr; [TubularComponentType.1.1.0.xlsx](../../ReferenceValues/Published/TubularComponentType.1.1.0.xlsx).
+* Link to the full reference value manifest for &rarr; [TubularComponentType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentType.1.json).
+* Link to the reference value workbook for &rarr; [TubularComponentType.1.xlsx](../../ReferenceValues/Published/TubularComponentType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--TubularComponentType:`|Code|Name|Alias|Description|SectionTypeID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -120,14 +120,13 @@ The method that is used to make the seismic picks.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SeismicPickingType.1.0.1
+# Reference Values for SeismicPickingType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Seismic Pick Technique**", PPDM Alias/Alternate Name "**Seismic Picking Type**", PPDM List Name "**Seismic Picking Method**", PPDM Table Name "**R_SEIS_PICK_METHOD**"
-  * [PPDM Association "Seismic_Picking_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Picking_Method)
 * The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SeismicPickingType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicPickingType.1.0.1.json).
+* Link to the full reference value manifest for &rarr; [SeismicPickingType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicPickingType.1.json).
 
 |`id` with prefix `namespace:reference-data--SeismicPickingType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

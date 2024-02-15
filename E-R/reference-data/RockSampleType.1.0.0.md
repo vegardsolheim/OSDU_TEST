@@ -11,7 +11,7 @@ The classification of rock samples.
 * First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [RockSampleType.1.0.0.xlsx](../../ReferenceValues/Published/RockSampleType.1.0.0.xlsx)
+* Reference value workbook [RockSampleType.1.xlsx](../../ReferenceValues/Published/RockSampleType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-RockSampleType.1.0.0.xlsx](../../Proposals/reference-data/schema-RockSampleType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RockSampleType.1.0.0.json](../../Authoring/reference-data/RockSampleType.1.0.0.json)
 * Link to &rarr; [Generated Schema RockSampleType.1.0.0.json](../../Generated/reference-data/RockSampleType.1.0.0.json)
@@ -128,13 +128,13 @@ The classification of rock samples.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for RockSampleType.1.0.0
+# Reference Values for RockSampleType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 25 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [RockSampleType](../../ReferenceValues/Manifests/reference-data/OPEN/RockSampleType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [RockSampleType.1.0.0.xlsx](../../ReferenceValues/Published/RockSampleType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [RockSampleType](../../ReferenceValues/Manifests/reference-data/OPEN/RockSampleType.1.json).
+* Link to the reference value workbook for &rarr; [RockSampleType.1.xlsx](../../ReferenceValues/Published/RockSampleType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--RockSampleType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

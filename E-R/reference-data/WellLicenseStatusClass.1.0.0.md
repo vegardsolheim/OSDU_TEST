@@ -11,7 +11,7 @@ Status often serves as a shortcut to summarize information derived from one or m
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellLicenseStatusClass.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseStatusClass.1.0.0.xlsx)
+* Reference value workbook [WellLicenseStatusClass.1.xlsx](../../ReferenceValues/Authoring/WellLicenseStatusClass.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellLicenseStatusClass.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLicenseStatusClass.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLicenseStatusClass.1.0.0.json](../../Authoring/reference-data/WellLicenseStatusClass.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLicenseStatusClass.1.0.0.json](../../Generated/reference-data/WellLicenseStatusClass.1.0.0.json)
@@ -128,13 +128,13 @@ Status often serves as a shortcut to summarize information derived from one or m
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellLicenseStatusClass.1.0.0
+# Reference Values for WellLicenseStatusClass
 
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellLicenseStatusClass](../../ReferenceValues/Manifests/reference-data/OPEN/WellLicenseStatusClass.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WellLicenseStatusClass.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseStatusClass.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [WellLicenseStatusClass](../../ReferenceValues/Manifests/reference-data/OPEN/WellLicenseStatusClass.1.json).
+* Link to the reference value workbook for &rarr; [WellLicenseStatusClass.1.xlsx](../../ReferenceValues/Authoring/WellLicenseStatusClass.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellLicenseStatusClass:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ The list of substances, certified by the manufacturer, that the sample container
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SampleContainerServiceType.1.0.0.xlsx](../../ReferenceValues/Published/SampleContainerServiceType.1.0.0.xlsx)
+* Reference value workbook [SampleContainerServiceType.1.xlsx](../../ReferenceValues/Published/SampleContainerServiceType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SampleContainerServiceType.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleContainerServiceType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleContainerServiceType.1.0.0.json](../../Authoring/reference-data/SampleContainerServiceType.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleContainerServiceType.1.0.0.json](../../Generated/reference-data/SampleContainerServiceType.1.0.0.json)
@@ -128,13 +128,13 @@ The list of substances, certified by the manufacturer, that the sample container
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SampleContainerServiceType.1.0.0
+# Reference Values for SampleContainerServiceType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SampleContainerServiceType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleContainerServiceType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SampleContainerServiceType.1.0.0.xlsx](../../ReferenceValues/Published/SampleContainerServiceType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SampleContainerServiceType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleContainerServiceType.1.json).
+* Link to the reference value workbook for &rarr; [SampleContainerServiceType.1.xlsx](../../ReferenceValues/Published/SampleContainerServiceType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SampleContainerServiceType:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

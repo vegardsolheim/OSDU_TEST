@@ -11,7 +11,7 @@ Used to describe the type of schema formats.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: OPEN
-* Reference value workbook [SchemaFormatType.1.0.0.xlsx](../../ReferenceValues/Published/SchemaFormatType.1.0.0.xlsx)
+* Reference value workbook [SchemaFormatType.1.xlsx](../../ReferenceValues/Published/SchemaFormatType.1.xlsx)
 * Link to &rarr; [Authoring Schema SchemaFormatType.1.0.0.json](../../Authoring/reference-data/SchemaFormatType.1.0.0.json)
 * Link to &rarr; [Generated Schema SchemaFormatType.1.0.0.json](../../Generated/reference-data/SchemaFormatType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SchemaFormatType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SchemaFormatType.1.0.0.json)
@@ -118,13 +118,13 @@ Used to describe the type of schema formats.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SchemaFormatType.1.0.0
+# Reference Values for SchemaFormatType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 19 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SchemaFormatType](../../ReferenceValues/Manifests/reference-data/OPEN/SchemaFormatType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SchemaFormatType.1.0.0.xlsx](../../ReferenceValues/Published/SchemaFormatType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SchemaFormatType](../../ReferenceValues/Manifests/reference-data/OPEN/SchemaFormatType.1.json).
+* Link to the reference value workbook for &rarr; [SchemaFormatType.1.xlsx](../../ReferenceValues/Published/SchemaFormatType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SchemaFormatType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|AttributionRevision|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

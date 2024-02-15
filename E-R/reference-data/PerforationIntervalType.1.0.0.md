@@ -11,7 +11,7 @@ The method type used during the perforation of an interval.
 * First deployed with milestone M13, tag v0.16.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [PerforationIntervalType.1.0.0.xlsx](../../ReferenceValues/Published/PerforationIntervalType.1.0.0.xlsx)
+* Reference value workbook [PerforationIntervalType.1.xlsx](../../ReferenceValues/Published/PerforationIntervalType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-PerforationIntervalType.1.0.0.xlsx](../../Proposals/reference-data/schema-PerforationIntervalType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PerforationIntervalType.1.0.0.json](../../Authoring/reference-data/PerforationIntervalType.1.0.0.json)
 * Link to &rarr; [Generated Schema PerforationIntervalType.1.0.0.json](../../Generated/reference-data/PerforationIntervalType.1.0.0.json)
@@ -128,13 +128,13 @@ The method type used during the perforation of an interval.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PerforationIntervalType.1.0.0
+# Reference Values for PerforationIntervalType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PerforationIntervalType](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationIntervalType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [PerforationIntervalType.1.0.0.xlsx](../../ReferenceValues/Published/PerforationIntervalType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [PerforationIntervalType](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationIntervalType.1.json).
+* Link to the reference value workbook for &rarr; [PerforationIntervalType.1.xlsx](../../ReferenceValues/Published/PerforationIntervalType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--PerforationIntervalType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

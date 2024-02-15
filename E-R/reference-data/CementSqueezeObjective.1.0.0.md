@@ -11,7 +11,7 @@ Cement Squeeze Objective - Defines the objective of the Cement Squeeze job.
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementSqueezeObjective.1.0.0.xlsx](../../ReferenceValues/Published/CementSqueezeObjective.1.0.0.xlsx)
+* Reference value workbook [CementSqueezeObjective.1.xlsx](../../ReferenceValues/Published/CementSqueezeObjective.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementSqueezeObjective.1.0.0.xlsx](../../Proposals/reference-data/schema-CementSqueezeObjective.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementSqueezeObjective.1.0.0.json](../../Authoring/reference-data/CementSqueezeObjective.1.0.0.json)
 * Link to &rarr; [Generated Schema CementSqueezeObjective.1.0.0.json](../../Generated/reference-data/CementSqueezeObjective.1.0.0.json)
@@ -128,13 +128,13 @@ Cement Squeeze Objective - Defines the objective of the Cement Squeeze job.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CementSqueezeObjective.1.0.0
+# Reference Values for CementSqueezeObjective
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CementSqueezeObjective](../../ReferenceValues/Manifests/reference-data/OPEN/CementSqueezeObjective.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementSqueezeObjective.1.0.0.xlsx](../../ReferenceValues/Published/CementSqueezeObjective.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [CementSqueezeObjective](../../ReferenceValues/Manifests/reference-data/OPEN/CementSqueezeObjective.1.json).
+* Link to the reference value workbook for &rarr; [CementSqueezeObjective.1.xlsx](../../ReferenceValues/Published/CementSqueezeObjective.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementSqueezeObjective:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ Isolated interval zone access mechanism, for example, Abrasive Jet, Casing Deplo
 * First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx](../../ReferenceValues/Published/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx)
+* Reference value workbook [IsolatedIntervalZoneAccessMechanism.1.xlsx](../../ReferenceValues/Published/IsolatedIntervalZoneAccessMechanism.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx](../../Proposals/reference-data/schema-IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema IsolatedIntervalZoneAccessMechanism.1.0.0.json](../../Authoring/reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.json)
 * Link to &rarr; [Generated Schema IsolatedIntervalZoneAccessMechanism.1.0.0.json](../../Generated/reference-data/IsolatedIntervalZoneAccessMechanism.1.0.0.json)
@@ -128,13 +128,13 @@ Isolated interval zone access mechanism, for example, Abrasive Jet, Casing Deplo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for IsolatedIntervalZoneAccessMechanism.1.0.0
+# Reference Values for IsolatedIntervalZoneAccessMechanism
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [IsolatedIntervalZoneAccessMechanism](../../ReferenceValues/Manifests/reference-data/OPEN/IsolatedIntervalZoneAccessMechanism.1.0.0.json).
-* Link to the reference value workbook for &rarr; [IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx](../../ReferenceValues/Published/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [IsolatedIntervalZoneAccessMechanism](../../ReferenceValues/Manifests/reference-data/OPEN/IsolatedIntervalZoneAccessMechanism.1.json).
+* Link to the reference value workbook for &rarr; [IsolatedIntervalZoneAccessMechanism.1.xlsx](../../ReferenceValues/Published/IsolatedIntervalZoneAccessMechanism.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--IsolatedIntervalZoneAccessMechanism:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

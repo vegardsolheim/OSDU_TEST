@@ -11,7 +11,7 @@ Specifies the loss caused by this event, or the type of the down time event is P
 * First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [DownTimeType.1.0.0.xlsx](../../ReferenceValues/Authoring/DownTimeType.1.0.0.xlsx)
+* Reference value workbook [DownTimeType.1.xlsx](../../ReferenceValues/Authoring/DownTimeType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-DownTimeType.1.0.0.xlsx](../../Proposals/reference-data/schema-DownTimeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DownTimeType.1.0.0.json](../../Authoring/reference-data/DownTimeType.1.0.0.json)
 * Link to &rarr; [Generated Schema DownTimeType.1.0.0.json](../../Generated/reference-data/DownTimeType.1.0.0.json)
@@ -128,13 +128,13 @@ Specifies the loss caused by this event, or the type of the down time event is P
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DownTimeType.1.0.0
+# Reference Values for DownTimeType
 
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DownTimeType](../../ReferenceValues/Manifests/reference-data/OPEN/DownTimeType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DownTimeType.1.0.0.xlsx](../../ReferenceValues/Authoring/DownTimeType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DownTimeType](../../ReferenceValues/Manifests/reference-data/OPEN/DownTimeType.1.json).
+* Link to the reference value workbook for &rarr; [DownTimeType.1.xlsx](../../ReferenceValues/Authoring/DownTimeType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DownTimeType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

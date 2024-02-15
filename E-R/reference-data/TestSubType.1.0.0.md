@@ -11,7 +11,7 @@ Well Barrier Element test sub-types for the barrier component being tested such 
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
-* Reference value workbook [TestSubType.1.0.0.xlsx](../../ReferenceValues/Published/TestSubType.1.0.0.xlsx)
+* Reference value workbook [TestSubType.1.xlsx](../../ReferenceValues/Published/TestSubType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-TestSubType.1.0.0.xlsx](../../Proposals/reference-data/schema-TestSubType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TestSubType.1.0.0.json](../../Authoring/reference-data/TestSubType.1.0.0.json)
 * Link to &rarr; [Generated Schema TestSubType.1.0.0.json](../../Generated/reference-data/TestSubType.1.0.0.json)
@@ -128,13 +128,13 @@ Well Barrier Element test sub-types for the barrier component being tested such 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for TestSubType.1.0.0
+# Reference Values for TestSubType
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 48 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [TestSubType](../../ReferenceValues/Manifests/reference-data/FIXED/TestSubType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [TestSubType.1.0.0.xlsx](../../ReferenceValues/Published/TestSubType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [TestSubType](../../ReferenceValues/Manifests/reference-data/FIXED/TestSubType.1.json).
+* Link to the reference value workbook for &rarr; [TestSubType.1.xlsx](../../ReferenceValues/Published/TestSubType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--TestSubType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

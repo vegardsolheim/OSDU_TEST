@@ -11,7 +11,7 @@ The Deposition Geometry classification (corresponding to Energistics RESQML Depo
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU, Energistics
 * Reference value type, governance model: OPEN
-* Reference value workbook [DepositionGeometryType.1.0.0.xlsx](../../ReferenceValues/Published/DepositionGeometryType.1.0.0.xlsx)
+* Reference value workbook [DepositionGeometryType.1.xlsx](../../ReferenceValues/Published/DepositionGeometryType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-DepositionGeometryType.1.0.0.xlsx](../../Proposals/reference-data/schema-DepositionGeometryType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DepositionGeometryType.1.0.0.json](../../Authoring/reference-data/DepositionGeometryType.1.0.0.json)
 * Link to &rarr; [Generated Schema DepositionGeometryType.1.0.0.json](../../Generated/reference-data/DepositionGeometryType.1.0.0.json)
@@ -128,13 +128,13 @@ The Deposition Geometry classification (corresponding to Energistics RESQML Depo
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DepositionGeometryType.1.0.0
+# Reference Values for DepositionGeometryType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DepositionGeometryType](../../ReferenceValues/Manifests/reference-data/OPEN/DepositionGeometryType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DepositionGeometryType.1.0.0.xlsx](../../ReferenceValues/Published/DepositionGeometryType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DepositionGeometryType](../../ReferenceValues/Manifests/reference-data/OPEN/DepositionGeometryType.1.json).
+* Link to the reference value workbook for &rarr; [DepositionGeometryType.1.xlsx](../../ReferenceValues/Published/DepositionGeometryType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DepositionGeometryType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

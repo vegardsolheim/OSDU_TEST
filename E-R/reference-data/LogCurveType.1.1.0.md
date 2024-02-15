@@ -11,7 +11,7 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: Energistics
 * Reference value type, governance model: LOCAL
-* Reference value workbook [LogCurveType.1.1.0.xlsx](../../ReferenceValues/Published/LogCurveType.1.1.0.xlsx)
+* Reference value workbook [LogCurveType.1.xlsx](../../ReferenceValues/Published/LogCurveType.1.xlsx)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--LogCurveType:1.1.0`](../../Guides/MigrationGuides/M23.0/reference-data--LogCurveType.1.1.0.md)
 * **Migration Guide (M10)** [`osdu:wks:reference-data--LogCurveType:1.0.0` &rarr; `osdu:wks:reference-data--LogCurveType:1.1.0`](../../Guides/MigrationGuides/M10/LogCurveType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-LogCurveType.1.1.0.xlsx](../../Proposals/reference-data/schema-LogCurveType.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -135,13 +135,13 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for LogCurveType.1.1.0
+# Reference Values for LogCurveType
 
 * Status: Published
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 42919 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [LogCurveType](../../ReferenceValues/Manifests/reference-data/LOCAL/LogCurveType.1.1.0.json).
-* Link to the reference value workbook for &rarr; [LogCurveType.1.1.0.xlsx](../../ReferenceValues/Published/LogCurveType.1.1.0.xlsx).
+* Link to the full reference value manifest for &rarr; [LogCurveType](../../ReferenceValues/Manifests/reference-data/LOCAL/LogCurveType.1.json).
+* Link to the reference value workbook for &rarr; [LogCurveType.1.xlsx](../../ReferenceValues/Published/LogCurveType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--LogCurveType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionRevision|AcquisitionCompanyID|PropertyType|UnitQuantityID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

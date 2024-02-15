@@ -119,15 +119,14 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SeismicEnergySourceType.1.0.1
+# Reference Values for SeismicEnergySourceType
 
-* **Note:** The example records refer to a newer schema version SeismicEnergySourceType.1.0.1.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--SeismicEnergySourceType:1.0.1`.
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Energy Source Type**", PPDM Table Name "**R_SEIS_ENERGY_TYPE**"
-  * [PPDM Association "Seismic_Energy_Source_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Energy_Source_Type)
 * The table below shows all 23 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SeismicEnergySourceType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicEnergySourceType.1.0.1.json).
+* Link to the full reference value manifest for &rarr; [SeismicEnergySourceType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicEnergySourceType.1.json).
 
 |`id` with prefix `namespace:reference-data--SeismicEnergySourceType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|NameAlias|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

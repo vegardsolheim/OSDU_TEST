@@ -11,7 +11,7 @@ Descriptive terms for the quality and condition of fossils within a sample.
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [FossilPreservation.1.0.0.xlsx](../../ReferenceValues/Published/FossilPreservation.1.0.0.xlsx)
+* Reference value workbook [FossilPreservation.1.xlsx](../../ReferenceValues/Published/FossilPreservation.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-FossilPreservation.1.0.0.xlsx](../../Proposals/reference-data/schema-FossilPreservation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FossilPreservation.1.0.0.json](../../Authoring/reference-data/FossilPreservation.1.0.0.json)
 * Link to &rarr; [Generated Schema FossilPreservation.1.0.0.json](../../Generated/reference-data/FossilPreservation.1.0.0.json)
@@ -128,13 +128,13 @@ Descriptive terms for the quality and condition of fossils within a sample.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for FossilPreservation.1.0.0
+# Reference Values for FossilPreservation
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [FossilPreservation](../../ReferenceValues/Manifests/reference-data/OPEN/FossilPreservation.1.0.0.json).
-* Link to the reference value workbook for &rarr; [FossilPreservation.1.0.0.xlsx](../../ReferenceValues/Published/FossilPreservation.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [FossilPreservation](../../ReferenceValues/Manifests/reference-data/OPEN/FossilPreservation.1.json).
+* Link to the reference value workbook for &rarr; [FossilPreservation.1.xlsx](../../ReferenceValues/Published/FossilPreservation.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--FossilPreservation:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

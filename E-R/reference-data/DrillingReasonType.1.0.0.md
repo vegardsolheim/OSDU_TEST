@@ -11,7 +11,7 @@ Used to describe the type of drilling reasons.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [DrillingReasonType.1.0.0.xlsx](../../ReferenceValues/Published/DrillingReasonType.1.0.0.xlsx)
+* Reference value workbook [DrillingReasonType.1.xlsx](../../ReferenceValues/Published/DrillingReasonType.1.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--DrillingReasonType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--DrillingReasonType.1.0.0.md)
 * **Migration Guide (M15)** [`osdu:wks:reference-data--DrillingReasonType:1.0.0`](../../Guides/MigrationGuides/M15/DrillingReasonType.1.0.0.md)
 * Link to &rarr; [Authoring Schema DrillingReasonType.1.0.0.json](../../Authoring/reference-data/DrillingReasonType.1.0.0.json)
@@ -120,15 +120,14 @@ Used to describe the type of drilling reasons.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DrillingReasonType.1.0.0
+# Reference Values for DrillingReasonType
 
 * Status: Published
 * Governance: OPEN
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Drilling Reason Type**"
-  * [PPDM Association "" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=)
 * The table below shows all 8 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DrillingReasonType](../../ReferenceValues/Manifests/reference-data/OPEN/DrillingReasonType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DrillingReasonType.1.0.0.xlsx](../../ReferenceValues/Published/DrillingReasonType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DrillingReasonType](../../ReferenceValues/Manifests/reference-data/OPEN/DrillingReasonType.1.json).
+* Link to the reference value workbook for &rarr; [DrillingReasonType.1.xlsx](../../ReferenceValues/Published/DrillingReasonType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DrillingReasonType:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

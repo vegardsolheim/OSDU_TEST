@@ -11,7 +11,7 @@ Type of (pressure) test to determine the strength of the Cement surrounding the 
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementShoeTestType.1.0.0.xlsx](../../ReferenceValues/Published/CementShoeTestType.1.0.0.xlsx)
+* Reference value workbook [CementShoeTestType.1.xlsx](../../ReferenceValues/Published/CementShoeTestType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementShoeTestType.1.0.0.xlsx](../../Proposals/reference-data/schema-CementShoeTestType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementShoeTestType.1.0.0.json](../../Authoring/reference-data/CementShoeTestType.1.0.0.json)
 * Link to &rarr; [Generated Schema CementShoeTestType.1.0.0.json](../../Generated/reference-data/CementShoeTestType.1.0.0.json)
@@ -128,13 +128,13 @@ Type of (pressure) test to determine the strength of the Cement surrounding the 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CementShoeTestType.1.0.0
+# Reference Values for CementShoeTestType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CementShoeTestType](../../ReferenceValues/Manifests/reference-data/OPEN/CementShoeTestType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementShoeTestType.1.0.0.xlsx](../../ReferenceValues/Published/CementShoeTestType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [CementShoeTestType](../../ReferenceValues/Manifests/reference-data/OPEN/CementShoeTestType.1.json).
+* Link to the reference value workbook for &rarr; [CementShoeTestType.1.xlsx](../../ReferenceValues/Published/CementShoeTestType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementShoeTestType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

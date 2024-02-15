@@ -11,7 +11,7 @@ List of external component placement patterns which describe frequency of the eq
 * First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [TubularExtCompAttachPattern.1.0.0.xlsx](../../ReferenceValues/Published/TubularExtCompAttachPattern.1.0.0.xlsx)
+* Reference value workbook [TubularExtCompAttachPattern.1.xlsx](../../ReferenceValues/Published/TubularExtCompAttachPattern.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-TubularExtCompAttachPattern.1.0.0.xlsx](../../Proposals/reference-data/schema-TubularExtCompAttachPattern.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularExtCompAttachPattern.1.0.0.json](../../Authoring/reference-data/TubularExtCompAttachPattern.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularExtCompAttachPattern.1.0.0.json](../../Generated/reference-data/TubularExtCompAttachPattern.1.0.0.json)
@@ -128,13 +128,13 @@ List of external component placement patterns which describe frequency of the eq
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for TubularExtCompAttachPattern.1.0.0
+# Reference Values for TubularExtCompAttachPattern
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 13 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [TubularExtCompAttachPattern](../../ReferenceValues/Manifests/reference-data/OPEN/TubularExtCompAttachPattern.1.0.0.json).
-* Link to the reference value workbook for &rarr; [TubularExtCompAttachPattern.1.0.0.xlsx](../../ReferenceValues/Published/TubularExtCompAttachPattern.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [TubularExtCompAttachPattern](../../ReferenceValues/Manifests/reference-data/OPEN/TubularExtCompAttachPattern.1.json).
+* Link to the reference value workbook for &rarr; [TubularExtCompAttachPattern.1.xlsx](../../ReferenceValues/Published/TubularExtCompAttachPattern.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--TubularExtCompAttachPattern:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

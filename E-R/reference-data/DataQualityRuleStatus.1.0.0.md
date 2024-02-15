@@ -11,7 +11,7 @@ The status of a DataQualityRule in assessments controlling whether or not the ru
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [DataQualityRuleStatus.1.0.0.xlsx](../../ReferenceValues/Published/DataQualityRuleStatus.1.0.0.xlsx)
+* Reference value workbook [DataQualityRuleStatus.1.xlsx](../../ReferenceValues/Published/DataQualityRuleStatus.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-DataQualityRuleStatus.1.0.0.xlsx](../../Proposals/reference-data/schema-DataQualityRuleStatus.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DataQualityRuleStatus.1.0.0.json](../../Authoring/reference-data/DataQualityRuleStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema DataQualityRuleStatus.1.0.0.json](../../Generated/reference-data/DataQualityRuleStatus.1.0.0.json)
@@ -128,13 +128,13 @@ The status of a DataQualityRule in assessments controlling whether or not the ru
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DataQualityRuleStatus.1.0.0
+# Reference Values for DataQualityRuleStatus
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DataQualityRuleStatus](../../ReferenceValues/Manifests/reference-data/FIXED/DataQualityRuleStatus.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DataQualityRuleStatus.1.0.0.xlsx](../../ReferenceValues/Published/DataQualityRuleStatus.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DataQualityRuleStatus](../../ReferenceValues/Manifests/reference-data/FIXED/DataQualityRuleStatus.1.json).
+* Link to the reference value workbook for &rarr; [DataQualityRuleStatus.1.xlsx](../../ReferenceValues/Published/DataQualityRuleStatus.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DataQualityRuleStatus:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

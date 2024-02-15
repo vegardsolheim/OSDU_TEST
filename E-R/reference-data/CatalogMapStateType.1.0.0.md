@@ -11,7 +11,7 @@ A qualification of a mapping between catalog items. Mappings can be between 'ide
 * First deployed with milestone M11, tag v0.14.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [CatalogMapStateType.1.0.0.xlsx](../../ReferenceValues/Published/CatalogMapStateType.1.0.0.xlsx)
+* Reference value workbook [CatalogMapStateType.1.xlsx](../../ReferenceValues/Published/CatalogMapStateType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-CatalogMapStateType.1.0.0.xlsx](../../Proposals/reference-data/schema-CatalogMapStateType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CatalogMapStateType.1.0.0.json](../../Authoring/reference-data/CatalogMapStateType.1.0.0.json)
 * Link to &rarr; [Generated Schema CatalogMapStateType.1.0.0.json](../../Generated/reference-data/CatalogMapStateType.1.0.0.json)
@@ -129,13 +129,13 @@ A qualification of a mapping between catalog items. Mappings can be between 'ide
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CatalogMapStateType.1.0.0
+# Reference Values for CatalogMapStateType
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CatalogMapStateType](../../ReferenceValues/Manifests/reference-data/FIXED/CatalogMapStateType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CatalogMapStateType.1.0.0.xlsx](../../ReferenceValues/Published/CatalogMapStateType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [CatalogMapStateType](../../ReferenceValues/Manifests/reference-data/FIXED/CatalogMapStateType.1.json).
+* Link to the reference value workbook for &rarr; [CatalogMapStateType.1.xlsx](../../ReferenceValues/Published/CatalogMapStateType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CatalogMapStateType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

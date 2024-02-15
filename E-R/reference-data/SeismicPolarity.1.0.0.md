@@ -11,7 +11,7 @@ Seismic polarity describes the appearance of the seismic response to an isolated
 * First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: SEG
 * Reference value type, governance model: FIXED
-* Reference value workbook [SeismicPolarity.1.0.0.xlsx](../../ReferenceValues/Published/SeismicPolarity.1.0.0.xlsx)
+* Reference value workbook [SeismicPolarity.1.xlsx](../../ReferenceValues/Published/SeismicPolarity.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SeismicPolarity.1.0.0.xlsx](../../Proposals/reference-data/schema-SeismicPolarity.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicPolarity.1.0.0.json](../../Authoring/reference-data/SeismicPolarity.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicPolarity.1.0.0.json](../../Generated/reference-data/SeismicPolarity.1.0.0.json)
@@ -128,13 +128,13 @@ Seismic polarity describes the appearance of the seismic response to an isolated
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SeismicPolarity.1.0.0
+# Reference Values for SeismicPolarity
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SeismicPolarity](../../ReferenceValues/Manifests/reference-data/FIXED/SeismicPolarity.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SeismicPolarity.1.0.0.xlsx](../../ReferenceValues/Published/SeismicPolarity.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SeismicPolarity](../../ReferenceValues/Manifests/reference-data/FIXED/SeismicPolarity.1.json).
+* Link to the reference value workbook for &rarr; [SeismicPolarity.1.xlsx](../../ReferenceValues/Published/SeismicPolarity.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicPolarity:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

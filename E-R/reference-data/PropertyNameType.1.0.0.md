@@ -11,7 +11,7 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [PropertyNameType.1.0.0.xlsx](../../ReferenceValues/Published/PropertyNameType.1.0.0.xlsx)
+* Reference value workbook [PropertyNameType.1.xlsx](../../ReferenceValues/Published/PropertyNameType.1.xlsx)
 * Link to &rarr; [Authoring Schema PropertyNameType.1.0.0.json](../../Authoring/reference-data/PropertyNameType.1.0.0.json)
 * Link to &rarr; [Generated Schema PropertyNameType.1.0.0.json](../../Generated/reference-data/PropertyNameType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource PropertyNameType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PropertyNameType.1.0.0.json)
@@ -118,13 +118,13 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PropertyNameType.1.0.0
+# Reference Values for PropertyNameType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PropertyNameType](../../ReferenceValues/Manifests/reference-data/OPEN/PropertyNameType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [PropertyNameType.1.0.0.xlsx](../../ReferenceValues/Published/PropertyNameType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [PropertyNameType](../../ReferenceValues/Manifests/reference-data/OPEN/PropertyNameType.1.json).
+* Link to the reference value workbook for &rarr; [PropertyNameType.1.xlsx](../../ReferenceValues/Published/PropertyNameType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--PropertyNameType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ The type of condition applied to the well license, such as flaring rate, venting
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellLicenseConditionType.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseConditionType.1.0.0.xlsx)
+* Reference value workbook [WellLicenseConditionType.1.xlsx](../../ReferenceValues/Authoring/WellLicenseConditionType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellLicenseConditionType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLicenseConditionType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLicenseConditionType.1.0.0.json](../../Authoring/reference-data/WellLicenseConditionType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLicenseConditionType.1.0.0.json](../../Generated/reference-data/WellLicenseConditionType.1.0.0.json)
@@ -128,13 +128,13 @@ The type of condition applied to the well license, such as flaring rate, venting
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellLicenseConditionType.1.0.0
+# Reference Values for WellLicenseConditionType
 
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellLicenseConditionType](../../ReferenceValues/Manifests/reference-data/OPEN/WellLicenseConditionType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WellLicenseConditionType.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseConditionType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [WellLicenseConditionType](../../ReferenceValues/Manifests/reference-data/OPEN/WellLicenseConditionType.1.json).
+* Link to the reference value workbook for &rarr; [WellLicenseConditionType.1.xlsx](../../ReferenceValues/Authoring/WellLicenseConditionType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellLicenseConditionType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

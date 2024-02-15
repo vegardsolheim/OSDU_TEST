@@ -11,7 +11,7 @@ Analytical method used by laboratory to complete soil gas analysis testing
 * First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [SoilGasAnalysisType.1.0.0.xlsx](../../ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx)
+* Reference value workbook [SoilGasAnalysisType.1.xlsx](../../ReferenceValues/Published/SoilGasAnalysisType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SoilGasAnalysisType.1.0.0.xlsx](../../Proposals/reference-data/schema-SoilGasAnalysisType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SoilGasAnalysisType.1.0.0.json](../../Authoring/reference-data/SoilGasAnalysisType.1.0.0.json)
 * Link to &rarr; [Generated Schema SoilGasAnalysisType.1.0.0.json](../../Generated/reference-data/SoilGasAnalysisType.1.0.0.json)
@@ -128,13 +128,13 @@ Analytical method used by laboratory to complete soil gas analysis testing
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SoilGasAnalysisType.1.0.0
+# Reference Values for SoilGasAnalysisType
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 28 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SoilGasAnalysisType](../../ReferenceValues/Manifests/reference-data/LOCAL/SoilGasAnalysisType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SoilGasAnalysisType.1.0.0.xlsx](../../ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SoilGasAnalysisType](../../ReferenceValues/Manifests/reference-data/LOCAL/SoilGasAnalysisType.1.json).
+* Link to the reference value workbook for &rarr; [SoilGasAnalysisType.1.xlsx](../../ReferenceValues/Published/SoilGasAnalysisType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SoilGasAnalysisType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

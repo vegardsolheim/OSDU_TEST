@@ -11,7 +11,7 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU, Energistics
 * Reference value type, governance model: OPEN
-* Reference value workbook [ExistenceKind.1.0.0.xlsx](../../ReferenceValues/Published/ExistenceKind.1.0.0.xlsx)
+* Reference value workbook [ExistenceKind.1.xlsx](../../ReferenceValues/Published/ExistenceKind.1.xlsx)
 * Link to &rarr; [Authoring Schema ExistenceKind.1.0.0.json](../../Authoring/reference-data/ExistenceKind.1.0.0.json)
 * Link to &rarr; [Generated Schema ExistenceKind.1.0.0.json](../../Generated/reference-data/ExistenceKind.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ExistenceKind.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ExistenceKind.1.0.0.json)
@@ -118,13 +118,13 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ExistenceKind.1.0.0
+# Reference Values for ExistenceKind
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 8 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ExistenceKind](../../ReferenceValues/Manifests/reference-data/OPEN/ExistenceKind.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ExistenceKind.1.0.0.xlsx](../../ReferenceValues/Published/ExistenceKind.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ExistenceKind](../../ReferenceValues/Manifests/reference-data/OPEN/ExistenceKind.1.json).
+* Link to the reference value workbook for &rarr; [ExistenceKind.1.xlsx](../../ReferenceValues/Published/ExistenceKind.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ExistenceKind:`|Code|Name|Alias|Description|AttributionAuthority|Comment|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -118,14 +118,13 @@ A variable that can be changed independently and often arbitrarily between calcu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ProcessingParameterType.1.0.0
+# Reference Values for ProcessingParameterType
 
 * Status: Published by PPDM
 * Governance: LOCAL, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Seismic Processing Parameter Type**", PPDM List Name "**Processing Parameter Type**", PPDM Table Name "**R_SEIS_PROC_PARM**"
-  * [PPDM Association "Processing_Parameter_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Processing_Parameter_Type)
 * The table below shows all 19 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ProcessingParameterType](../../ReferenceValues/Manifests/reference-data/LOCAL/ProcessingParameterType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [ProcessingParameterType](../../ReferenceValues/Manifests/reference-data/LOCAL/ProcessingParameterType.1.json).
 
 |`id` with prefix `namespace:reference-data--ProcessingParameterType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

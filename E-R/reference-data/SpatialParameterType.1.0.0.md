@@ -11,7 +11,7 @@ Used to describe the type of spatial parameters.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SpatialParameterType.1.0.0.xlsx](../../ReferenceValues/Published/SpatialParameterType.1.0.0.xlsx)
+* Reference value workbook [SpatialParameterType.1.xlsx](../../ReferenceValues/Published/SpatialParameterType.1.xlsx)
 * Link to &rarr; [Authoring Schema SpatialParameterType.1.0.0.json](../../Authoring/reference-data/SpatialParameterType.1.0.0.json)
 * Link to &rarr; [Generated Schema SpatialParameterType.1.0.0.json](../../Generated/reference-data/SpatialParameterType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SpatialParameterType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SpatialParameterType.1.0.0.json)
@@ -118,13 +118,13 @@ Used to describe the type of spatial parameters.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SpatialParameterType.1.0.0
+# Reference Values for SpatialParameterType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SpatialParameterType](../../ReferenceValues/Manifests/reference-data/OPEN/SpatialParameterType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SpatialParameterType.1.0.0.xlsx](../../ReferenceValues/Published/SpatialParameterType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SpatialParameterType](../../ReferenceValues/Manifests/reference-data/OPEN/SpatialParameterType.1.json).
+* Link to the reference value workbook for &rarr; [SpatialParameterType.1.xlsx](../../ReferenceValues/Published/SpatialParameterType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SpatialParameterType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

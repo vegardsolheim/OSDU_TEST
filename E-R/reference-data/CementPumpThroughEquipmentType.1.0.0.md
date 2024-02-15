@@ -11,7 +11,7 @@ Main surface pump-through equipment (also referred to as 'line-up').
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementPumpThroughEquipmentType.1.0.0.xlsx](../../ReferenceValues/Published/CementPumpThroughEquipmentType.1.0.0.xlsx)
+* Reference value workbook [CementPumpThroughEquipmentType.1.xlsx](../../ReferenceValues/Published/CementPumpThroughEquipmentType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementPumpThroughEquipmentType.1.0.0.xlsx](../../Proposals/reference-data/schema-CementPumpThroughEquipmentType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementPumpThroughEquipmentType.1.0.0.json](../../Authoring/reference-data/CementPumpThroughEquipmentType.1.0.0.json)
 * Link to &rarr; [Generated Schema CementPumpThroughEquipmentType.1.0.0.json](../../Generated/reference-data/CementPumpThroughEquipmentType.1.0.0.json)
@@ -128,13 +128,13 @@ Main surface pump-through equipment (also referred to as 'line-up').
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CementPumpThroughEquipmentType.1.0.0
+# Reference Values for CementPumpThroughEquipmentType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CementPumpThroughEquipmentType](../../ReferenceValues/Manifests/reference-data/OPEN/CementPumpThroughEquipmentType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementPumpThroughEquipmentType.1.0.0.xlsx](../../ReferenceValues/Published/CementPumpThroughEquipmentType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [CementPumpThroughEquipmentType](../../ReferenceValues/Manifests/reference-data/OPEN/CementPumpThroughEquipmentType.1.json).
+* Link to the reference value workbook for &rarr; [CementPumpThroughEquipmentType.1.xlsx](../../ReferenceValues/Published/CementPumpThroughEquipmentType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementPumpThroughEquipmentType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

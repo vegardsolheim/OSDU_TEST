@@ -11,7 +11,7 @@ The classification of an IsolatedInterval (aka. Completion). Values are CasedHol
 * First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [IsolatedIntervalType.1.0.0.xlsx](../../ReferenceValues/Published/IsolatedIntervalType.1.0.0.xlsx)
+* Reference value workbook [IsolatedIntervalType.1.xlsx](../../ReferenceValues/Published/IsolatedIntervalType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-IsolatedIntervalType.1.0.0.xlsx](../../Proposals/reference-data/schema-IsolatedIntervalType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema IsolatedIntervalType.1.0.0.json](../../Authoring/reference-data/IsolatedIntervalType.1.0.0.json)
 * Link to &rarr; [Generated Schema IsolatedIntervalType.1.0.0.json](../../Generated/reference-data/IsolatedIntervalType.1.0.0.json)
@@ -128,13 +128,13 @@ The classification of an IsolatedInterval (aka. Completion). Values are CasedHol
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for IsolatedIntervalType.1.0.0
+# Reference Values for IsolatedIntervalType
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [IsolatedIntervalType](../../ReferenceValues/Manifests/reference-data/FIXED/IsolatedIntervalType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [IsolatedIntervalType.1.0.0.xlsx](../../ReferenceValues/Published/IsolatedIntervalType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [IsolatedIntervalType](../../ReferenceValues/Manifests/reference-data/FIXED/IsolatedIntervalType.1.json).
+* Link to the reference value workbook for &rarr; [IsolatedIntervalType.1.xlsx](../../ReferenceValues/Published/IsolatedIntervalType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--IsolatedIntervalType:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

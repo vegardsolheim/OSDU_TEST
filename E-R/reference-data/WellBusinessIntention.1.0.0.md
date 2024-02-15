@@ -128,15 +128,13 @@ Business Intention [Well Business Intention] is the general purpose for which re
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellBusinessIntention.1.0.0
+# Reference Values for WellBusinessIntention
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Business Intention**", PPDM List Name "**Well Business Intention**", PPDM Table Name "**R_WELL_STATUS**"
-  * [PPDM Association "Well_Business_Intention" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Business_Intention)
-  * [PPDM Association "Well_Status_Classification" URL _(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)
 * The table below shows all 5 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellBusinessIntention](../../ReferenceValues/Manifests/reference-data/OPEN/WellBusinessIntention.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [WellBusinessIntention](../../ReferenceValues/Manifests/reference-data/OPEN/WellBusinessIntention.1.json).
 
 |`id` with prefix `namespace:reference-data--WellBusinessIntention:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -13,7 +13,7 @@ It’s important to note that these classifications are not designed for use whe
 * First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SubjectiveClassificationRating.1.0.0.xlsx](../../ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx)
+* Reference value workbook [SubjectiveClassificationRating.1.xlsx](../../ReferenceValues/Authoring/SubjectiveClassificationRating.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SubjectiveClassificationRating.1.0.0.xlsx](../../Proposals/reference-data/schema-SubjectiveClassificationRating.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SubjectiveClassificationRating.1.0.0.json](../../Authoring/reference-data/SubjectiveClassificationRating.1.0.0.json)
 * Link to &rarr; [Generated Schema SubjectiveClassificationRating.1.0.0.json](../../Generated/reference-data/SubjectiveClassificationRating.1.0.0.json)
@@ -130,13 +130,13 @@ It’s important to note that these classifications are not designed for use whe
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SubjectiveClassificationRating.1.0.0
+# Reference Values for SubjectiveClassificationRating
 
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 20 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SubjectiveClassificationRating](../../ReferenceValues/Manifests/reference-data/OPEN/SubjectiveClassificationRating.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SubjectiveClassificationRating.1.0.0.xlsx](../../ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SubjectiveClassificationRating](../../ReferenceValues/Manifests/reference-data/OPEN/SubjectiveClassificationRating.1.json).
+* Link to the reference value workbook for &rarr; [SubjectiveClassificationRating.1.xlsx](../../ReferenceValues/Authoring/SubjectiveClassificationRating.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SubjectiveClassificationRating:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

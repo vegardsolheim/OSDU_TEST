@@ -11,7 +11,7 @@ The reference list of the type of rock or fluid sample e.g. Fluid, Core, Cutting
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SampleType.1.0.0.xlsx](../../ReferenceValues/Published/SampleType.1.0.0.xlsx)
+* Reference value workbook [SampleType.1.xlsx](../../ReferenceValues/Published/SampleType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SampleType.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleType.1.0.0.json](../../Authoring/reference-data/SampleType.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleType.1.0.0.json](../../Generated/reference-data/SampleType.1.0.0.json)
@@ -128,13 +128,13 @@ The reference list of the type of rock or fluid sample e.g. Fluid, Core, Cutting
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SampleType.1.0.0
+# Reference Values for SampleType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 42 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SampleType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SampleType.1.0.0.xlsx](../../ReferenceValues/Published/SampleType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SampleType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleType.1.json).
+* Link to the reference value workbook for &rarr; [SampleType.1.xlsx](../../ReferenceValues/Published/SampleType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SampleType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

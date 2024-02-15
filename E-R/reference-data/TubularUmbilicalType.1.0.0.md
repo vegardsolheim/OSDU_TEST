@@ -11,7 +11,7 @@ Used to describe the type of tubular umbilical.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [TubularUmbilicalType.1.0.0.xlsx](../../ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx)
+* Reference value workbook [TubularUmbilicalType.1.xlsx](../../ReferenceValues/Published/TubularUmbilicalType.1.xlsx)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--TubularUmbilicalType:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--TubularUmbilicalType.1.0.0.md)
 * Link to &rarr; [Authoring Schema TubularUmbilicalType.1.0.0.json](../../Authoring/reference-data/TubularUmbilicalType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularUmbilicalType.1.0.0.json](../../Generated/reference-data/TubularUmbilicalType.1.0.0.json)
@@ -119,13 +119,13 @@ Used to describe the type of tubular umbilical.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for TubularUmbilicalType.1.0.0
+# Reference Values for TubularUmbilicalType
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [TubularUmbilicalType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularUmbilicalType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [TubularUmbilicalType.1.0.0.xlsx](../../ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [TubularUmbilicalType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularUmbilicalType.1.json).
+* Link to the reference value workbook for &rarr; [TubularUmbilicalType.1.xlsx](../../ReferenceValues/Published/TubularUmbilicalType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--TubularUmbilicalType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ An enumeration for column shape types based on RESQML, i.e. triangular, quadrila
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [ColumnShapeType.1.0.0.xlsx](../../ReferenceValues/Published/ColumnShapeType.1.0.0.xlsx)
+* Reference value workbook [ColumnShapeType.1.xlsx](../../ReferenceValues/Published/ColumnShapeType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-ColumnShapeType.1.0.0.xlsx](../../Proposals/reference-data/schema-ColumnShapeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ColumnShapeType.1.0.0.json](../../Authoring/reference-data/ColumnShapeType.1.0.0.json)
 * Link to &rarr; [Generated Schema ColumnShapeType.1.0.0.json](../../Generated/reference-data/ColumnShapeType.1.0.0.json)
@@ -128,13 +128,13 @@ An enumeration for column shape types based on RESQML, i.e. triangular, quadrila
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ColumnShapeType.1.0.0
+# Reference Values for ColumnShapeType
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ColumnShapeType](../../ReferenceValues/Manifests/reference-data/FIXED/ColumnShapeType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ColumnShapeType.1.0.0.xlsx](../../ReferenceValues/Published/ColumnShapeType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ColumnShapeType](../../ReferenceValues/Manifests/reference-data/FIXED/ColumnShapeType.1.json).
+* Link to the reference value workbook for &rarr; [ColumnShapeType.1.xlsx](../../ReferenceValues/Published/ColumnShapeType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ColumnShapeType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

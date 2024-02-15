@@ -119,14 +119,13 @@ The method to calculate a wellbore path from the discrete station measurements o
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CalculationMethodType.1.0.0
+# Reference Values for CalculationMethodType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Calculation Method Type**", PPDM List Name "**Directional Survey Compute Method**", PPDM Table Name "**R_DIR_SRVY_COMPUTE**"
-  * [PPDM Association "Directional_Survey_Compute_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Directional_Survey_Compute_Method)
 * The table below shows all 23 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CalculationMethodType](../../ReferenceValues/Manifests/reference-data/OPEN/CalculationMethodType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [CalculationMethodType](../../ReferenceValues/Manifests/reference-data/OPEN/CalculationMethodType.1.json).
 
 |`id` with prefix `namespace:reference-data--CalculationMethodType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|NameAlias|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

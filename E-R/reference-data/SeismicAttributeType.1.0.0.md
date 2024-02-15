@@ -11,7 +11,7 @@ Describes the meaning of the seismic sample measurements such as amplitude, phas
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [SeismicAttributeType.1.0.0.xlsx](../../ReferenceValues/Published/SeismicAttributeType.1.0.0.xlsx)
+* Reference value workbook [SeismicAttributeType.1.xlsx](../../ReferenceValues/Published/SeismicAttributeType.1.xlsx)
 * Link to &rarr; [Authoring Schema SeismicAttributeType.1.0.0.json](../../Authoring/reference-data/SeismicAttributeType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicAttributeType.1.0.0.json](../../Generated/reference-data/SeismicAttributeType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SeismicAttributeType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicAttributeType.1.0.0.json)
@@ -118,13 +118,13 @@ Describes the meaning of the seismic sample measurements such as amplitude, phas
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SeismicAttributeType.1.0.0
+# Reference Values for SeismicAttributeType
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 59 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SeismicAttributeType](../../ReferenceValues/Manifests/reference-data/LOCAL/SeismicAttributeType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SeismicAttributeType.1.0.0.xlsx](../../ReferenceValues/Published/SeismicAttributeType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SeismicAttributeType](../../ReferenceValues/Manifests/reference-data/LOCAL/SeismicAttributeType.1.json).
+* Link to the reference value workbook for &rarr; [SeismicAttributeType.1.xlsx](../../ReferenceValues/Published/SeismicAttributeType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicAttributeType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|AttributionRevision|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

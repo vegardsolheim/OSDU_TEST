@@ -11,7 +11,7 @@ Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [TubularAssemblyStatusType.1.0.0.xlsx](../../ReferenceValues/Published/TubularAssemblyStatusType.1.0.0.xlsx)
+* Reference value workbook [TubularAssemblyStatusType.1.xlsx](../../ReferenceValues/Published/TubularAssemblyStatusType.1.xlsx)
 * Link to &rarr; [Authoring Schema TubularAssemblyStatusType.1.0.0.json](../../Authoring/reference-data/TubularAssemblyStatusType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularAssemblyStatusType.1.0.0.json](../../Generated/reference-data/TubularAssemblyStatusType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource TubularAssemblyStatusType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/TubularAssemblyStatusType.1.0.0.json)
@@ -118,13 +118,13 @@ Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for TubularAssemblyStatusType.1.0.0
+# Reference Values for TubularAssemblyStatusType
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [TubularAssemblyStatusType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularAssemblyStatusType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [TubularAssemblyStatusType.1.0.0.xlsx](../../ReferenceValues/Published/TubularAssemblyStatusType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [TubularAssemblyStatusType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularAssemblyStatusType.1.json).
+* Link to the reference value workbook for &rarr; [TubularAssemblyStatusType.1.xlsx](../../ReferenceValues/Published/TubularAssemblyStatusType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--TubularAssemblyStatusType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

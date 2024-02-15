@@ -11,7 +11,7 @@ Geometry along which a velocity model is defined, such as line (could be checksh
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [DimensionType.1.0.0.xlsx](../../ReferenceValues/Published/DimensionType.1.0.0.xlsx)
+* Reference value workbook [DimensionType.1.xlsx](../../ReferenceValues/Published/DimensionType.1.xlsx)
 * Link to &rarr; [Authoring Schema DimensionType.1.0.0.json](../../Authoring/reference-data/DimensionType.1.0.0.json)
 * Link to &rarr; [Generated Schema DimensionType.1.0.0.json](../../Generated/reference-data/DimensionType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource DimensionType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/DimensionType.1.0.0.json)
@@ -118,13 +118,13 @@ Geometry along which a velocity model is defined, such as line (could be checksh
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DimensionType.1.0.0
+# Reference Values for DimensionType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DimensionType](../../ReferenceValues/Manifests/reference-data/OPEN/DimensionType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DimensionType.1.0.0.xlsx](../../ReferenceValues/Published/DimensionType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DimensionType](../../ReferenceValues/Manifests/reference-data/OPEN/DimensionType.1.json).
+* Link to the reference value workbook for &rarr; [DimensionType.1.xlsx](../../ReferenceValues/Published/DimensionType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DimensionType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

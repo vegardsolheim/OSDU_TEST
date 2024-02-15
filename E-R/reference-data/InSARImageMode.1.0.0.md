@@ -11,7 +11,7 @@ The reference value type defining the radar imaging mode utilised for image acqu
 * First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [InSARImageMode.1.0.0.xlsx](../../ReferenceValues/Published/InSARImageMode.1.0.0.xlsx)
+* Reference value workbook [InSARImageMode.1.xlsx](../../ReferenceValues/Published/InSARImageMode.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-InSARImageMode.1.0.0.xlsx](../../Proposals/reference-data/schema-InSARImageMode.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema InSARImageMode.1.0.0.json](../../Authoring/reference-data/InSARImageMode.1.0.0.json)
 * Link to &rarr; [Generated Schema InSARImageMode.1.0.0.json](../../Generated/reference-data/InSARImageMode.1.0.0.json)
@@ -128,13 +128,13 @@ The reference value type defining the radar imaging mode utilised for image acqu
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for InSARImageMode.1.0.0
+# Reference Values for InSARImageMode
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [InSARImageMode](../../ReferenceValues/Manifests/reference-data/LOCAL/InSARImageMode.1.0.0.json).
-* Link to the reference value workbook for &rarr; [InSARImageMode.1.0.0.xlsx](../../ReferenceValues/Published/InSARImageMode.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [InSARImageMode](../../ReferenceValues/Manifests/reference-data/LOCAL/InSARImageMode.1.json).
+* Link to the reference value workbook for &rarr; [InSARImageMode.1.xlsx](../../ReferenceValues/Published/InSARImageMode.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--InSARImageMode:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

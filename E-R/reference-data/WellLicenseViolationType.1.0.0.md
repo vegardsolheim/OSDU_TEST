@@ -11,7 +11,7 @@ The type of violation of a license that is being recorded. Can be as simple as f
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellLicenseViolationType.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseViolationType.1.0.0.xlsx)
+* Reference value workbook [WellLicenseViolationType.1.xlsx](../../ReferenceValues/Authoring/WellLicenseViolationType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellLicenseViolationType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLicenseViolationType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLicenseViolationType.1.0.0.json](../../Authoring/reference-data/WellLicenseViolationType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLicenseViolationType.1.0.0.json](../../Generated/reference-data/WellLicenseViolationType.1.0.0.json)
@@ -128,13 +128,13 @@ The type of violation of a license that is being recorded. Can be as simple as f
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellLicenseViolationType.1.0.0
+# Reference Values for WellLicenseViolationType
 
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellLicenseViolationType](../../ReferenceValues/Manifests/reference-data/OPEN/WellLicenseViolationType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WellLicenseViolationType.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseViolationType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [WellLicenseViolationType](../../ReferenceValues/Manifests/reference-data/OPEN/WellLicenseViolationType.1.json).
+* Link to the reference value workbook for &rarr; [WellLicenseViolationType.1.xlsx](../../ReferenceValues/Authoring/WellLicenseViolationType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellLicenseViolationType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

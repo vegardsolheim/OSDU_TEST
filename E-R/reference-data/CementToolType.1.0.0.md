@@ -11,7 +11,7 @@ Tool type used during Cementing.
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementToolType.1.0.0.xlsx](../../ReferenceValues/Published/CementToolType.1.0.0.xlsx)
+* Reference value workbook [CementToolType.1.xlsx](../../ReferenceValues/Published/CementToolType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementToolType.1.0.0.xlsx](../../Proposals/reference-data/schema-CementToolType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementToolType.1.0.0.json](../../Authoring/reference-data/CementToolType.1.0.0.json)
 * Link to &rarr; [Generated Schema CementToolType.1.0.0.json](../../Generated/reference-data/CementToolType.1.0.0.json)
@@ -128,13 +128,13 @@ Tool type used during Cementing.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CementToolType.1.0.0
+# Reference Values for CementToolType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CementToolType](../../ReferenceValues/Manifests/reference-data/OPEN/CementToolType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementToolType.1.0.0.xlsx](../../ReferenceValues/Published/CementToolType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [CementToolType](../../ReferenceValues/Manifests/reference-data/OPEN/CementToolType.1.json).
+* Link to the reference value workbook for &rarr; [CementToolType.1.xlsx](../../ReferenceValues/Published/CementToolType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementToolType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

@@ -12,7 +12,7 @@ DEPRECATED: (not used anywhere) Object that describes the actual planning status
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [ActualIndicatorType.1.0.0.xlsx](../../ReferenceValues/Published/ActualIndicatorType.1.0.0.xlsx)
+* Reference value workbook [ActualIndicatorType.1.xlsx](../../ReferenceValues/Published/ActualIndicatorType.1.xlsx)
 * Link to &rarr; [Authoring Schema ActualIndicatorType.1.0.0.json](../../Authoring/reference-data/ActualIndicatorType.1.0.0.json)
 * Link to &rarr; [Generated Schema ActualIndicatorType.1.0.0.json](../../Generated/reference-data/ActualIndicatorType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ActualIndicatorType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ActualIndicatorType.1.0.0.json)
@@ -119,13 +119,13 @@ DEPRECATED: (not used anywhere) Object that describes the actual planning status
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ActualIndicatorType.1.0.0
+# Reference Values for ActualIndicatorType
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ActualIndicatorType](../../ReferenceValues/Manifests/reference-data/LOCAL/ActualIndicatorType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ActualIndicatorType.1.0.0.xlsx](../../ReferenceValues/Published/ActualIndicatorType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ActualIndicatorType](../../ReferenceValues/Manifests/reference-data/LOCAL/ActualIndicatorType.1.json).
+* Link to the reference value workbook for &rarr; [ActualIndicatorType.1.xlsx](../../ReferenceValues/Published/ActualIndicatorType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ActualIndicatorType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

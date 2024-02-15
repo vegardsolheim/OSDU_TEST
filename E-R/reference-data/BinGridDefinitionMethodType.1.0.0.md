@@ -11,7 +11,7 @@ Mathematical model describing generation of nodes for a regular grid.  Either 4 
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [BinGridDefinitionMethodType.1.0.0.xlsx](../../ReferenceValues/Published/BinGridDefinitionMethodType.1.0.0.xlsx)
+* Reference value workbook [BinGridDefinitionMethodType.1.xlsx](../../ReferenceValues/Published/BinGridDefinitionMethodType.1.xlsx)
 * Link to &rarr; [Authoring Schema BinGridDefinitionMethodType.1.0.0.json](../../Authoring/reference-data/BinGridDefinitionMethodType.1.0.0.json)
 * Link to &rarr; [Generated Schema BinGridDefinitionMethodType.1.0.0.json](../../Generated/reference-data/BinGridDefinitionMethodType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource BinGridDefinitionMethodType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/BinGridDefinitionMethodType.1.0.0.json)
@@ -118,13 +118,13 @@ Mathematical model describing generation of nodes for a regular grid.  Either 4 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for BinGridDefinitionMethodType.1.0.0
+# Reference Values for BinGridDefinitionMethodType
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [BinGridDefinitionMethodType](../../ReferenceValues/Manifests/reference-data/FIXED/BinGridDefinitionMethodType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [BinGridDefinitionMethodType.1.0.0.xlsx](../../ReferenceValues/Published/BinGridDefinitionMethodType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [BinGridDefinitionMethodType](../../ReferenceValues/Manifests/reference-data/FIXED/BinGridDefinitionMethodType.1.json).
+* Link to the reference value workbook for &rarr; [BinGridDefinitionMethodType.1.xlsx](../../ReferenceValues/Published/BinGridDefinitionMethodType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--BinGridDefinitionMethodType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

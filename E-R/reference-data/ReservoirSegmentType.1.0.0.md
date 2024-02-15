@@ -11,7 +11,7 @@ List of brief reservoir segment description such as intent/purpose/use
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
-* Reference value workbook [ReservoirSegmentType.1.0.0.xlsx](../../ReferenceValues/Published/ReservoirSegmentType.1.0.0.xlsx)
+* Reference value workbook [ReservoirSegmentType.1.xlsx](../../ReferenceValues/Published/ReservoirSegmentType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-ReservoirSegmentType.1.0.0.xlsx](../../Proposals/reference-data/schema-ReservoirSegmentType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirSegmentType.1.0.0.json](../../Authoring/reference-data/ReservoirSegmentType.1.0.0.json)
 * Link to &rarr; [Generated Schema ReservoirSegmentType.1.0.0.json](../../Generated/reference-data/ReservoirSegmentType.1.0.0.json)
@@ -129,13 +129,13 @@ List of brief reservoir segment description such as intent/purpose/use
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ReservoirSegmentType.1.0.0
+# Reference Values for ReservoirSegmentType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ReservoirSegmentType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirSegmentType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ReservoirSegmentType.1.0.0.xlsx](../../ReferenceValues/Published/ReservoirSegmentType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ReservoirSegmentType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirSegmentType.1.json).
+* Link to the reference value workbook for &rarr; [ReservoirSegmentType.1.xlsx](../../ReferenceValues/Published/ReservoirSegmentType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ReservoirSegmentType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

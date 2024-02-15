@@ -12,7 +12,7 @@ DEPRECATED: This security classification is merely decorative; the security clas
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [ResourceSecurityClassification.1.0.1.xlsx](../../ReferenceValues/Published/ResourceSecurityClassification.1.0.1.xlsx)
+* Reference value workbook [ResourceSecurityClassification.1.xlsx](../../ReferenceValues/Published/ResourceSecurityClassification.1.xlsx)
 * Link to &rarr; [Authoring Schema ResourceSecurityClassification.1.0.1.json](../../Authoring/reference-data/ResourceSecurityClassification.1.0.1.json)
 * Link to &rarr; [Generated Schema ResourceSecurityClassification.1.0.1.json](../../Generated/reference-data/ResourceSecurityClassification.1.0.1.json)
 * Link to &rarr; [Community Schema Registration Resource ResourceSecurityClassification.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ResourceSecurityClassification.1.0.1.json)
@@ -119,13 +119,13 @@ DEPRECATED: This security classification is merely decorative; the security clas
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ResourceSecurityClassification.1.0.1
+# Reference Values for ResourceSecurityClassification
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 8 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ResourceSecurityClassification](../../ReferenceValues/Manifests/reference-data/LOCAL/ResourceSecurityClassification.1.0.1.json).
-* Link to the reference value workbook for &rarr; [ResourceSecurityClassification.1.0.1.xlsx](../../ReferenceValues/Published/ResourceSecurityClassification.1.0.1.xlsx).
+* Link to the full reference value manifest for &rarr; [ResourceSecurityClassification](../../ReferenceValues/Manifests/reference-data/LOCAL/ResourceSecurityClassification.1.json).
+* Link to the reference value workbook for &rarr; [ResourceSecurityClassification.1.xlsx](../../ReferenceValues/Published/ResourceSecurityClassification.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ResourceSecurityClassification:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

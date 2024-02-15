@@ -119,14 +119,13 @@ A kind of document, record or other publication containing the terms of an agree
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for AgreementType.1.0.0
+# Reference Values for AgreementType
 
 * Status: Published by PPDM
 * Governance: LOCAL, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Agreement Type**", PPDM List Name "**Contract Type**", PPDM Table Name "**R_CONT_TYPE**"
-  * [PPDM Association "Contract_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract_Type)
 * The table below shows all 80 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [AgreementType](../../ReferenceValues/Manifests/reference-data/LOCAL/AgreementType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [AgreementType](../../ReferenceValues/Manifests/reference-data/LOCAL/AgreementType.1.json).
 
 |`id` with prefix `namespace:reference-data--AgreementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|AttributionPublication|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

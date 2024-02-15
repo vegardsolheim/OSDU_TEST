@@ -11,7 +11,7 @@ The reference value type describing a record's overall suitability for general b
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [TechnicalAssuranceType.1.0.0.xlsx](../../ReferenceValues/Published/TechnicalAssuranceType.1.0.0.xlsx)
+* Reference value workbook [TechnicalAssuranceType.1.xlsx](../../ReferenceValues/Published/TechnicalAssuranceType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-TechnicalAssuranceType.1.0.0.xlsx](../../Proposals/reference-data/schema-TechnicalAssuranceType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TechnicalAssuranceType.1.0.0.json](../../Authoring/reference-data/TechnicalAssuranceType.1.0.0.json)
 * Link to &rarr; [Generated Schema TechnicalAssuranceType.1.0.0.json](../../Generated/reference-data/TechnicalAssuranceType.1.0.0.json)
@@ -128,13 +128,13 @@ The reference value type describing a record's overall suitability for general b
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for TechnicalAssuranceType.1.0.0
+# Reference Values for TechnicalAssuranceType
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 5 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [TechnicalAssuranceType](../../ReferenceValues/Manifests/reference-data/FIXED/TechnicalAssuranceType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [TechnicalAssuranceType.1.0.0.xlsx](../../ReferenceValues/Published/TechnicalAssuranceType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [TechnicalAssuranceType](../../ReferenceValues/Manifests/reference-data/FIXED/TechnicalAssuranceType.1.json).
+* Link to the reference value workbook for &rarr; [TechnicalAssuranceType.1.xlsx](../../ReferenceValues/Published/TechnicalAssuranceType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--TechnicalAssuranceType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

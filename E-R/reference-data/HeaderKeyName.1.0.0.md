@@ -11,7 +11,7 @@ Reference data for header names of standard fields used in storage file formats,
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [HeaderKeyName.1.0.0.xlsx](../../ReferenceValues/Published/HeaderKeyName.1.0.0.xlsx)
+* Reference value workbook [HeaderKeyName.1.xlsx](../../ReferenceValues/Published/HeaderKeyName.1.xlsx)
 * Link to &rarr; [Authoring Schema HeaderKeyName.1.0.0.json](../../Authoring/reference-data/HeaderKeyName.1.0.0.json)
 * Link to &rarr; [Generated Schema HeaderKeyName.1.0.0.json](../../Generated/reference-data/HeaderKeyName.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource HeaderKeyName.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/HeaderKeyName.1.0.0.json)
@@ -119,13 +119,13 @@ Reference data for header names of standard fields used in storage file formats,
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for HeaderKeyName.1.0.0
+# Reference Values for HeaderKeyName
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 24 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [HeaderKeyName](../../ReferenceValues/Manifests/reference-data/OPEN/HeaderKeyName.1.0.0.json).
-* Link to the reference value workbook for &rarr; [HeaderKeyName.1.0.0.xlsx](../../ReferenceValues/Published/HeaderKeyName.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [HeaderKeyName](../../ReferenceValues/Manifests/reference-data/OPEN/HeaderKeyName.1.json).
+* Link to the reference value workbook for &rarr; [HeaderKeyName.1.xlsx](../../ReferenceValues/Published/HeaderKeyName.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--HeaderKeyName:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

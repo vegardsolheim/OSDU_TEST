@@ -129,15 +129,14 @@ A reference value type for Conventional Cores.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ConventionalCoreType.1.0.1
+# Reference Values for ConventionalCoreType
 
-* **Note:** The example records refer to a newer schema version ConventionalCoreType.1.0.1.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--ConventionalCoreType:1.0.1`.
 * Status: Published by PPDM
 * Governance: FIXED, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Conventional Core Type**", PPDM Table Name "**R_CORE_TYPE**"
-  * [PPDM Association "Conventional_Core_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Conventional_Core_Type)
 * The table below shows all 9 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ConventionalCoreType](../../ReferenceValues/Manifests/reference-data/FIXED/ConventionalCoreType.1.0.1.json).
+* Link to the full reference value manifest for &rarr; [ConventionalCoreType](../../ReferenceValues/Manifests/reference-data/FIXED/ConventionalCoreType.1.json).
 
 |`id` with prefix `namespace:reference-data--ConventionalCoreType:`|Code|Name|Alias|Description|NameAlias|AttributionPublication|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

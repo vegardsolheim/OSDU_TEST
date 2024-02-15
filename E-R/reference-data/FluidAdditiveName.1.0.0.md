@@ -11,7 +11,7 @@ Any additive added to any fluid defined as part of the cement job.
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [FluidAdditiveName.1.0.0.xlsx](../../ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx)
+* Reference value workbook [FluidAdditiveName.1.xlsx](../../ReferenceValues/Published/FluidAdditiveName.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-FluidAdditiveName.1.0.0.xlsx](../../Proposals/reference-data/schema-FluidAdditiveName.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidAdditiveName.1.0.0.json](../../Authoring/reference-data/FluidAdditiveName.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidAdditiveName.1.0.0.json](../../Generated/reference-data/FluidAdditiveName.1.0.0.json)
@@ -131,13 +131,13 @@ Any additive added to any fluid defined as part of the cement job.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for FluidAdditiveName.1.0.0
+# Reference Values for FluidAdditiveName
 
 * Status: Published
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 589 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [FluidAdditiveName](../../ReferenceValues/Manifests/reference-data/LOCAL/FluidAdditiveName.1.0.0.json).
-* Link to the reference value workbook for &rarr; [FluidAdditiveName.1.0.0.xlsx](../../ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [FluidAdditiveName](../../ReferenceValues/Manifests/reference-data/LOCAL/FluidAdditiveName.1.json).
+* Link to the reference value workbook for &rarr; [FluidAdditiveName.1.xlsx](../../ReferenceValues/Published/FluidAdditiveName.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--FluidAdditiveName:`|Code|Name|Alias|Description|AdditiveRoleID|AdditiveTypeID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

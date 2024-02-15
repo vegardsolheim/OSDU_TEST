@@ -11,7 +11,7 @@ The Method used to calculate or measure bottomhole pressure during perforation j
 * First deployed with milestone M13, tag v0.16.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [BottomHolePressureType.1.0.0.xlsx](../../ReferenceValues/Published/BottomHolePressureType.1.0.0.xlsx)
+* Reference value workbook [BottomHolePressureType.1.xlsx](../../ReferenceValues/Published/BottomHolePressureType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-BottomHolePressureType.1.0.0.xlsx](../../Proposals/reference-data/schema-BottomHolePressureType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BottomHolePressureType.1.0.0.json](../../Authoring/reference-data/BottomHolePressureType.1.0.0.json)
 * Link to &rarr; [Generated Schema BottomHolePressureType.1.0.0.json](../../Generated/reference-data/BottomHolePressureType.1.0.0.json)
@@ -128,13 +128,13 @@ The Method used to calculate or measure bottomhole pressure during perforation j
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for BottomHolePressureType.1.0.0
+# Reference Values for BottomHolePressureType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [BottomHolePressureType](../../ReferenceValues/Manifests/reference-data/OPEN/BottomHolePressureType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [BottomHolePressureType.1.0.0.xlsx](../../ReferenceValues/Published/BottomHolePressureType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [BottomHolePressureType](../../ReferenceValues/Manifests/reference-data/OPEN/BottomHolePressureType.1.json).
+* Link to the reference value workbook for &rarr; [BottomHolePressureType.1.xlsx](../../ReferenceValues/Published/BottomHolePressureType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--BottomHolePressureType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ Describes geometrically where in a discretised cell representation of a velocity
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [DiscretisationSchemeType.1.0.0.xlsx](../../ReferenceValues/Published/DiscretisationSchemeType.1.0.0.xlsx)
+* Reference value workbook [DiscretisationSchemeType.1.xlsx](../../ReferenceValues/Published/DiscretisationSchemeType.1.xlsx)
 * Link to &rarr; [Authoring Schema DiscretisationSchemeType.1.0.0.json](../../Authoring/reference-data/DiscretisationSchemeType.1.0.0.json)
 * Link to &rarr; [Generated Schema DiscretisationSchemeType.1.0.0.json](../../Generated/reference-data/DiscretisationSchemeType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource DiscretisationSchemeType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/DiscretisationSchemeType.1.0.0.json)
@@ -118,13 +118,13 @@ Describes geometrically where in a discretised cell representation of a velocity
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DiscretisationSchemeType.1.0.0
+# Reference Values for DiscretisationSchemeType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DiscretisationSchemeType](../../ReferenceValues/Manifests/reference-data/OPEN/DiscretisationSchemeType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DiscretisationSchemeType.1.0.0.xlsx](../../ReferenceValues/Published/DiscretisationSchemeType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DiscretisationSchemeType](../../ReferenceValues/Manifests/reference-data/OPEN/DiscretisationSchemeType.1.json).
+* Link to the reference value workbook for &rarr; [DiscretisationSchemeType.1.xlsx](../../ReferenceValues/Published/DiscretisationSchemeType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DiscretisationSchemeType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

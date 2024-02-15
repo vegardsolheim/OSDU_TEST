@@ -11,7 +11,7 @@ When a product or other substance is named as an element in a well license condi
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellLicenseSubstance.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseSubstance.1.0.0.xlsx)
+* Reference value workbook [WellLicenseSubstance.1.xlsx](../../ReferenceValues/Authoring/WellLicenseSubstance.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellLicenseSubstance.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLicenseSubstance.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLicenseSubstance.1.0.0.json](../../Authoring/reference-data/WellLicenseSubstance.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLicenseSubstance.1.0.0.json](../../Generated/reference-data/WellLicenseSubstance.1.0.0.json)
@@ -128,13 +128,13 @@ When a product or other substance is named as an element in a well license condi
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellLicenseSubstance.1.0.0
+# Reference Values for WellLicenseSubstance
 
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellLicenseSubstance](../../ReferenceValues/Manifests/reference-data/OPEN/WellLicenseSubstance.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WellLicenseSubstance.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseSubstance.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [WellLicenseSubstance](../../ReferenceValues/Manifests/reference-data/OPEN/WellLicenseSubstance.1.json).
+* Link to the reference value workbook for &rarr; [WellLicenseSubstance.1.xlsx](../../ReferenceValues/Authoring/WellLicenseSubstance.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellLicenseSubstance:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

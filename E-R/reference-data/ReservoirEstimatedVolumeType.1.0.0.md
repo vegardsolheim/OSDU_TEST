@@ -11,7 +11,7 @@ The discriminator type to scope work-product-component--ReservoirEstimatedVolume
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [ReservoirEstimatedVolumeType.1.0.0.xlsx](../../ReferenceValues/Authoring/ReservoirEstimatedVolumeType.1.0.0.xlsx)
+* Reference value workbook [ReservoirEstimatedVolumeType.1.xlsx](../../ReferenceValues/Authoring/ReservoirEstimatedVolumeType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-ReservoirEstimatedVolumeType.1.0.0.xlsx](../../Proposals/reference-data/schema-ReservoirEstimatedVolumeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirEstimatedVolumeType.1.0.0.json](../../Authoring/reference-data/ReservoirEstimatedVolumeType.1.0.0.json)
 * Link to &rarr; [Generated Schema ReservoirEstimatedVolumeType.1.0.0.json](../../Generated/reference-data/ReservoirEstimatedVolumeType.1.0.0.json)
@@ -128,13 +128,13 @@ The discriminator type to scope work-product-component--ReservoirEstimatedVolume
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ReservoirEstimatedVolumeType.1.0.0
+# Reference Values for ReservoirEstimatedVolumeType
 
 * Status: Authoring
 * Governance: FIXED
 * The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ReservoirEstimatedVolumeType](../../ReferenceValues/Manifests/reference-data/FIXED/ReservoirEstimatedVolumeType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ReservoirEstimatedVolumeType.1.0.0.xlsx](../../ReferenceValues/Authoring/ReservoirEstimatedVolumeType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ReservoirEstimatedVolumeType](../../ReferenceValues/Manifests/reference-data/FIXED/ReservoirEstimatedVolumeType.1.json).
+* Link to the reference value workbook for &rarr; [ReservoirEstimatedVolumeType.1.xlsx](../../ReferenceValues/Authoring/ReservoirEstimatedVolumeType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ReservoirEstimatedVolumeType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

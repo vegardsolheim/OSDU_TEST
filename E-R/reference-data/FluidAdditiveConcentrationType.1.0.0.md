@@ -11,7 +11,7 @@ Fluid Additive Concentration Type - Percentage concentration of additive in flui
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [FluidAdditiveConcentrationType.1.0.0.xlsx](../../ReferenceValues/Published/FluidAdditiveConcentrationType.1.0.0.xlsx)
+* Reference value workbook [FluidAdditiveConcentrationType.1.xlsx](../../ReferenceValues/Published/FluidAdditiveConcentrationType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-FluidAdditiveConcentrationType.1.0.0.xlsx](../../Proposals/reference-data/schema-FluidAdditiveConcentrationType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidAdditiveConcentrationType.1.0.0.json](../../Authoring/reference-data/FluidAdditiveConcentrationType.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidAdditiveConcentrationType.1.0.0.json](../../Generated/reference-data/FluidAdditiveConcentrationType.1.0.0.json)
@@ -128,13 +128,13 @@ Fluid Additive Concentration Type - Percentage concentration of additive in flui
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for FluidAdditiveConcentrationType.1.0.0
+# Reference Values for FluidAdditiveConcentrationType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [FluidAdditiveConcentrationType](../../ReferenceValues/Manifests/reference-data/OPEN/FluidAdditiveConcentrationType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [FluidAdditiveConcentrationType.1.0.0.xlsx](../../ReferenceValues/Published/FluidAdditiveConcentrationType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [FluidAdditiveConcentrationType](../../ReferenceValues/Manifests/reference-data/OPEN/FluidAdditiveConcentrationType.1.json).
+* Link to the reference value workbook for &rarr; [FluidAdditiveConcentrationType.1.xlsx](../../ReferenceValues/Published/FluidAdditiveConcentrationType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--FluidAdditiveConcentrationType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ Seismic phase describes the phase of the seismic wavelet.  The seismic wavelet c
 * First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [SeismicPhase.1.0.0.xlsx](../../ReferenceValues/Published/SeismicPhase.1.0.0.xlsx)
+* Reference value workbook [SeismicPhase.1.xlsx](../../ReferenceValues/Published/SeismicPhase.1.xlsx)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--SeismicPhase:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--SeismicPhase.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SeismicPhase.1.0.0.xlsx](../../Proposals/reference-data/schema-SeismicPhase.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicPhase.1.0.0.json](../../Authoring/reference-data/SeismicPhase.1.0.0.json)
@@ -129,13 +129,13 @@ Seismic phase describes the phase of the seismic wavelet.  The seismic wavelet c
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SeismicPhase.1.0.0
+# Reference Values for SeismicPhase
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SeismicPhase](../../ReferenceValues/Manifests/reference-data/FIXED/SeismicPhase.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SeismicPhase.1.0.0.xlsx](../../ReferenceValues/Published/SeismicPhase.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SeismicPhase](../../ReferenceValues/Manifests/reference-data/FIXED/SeismicPhase.1.json).
+* Link to the reference value workbook for &rarr; [SeismicPhase.1.xlsx](../../ReferenceValues/Published/SeismicPhase.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicPhase:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -11,7 +11,7 @@ The type or kind of the sample container used.
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SampleContainerType.1.0.0.xlsx](../../ReferenceValues/Published/SampleContainerType.1.0.0.xlsx)
+* Reference value workbook [SampleContainerType.1.xlsx](../../ReferenceValues/Published/SampleContainerType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SampleContainerType.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleContainerType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleContainerType.1.0.0.json](../../Authoring/reference-data/SampleContainerType.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleContainerType.1.0.0.json](../../Generated/reference-data/SampleContainerType.1.0.0.json)
@@ -128,13 +128,13 @@ The type or kind of the sample container used.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SampleContainerType.1.0.0
+# Reference Values for SampleContainerType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 10 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SampleContainerType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleContainerType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SampleContainerType.1.0.0.xlsx](../../ReferenceValues/Published/SampleContainerType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SampleContainerType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleContainerType.1.json).
+* Link to the reference value workbook for &rarr; [SampleContainerType.1.xlsx](../../ReferenceValues/Published/SampleContainerType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SampleContainerType:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

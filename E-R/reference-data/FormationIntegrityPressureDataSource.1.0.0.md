@@ -11,7 +11,7 @@ The data source location of the measured values acquired during a Formation Inte
 * First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [FormationIntegrityPressureDataSource.1.0.0.xlsx](../../ReferenceValues/Published/FormationIntegrityPressureDataSource.1.0.0.xlsx)
+* Reference value workbook [FormationIntegrityPressureDataSource.1.xlsx](../../ReferenceValues/Published/FormationIntegrityPressureDataSource.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-FormationIntegrityPressureDataSource.1.0.0.xlsx](../../Proposals/reference-data/schema-FormationIntegrityPressureDataSource.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FormationIntegrityPressureDataSource.1.0.0.json](../../Authoring/reference-data/FormationIntegrityPressureDataSource.1.0.0.json)
 * Link to &rarr; [Generated Schema FormationIntegrityPressureDataSource.1.0.0.json](../../Generated/reference-data/FormationIntegrityPressureDataSource.1.0.0.json)
@@ -128,13 +128,13 @@ The data source location of the measured values acquired during a Formation Inte
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for FormationIntegrityPressureDataSource.1.0.0
+# Reference Values for FormationIntegrityPressureDataSource
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [FormationIntegrityPressureDataSource](../../ReferenceValues/Manifests/reference-data/OPEN/FormationIntegrityPressureDataSource.1.0.0.json).
-* Link to the reference value workbook for &rarr; [FormationIntegrityPressureDataSource.1.0.0.xlsx](../../ReferenceValues/Published/FormationIntegrityPressureDataSource.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [FormationIntegrityPressureDataSource](../../ReferenceValues/Manifests/reference-data/OPEN/FormationIntegrityPressureDataSource.1.json).
+* Link to the reference value workbook for &rarr; [FormationIntegrityPressureDataSource.1.xlsx](../../ReferenceValues/Published/FormationIntegrityPressureDataSource.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--FormationIntegrityPressureDataSource:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

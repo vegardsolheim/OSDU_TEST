@@ -11,7 +11,7 @@ The identify of any substance that escapes or spills, particularly when unintend
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellLicenseSubstanceLoss.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseSubstanceLoss.1.0.0.xlsx)
+* Reference value workbook [WellLicenseSubstanceLoss.1.xlsx](../../ReferenceValues/Authoring/WellLicenseSubstanceLoss.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellLicenseSubstanceLoss.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLicenseSubstanceLoss.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLicenseSubstanceLoss.1.0.0.json](../../Authoring/reference-data/WellLicenseSubstanceLoss.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLicenseSubstanceLoss.1.0.0.json](../../Generated/reference-data/WellLicenseSubstanceLoss.1.0.0.json)
@@ -128,13 +128,13 @@ The identify of any substance that escapes or spills, particularly when unintend
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellLicenseSubstanceLoss.1.0.0
+# Reference Values for WellLicenseSubstanceLoss
 
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellLicenseSubstanceLoss](../../ReferenceValues/Manifests/reference-data/OPEN/WellLicenseSubstanceLoss.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WellLicenseSubstanceLoss.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseSubstanceLoss.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [WellLicenseSubstanceLoss](../../ReferenceValues/Manifests/reference-data/OPEN/WellLicenseSubstanceLoss.1.json).
+* Link to the reference value workbook for &rarr; [WellLicenseSubstanceLoss.1.xlsx](../../ReferenceValues/Authoring/WellLicenseSubstanceLoss.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellLicenseSubstanceLoss:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|

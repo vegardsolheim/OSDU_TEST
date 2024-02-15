@@ -11,7 +11,7 @@ The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc.
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SeismicAcquisitionType.1.0.0.xlsx](../../ReferenceValues/Published/SeismicAcquisitionType.1.0.0.xlsx)
+* Reference value workbook [SeismicAcquisitionType.1.xlsx](../../ReferenceValues/Published/SeismicAcquisitionType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SeismicAcquisitionType.1.0.0.xlsx](../../Proposals/reference-data/schema-SeismicAcquisitionType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicAcquisitionType.1.0.0.json](../../Authoring/reference-data/SeismicAcquisitionType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicAcquisitionType.1.0.0.json](../../Generated/reference-data/SeismicAcquisitionType.1.0.0.json)
@@ -128,13 +128,13 @@ The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SeismicAcquisitionType.1.0.0
+# Reference Values for SeismicAcquisitionType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 15 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SeismicAcquisitionType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicAcquisitionType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SeismicAcquisitionType.1.0.0.xlsx](../../ReferenceValues/Published/SeismicAcquisitionType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SeismicAcquisitionType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicAcquisitionType.1.json).
+* Link to the reference value workbook for &rarr; [SeismicAcquisitionType.1.xlsx](../../ReferenceValues/Published/SeismicAcquisitionType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicAcquisitionType:`|Code|Name|Alias|Description|ID|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
