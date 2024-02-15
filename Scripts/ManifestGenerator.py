@@ -1609,8 +1609,9 @@ class ManifestGenerator(object):
 
     @staticmethod
     def __kind_fragment_from_file_name(file_name: str) -> str:
-        kind = TypeCatalog.file_to_kind(file_name)
-        return kind.split(Constants.SEPARATOR_UNESCAPED)[-1]
+        if kind := TypeCatalog.file_to_kind(file_name):
+            return kind.split(Constants.SEPARATOR_UNESCAPED)[-1]
+        return os.path.basename(os.path.splitext(file_name)[0])
 
     @staticmethod
     def __get_relative_path(path: str, root=None) -> str:
