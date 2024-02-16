@@ -105,7 +105,7 @@ class OsduSchemaComposer(object):
             self.entity_info = self.__get_entity_info(self.raw_schema, path)
             target = Utility.get_target_path(path, Constants.GENERATED_FOLDER[0])
             print(f'Processing {Utility.get_relative_path(target)}')
-            kind = Constants.kind_from_file_path(target)
+            kind = Constants.path_to_kind(target)
             skip = SchemaInfo.is_in_remote(kind) and not self.__force  # force means not skipping
             if not self.entity_info.is_ok():
                 Logger.error_abort(f'Essential properties are missing in the schema: {path}')

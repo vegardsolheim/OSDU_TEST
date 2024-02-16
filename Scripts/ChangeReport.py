@@ -21,6 +21,7 @@ from Scripts.EntityInfo import EntityInfo
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.MigrationGuideInventory import MigrationGuideInventory
 from Scripts.WorkbookReader import PPDMUtility
+from Scripts.TypeCatalog import TypeCatalog
 
 
 class MigrationGuide(object):
@@ -528,19 +529,16 @@ class ReferenceValueChanges(object):
     SUPERSEDED_PATTERN = '|'.join(map(re.escape, __DELIMITERS))
     NO_CHANGES = 'No change.'
     __FMT = '* &rarr; [{}]({})'
+    __MANIFEST_FOLDERS = [*Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE]
 
     def __init__(self, mig_md_path: str, superseded_md_path: str):
-        path = os.path.basename(os.path.splitext(superseded_md_path)[0])
-        old_manifest_search = f"{'.'.join(path.split('.')[:-3])}.*.json"
-        manifest_folders = [*Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE]
-        fns = Utility.find_files(manifest_folders, Constants.REFERENCE_VALUES_REPO, f'{path}.json')
+        manifest_key = TypeCatalog.manifest_key(os.path.splitext(superseded_md_path)[0] + Constants.JSON_EXTENSION)
+        fns = Utility.find_files(ReferenceValueChanges.__MANIFEST_FOLDERS, Constants.REFERENCE_VALUES_REPO, f'{manifest_key}.json')
         new_manifest_path = fns[0] if fns else ''
         self.__manifest_path = new_manifest_path
         self.__ok = False
         if community := os.environ.get('COMMUNITY_SCHEMA_REPO'):
-            mirror = os.path.join(community, Constants.REFERENCE_VALUES)
-            fns = Utility.find_files(manifest_folders, mirror, old_manifest_search)
-            old_manifest_path = sorted(fns)[-1] if fns else ''  # only the latest version counts
+            old_manifest_path = self.__find_community_manifest(community, manifest_key)
             self.__ok = os.path.isfile(old_manifest_path) and os.path.isfile(new_manifest_path)
             self.__old_data = []
             self.__new_data = []
@@ -552,6 +550,15 @@ class ReferenceValueChanges(object):
                 changes = self.__differences()
                 self.__changes.extend(changes[key] for key in sorted(changes.keys(), key=str.casefold))
                 self.__manifests = self.__manifest_and_spreadsheet(mig_md_path, superseded_md_path)
+
+    @staticmethod
+    def __find_community_manifest(community: str, manifest_key: str) -> str:
+        old_manifest_search = f'{manifest_key}.*.json'
+        mirror = os.path.join(community, Constants.REFERENCE_VALUES)
+        if fns := Utility.find_files(ReferenceValueChanges.__MANIFEST_FOLDERS, mirror, old_manifest_search):
+            sorted_files = sorted(fns, key=str.casefold)
+            return sorted_files[-1]
+        return ''
 
     def get_table(self) -> list[str]:
         result = []
@@ -641,9 +648,9 @@ class ReferenceValueChanges(object):
 
     def __manifest_and_spreadsheet(self, mig_md_path: str, superseded_md_path: str) -> list[str]:
         result = ['', MigrationGuide.MANIFEST_SPREADSHEET, '']
-        wb_name = os.path.basename(os.path.splitext(superseded_md_path)[0])
+        wb_name = TypeCatalog.manifest_key(os.path.splitext(superseded_md_path)[0])
         if wb_name.startswith('CoordinateReferenceSystem') or wb_name.startswith('CoordinateTransformation'):
-            wb_name = os.path.splitext(Constants.OSDU_CRS_CT_CATALOG_XLS)[0]
+            wb_name = os.path.splitext(Constants.OSDU_CRS_CT_CATALOG_XLS)[0]  # the real source is the workbook
         result.extend(self.__spreadsheet_link(wb_name, mig_md_path))
         rel_path = pathlib.Path(os.path.relpath(self.__manifest_path, os.path.dirname(mig_md_path))).as_posix()
         result.append(self.__FMT.format(f'Manifest record {os.path.basename(self.__manifest_path)}', rel_path))
@@ -810,7 +817,7 @@ class ChangeReport(object):
         result = ''
         comparer = SemanticVersionComparison(older, younger)
         if older != '' and comparer.is_versioned():
-            kind = Constants.kind_from_file_path(younger)
+            kind = Constants.path_to_kind(younger)
             skip = (SchemaInfo.is_in_remote(kind) or os.path.dirname(older) != os.path.dirname(younger)) and not force
             msg = '; group-type migration' if os.path.dirname(older) != os.path.dirname(younger) else ''
             action = 'Skipping' if skip else 'Checking'

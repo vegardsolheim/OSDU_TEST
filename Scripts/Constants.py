@@ -1,5 +1,6 @@
 import contextlib
 import os
+import re
 import copy
 from typing import Tuple, Union
 
@@ -46,6 +47,7 @@ class Constants(object):
     SCRIPTS_TEMPLATES_FOLDER = ['Templates', '_TemplatesUsedByScripts']
     GENERATED_FOLDER = ['Generated']
     AUTHORING_FOLDER = ['Authoring']
+    PUBLISHED_FOLDER = ['Published']
     PROPOSALS_FOLDER = ['Proposals']
     MANIFESTS_FOLDER = ['Manifests']
     EXAMPLES_FOLDER = ['Examples']
@@ -148,6 +150,8 @@ class Constants(object):
     ANY_KIND_PATTERN_OPT_SEMVER = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:([0-9]+)?(\\.)?([0-9]+)?(\\.)?([0-9]+)?$'
     ANY_KIND_PATTERN_MAJ_SEMVER = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.$'
     ANY_REFERENCE_DATA_KIND = '^[\\w\\-\\.]+:[\\w\\-\\.]+:reference-data--[\\w\\-\\.]+:([0-9]+)?(.[0-9]+)?(.[0-9]+)?$'
+    __KIND_PATTERN_RE = re.compile(r'^([\w\-\.]+):([\w\-\.]+):([\w\-\.]+):([0-9]+)\.([0-9]+)\.([0-9]+)$')
+    __FILE_PATTERN_RE = re.compile(r'^([\w\-\.]+).([0-9]+)\.([0-9]+)\.([0-9]+)$')
     WILDCARD = '*'
     CARDINALITY_MANY = WILDCARD
     SURROGATE_KEY = '(surrogate-key:.+|'
@@ -509,31 +513,61 @@ class Constants(object):
         return '.'.join(parts[:-3]) if len(parts) > 3 else entity_version
 
     @staticmethod
+    def kind_to_entity_name(kind: str) -> str:
+        if matches := Constants.__KIND_PATTERN_RE.findall(kind):
+            if len(matches[0]) == 6:
+                return matches[0][2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+        return ''
+
+    @staticmethod
+    def kind_to_entity_dependency_key(kind: str) -> str:
+        if matches := Constants.__KIND_PATTERN_RE.findall(kind):
+            if len(matches[0]) == 6:
+                part = matches[0]
+                gt_et = part[2].split(Constants.SEPARATOR_UNESCAPED)
+                gt = gt_et[0] if len(gt_et) > 1 else Constants.ABSTRACT
+                et = gt_et[-1]
+                rest = '.'.join(part[3:])
+                return f'{gt}{Constants.SEPARATOR_UNESCAPED}{et}.{rest}'
+        return ''
+
+    @staticmethod
     def entity_version_from_kind(kind: str) -> str:
+        if matches := Constants.__KIND_PATTERN_RE.findall(kind):
+            if len(matches[0]) == 7:
+                return '.'.join(matches[0][3:])
         entity_type = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
         version = kind.split(':')[3]
         return f'{entity_type}.{version}'
 
     @staticmethod
-    def kind_from_file_path(path: str) -> str:
+    def path_to_kind(path: str) -> str:
+        """kind means 'osdu:wks:group-type--EntityType:SemVersion';
+         path must have a file extension and at least have the next directory included in the path.
+         On error, an empty string is returned"""
         return Constants.__entity_or_kind(path, 'kind')
 
     @staticmethod
-    def entity_from_file_path(path: str) -> str:
-        """entity means group-type--EntityType.SemVersion path must have a file extension"""
+    def path_to_entity_dependency_key(path: str) -> str:
+        """entity_dependency_key means 'group-type--EntityType.SemVersion';
+         path must have a file extension and at least have the next directory included in the path.
+         On error, an empty string is returned"""
         return Constants.__entity_or_kind(path, 'entity')
 
     @staticmethod
     def __entity_or_kind(path: str, what: str) -> str:
         sep = ':' if what == 'kind' else '.'
-        pfx = f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:' if what == 'kind' else ''
+        pfx = f'{Constants.OSDU_WKS}' if what == 'kind' else ''
         base_name = os.path.splitext(os.path.basename(path))[0]
-        en = '.'.join(base_name.split('.')[:-3])
-        sv = '.'.join(base_name.split('.')[-3:])
-        gt = os.path.basename(os.path.dirname(path))
-        gt = gt if gt in [*Constants.GROUP_TYPES, Constants.ABSTRACT] else Constants.REFERENCE_DATA_GROUP_TYPE  # for reference-value manifests
-        et = en if gt == Constants.ABSTRACT and what == 'kind' else f'{gt}{Constants.SEPARATOR_UNESCAPED}{en}'
-        return f'{pfx}{et}{sep}{sv}'
+        if matches := Constants.__FILE_PATTERN_RE.findall(base_name):
+            if len(matches[0]) == 4:
+                en = matches[0][0]
+                sv = '.'.join(matches[0][1:])
+                gt = os.path.basename(os.path.dirname(path))
+                if gt in [*Constants.GROUP_TYPES, Constants.ABSTRACT, Constants.MANIFEST]:
+                    et = en if gt == Constants.ABSTRACT and what == 'kind' else f'{gt}{Constants.SEPARATOR_UNESCAPED}{en}'
+                    return f'{pfx}{et}{sep}{sv}'
+        return ''
 
     @staticmethod
     def major_version_from_kind(kind: str) -> str:
@@ -553,7 +587,7 @@ class Constants(object):
         return Constants.GENERIC + name
 
     @staticmethod
-    def     generic_group_type_entity_names() -> list[str]:
+    def generic_group_type_entity_names() -> list[str]:
         return [Constants.make_generic_group_type_entity_name(gt) for gt in [Constants.MASTER_DATA_GROUP_TYPE,
                                                                              Constants.DATASET_DATA_GROUP_TYPE,
                                                                              Constants.REFERENCE_DATA_GROUP_TYPE,
@@ -566,6 +600,6 @@ class Constants(object):
             return path  # we are done
         base_name = os.path.splitext(os.path.basename(path))[0]
         group_type = os.path.basename(os.path.dirname(path))
-        xls_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, group_type,
-                                f'{base_name}{Constants.EXCEL_EXTENSION}')
+        xls_path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, group_type,
+                                    f'{base_name}{Constants.EXCEL_EXTENSION}'))
         return xls_path if os.path.isfile(xls_path) else None

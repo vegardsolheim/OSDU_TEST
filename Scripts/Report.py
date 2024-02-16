@@ -27,7 +27,8 @@ from Scripts.WorkedExamples import WorkedExamples
 from Scripts.UserGuide import UsageGuide
 from Scripts.DomainManagement import EntityDomainAssignments, DomainAssignment
 from Scripts.CommunityRepo import CommunityRepo
-from Scripts.PPDMLists import PPDMLists, PPDMList
+from Scripts.PPDMLists import PPDMLists
+from Scripts.TypeCatalog import TypeCatalog
 
 
 class Report(object):
@@ -297,10 +298,11 @@ class Report(object):
     def __reference_value_links(kind: str, model: str, md_path: str, lines: list[str]):
         if model:
             lines.append(f'* Reference value type, governance model: {model}')
-        search_for = f'{Constants.entity_version_from_kind(kind)}{Constants.EXCEL_EXTENSION}'
+
+        search_for = f'{TypeCatalog.manifest_key(Constants.entity_version_from_kind(kind))}{Constants.EXCEL_EXTENSION}'
         if xls := Utility.find_file(
                 search_for,
-                [Constants.REFERENCE_VALUES, 'Published'],
+                [Constants.REFERENCE_VALUES, *Constants.PUBLISHED_FOLDER],
                 Constants.SCHEMA_ROOT,
         ) or Utility.find_file(
             search_for,
@@ -943,7 +945,8 @@ class Report(object):
                 else:
                     group_count += 1
                     ppdm_suffix = ''
-                    if Report.__PPDM_INVENTORY.get(entity):
+                    key = TypeCatalog.manifest_key(entity)
+                    if Report.__PPDM_INVENTORY.get(key):
                         ppdm_lines.append(line)
                         ppdm_suffix = ' **(PPDM governed)**'
                     group_lines.append(line + ppdm_suffix)

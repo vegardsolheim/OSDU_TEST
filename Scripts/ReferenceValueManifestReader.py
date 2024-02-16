@@ -9,6 +9,7 @@ from Scripts.Utility import Utility
 from Scripts.Constants import Constants
 from Scripts.ManifestGenerator import RvConstants
 from Scripts.ReferenceValueRepoScanner import ReferenceValueRepoScanner
+from Scripts.TypeCatalog import TypeCatalog
 
 
 class ReferenceValueManifestReader(object):
@@ -29,9 +30,13 @@ class ReferenceValueManifestReader(object):
         self.manifest_records = []
         self.file_path = ''
         self.report_path = ''
+        self.report_kind = ''
+        self.manifest_kind = ''
 
     def read_manifest(self, report_path: str, original_entity: str):
         self.report_path = report_path
+        self.report_kind = Constants.path_to_kind(report_path)
+        self.manifest_kind = TypeCatalog.file_to_kind(report_path.replace('.md', Constants.JSON_EXTENSION))
         self.table.clear()
         self.headers.clear()
         original_entity = original_entity.split(Constants.SEPARATOR_UNESCAPED)[-1]  # from now on group-type is same
@@ -47,7 +52,7 @@ class ReferenceValueManifestReader(object):
         self.file_path = self.scanner.manifests[entity]
         self.state, self.governance = self.scanner.get_state__and_governance_for_entity(entity)
         self.manifest_records = []
-        self.entity_name = Constants.entity_name_from_entity_version(entity)
+        self.entity_name = Constants.entity_name_from_entity_version(original_entity)
         id_name = f'`id` with prefix `namespace:reference-data--{self.entity_name}:`'
         self.headers = [id_name, 'Code', 'Name', 'Alias', 'Description']
         if os.path.isfile(self.file_path):
@@ -180,9 +185,9 @@ class ReferenceValueManifestReader(object):
         lines = []
         if self.is_ok():
             last = ['']
-            lines.extend(['', f'# Reference Values for {self.entity}', ''])
-            if self.original_entity != self.entity:
-                lines.append(f'* **Note:** The example records refer to a newer schema version {self.entity}.')
+            lines.extend(['', f'# Reference Values for {self.entity_name}', ''])
+            if self.report_kind != self.manifest_kind:
+                lines.append(f'* **Note:** The example records refer to a newer schema version `{self.manifest_kind}`.')
             lines.extend((f'* Status: {self.state}', f'* Governance: {self.governance}'))
             if ppdm_gov := RvConstants.is_under_ppdm_governance(self.entity_name):
                 lines.extend(ppdm_gov)

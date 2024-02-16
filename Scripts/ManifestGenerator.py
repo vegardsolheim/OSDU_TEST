@@ -770,8 +770,8 @@ class ReferenceCatalogs(object):
             l_path = ReferenceCatalogs.FILES.get(catalog)
             if l_path is not None:
                 Logger.stage_info_push(os.path.basename(l_path))
-                c_records = self.__load_catalog(c_path)
-                l_records = self.__load_catalog(l_path)
+                old_kind, c_records = self.__load_catalog(c_path)
+                new_kind, l_records = self.__load_catalog(l_path)
                 one_catalog = {}
                 for sys_id_c, c_record in c_records.items():
                     # Storage in Azure doesn't permit trailing dots; in M23.0 we removed them
@@ -794,7 +794,7 @@ class ReferenceCatalogs(object):
                         one_catalog[self.NEW_ONE] = added
                 if catalog and one_catalog:
                     changes[catalog] = one_catalog
-                    self.__update_migration_guides(l_path, c_path)
+                    self.__update_migration_guides(new_kind, l_path, old_kind, c_path)
                 Logger.stage_info_pop()
         self.__report(changes)
         Utility.save_json(changes, ManifestGenerator.CHANGE_DETAILS_PATH, sort_keys=True)
@@ -823,12 +823,10 @@ class ReferenceCatalogs(object):
         return True
 
     @staticmethod
-    def __update_migration_guides(local_path: str, community_path: str):
+    def __update_migration_guides(new_kind: str, local_path: str, old_kind: str, community_path: str):
         if RvConstants.CRS_CT in local_path:
             return   # skip the merged file.
-        entity = Constants.entity_from_file_path(local_path)
-        old_kind = Constants.kind_from_file_path(community_path)
-        new_kind = Constants.kind_from_file_path(local_path)
+        entity = Constants.kind_to_entity_dependency_key(new_kind)
         MigrationGuide(old_kind, new_kind)
         gt = old_kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
         en = old_kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
@@ -872,19 +870,21 @@ class ReferenceCatalogs(object):
         return []
 
     @staticmethod
-    def __load_catalog(path: str) -> dict:
+    def __load_catalog(path: str) -> Tuple[str, dict]:
         if os.path.isfile(path):
             try:
                 j_obj = Utility.load_json(path)
                 if j_obj is None or not isinstance(j_obj, dict) or RvConstants.REFERENCE_DATA not in j_obj:
-                    return {}  # not a manifest
-                return {
-                    record.get(Constants.SYS_ID): record
-                    for record in j_obj.get(RvConstants.REFERENCE_DATA)
-                }
+                    return '', {}  # not a manifest
+                kind = j_obj.get(RvConstants.REFERENCE_DATA, [{}])[0].get(Constants.SYS_KIND, '')
+                return (kind,
+                        {
+                            record.get(Constants.SYS_ID): record
+                            for record in j_obj.get(RvConstants.REFERENCE_DATA)
+                        })
             except json.decoder.JSONDecodeError as err:
                 print(f'Error loading JSON {path}: {str(err)}.')
-        return {}
+        return '', {}
 
     @staticmethod
     def find_files(directory_parts=None, root=os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES),

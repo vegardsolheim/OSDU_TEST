@@ -123,8 +123,9 @@ class TypeCatalog(object):
         return manifest_file
 
     @staticmethod
-    def manifest_key(manifest_file: str) -> str:
-        manifest_file = TypeCatalog.__force_extension(manifest_file)
+    def manifest_key(path: str) -> str:
+        """build a manifest key from the path; if not using major or sem-version in the path return the base-name"""
+        manifest_file = TypeCatalog.__force_extension(path)
         for i, re_pattern in enumerate(TypeCatalog.__XLSX_OR_JSON_MAJOR_MATCH):
             if matching := re_pattern.findall(manifest_file):
                 if i in [2, 6]:
