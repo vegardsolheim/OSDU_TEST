@@ -575,7 +575,7 @@ With milestone M19 a reference value list is introduced, which allows the defini
 This control is available via
 the [reference-data--PreferredSchemaVersion](../../E-R/reference-data/PreferredSchemaVersion.1.0.0.md).
 OSDU ships default reference value records
-in [this manifest](../../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.0.0.json). The list is
+in [this manifest](../../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json). The list is
 under LOCAL governance and therefore only considered as example for local modification.
 
 'Good citizen' applications and services will query PreferredSchemaVersion and create Storage records with the preferred

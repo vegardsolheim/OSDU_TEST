@@ -28,8 +28,8 @@ Changes between [osdu:wks:reference-data--ResourceCurationStatus:1.0.0](../../..
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook ResourceCurationStatus.1.0.0.xlsx](../../../ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx)
-* [Manifest record ResourceCurationStatus.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/FIXED/ResourceCurationStatus.1.0.0.json)
+* [Reference value workbook ResourceCurationStatus.1.0.0.xlsx](../../../ReferenceValues/Published/ResourceCurationStatus.1.xlsx)
+* [Manifest record ResourceCurationStatus.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/FIXED/ResourceCurationStatus.1.json)
 
 [Back to TOC](#TOC)
 

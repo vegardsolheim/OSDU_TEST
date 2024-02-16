@@ -54,25 +54,25 @@ The E-R diagram showing the relationships between the different objects as well 
 
 ## Reference Values 
 
-- [SampleType](../../../ReferenceValues/Published/SampleType.1.0.0.xlsx)
+- [SampleType](../../../ReferenceValues/Published/SampleType.1.xlsx)
 - ConventionalCoreType
 - SidewallCoreType
-- [RockSampleType](../../../ReferenceValues/Published/RockSampleType.1.0.0.xlsx)
-- [SampleAcquisitionType](../../../ReferenceValues/Published/SampleAcquisitionType.1.0.0.xlsx)
-- [SampleAnalysisFamily](../../../ReferenceValues/Published/SampleAnalysisFamily.1.0.0.xlsx)
-- [SampleAnalysisSubFamily](../../../ReferenceValues/Published/SampleAnalysisSubFamily.1.0.0.xlsx)
-- [SampleAnalysisType](../../../ReferenceValues/Published/SampleAnalysisType.1.0.0.xlsx)
-- [SampleCompositionComponent](../../../ReferenceValues/Published/SampleCompositionComponent.1.0.0.xlsx)
-- [SampleContainerServiceType](../../../ReferenceValues/Published/SampleContainerServiceType.1.0.0.xlsx)
-- [SampleContainerType](../../../ReferenceValues/Published/SampleContainerType.1.0.0.xlsx)
+- [RockSampleType](../../../ReferenceValues/Published/RockSampleType.1.xlsx)
+- [SampleAcquisitionType](../../../ReferenceValues/Published/SampleAcquisitionType.1.xlsx)
+- [SampleAnalysisFamily](../../../ReferenceValues/Published/SampleAnalysisFamily.1.xlsx)
+- [SampleAnalysisSubFamily](../../../ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx)
+- [SampleAnalysisType](../../../ReferenceValues/Published/SampleAnalysisType.1.xlsx)
+- [SampleCompositionComponent](../../../ReferenceValues/Published/SampleCompositionComponent.1.xlsx)
+- [SampleContainerServiceType](../../../ReferenceValues/Published/SampleContainerServiceType.1.xlsx)
+- [SampleContainerType](../../../ReferenceValues/Published/SampleContainerType.1.xlsx)
 - SampleOrientationType
-- [SampleOriginType](../../../ReferenceValues/Published/SampleOriginType.1.0.0.xlsx)
-- [SamplePreparationMethod](../../../ReferenceValues/Published/SamplePreparationMethod.1.0.0.xlsx)
-- [SamplePreparationType](../../../ReferenceValues/Published/SamplePreparationType.1.0.0.xlsx)
-- [SampleAnalysisCategoryTag](../../../ReferenceValues/Published/SamplesAnalysisCategoryTag.1.0.0.xlsx)
-- [SamplingPointType](../../../ReferenceValues/Published/SamplingPointType.1.0.0.xlsx)
-- [CustodyEventType](../../../ReferenceValues/Published/CustodyEventType.1.0.0.xlsx)
-- [MudTracerType](../../../ReferenceValues/Published/MudTracerType.1.0.1.xlsx)
+- [SampleOriginType](../../../ReferenceValues/Published/SampleOriginType.1.xlsx)
+- [SamplePreparationMethod](../../../ReferenceValues/Published/SamplePreparationMethod.1.xlsx)
+- [SamplePreparationType](../../../ReferenceValues/Published/SamplePreparationType.1.xlsx)
+- [SampleAnalysisCategoryTag](../../../ReferenceValues/Published/SamplesAnalysisCategoryTag.1.xlsx)
+- [SamplingPointType](../../../ReferenceValues/Published/SamplingPointType.1.xlsx)
+- [CustodyEventType](../../../ReferenceValues/Published/CustodyEventType.1.xlsx)
+- [MudTracerType](../../../ReferenceValues/Published/MudTracerType.1.xlsx)
 
 
 # REFERENCE DOCUMENTATION 

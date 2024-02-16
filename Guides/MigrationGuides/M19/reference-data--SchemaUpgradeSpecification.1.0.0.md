@@ -148,8 +148,8 @@ Changes between [osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0](../.
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook SchemaUpgradeSpecification.1.0.0.xlsx](../../../ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx)
-* [Manifest record SchemaUpgradeSpecification.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json)
+* [Reference value workbook SchemaUpgradeSpecification.1.0.0.xlsx](../../../ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx)
+* [Manifest record SchemaUpgradeSpecification.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json)
 
 [Back to TOC](#TOC)
 

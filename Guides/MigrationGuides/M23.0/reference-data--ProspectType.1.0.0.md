@@ -28,7 +28,7 @@ PPDM governs the content, thus this list is declared OPEN governance in OSDU.
 # Value Spreadsheet and Manifest
 
 * &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Prospect_Type)
-* &rarr; [Manifest record ProspectType.1.1.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/ProspectType.1.1.0.json)
+* &rarr; [Manifest record ProspectType.1.1.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/ProspectType.1.json)
 
 [Back to TOC](#TOC)
 

@@ -86,8 +86,8 @@ Changes between [osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0]
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook StratigraphicColumnRankUnitType.1.1.0.xlsx](../../../ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx)
-* [Manifest record StratigraphicColumnRankUnitType.1.1.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/StratigraphicColumnRankUnitType.1.1.0.json)
+* [Reference value workbook StratigraphicColumnRankUnitType.1.1.0.xlsx](../../../ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx)
+* [Manifest record StratigraphicColumnRankUnitType.1.1.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/StratigraphicColumnRankUnitType.1.json)
 
 [Back to TOC](#TOC)
 

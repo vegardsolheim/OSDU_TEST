@@ -63,8 +63,8 @@ Changes between [osdu:wks:reference-data--FacetRole:1.0.0](../../../E-R/referenc
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook FacetRole.1.1.0.xlsx](../../../ReferenceValues/Published/FacetRole.1.1.0.xlsx)
-* [Manifest record FacetRole.1.1.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/FacetRole.1.1.0.json)
+* [Reference value workbook FacetRole.1.1.0.xlsx](../../../ReferenceValues/Published/FacetRole.1.xlsx)
+* [Manifest record FacetRole.1.1.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/FacetRole.1.json)
 
 [Back to TOC](#TOC)
 

@@ -254,7 +254,7 @@ specific to the source should be defined and selected
 
 <summary markdown="span">ParentMatchingRuleSets "header"</summary>
 
-<OsduImportJSON>[ParentMatchingRuleSets manifest, full record](../../../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.2.0.json#only.ReferenceData[0].data.Name|Description|NamespaceID|Code|SourceKind|TargetKind)</OsduImportJSON>
+<OsduImportJSON>[ParentMatchingRuleSets manifest, full record](../../../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.json#only.ReferenceData[0].data.Name|Description|NamespaceID|Code|SourceKind|TargetKind)</OsduImportJSON>
 
 ```json
 {
@@ -284,7 +284,7 @@ member listing the conditions which **all** have to be satisfied (logical AND).
 
 <summary markdown="span">ParentMatchingRuleSets, MatchingRuleSets Name=MatchByFacilityName and ReplaceAttributes specifications</summary>
 
-<OsduImportJSON>[ParentMatchingRuleSets manifest, full record](../../../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.2.0.json#only.ReferenceData[0].data.MatchingRuleSets[0])</OsduImportJSON>
+<OsduImportJSON>[ParentMatchingRuleSets manifest, full record](../../../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.json#only.ReferenceData[0].data.MatchingRuleSets[0])</OsduImportJSON>
 
 ```json
 {
@@ -319,7 +319,7 @@ member listing the conditions which **all** have to be satisfied (logical AND).
 
 <summary markdown="span">ParentMatchingRuleSets, MatchingRuleSets Name=MatchByName and Name=MatchByServiceCompanyID</summary>
 
-<OsduImportJSON>[ParentMatchingRuleSets manifest, full record](../../../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.2.0.json#only.ReferenceData[1].data.MatchingRuleSets)</OsduImportJSON>
+<OsduImportJSON>[ParentMatchingRuleSets manifest, full record](../../../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.json#only.ReferenceData[1].data.MatchingRuleSets)</OsduImportJSON>
 
 ```json
 {
@@ -366,7 +366,7 @@ member listing the conditions which **all** have to be satisfied (logical AND).
 
 <summary markdown="span">ParentMatchingRuleSets, MatchingRuleSets Name=MatchByOrganisationName and Name=MatchByContractorContractorTypeID</summary>
 
-<OsduImportJSON>[ParentMatchingRuleSets manifest, full record](../../../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.2.0.json#only.ReferenceData[2].data.MatchingRuleSets)</OsduImportJSON>
+<OsduImportJSON>[ParentMatchingRuleSets manifest, full record](../../../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.json#only.ReferenceData[2].data.MatchingRuleSets)</OsduImportJSON>
 
 ```json
 {

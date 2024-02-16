@@ -28,8 +28,8 @@ This reference list contained one record with a trailing dot. This causes aliasi
 
 # Value Spreadsheet and Manifest
 
-* &rarr; [Reference value workbook DepositionalEnvironment.1.0.0.xlsx](../../../ReferenceValues/Published/DepositionalEnvironment.1.0.0.xlsx)
-* &rarr; [Manifest record DepositionalEnvironment.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/DepositionalEnvironment.1.0.0.json)
+* &rarr; [Reference value workbook DepositionalEnvironment.1.0.0.xlsx](../../../ReferenceValues/Published/DepositionalEnvironment.1.xlsx)
+* &rarr; [Manifest record DepositionalEnvironment.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/DepositionalEnvironment.1.json)
 
 [Back to TOC](#TOC)
 

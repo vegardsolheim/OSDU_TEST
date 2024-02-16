@@ -597,7 +597,7 @@ it doesn't define the units for plane angle and geologic age.
    The Energistics unit of measure catalog comes
    with a symbolic `PI`; at some point you need to convert this into a number
    to perform conversions. The current list can be found in 
-   [UnitOfMeasure](../../E-R/reference-data/UnitOfMeasure.1.0.0.md#reference-values-for-unitofmeasure100) 
+   [UnitOfMeasure](../../E-R/reference-data/UnitOfMeasure.1.0.0.md#reference-values-for-unitofmeasure) 
    (Please be patient while the large table loads.)
    technically the JSON serialization uses a default precision._   
 6. Optimizations: certainly I support the notion of unitID and CRS_ID 

@@ -28,7 +28,7 @@ Changes between [osdu:wks:reference-data--SeismicWaveType:1.0.1](../../../E-R/re
 # Value Spreadsheet and Manifest
 
 * &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Wave_Type)
-* &rarr; [Manifest record SeismicWaveType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicWaveType.1.0.1.json)
+* &rarr; [Manifest record SeismicWaveType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicWaveType.1.json)
 
 [Back to TOC](#TOC)
 

@@ -97,8 +97,8 @@ Changes between [osdu:wks:reference-data--PreferredSchemaVersion:1.0.0](../../..
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook PreferredSchemaVersion.1.0.0.xlsx](../../../ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx)
-* [Manifest record PreferredSchemaVersion.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.0.0.json)
+* [Reference value workbook PreferredSchemaVersion.1.0.0.xlsx](../../../ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx)
+* [Manifest record PreferredSchemaVersion.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json)
 
 [Back to TOC](#TOC)
 

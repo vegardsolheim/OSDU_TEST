@@ -60,7 +60,7 @@ Changes between [osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0](../../
 # Value Spreadsheet and Manifest
 
 * &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantitative_Accuracy_Band)
-* &rarr; [Manifest record QuantitativeAccuracyBand.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/QuantitativeAccuracyBand.1.0.0.json)
+* &rarr; [Manifest record QuantitativeAccuracyBand.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/QuantitativeAccuracyBand.1.json)
 
 [Back to TOC](#TOC)
 

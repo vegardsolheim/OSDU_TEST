@@ -22,8 +22,8 @@ Changes between [osdu:wks:reference-data--ParameterKind:1.0.0](../../../E-R/refe
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook ParameterKind.1.0.0.xlsx](../../../ReferenceValues/Published/ParameterKind.1.0.0.xlsx)
-* [Manifest record ParameterKind.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/ParameterKind.1.0.0.json)
+* [Reference value workbook ParameterKind.1.0.0.xlsx](../../../ReferenceValues/Published/ParameterKind.1.xlsx)
+* [Manifest record ParameterKind.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/ParameterKind.1.json)
 
 [Back to TOC](#TOC)
 

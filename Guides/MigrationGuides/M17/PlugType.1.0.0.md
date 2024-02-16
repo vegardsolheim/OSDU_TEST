@@ -24,8 +24,8 @@ Changes between [osdu:wks:reference-data--PlugType:1.0.0](../../../E-R/reference
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook PlugType.1.0.1.xlsx](../../../ReferenceValues/Published/PlugType.1.0.1.xlsx)
-* [Manifest record PlugType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/PlugType.1.0.1.json)
+* [Reference value workbook PlugType.1.0.1.xlsx](../../../ReferenceValues/Published/PlugType.1.xlsx)
+* [Manifest record PlugType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/PlugType.1.json)
 
 [Back to TOC](#TOC)
 

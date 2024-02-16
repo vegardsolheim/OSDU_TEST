@@ -33,7 +33,7 @@ collection._ Both previous value codes have been shortened and deprecated, one m
 
 # Value Spreadsheet and Manifest
 
-* [Manifest record SidewallCoreType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.0.1.json)
+* [Manifest record SidewallCoreType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.json)
 
 [Back to TOC](#TOC)
 

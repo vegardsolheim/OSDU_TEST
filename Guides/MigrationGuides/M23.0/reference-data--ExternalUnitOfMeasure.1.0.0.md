@@ -27,8 +27,8 @@ Azure. No migration resources are delivered.
 
 # Value Spreadsheet and Manifest
 
-* &rarr; [Reference value workbook ExternalUnitOfMeasure.1.0.0.xlsx](../../../ReferenceValues/Published/ExternalUnitOfMeasure.1.0.0.xlsx)
-* &rarr; [Manifest record ExternalUnitOfMeasure.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/ExternalUnitOfMeasure.1.0.0.json)
+* &rarr; [Reference value workbook ExternalUnitOfMeasure.1.0.0.xlsx](../../../ReferenceValues/Published/ExternalUnitOfMeasure.1.xlsx)
+* &rarr; [Manifest record ExternalUnitOfMeasure.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/ExternalUnitOfMeasure.1.json)
 
 [Back to TOC](#TOC)
 

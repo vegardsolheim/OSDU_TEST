@@ -410,9 +410,9 @@ One value, `Directional` has been marked as deprecated and should be replaced by
 A set of data quality rules to assess a specific aspect in the trustworthiness of data ([source: PPDM Association](https://og.enterprise.slack.com/files/U027UFFRUUA/F038SGPGDRU/quality_data_rule_set_ppdm_20220328.xlsx)).
 Also known as Data Quality Dimensions. This new reference value type is about the quality dimensions in which a dataset may be assessed, e.g. completeness. A data item usually requires assessment by several sets of rules before it can be trusted. This is not a list of the actual quality rules. 
 
-| Type                        | Governance Mode | Manifest                                                                                                         |
-|-----------------------------|-----------------|------------------------------------------------------------------------------------------------------------------|
-| DataRuleDimensionType:1.0.0 | OPEN            | &rarr; [DataRuleDimensionType.1.0.0.json](../../Manifests/reference-data/OPEN/DataRuleDimensionType.1.0.0.json)  |
+| Type                        | Governance Mode | Manifest                                                                                                     |
+|-----------------------------|-----------------|--------------------------------------------------------------------------------------------------------------|
+| DataRuleDimensionType:1.0.0 | OPEN            | &rarr; [DataRuleDimensionType.1.0.0.json](../../Manifests/reference-data/OPEN/DataRuleDimensionType.1.json)  |
 
 [Back to TOC](#TOC)
 
@@ -420,13 +420,13 @@ Also known as Data Quality Dimensions. This new reference value type is about th
 
 This work-stream introduced the following new reference value lists:
 
-2. [`osdu:wks:reference-data--InSARApplication:1.0.0`](../../Manifests/reference-data/LOCAL/InSARApplication.1.0.0.json)<br>(LOCAL governance)
-3. [`osdu:wks:reference-data--InSARFrequencyBand:1.0.0`](../../Manifests/reference-data/FIXED/InSARFrequencyBand.1.0.0.json)<br>(FIXED governance)
-4. [`osdu:wks:reference-data--InSARImageMode:1.0.0`](../../Manifests/reference-data/LOCAL/InSARImageMode.1.0.0.json)<br>(LOCAL governance)
-5. [`osdu:wks:reference-data--InSARPolarisation:1.0.0`](../../Manifests/reference-data/FIXED/InSARPolarisation.1.0.0.json)<br>(FIXED governance)
-6. [`osdu:wks:reference-data--InSARProcessingType:1.0.0`](../../Manifests/reference-data/OPEN/InSARProcessingType.1.0.0.json)<br>(OPEN governance)
-7. [`osdu:wks:reference-data--SatelliteGeometry:1.0.0`](../../Manifests/reference-data/OPEN/SatelliteGeometry.1.0.0.json)<br>(OPEN governance)
-8. [`osdu:wks:reference-data--SatelliteMission:1.0.0`](../../Manifests/reference-data/LOCAL/SatelliteMission.1.0.0.json)<br>(LOCAL governance)
+2. [`osdu:wks:reference-data--InSARApplication:1.0.0`](../../Manifests/reference-data/LOCAL/InSARApplication.1.json)<br>(LOCAL governance)
+3. [`osdu:wks:reference-data--InSARFrequencyBand:1.0.0`](../../Manifests/reference-data/FIXED/InSARFrequencyBand.1.json)<br>(FIXED governance)
+4. [`osdu:wks:reference-data--InSARImageMode:1.0.0`](../../Manifests/reference-data/LOCAL/InSARImageMode.1.json)<br>(LOCAL governance)
+5. [`osdu:wks:reference-data--InSARPolarisation:1.0.0`](../../Manifests/reference-data/FIXED/InSARPolarisation.1.json)<br>(FIXED governance)
+6. [`osdu:wks:reference-data--InSARProcessingType:1.0.0`](../../Manifests/reference-data/OPEN/InSARProcessingType.1.json)<br>(OPEN governance)
+7. [`osdu:wks:reference-data--SatelliteGeometry:1.0.0`](../../Manifests/reference-data/OPEN/SatelliteGeometry.1.json)<br>(OPEN governance)
+8. [`osdu:wks:reference-data--SatelliteMission:1.0.0`](../../Manifests/reference-data/LOCAL/SatelliteMission.1.json)<br>(LOCAL governance)
 
 [Back to TOC](#TOC)
 
@@ -434,26 +434,26 @@ This work-stream introduced the following new reference value lists:
 
 The Petrophysics work-stream contributed a number of new reference value lists:
 
-1. [`osdu:wks:reference-data--ConventionalCoreType:1.0.0`](../../Manifests/reference-data/FIXED/ConventionalCoreType.1.0.1.json) _A
+1. [`osdu:wks:reference-data--ConventionalCoreType:1.0.0`](../../Manifests/reference-data/FIXED/ConventionalCoreType.1.json) _A
    reference value type for Conventional Cores._<br>(FIXED governance)
 2. `osdu:wks:reference-data--CorePreservationType:1.0.0` _The
    core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc._<br>(OPEN governance)
-3. [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0`](../../Manifests/reference-data/OPEN/GrainDensityMeasurementType.1.0.1.json) 
+3. [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0`](../../Manifests/reference-data/OPEN/GrainDensityMeasurementType.1.json) 
    _The kind of grain density measurement, which is applied in, e.g. routine core analysis._<br>(OPEN governance)
 4. `osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0` 
    _The kind of permeability measurement applied in, e.g., routine core analysis._<br>(OPEN governance)
 5. `osdu:wks:reference-data--PorosityMeasurementType:1.0.0`
    _The kind of porosity measurement applied in, e.g., routine core analysis._<br>(OPEN governance)
-6. [`osdu:wks:reference-data--PressureMeasurementType:1.0.0`](../../Manifests/reference-data/OPEN/PressureMeasurementType.1.0.0.json) _
+6. [`osdu:wks:reference-data--PressureMeasurementType:1.0.0`](../../Manifests/reference-data/OPEN/PressureMeasurementType.1.json) _
    The enumeration for PressureMeasurement types like Ambient or Overburden._<br>(OPEN governance)
-7. [`osdu:wks:reference-data--RockSampleType:1.0.0`](../../Manifests/reference-data/OPEN/RockSampleType.1.0.0.json) _The classification
+7. [`osdu:wks:reference-data--RockSampleType:1.0.0`](../../Manifests/reference-data/OPEN/RockSampleType.1.json) _The classification
    of rock samples._<br>(OPEN governance)
 8. `osdu:wks:reference-data--SampleOrientationType:1.0.0` _The
    sample orientation direction, which describes the core sample's relationship to the bedding or drilling
    direction._<br>(FIXED governance)
 9. `osdu:wks:reference-data--SaturationMethodType:1.0.0` _The
    method used to obtain the saturation measurement values, e.g., Dean Stark, Retort, Karl Fischer._<br>(OPEN governance)
-10. [`osdu:wks:reference-data--SidewallCoreType:1.0.0`](../../Manifests/reference-data/FIXED/SidewallCoreType.1.0.1.json) _A reference
+10. [`osdu:wks:reference-data--SidewallCoreType:1.0.0`](../../Manifests/reference-data/FIXED/SidewallCoreType.1.json) _A reference
     value type for Sidewall Cores._ <br>(FIXED governance). The description is changed after PPDM took over the governance of this list in M17.
 
 [Back to TOC](#TOC)

@@ -49,7 +49,7 @@ Changes between [osdu:wks:reference-data--DocumentType:1.0.0](../../../E-R/refer
 
 # Value Spreadsheet and Manifest
 
-* [Manifest record DocumentType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/DocumentType.1.0.0.json)
+* [Manifest record DocumentType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/DocumentType.1.json)
 
 [Back to TOC](#TOC)
 

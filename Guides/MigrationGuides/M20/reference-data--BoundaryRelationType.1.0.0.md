@@ -25,8 +25,8 @@ Changes between [osdu:wks:reference-data--BoundaryRelationType:1.0.0](../../../E
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook BoundaryRelationType.1.0.0.xlsx](../../../ReferenceValues/Published/BoundaryRelationType.1.0.0.xlsx)
-* [Manifest record BoundaryRelationType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/FIXED/BoundaryRelationType.1.0.0.json)
+* [Reference value workbook BoundaryRelationType.1.0.0.xlsx](../../../ReferenceValues/Published/BoundaryRelationType.1.xlsx)
+* [Manifest record BoundaryRelationType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/FIXED/BoundaryRelationType.1.json)
 
 [Back to TOC](#TOC)
 

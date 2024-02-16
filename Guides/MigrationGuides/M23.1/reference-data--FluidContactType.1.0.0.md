@@ -24,8 +24,8 @@ Content changes (schema unchanged) [osdu:wks:reference-data--FluidContactType:1.
 
 # Value Spreadsheet and Manifest
 
-* &rarr; [Reference value workbook FluidContactType.1.0.0.xlsx](../../../ReferenceValues/Published/FluidContactType.1.0.0.xlsx)
-* &rarr; [Manifest record FluidContactType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/FIXED/FluidContactType.1.0.0.json)
+* &rarr; [Reference value workbook FluidContactType.1.xlsx](../../../ReferenceValues/Published/FluidContactType.1.xlsx)
+* &rarr; [Manifest record FluidContactType.1.json](../../../ReferenceValues/Manifests/reference-data/FIXED/FluidContactType.1.json)
 
 [Back to TOC](#TOC)
 

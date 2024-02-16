@@ -48,7 +48,7 @@ Changes between [osdu:wks:reference-data--PerforationGunPhasingType:1.0.0](../..
 
 # Value Spreadsheet and Manifest
 
-* [Manifest record PerforationGunPhasingType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/PerforationGunPhasingType.1.0.1.json)
+* [Manifest record PerforationGunPhasingType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/PerforationGunPhasingType.1.json)
 
 [Back to TOC](#TOC)
 

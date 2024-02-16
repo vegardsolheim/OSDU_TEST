@@ -28,7 +28,7 @@ resources.
 
 The [script ISOResource_converter.py](ISOResource_converter.py)
 reads the two workbooks and assembles the contents of the resulting
-[Currency.1.0.0.xlsx reference data](../../Published/Currency.1.0.0.xlsx).
+[Currency.1.0.0.xlsx reference data](../../Published/Currency.1.xlsx).
 
 Country codes are not created as reference data yet. GeoPoliticalEntity
 belongs to the master-data group-type. and is therefore out of scope for

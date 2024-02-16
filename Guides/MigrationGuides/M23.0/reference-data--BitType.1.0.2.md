@@ -24,7 +24,7 @@ Changes between [osdu:wks:reference-data--BitType:1.0.2](../../../E-R/reference-
 # Value Spreadsheet and Manifest
 
 * &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Drill_Bit_Type)
-* &rarr; [Manifest record BitType.1.0.2.json](../../../ReferenceValues/Manifests/reference-data/OPEN/BitType.1.0.2.json)
+* &rarr; [Manifest record BitType.1.0.2.json](../../../ReferenceValues/Manifests/reference-data/OPEN/BitType.1.json)
 
 [Back to TOC](#TOC)
 

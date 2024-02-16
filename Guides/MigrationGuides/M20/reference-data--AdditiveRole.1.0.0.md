@@ -106,7 +106,7 @@ Changes between [osdu:wks:reference-data--AdditiveRole:1.0.0](../../../E-R/refer
 
 # Value Spreadsheet and Manifest
 
-* [Manifest record AdditiveRole.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/AdditiveRole.1.0.0.json)
+* [Manifest record AdditiveRole.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/AdditiveRole.1.json)
 
 [Back to TOC](#TOC)
 

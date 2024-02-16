@@ -32,7 +32,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--OperatingEnvironmen
 # Value Spreadsheet and Manifest
 
 * &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Operating_Environment)
-* &rarr; [Manifest record OperatingEnvironment.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/OperatingEnvironment.1.0.0.json)
+* &rarr; [Manifest record OperatingEnvironment.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/OperatingEnvironment.1.json)
 
 [Back to TOC](#TOC)
 

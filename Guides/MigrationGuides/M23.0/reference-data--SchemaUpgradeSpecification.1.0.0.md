@@ -51,8 +51,8 @@ generated reference data.
 
 # Value Spreadsheet and Manifest
 
-* &rarr; [Reference value workbook SchemaUpgradeSpecification.1.0.0.xlsx](../../../ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx)
-* &rarr; [Manifest record SchemaUpgradeSpecification.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json)
+* &rarr; [Reference value workbook SchemaUpgradeSpecification.1.0.0.xlsx](../../../ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx)
+* &rarr; [Manifest record SchemaUpgradeSpecification.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json)
 
 [Back to TOC](#TOC)
 

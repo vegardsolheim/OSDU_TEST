@@ -137,28 +137,28 @@ catalog/manifests:
 ###  FormationIntegritySurfacePressureDataSource:1.0.0
 
 * [FormationIntegritySurfacePressureDataSource](../../../E-R/reference-data/FormationIntegritySurfacePressureDataSource.1.0.0.md) &mdash; _The measurement source for Formation Integrity Surface Pressure readings._
-* [Manifest](../../Manifests/reference-data/OPEN/FormationIntegrityPressureDataSource.1.0.0.json)
+* [Manifest](../../Manifests/reference-data/OPEN/FormationIntegrityPressureDataSource.1.json)
 
 ### FormationIntegrityTestResult:1.0.0 
 
 * [FormationIntegrityTestResult:1.0.0](../../../E-R/reference-data/FormationIntegrityTestResult.1.0.0.md) &mdash; _The set of outcome types from a completed Formation Integrity Test._
-* [Manifest](../../Manifests/reference-data/OPEN/FormationIntegrityTestResult.1.0.0.json)
+* [Manifest](../../Manifests/reference-data/OPEN/FormationIntegrityTestResult.1.json)
 
 ### FormationIntegrityTestType:1.0.0
 
 * [FormationIntegrityTestType:1.0.0](../../../E-R/reference-data/FormationIntegrityTestType.1.0.0.md) &mdash; _The list of different types of Formation Integrity Tests that can be performed._
-* [Manifest](../../Manifests/reference-data/OPEN/FormationIntegrityTestType.1.0.0.json)
+* [Manifest](../../Manifests/reference-data/OPEN/FormationIntegrityTestType.1.json)
 
 ### FormationPressureTestType:1.0.0
 
 * [FormationPressureTestType:1.0.0](../../../E-R/reference-data/FormationPressureTestType.1.0.0.md) &mdash; _FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Off Test, Extended Leak Off Test
-* [Manifest](../../Manifests/reference-data/OPEN/FormationPressureTestType.1.0.0.json)
+* [Manifest](../../Manifests/reference-data/OPEN/FormationPressureTestType.1.json)
 
 
 ### MudBaseType:1.0.0
 
 * [MudBaseType:1.0.0](../../../E-R/reference-data/MudBaseType.1.0.0.md) &mdash; _The base fluid type of the Mud/Drilling Fluid in well at time of the Formation Integrity test._
-* [Manifest](../../Manifests/reference-data/OPEN/MudBaseType.1.0.0.json)
+* [Manifest](../../Manifests/reference-data/OPEN/MudBaseType.1.json)
 
 
 [Back to TOC](#TOC)
@@ -171,7 +171,7 @@ A new LOCAL [reference list](../../../E-R/reference-data/ImageLightingCondition.
 [RockImage](../../../E-R/work-product-component/RockImage.1.0.0.md).
 "The type of lighting conditions captured in the image."
 
-The Manifest is located [here (updated in M17 to version 1.0.1)](../../Manifests/reference-data/OPEN/ImageLightingCondition.1.0.1.json).
+The Manifest is located [here (updated in M17 to version 1.0.1)](../../Manifests/reference-data/OPEN/ImageLightingCondition.1.json).
 
 [Back to TOC](#TOC)
 
@@ -225,7 +225,7 @@ A new OPEN [reference list](../../../E-R/reference-data/RockImageType.1.0.0.md) 
 [RockImage](../../../E-R/work-product-component/RockImage.1.0.0.md). "The type of image taken
 of a rock sample. For example a photograph or CT image."
 
-The Manifest is located [here](../../Manifests/reference-data/OPEN/RockImageType.1.0.0.json).
+The Manifest is located [here](../../Manifests/reference-data/OPEN/RockImageType.1.json).
 
 [Back to TOC](#TOC)
 
@@ -234,7 +234,7 @@ The Manifest is located [here](../../Manifests/reference-data/OPEN/RockImageType
 ## StratigraphicRoleType
 
 The reference value list was extended by one new code `Sequencestratigraphic`, see 
-[manifest](../../Manifests/reference-data/FIXED/StratigraphicRoleType.1.0.0.json).
+[manifest](../../Manifests/reference-data/FIXED/StratigraphicRoleType.1.json).
 
 | `id`                                                                     | Name                  | Description                                                                                                                                                                                                                                                                     | Comment   |
 |--------------------------------------------------------------------------|-----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
@@ -319,7 +319,7 @@ definitions from Unit of Measure Standard V1.0):
 * `RUB` — Russian Ruble
 * `USD` — US Dollar
 
-The currency symbols and names are derived from the [Currency:1.0.0](../../Manifests/reference-data/OPEN/Currency.1.0.0.json) manifest.
+The currency symbols and names are derived from the [Currency:1.0.0](../../Manifests/reference-data/OPEN/Currency.1.json) manifest.
 
 | `id`                                                                            | Name                              | Description                                         |
 |---------------------------------------------------------------------------------|-----------------------------------|-----------------------------------------------------|
@@ -429,7 +429,7 @@ Unit Codes use the same symbols as the Energistics sources. The record `id`s are
 because they often include characters, which are not permitted as part of OSDU record `id`s.
 
 All cost units contain `DisplayName` alias definitions, which use the currency symbol derived from the 
-[Currency:1.0.0](../../Manifests/reference-data/OPEN/Currency.1.0.0.json) manifest.
+[Currency:1.0.0](../../Manifests/reference-data/OPEN/Currency.1.json) manifest.
 
 ### Example values for US Dollar
 

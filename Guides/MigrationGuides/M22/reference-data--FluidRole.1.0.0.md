@@ -37,8 +37,8 @@ Changes between [osdu:wks:reference-data--FluidRole:1.0.0](../../../E-R/referenc
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook FluidRole.1.0.1.xlsx](../../../ReferenceValues/Published/FluidRole.1.0.1.xlsx)
-* [Manifest record FluidRole.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/FluidRole.1.0.1.json)
+* [Reference value workbook FluidRole.1.0.1.xlsx](../../../ReferenceValues/Published/FluidRole.1.xlsx)
+* [Manifest record FluidRole.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/FluidRole.1.json)
 
 [Back to TOC](#TOC)
 

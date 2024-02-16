@@ -24,7 +24,7 @@ Changes between [osdu:wks:reference-data--MarkerType:1.0.1](../../../E-R/referen
 # Value Spreadsheet and Manifest
 
 * &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Wellbore_Marker_Type)
-* &rarr; [Manifest record MarkerType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/MarkerType.1.0.1.json)
+* &rarr; [Manifest record MarkerType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/MarkerType.1.json)
 
 [Back to TOC](#TOC)
 

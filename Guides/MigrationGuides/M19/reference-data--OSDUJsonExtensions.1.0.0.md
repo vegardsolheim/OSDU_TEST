@@ -24,8 +24,8 @@ Changes between [osdu:wks:reference-data--OSDUJsonExtensions:1.0.0](../../../E-R
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook OSDUJsonExtensions.1.0.0.xlsx](../../../ReferenceValues/Published/OSDUJsonExtensions.1.0.0.xlsx)
-* [Manifest record OSDUJsonExtensions.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/FIXED/OSDUJsonExtensions.1.0.0.json)
+* [Reference value workbook OSDUJsonExtensions.1.0.0.xlsx](../../../ReferenceValues/Published/OSDUJsonExtensions.1.xlsx)
+* [Manifest record OSDUJsonExtensions.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/FIXED/OSDUJsonExtensions.1.json)
 
 [Back to TOC](#TOC)
 
