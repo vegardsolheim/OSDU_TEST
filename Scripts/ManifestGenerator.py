@@ -712,9 +712,7 @@ class IntegrityTest(object):
 
 class ReferenceCatalogs(object):
     FILES = {}
-    OTHER_CATALOGS = {}
     COMMUNITY_FILES = {}
-    IGNORE_PS = ['ID', 'AliasNameTypeID']
     #         "Source": "Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.",
     SOURCE_RE = re.compile('Workbook ([^\]]+); commit SHA ([^\]]+).')
     VALUES = 'Values'
@@ -722,6 +720,9 @@ class ReferenceCatalogs(object):
     CHANGED = "Changed Items"
     NEW_ONE = 'New Items'
     COUNT = 'Count'
+    __IGNORE_PTY = ['ID', 'AliasNameTypeID']
+    __CATALOG_CACHE = {}
+    __NAME_2_MANIFEST_KEYS = {}
     __KNOWN_ISSUES = {
         'SchemaUpgradeSpecification': {
             VALUES: [
@@ -751,13 +752,12 @@ class ReferenceCatalogs(object):
         Logger.stage_info_pop()
 
     @staticmethod
-    def __add_highest_version(file_dict: dict, reference_value_name: str, path: str):
-        if reference_value_name not in file_dict:
-            file_dict[reference_value_name] = path
-        else:
-            other_path = file_dict[reference_value_name]
-            if SemanticVersionComparison.compare(other_path, path) < 0:
-                file_dict[reference_value_name] = path
+    def __add_highest_version(file_dict: dict, manifest_key: str, path: str):
+        manifest_name = TypeCatalog.extract_name(manifest_key)
+        so_far = ReferenceCatalogs.__NAME_2_MANIFEST_KEYS.get(manifest_name, [])
+        so_far.append(path)
+        ReferenceCatalogs.__NAME_2_MANIFEST_KEYS[manifest_name] = list(reversed(sorted(so_far)))
+        file_dict[manifest_key] = path
 
     def scan_and_compare(self):
         MigrationGuide.reset()
@@ -836,18 +836,27 @@ class ReferenceCatalogs(object):
         MigrationGuide.update_guide(entity, md_path, force=True)
 
     @staticmethod
-    def look_up(catalog: str, value: str) -> str:
+    def look_up(property_name: str, value: str) -> str:
+        """given the property name, check whether value is a catalog relationship and complete.
+        In modern reference value workbooks the relationship is already completed by the reader
+        because the reader has the proper target type in the workbook header"""
         result = value
+        if isinstance(value, str):
+            relationship = value.replace(RvConstants.SRN_NAMESPACE_PREFIX_VALUE, 'partition-id')
+            if Constants.ANY_RECORD_ID_COMPILED.match(relationship):  # this is already a relationship, don't touch
+                return value
         if isinstance(value, str) and \
-                catalog not in ReferenceCatalogs.IGNORE_PS and catalog.endswith('ID') and '|' not in value:
-            ct = catalog.split('.')[-1][:-2]
-            if ct in ReferenceCatalogs.FILES:
-                if ct not in ReferenceCatalogs.OTHER_CATALOGS:
-                    ReferenceCatalogs.OTHER_CATALOGS[ct] = ReferenceCatalogs.load_manifest_records(
-                        ReferenceCatalogs.FILES[ct])
-                identifier = 'ID' if ct == 'PropertyType' else 'Code'
-                identity = ReferenceCatalogs.__look_up(ReferenceCatalogs.OTHER_CATALOGS[ct], value, identifier)
-                if identity != '':
+                property_name not in ReferenceCatalogs.__IGNORE_PTY and property_name.endswith('ID') and '|' not in value:
+            catalog = property_name.split('.')[-1][:-2]  # guess the catalog name from the property name like CatalogNameID
+            if catalog in ReferenceCatalogs.__NAME_2_MANIFEST_KEYS:
+                if catalog not in ReferenceCatalogs.__CATALOG_CACHE:
+                    for cat in ReferenceCatalogs.__NAME_2_MANIFEST_KEYS[catalog]:
+                        so_far =  ReferenceCatalogs.__CATALOG_CACHE.get(catalog, [])
+                        so_far.extend(ReferenceCatalogs.load_manifest_records(cat))
+                        ReferenceCatalogs.__CATALOG_CACHE[catalog] = so_far
+                identifier = 'ID' if catalog == 'PropertyType' else 'Code'  # Energistics PWLS exception
+                identity = ReferenceCatalogs.__look_up(ReferenceCatalogs.__CATALOG_CACHE[catalog], value, identifier)
+                if identity != '':  # look up success
                     result = f'{identity}:'
         return result
 
@@ -912,9 +921,9 @@ class ManifestGenerator(object):
 
     def __init__(self, arguments=None):
         arguments = self.__cli_arguments() if arguments is None else arguments
-        self.ingestion_seq_path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                                               *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE,
-                                               RvConstants.INGESTION + RvConstants.JSON)
+        self.ingestion_seq_path = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                                                   *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE,
+                                                   RvConstants.INGESTION + RvConstants.JSON))
         self.n = self.__count_workbooks()
         ItemsRequiringUpdates.clear_required_update_category(ItemsRequiringUpdates.REFERENCE_VALUES_SPELLING)
         Progress.REF_VALUES = 0  # reset

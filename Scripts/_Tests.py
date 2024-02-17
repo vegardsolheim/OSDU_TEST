@@ -1,11 +1,13 @@
 from Scripts.Constants import Constants
 from Scripts.TypeCatalog import TypeCatalog
+from ManifestGenerator import ReferenceCatalogs
 
 
 class SchemaUtilityUnitTest(object):
     def __init__(self):
         self.__methods_in_constants()
         self.__methods_in_type_catalog()
+        self.__methods_in_manifest_generator_reference_catalogs()
 
     @staticmethod
     def __methods_in_constants():
@@ -42,6 +44,13 @@ class SchemaUtilityUnitTest(object):
         assert TypeCatalog.manifest_key('OPEN/SomeReferenceValue.1.0.4') == 'SomeReferenceValue.1'
         assert TypeCatalog.manifest_key('OPEN/SomeReferenceValue.2') == 'SomeReferenceValue.2'
         assert TypeCatalog.manifest_key('OPEN/SomeNonStandard.json') == 'SomeNonStandard.json'
+        assert TypeCatalog.extract_name('SomeReferenceValue.1.Cost') == 'SomeReferenceValue'
+
+    @staticmethod
+    def __methods_in_manifest_generator_reference_catalogs():
+        catalog = ReferenceCatalogs()
+        value = catalog.look_up('FlowTestMeasurementTypeID', 'AnnulusPressure')
+        assert '{{NAMESPACE}}:reference-data--FlowTestMeasurementType:AnnulusPressure:' == value
 
 
 if __name__ == '__main__':

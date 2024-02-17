@@ -157,6 +157,7 @@ class Constants(object):
     SURROGATE_KEY = '(surrogate-key:.+|'
     ANY_NUMBER_PATTERN = '^[0-9]+$'
     ANY_RECORD_ID_PATTERN = ':'.join([SRN_NAMESPACE_PREFIX_P, ANY_ENTITY_PATTERN, ANY_PATTERN, ANY_VERSION_OR_NONE])
+    ANY_RECORD_ID_COMPILED = re.compile(ANY_RECORD_ID_PATTERN)
     GROUP_TYPE_LABEL = 'GroupType'
     ENTITY_TYPE_LABEL = 'EntityType'
     SIDE_CAR_TO_REF = 'SideCarToPropertyName'

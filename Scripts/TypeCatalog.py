@@ -60,6 +60,7 @@ class TypeCatalog(object):
 
     @staticmethod
     def extract_name(name_version: str) -> str:
+        name_version = TypeCatalog.__force_extension(name_version)
         for re_pattern in TypeCatalog.__XLSX_OR_JSON_MAJOR_MATCH:
             if matching := re_pattern.findall(name_version):
                 matches = list(matching[0])
@@ -135,6 +136,13 @@ class TypeCatalog(object):
                 else:
                     return f'{matching[0][0]}.{matching[0][2]}'
         return os.path.basename(manifest_file)
+
+    @staticmethod
+    def manifest_keys_for_name(name: str) -> list[str]:
+        """Given a type name (in a relation) return all manifest keys (e.g., to look up record ids)"""
+        result = []
+
+        return result
 
     def entity_description(self, kind: str) -> str:
         return self.__extract_type_property(kind, 'EntityDescription', '')
