@@ -353,8 +353,8 @@ class ReferenceValueUsage(object):
 
 
 class SchemaUpgradeReferenceCatalog(object):
-    __UPGRADE_SPEC = 'SchemaUpgradeSpecification.1.0.0'
-    __UPGRADE_SPEC_CHAIN = 'SchemaUpgradeChain.1.0.0'
+    __UPGRADE_SPEC = 'SchemaUpgradeSpecification.1'
+    __UPGRADE_SPEC_CHAIN = 'SchemaUpgradeChain.1'
     __SOURCE_KINDS = 'SourceKinds'
     __UPGRADE_SPEC_IDS = 'SchemaUpgradeSpecificationIDs'
     __UPGRADE_SPEC_KIND = Constants.REFERENCE_DATA_GROUP_TYPE + Constants.SEPARATOR_UNESCAPED + \
