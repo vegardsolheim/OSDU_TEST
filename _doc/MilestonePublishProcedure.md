@@ -12,11 +12,15 @@ Publish a Data Definitions Milestone
     1. The issue description is standard "`- [ ] Update to the M{{n}} deliverables from OSDU Data Definitions`", which is checked, when the resources are pushed to the branch.
 2. Once created, "Create merge request" on the issue page.
 
+[Back to TOC](#TOC)
+
 ## 2. Create a data-definitions community mirror issue (Community GitLab)
 
 1. The standard title for the issue is `Publish DD M{{n}} v0.{{n+3}}.0` where n is the milestone number (example for M22: `Publish DD M22 v0.25.0`). Create the issue here, by pressing New issue (top right).
     1. The issue description is "`- [ ] publish the M{{n}} content delivered by OSDU Data Definition`", which is checked, when the resources are pushed to the branch.
 2. Once created, "Create merge request" on the issue page.
+
+[Back to TOC](#TOC)
 
 ## 3. Preparations (Member GitLab)
 
@@ -46,6 +50,8 @@ Typically, after the latest schema/reference value list change, create and check
        updating the Schema service.
     4. After this the repo content is ready to be published.
 
+[Back to TOC](#TOC)
+
 ## 4. Copy to Schema Service Bootstrap Resources
 
 It is important to execute this step before publishing the full schema definition (step 5.) because the incremental
@@ -61,6 +67,8 @@ schema registration resources need to be computed against the latest published m
 4. Create a Merge request for the Schema Service branch. Note that the build is immediately failing on the branch - a
    trusted branch has to be created by a privileged role.
 5. Notify reviewers. 
+
+[Back to TOC](#TOC)
 
 ## 5. Copy to Community data-definitions Repo
 
@@ -96,16 +104,22 @@ git push -o ignoreSecrets
 
 Reason: there are example checksums in the JSON files, which are mistaken as secrets - there are no secrets in the schemas, examples or documentation.
 
+[Back to TOC](#TOC)
+
 ## 6. Merge the milestone branch (Community GitLab)
 
 * Merge the milestone branch into master.
 * Create a new Tag v0.{{n+3}}.0 with n as milestone number, e.g. M22 has tag v0.25.0.
+
+[Back to TOC](#TOC)
 
 ## 7. Rollback all changes on Member GitLab master
 
 Roll back all changes made in [step 3 above](#3-preparations-member-gitlab). The master branch should never be
 manipulated directly and should not contain explicit links to itself or relative links to content only deployed on the
 Community GitLab.
+
+[Back to TOC](#TOC)
 
 ## 8. Prepare the Schema Repository (Member GitLab)
 
@@ -125,18 +139,26 @@ Community GitLab.
    ```
    <br>This command takes a while to complete - depending on the total changes to the Community GitLab repository.
 4. Launch the OsduSchemaComposer - The new tag, see [step 6.](#6-merge-the-milestone-branch-community-gitlab) will be detected and a decision is to be made about the next milestone: 
-   * will it be an incremental milestone, not synchronized with the OSDU platform, then select
+   * will it be an incremental milestone, not synchronized with the OSDU platform, then select **_Incremental Milestone_**
      > | ![NewIncrementalMilestone](./_illustrations/NewIncrementalMilestone.png) |
      > |:------------------------------------------------------------------------:|
      > |   Example for an incremental Next Milestone<br>Example: M23.1 v0.26.1    |
-   * was the just published milestone a Platform-synchronized milestone, then the next milestone number needs to be incremented. Select 
+   * was the just published milestone a Platform-synchronized milestone, then the next milestone number needs to be 
+     incremented. Select **_Platform Milestone_**
      > | ![NewPlatformMilestone](./_illustrations/NewPlatformMilestone.png) |
      > |:------------------------------------------------------------------:|
      > |   Example for a new Platform Milestone<br>Example: M24.0 v0.27.0   |
+   * In both cases, the decision is recorded in the local repository configuration
+     [_doc/_MilestoneSettings.json](_MilestoneSettings.json). Should the decision have to be changed after the fact, the
+     doc/_MilestoneSettings.json file can be deleted. This will force a new milestone type decision.
+5. Run Schema Generation, Reference Value, Documentation 'checked', which creates the new folders and README documents.
+6. Commit and push the changes 
+7. Create a Merge request for the branch created in 2. and merge the changes into the master branch.
+8. The repository is ready for the next milestone work.
+9. Other active branches should be treated by merging the updated master branch into the working branches. In case of
+   conflicts, the master branch version should be accepted/preferred. There are a number of regenerated files, which
+   will be updated correctly after the next full re-run of the Schema Generation.
 
-     
-     
-
-
+[Back to TOC](#TOC)
 
 
