@@ -128,11 +128,11 @@ Community GitLab.
    * will it be an incremental milestone, not synchronized with the OSDU platform, then select
      > | ![NewIncrementalMilestone](./_illustrations/NewIncrementalMilestone.png) |
      > |:------------------------------------------------------------------------:|
-     > |        Example for an incremental Next Milestone - M23.1 v0.26.1         |
+     > |   Example for an incremental Next Milestone<br>Example: M23.1 v0.26.1    |
    * was the just published milestone a Platform-synchronized milestone, then the next milestone number needs to be incremented. Select 
      > | ![NewPlatformMilestone](./_illustrations/NewPlatformMilestone.png) |
      > |:------------------------------------------------------------------:|
-     > |       Example for a new Platform Milestone - M24.0 v0.27.0         |
+     > |   Example for a new Platform Milestone<br>Example: M24.0 v0.27.0   |
 
      
      
