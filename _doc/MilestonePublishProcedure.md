@@ -77,8 +77,9 @@ It is good practice to chunk the copy operations in multiple commits. I use the 
 
 `<item>: M{{n}} DD schema repo commit {{commit-SHA}}` 
 
-with item of the list below, `{{n}}` as milestone number and `{{commit-SHA}}` from the member GitLab schema repo, see above. This let’s us refer back to the exact state of the schema repo source.
-The list of items with schema repo folders in parentheses, target same relative location:
+with item of the list below, `{{n}}` as milestone number and `{{commit-SHA}}` from the member GitLab schema repo, see
+above. This lets us refer back to the exact state of the schema repo source. The list of items with schema repo folders
+in parentheses, target same relative location:
 
 1. "Schema Registration Resources" (`SchemaRegistrationResources`)
 2. "Authoring schemas" (`Authoring` )
@@ -126,7 +127,7 @@ Community GitLab.
 1. Create a new housekeeping issue on the Member GitLab to prepare the next milestone. 
 2. Create a new branch.
 3. On the local clone of the Community GitLab data-definitions mirror, run the command<br>
-   ```commandline
+   ```shell
    {{path-to-the-local-clone-of-the-community-mirror}}> git fetch
    remote: Enumerating objects: 59, done.
    remote: Counting objects: 100% (59/59), done.
@@ -138,16 +139,17 @@ Community GitLab.
     * [new tag]           v0.26.0    -> v0.26.0
    ```
    <br>This command takes a while to complete - depending on the total changes to the Community GitLab repository.
-4. Launch the OsduSchemaComposer - The new tag, see [step 6.](#6-merge-the-milestone-branch-community-gitlab) will be detected and a decision is to be made about the next milestone: 
-   * will it be an incremental milestone, not synchronized with the OSDU platform, then select **_Incremental Milestone_**
+4. Launch the OsduSchemaComposer - The new tag, see [step 6.](#6-merge-the-milestone-branch-community-gitlab) will be
+   detected and a decision is to be made about the next milestone:
+    * Will it be an incremental milestone, then select **_Incremental Milestone_**
      > | ![NewIncrementalMilestone](./_illustrations/NewIncrementalMilestone.png) |
      > |:------------------------------------------------------------------------:|
-     > |   Example for an incremental Next Milestone<br>Example: M23.1 v0.26.1    |
-   * was the just published milestone a Platform-synchronized milestone, then the next milestone number needs to be 
+     > |           Incremental Next Milestone<br>Example: M23.1 v0.26.1           |
+   * Was the just published milestone a Platform-synchronized milestone, then the milestone number needs to be 
      incremented. Select **_Platform Milestone_**
      > | ![NewPlatformMilestone](./_illustrations/NewPlatformMilestone.png) |
      > |:------------------------------------------------------------------:|
-     > |   Example for a new Platform Milestone<br>Example: M24.0 v0.27.0   |
+     > |          New Platform Milestone<br>Example: M24.0 v0.27.0          |
    * In both cases, the decision is recorded in the local repository configuration
      [_doc/_MilestoneSettings.json](_MilestoneSettings.json). Should the decision have to be changed after the fact, the
      doc/_MilestoneSettings.json file can be deleted. This will force a new milestone type decision.
