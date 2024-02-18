@@ -6,6 +6,7 @@ import warnings
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger
 from Scripts.ExtractPropertyList import ExtractPropertyList
+from Scripts.TypeCatalog import TypeCatalog
 
 
 class ReferenceValueProposalWorkbook(object):
@@ -35,9 +36,9 @@ class ReferenceValueProposalWorkbook(object):
         pl = ExtractPropertyList(entity)
         data_prp = pl.property_data_list()
         if Constants.REFERENCE_VALUES_REPO is not None and pl.path is not None and len(data_prp) > 0:
-            file_root = os.path.splitext(os.path.basename(pl.path))[0]
-            entity_name = file_root.split('.')[0]
-            self.xls_path = self.__get_file_path(file_root, overwrite)
+            base_name = TypeCatalog.entity_major(pl.path)
+            entity_name = TypeCatalog.extract_name(base_name)
+            self.xls_path = self.__get_file_path(base_name, overwrite)
             if os.path.isfile(self.xls_path) and not overwrite:
                 print(f'Existing   {self.xls_path}')
                 return
@@ -141,7 +142,8 @@ class ReferenceValueProposalWorkbook(object):
 
     @staticmethod
     def get_record_codes(entity_version: str) -> list[str]:
-        path = ReferenceValueProposalWorkbook.__get_file_path(entity_version, overwrite=True)
+        manifest_key = TypeCatalog.manifest_key(entity_version.replace(Constants.SEPARATOR_UNESCAPED, os.path.sep))
+        path = ReferenceValueProposalWorkbook.__get_file_path(manifest_key, overwrite=True)
         if not os.path.isfile(path):
             return []
         warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')

@@ -1069,7 +1069,7 @@ class ManifestGenerator(object):
                     continue
                 RvConstants.prn(f'Reading {os.path.basename(d[RvConstants.PATH])}...')
                 reader = WorkbookReader(path,
-                                        self.type_catalog.entity_description(
+                                        self.type_catalog.reference_entity_description(
                                             TypeCatalog.file_to_kind(d[RvConstants.PATH])))
                 if reader.is_ok():
                     Logger.stage_info_push(f'Parsing {reader.entity}', True)
@@ -1518,7 +1518,7 @@ class ManifestGenerator(object):
             full_type = f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{versioned_type}'
 
             gov_model = self.type_catalog.governance_model(full_type)
-            description = self.type_catalog.entity_description(full_type)
+            description = self.type_catalog.reference_entity_description(full_type)
             deprecated = description.startswith('DEPRECATED:')
             d, folder = self.__get_folder_and_record(data)
             if d is not None:

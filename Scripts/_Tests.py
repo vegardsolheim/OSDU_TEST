@@ -1,6 +1,7 @@
 from Scripts.Constants import Constants
 from Scripts.TypeCatalog import TypeCatalog
-from ManifestGenerator import ReferenceCatalogs
+from Scripts.ManifestGenerator import ReferenceCatalogs
+from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkbook
 
 
 class SchemaUtilityUnitTest(object):
@@ -8,6 +9,7 @@ class SchemaUtilityUnitTest(object):
         self.__methods_in_constants()
         self.__methods_in_type_catalog()
         self.__methods_in_manifest_generator_reference_catalogs()
+        self.__ref_value_proposal_wb()
 
     @staticmethod
     def __methods_in_constants():
@@ -45,12 +47,36 @@ class SchemaUtilityUnitTest(object):
         assert TypeCatalog.manifest_key('OPEN/SomeReferenceValue.2') == 'SomeReferenceValue.2'
         assert TypeCatalog.manifest_key('OPEN/SomeNonStandard.json') == 'SomeNonStandard.json'
         assert TypeCatalog.extract_name('SomeReferenceValue.1.Cost') == 'SomeReferenceValue'
+        tc = TypeCatalog()
+        ts = tc.reference_types
+        assert len(ts) > 0
+        tn = tc.reference_type_names
+        assert len(tn) > 0
+        assert len(ts) == len(tn)
+        assert tc.governance_model('osdu:wks:reference-data--ActivityLevel:1.0.0') == 'FIXED'
+        assert tc.governance_model('osdu:wks:reference-data--DoesNotExist:1.0.0') == 'Missing'
+        assert TypeCatalog.kind_for_manifest('CoordinateReferenceSystem.1.json').startswith(
+            'osdu:wks:reference-data--CoordinateReferenceSystem:1')
+        assert TypeCatalog.kind_for_manifest('reference-data/CoordinateReferenceSystem.1.json').startswith(
+            'osdu:wks:reference-data--CoordinateReferenceSystem:1')
+        assert TypeCatalog.kind_for_manifest('LOCAL/CoordinateReferenceSystem.1.json').startswith(
+            'osdu:wks:reference-data--CoordinateReferenceSystem:1')
+        assert TypeCatalog.kind_for_manifest('DoesNotExist.1.json') == ''
+        assert TypeCatalog.entity_major('OPEN/UnitQuantity.1.0.0.Cost.json') == 'UnitQuantity.1'
+        assert TypeCatalog.entity_major('OPEN/UnitQuantity.1.Cost.json') == 'UnitQuantity.1'
+        description = tc.reference_entity_description('osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0', )
+        print (description)
 
     @staticmethod
     def __methods_in_manifest_generator_reference_catalogs():
         catalog = ReferenceCatalogs()
         value = catalog.look_up('FlowTestMeasurementTypeID', 'AnnulusPressure')
         assert '{{NAMESPACE}}:reference-data--FlowTestMeasurementType:AnnulusPressure:' == value
+
+    @staticmethod
+    def __ref_value_proposal_wb():
+        properties = ReferenceValueProposalWorkbook.get_record_codes('reference-data--ChronoStratigraphy.1.1.0')
+        assert len(properties) > 0
 
 
 if __name__ == '__main__':

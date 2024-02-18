@@ -22,6 +22,7 @@ class TypeCatalog(object):
         re.compile(r'([\w\-\.]+)(:|\.)(\d+)\.(\d+)\.(\d+)\.([\w\-\.]+)\.xlsx$'),
         re.compile(r'([\w\-\.]+)(:|\.)(\d+)\.([\w\-\.]+)\.xlsx$')
     ]
+    __REF_KIND_MATCH = re.compile(Constants.ANY_REFERENCE_DATA_KIND)
 
     def __init__(self):
         path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, *Constants.MANIFESTS_FOLDER,
@@ -60,6 +61,8 @@ class TypeCatalog(object):
 
     @staticmethod
     def extract_name(name_version: str) -> str:
+        """Given a file name with version or semantic version, extract the name without version number;
+        Note that any group-type-- prefix is preserved."""
         name_version = TypeCatalog.__force_extension(name_version)
         for re_pattern in TypeCatalog.__XLSX_OR_JSON_MAJOR_MATCH:
             if matching := re_pattern.findall(name_version):
@@ -69,6 +72,8 @@ class TypeCatalog(object):
 
     @staticmethod
     def file_to_kind(path: str) -> str:
+        """Given a file path, e.g. a manifest or a schema path, return the kind; note that this is the latest semantic
+        version of the kind as it would be used by the manifest."""
         TypeCatalog.__check_loaded()
         for re_pattern in TypeCatalog.__XLSX_OR_JSON_MAJOR_MATCH:
             if matching := re_pattern.findall(path):
@@ -80,13 +85,26 @@ class TypeCatalog(object):
 
     @property
     def reference_types(self) -> list[str]:
-        return list(self.__types.keys())
+        """return all latest semantic versions for reference values."""
+        result = []
+        for k in self.__types.keys():
+            kind = f'{Constants.OSDU_WKS}{k}'
+            if TypeCatalog.__REF_KIND_MATCH.match(kind):
+                result.append(kind)
+        return result
 
     @property
     def reference_type_names(self) -> list[str]:
-        return [kind.split(':')[0].split(Constants.SEPARATOR_UNESCAPED)[-1] for kind in self.__types.keys()]
+        """return all reference value entity names."""
+        result = []
+        for k in self.__types.keys():
+            name = k.split(':')[0].split(Constants.SEPARATOR_UNESCAPED)[-1]
+            if name not in result:
+                result.append(name)
+        return result
 
     def governance_model(self, kind: str) -> str:
+        """Given a reference-data kind, return the governance model, FIXED, OPEN, LOCAL or Missing (error)."""
         if Constants.OSDU_CRS_CT_CATALOG_XLS.replace('.xlsx', '') in kind:  # workaround for OSDU CRS catalog source
             lut = f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}CoordinateReferenceSystem'
             t = self.__types.get(lut)
@@ -100,6 +118,7 @@ class TypeCatalog(object):
 
     @staticmethod
     def kind_for_manifest(manifest_file: str) -> str:
+        """given a manifest file name, return the (latest) kind"""
         TypeCatalog.__check_loaded()
         manifest = manifest_file.replace(Constants.JSON_EXTENSION, '')
         if manifest in TypeCatalog.__MANIFEST_2_KIND:
@@ -108,6 +127,7 @@ class TypeCatalog(object):
 
     @staticmethod
     def entity_major(manifest_file: str) -> str:
+        """Given a manifest file path, return the entity name with major version"""
         manifest_file = TypeCatalog.__force_extension(manifest_file)
         kind = TypeCatalog.file_to_kind(manifest_file)
         if matches := SemanticVersionComparison.PATTERN_RE.findall(kind):
@@ -137,14 +157,8 @@ class TypeCatalog(object):
                     return f'{matching[0][0]}.{matching[0][2]}'
         return os.path.basename(manifest_file)
 
-    @staticmethod
-    def manifest_keys_for_name(name: str) -> list[str]:
-        """Given a type name (in a relation) return all manifest keys (e.g., to look up record ids)"""
-        result = []
-
-        return result
-
-    def entity_description(self, kind: str) -> str:
+    def reference_entity_description(self, kind: str) -> str:
+        """Given a kind, return the kind's description (latest version only)"""
         return self.__extract_type_property(kind, 'EntityDescription', '')
 
     def __extract_type_property(self, kind: str, what: str, missing='Missing') -> str:

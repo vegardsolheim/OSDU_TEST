@@ -459,8 +459,8 @@ class SchemaUpgradeReferenceCatalog(object):
 
 
 class CreateReferenceValueUpgradeResources(object):
-    REPO_ROOT = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES)
-    ROOT = os.path.join(REPO_ROOT, Constants.REFERENCE_VALUES_RESOURCES, 'OSDU', 'SchemaAndValueUpgrade')
+    REPO_ROOT = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES))
+    ROOT = str(os.path.join(REPO_ROOT, Constants.REFERENCE_VALUES_RESOURCES, 'OSDU', 'SchemaAndValueUpgrade'))
     __WORKBOOK = 'ReferenceValueUpgradeLookUp.1.0.0.xlsx'
     REFERENCE_VALUE_UPGRADE_LOOKUP_JSON = os.path.join(ROOT, 'ReferenceValueUpgradeLookUp.json')
     __CANDIDATES = ['Published', 'Authoring']  # prioritizing any published workbook
@@ -642,10 +642,3 @@ class CreateReferenceValueUpgradeResources(object):
                 if other_kind not in other_kinds:
                     other_kinds.append(other_kind)
         return is_complex, other_kinds
-
-
-if __name__ == '__main__':
-    # ugr = CreateReferenceValueUpgradeResources()
-    SchemaUpgradeConfiguration().save()
-    # ReferenceValueUsage(SchemaUpgradeConfiguration.REF_USAGE_FILE)
-    SchemaUpgradeReferenceCatalog()

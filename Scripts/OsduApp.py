@@ -573,8 +573,8 @@ class OsduApp(wx.Frame):
         self.__populate_widget_function_lookup(m_widget, self.__report_active_entities,
                                                f'Function "{label}"\n{c_hlp}')
 
-        label = 'Update PreferredSchemaVersions.1.0.0 with defaults'
-        c_hlp = 'Create default content for osdu:wks:reference-data--PreferredSchemaVersions:1.0.0 ' \
+        label = 'Update PreferredSchemaVersions.1 with defaults'
+        c_hlp = 'Create default content for osdu:wks:reference-data--PreferredSchemaVersions:1 ' \
                 'with preferred (latest), maximum (latest) and minimum schema version numbers.'
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__report_active_entities_preferred,
