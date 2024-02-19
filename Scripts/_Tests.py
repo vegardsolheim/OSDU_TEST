@@ -1,3 +1,4 @@
+import os
 from Scripts.Constants import Constants
 from Scripts.TypeCatalog import TypeCatalog
 from Scripts.ManifestGenerator import ReferenceCatalogs
@@ -10,6 +11,13 @@ class SchemaUtilityUnitTest(object):
         self.__methods_in_type_catalog()
         self.__methods_in_manifest_generator_reference_catalogs()
         self.__ref_value_proposal_wb()
+        print('Tests passed')
+
+    @staticmethod
+    def __path(path: str) -> str:
+        if os.name == 'nt':
+            return path.replace('/', os.path.sep)
+        return path
 
     @staticmethod
     def __methods_in_constants():
@@ -33,8 +41,10 @@ class SchemaUtilityUnitTest(object):
             'E-R/master-data/Wellbore.1.5.1.md') == 'osdu:wks:master-data--Wellbore:1.5.1')
         assert (Constants.path_to_kind(
             'E-R/Wellbore.1.5.1.md') == '')
+
         assert (Constants.get_proposal_path(
-            'E-R/master-data/Wellbore.1.1.0.md').endswith('Proposals/master-data/Wellbore.1.1.0.xlsx'))
+            'E-R/master-data/Wellbore.1.1.0.md').endswith(
+            SchemaUtilityUnitTest.__path('Proposals/master-data/Wellbore.1.1.0.xlsx')))
         assert (Constants.get_proposal_path('E-R/master-data/Wellbore.0.0.0.md') is None)
 
     @staticmethod
@@ -64,8 +74,7 @@ class SchemaUtilityUnitTest(object):
         assert TypeCatalog.kind_for_manifest('DoesNotExist.1.json') == ''
         assert TypeCatalog.entity_major('OPEN/UnitQuantity.1.0.0.Cost.json') == 'UnitQuantity.1'
         assert TypeCatalog.entity_major('OPEN/UnitQuantity.1.Cost.json') == 'UnitQuantity.1'
-        description = tc.reference_entity_description('osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0', )
-        print (description)
+        assert tc.reference_entity_description('osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0')
 
     @staticmethod
     def __methods_in_manifest_generator_reference_catalogs():
