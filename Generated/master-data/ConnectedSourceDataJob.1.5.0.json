@@ -382,7 +382,8 @@
             "EdsIngestWaitTime": {
               "type": "number",
               "title": "EDS Ingest Wait Time",
-              "description": "The wait time, in seconds, for the eds_Ingest DAG run upon completion of the Manifest Ingestion (osdu_ingest) DAG run, used to retrieve details from the XCom summary."
+              "description": "The wait time, in seconds, for the eds_Ingest DAG run upon completion of the Manifest Ingestion (osdu_ingest) DAG run, used to retrieve details from the XCom summary.",
+              "example": 60
             }
           },
           "required": [
@@ -415,7 +416,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",

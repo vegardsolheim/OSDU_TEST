@@ -532,7 +532,7 @@
             "StorageURL": {
               "type": "string",
               "title": "Storage URL",
-              "description": "A Placeholder to keep the data provider Storage service URL.",
+              "description": "A placeholder to keep the data provider Storage service URL.",
               "example": "https://ww.api.enterprise.com/api/storage/v2/"
             }
           },
@@ -560,7 +560,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",
