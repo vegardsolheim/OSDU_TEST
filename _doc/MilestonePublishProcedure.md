@@ -6,7 +6,9 @@
 
 Publish a Data Definitions Milestone 
 
-## 1. Create a Schema service issue (Community GitLab)
+## 1. Create a Schema service issue (Community GitLab, Schema Service)
+
+The Schema service repository is located at https://community.opengroup.org/osdu/platform/system/schema-service/-/tree/master.
 
 1. The standard title for the issue is `OSDU-DD-Delivery-M{{n}} (v0.{{n+3}}.0)`, where n is the milestone number (example for M22: `OSDU-DD-Delivery-M22 (v0.25.0`)). Create the issue here, by pressing New issue (top right).
     1. The issue description is standard "`- [ ] Update to the M{{n}} deliverables from OSDU Data Definitions`", which is checked, when the resources are pushed to the branch.
@@ -14,7 +16,9 @@ Publish a Data Definitions Milestone
 
 [Back to TOC](#TOC)
 
-## 2. Create a data-definitions community mirror issue (Community GitLab)
+## 2. Create a data-definitions Community Mirror issue (Community GitLab)
+
+The Data Definitions community mirror repository is located at https://community.opengroup.org/osdu/data/data-definitions.
 
 1. The standard title for the issue is `Publish DD M{{n}} v0.{{n+3}}.0` where n is the milestone number (example for M22: `Publish DD M22 v0.25.0`). Create the issue here, by pressing New issue (top right).
     1. The issue description is "`- [ ] publish the M{{n}} content delivered by OSDU Data Definition`", which is checked, when the resources are pushed to the branch.
@@ -23,6 +27,8 @@ Publish a Data Definitions Milestone
 [Back to TOC](#TOC)
 
 ## 3. Preparations (Member GitLab)
+
+The member GitLab is located at https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master.
 
 Typically, after the latest schema/reference value list change, create and checkout a new branch from master:
 
@@ -55,7 +61,9 @@ Typically, after the latest schema/reference value list change, create and check
 ## 4. Copy to Schema Service Bootstrap Resources
 
 It is important to execute this step before publishing the full schema definition (step 5.) because the incremental
-schema registration resources need to be computed against the latest published milestone.
+schema registration resources need to be computed against the latest published milestone. The target location in the 
+Schema Service repo ([repository URL](https://community.opengroup.org/osdu/platform/system/schema-service)) is 
+[this folder](https://community.opengroup.org/osdu/platform/system/schema-service/-/tree/master/deployments/shared-schemas): 
 
 1. Checkout the branch created in step 1.
 2. Copy from the schema repo ./SchemaRegistrationResources/shared-schemas/osdu to the Schema service repo
