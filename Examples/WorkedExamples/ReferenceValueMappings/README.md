@@ -11,7 +11,7 @@ value codes.
 The [`ExternalReferenceValueMapping`](../../../E-R/reference-data/ExternalReferenceValueMapping.1.0.0.md)
 is intended to capture the mappings and offer them to intelligent ingestions or data synchronisations
 (connected data sources, see
-[`ConnectedSourceRegistryEntry`](../../../E-R/master-data/ConnectedSourceRegistryEntry.1.3.0.md)).
+[`ConnectedSourceRegistryEntry`](../../../E-R/master-data/ConnectedSourceRegistryEntry.1.4.0.md)).
 
 The complexity of the problem is varying. It can reach from a global 1:1 mapping to complex mappings potentially
 affecting a number of properties in the target object to be created/modified. An automated mapping usage will aim at
