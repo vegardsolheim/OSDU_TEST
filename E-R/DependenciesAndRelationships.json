@@ -8243,8 +8243,7 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ],
-    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.5.0"
+    ]
   },
   "master-data--ConnectedSourceRegistryEntry.1.0.0": {
     "dependencies": [
@@ -8545,8 +8544,7 @@
         "targetGroup": "master-data",
         "type": "relation"
       }
-    ],
-    "superseded_by_latest": "master-data--ConnectedSourceRegistryEntry.1.4.0"
+    ]
   },
   "master-data--Coring.1.0.0": {
     "dependencies": [
