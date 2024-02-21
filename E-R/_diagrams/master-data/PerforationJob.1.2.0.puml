@@ -24,7 +24,7 @@ skinparam class {
 }
 package "PerforationJob Outgoing Relationships View" <<rectangle>>
 {
-class "<size:48>PerforationJob</size>" as PerforationJob <<master-data>>
+class "<size:36>PerforationJob</size>" as PerforationJob <<master-data>>
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "PerforationJob" *-- "*" "GeoContexts[]"
