@@ -187,8 +187,7 @@ class PumlHelper(object):
             arrow = '-->'
             entity = PumlHelper.swap_dots_remove_version_no(entity)  # swap . with : to prevent hiccups in puml
             relationship = f'"{entity}" {arrow} {crd} "{target_name}" : "{name}"'
-            if relationship not in puml_body:
-                PumlHelper.__stack_relationships(relationship, puml_body)
+            PumlHelper.__stack_relationships(relationship, puml_body)  # multiple relationships are combined in one
 
     @staticmethod
     def __stack_relationships(relationship: str, puml_body: list):
@@ -200,12 +199,13 @@ class PumlHelper(object):
                 rel_def, targets = PumlHelper.__rel_splitter(record)
                 if rel_def and targets and rel_def == in_rel_def:
                     if sgl_target in targets:
-                        continue  # already covered.
+                        return  # already covered
                     targets.append(sgl_target)
-                    trg_list = '\\n'.join(sorted(targets))
-                    puml_body[i] = f'{rel_def}{separator}"{trg_list}"'
+                    trg_list = '\\n'.join(sorted(targets))  # stack line-break separated
+                    puml_body[i] = f'{rel_def}{separator}"{trg_list}"'  # update existing relationship
                     return
-        puml_body.append(relationship)
+        if relationship not in puml_body:
+            puml_body.append(relationship)
 
     @staticmethod
     def __rel_splitter(relation_def: str) -> Tuple[Union[str, None], Union[list, None]]:
@@ -707,7 +707,3 @@ class SimpleErDiagram(object):
     @property
     def configuration(self) -> DiagramConfiguration:
         return self.__configuration
-
-
-if __name__ == '__main__':
-    SimpleErDiagram.related_entities('osdu:wks:work-product--WorkProduct:1.0.0').save_puml()

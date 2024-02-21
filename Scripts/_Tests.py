@@ -21,6 +21,7 @@ class SchemaUtilityUnitTest(object):
 
     @staticmethod
     def __methods_in_constants():
+        one_kind = 'osdu:wks:master-data--Wellbore:1.5.1'
         assert (Constants.kind_to_entity_dependency_key(
             'osdu:wks:AbstractAnyCrs:1.2.3') == 'abstract--AbstractAnyCrs.1.2.3')
         assert (Constants.kind_to_entity_dependency_key(
@@ -38,10 +39,15 @@ class SchemaUtilityUnitTest(object):
         assert (Constants.path_to_kind(
             'E-R/abstract/AbstractAccessControlList.1.0.0.md') == 'osdu:wks:AbstractAccessControlList:1.0.0')
         assert (Constants.path_to_kind(
-            'E-R/master-data/Wellbore.1.5.1.md') == 'osdu:wks:master-data--Wellbore:1.5.1')
+            'E-R/master-data/Wellbore.1.5.1.md') == one_kind)
         assert (Constants.path_to_kind(
             'E-R/Wellbore.1.5.1.md') == '')
-
+        assert Constants.entity_name_from_entity_version('Wellbore.1.5.1') == 'Wellbore'
+        assert Constants.entity_name_from_entity_version('master-data--Wellbore.1.5.1') == 'Wellbore'
+        assert Constants.entity_version_from_kind(one_kind) == 'Wellbore.1.5.1'
+        _, _, gt_et, _, minor, _ = Constants.kind_to_parts(one_kind)
+        assert gt_et == 'master-data--Wellbore'
+        assert minor == '5'
         assert (Constants.get_proposal_path(
             'E-R/master-data/Wellbore.1.1.0.md').endswith(
             SchemaUtilityUnitTest.__path('Proposals/master-data/Wellbore.1.1.0.xlsx')))
@@ -75,6 +81,7 @@ class SchemaUtilityUnitTest(object):
         assert TypeCatalog.entity_major('OPEN/UnitQuantity.1.0.0.Cost.json') == 'UnitQuantity.1'
         assert TypeCatalog.entity_major('OPEN/UnitQuantity.1.Cost.json') == 'UnitQuantity.1'
         assert tc.reference_entity_description('osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0')
+        assert TypeCatalog.manifest_major_for_kind('osdu:wks:reference-data--ActivityCode:1.0.0') == 'ActivityCode.1'
 
     @staticmethod
     def __methods_in_manifest_generator_reference_catalogs():

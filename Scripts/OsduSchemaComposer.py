@@ -386,18 +386,22 @@ class OsduSchemaComposer(object):
         for entity, item in self.entity_dependencies.items():
             name = Constants.entity_name_from_entity_version(entity)
             if versions := names.get(name, []):
-                item[Constants.SUPERSEDED_BY_LATEST] = versions[0]
-                if idx := versions.index(entity) if entity in versions else None:
-                    item[Constants.SUPERSEDED_BY] = versions[max(idx - 1, 0)]
+                superseded = EntityDependencies.kind_by_entity_key(versions[0])
+                if superseded and superseded != item.get(Constants.SYS_KIND, ''):
+                    item[Constants.SUPERSEDED_BY_LATEST] = versions[0]
+                    if idx := versions.index(entity) if entity in versions else None:
+                        item[Constants.SUPERSEDED_BY] = versions[max(idx - 1, 0)]
 
     def __group_type_migrations(self, names):
         for entity, dep in self.entity_dependencies.items():
             if superseding := dep.get(Constants.SUPERSEDING):
-                old_name = superseding.split(':')[2]
+                old_name = superseding.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
                 items = names.get(old_name)
                 new_name = dep.get(Constants.SYS_KIND)
                 if items and new_name:
-                    items.insert(0, '.'.join(new_name.split(':')[2:]))
+                    entity_version = '.'.join(new_name.split(':')[2:])
+                    if entity_version not in items:
+                        items.insert(0, entity_version)  # happens with group-type migration
                     names[old_name] = items
                 else:
                     Logger.log_error_or_warning(f'Error superseding {old_name} with {new_name}')
@@ -1191,8 +1195,9 @@ class OsduSchemaComposer(object):
     def __related_types(self, rel_info: list, related_types: list, visited: list):
         self.recursion_level += 1
         for rel in rel_info:
-            et = f'{rel.get(EntityDependencies.TARGET_GROUP)}{Constants.SEPARATOR_UNESCAPED}' \
-                 f'{rel.get(EntityDependencies.TARGET_ENTITY)}'
+            gt = rel.get(EntityDependencies.TARGET_GROUP)
+            et = rel.get(EntityDependencies.TARGET_ENTITY)
+            et = f'{gt}{Constants.SEPARATOR_UNESCAPED}{et}' if gt == Constants.ABSTRACT else et
             self.__search_related_types(et, related_types, visited)
         self.recursion_level -= 1
 
@@ -1317,7 +1322,8 @@ class OsduSchemaComposer(object):
     def __versioned_entity_to_major_versioned_entity(versioned_entity: str) -> str:
         matches = SemanticVersionComparison.PATTERN_RE.findall(versioned_entity)
         if matches and len(matches[0]) > 2:
-            return f'{matches[0][0]}.{matches[0][2]}'
+            en = matches[0][0].split(Constants.SEPARATOR_UNESCAPED)[-1]
+            return f'{en}.{matches[0][2]}'
         return versioned_entity
 
     @staticmethod

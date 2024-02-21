@@ -146,7 +146,8 @@ class TypeCatalog(object):
     @staticmethod
     def manifest_key(path: str) -> str:
         """build a manifest key from the path; if not using major or sem-version in the path return the base-name"""
-        manifest_file = TypeCatalog.__force_extension(path)
+        path = TypeCatalog.__force_extension(path)
+        manifest_file = TypeCatalog.__force_extension(path).split(Constants.SEPARATOR_UNESCAPED)[-1]
         for i, re_pattern in enumerate(TypeCatalog.__XLSX_OR_JSON_MAJOR_MATCH):
             if matching := re_pattern.findall(manifest_file):
                 if i in [2, 6]:
@@ -169,3 +170,14 @@ class TypeCatalog(object):
         un_versioned_kind = ':'.join(kind.split(':')[:-1])
         t = self.__types.get(un_versioned_kind)
         return missing if t is None else t.get(what, missing)
+
+    @staticmethod
+    def manifest_major_for_kind(kind: str) -> str:
+        if not TypeCatalog.__MANIFEST_2_KIND:
+            TypeCatalog()
+        osdu, wks, gt_et, major, _, _ = Constants.kind_to_parts(kind)
+        m_kind = f'{osdu}:{wks}:{gt_et}:{major}'
+        for manifest_key, r_kind in TypeCatalog.__MANIFEST_2_KIND.items():
+            if r_kind.startswith(m_kind):
+                return manifest_key
+        return ''

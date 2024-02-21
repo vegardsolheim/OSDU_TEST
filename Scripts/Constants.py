@@ -510,7 +510,7 @@ class Constants(object):
 
     @staticmethod
     def entity_name_from_entity_version(entity_version: str) -> str:
-        parts = entity_version.split('.')
+        parts = entity_version.split(Constants.SEPARATOR_UNESCAPED)[-1].split('.')
         return '.'.join(parts[:-3]) if len(parts) > 3 else entity_version
 
     @staticmethod
@@ -523,23 +523,31 @@ class Constants(object):
     @staticmethod
     def kind_to_entity_dependency_key(kind: str) -> str:
         if matches := Constants.__KIND_PATTERN_RE.findall(kind):
-            if len(matches[0]) == 6:
-                part = matches[0]
-                gt_et = part[2].split(Constants.SEPARATOR_UNESCAPED)
-                gt = gt_et[0] if len(gt_et) > 1 else Constants.ABSTRACT
-                et = gt_et[-1]
-                rest = '.'.join(part[3:])
-                return f'{gt}{Constants.SEPARATOR_UNESCAPED}{et}.{rest}'
+            et = matches[0][2]
+            gt = '' if Constants.SEPARATOR_UNESCAPED in et else f'{Constants.ABSTRACT}{Constants.SEPARATOR_UNESCAPED}'
+            rest = '.'.join(matches[0][2:])
+            return f'{gt}{rest}'
         return ''
 
     @staticmethod
     def entity_version_from_kind(kind: str) -> str:
+        """given a kind, return the semantic versioned entity-name (without group-type) in file name notation
+        (: replaced by .)"""
         if matches := Constants.__KIND_PATTERN_RE.findall(kind):
-            if len(matches[0]) == 7:
-                return '.'.join(matches[0][3:])
+            if len(matches[0]) == 6:
+                return '.'.join(matches[0][2:]).split(Constants.SEPARATOR_UNESCAPED)[-1]
         entity_type = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
         version = kind.split(':')[3]
         return f'{entity_type}.{version}'
+
+    @staticmethod
+    def kind_to_parts(kind: str) -> Tuple[str, str, str, str, str, str]:
+        """split a kind into schema-authority, schema-kind, group-type--EntityType, major, minor, patch.
+        If the kind is not recognized 6 empty strings are returned"""
+        if matches := Constants.__KIND_PATTERN_RE.findall(kind):
+            if len(matches[0]) == 6:
+                return matches[0][0], matches[0][1], matches[0][2], matches[0][3], matches[0][4], matches[0][5]
+        return '', '', '', '', '', ''
 
     @staticmethod
     def path_to_kind(path: str) -> str:

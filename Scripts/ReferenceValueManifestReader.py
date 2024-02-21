@@ -20,7 +20,7 @@ class ReferenceValueManifestReader(object):
         self.truncated = False
         self.wb = None
         self.scanner = ReferenceValueRepoScanner(published_proposed_priority)
-        self.entity = ''
+        self.__manifest_major = ''
         self.entity_name = ''
         self.original_entity = ''
         self.headers = []
@@ -39,18 +39,19 @@ class ReferenceValueManifestReader(object):
         self.manifest_kind = TypeCatalog.file_to_kind(report_path.replace('.md', Constants.JSON_EXTENSION))
         self.table.clear()
         self.headers.clear()
-        original_entity = original_entity.split(Constants.SEPARATOR_UNESCAPED)[-1]  # from now on group-type is same
-        entity = original_entity if original_entity in self.scanner.manifests else \
-                self.scanner.find_latest_manifest_version(original_entity)
-        if entity:
-            self.__read_manifest_file(entity, original_entity)
+        group_type = original_entity.split(Constants.SEPARATOR_UNESCAPED)[0]
+        if group_type != Constants.REFERENCE_DATA_GROUP_TYPE:
+            return  # irrelevant
+        self.__read_manifest_file(original_entity)
 
-    def __read_manifest_file(self, entity, original_entity):
+    def __read_manifest_file(self, original_entity):
         self.truncated = False
-        self.entity = entity
+        self.__manifest_major = TypeCatalog.manifest_major_for_kind(self.report_kind)
         self.original_entity = original_entity
-        self.file_path = self.scanner.manifests[entity]
-        self.state, self.governance = self.scanner.get_state__and_governance_for_entity(entity)
+        self.file_path = self.scanner.manifests.get(self.__manifest_major)
+        if not self.file_path:
+            return  # no data
+        self.state, self.governance = self.scanner.get_state__and_governance_for_entity(self.original_entity)
         self.manifest_records = []
         self.entity_name = Constants.entity_name_from_entity_version(original_entity)
         id_name = f'`id` with prefix `namespace:reference-data--{self.entity_name}:`'
@@ -147,7 +148,7 @@ class ReferenceValueManifestReader(object):
 
     def __note_about_table(self) -> str:
         n_all = len(self.manifest_records)
-        if self.entity.startswith('UnitOfMeasureConfiguration'):
+        if self.__manifest_major.startswith('UnitOfMeasureConfiguration'):
             return f'* The table below shows _flattened_ configuration elements of the first few configurations ' \
                    f'of in total {n_all} configurations.'
 
@@ -165,7 +166,7 @@ class ReferenceValueManifestReader(object):
         return f'* Link to the full reference value manifest for {link}.'
 
     def __link_to_reference_value_workbook(self) -> str:
-        search_for = f'{self.entity}{Constants.EXCEL_EXTENSION}'
+        search_for = f'{self.__manifest_major}{Constants.EXCEL_EXTENSION}'
         if xls := Utility.find_file(
             search_for,
             [Constants.REFERENCE_VALUES, 'Published'],

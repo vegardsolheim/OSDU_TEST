@@ -486,6 +486,10 @@ class EntityDependencies(object):
         return new_ed
 
     @staticmethod
+    def kind_by_entity_key(entity_key: str) -> str:
+        return EntityDependencies.ENTITY_DEPENDENCIES.get(entity_key, {}).get(Constants.SYS_KIND, '')
+
+    @staticmethod
     def save_dependencies(dependencies: dict[str, dict]):
         dependencies = EntityDependencies.__remove_stale_definitions(dependencies)
         Utility.save_json(dependencies, EntityDependencies.ENTITY_DEPENDENCIES_PATH, sort_keys=True)  # save

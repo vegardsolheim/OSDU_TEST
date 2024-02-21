@@ -5,7 +5,8 @@ from typing import Tuple, Union
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
-from Scripts.PPDMLists import PPDMLists, PPDMList
+from Scripts.PPDMLists import PPDMLists
+from Scripts.TypeCatalog import TypeCatalog
 
 
 class ReferenceValueRepoScanner(object):
@@ -38,16 +39,17 @@ class ReferenceValueRepoScanner(object):
                                         'reference-data repository is missing ')
 
     def get_state__and_governance_for_entity(self, entity: str) -> Tuple[str, str]:
+        manifest_key = TypeCatalog.manifest_key(entity)
         state = 'Unknown'
         governance = state
-        if entity in self.books and entity in self.manifests:
-            book_path = self.books[entity]
-            manifest_path = self.manifests[entity]
+        if manifest_key in self.books and manifest_key in self.manifests:
+            book_path = self.books[manifest_key]
+            manifest_path = self.manifests[manifest_key]
             state = os.path.basename(os.path.dirname(book_path))
             governance = os.path.basename(os.path.dirname(manifest_path))
-        elif entity in self.manifests:
-            governance = os.path.basename(os.path.dirname(self.manifests[entity]))
-            if _ := PPDMLists.ppdm_list_info_dict().get(entity):
+        elif manifest_key in self.manifests:
+            governance = os.path.basename(os.path.dirname(self.manifests[manifest_key]))
+            if _ := PPDMLists.ppdm_list_info_dict().get(manifest_key):
                 state = 'Published by PPDM'
                 governance += ', governed by PPDM'
         return state, governance
