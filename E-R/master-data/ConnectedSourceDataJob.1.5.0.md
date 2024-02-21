@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# ConnectedSourceDataJob [Status: Pending]
+# ConnectedSourceDataJob [Status: Accepted]
 Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ConnectedSourceDataJob:1.5.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
 * **Migration Guide (M23.1)** [`osdu:wks:master-data--ConnectedSourceDataJob:1.4.0` &rarr; `osdu:wks:master-data--ConnectedSourceDataJob:1.5.0`](../../Guides/MigrationGuides/M23.1/master-data--ConnectedSourceDataJob.1.4.0.md)
@@ -296,7 +296,7 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
 |data.FetchEndDateTime| |string|optional|Fetch End Date Time|End time of the records to be fetched from the source system.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ParentDataMappingDummyMasterIDs[]| |string|optional|Parent Data Mapping Dummy Master IDs|A fixed dummy master ID is set in advance and will be used if the master record is unavailable in the consumer system. Multiple master ids can be defined as array members; ids are defined without data-partition example: 'master-data--Well:DummyWell'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["master-data--Well:DummyWell", "master-data--Wellbore:DummyWellbore"]|
 |data.IsDummyParentMappingEnabled| |boolean|optional|Is Dummy Parent Mapping Enabled|Indicates if the dummy parent data mapping should be considered or not, by default it will be false (and false if absent), if true ParentDataMappingDummyMasterIDs should be set.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.EdsIngestWaitTime| |number|optional|EDS Ingest Wait Time|The wait time, in seconds, for the eds_Ingest DAG run upon completion of the Manifest Ingestion (osdu_ingest) DAG run, used to retrieve details from the XCom summary.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.EdsIngestWaitTime| |number|optional|EDS Ingest Wait Time|The wait time, in seconds, for the eds_Ingest DAG run upon completion of the Manifest Ingestion (osdu_ingest) DAG run, used to retrieve details from the XCom summary.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|60|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

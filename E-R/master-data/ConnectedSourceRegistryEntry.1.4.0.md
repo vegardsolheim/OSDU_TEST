@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# ConnectedSourceRegistryEntry [Status: Pending]
+# ConnectedSourceRegistryEntry [Status: Accepted]
 System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
 * **Migration Guide (M23.1)** [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0` &rarr; `osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0`](../../Guides/MigrationGuides/M23.1/master-data--ConnectedSourceRegistryEntry.1.3.0.md)
@@ -306,7 +306,7 @@ System-level object containing business and technical metadata for an external O
 |~~data.ReferenceValueMappings~~| |~~object~~|~~optional~~|~~Reference Value Mappings~~|~~DEPRECATED: Please use reference-data--ExternalReferenceValueMapping reference catalog items instead. Temporary property awaiting a external reference-value mapping framework. A generic dictionary of string reference-data as keys mapping to reference-value as string value. Only predefined reference-data and its values are permitted.~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~{}~~|
 |data.DatasetURL| |string|optional|Dataset URL|A placeholder to keep the data provider Dataset URL.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|https://ww.api.enterprise.com/api/dataset/v2/|
 |data.SearchURL| |string|optional|Search URL|A placeholder to store the data provider Search service URL.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|https://ww.api.enterprise.com/api/search/v3/|
-|data.StorageURL| |string|optional|Storage URL|A Placeholder to keep the data provider Storage service URL.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|https://ww.api.enterprise.com/api/storage/v2/|
+|data.StorageURL| |string|optional|Storage URL|A placeholder to keep the data provider Storage service URL.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|https://ww.api.enterprise.com/api/storage/v2/|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
