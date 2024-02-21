@@ -7960,7 +7960,7 @@
       }
     ],
     "superseded_by": "master-data--ConnectedSourceDataJob.1.1.0",
-    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.4.0"
+    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.5.0"
   },
   "master-data--ConnectedSourceDataJob.1.1.0": {
     "dependencies": [
@@ -8010,7 +8010,7 @@
       }
     ],
     "superseded_by": "master-data--ConnectedSourceDataJob.1.2.0",
-    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.4.0"
+    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.5.0"
   },
   "master-data--ConnectedSourceDataJob.1.2.0": {
     "dependencies": [
@@ -8053,7 +8053,7 @@
       }
     ],
     "superseded_by": "master-data--ConnectedSourceDataJob.1.3.0",
-    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.4.0"
+    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.5.0"
   },
   "master-data--ConnectedSourceDataJob.1.3.0": {
     "dependencies": [
@@ -8109,7 +8109,7 @@
       }
     ],
     "superseded_by": "master-data--ConnectedSourceDataJob.1.4.0",
-    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.4.0"
+    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.5.0"
   },
   "master-data--ConnectedSourceDataJob.1.4.0": {
     "dependencies": [
@@ -8175,7 +8175,76 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "master-data--ConnectedSourceDataJob.1.5.0",
+    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.5.0"
+  },
+  "master-data--ConnectedSourceDataJob.1.5.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0",
+      "AbstractProject.1.0.0",
+      "AbstractProjectActivity.1.2.0",
+      "AbstractLegalTags.1.0.0",
+      "AbstractAccessControlList.1.0.0"
+    ],
+    "entity_name": "ConnectedSourceDataJob",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
+      },
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.2.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ConnectedSourceRegistryEntryID",
+        "targetEntity": "ConnectedSourceRegistryEntry",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "OnIngestionLegalTags",
+        "targetEntity": "AbstractLegalTags.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "OnIngestionAcl",
+        "targetEntity": "AbstractAccessControlList.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.5.0"
   },
   "master-data--ConnectedSourceRegistryEntry.1.0.0": {
     "dependencies": [
@@ -8223,7 +8292,7 @@
       }
     ],
     "superseded_by": "master-data--ConnectedSourceRegistryEntry.1.1.0",
-    "superseded_by_latest": "master-data--ConnectedSourceRegistryEntry.1.3.0"
+    "superseded_by_latest": "master-data--ConnectedSourceRegistryEntry.1.4.0"
   },
   "master-data--ConnectedSourceRegistryEntry.1.1.0": {
     "dependencies": [
@@ -8271,7 +8340,7 @@
       }
     ],
     "superseded_by": "master-data--ConnectedSourceRegistryEntry.1.2.0",
-    "superseded_by_latest": "master-data--ConnectedSourceRegistryEntry.1.3.0"
+    "superseded_by_latest": "master-data--ConnectedSourceRegistryEntry.1.4.0"
   },
   "master-data--ConnectedSourceRegistryEntry.1.2.0": {
     "dependencies": [
@@ -8332,7 +8401,7 @@
       }
     ],
     "superseded_by": "master-data--ConnectedSourceRegistryEntry.1.3.0",
-    "superseded_by_latest": "master-data--ConnectedSourceRegistryEntry.1.3.0"
+    "superseded_by_latest": "master-data--ConnectedSourceRegistryEntry.1.4.0"
   },
   "master-data--ConnectedSourceRegistryEntry.1.3.0": {
     "dependencies": [
@@ -8403,7 +8472,81 @@
         "targetGroup": "master-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "master-data--ConnectedSourceRegistryEntry.1.4.0",
+    "superseded_by_latest": "master-data--ConnectedSourceRegistryEntry.1.4.0"
+  },
+  "master-data--ConnectedSourceRegistryEntry.1.4.0": {
+    "dependencies": [
+      "AbstractMaster.1.2.0",
+      "AbstractProject.1.0.0",
+      "AbstractProjectActivity.1.2.0"
+    ],
+    "entity_name": "ConnectedSourceRegistryEntry",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
+      },
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.2.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "AgreementIDs[]",
+        "targetEntity": "Agreement",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SecuritySchemes[].TypeID",
+        "targetEntity": "SecuritySchemeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SecuritySchemes[].FlowTypeID",
+        "targetEntity": "OAuth2FlowType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SourceOrganisationID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "master-data--ConnectedSourceRegistryEntry.1.4.0"
   },
   "master-data--Coring.1.0.0": {
     "dependencies": [

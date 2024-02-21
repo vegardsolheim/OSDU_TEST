@@ -124,7 +124,9 @@ adaptation and customizations of ConnectedSourceDataJob instances. Frequently us
 as properties while others are expressed via named parameters.
 
 For some applications it turned out that an additional schema authority identifier for the source system/platform
-instance. for this a `data.Parameter` with the Title "ConnectedSourceSchemaAuthority" was added.
+instance. for this a `data.Parameter` with the Title "ConnectedSourceSchemaAuthority" was added. In
+version `ConnectedDataSourceJob:1.5.0` the activity parameter definition was migrated into the schema - see the
+updated `data.Parameters[].Selection` values.
 
 <details>
 
@@ -139,21 +141,21 @@ instance. for this a `data.Parameter` with the Title "ConnectedSourceSchemaAutho
     "Parameters": [
       {
         "Title": "ConnectedSourceSchemaAuthority",
-        "Selection": "Selected by default",
+        "Selection": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.5.0 to the more convenient property data.ConnectedSourceSchemaAuthority should be used/populated.",
         "StringParameter": "osdu",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       },
       {
         "Title": "FetchStartDateTime",
-        "Selection": "Set by the Job",
+        "Selection": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.5.0 to the more convenient property data.FetchStartDateTime should be used/populated.",
         "StringParameter": "2020-02-01T09:28:56.321-10:00",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:"
       },
       {
         "Title": "FetchEndDateTime",
-        "Selection": "Set by the Job",
+        "Selection": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.5.0 to the more convenient property data.FetchEndDateTime should be used/populated.",
         "StringParameter": "2020-02-01T09:28:56.321-10:00",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:"
@@ -168,11 +170,12 @@ instance. for this a `data.Parameter` with the Title "ConnectedSourceSchemaAutho
 Please note the `data.ActivityTemplateID` in the example above — this reference identifies an ActivityTemplate record,
 which defines the expected parameter details — which value type, cardinality, and potential defaults. The example
 ActivityTemplate record contains only one parameter definition, the parameter with title
-"ConnectedSourceSchemaAuthority".
+"ConnectedSourceSchemaAuthority". Again, from version `ConnectedDataSourceJob:1.5.0` this parameter is replaced by an
+easier to use `data.ConnectedSourceSchemaAuthority` schema property.
 
 <details>
 
-<summary markdown="span">ActivityTemplate - Defining the expected ConnectedSourceSchemaAuthority parameter</summary>
+<summary markdown="span">ActivityTemplate - Defining the expected parameters (for ConnectedSourceDataJob:1.4.0 and earlier)</summary>
 
 <OsduImportJSON>[ActivityTemplate, full record](master-data/ConnectedSourceDataJob-ActivityTemplate-001.json#only.data.Parameters)</OsduImportJSON>
 
@@ -189,11 +192,12 @@ ActivityTemplate record contains only one parameter definition, the parameter wi
         "MinOccurs": 1,
         "DefaultValue": {
           "Title": "ConnectedSourceSchemaAuthority",
-          "Selection": "Selected by default",
+          "Selection": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.5.0 to the more convenient property data.ConnectedSourceSchemaAuthority should be used/populated.",
           "StringParameter": "osdu",
           "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
           "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
-        }
+        },
+        "Constraint": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.5.0 to the more convenient property data.ConnectedSourceSchemaAuthority should be used/populated."
       },
       {
         "Title": "FetchStartDateTime",
@@ -201,7 +205,8 @@ ActivityTemplate record contains only one parameter definition, the parameter wi
         "IsInput": false,
         "IsOutput": true,
         "MaxOccurs": 1,
-        "MinOccurs": 0
+        "MinOccurs": 0,
+        "Constraint": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.5.0 to the more convenient property data.FetchStartDateTime should be used/populated."
       },
       {
         "Title": "FetchEndDateTime",
@@ -209,7 +214,8 @@ ActivityTemplate record contains only one parameter definition, the parameter wi
         "IsInput": false,
         "IsOutput": true,
         "MaxOccurs": 1,
-        "MinOccurs": 0
+        "MinOccurs": 0,
+        "Constraint": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.5.0 to the more convenient property data.FetchEndDateTime should be used/populated."
       }
     ]
   }
@@ -218,6 +224,37 @@ ActivityTemplate record contains only one parameter definition, the parameter wi
 
 </details>
 
+### Activity Parameter Migration to Schema Properties (ConnectedSourceDataJob)
+
+The usage of activity parameters enabled External Data Services to stay agile and independent of the schema definition
+process while trading off usability. With M23, External Data Services has reached a level of maturity that warrants
+migrating essential parameters to ConnectedSourceDataJob schema properties.
+
+<details>
+
+<summary markdown="span">ConnectedSourceDataJob:1.5.0 and later - Parameters promoted to Properties</summary>
+
+<OsduImportJSON>[ConnectedSourceDataJob, full record](master-data/ConnectedSourceDataJob-Example.json#only.data.OnIngestionSchemaAuthority|FetchStartDateTime|FetchEndDateTime|ParentDataMappingDummyMasterIDs|IsDummyParentMappingEnabled|EdsIngestWaitTime)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "OnIngestionSchemaAuthority": "osdu",
+    "FetchStartDateTime": "2021-08-07T16:02:33.985Z",
+    "FetchEndDateTime": "2021-08-07T16:20:13.895Z",
+    "ParentDataMappingDummyMasterIDs": [
+      "master-data--Well:DummyWell",
+      "master-data--Wellbore:DummyWellbore"
+    ],
+    "IsDummyParentMappingEnabled": true,
+    "EdsIngestWaitTime": 60.0
+  }
+}
+```
+
+</details>
+
+
 ### ConnectedSourceRegistryEntry as Activity
 
 Similar to ConnectedSourceDataJob, the use of OSDU
@@ -225,8 +262,24 @@ Similar to ConnectedSourceDataJob, the use of OSDU
 adaptation and customizations of ConnectedSourceRegistryEntry instances. Frequently used properties are conveniently
 modelled as properties while others are expressed via named parameters.
 
-At the moment no concrete examples are provided, they would, however, work similarly to the example in
-[ConnectedSourceDataJob](#connectedsourcedatajob-as-activity).
+<details>
+
+<summary markdown="span">ConnectedSourceRegistryEntry:1.4.0 and later - Parameters promoted to Properties</summary>
+
+<OsduImportJSON>[ConnectedSourceDataJob, full record](master-data/ConnectedSourceRegistryEntry-Example.json#only.data.DatasetURL|SearchURL|StorageURL)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "DatasetURL": "https://ww.api.enterprise.com/api/dataset/v2/",
+    "SearchURL": "https://ww.api.enterprise.com/api/search/v3/",
+    "StorageURL": "https://ww.api.enterprise.com/api/storage/v2/"
+  }
+}
+```
+
+</details>
+
 
 [Back to TOC](#TOC)
 
