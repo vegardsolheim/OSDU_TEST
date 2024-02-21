@@ -11,7 +11,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--TubularAssembly:1.1.0`](TubularAssembly.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--TubularAssembly:2.0.0`](../master-data/TubularAssembly.2.0.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--TubularAssembly:1.1.0`](TubularAssembly.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--TubularAssembly:2.1.0`](../master-data/TubularAssembly.2.1.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--TubularAssembly:1.0.0` &rarr; `osdu:wks:work-product-component--TubularAssembly:1.1.0`](../../Guides/MigrationGuides/M17/TubularAssembly.1.0.0.md)
 * Link to &rarr; [Authoring Schema TubularAssembly.1.0.0.json](../../Authoring/work-product-component/TubularAssembly.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularAssembly.1.0.0.json](../../Generated/work-product-component/TubularAssembly.1.0.0.json)
