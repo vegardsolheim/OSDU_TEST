@@ -224,12 +224,62 @@ easier to use `data.ConnectedSourceSchemaAuthority` schema property.
 
 </details>
 
+### Activity Parameter Migration to Schema Properties (ConnectedSourceDataJob)
+
+The usage of activity parameters enabled External Data Services to stay agile and independent of the schema definition
+process while trading off usability. With M23, External Data Services has reached a level of maturity that warrants
+migrating essential parameters to ConnectedSourceDataJob schema properties.
+
+<details>
+
+<summary markdown="span">ConnectedSourceDataJob:1.5.0 and later - Parameters promoted to Properties</summary>
+
+<OsduImportJSON>[ConnectedSourceDataJob, full record](master-data/ConnectedSourceDataJob-Example.json#only.data.OnIngestionSchemaAuthority|FetchStartDateTime|FetchEndDateTime|ParentDataMappingDummyMasterIDs|IsDummyParentMappingEnabled|EdsIngestWaitTime)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "OnIngestionSchemaAuthority": "osdu",
+    "FetchStartDateTime": "2021-08-07T16:02:33.985Z",
+    "FetchEndDateTime": "2021-08-07T16:20:13.895Z",
+    "ParentDataMappingDummyMasterIDs": [
+      "master-data--Well:DummyWell",
+      "master-data--Wellbore:DummyWellbore"
+    ],
+    "IsDummyParentMappingEnabled": true,
+    "EdsIngestWaitTime": 60.0
+  }
+}
+```
+
+</details>
+
+
 ### ConnectedSourceRegistryEntry as Activity
 
 Similar to ConnectedSourceDataJob, the use of OSDU
 [the activity concepts](../../../E-R/abstract/AbstractProjectActivity.1.1.0.md) offers flexible
 adaptation and customizations of ConnectedSourceRegistryEntry instances. Frequently used properties are conveniently
 modelled as properties while others are expressed via named parameters.
+
+<details>
+
+<summary markdown="span">ConnectedSourceRegistryEntry:1.4.0 and later - Parameters promoted to Properties</summary>
+
+<OsduImportJSON>[ConnectedSourceDataJob, full record](master-data/ConnectedSourceRegistryEntry-Example.json#only.data.DatasetURL|SearchURL|StorageURL)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "DatasetURL": "https://ww.api.enterprise.com/api/dataset/v2/",
+    "SearchURL": "https://ww.api.enterprise.com/api/search/v3/",
+    "StorageURL": "https://ww.api.enterprise.com/api/storage/v2/"
+  }
+}
+```
+
+</details>
+
 
 [Back to TOC](#TOC)
 
