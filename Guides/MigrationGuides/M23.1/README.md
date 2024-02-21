@@ -4,6 +4,15 @@
 
 # Milestone M23.1 Migration
 
+## master-data Group Type
+
+* [Migration from osdu:wks:master-data--ConnectedSourceDataJob:1.4.0 &rarr; osdu:wks:master-data--ConnectedSourceDataJob:1.5.0](master-data--ConnectedSourceDataJob.1.4.0.md)
+* [Migration from osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0 &rarr; osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0](master-data--ConnectedSourceRegistryEntry.1.3.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
 ## reference-data Group Type
 
 * [Content change in osdu:wks:reference-data--FluidContactType:1.0.0](reference-data--FluidContactType.1.0.0.md)
