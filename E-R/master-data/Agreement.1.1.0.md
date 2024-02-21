@@ -224,6 +224,7 @@ A contract or other covenant between Company and counterparties which is relevan
 | Referred to by | [ConnectedSourceRegistryEntry.1.1.0](ConnectedSourceRegistryEntry.1.1.0.md) | AgreementIDs[] | many (as array) |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.2.0](ConnectedSourceRegistryEntry.1.2.0.md) | AgreementIDs[] | many (as array) |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.3.0](ConnectedSourceRegistryEntry.1.3.0.md) | AgreementIDs[] | many (as array) |  |
+| Referred to by | [ConnectedSourceRegistryEntry.1.4.0](ConnectedSourceRegistryEntry.1.4.0.md) | AgreementIDs[] | many (as array) |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
