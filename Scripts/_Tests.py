@@ -68,7 +68,7 @@ class SchemaUtilityUnitTest(object):
         assert len(ts) > 0
         tn = tc.reference_type_names
         assert len(tn) > 0
-        assert len(ts) == len(tn)
+        assert len(ts) >= len(tn)  # different major versions increase the ts
         assert tc.governance_model('osdu:wks:reference-data--ActivityLevel:1.0.0') == 'FIXED'
         assert tc.governance_model('osdu:wks:reference-data--DoesNotExist:1.0.0') == 'Missing'
         assert TypeCatalog.kind_for_manifest('CoordinateReferenceSystem.1.json').startswith(

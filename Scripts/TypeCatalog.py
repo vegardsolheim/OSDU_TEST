@@ -128,8 +128,8 @@ class TypeCatalog(object):
     @staticmethod
     def entity_major(manifest_file: str) -> str:
         """Given a manifest file path, return the entity name with major version"""
-        manifest_file = TypeCatalog.__force_extension(manifest_file)
-        kind = TypeCatalog.file_to_kind(manifest_file)
+        mf = TypeCatalog.__force_extension(manifest_file)
+        kind = TypeCatalog.file_to_kind(mf)
         if matches := SemanticVersionComparison.PATTERN_RE.findall(kind):
             if len(matches[0]) > 2:
                 en = matches[0][0].split(Constants.SEPARATOR_UNESCAPED)[-1]
