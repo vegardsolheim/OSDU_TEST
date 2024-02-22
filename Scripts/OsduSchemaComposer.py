@@ -1138,9 +1138,7 @@ class OsduSchemaComposer(object):
             for fn, dep in self.entity_dependencies.items()
             if dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE
                and self.__is_reference_data_type(dep)
-               and dep.get('superseded_by', fn) == fn  # only use the latest semantic version
-               # and not dep.get(Constants.DEPRECATED, False)  # disabled because we need to be able to look up old
-               # values
+               and self.__is_highest_version_in_major(dep, fn)  # only use the latest major semantic version
         ]
         increment = self.__nof_schemas / (5 * len(ref_value_types))
         ref_value_types = sorted(ref_value_types)  # deterministic start sequence
@@ -1187,6 +1185,19 @@ class OsduSchemaComposer(object):
         self.__save_reference_value_sequence(ref_value_types, recursive_types)
         Logger.stage_info_pop()
 
+    @staticmethod
+    def __is_highest_version_in_major(dep: dict, fn: str) -> bool:
+        superseded = dep.get(Constants.SUPERSEDED_BY, fn)
+        current_kind = EntityDependencies.kind_by_entity_key(fn)
+        superseded_kind = EntityDependencies.kind_by_entity_key(superseded)
+        if current_kind == superseded_kind:
+            return True  # simple case
+        _, _, _, c_mj, _, _ = Constants.kind_to_parts(current_kind)
+        _, _, _, s_mj, _, _ = Constants.kind_to_parts(superseded_kind)
+        if c_mj != s_mj:
+            return True  # the next version is a new major version; this is the highest
+        return superseded == fn  # am I the superseded version?
+
     def __get_reference_value_relations(self, key: str) -> list:
         self.__current_ref_type = key
         rel_info = self.entity_dependencies.get(key).get(EntityDependencies.RELATIONS, [])
@@ -1218,13 +1229,15 @@ class OsduSchemaComposer(object):
                 return
             self.__related_types(dep, related_ones, visited)
         else:
-            if Constants.ANY_OBJECT in target and self.__current_ref_type not in self.depend_on_all_reference_data:
+            if (self.__current_ref_type and
+                    Constants.ANY_OBJECT in target and
+                    self.__current_ref_type not in self.depend_on_all_reference_data):
                 self.depend_on_all_reference_data.append(self.__current_ref_type)
                 return
             for fn, dep in self.entity_dependencies.items():
                 en = Constants.entity_name_from_entity_version(fn)
                 if en == target and dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE and \
-                        dep.get('superseded_by', fn) == fn:  # only use the latest semantic version
+                        self.__is_highest_version_in_major(dep, fn):  # only use the latest semantic version
                     if fn not in related_ones:
                         related_ones.insert(0, fn)
                     else:
