@@ -2471,6 +2471,31 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
+    ],
+    "superseded_by": "abstract--AbstractReferenceValueUpgrade.2.0.0",
+    "superseded_by_latest": "abstract--AbstractReferenceValueUpgrade.2.0.0"
+  },
+  "abstract--AbstractReferenceValueUpgrade.2.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractReferenceValueUpgrade",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractReferenceValueUpgrade:2.0.0",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$[].SearchModeIDs[]",
+        "targetEntity": "DiscoverabilityBySearch",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SupersededBy",
+        "targetEntity": "AnyObject",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
     ]
   },
   "abstract--AbstractRemark.1.0.0": {
@@ -27669,6 +27694,39 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceValueUpgrade.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "reference-data--ReferenceValueUpgradeLookUp.2.0.0",
+    "superseded_by_latest": "reference-data--ReferenceValueUpgradeLookUp.2.0.0"
+  },
+  "reference-data--ReferenceValueUpgradeLookUp.2.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0",
+      "AbstractReferenceValueUpgrade.2.0.0"
+    ],
+    "entity_name": "ReferenceValueUpgradeLookUp",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceValueUpgrade.2.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }

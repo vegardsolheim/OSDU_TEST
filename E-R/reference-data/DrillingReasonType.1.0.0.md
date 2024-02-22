@@ -149,6 +149,7 @@ Used to describe the type of drilling reasons.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractWellboreDrillingReason.1.0.0](../abstract/AbstractWellboreDrillingReason.1.0.0.md) | DrillingReasonTypeID | one |  |
 | Referred to by | [AbstractWellboreDrillingReason.1.1.0](../abstract/AbstractWellboreDrillingReason.1.1.0.md) | DrillingReasonTypeID | one |  |
 | Referred to by | [AbstractWellboreDrillingReason.1.1.1](../abstract/AbstractWellboreDrillingReason.1.1.1.md) | DrillingReasonTypeID | one |  |

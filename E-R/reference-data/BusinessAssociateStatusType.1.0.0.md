@@ -152,6 +152,7 @@ The current status of the Business Associate, such as Active, In Receivership, S
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [BusinessAssociate.1.0.0](../master-data/BusinessAssociate.1.0.0.md) | StatusTypeID | one |  |
 | Referred to by | [BusinessAssociate.1.0.0](../master-data/BusinessAssociate.1.0.0.md) | PreviousStates[].StatusTypeID | many (as array) |  |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

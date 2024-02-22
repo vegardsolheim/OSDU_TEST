@@ -190,6 +190,7 @@ Describes the workflows that the technical assurance value is valid or not valid
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractTechnicalAssurance.1.0.0](../abstract/AbstractTechnicalAssurance.1.0.0.md) | AcceptableUsage[].WorkflowUsage | many (as array) |  |
 | Referred to by | [AbstractTechnicalAssurance.1.0.0](../abstract/AbstractTechnicalAssurance.1.0.0.md) | UnacceptableUsage[].WorkflowUsage | many (as array) |  |
 | Referred to by | [AbstractTechnicalAssurance.1.1.0](../abstract/AbstractTechnicalAssurance.1.1.0.md) | AcceptableUsage[].WorkflowUsage | many (as array) |  |

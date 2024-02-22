@@ -21,8 +21,9 @@
         ]
       },
       "data": {
-        "Code": "ActivityType",
+        "Name": "ActivityType",
         "Description": "Reference value upgrade look-up table and usage references for ActivityType.",
+        "Code": "ActivityType",
         "IsComplexUpgrade": true,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--ActivityType:PullTubular:": {
@@ -34,7 +35,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--TubularAssemblyActivityType:RunTubular:"
           }
         },
-        "Name": "ActivityType",
         "UsingKinds": {
           "osdu:wks:work-product-component--TubularAssembly:1.0.0": [
             {
@@ -61,8 +61,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 0c55e8a8.",
-        "CommitDate": "2023-11-20T12:54:17+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -85,8 +85,9 @@
         ]
       },
       "data": {
-        "Code": "AdditiveType",
+        "Name": "AdditiveType",
         "Description": "Reference value upgrade look-up table and usage references for AdditiveType.",
+        "Code": "AdditiveType",
         "IsComplexUpgrade": true,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--AdditiveType:Accelerator:": {
@@ -258,7 +259,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:WeightingAgent:"
           }
         },
-        "Name": "AdditiveType",
         "UsingKinds": {
           "osdu:wks:master-data--PlannedCementJob:1.0.0": [
             {
@@ -303,8 +303,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 0c55e8a8.",
-        "CommitDate": "2023-11-20T12:54:17+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -327,8 +327,9 @@
         ]
       },
       "data": {
-        "Code": "AgreementType",
+        "Name": "AgreementType",
         "Description": "Reference value upgrade look-up table and usage references for AgreementType.",
+        "Code": "AgreementType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--AgreementType:AssetSalePurchase:": {
@@ -353,7 +354,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--AgreementType:UnitizationAndOperating:"
           }
         },
-        "Name": "AgreementType",
         "UsingKinds": {
           "osdu:wks:master-data--Agreement:1.0.0": [
             {
@@ -368,8 +368,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA bf357b15.",
-        "CommitDate": "2023-05-15T06:45:30+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -392,8 +392,9 @@
         ]
       },
       "data": {
-        "Code": "BitType",
+        "Name": "BitType",
         "Description": "Reference value upgrade look-up table and usage references for BitType.",
+        "Code": "BitType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--BitType:PDC%20core:": {
@@ -412,7 +413,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:Unknown:"
           }
         },
-        "Name": "BitType",
         "UsingKinds": {
           "osdu:wks:master-data--OperationsReport:1.0.0": [
             {
@@ -451,8 +451,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 0c55e8a8.",
-        "CommitDate": "2023-11-20T12:54:17+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -475,8 +475,9 @@
         ]
       },
       "data": {
-        "Code": "CalculationMethodType",
+        "Name": "CalculationMethodType",
         "Description": "Reference value upgrade look-up table and usage references for CalculationMethodType.",
+        "Code": "CalculationMethodType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--CalculationMethodType:CurvatureRadius:": {
@@ -486,7 +487,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--CalculationMethodType:RadiusOfCurvature:"
           }
         },
-        "Name": "CalculationMethodType",
         "UsingKinds": {
           "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": [
             {
@@ -513,8 +513,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA faa1058d.",
-        "CommitDate": "2023-05-31T14:58:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -537,8 +537,9 @@
         ]
       },
       "data": {
-        "Code": "CompressionMethodType",
+        "Name": "CompressionMethodType",
         "Description": "Reference value upgrade look-up table and usage references for CompressionMethodType.",
+        "Code": "CompressionMethodType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--CompressionMethodType:DimensionalPatternMatching:": {
@@ -551,7 +552,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossy.SubBandCoding:"
           }
         },
-        "Name": "CompressionMethodType",
         "UsingKinds": {
           "osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0": [
             {
@@ -572,8 +572,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA f7eb5ad5.",
-        "CommitDate": "2023-12-22T05:33:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -596,8 +596,9 @@
         ]
       },
       "data": {
-        "Code": "ConventionalCoreType",
+        "Name": "ConventionalCoreType",
         "Description": "Reference value upgrade look-up table and usage references for ConventionalCoreType.",
+        "Code": "ConventionalCoreType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--ConventionalCoreType:ConventionalCore:": {
@@ -607,7 +608,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--ConventionalCoreType:Piston:"
           }
         },
-        "Name": "ConventionalCoreType",
         "UsingKinds": {
           "osdu:wks:master-data--Coring:1.0.0": [
             {
@@ -634,8 +634,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 2d6666de.",
-        "CommitDate": "2024-01-03T12:25:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -658,8 +658,9 @@
         ]
       },
       "data": {
-        "Code": "CorePreservationType",
+        "Name": "CorePreservationType",
         "Description": "Reference value upgrade look-up table and usage references for CorePreservationType.",
+        "Code": "CorePreservationType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--CorePreservationType:ClingWrapWaxSealed:": {
@@ -684,7 +685,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--CorePreservationType:WaxSeal:"
           }
         },
-        "Name": "CorePreservationType",
         "UsingKinds": {
           "osdu:wks:master-data--Coring:1.0.0": [
             {
@@ -723,8 +723,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 2d6666de.",
-        "CommitDate": "2024-01-03T12:25:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -747,8 +747,9 @@
         ]
       },
       "data": {
-        "Code": "DrillingReasonType",
+        "Name": "DrillingReasonType",
         "Description": "Reference value upgrade look-up table and usage references for DrillingReasonType.",
+        "Code": "DrillingReasonType",
         "IsComplexUpgrade": true,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--DrillingReasonType:DeeperPoolTest:": {
@@ -784,7 +785,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--LaheeClass:StratigraphicTest:"
           }
         },
-        "Name": "DrillingReasonType",
         "UsingKinds": {
           "osdu:wks:master-data--Wellbore:1.0.0": [
             {
@@ -835,8 +835,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 84bf7994.",
-        "CommitDate": "2024-01-30T16:41:16+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -859,8 +859,9 @@
         ]
       },
       "data": {
-        "Code": "FacetRole",
+        "Name": "FacetRole",
         "Description": "Reference value upgrade look-up table and usage references for FacetRole.",
+        "Code": "FacetRole",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--FacetRole:average:": {
@@ -912,7 +913,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--FacetRole:Water:"
           }
         },
-        "Name": "FacetRole",
         "UsingKinds": {
           "osdu:wks:reference-data--ColumnBasedTableType:1.0.0": [
             {
@@ -1039,8 +1039,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 84bf7994.",
-        "CommitDate": "2024-01-30T16:41:16+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1063,8 +1063,9 @@
         ]
       },
       "data": {
-        "Code": "FluidRole",
+        "Name": "FluidRole",
         "Description": "Reference value upgrade look-up table and usage references for FluidRole.",
+        "Code": "FluidRole",
         "IsComplexUpgrade": true,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--FluidRole:Cement%20Displacement:": {
@@ -1112,7 +1113,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidRole:SuspensionFluid:"
           }
         },
-        "Name": "FluidRole",
         "UsingKinds": {
           "osdu:wks:master-data--FluidsProgram:1.0.0": [
             {
@@ -1133,8 +1133,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 0c55e8a8.",
-        "CommitDate": "2023-11-20T12:54:17+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1157,8 +1157,9 @@
         ]
       },
       "data": {
-        "Code": "FluidType",
+        "Name": "FluidType",
         "Description": "Reference value upgrade look-up table and usage references for FluidType.",
+        "Code": "FluidType",
         "IsComplexUpgrade": true,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--FluidType:BopFluid:": {
@@ -1270,7 +1271,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-Silicate:"
           }
         },
-        "Name": "FluidType",
         "UsingKinds": {
           "osdu:wks:master-data--FluidsProgram:1.0.0": [
             {
@@ -1345,8 +1345,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 0c55e8a8.",
-        "CommitDate": "2023-11-20T12:54:17+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1403,8 +1403,9 @@
         ]
       },
       "data": {
-        "Code": "MarkerType",
+        "Name": "MarkerType",
         "Description": "Reference value upgrade look-up table and usage references for MarkerType.",
+        "Code": "MarkerType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--MarkerType:BioStratigraphy:": {
@@ -1423,7 +1424,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--MarkerType:SequenceStratigraphy:"
           }
         },
-        "Name": "MarkerType",
         "UsingKinds": {
           "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0": [
             {
@@ -1462,8 +1462,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA faa1058d.",
-        "CommitDate": "2023-05-31T14:58:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1486,8 +1486,9 @@
         ]
       },
       "data": {
-        "Code": "OrganisationType",
+        "Name": "OrganisationType",
         "Description": "Reference value upgrade look-up table and usage references for OrganisationType.",
+        "Code": "OrganisationType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--OrganisationType:AcademicInstitution:": {
@@ -1500,7 +1501,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--OrganisationType:Association:"
           }
         },
-        "Name": "OrganisationType",
         "UsingKinds": {
           "osdu:wks:master-data--BusinessAssociate:1.0.0": [
             {
@@ -1527,8 +1527,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA f7eb5ad5.",
-        "CommitDate": "2023-12-22T05:33:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1551,8 +1551,9 @@
         ]
       },
       "data": {
-        "Code": "PerforationGunPhasingType",
+        "Name": "PerforationGunPhasingType",
         "Description": "Reference value upgrade look-up table and usage references for PerforationGunPhasingType.",
+        "Code": "PerforationGunPhasingType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:20-deg:": {
@@ -1574,7 +1575,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:8Degrees:"
           }
         },
-        "Name": "PerforationGunPhasingType",
         "UsingKinds": {
           "osdu:wks:master-data--PerforationInterval:1.0.0": [
             {
@@ -1589,8 +1589,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA bf357b15.",
-        "CommitDate": "2023-05-15T06:45:30+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1684,8 +1684,9 @@
         ]
       },
       "data": {
-        "Code": "QualityDataRule",
+        "Name": "QualityDataRule",
         "Description": "Reference value upgrade look-up table and usage references for QualityDataRule.",
+        "Code": "QualityDataRule",
         "IsComplexUpgrade": true,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--QualityDataRule:A%20seismic%20bin%20grid%20angle%20of%20rotation%20is%20less%20than%20360%20degrees:": {
@@ -1781,7 +1782,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellboreProfileTypeDefined:"
           }
         },
-        "Name": "QualityDataRule",
         "UsingKinds": {
           "osdu:wks:reference-data--QualityDataRuleSet:1.0.0": [
             {
@@ -1826,8 +1826,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA b33b910d.",
-        "CommitDate": "2024-01-25T15:45:51+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1917,8 +1917,9 @@
         ]
       },
       "data": {
-        "Code": "ResourceCurationStatus",
+        "Name": "ResourceCurationStatus",
         "Description": "Reference value upgrade look-up table and usage references for ResourceCurationStatus.",
+        "Code": "ResourceCurationStatus",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CREATED:": {
@@ -1931,7 +1932,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:Curating:"
           }
         },
-        "Name": "ResourceCurationStatus",
         "UsingKinds": {
           "osdu:wks:dataset--GenericDataset:1.0.0": [
             {
@@ -1964,8 +1964,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c6d352f0.",
-        "CommitDate": "2023-08-02T09:08:03+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1988,8 +1988,9 @@
         ]
       },
       "data": {
-        "Code": "ResourceLifecycleStatus",
+        "Name": "ResourceLifecycleStatus",
         "Description": "Reference value upgrade look-up table and usage references for ResourceLifecycleStatus.",
+        "Code": "ResourceLifecycleStatus",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:ACCEPTED:": {
@@ -2008,7 +2009,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Completed:"
           }
         },
-        "Name": "ResourceLifecycleStatus",
         "UsingKinds": {
           "osdu:wks:dataset--GenericDataset:1.0.0": [
             {
@@ -2041,8 +2041,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c6d352f0.",
-        "CommitDate": "2023-08-02T09:08:03+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2065,8 +2065,9 @@
         ]
       },
       "data": {
-        "Code": "ResourceSecurityClassification",
+        "Name": "ResourceSecurityClassification",
         "Description": "Reference value upgrade look-up table and usage references for ResourceSecurityClassification.",
+        "Code": "ResourceSecurityClassification",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:CONFIDENTIAL:": {
@@ -2076,7 +2077,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:Secret:"
           }
         },
-        "Name": "ResourceSecurityClassification",
         "UsingKinds": {
           "osdu:wks:dataset--GenericDataset:1.0.0": [
             {
@@ -2109,8 +2109,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA c6d352f0.",
-        "CommitDate": "2023-08-02T09:08:03+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2133,15 +2133,15 @@
         ]
       },
       "data": {
-        "Code": "SampleOrientationType",
+        "Name": "SampleOrientationType",
         "Description": "Reference value upgrade look-up table and usage references for SampleOrientationType.",
+        "Code": "SampleOrientationType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--SampleOrientationType:Axial:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SampleOrientationType:VerticalToBorehole:"
           }
         },
-        "Name": "SampleOrientationType",
         "UsingKinds": {
           "osdu:wks:master-data--RockSample:1.0.0": [
             {
@@ -2186,8 +2186,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 2d6666de.",
-        "CommitDate": "2024-01-03T12:25:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2210,8 +2210,9 @@
         ]
       },
       "data": {
-        "Code": "SeismicEnergySourceType",
+        "Name": "SeismicEnergySourceType",
         "Description": "Reference value upgrade look-up table and usage references for SeismicEnergySourceType.",
+        "Code": "SeismicEnergySourceType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--SeismicEnergySourceType:Airgun:": {
@@ -2227,7 +2228,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicEnergySourceType:Implosion.WaterGun:"
           }
         },
-        "Name": "SeismicEnergySourceType",
         "UsingKinds": {
           "osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0": [
             {
@@ -2276,8 +2276,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA bf357b15.",
-        "CommitDate": "2023-05-15T06:45:30+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2300,15 +2300,15 @@
         ]
       },
       "data": {
-        "Code": "SeismicFaultType",
+        "Name": "SeismicFaultType",
         "Description": "Reference value upgrade look-up table and usage references for SeismicFaultType.",
+        "Code": "SeismicFaultType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--SeismicFaultType:Strikeslip:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicFaultType:StrikeSlip:"
           }
         },
-        "Name": "SeismicFaultType",
         "UsingKinds": {
           "osdu:wks:work-product-component--FaultSystem:1.0.0": [
             {
@@ -2365,8 +2365,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 4ec6c8c8.",
-        "CommitDate": "2023-11-13T17:16:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2389,15 +2389,15 @@
         ]
       },
       "data": {
-        "Code": "SeismicHorizonType",
+        "Name": "SeismicHorizonType",
         "Description": "Reference value upgrade look-up table and usage references for SeismicHorizonType.",
+        "Code": "SeismicHorizonType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--SeismicHorizonType:Env:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicHorizonType:Envelope:"
           }
         },
-        "Name": "SeismicHorizonType",
         "UsingKinds": {
           "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
             {
@@ -2424,8 +2424,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA faa1058d.",
-        "CommitDate": "2023-05-31T14:58:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2448,8 +2448,9 @@
         ]
       },
       "data": {
-        "Code": "SeismicMigrationType",
+        "Name": "SeismicMigrationType",
         "Description": "Reference value upgrade look-up table and usage references for SeismicMigrationType.",
+        "Code": "SeismicMigrationType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--SeismicMigrationType:DepthMig-Kirch:": {
@@ -2477,7 +2478,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicMigrationType:PoststackTime:"
           }
         },
-        "Name": "SeismicMigrationType",
         "UsingKinds": {
           "osdu:wks:work-product-component--SeismicTraceData:1.0.0": [
             {
@@ -2522,8 +2522,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 229a13ed.",
-        "CommitDate": "2023-08-21T11:31:56+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2546,8 +2546,9 @@
         ]
       },
       "data": {
-        "Code": "SeismicPickingType",
+        "Name": "SeismicPickingType",
         "Description": "Reference value upgrade look-up table and usage references for SeismicPickingType.",
+        "Code": "SeismicPickingType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--SeismicPickingType:Autotracked:": {
@@ -2560,7 +2561,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicPickingType:Automatic:"
           }
         },
-        "Name": "SeismicPickingType",
         "UsingKinds": {
           "osdu:wks:work-product-component--FaultSystem:1.0.0": [
             {
@@ -2661,8 +2661,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 4ec6c8c8.",
-        "CommitDate": "2023-11-13T17:16:07+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2685,8 +2685,9 @@
         ]
       },
       "data": {
-        "Code": "SeismicWaveType",
+        "Name": "SeismicWaveType",
         "Description": "Reference value upgrade look-up table and usage references for SeismicWaveType.",
+        "Code": "SeismicWaveType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--SeismicWaveType:P:": {
@@ -2705,7 +2706,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicWaveType:VerticalShearWave:"
           }
         },
-        "Name": "SeismicWaveType",
         "UsingKinds": {
           "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
             {
@@ -2762,8 +2762,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 229a13ed.",
-        "CommitDate": "2023-08-21T11:31:56+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2786,8 +2786,9 @@
         ]
       },
       "data": {
-        "Code": "SidewallCoreType",
+        "Name": "SidewallCoreType",
         "Description": "Reference value upgrade look-up table and usage references for SidewallCoreType.",
+        "Code": "SidewallCoreType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--SidewallCoreType:PercussionSidewallCore:": {
@@ -2797,7 +2798,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--SidewallCoreType:Rotary:"
           }
         },
-        "Name": "SidewallCoreType",
         "UsingKinds": {
           "osdu:wks:master-data--Coring:1.0.0": [
             {
@@ -2824,8 +2824,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 2d6666de.",
-        "CommitDate": "2024-01-03T12:25:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2848,8 +2848,9 @@
         ]
       },
       "data": {
-        "Code": "StratigraphicColumnRankUnitType",
+        "Name": "StratigraphicColumnRankUnitType",
         "Description": "Reference value upgrade look-up table and usage references for StratigraphicColumnRankUnitType.",
+        "Code": "StratigraphicColumnRankUnitType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.Highstandsystemstract:": {
@@ -2865,7 +2866,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Sequencestratigraphic.TransgressiveSystemsTract:"
           }
         },
-        "Name": "StratigraphicColumnRankUnitType",
         "UsingKinds": {
           "osdu:wks:master-data--WellLicense:1.0.0": [
             {
@@ -2916,8 +2916,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2940,15 +2940,15 @@
         ]
       },
       "data": {
-        "Code": "VelocityAnalysisMethod",
+        "Name": "VelocityAnalysisMethod",
         "Description": "Reference value upgrade look-up table and usage references for VelocityAnalysisMethod.",
+        "Code": "VelocityAnalysisMethod",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--VelocityAnalysisMethod:NMO:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--VelocityAnalysisMethod:NormalMoveout:"
           }
         },
-        "Name": "VelocityAnalysisMethod",
         "UsingKinds": {
           "osdu:wks:work-product-component--VelocityModeling:1.0.0": [
             {
@@ -2975,8 +2975,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA faa1058d.",
-        "CommitDate": "2023-05-31T14:58:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2999,8 +2999,9 @@
         ]
       },
       "data": {
-        "Code": "VelocityType",
+        "Name": "VelocityType",
         "Description": "Reference value upgrade look-up table and usage references for VelocityType.",
+        "Code": "VelocityType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--VelocityType:NMO:": {
@@ -3010,7 +3011,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--VelocityType:RootMeanSquare:"
           }
         },
-        "Name": "VelocityType",
         "UsingKinds": {
           "osdu:wks:work-product-component--VelocityModeling:1.0.0": [
             {
@@ -3037,8 +3037,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA f7eb5ad5.",
-        "CommitDate": "2023-12-22T05:33:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3061,8 +3061,9 @@
         ]
       },
       "data": {
-        "Code": "VerticalMeasurementPath",
+        "Name": "VerticalMeasurementPath",
         "Description": "Reference value upgrade look-up table and usage references for VerticalMeasurementPath.",
+        "Code": "VerticalMeasurementPath",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--VerticalMeasurementPath:ELEV:": {
@@ -3075,7 +3076,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementPath:TrueVerticalDepth:"
           }
         },
-        "Name": "VerticalMeasurementPath",
         "UsingKinds": {
           "osdu:wks:master-data--Coring:1.0.0": [
             {
@@ -3586,8 +3586,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 84bf7994.",
-        "CommitDate": "2024-01-30T16:41:16+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3610,8 +3610,9 @@
         ]
       },
       "data": {
-        "Code": "VerticalMeasurementType",
+        "Name": "VerticalMeasurementType",
         "Description": "Reference value upgrade look-up table and usage references for VerticalMeasurementType.",
+        "Code": "VerticalMeasurementType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--VerticalMeasurementType:AP:": {
@@ -3690,7 +3691,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TieInPoint:"
           }
         },
-        "Name": "VerticalMeasurementType",
         "UsingKinds": {
           "osdu:wks:master-data--Coring:1.0.0": [
             {
@@ -4357,8 +4357,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 84bf7994.",
-        "CommitDate": "2024-01-30T16:41:16+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4381,8 +4381,9 @@
         ]
       },
       "data": {
-        "Code": "WellboreOpeningType",
+        "Name": "WellboreOpeningType",
         "Description": "Reference value upgrade look-up table and usage references for WellboreOpeningType.",
+        "Code": "WellboreOpeningType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--WellboreOpeningType:Perforated:": {
@@ -4395,7 +4396,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--WellboreOpeningType:Punch:"
           }
         },
-        "Name": "WellboreOpeningType",
         "UsingKinds": {
           "osdu:wks:master-data--WellboreOpening:1.1.0": [
             {
@@ -4410,8 +4410,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 3d96f2a3.",
-        "CommitDate": "2024-02-06T17:45:12+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4434,15 +4434,15 @@
         ]
       },
       "data": {
-        "Code": "WellboreTrajectoryType",
+        "Name": "WellboreTrajectoryType",
         "Description": "Reference value upgrade look-up table and usage references for WellboreTrajectoryType.",
+        "Code": "WellboreTrajectoryType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--WellboreTrajectoryType:Directional:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--WellboreTrajectoryType:Inclined:"
           }
         },
-        "Name": "WellboreTrajectoryType",
         "UsingKinds": {
           "osdu:wks:master-data--Wellbore:1.0.0": [
             {
@@ -4521,8 +4521,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 84bf7994.",
-        "CommitDate": "2024-01-30T16:41:16+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4545,8 +4545,9 @@
         ]
       },
       "data": {
-        "Code": "WellProductType",
+        "Name": "WellProductType",
         "Description": "Reference value upgrade look-up table and usage references for WellProductType.",
+        "Code": "WellProductType",
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--WellProductType:NonHydrocarbon.Air:": {
@@ -4571,7 +4572,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--WellProductType:NonHydrocarbonGas.Oxygen:"
           }
         },
-        "Name": "WellProductType",
         "UsingKinds": {
           "osdu:wks:master-data--Sample:2.0.0": [
             {
@@ -4742,8 +4742,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 84bf7994.",
-        "CommitDate": "2024-01-30T16:41:16+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4766,10 +4766,10 @@
         ]
       },
       "data": {
-        "Code": "AdditiveRole",
-        "Description": "Reference value upgrade look-up table and usage references for AdditiveRole.",
-        "IsComplexUpgrade": false,
         "Name": "AdditiveRole",
+        "Description": "Reference value upgrade look-up table and usage references for AdditiveRole.",
+        "Code": "AdditiveRole",
+        "IsComplexUpgrade": false,
         "UsingKinds": {
           "osdu:wks:master-data--PlannedCementJob:1.1.0": [
             {
@@ -4808,8 +4808,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 0c55e8a8.",
-        "CommitDate": "2023-11-20T12:54:17+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4832,10 +4832,10 @@
         ]
       },
       "data": {
-        "Code": "DataQualityRule",
-        "Description": "Reference value upgrade look-up table and usage references for DataQualityRule.",
-        "IsComplexUpgrade": false,
         "Name": "DataQualityRule",
+        "Description": "Reference value upgrade look-up table and usage references for DataQualityRule.",
+        "Code": "DataQualityRule",
+        "IsComplexUpgrade": false,
         "UsingKinds": {
           "osdu:wks:reference-data--DataQualityRuleSet:1.0.0": [
             {
@@ -4856,8 +4856,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA f7eb5ad5.",
-        "CommitDate": "2023-12-22T05:33:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4880,10 +4880,10 @@
         ]
       },
       "data": {
-        "Code": "LaheeClass",
-        "Description": "Reference value upgrade look-up table and usage references for LaheeClass.",
-        "IsComplexUpgrade": false,
         "Name": "LaheeClass",
+        "Description": "Reference value upgrade look-up table and usage references for LaheeClass.",
+        "Code": "LaheeClass",
+        "IsComplexUpgrade": false,
         "UsingKinds": {
           "osdu:wks:master-data--Wellbore:1.2.0": [
             {
@@ -4916,8 +4916,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 84bf7994.",
-        "CommitDate": "2024-01-30T16:41:16+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4940,10 +4940,10 @@
         ]
       },
       "data": {
-        "Code": "TubularAssemblyActivityType",
-        "Description": "Reference value upgrade look-up table and usage references for TubularAssemblyActivityType.",
-        "IsComplexUpgrade": false,
         "Name": "TubularAssemblyActivityType",
+        "Description": "Reference value upgrade look-up table and usage references for TubularAssemblyActivityType.",
+        "Code": "TubularAssemblyActivityType",
+        "IsComplexUpgrade": false,
         "UsingKinds": {
           "osdu:wks:master-data--TubularAssembly:2.0.0": [
             {
@@ -4964,8 +4964,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1cae353b.",
-        "CommitDate": "2024-01-23T17:14:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4988,10 +4988,10 @@
         ]
       },
       "data": {
-        "Code": "WellFluidRole",
-        "Description": "Reference value upgrade look-up table and usage references for WellFluidRole.",
-        "IsComplexUpgrade": false,
         "Name": "WellFluidRole",
+        "Description": "Reference value upgrade look-up table and usage references for WellFluidRole.",
+        "Code": "WellFluidRole",
+        "IsComplexUpgrade": false,
         "UsingKinds": {
           "osdu:wks:master-data--FluidsProgram:1.2.0": [
             {
@@ -5000,8 +5000,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 0c55e8a8.",
-        "CommitDate": "2023-11-20T12:54:17+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5024,10 +5024,10 @@
         ]
       },
       "data": {
-        "Code": "WellFluidType",
-        "Description": "Reference value upgrade look-up table and usage references for WellFluidType.",
-        "IsComplexUpgrade": false,
         "Name": "WellFluidType",
+        "Description": "Reference value upgrade look-up table and usage references for WellFluidType.",
+        "Code": "WellFluidType",
+        "IsComplexUpgrade": false,
         "UsingKinds": {
           "osdu:wks:master-data--FluidsProgram:1.2.0": [
             {
@@ -5054,8 +5054,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1cae353b.",
-        "CommitDate": "2024-01-23T17:14:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

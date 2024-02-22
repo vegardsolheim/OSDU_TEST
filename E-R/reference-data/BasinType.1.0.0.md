@@ -169,6 +169,7 @@ A geologic region where an accumulation of deposited sediments has depressed or 
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractGeoBasinContext.1.0.0](../abstract/AbstractGeoBasinContext.1.0.0.md) | GeoTypeID | one |  |
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | BasinTypeID | one |  |
 | Referred to by | [Basin.1.1.0](../master-data/Basin.1.1.0.md) | BasinTypeID | one |  |
 | Referred to by | [Basin.1.2.0](../master-data/Basin.1.2.0.md) | BasinTypeID | one |  |

@@ -168,6 +168,7 @@ BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Dril
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [BHARun.1.0.0](../master-data/BHARun.1.0.0.md) | TripReasonID | one |  |
 | Referred to by | [BHARun.1.1.0](../master-data/BHARun.1.1.0.md) | TripReasonID | one |  |
 | Referred to by | [BHARun.1.2.0](../master-data/BHARun.1.2.0.md) | TripReasonID | one |  |

@@ -159,6 +159,7 @@ An article or clause [OSDU calls this Obligation Type] that introduces a conditi
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [Agreement.1.0.0](../master-data/Agreement.1.0.0.md) | Terms[].ObligationTypeID | many (as array) |  |
 | Referred to by | [Agreement.1.1.0](../master-data/Agreement.1.1.0.md) | Terms[].ObligationTypeID | many (as array) |  |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

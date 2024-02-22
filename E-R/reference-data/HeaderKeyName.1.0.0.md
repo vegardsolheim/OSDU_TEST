@@ -163,6 +163,7 @@ Reference data for header names of standard fields used in storage file formats,
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping[].KeyName | many (as array) |  |
 | Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | VectorHeaderMapping[].KeyName | many (as array) |  |
 | Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | TraceHeaderOverrides[].KeyName | many (as array) |  |

@@ -2494,11 +2494,5 @@
     "Key": "ExternalReferenceValueMapping.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ExternalReferenceValueMapping.1.json",
     "LastCommitDate": "2022-11-30T14:34:44+01:00"
-  },
-  {
-    "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
-    "Key": "ReferenceValueUpgradeLookUp.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
   }
 ]

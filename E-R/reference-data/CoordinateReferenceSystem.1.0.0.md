@@ -385,6 +385,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 | Referred to by | [AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) | coordinateReferenceSystemID | one |  |
 | Referred to by | [AbstractReferenceLevel.1.0.0](../abstract/AbstractReferenceLevel.1.0.0.md) | VerticalCoordinateReferenceSystemID | one |  |
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md) | CoordinateReferenceSystemID | one |  |
 | Referred to by | [AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md) | VerticalCoordinateReferenceSystemID | one |  |
 | Referred to by | [CoordinateReferenceSystem.1.1.0](CoordinateReferenceSystem.1.1.0.md) | HorizontalCRSID | one |  |
