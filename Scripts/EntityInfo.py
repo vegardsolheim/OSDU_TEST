@@ -77,6 +77,12 @@ class EntityInfo(object):
     def version(self) -> str:
         return f'{self.major_version}.{self.minor_version}.{self.patch_version}'
 
+    def entity_type_major(self) -> str:
+        """return the EntityTypeName.MajorVersion"""
+        en = self.entity_type if self.entity_type else ''
+        mj = self.major_version if self.major_version else ''
+        return f'{en}.{mj}' if en and mj else ''
+
     def entity_version(self) -> str:
         # allow the same entity names in different group-type folders
         return f'{self.kind_entity_type()}.{self.version()}'
