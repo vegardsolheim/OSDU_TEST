@@ -194,15 +194,17 @@ class OsduSchemaComposer(object):
 
     def __register_type(self, target):
         if self.entity_info.group_type != Constants.ABSTRACT:
-            entity = self.entity_info.entity_type
-            ref_target = self.type_repo.get(entity, target)
-            if target != ref_target:
-                ein = EntityInfo.from_path(target)
-                eir = EntityInfo.from_path(ref_target)
-                if ein > eir:
+            # create type records for both the name and the name.major version
+            keys = [self.entity_info.entity_type, self.entity_info.entity_type_major()]
+            for entity in keys:
+                ref_target = self.type_repo.get(entity, target)
+                if target != ref_target:
+                    ein = EntityInfo.from_path(target)
+                    eir = EntityInfo.from_path(ref_target)
+                    if ein > eir:
+                        self.type_repo[entity] = target
+                elif entity not in self.type_repo:
                     self.type_repo[entity] = target
-            elif entity not in self.type_repo:
-                self.type_repo[entity] = target
 
     def __save_type_repo(self):
         if self.do_one:
@@ -220,15 +222,16 @@ class OsduSchemaComposer(object):
             if Constants.skip_this(entity):
                 continue
             schema = Utility.load_json(path)
-            description = schema.get('description', 'No description provided.')
-            group_type, schema_kind = self.__kind_from_entity_file_name(entity, path)
+            schema_kind = schema.get(Constants.X_SCHEMA_SOURCE)
             if schema_kind is None:
                 Logger.log_error_or_warning(f'Error: unexpected file name {path}')
                 continue
+            description = schema.get(Constants.DESCRIPTION, 'No description provided.')
             schema_id = schema.get(Constants.D_ID, 'Not specified')
             schema_version = schema.get(Constants.D_SCHEMA, 'http://json-schema.org/draft-07/schema#')
             governance_model = Constants.get_governance_model(schema)
             governance_authorities = Constants.get_governance_authorities(schema)
+            group_type = str(OsduSchemaComposer.__get_group_from_entity(path))
             data_record = {
                 'Name': entity,
                 'Description': description,

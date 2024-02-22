@@ -1469,11 +1469,11 @@ class ManifestGenerator(object):
 
     @staticmethod
     def __handle_item_required(file_path: str, sha: str, kind: Union[str, None] = None):
-        file_path = file_path.replace('/', os.sep)
+        file_path = file_path.replace('/', os.sep)  # standardise to git path
         bn = os.path.basename(os.path.splitext(file_path)[0])
         if kind is not None:
-            base_name = kind.split(Constants.SEPARATOR_UNESCAPED)[-1].replace(':', '.')
-            if base_name != bn:  # this ignores all special files (Cost units CRS catalog helpers,...)
+            entity_major = TypeCatalog.manifest_major_for_kind(kind)
+            if entity_major != bn:  # this ignores all special files (Cost units CRS catalog helpers,...)
                 return  # example base_name='UnitOfMeasure.1.0.0', bn='UnitOfMeasure.1.0.0.CostUnits' => ignore
         if ManifestGenerator.__has_spelling_issues(file_path):
             #  redo this workbook
@@ -1482,8 +1482,9 @@ class ManifestGenerator(object):
         if sha != GitScanner.NO_SHA:
             ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS, file_path)
             return  # assume still done
-        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE,
-                            os.path.basename(file_path))
+        fp = f'{Constants.entity_version_from_kind(kind)}{Constants.JSON_EXTENSION}'
+        path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER,
+                                Constants.REFERENCE_DATA_GROUP_TYPE, os.path.basename(fp)))
         ItemsRequiringUpdates.schema_changed(path)  # same as schema changed: update examples and documentation
 
     def report(self):
