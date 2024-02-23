@@ -1,8 +1,10 @@
 import os
 from Scripts.Constants import Constants
+from Scripts.Utility import Utility
 from Scripts.TypeCatalog import TypeCatalog
 from Scripts.ManifestGenerator import ReferenceCatalogs
 from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkbook
+from Scripts.SchemaUpgradeConfiguration import CreateReferenceValueUpgradeResources
 
 
 class SchemaUtilityUnitTest(object):
@@ -10,7 +12,9 @@ class SchemaUtilityUnitTest(object):
         self.__methods_in_constants()
         self.__methods_in_type_catalog()
         self.__methods_in_manifest_generator_reference_catalogs()
+        self.__methods_in_utility()
         self.__ref_value_proposal_wb()
+        self.__test_ref_value_upgrade()
         print('Tests passed')
 
     @staticmethod
@@ -52,6 +56,13 @@ class SchemaUtilityUnitTest(object):
             'E-R/master-data/Wellbore.1.1.0.md').endswith(
             SchemaUtilityUnitTest.__path('Proposals/master-data/Wellbore.1.1.0.xlsx')))
         assert (Constants.get_proposal_path('E-R/master-data/Wellbore.0.0.0.md') is None)
+        value = Constants.create_json_unpack_lookup_label('relative/file.json', 'osdu:wks:group-type--EntityType:1.2.3', 'SomeKey',
+                                                          {'label': 123})
+        assert value
+        value = Constants.create_json_unpack_lookup_label('SchemaUpgradeResources/ReferenceDataUsage.json',
+                                                          'osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0', 'ProspectType',
+                                                          {'label': 123})
+        assert value
 
     @staticmethod
     def __methods_in_type_catalog():
@@ -93,6 +104,17 @@ class SchemaUtilityUnitTest(object):
     def __ref_value_proposal_wb():
         properties = ReferenceValueProposalWorkbook.get_record_codes('reference-data--ChronoStratigraphy.1.1.0')
         assert len(properties) > 0
+
+    @staticmethod
+    def __methods_in_utility():
+        label = 'UNPACK_LOOKUP_JSON: File: SchemaUpgradeResources/ReferenceDataUsage.json Kind: osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0 Key: ProspectType Checksum: 99271f13f4d70e9936c95dd41af569e9'
+        obj = Utility.json_unpack_lookup_label(label)
+        assert obj
+
+    @staticmethod
+    def __test_ref_value_upgrade():
+        resources = CreateReferenceValueUpgradeResources()
+        pass
 
 
 if __name__ == '__main__':

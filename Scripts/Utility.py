@@ -298,3 +298,14 @@ class Utility(object):
                 print(f'  Error {msg}, trying again')
                 n += 1
         Logger.error_abort(f'Error downloading {os.path.basename(target_file_path)}: {str(msg)}.')
+
+    @staticmethod
+    def json_unpack_lookup_label(label: str) -> Union[list, dict, str]:
+        if matches := Constants.UNPACK_LOOK_UP_JSON_RE.findall(label):
+            path = os.path.join(Constants.SCHEMA_ROOT, matches[0][0])
+            kind = matches[0][1]
+            key = matches[0][2]
+            if os.path.isfile(path):
+                if data := Utility.load_json(path):
+                    return data.get(key)
+        return {}

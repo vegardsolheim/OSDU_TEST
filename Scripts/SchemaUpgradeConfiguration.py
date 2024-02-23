@@ -461,7 +461,7 @@ class SchemaUpgradeReferenceCatalog(object):
 class CreateReferenceValueUpgradeResources(object):
     REPO_ROOT = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES))
     ROOT = str(os.path.join(REPO_ROOT, Constants.REFERENCE_VALUES_RESOURCES, 'OSDU', 'SchemaAndValueUpgrade'))
-    __WORKBOOK = 'ReferenceValueUpgradeLookUp.1.0.0.xlsx'
+    __WORKBOOK = 'ReferenceValueUpgradeLookUp.1.xlsx'
     REFERENCE_VALUE_UPGRADE_LOOKUP_JSON = os.path.join(ROOT, 'ReferenceValueUpgradeLookUp.json')
     __CANDIDATES = ['Published', 'Authoring']  # prioritizing any published workbook
     __MIGRATE_TO_KIND = 'MigrateToKind'
