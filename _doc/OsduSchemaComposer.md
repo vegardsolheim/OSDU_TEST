@@ -38,6 +38,21 @@ Back to the [TOC](#TOC)
 
 # Launching OsduSchemaComposer -app
 
+The script depends on having a local clone of the 
+[Community GitLab repository 'data-definitions'](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master) 
+available. This is required for proper change computation, where the published last milestone state is used as 
+reference. 
+
+The simplest clone command (without embedded authorization) for the community repo (see also [README](./README.md#connections-to-other-repositories)) is:
+
+```shell
+git clone https://community.opengroup.org/osdu/data/data-definitions.git community_mirror
+cd community_mirror
+git fetch
+```
+
+This command takes quite a while to complete because many files need to be downloaded the first time.
+
 The launch command is:
 
 ```shell
@@ -299,7 +314,7 @@ The CRS Catalog manifest generation consists of
 
 Back to the [TOC](#TOC)
 
-# Environment Variables (only for standalone usage)
+# Environment Variables (only when scripts standalone)
 
 | Environment Variable Name | Description                                                                                                                                      |
 |---------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -353,6 +368,9 @@ Back to the [TOC](#TOC)
 Back to the [TOC](#TOC)
 
 # Schema Composition Sequence
+
+This sequence diagram is describing just the initial step of the schema generation.
+
 ![Successful sequence diagram for the script](_illustrations/OsduSchemaComposer.png) 
  
 Back to the [TOC](#TOC)
