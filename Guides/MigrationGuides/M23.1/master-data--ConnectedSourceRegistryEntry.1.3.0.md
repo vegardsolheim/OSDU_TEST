@@ -15,7 +15,7 @@ Changes between [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0](../..
 |-----|-----|-----|-----|-----|
 |data.DatasetURL|string|Dataset URL|A placeholder to keep the data provider Dataset URL.|Added property|
 |data.SearchURL|string|Search URL|A placeholder to store the data provider Search service URL.|Added property|
-|data.StorageURL|string|Storage URL|A Placeholder to keep the data provider Storage service URL.|Added property|
+|data.StorageURL|string|Storage URL|A placeholder to keep the data provider Storage service URL.|Added property|
 
 [Back to TOC](#TOC)
 
