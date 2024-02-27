@@ -1863,6 +1863,9 @@ Detailed report of changes _after_ [2024-02-02](./_ChangeReports/ChangeReport-20
     1. [WellboreOpeningType:1.0.1](./reference-data/WellboreOpeningType.1.0.1.md) is now moved under PPDM Governance
        using the PPDM description and PPDM curated reference values,
        [migration instructions](../Guides/MigrationGuides/M23.1/reference-data--WellboreOpeningType.1.0.0.md).
-    2. [FluidContactType:1.0.0](./reference-data/FluidContactType.1.0.0.md) migration from 
-       [WaterOilContact to OilWaterContact](../Guides/MigrationGuides/M23.1/reference-data--FluidContactType.1.0.0.md) 
+    2. [FluidContactType:1.0.0](./reference-data/FluidContactType.1.0.0.md) migration from
+       [WaterOilContact to OilWaterContact](../Guides/MigrationGuides/M23.1/reference-data--FluidContactType.1.0.0.md)
        for consistency.
+    3. [HeaderKeyName:1.0.0](./reference-data/HeaderKeyName.1.0.0.md) extensions for SEG-Y rev 1 extensions for
+       fractional shot point number codes, e.g., SPSCALED. No deprecations, only augmentations and one additional value
+       SPSCALED, see [migration information](../Guides/MigrationGuides/M23.1/reference-data--HeaderKeyName.1.0.0.md).
