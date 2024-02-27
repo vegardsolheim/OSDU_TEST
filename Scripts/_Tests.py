@@ -56,11 +56,11 @@ class SchemaUtilityUnitTest(object):
             'E-R/master-data/Wellbore.1.1.0.md').endswith(
             SchemaUtilityUnitTest.__path('Proposals/master-data/Wellbore.1.1.0.xlsx')))
         assert (Constants.get_proposal_path('E-R/master-data/Wellbore.0.0.0.md') is None)
-        value = Constants.create_json_unpack_lookup_label('relative/file.json', 'osdu:wks:group-type--EntityType:1.2.3', 'SomeKey',
+        value = Constants.create_json_unpack_lookup_label('relative/file.json', 'SomeKey',
                                                           {'label': 123})
         assert value
         value = Constants.create_json_unpack_lookup_label('SchemaUpgradeResources/ReferenceDataUsage.json',
-                                                          'osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0', 'ProspectType',
+                                                          'ProspectType',
                                                           {'label': 123})
         assert value
 
@@ -107,9 +107,15 @@ class SchemaUtilityUnitTest(object):
 
     @staticmethod
     def __methods_in_utility():
-        label = 'UNPACK_LOOKUP_JSON: File: SchemaUpgradeResources/ReferenceDataUsage.json Kind: osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0 Key: ProspectType Checksum: 99271f13f4d70e9936c95dd41af569e9'
+        path = os.path.join(Constants.SCHEMA_ROOT, 'SchemaUpgradeResources/ReferenceDataUsage.json')
+        all_json = Utility.load_json(path)
+        label = Utility.json_pack_lookup_label(path=path, key='ProspectType')
+        assert label
         obj = Utility.json_unpack_lookup_label(label)
         assert obj
+        path = os.path.join(Constants.SCHEMA_ROOT, 'SchemaUpgradeResources/ReferenceDataUsageBroken.json')
+        label = Utility.json_pack_lookup_label(path=path, key='ProspectType')
+        assert label == ''
 
     @staticmethod
     def __test_ref_value_upgrade():

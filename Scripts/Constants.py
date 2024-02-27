@@ -58,10 +58,9 @@ class Constants(object):
     UNPACK_LOOK_UP_JSON = 'UNPACK_LOOKUP_JSON:'
     UNPACK_LOOK_UP_JSON_RE = re.compile(r'^UNPACK_LOOKUP_JSON: '
                                         r'File: (.+.json) '
-                                        r'Kind: ([\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+\.[0-9]+\.[0-9]+) '
                                         r'Key: ([\w\-\.]+) '
                                         r'Checksum: ([a-f0-9]{32})$')
-    __UNPACK_LOOK_UP_JSON_FMT = UNPACK_LOOK_UP_JSON + ' File: {} Kind: {} Key: {} Checksum: {}'
+    __UNPACK_LOOK_UP_JSON_FMT = UNPACK_LOOK_UP_JSON + ' File: {} Key: {} Checksum: {}'
     SCRIPTS = 'Scripts'
     REFERENCE_VALUES = 'ReferenceValues'
     REFERENCE_VALUES_REPO = os.path.join(SCHEMA_ROOT, REFERENCE_VALUES)
@@ -625,16 +624,15 @@ class Constants(object):
         return xls_path if os.path.isfile(xls_path) else None
 
     @staticmethod
-    def create_json_unpack_lookup_label(file_name: str, kind: str, key: str,
+    def create_json_unpack_lookup_label(file_name: str,  key: str,
                                         json_object: Union[list, dict, str]) -> str:
         # UNPACK_LOOK_UP_JSON_RE = re.compile(r'^UNPACK_LOOKUP_JSON: '
         #                                     r'File: ([\w\-\.]+.[\w\-\.]+) '
-        #                                     r'Kind: ([\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+\.[0-9]+\.[0-9]+) '
         #                                     r'Key: ([\w\-\.]+) '
         #                                     r'Checksum: ([a-f0-9]{32})$')
         s_obj = json.dumps(json_object)
         cs = hashlib.md5(s_obj.encode(Constants.UTF8)).hexdigest()
-        label = Constants.__UNPACK_LOOK_UP_JSON_FMT.format(file_name, kind, key, cs)
+        label = Constants.__UNPACK_LOOK_UP_JSON_FMT.format(file_name, key, cs)
         if Constants.UNPACK_LOOK_UP_JSON_RE.findall(label):
             return label
         return ''

@@ -86,9 +86,9 @@ class Utility(object):
         return True
 
     @staticmethod
-    def get_relative_path(path, base_path=Constants.SCHEMA_ROOT):
+    def get_relative_path(path, base_path=Constants.SCHEMA_ROOT) -> str:
         """Given a base_path, obtain a relative path"""
-        return os.path.relpath(path, base_path)
+        return str(os.path.relpath(path, base_path))
 
     @staticmethod
     def get_target_path(path, top_path, sub_folder=None) -> str:
@@ -300,12 +300,33 @@ class Utility(object):
         Logger.error_abort(f'Error downloading {os.path.basename(target_file_path)}: {str(msg)}.')
 
     @staticmethod
-    def json_unpack_lookup_label(label: str) -> Union[list, dict, str]:
-        if matches := Constants.UNPACK_LOOK_UP_JSON_RE.findall(label):
-            path = os.path.join(Constants.SCHEMA_ROOT, matches[0][0])
-            kind = matches[0][1]
-            key = matches[0][2]
+    def json_unpack_lookup_label(cell_label: str) -> Union[dict, list, str]:
+        """Given a workbook lookup cell label, unpack it, load the referenced file, lookup the keyed object and return
+        it (dictionary, list or string). Return an empty dictionary on error"""
+        if matches := Constants.UNPACK_LOOK_UP_JSON_RE.findall(cell_label):
+            path = str(os.path.join(Constants.SCHEMA_ROOT, matches[0][0]))
+            key = matches[0][1]
             if os.path.isfile(path):
                 if data := Utility.load_json(path):
                     return data.get(key)
         return {}
+
+    @staticmethod
+    def json_pack_lookup_label(path: str, key: str) -> str:
+        """given an absolute or SCHEMA_ROOT relative path to a JSON dictionary, look-up the object with key and
+        create a cell 'lookup' label holding the relative path to the JSON dictionary, the lookup key and a HDF5
+        checksum of the object associated with the key"""
+        rel_path = Utility.get_relative_path(path)
+        abs_path = os.path.join(Constants.SCHEMA_ROOT, rel_path)
+        if not os.path.isfile(abs_path):
+            return ''  # this is an error
+        data = Utility.load_json(abs_path)
+        if obj := data.get(key):
+            abs_path = str(os.path.join(Constants.SCHEMA_ROOT, path))
+            if not os.path.isfile(abs_path):
+                return ''
+            label = Constants.create_json_unpack_lookup_label(rel_path, key, obj)
+            if Constants.UNPACK_LOOK_UP_JSON_RE.findall(label):
+                return label
+        return ''
+
