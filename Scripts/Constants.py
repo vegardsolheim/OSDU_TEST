@@ -24,6 +24,8 @@ class Constants(object):
     OBJECT = 'object'
     ARRAY = 'array'
     BASE_TYPES = [STRING, INTEGER, NUMBER, BOOLEAN]
+    # Keep below up to date with Schema Usage Guide Appendix "Reserved Property Names":
+    RESERVED_PROPERTY_NAMES = ['VirtualProperties', 'AssociatedIdentities']
     FORMAT = 'format'
     EXAMPLE = 'example'
     PROPERTIES = 'properties'
