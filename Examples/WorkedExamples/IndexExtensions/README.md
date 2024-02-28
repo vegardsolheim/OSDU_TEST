@@ -317,7 +317,7 @@ WellLog index extensions for three properties:
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
               "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "data.WellboreID"
+              "RelatedObjectID": "WellboreID"
             },
             "ValueExtraction": {
               "RelatedConditionMatches": [
@@ -334,17 +334,17 @@ WellLog index extensions for three properties:
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
               "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "data.WellboreID"
+              "RelatedObjectID": "WellboreID"
             },
             "ValueExtraction": {
-              "ValuePath": "data.VirtualProperties.DefaultName"
+              "ValuePath": "VirtualProperties.DefaultName"
             }
           },
           {
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
               "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "data.WellboreID"
+              "RelatedObjectID": "WellboreID"
             },
             "ValueExtraction": {
               "ValuePath": "FacilityName"
@@ -376,7 +376,7 @@ WellLog index extensions for three properties:
         "Paths": [
           {
             "ValueExtraction": {
-              "ValuePath": "data.TechnicalAssurances[].Reviewers[].Name"
+              "ValuePath": "TechnicalAssurances[].Reviewers[].Name"
             }
           }
         ],
@@ -407,10 +407,10 @@ WellLog index extensions for three properties:
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
               "RelatedObjectKind": "osdu:wks:master-data--Organisation:1.",
-              "RelatedObjectID": "data.TechnicalAssurances[].Reviewers[].OrganisationID"
+              "RelatedObjectID": "TechnicalAssurances[].Reviewers[].OrganisationID"
             },
             "ValueExtraction": {
-              "ValuePath": "data.OrganisationName"
+              "ValuePath": "OrganisationName"
             }
           }
         ],
@@ -448,27 +448,27 @@ document.".
           {
             "RelatedObjectsSpec": {
               "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "data.LineageAssertions[].ID",
+              "RelatedObjectID": "LineageAssertions[].ID",
               "RelatedConditionMatches": [
                 "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+$"
               ],
-              "RelatedConditionProperty": "data.LineageAssertions[].ID"
+              "RelatedConditionProperty": "LineageAssertions[].ID"
             },
             "ValueExtraction": {
-              "ValuePath": "data.FacilityName"
+              "ValuePath": "FacilityName"
             }
           },
           {
             "RelatedObjectsSpec": {
               "RelatedObjectKind": "osdu:wks:master-data--Well:1.",
-              "RelatedObjectID": "data.LineageAssertions[].ID",
+              "RelatedObjectID": "LineageAssertions[].ID",
               "RelatedConditionMatches": [
                 "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+$"
               ],
-              "RelatedConditionProperty": "data.LineageAssertions[].ID"
+              "RelatedConditionProperty": "LineageAssertions[].ID"
             },
             "ValueExtraction": {
-              "ValuePath": "data.FacilityName"
+              "ValuePath": "FacilityName"
             }
           }
         ],
