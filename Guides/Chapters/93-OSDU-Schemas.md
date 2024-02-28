@@ -66,6 +66,15 @@ It is safe to follow the OSDU naming convention which uses for
 
 > **_Avoid schema kinds, which only differ in casing under all circumstances._**
 
+### Appendix D.1.4 Reserved Property Names
+
+There are currently two reserved keywords defined:
+
+1. `"VirtualProperties"` - currently reserved for derived default name and location properties.
+2. `"AssociatedIdentities"` - a property reserved by the Indexer, [see Indexer tutorial](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexAugmenter.md?ref_type=heads#limitation).
+
+If properties with such names are attempted to be created, the schema generation aborts with a fatal error.
+
 ## Appendix D.2 OSDU Schema Design Patterns
 
 The following sections explain aspects of OSDU schema design.

@@ -191,33 +191,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--HeaderKeyName:SP",
-      "kind": "osdu:wks:reference-data--HeaderKeyName:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "SP",
-        "Description": "Shotpoint number",
-        "Code": "SP",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--HeaderKeyName:Inline",
       "kind": "osdu:wks:reference-data--HeaderKeyName:1.0.0",
       "acl": {
@@ -326,6 +299,66 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--HeaderKeyName:SP",
+      "kind": "osdu:wks:reference-data--HeaderKeyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SP",
+        "Description": "Shotpoint number (INT)",
+        "Code": "SP",
+        "AttributionAuthority": "SEG",
+        "AttributionPublication": "SEG-Y standard",
+        "AttributionRevision": "rev 0",
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.0.0.xlsx; commit SHA d93c6466.",
+        "CommitDate": "2024-02-14T16:58:01+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--HeaderKeyName:SPSCALED",
+      "kind": "osdu:wks:reference-data--HeaderKeyName:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SP-Scaled",
+        "Description": "Scaled SP value supporting fractional SP values",
+        "Code": "SPSCALED",
+        "AttributionAuthority": "SEG",
+        "AttributionPublication": "SEG-Y standard",
+        "AttributionRevision": "rev 1",
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.0.0.xlsx; commit SHA d93c6466.",
+        "CommitDate": "2024-02-14T16:58:01+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--HeaderKeyName:SPSCALAR",
       "kind": "osdu:wks:reference-data--HeaderKeyName:1.0.0",
       "acl": {
@@ -346,10 +379,13 @@
       },
       "data": {
         "Name": "SP-Scalar",
-        "Description": "Scalar for Shotpoint number",
+        "Description": "Scalar for Shotpoint number. If positive, scalar is used as a multiplier; if negative as a divisor; if zero the shotpoint number is not scaled, i.e., it is an integer.",
         "Code": "SPSCALAR",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "AttributionAuthority": "SEG",
+        "AttributionPublication": "SEG-Y standard",
+        "AttributionRevision": "rev 1",
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.0.0.xlsx; commit SHA d93c6466.",
+        "CommitDate": "2024-02-14T16:58:01+00:00"
       }
     },
     {
