@@ -25,8 +25,8 @@ Content changes (schema unchanged) [osdu:wks:reference-data--HeaderKeyName:1.0.0
 
 # Value Spreadsheet and Manifest
 
-* &rarr; [Reference value workbook HeaderKeyName.1.0.0.xlsx](../../../ReferenceValues/Published/HeaderKeyName.1.0.0.xlsx)
-* &rarr; [Manifest record HeaderKeyName.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/HeaderKeyName.1.0.0.json)
+* &rarr; [Reference value workbook HeaderKeyName.1.xlsx](../../../ReferenceValues/Published/HeaderKeyName.1.xlsx)
+* &rarr; [Manifest record HeaderKeyName.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/HeaderKeyName.1.json)
 
 [Back to TOC](#TOC)
 
