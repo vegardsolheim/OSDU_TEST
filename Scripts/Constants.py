@@ -1,9 +1,7 @@
 import contextlib
-import json
 import os
 import re
 import copy
-import hashlib
 from typing import Tuple, Union
 
 
@@ -56,11 +54,6 @@ class Constants(object):
     # Reference Value Workbook Cell Tags:
     UNPACK_JSON = 'UNPACK_JSON:'
     UNPACK_LOOK_UP_JSON = 'UNPACK_LOOKUP_JSON:'
-    UNPACK_LOOK_UP_JSON_RE = re.compile(r'^UNPACK_LOOKUP_JSON: '
-                                        r'File: (.+.json) '
-                                        r'Key: ([\w\-\.]+) '
-                                        r'Checksum: ([a-f0-9]{32})$')
-    __UNPACK_LOOK_UP_JSON_FMT = UNPACK_LOOK_UP_JSON + ' File: {} Key: {} Checksum: {}'
     SCRIPTS = 'Scripts'
     REFERENCE_VALUES = 'ReferenceValues'
     REFERENCE_VALUES_REPO = os.path.join(SCHEMA_ROOT, REFERENCE_VALUES)
@@ -622,20 +615,5 @@ class Constants(object):
         xls_path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, group_type,
                                     f'{base_name}{Constants.EXCEL_EXTENSION}'))
         return xls_path if os.path.isfile(xls_path) else None
-
-    @staticmethod
-    def create_json_unpack_lookup_label(file_name: str,  key: str,
-                                        json_object: Union[list, dict, str]) -> str:
-        # UNPACK_LOOK_UP_JSON_RE = re.compile(r'^UNPACK_LOOKUP_JSON: '
-        #                                     r'File: ([\w\-\.]+.[\w\-\.]+) '
-        #                                     r'Key: ([\w\-\.]+) '
-        #                                     r'Checksum: ([a-f0-9]{32})$')
-        s_obj = json.dumps(json_object)
-        cs = hashlib.md5(s_obj.encode(Constants.UTF8)).hexdigest()
-        label = Constants.__UNPACK_LOOK_UP_JSON_FMT.format(file_name, key, cs)
-        if Constants.UNPACK_LOOK_UP_JSON_RE.findall(label):
-            return label
-        return ''
-
 
 

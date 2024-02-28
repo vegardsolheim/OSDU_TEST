@@ -1,8 +1,6 @@
 import os
 import copy
-import json
 import pathlib
-import fnmatch
 import openpyxl
 import warnings
 from openpyxl.styles import Alignment
@@ -462,7 +460,7 @@ class CreateReferenceValueUpgradeResources(object):
     REPO_ROOT = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES))
     ROOT = str(os.path.join(REPO_ROOT, Constants.REFERENCE_VALUES_RESOURCES, 'OSDU', 'SchemaAndValueUpgrade'))
     __WORKBOOK = 'ReferenceValueUpgradeLookUp.1.xlsx'
-    REFERENCE_VALUE_UPGRADE_LOOKUP_JSON = os.path.join(ROOT, 'ReferenceValueUpgradeLookUp.json')
+    REFERENCE_VALUE_UPGRADE_LOOKUP_JSON = str(os.path.join(ROOT, 'ReferenceValueUpgradeLookUp.1.json'))
     __CANDIDATES = ['Published', 'Authoring']  # prioritizing any published workbook
     __MIGRATE_TO_KIND = 'MigrateToKind'
     VALUE_UPGRADE_RESOURCES = 'ValueUpgradeResources'
@@ -480,7 +478,8 @@ class CreateReferenceValueUpgradeResources(object):
 
     def __init__(self):
         warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
-        self.__write = False
+        self.__write_wb = False
+        self.__write_js = False
         self.__header_row = -1
         self.__header_lut = {}
         self.__sheet = None
@@ -491,7 +490,8 @@ class CreateReferenceValueUpgradeResources(object):
         if os.path.isfile(self.__wb_path):
             self.__wb = openpyxl.load_workbook(filename=self.__wb_path, data_only=True)
             if self.__read_header():
-                self.__populate()
+                lookup = self.__populate_json()
+                self.__populate_wb(lookup)
                 self.__save_wb()
 
     def __read_header(self) -> bool:
@@ -528,7 +528,12 @@ class CreateReferenceValueUpgradeResources(object):
                 return path
         return ''
 
-    def __populate(self):
+    def __populate_wb(self, data_blocks: dict):
+        for kind, data in data_blocks.items():
+            data = data_blocks.get(kind, {})
+            self.__add_one_row(data)
+
+    def __populate_json(self) -> dict:
         all_kinds = []
         done_kinds = []
         files = self.__find_configurations()
@@ -542,64 +547,63 @@ class CreateReferenceValueUpgradeResources(object):
             if look_up and usage:
                 done_kinds.append(entity)
                 data = {}
-                self.__add_one_row(entity, look_up, usage, is_complex, data)
+                self.__add_one_json(entity, look_up, usage, is_complex, data)
                 data_blocks[entity] = data
         for kind in sorted(all_kinds, key=str.casefold):
             if kind not in done_kinds:
                 if usage := self.__usage.get(kind):
                     data = {}
-                    self.__add_one_row(kind, None, usage, False, data)
+                    self.__add_one_json(kind, None, usage, False, data)
                     data_blocks[kind] = data
-        self.__write = Utility.save_json(data_blocks, self.REFERENCE_VALUE_UPGRADE_LOOKUP_JSON, sort_keys=True)
+        self.__write_js = Utility.save_json(data_blocks, self.REFERENCE_VALUE_UPGRADE_LOOKUP_JSON, sort_keys=True)
+        return data_blocks
 
-    def __add_one_row(self, entity: str, look_up: Union[dict, None], usage: dict, is_complex, data: dict):
-        print(f'Working on configuration for {entity}')
+    def __add_one_row(self, data: dict):
+        entity = data.get(self.CODE, '')
+        name = data.get(self.NAME, '')
+        text = data.get(self.DESCRIPTION, '')
+        is_complex = data.get(self.IS_COMPLEX, False)
+        look_up = data.get(self.LOOK_UP, {})
         row = self.__header_row + 1
         self.__header_row = row
         sheet = self.__sheet
         previous_row = copy.deepcopy(sheet[row])
         col = self.__header_lut[self.NAME]
-        cell = self.__sheet.cell(row, col, entity)
-        data[self.NAME] = entity
+        cell = self.__sheet.cell(row, col, name)
         cell.alignment = self.__alignment
         col = self.__header_lut[self.CODE]
         cell = self.__sheet.cell(row, col, entity)
-        data[self.CODE] = entity
         cell.alignment = self.__alignment
         col = self.__header_lut[self.DESCRIPTION]
-        text = f'Reference value upgrade look-up table and usage references for {entity}.'
         cell = self.__sheet.cell(row, col, text)
-        data[self.DESCRIPTION] = text
         cell.alignment = self.__alignment
         self.__sheet.column_dimensions[cell.column_letter].width = 25.0
         col = self.__header_lut[self.IS_COMPLEX]
         cell = self.__sheet.cell(row, col, is_complex)
-        data[self.IS_COMPLEX] = is_complex
         cell.alignment = self.__alignment
-
-        col = self.__header_lut[self.USING_KINDS]
-        text = self.__truncate_cell_string_value(usage)
-        cell = self.__sheet.cell(row, col, text)
-        data[self.USING_KINDS] = usage
-        cell.alignment = self.__alignment
-        self.__sheet.column_dimensions[cell.column_letter].width = 50.0
+        self.__add_json_pack_lookup_label(entity, self.USING_KINDS, row)
         if look_up:
-            self.__add_optional_look_up(look_up, data, row)
-        self.__write = self.__write or self.__rows_are_different(self.__sheet[row], previous_row)
+            self.__add_json_pack_lookup_label(entity, self.LOOK_UP, row)
+        self.__write_wb = self.__write_wb or self.__rows_are_different(self.__sheet[row], previous_row)
 
-    def __add_optional_look_up(self, look_up: dict, data: dict, row: int):
-        col = self.__header_lut[self.LOOK_UP]
-        data[self.LOOK_UP] = look_up
-        text = self.__truncate_cell_string_value(look_up)
-        cell = self.__sheet.cell(row, col, text)
+    def __add_one_json(self, entity: str, look_up: Union[dict, None], usage: dict, is_complex: bool, data: dict):
+        print(f'Working on configuration for {entity}')
+        data[self.NAME] = entity
+        data[self.CODE] = entity
+        data[self.DESCRIPTION] = f'Reference value upgrade look-up table and usage references for {entity}.'
+        data[self.IS_COMPLEX] = is_complex
+        data[self.USING_KINDS] = usage
+        if look_up:
+            data[self.LOOK_UP] = look_up
+
+    def __add_json_pack_lookup_label(self, entity_key: str, key: str, row: int):
+        col = self.__header_lut[key]
+        label = Utility.json_pack_lookup_label(self.REFERENCE_VALUE_UPGRADE_LOOKUP_JSON,
+                                               entity_key=entity_key,
+                                               key=key)
+        cell = self.__sheet.cell(row, col, label)
         cell.alignment = self.__alignment
         self.__sheet.column_dimensions[cell.column_letter].width = 50.0
-
-    def __truncate_cell_string_value(self, look_up: dict) -> str:
-        text = f'{self.UNPACK_JSON}\n{json.dumps(look_up, indent=1)}'
-        if len(text) > 32787:
-            text = f'The look-up resources exceed the maximum cell size (actual size: {len(text)}).'
-        return text
 
     @staticmethod
     def __rows_are_different(current_row: tuple, previous_row: tuple) -> bool:
@@ -614,11 +618,11 @@ class CreateReferenceValueUpgradeResources(object):
                 break
         return not same
 
-    def __find_configurations(self):
+    def __find_configurations(self) -> list[str]:
         return Utility.find_files([self.VALUE_UPGRADE_RESOURCES, self.CONFIGURATIONS], self.ROOT)
 
     def __save_wb(self):
-        if self.__write and self.__wb is not None:
+        if (self.__write_wb or self.__write_js) and self.__wb is not None:
             try:
                 self.__wb.save(self.__wb_path)
                 Logger.log_error_or_warning(f'Updated {self.__wb_path}\n'
