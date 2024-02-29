@@ -25,6 +25,8 @@ class Constants(object):
     OBJECT = 'object'
     ARRAY = 'array'
     BASE_TYPES = [STRING, INTEGER, NUMBER, BOOLEAN]
+    # Keep below up to date with Schema Usage Guide Appendix "Reserved Property Names":
+    RESERVED_PROPERTY_NAMES = ['VirtualProperties', 'AssociatedIdentities']
     FORMAT = 'format'
     EXAMPLE = 'example'
     PROPERTIES = 'properties'
@@ -51,6 +53,9 @@ class Constants(object):
     PROPOSALS_FOLDER = ['Proposals']
     MANIFESTS_FOLDER = ['Manifests']
     EXAMPLES_FOLDER = ['Examples']
+    # Reference Value Workbook Cell Tags:
+    UNPACK_JSON = 'UNPACK_JSON:'
+    UNPACK_LOOK_UP_JSON = 'UNPACK_LOOKUP_JSON:'
     SCRIPTS = 'Scripts'
     REFERENCE_VALUES = 'ReferenceValues'
     REFERENCE_VALUES_REPO = os.path.join(SCHEMA_ROOT, REFERENCE_VALUES)
@@ -612,3 +617,5 @@ class Constants(object):
         xls_path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, group_type,
                                     f'{base_name}{Constants.EXCEL_EXTENSION}'))
         return xls_path if os.path.isfile(xls_path) else None
+
+

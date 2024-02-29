@@ -987,7 +987,7 @@
     "kind": "reference-data--HeaderKeyName:1.0.0",
     "Key": "HeaderKeyName.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/HeaderKeyName.1.json",
-    "LastCommitDate": "2021-02-25T09:18:48-05:00"
+    "LastCommitDate": "2024-02-14T16:58:01+00:00"
   },
   {
     "kind": "reference-data--HydrocarbonSealType:1.0.0",
@@ -2499,12 +2499,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
-  },
-  {
-    "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
-    "Key": "ReferenceValueUpgradeLookUp.2",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2020-09-01T12:00:00+00:00"
+    "LastCommitDate": "2024-02-28T10:38:41+00:00"
   }
 ]

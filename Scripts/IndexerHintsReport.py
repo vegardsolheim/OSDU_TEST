@@ -119,3 +119,17 @@ class IndexerHintsReport(object):
                 if property_path.startswith(path):
                     return modes[path]
         return 'object'
+
+    @staticmethod
+    def get_indexing_modes(kind: str, property_path: str) -> list[str]:
+        if '[]' not in property_path:
+            return ['simple']
+        if not IndexerHintsReport.MODES:
+            IndexerHintsReport.MODES = Utility.load_json(IndexerHintsReport.__json_path())
+        modes = []
+        if idx_modes := IndexerHintsReport.MODES.get(kind, {}):
+            r_p = idx_modes.keys()
+            for path in r_p:
+                if property_path.startswith(path):
+                    modes.append(idx_modes[path])
+        return modes

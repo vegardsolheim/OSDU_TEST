@@ -25,7 +25,6 @@ from Scripts.UoMConfigurations import UoMConfigurations
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.WorkbookReader import WorkbookReader, PPDMUtility
 from Scripts.ChangeReport import MigrationGuide
-from Scripts.SemanticVersionComparison import SemanticVersionComparison
 from Scripts.PPDMLists import PPDMLists
 from Scripts.OsduSpellChecker import OsduSpellChecker
 from Scripts.TypeCatalog import TypeCatalog
@@ -1293,14 +1292,23 @@ class ManifestGenerator(object):
             k = key.replace('[]', '', 1)
         if str(value) and str(value) != 'null' and str(
                 value) != 'None':  # only add the property if not empty, but accept 0 and 0.0
-            if isinstance(value, str) and value.startswith(RvConstants.UNPACK_JSON):
-                try:
-                    actual = json.loads(value.replace(RvConstants.UNPACK_JSON, ''))
-                except json.JSONDecodeError:
-                    actual = value
+            if (isinstance(value, str) and
+                    (value.startswith(RvConstants.UNPACK_JSON) or value.startswith(Utility.UNPACK_LOOKUP_JSON))):
+                actual = ManifestGenerator.__extract_json(value)
             else:
                 actual = value
             r[k] = actual
+
+    @staticmethod
+    def __extract_json(value):
+        if value.startswith(RvConstants.UNPACK_JSON):
+            try:
+                actual = json.loads(value.replace(RvConstants.UNPACK_JSON, ''))
+            except json.JSONDecodeError:
+                actual = value
+            return actual
+        else:
+            return Utility.json_unpack_lookup_label(value)
 
     @staticmethod
     def __add_array_structure(result: dict, key: str, values: list):

@@ -554,11 +554,7 @@ class ProposalRecord(object):
         self.prp = prp
         self.title = self.__set_string(ProposalConstants.HDR_PRP_TIT)
         self.name = self.__set_string(ProposalConstants.HDR_PRP_NAM)
-        if self.name is None or not isinstance(self.name, str):
-            if self.name == 0:
-                Logger.error_abort('Error: workbook with unevaluated formulas: open in Excel and save the file.')
-            else:
-                Logger.error_abort('Error: empty property name.')
+        self.__validate_property_name(self.name)
         self.type = self.__set_string(ProposalConstants.HDR_PRP_TYP, 'none').lower()
         if self.type == 'none':
             Logger.log_error_or_warning(f'Error: {context} missing type for property {self.name}')
@@ -588,6 +584,16 @@ class ProposalRecord(object):
         else:
             self.required = []
         self.__check_spelling()
+
+    @staticmethod
+    def __validate_property_name(name):
+        if name is None or not isinstance(name, str):
+            if name == 0:
+                Logger.error_abort('Error: workbook with unevaluated formulas: open in Excel and save the file.')
+            else:
+                Logger.error_abort('Error: empty property name.')
+        elif name in Constants.RESERVED_PROPERTY_NAMES:
+            Logger.error_abort(f'Error: {name} is a reserved name and cannot be used as property name.')
 
     def is_valid(self):
         end = 'End'

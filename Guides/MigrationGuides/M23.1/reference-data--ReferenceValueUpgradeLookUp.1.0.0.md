@@ -11,21 +11,25 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 
 # Schema Changes
 
-|Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
-|-----|-----|-----|-----|-----|
-|_data.UsingKinds_|_object_|_Using Kinds_|_Dictionary {kind: using property name} listing comprehensive usages in OSDU schemas._|Changes in: Included Schema Fragment Version, Example|
-|data.UsingKinds|object|Using Kinds|Dictionary {kind: using property name} listing comprehensive usages in OSDU schemas.|Changes in: Included Schema Fragment Version, Example|
-
-[Back to TOC](#TOC)
-
----
-
+**_No Schema Changes._**
 
 [//]: # "End of section Schema Changes"
 
 # Reference Data Changes
 
-**_No manifest available to compare to._**
+| `id` | Name | Description | Change Notes |
+| ----- | ----- | ----- | ----- |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:FluidContactType | FluidContactType | Reference value upgrade look-up table and usage references for FluidContactType. | Value added. |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:WellboreOpeningType | WellboreOpeningType | Reference value upgrade look-up table and usage references for WellboreOpeningType. | Value added. |
+
+# Value Spreadsheet and Manifest
+
+* &rarr; [Reference value workbook ReferenceValueUpgradeLookUp.1.xlsx](../../../ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx)
+* &rarr; [Manifest record ReferenceValueUpgradeLookUp.1.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.json)
+
+[Back to TOC](#TOC)
+
+---
 
 [//]: # "End of section Reference Data Changes"
 

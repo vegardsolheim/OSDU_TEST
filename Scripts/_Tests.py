@@ -1,8 +1,12 @@
 import os
 from Scripts.Constants import Constants
+from Scripts.Utility import Utility
 from Scripts.TypeCatalog import TypeCatalog
 from Scripts.ManifestGenerator import ReferenceCatalogs
 from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkbook
+from Scripts.SchemaUpgradeConfiguration import (CreateReferenceValueUpgradeResources, ReferenceValueUsage,
+                                                SchemaUpgradeConfiguration)
+from Scripts.IndexerHintsReport import IndexerHintsReport
 
 
 class SchemaUtilityUnitTest(object):
@@ -10,7 +14,10 @@ class SchemaUtilityUnitTest(object):
         self.__methods_in_constants()
         self.__methods_in_type_catalog()
         self.__methods_in_manifest_generator_reference_catalogs()
+        self.__methods_in_utility()
         self.__ref_value_proposal_wb()
+        self.__indexer_hints()
+        self.__test_ref_value_upgrade()
         print('Tests passed')
 
     @staticmethod
@@ -93,6 +100,36 @@ class SchemaUtilityUnitTest(object):
     def __ref_value_proposal_wb():
         properties = ReferenceValueProposalWorkbook.get_record_codes('reference-data--ChronoStratigraphy.1.1.0')
         assert len(properties) > 0
+
+    @staticmethod
+    def __methods_in_utility():
+        path = str(os.path.join(Constants.SCHEMA_ROOT,
+                                CreateReferenceValueUpgradeResources.REFERENCE_VALUE_UPGRADE_LOOKUP_JSON))
+        label = Utility.json_pack_lookup_label(path=path, entity_key='ProspectType',
+                                               key=CreateReferenceValueUpgradeResources.LOOK_UP)
+        assert label
+        obj = Utility.json_unpack_lookup_label(label)
+        assert obj
+        path = os.path.join(Constants.SCHEMA_ROOT, 'SchemaUpgradeResources/ReferenceDataUsageBroken.json')
+        label = Utility.json_pack_lookup_label(path=path, entity_key='ProspectType',
+                                               key=CreateReferenceValueUpgradeResources.LOOK_UP)
+        assert label == ''
+
+    @staticmethod
+    def __test_ref_value_upgrade():
+        usage = ReferenceValueUsage(SchemaUpgradeConfiguration.REF_USAGE_FILE)
+        assert usage
+        resources = CreateReferenceValueUpgradeResources()
+        assert resources
+
+    @staticmethod
+    def __indexer_hints():
+        kind = 'osdu:wks:master-data--Basin:1.2.0'
+        cumulative = 'data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID'
+        mode = IndexerHintsReport.get_indexing_mode(kind, cumulative)
+        assert mode == 'flattened'
+        modes = IndexerHintsReport.get_indexing_modes(kind, cumulative)
+        assert modes == ['nested', 'flattened']
 
 
 if __name__ == '__main__':
