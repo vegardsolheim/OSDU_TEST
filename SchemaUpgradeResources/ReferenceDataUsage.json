@@ -5022,6 +5022,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--ReportingPeriod:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -33551,6 +33559,12 @@
     "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0": [
       {
         "Path": "data.^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$[].SearchModeID",
+        "SearchModeIDs": []
+      }
+    ],
+    "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0": [
+      {
+        "Path": "data.^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$[].SearchModeIDs[]",
         "SearchModeIDs": []
       }
     ]
@@ -84633,6 +84647,14 @@
       }
     ],
     "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
         "SearchModeIDs": [
