@@ -266,7 +266,7 @@ class ReferenceValueUsage(object):
                'flattened': '{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:',
                'object': '{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:'}
     PATH = 'Path'
-    MODE = 'SearchModeID'
+    MODES = 'SearchModeIDs'
 
     def __init__(self, path: str):
         self.__dependencies = EntityDependencies().ENTITY_DEPENDENCIES
@@ -307,23 +307,25 @@ class ReferenceValueUsage(object):
                 if typ == EntityDependencies.RELATION and \
                         relation.get(EntityDependencies.TARGET_GROUP, '') == Constants.REFERENCE_DATA_GROUP_TYPE and \
                         relation.get(EntityDependencies.TARGET_ENTITY, '') == reference_data_type and kind and name:
-                    self.__augment_usages(kind, name, prefix, all_references)
+                    self.__augment_usages_v2(kind, name, prefix, all_references)
                 elif typ == EntityDependencies.COMPOSITION:
                     n_prefix = self.__cumulative_name(prefix, name)
                     self.__recursive_find_composition_usage(kind, reference_data_type, n_prefix,
                                                             relation, all_references)
 
-    def __augment_usages(self, kind: str, name: str, prefix: str, all_references: dict):
+    def __augment_usages_v2(self, kind: str, name: str, prefix: str, all_references: dict):
         value = self.__cumulative_name(prefix, name)
-        mode = self.__MODES.get(IndexerHintsReport.get_indexing_mode(kind, value), self.__MODES['object'])
+        modes = []
+        for mode in IndexerHintsReport.get_indexing_modes(kind, value):
+            modes.append(self.__MODES.get(mode, [self.__MODES['object']]))
         usages = all_references.get(kind, [])
         found = False
         for usage in usages:
-            found = usage.get(self.PATH) == value and usage.get(self.MODE) == mode
+            found = usage.get(self.PATH) == value and usage.get(self.MODES) == modes
             if found:
-                break
+                break  # avoid duplicates
         if not found:
-            usages.append({self.PATH: value, self.MODE: mode})
+            usages.append({self.PATH: value, self.MODES: modes})
         all_references[kind] = usages
 
     @staticmethod
@@ -459,13 +461,13 @@ class SchemaUpgradeReferenceCatalog(object):
 class CreateReferenceValueUpgradeResources(object):
     REPO_ROOT = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES))
     ROOT = str(os.path.join(REPO_ROOT, Constants.REFERENCE_VALUES_RESOURCES, 'OSDU', 'SchemaAndValueUpgrade'))
-    __WORKBOOK = 'ReferenceValueUpgradeLookUp.1.xlsx'
-    REFERENCE_VALUE_UPGRADE_LOOKUP_JSON = str(os.path.join(ROOT, 'ReferenceValueUpgradeLookUp.1.json'))
+    VERSION = '2'
+    __WORKBOOK = f'ReferenceValueUpgradeLookUp.{VERSION}.xlsx'
+    REFERENCE_VALUE_UPGRADE_LOOKUP_JSON = str(os.path.join(ROOT, f'ReferenceValueUpgradeLookUp.{VERSION}.json'))
     __CANDIDATES = ['Published', 'Authoring']  # prioritizing any published workbook
     __MIGRATE_TO_KIND = 'MigrateToKind'
     VALUE_UPGRADE_RESOURCES = 'ValueUpgradeResources'
     CONFIGURATIONS = 'Configurations'
-    REFERENCE_DATA_USAGE = 'ReferenceDataUsage'
     # Column Names
     NAME = 'Name'
     CODE = 'Code'

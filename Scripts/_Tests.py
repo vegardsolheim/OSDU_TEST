@@ -4,7 +4,9 @@ from Scripts.Utility import Utility
 from Scripts.TypeCatalog import TypeCatalog
 from Scripts.ManifestGenerator import ReferenceCatalogs
 from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkbook
-from Scripts.SchemaUpgradeConfiguration import CreateReferenceValueUpgradeResources
+from Scripts.SchemaUpgradeConfiguration import (CreateReferenceValueUpgradeResources, ReferenceValueUsage,
+                                                SchemaUpgradeConfiguration)
+from Scripts.IndexerHintsReport import IndexerHintsReport
 
 
 class SchemaUtilityUnitTest(object):
@@ -14,6 +16,7 @@ class SchemaUtilityUnitTest(object):
         self.__methods_in_manifest_generator_reference_catalogs()
         self.__methods_in_utility()
         self.__ref_value_proposal_wb()
+        self.__indexer_hints()
         self.__test_ref_value_upgrade()
         print('Tests passed')
 
@@ -114,8 +117,19 @@ class SchemaUtilityUnitTest(object):
 
     @staticmethod
     def __test_ref_value_upgrade():
+        usage = ReferenceValueUsage(SchemaUpgradeConfiguration.REF_USAGE_FILE)
+        assert usage
         resources = CreateReferenceValueUpgradeResources()
-        pass
+        assert resources
+
+    @staticmethod
+    def __indexer_hints():
+        kind = 'osdu:wks:master-data--Basin:1.2.0'
+        cumulative = 'data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID'
+        mode = IndexerHintsReport.get_indexing_mode(kind, cumulative)
+        assert mode == 'flattened'
+        modes = IndexerHintsReport.get_indexing_modes(kind, cumulative)
+        assert modes == ['nested', 'flattened']
 
 
 if __name__ == '__main__':
