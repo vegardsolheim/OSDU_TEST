@@ -103,8 +103,9 @@ class SchemaUtilityUnitTest(object):
 
     @staticmethod
     def __methods_in_utility():
-        path = str(os.path.join(Constants.SCHEMA_ROOT,
-                                CreateReferenceValueUpgradeResources.REFERENCE_VALUE_UPGRADE_LOOKUP_JSON))
+        path = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,
+                                'OSDU', 'SchemaAndValueUpgrade',
+                                'ReferenceValueUpgradeLookUp.1.json'))
         label = Utility.json_pack_lookup_label(path=path, entity_key='ProspectType',
                                                key=CreateReferenceValueUpgradeResources.LOOK_UP)
         assert label
