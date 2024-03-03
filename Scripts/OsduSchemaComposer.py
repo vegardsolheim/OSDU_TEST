@@ -24,6 +24,7 @@ from Scripts.Progress import Progress
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.SchemaInfo import SchemaInfo
 from Scripts.TypeCatalog import TypeCatalog
+from Scripts.ExtractPropertyList import RelationshipCompositionChaser
 
 
 class OsduSchemaComposer(object):
@@ -275,24 +276,6 @@ class OsduSchemaComposer(object):
             data_record['GovernanceModel'] = governance_model
 
     @staticmethod
-    def __kind_from_entity_file_name(entity: str, path: str):
-        fnp = path.split(os.sep)[-1].split('.')
-        if len(fnp) < 5:
-            return None, None
-        entity_type_parts = []
-        folder = OsduSchemaComposer.__get_group_from_entity(path)
-        if folder not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
-            entity_type_parts.append(folder)
-            group_type = folder
-        else:
-            group_type = 'None'
-        entity_type_parts.append(entity)
-        entity_type = Constants.SEPARATOR_UNESCAPED.join(entity_type_parts)
-        schema_kind = OsduSchemaComposer.KIND_FMT.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS,
-                                                         entity_type, fnp[-4], fnp[-3], fnp[-2])
-        return group_type, schema_kind
-
-    @staticmethod
     def __customize_governance_authorities(governance_authorities):
         for i, aut in enumerate(governance_authorities):
             governance_authorities[i] = aut.replace(Constants.DEFAULT_SRN_NAMESPACE,
@@ -432,163 +415,38 @@ class OsduSchemaComposer(object):
         if Constants.skip_this(self.entity_info.entity_version()) or \
                 self.entity_info.entity_type.startswith(Constants.PROPOSAL_TEMPLATE.split('.')[0]):
             return True
-        my_dependencies = []
-        my_relations = []
-        self.__extract_side_car_info()
-        self.__process(self.raw_schema, my_dependencies, my_relations, self.entity_info.entity_type)
+        self.side_car_targets = Constants.extract_side_car_info(self.raw_schema)
+        chaser = RelationshipCompositionChaser(self.raw_schema)
+        my_dependencies = chaser.direct_dependencies
+        my_relations = chaser.direct_relationships
+        self.inherited_from = chaser.inherited_from
         deprecated = self.raw_schema.get(Constants.DESCRIPTION, '').startswith(Constants.DEPRECATED)
         superseding = self.raw_schema.get(Constants.X_OSDU_SUPERSEDING_KIND)
-        self.entity_dependencies[self.entity_info.entity_version()] = {EntityDependencies.ED_DEPENDENCIES: my_dependencies,
-                                                                       'inherited_from': self.inherited_from,
-                                                                       EntityDependencies.RELATIONS: my_relations,
-                                                                       'entity_name': self.entity_info.entity_type,
-                                                                       'group': self.entity_info.group_type}
+        self.entity_dependencies[self.entity_info.entity_version()] = {
+            EntityDependencies.ED_DEPENDENCIES: my_dependencies,
+            EntityDependencies.INHERITED_FROM: self.inherited_from,
+            EntityDependencies.RELATIONS: my_relations,
+            EntityDependencies.ENTITY_NAME: self.entity_info.entity_type,
+            EntityDependencies.ENTITY_GROUP: self.entity_info.group_type
+        }
         if deprecated:
             self.entity_dependencies[self.entity_info.entity_version()][Constants.DEPRECATED] = True
         if superseding:
             self.entity_dependencies[self.entity_info.entity_version()][Constants.SUPERSEDING] = superseding
         for dep in my_dependencies:
-            path = Utility.get_authoring_path(dep)
-            if not os.path.isfile(path):
-                Logger.log_error_or_warning(f'Error: referencing a non existing schema fragment: {dep}')
+            if not self.__is_dependency_found(dep):
                 return False
         return True
 
-    def __extract_side_car_info(self):
-        self.side_car_gty = ''
-        self.side_car_type = ''
-        self.side_car_targets = None
-        sc = self.raw_schema.get(Constants.X_SIDE_CAR)
-        if isinstance(sc, list):
-            self.side_car_targets = sc
-            for sci in self.side_car_targets:
-                if Constants.GROUP_TYPE_LABEL not in sci:
-                    sci[Constants.GROUP_TYPE_LABEL] = Constants.ANY_GROUP
-                if Constants.ENTITY_TYPE_LABEL not in sci:
-                    sci[Constants.ENTITY_TYPE_LABEL] = Constants.ANY_OBJECT
-        elif isinstance(sc, str) and sc.count(':') >= 3:
-            side_car_type = sc.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
-            side_car_gty = sc.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
-            element = {Constants.GROUP_TYPE_LABEL: side_car_gty}
-            if side_car_type != Constants.ANY_OBJECT:
-                element[Constants.ENTITY_TYPE_LABEL] = side_car_type
-            self.side_car_targets = [element]
-
-    def __process(self, raw, my_dependencies, my_relations, root='root', array=False, is_deprecated=False):
-        cardinality = '1'
-        if array:
-            cardinality = Constants.CARDINALITY_MANY
-            if isinstance(raw, dict) and raw.get(Constants.TYPE, '') == Constants.ARRAY:
-                root += '[]'
-        if isinstance(raw, dict):
-            if Constants.D_REF in raw:
-                self.__process_d_ref(cardinality, my_dependencies, my_relations, raw, root, is_deprecated)
-            elif self.__is_relationship_pattern(raw) and root != Constants.SYS_ID:
-                # This reports relationships without ID or IDs
-                # if not (root.endswith('ID') or root.endswith('IDs')):
-                #     Logger.log_error_or_warning(
-                #         'Warning: Non OSDU standard, property should end with ID: {}'.format(root))
-                self.__process_pattern(cardinality, my_relations, raw, root)
-            else:
-                self.__process_items_and_properties(array, my_dependencies, my_relations, raw, root, is_deprecated)
-        elif isinstance(raw, list):
-            for item in raw:
-                self.__process(item, my_dependencies, my_relations, root, array=array and root == 'oneOf',
-                               is_deprecated=is_deprecated)
-
-    @staticmethod
-    def __is_relationship_pattern(raw):
-        is_relationship = False
-        if isinstance(raw, dict):
-            pattern = raw.get(Constants.PATTERN, 'None')
-            if pattern != Constants.ANY_KIND_PATTERN and pattern.startswith(Constants.SRN_NAMESPACE_PREFIX_P):
-                is_relationship = True
-        return is_relationship
-
-    def __process_items_and_properties(self, array, my_dependencies, my_relations, raw, root, is_deprecated=False):
-        is_deprecated = is_deprecated or raw.get(Constants.DESCRIPTION, '').startswith(Constants.DEPRECATED)
-        for key, value in raw.items():
-            if array and key in [Constants.ITEMS,
-                                 Constants.PROPERTIES]:  # not interested in sub-structure (JSON schema artefact)
-                k = root
-            elif array and key == 'oneOf' or not array:
-                k = key
-            else:
-                k = f'{root}.{key}'
-            self.__process(value, my_dependencies, my_relations, k,
-                           array or self.__is_array(value) or key == Constants.ITEMS, is_deprecated)
-
-    def __process_pattern(self, cardinality, my_relations, raw, root):
-        typ = raw.get(Constants.TYPE)
-        if typ is None or typ != Constants.STRING:
-            Logger.log_error_or_warning(f'Error: missing or non-string type for entity {self.entity_info.entity_type}'
-                                        f', relation property {root}.')
-        groups, entities = Constants.unpack_pattern(raw[Constants.PATTERN])
-        if len(groups) == 0 and len(entities) == 0 and \
-                raw[Constants.PATTERN] not in [Constants.ANY_KIND_PATTERN,
-                                               Constants.ANY_REFERENCE_DATA_KIND,
-                                               Constants.ANY_KIND_PATTERN_OPT_SEMVER,
-                                               Constants.ANY_KIND_PATTERN_MAJ_SEMVER]:
-            Logger.log_error_or_warning(
-                f'Error: relationship pattern for {root} does not resolve: {raw[Constants.PATTERN]}')
-
-        for i in range(len(entities)):
-            entity = entities[i]
-            group = groups[i]
-            path_check = Utility.get_authoring_path(entity, False)
-            if path_check is None and (entity != Constants.ANY_OBJECT and Constants.ANY_PATTERN not in entity and
-                                       Constants.ANY_ENTITY_PATTERN not in entity):
-                Logger.log_error_or_warning(
-                    f'Error on entity {self.entity_info.entity_type}, '
-                    f'property {root}: target entity {entity} is not defined as schema.')
-                #  register as spelling, then the schema gets marked for re-do (otherwise it is set to done)
-                ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, self.current_schema_source)
-            r = {'name': root, EntityDependencies.TARGET_GROUP: group, EntityDependencies.TARGET_ENTITY: entity,
-                 Constants.TYPE: EntityDependencies.RELATION,
-                 'cardinality': cardinality}
-            self.__set_side_car_relation_flag(entity, group, r)
-            my_relations.append(r)
-
-    def __set_side_car_relation_flag(self, entity: str, group_type: str, r: dict):
-        if isinstance(self.side_car_targets, list):
-            for sc in self.side_car_targets:
-                if sc.get(Constants.GROUP_TYPE_LABEL, '') == group_type and \
-                        sc.get(Constants.ENTITY_TYPE_LABEL, '') == entity:
-                    r[Constants.X_SIDE_CAR] = True
-
-    def __process_d_ref(self, cardinality, my_dependencies, my_relations, raw, root, is_deprecated=False):
-        value = raw[Constants.D_REF]
-        if not value.startswith('#/definitions/'):  # ignore internal references
-            parts = value.split('/')
-            entity = parts[-1].replace(Constants.JSON_EXTENSION, '')
-            group = self.__get_group_from_entity(parts[-1])
-            if group is not None:
-                if entity not in my_dependencies:
-                    my_dependencies.append(entity)
-                    self.__update_inherited_from(entity)
-                name = root
-                relation = {'name': name, EntityDependencies.TARGET_GROUP: group,
-                            EntityDependencies.TARGET_ENTITY: entity, Constants.TYPE: EntityDependencies.COMPOSITION,
-                            'cardinality': cardinality}
-                if is_deprecated:
-                    relation['isDeprecated'] = True
-                my_relations.append(relation)
-            else:
-                Logger.error_abort(f'Error: incorrect schema inclusion reference format: {value}.')
-
-    def __update_inherited_from(self, entity: str):
-        et = entity.split('.')[0]
-        version = entity.replace(f'{et}.', '')
-        inherited = Constants.ABSTRACTIONS.get(et)
-        if inherited and inherited not in self.inherited_from:
-            kind = f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:{et}:{version}'
-            self.inherited_from.append({'name': inherited, 'kind': kind})
-
-    @staticmethod
-    def __is_array(value):
-        if isinstance(value, dict):
-            return Constants.TYPE in value and value[Constants.TYPE] == Constants.ARRAY
-        return False
+    def __is_dependency_found(self, dependency: str) -> bool:
+        definitions = self.raw_schema.get(Constants.DEFINITIONS, {})
+        if dependency in definitions:
+            return True
+        path = Utility.get_authoring_path(dependency)
+        if not os.path.isfile(path):
+            Logger.log_error_or_warning(f'Error: referencing a non existing schema fragment: {dependency}')
+            return False
+        return True
 
     def __customize(self):
         self.schema[Constants.X_SCHEMA_SOURCE] = self.entity_info.kind()
@@ -710,7 +568,7 @@ class OsduSchemaComposer(object):
         for rel_name, infos in derived_properties.derived_property_info.items():
             for info in infos:
                 pattern = derived_properties.name_to_pattern.get(rel_name)
-                groups, entities = Constants.unpack_pattern(pattern)
+                _, entities = Constants.unpack_pattern(pattern)
                 for entity in entities:
                     self.__check_that_property_exists_in_target(entity, info)
                 if len(entities) == 0:
@@ -991,7 +849,6 @@ class OsduSchemaComposer(object):
         if group_id != group_path and not entity_id.startswith(Constants.GENERIC):
             Logger.log_error_or_warning(f'Warning: inconsistent group name in $id ({group_id}) and file name'
                                         f'({group_path}). The generated schema will use the file name derived group.')
-
 
     def __decorate_relationships(self, schema):
         if isinstance(schema, dict):

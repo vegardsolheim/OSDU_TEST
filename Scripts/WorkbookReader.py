@@ -384,9 +384,6 @@ class PPDMWorkbook(object):
 
 
 class WorkbookReader(object):
-    JSON_IS_MAIN_SOURCE = {
-        'ReferenceValueUpgradeLookUp': CreateReferenceValueUpgradeResources.REFERENCE_VALUE_UPGRADE_LOOKUP_JSON
-    }  # xlsx are just there for git commit management
     DEFAULT_HDR = ['Name', 'AliasName_1', 'AliasNameTypeID_1', 'DefinitionOrganisationID_1',
                    'EffectiveDateTime_1', 'TerminationDateTime_1', 'ID',
                    'InactiveIndicator', 'Description', 'Code', 'Authority', 'Publication', 'Revision', 'Action']
@@ -438,9 +435,6 @@ class WorkbookReader(object):
             self.__parse_osdu_workbook()
 
     def __parse_osdu_workbook(self):
-        if '.'.join(self.entity.split('.')[:-3]) in self.JSON_IS_MAIN_SOURCE.keys():
-            self.__build_table_from_json('.'.join(self.entity.split('.')[:-3]))
-            return
         header_complete = False
         look_up = {}
         v_types = {}
@@ -460,11 +454,6 @@ class WorkbookReader(object):
                             record[col_name] = final_value
                 if record:
                     self.table.append(record)
-
-    def __build_table_from_json(self, entity: str):
-        path = self.JSON_IS_MAIN_SOURCE[entity]
-        records = list(Utility.load_json(path).values())
-        self.table = records
 
     @staticmethod
     def __adjust_type_and_handle_relationships(cell, v_types: dict, t_types: dict):

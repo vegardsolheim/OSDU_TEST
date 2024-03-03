@@ -19,6 +19,7 @@ class EntityDependencies(object):
     RELATIONS = 'relations'
     COMPOSITION = 'composition'
     RELATION = 'relation'
+    INHERITED_FROM = 'inherited_from'
     TARGET_GROUP = 'targetGroup'
     TARGET_ENTITY = 'targetEntity'
     NAME = 'name'

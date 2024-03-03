@@ -33,7 +33,7 @@ class ReferenceValueProposalWorkbook(object):
 
     def __init__(self, entity: str, overwrite=False):
         self.wb = None
-        pl = ExtractPropertyList(entity)
+        pl = ExtractPropertyList.from_entity_name(entity)
         data_prp = pl.property_data_list()
         if Constants.REFERENCE_VALUES_REPO is not None and pl.path is not None and len(data_prp) > 0:
             base_name = TypeCatalog.entity_major(pl.path)
