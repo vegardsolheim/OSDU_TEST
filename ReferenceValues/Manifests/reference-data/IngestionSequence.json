@@ -1,8 +1,8 @@
 [
   {
     "kind": "Multiple kinds merged in this file",
-    "Key": "ANT_ANTC_SO.json",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ANT_ANTC_SO.json",
+    "Key": "ANT_ANTC_EK_OR_RCS_RLS_RSC_SO_TAT.json",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ANT_ANTC_EK_OR_RCS_RLS_RSC_SO_TAT.json",
     "LastCommitDate": "2023-11-22T11:20:38+00:00"
   },
   {
@@ -720,12 +720,6 @@
     "LastCommitDate": "2023-04-04T16:53:19+00:00"
   },
   {
-    "kind": "reference-data--ExistenceKind:1.0.0",
-    "Key": "ExistenceKind.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ExistenceKind.1.json",
-    "LastCommitDate": "2021-03-16T11:23:02+01:00"
-  },
-  {
     "kind": "reference-data--ExternalCatalogNamespace:1.0.0",
     "Key": "ExternalCatalogNamespace.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ExternalCatalogNamespace.1.json",
@@ -1218,12 +1212,6 @@
     "LastCommitDate": "2023-05-19T15:51:08+00:00"
   },
   {
-    "kind": "reference-data--OSDURegion:1.0.0",
-    "Key": "OSDURegion.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/OSDURegion.1.json",
-    "LastCommitDate": "2021-03-16T11:23:02+01:00"
-  },
-  {
     "kind": "reference-data--ObjectiveType:1.0.0",
     "Key": "ObjectiveType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ObjectiveType.1.json",
@@ -1642,24 +1630,6 @@
     "Key": "ReservoirType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ReservoirType.1.json",
     "LastCommitDate": "2023-05-18T15:01:02+00:00"
-  },
-  {
-    "kind": "reference-data--ResourceCurationStatus:1.0.0",
-    "Key": "ResourceCurationStatus.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/ResourceCurationStatus.1.json",
-    "LastCommitDate": "2023-06-27T06:09:39+00:00"
-  },
-  {
-    "kind": "reference-data--ResourceLifecycleStatus:1.0.0",
-    "Key": "ResourceLifecycleStatus.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/ResourceLifecycleStatus.1.json",
-    "LastCommitDate": "2023-07-19T09:09:36+00:00"
-  },
-  {
-    "kind": "reference-data--ResourceSecurityClassification:1.0.1",
-    "Key": "ResourceSecurityClassification.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ResourceSecurityClassification.1.json",
-    "LastCommitDate": "2023-07-26T05:38:14+00:00"
   },
   {
     "kind": "reference-data--RigType:1.0.0",
@@ -2088,12 +2058,6 @@
     "LastCommitDate": "2021-12-06T11:34:44+01:00"
   },
   {
-    "kind": "reference-data--TechnicalAssuranceType:1.0.0",
-    "Key": "TechnicalAssuranceType.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/TechnicalAssuranceType.1.json",
-    "LastCommitDate": "2021-12-10T07:55:27+01:00"
-  },
-  {
     "kind": "reference-data--TectonicSettingType:1.0.0",
     "Key": "TectonicSettingType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TectonicSettingType.1.json",
@@ -2499,6 +2463,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.json",
-    "LastCommitDate": "2024-02-28T10:38:41+00:00"
+    "LastCommitDate": "2024-03-04T06:43:22+00:00"
   }
 ]

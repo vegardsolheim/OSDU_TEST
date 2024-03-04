@@ -408,6 +408,1061 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ExistenceKind:Prototype",
+      "kind": "osdu:wks:reference-data--ExistenceKind:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Prototype",
+        "Description": "The data describes a concrete implementation currently setup on field for TEST purpose.",
+        "Code": "Prototype",
+        "AttributionAuthority": "OSDU",
+        "Comment": "Proposed for Tubular (Well Delivery Schema)",
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExistenceKind:Planned",
+      "kind": "osdu:wks:reference-data--ExistenceKind:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Planned",
+        "Description": "The data describes a planified implementation of object under study and/or analysis, subject to evolve - prior being concretely deployed.",
+        "Code": "Planned",
+        "AttributionAuthority": "OSDU",
+        "Comment": "Proposed for Tubular (Well Delivery Schema)",
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExistenceKind:Actual",
+      "kind": "osdu:wks:reference-data--ExistenceKind:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Actual",
+        "Description": "The data describes a concrete, real implementation currently setup on field.",
+        "Code": "Actual",
+        "AttributionAuthority": "OSDU",
+        "Comment": "Proposed for Tubular (Well Delivery Schema)",
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExistenceKind:Proposed",
+      "kind": "osdu:wks:reference-data--ExistenceKind:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Proposed",
+        "Description": "The data describes a proposed implementation of object under study and/or analysis, subject to evolve - prior to being planned.",
+        "Code": "Proposed",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExistenceKind:Inactive",
+      "kind": "osdu:wks:reference-data--ExistenceKind:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Inactive",
+        "Description": "The data described are no longer active.",
+        "Code": "Inactive",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExistenceKind:MarkedForDisposal",
+      "kind": "osdu:wks:reference-data--ExistenceKind:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Marked for Disposal",
+        "Description": "The data are marked for disposal.",
+        "Code": "MarkedForDisposal",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExistenceKind:Predicted",
+      "kind": "osdu:wks:reference-data--ExistenceKind:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Predicted",
+        "Description": "The data describes a prediction or forecast.",
+        "Code": "Predicted",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExistenceKind:Simulated",
+      "kind": "osdu:wks:reference-data--ExistenceKind:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Simulated",
+        "Description": "The data is generated as a result of a simulation.",
+        "Code": "Simulated",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OSDURegion:AWSEastUSA",
+      "kind": "osdu:wks:reference-data--OSDURegion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AWSEastUSA",
+        "Description": "Amazon Web Services - Region for East USA (Ohio)",
+        "Code": "AWSEastUSA",
+        "Source": "Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OSDURegion:AWSEuropeMilano",
+      "kind": "osdu:wks:reference-data--OSDURegion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AWSEuropeMilano",
+        "Description": "Amazon Web Services - European Region for Milano area",
+        "Code": "AWSEuropeMilano",
+        "Source": "Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OSDURegion:AzureNorthEurope",
+      "kind": "osdu:wks:reference-data--OSDURegion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AzureNorthEurope",
+        "Description": "Microsoft Azure region for Northern Europe",
+        "Code": "AzureNorthEurope",
+        "Source": "Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--OSDURegion:AzureAustralia",
+      "kind": "osdu:wks:reference-data--OSDURegion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AzureAustralia",
+        "Description": "Microsoft Azure region for Australia",
+        "Code": "AzureAustralia",
+        "Source": "Workbook Published/OSDURegion.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:Created",
+      "kind": "osdu:wks:reference-data--ResourceCurationStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Created",
+        "NameAlias": [
+          {
+            "AliasName": "CREATED"
+          }
+        ],
+        "Description": "The resource instance has been created, but ingestion has not yet started.",
+        "Code": "Created",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA cfd034d6.",
+        "CommitDate": "2023-06-27T06:09:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:Curating",
+      "kind": "osdu:wks:reference-data--ResourceCurationStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Curating",
+        "NameAlias": [
+          {
+            "AliasName": "CURATING"
+          }
+        ],
+        "Description": "The curation process is in progress. E.g., a Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.",
+        "Code": "Curating",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA cfd034d6.",
+        "CommitDate": "2023-06-27T06:09:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:Curated",
+      "kind": "osdu:wks:reference-data--ResourceCurationStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Curated",
+        "NameAlias": [
+          {
+            "AliasName": "CURATED"
+          }
+        ],
+        "Description": "The curation process has completed.\u00a0 ",
+        "Code": "Curated",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA cfd034d6.",
+        "CommitDate": "2023-06-27T06:09:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CREATED",
+      "kind": "osdu:wks:reference-data--ResourceCurationStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CREATED",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Created\" with Name=\"Created\" instead. The resource instance has been created, but ingestion has not yet started.",
+        "Code": "CREATED",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA cfd034d6.",
+        "CommitDate": "2023-06-27T06:09:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CURATING",
+      "kind": "osdu:wks:reference-data--ResourceCurationStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CURATING",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Curating\" with Name=\"Curating\" instead. The curation process is in progress. E.g. A Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.",
+        "Code": "CURATING",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA cfd034d6.",
+        "CommitDate": "2023-06-27T06:09:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CURATED",
+      "kind": "osdu:wks:reference-data--ResourceCurationStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CURATED",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Curated\" with Name=\"Curated\" instead. The curation process has completed.\u00a0 ",
+        "Code": "CURATED",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA cfd034d6.",
+        "CommitDate": "2023-06-27T06:09:39+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Loading",
+      "kind": "osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Loading",
+        "Description": "When the ingestion process received a request to create a resource and loading is in progress. This lifecycle stage is applicable to all group-types.",
+        "Code": "Loading",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.",
+        "CommitDate": "2023-07-19T09:09:36+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Ordered",
+      "kind": "osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ordered",
+        "Description": "The content related to a work-product-component is unavailable for consumption but ordered. This status is applicable to a number scenarios like 1) content uploads for large datasets, 2) content replication via, e.g., from connected data sources, or 3) commercial transactions, where data delivery has not been completed.",
+        "Code": "Ordered",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.",
+        "CommitDate": "2023-07-19T09:09:36+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Received",
+      "kind": "osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Received",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Completed\" with Name=\"Completed\" instead. After 'Received', the resource records are created and the content file is placed into storage. This lifecycle stage is applicable only to work-product-component group-type records.",
+        "Code": "Received",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.",
+        "CommitDate": "2023-07-19T09:09:36+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Completed",
+      "kind": "osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Completed",
+        "Description": "When the ingestion process has completed successfully and any associated content is ready for consumption. This status is applicable to all group-type records.",
+        "Code": "Completed",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.",
+        "CommitDate": "2023-07-19T09:09:36+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Optimized",
+      "kind": "osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Optimized",
+        "Description": "The content has been placed in optimized storage, i.e., in Domain Data Management Services (DDMS). This status is applicable to work-product-component group-type records.",
+        "Code": "Optimized",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.",
+        "CommitDate": "2023-07-19T09:09:36+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:Rescinded",
+      "kind": "osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rescinded",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: This status is never documented because 'soft' deletes remove the record from the index which means that the  deleted record is no longer discoverable. Records removed with the purge operation will be removed completely, i.e., not discoverable. Previous definition: When a resource is logically deleted from the data platform.\u00a0 This means that the data, metadata, and content (e.g. file(s) and/or DDMS content) should not be used. ",
+        "Code": "Rescinded",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.",
+        "CommitDate": "2023-07-19T09:09:36+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:LOADING",
+      "kind": "osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LOADING",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Loading\" with Name=\"Loading\" instead. When the ingestion process received a request to create a resource.",
+        "Code": "LOADING",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.",
+        "CommitDate": "2023-06-19T05:55:34+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:RECIEVED",
+      "kind": "osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RECIEVED",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Received\" with Name=\"Received\" instead. After RECEIVED, the resource records are created and the content file is placed into storage. ",
+        "Code": "RECIEVED",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.",
+        "CommitDate": "2023-06-19T05:55:34+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:ACCEPTED",
+      "kind": "osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ACCEPTED",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Completed\" with Name=\"Completed\" instead. When the ingestion process has completed successfully.",
+        "Code": "ACCEPTED",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.",
+        "CommitDate": "2023-07-19T09:09:36+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceLifecycleStatus:RESCINDED",
+      "kind": "osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RESCINDED",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Rescinded\" with Name=\"Rescinded\" instead. When a resource is logically deleted from the data platform.\u00a0 This means that the data, metadata, and content file(s) should not be used. ",
+        "Code": "RESCINDED",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.",
+        "CommitDate": "2023-06-19T05:55:34+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:Public",
+      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Public",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: The value is not recognized by platform services. Please refer to the platform Security and Compliance Legal service managing the so-called legal tags, which contain a securityClassification property. Applies to information which the company or individual routinely makes available to customers and third parties. ",
+        "Code": "Public",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "OSDU",
+        "AttributionRevision": "R3",
+        "Source": "Workbook ReferenceValues/Published/ResourceSecurityClassification.1.0.1.xlsx; commit SHA cb4da200.",
+        "CommitDate": "2023-07-26T05:38:14+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:Private",
+      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Private",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: The value is not recognized by platform services. Please refer to the platform Security and Compliance Legal service managing the so-called legal tags, which contain a securityClassification property. Applies to information available to employees and authorized third parties (e.g. contractors, interns) as part of routine business. A security incident involving unauthorized access to private information will have a severity level of Serious or Major, depending on the financial or time-to-recover impact, but never less than Serious. Unlabeled Information Assets are considered private by default.",
+        "Code": "Private",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "OSDU",
+        "AttributionRevision": "R3",
+        "Source": "Workbook ReferenceValues/Published/ResourceSecurityClassification.1.0.1.xlsx; commit SHA cb4da200.",
+        "CommitDate": "2023-07-26T05:38:14+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:Confidential",
+      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Confidential",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: The value is not recognized by platform services. Please refer to the platform Security and Compliance Legal service managing the so-called legal tags, which contain a securityClassification property. Applies to information which, if disclosed, would be prejudicial to the interests of the company or would cause serious damage to the interest of the company or its employees. A security incident involving unauthorized access to Confidential information will have a severity level of Major or Catastrophic, depending on the financial or time-to-recover impact, but never less than Major.",
+        "Code": "Confidential",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "OSDU",
+        "AttributionRevision": "R3",
+        "Source": "Workbook ReferenceValues/Published/ResourceSecurityClassification.1.0.1.xlsx; commit SHA cb4da200.",
+        "CommitDate": "2023-07-26T05:38:14+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:Secret",
+      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Secret",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: The value is not recognized by platform services. Please refer to the platform Security and Compliance Legal service managing the so-called legal tags, which contain a securityClassification property. Information is classified as Secret when it provides the company with a significant competitive edge, or shows specific business strategies and organizational directions, or is essential to the technical or financial success of a specific product or service. Unauthorized disclosure would cause serious damage to the interests of the company. The severity of an information security incident involving unauthorized access to Secret information will be reported as Catastrophic or Multi-Catastrophic, depending on the financial or time-to-recover impact, but never less than Catastrophic. ",
+        "Code": "Secret",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "OSDU",
+        "AttributionRevision": "R3",
+        "Source": "Workbook ReferenceValues/Published/ResourceSecurityClassification.1.0.1.xlsx; commit SHA cb4da200.",
+        "CommitDate": "2023-07-26T05:38:14+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:RESTRICTED",
+      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RESTRICTED",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Original SDU classification label 'restricted'.",
+        "Code": "RESTRICTED",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "SDU",
+        "AttributionRevision": "R1",
+        "Source": "Workbook ReferenceValues/Published/ResourceSecurityClassification.1.0.1.xlsx; commit SHA cb4da200.",
+        "CommitDate": "2023-07-26T05:38:14+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:CLASSIFIED",
+      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CLASSIFIED",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Original SDU classification label 'classified'.",
+        "Code": "CLASSIFIED",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "SDU",
+        "AttributionRevision": "R1",
+        "Source": "Workbook ReferenceValues/Published/ResourceSecurityClassification.1.0.1.xlsx; commit SHA cb4da200.",
+        "CommitDate": "2023-07-26T05:38:14+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:CONFIDENTIAL",
+      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CONFIDENTIAL",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Confidential\" with Name=\"Confidential\" instead. Original SDU classification label 'confidential'.",
+        "Code": "CONFIDENTIAL",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "SDU",
+        "AttributionRevision": "R1",
+        "Source": "Workbook ReferenceValues/Published/ResourceSecurityClassification.1.0.1.xlsx; commit SHA cb4da200.",
+        "CommitDate": "2023-07-26T05:38:14+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ResourceSecurityClassification:MOST-CONFIDENTIAL",
+      "kind": "osdu:wks:reference-data--ResourceSecurityClassification:1.0.1",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "MOST-CONFIDENTIAL",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Secret\" with Name=\"Secret\" instead. Original SDU classification label 'most-confidential'.",
+        "Code": "MOST-CONFIDENTIAL",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "SDU",
+        "AttributionRevision": "R1",
+        "Source": "Workbook ReferenceValues/Published/ResourceSecurityClassification.1.0.1.xlsx; commit SHA cb4da200.",
+        "CommitDate": "2023-07-26T05:38:14+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ISO",
       "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
       "acl": {
@@ -1328,6 +2383,156 @@
         "AttributionAuthority": "Equinor",
         "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 83d41052.",
         "CommitDate": "2021-12-22T09:23:30+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TechnicalAssuranceType:Certified",
+      "kind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Certified",
+        "Description": "A record can be used with high confidence for general business use, and it has undergone extensive quality verification to have met or exceeded defined business requirements. Confirmation may be associated with an auditable business process.",
+        "Code": "Certified",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md",
+        "AttributionRevision": "M10",
+        "Source": "Workbook Published/TechnicalAssuranceType.1.0.0.xlsx; commit SHA e386282b.",
+        "CommitDate": "2021-12-10T07:55:27+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TechnicalAssuranceType:Trusted",
+      "kind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Trusted",
+        "Description": "A record can be used with high confidence for general business use due to its high level of known quality.",
+        "Code": "Trusted",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md",
+        "AttributionRevision": "M10",
+        "Source": "Workbook Published/TechnicalAssuranceType.1.0.0.xlsx; commit SHA e386282b.",
+        "CommitDate": "2021-12-10T07:55:27+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TechnicalAssuranceType:Suitable",
+      "kind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Suitable",
+        "Description": "A record has been deemed acceptable for general business use due to its adequate level of known quality even though it may contain minor quality issues. Use does not pose a significant business risk.",
+        "Code": "Suitable",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md",
+        "AttributionRevision": "M10",
+        "Source": "Workbook Published/TechnicalAssuranceType.1.0.0.xlsx; commit SHA e386282b.",
+        "CommitDate": "2021-12-10T07:55:27+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TechnicalAssuranceType:Unsuitable",
+      "kind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unsuitable",
+        "Description": "A  record has been deemed unacceptable for general business use due to known or assumed quality issues. Use can pose a business risk. ",
+        "Code": "Unsuitable",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md",
+        "AttributionRevision": "M10",
+        "Source": "Workbook Published/TechnicalAssuranceType.1.0.0.xlsx; commit SHA e386282b.",
+        "CommitDate": "2021-12-10T07:55:27+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TechnicalAssuranceType:Unevaluated",
+      "kind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unevaluated",
+        "Description": "A record's quality and suitability for business use has not been assessed by a data quality process or otherwise assumed. \"Unevaluated\" is used as the \"absent value\" for TechnicalAssurance.",
+        "Code": "Unevaluated",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/README.md",
+        "AttributionRevision": "M10",
+        "Source": "Workbook Published/TechnicalAssuranceType.1.0.0.xlsx; commit SHA e386282b.",
+        "CommitDate": "2021-12-10T07:55:27+01:00"
       }
     },
     {
