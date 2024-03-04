@@ -108,6 +108,13 @@ class ExtractPropertyList(object):
 class RelationshipCompositionChaser(object):
     """Given a reference entity type name/version like XyzType.1.0.0 extract the list of properties
     as defined by the schema. Main deliverable property_data_list."""
+    __COMMON_RESOURCES_REL = {
+        EntityDependencies.CARDINALITY: "1",
+        EntityDependencies.NAME: "allOf",
+        EntityDependencies.TARGET_ENTITY: Constants.COMMON_RESOURCES_NAME,
+        EntityDependencies.TARGET_GROUP: "abstract",
+        Constants.TYPE: "composition"
+    }
 
     def __init__(self, path_or_schema: Union[dict, str]):
         """Given a path to a (generated) schema, prepare the extraction of the properties,
@@ -124,8 +131,10 @@ class RelationshipCompositionChaser(object):
         if os.path.isfile(self.path):
             self.schema = Utility.load_json(self.path)
             self.__entity_name = os.path.splitext(os.path.basename(self.path))[0]
+            self.__group_type = os.path.basename(os.path.dirname(self.path))
         else:
             self.__entity_name = self.schema.get(Constants.TITLE, 'NoName')
+            self.__group_type = self.schema.get(Constants.D_ID, '_/_').split('/')[-2]
         if self.schema:
             self._sidecar_info = Constants.extract_side_car_info(self.schema)
             self.__current_entity_name = self.__entity_name
@@ -160,6 +169,7 @@ class RelationshipCompositionChaser(object):
     def __process_schema_of(self, cumulative_path: str, schema: dict, deprecated):
         for what_of in [Constants.ALL_OF, Constants.ANY_OF, Constants.ONE_OF]:
             if what_of in schema:
+                self.__augment_with_common_resources(cumulative_path)
                 cp = self.__make_cumulative_path(cumulative_path, what_of)
                 for item in schema[what_of]:
                     self.__process_schema_dict(item, cp, deprecated)
@@ -178,9 +188,23 @@ class RelationshipCompositionChaser(object):
             self.__process_schema_dict(items, cumulative_path, deprecated)
         elif Constants.ONE_OF in schema or Constants.ANY_OF in schema or Constants.ALL_OF in schema:
             self.__process_schema_of(cumulative_path, schema, deprecated)
-        elif typ == Constants.OBJECT and \
-                cumulative_path.startswith(Constants.SYS_DATA) and \
-                cumulative_path != f'{Constants.SYS_DATA}.{Constants.EXTENSION_PROPERTIES}':
+        elif typ == Constants.OBJECT:
+            self.__process_schema_object(cumulative_path, schema, deprecated)
+
+    def __process_schema_object(self, cumulative_path: str, schema: dict, deprecated: bool):
+        if Constants.PATTERN_PROPERTIES in schema:
+            for key, value in schema[Constants.PATTERN_PROPERTIES].items():
+                if key == Constants.ANY_KIND_PATTERN:
+                    name = 'AnyKind'
+                elif key == Constants.ANY_REFERENCE_DATA_RECORD_ID:
+                    name = 'AnyReferenceDataRecordID'
+                else:
+                    name = 'AnyPattern'
+                cp = self.__make_cumulative_path(cumulative_path, name)
+                self.__process_schema_type(cp, value, deprecated)
+        elif Constants.PROPERTIES in schema:
+            self.__process_schema_properties(cumulative_path, schema, deprecated)
+        else:
             self.property_set.add(f'{self.__get_instance_path(cumulative_path)}||')
 
     def __process_schema_properties(self, cumulative_name: str, schema: dict, in_deprecated: bool):
@@ -204,6 +228,15 @@ class RelationshipCompositionChaser(object):
             rel[EntityDependencies.IS_DEPRECATED] = deprecated
         self.direct_relationships.append(rel)
         self.__update_inherited_from(entity)
+
+    def __augment_with_common_resources(self, cumulative_path: str):
+        if (not self.__in_main_schema() or
+                cumulative_path or  # we are deeper in the schema hierarchy, skip this
+                self.__group_type in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES):  # not relevant
+            return
+        # all other entity types get AbstractCommonResources programmatically injected
+        self.direct_dependencies.append(Constants.COMMON_RESOURCES_NAME)
+        self.direct_relationships.append(self.__COMMON_RESOURCES_REL)
 
     def __add_relationships(self, cumulative_path: str, schema: dict, deprecated: bool):
         if self.__in_main_schema() and cumulative_path != f'{Constants.PROPERTIES}.{Constants.SYS_ID}':
@@ -274,7 +307,7 @@ class RelationshipCompositionChaser(object):
                 continue
             elif part == '':
                 continue
-            elif (RelationshipCompositionChaser.__is_all_one_any_of_prefixed(part)):
+            elif RelationshipCompositionChaser.__is_all_one_any_of_prefixed(part):
                 continue
             elif part == Constants.PROPERTIES:
                 if i > 0 and schema_levels[i - 1] == Constants.PROPERTIES:

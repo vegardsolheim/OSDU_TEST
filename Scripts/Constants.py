@@ -74,7 +74,8 @@ class Constants(object):
     GEO_JSON_OSDU_PROPERTIES = 'GeoJsonWithOsduProperties'
     ANY_CRS_GEO_JSON_OSDU_PROPERTIES = 'AnyCrsGeoJsonWithOsduProperties'
     RESOURCES = 'AbstractSystemProperties.1.0.0.json'
-    COMMON_RESOURCES = {D_REF: '../abstract/AbstractCommonResources.1.0.0.json'}
+    COMMON_RESOURCES_NAME = 'AbstractCommonResources.1.0.0'
+    COMMON_RESOURCES = {D_REF: f'../abstract/{COMMON_RESOURCES_NAME}.json'}
     LICENSE_TEXT = 'License.txt'
     SLIM_MASTER_TYPES = ['ReferencePoint', 'ChainedReferencePoint']
     LICENSE_KEY = 'x-osdu-license'
@@ -157,6 +158,7 @@ class Constants(object):
     ANY_KIND_PATTERN_OPT_SEMVER = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:([0-9]+)?(\\.)?([0-9]+)?(\\.)?([0-9]+)?$'
     ANY_KIND_PATTERN_MAJ_SEMVER = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.$'
     ANY_REFERENCE_DATA_KIND = '^[\\w\\-\\.]+:[\\w\\-\\.]+:reference-data--[\\w\\-\\.]+:([0-9]+)?(.[0-9]+)?(.[0-9]+)?$'
+    ANY_REFERENCE_DATA_RECORD_ID = '^[\\w\\-\\.]+:reference-data\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$'
     __KIND_PATTERN_RE = re.compile(r'^([\w\-\.]+):([\w\-\.]+):([\w\-\.]+):([0-9]+)\.([0-9]+)\.([0-9]+)$')
     __FILE_PATTERN_RE = re.compile(r'^([\w\-\.]+).([0-9]+)\.([0-9]+)\.([0-9]+)$')
     WILDCARD = '*'

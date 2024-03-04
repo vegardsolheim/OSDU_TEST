@@ -993,9 +993,9 @@ class OsduSchemaComposer(object):
     @staticmethod
     def __create_authoring_manifest_record_path(entity_info: EntityInfo) -> str:
         f_name = f'{entity_info.entity_version().split(Constants.SEPARATOR_UNESCAPED)[-1]}{Constants.JSON_EXTENSION}'
-        return os.path.join(
+        return str(os.path.join(
             Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, 'manifest', f_name
-        )
+        ))
 
     def __customize_manifest_component_headers(self):
         self.schema[Constants.D_ID] = Constants.DOLLAR_ID.format(self.entity_info.group_type,
