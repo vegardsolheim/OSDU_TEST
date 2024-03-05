@@ -2541,14 +2541,14 @@
     "relations": [
       {
         "cardinality": "*",
-        "name": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$[].SearchModeIDs[]",
+        "name": "UsingKinds.AnyKind[].SearchModeIDs[]",
         "targetEntity": "DiscoverabilityBySearch",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
-        "name": "SupersededBy",
+        "name": "LookUp.AnyReferenceDataRecordID.SupersededBy",
         "targetEntity": "AnyObject",
         "targetGroup": "reference-data",
         "type": "relation"
@@ -31787,6 +31787,7 @@
   },
   "reference-data--ReferenceValueUpgradeLookUp.2.0.0": {
     "dependencies": [
+      "AbstractCommonResources.1.0.0",
       "AbstractReferenceType.1.0.0",
       "AbstractReferenceValueUpgrade.2.0.0"
     ],
@@ -31800,6 +31801,13 @@
     ],
     "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
       {
         "cardinality": "1",
         "name": "allOf",

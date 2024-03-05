@@ -594,6 +594,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [ReferenceLevel.1.0.0](../master-data/ReferenceLevel.1.0.0.md) | allOf | one |  |
 | Included by | [ReferenceLevel.1.1.0](../master-data/ReferenceLevel.1.1.0.md) | allOf | one |  |
 | Included by | [ReferenceValueUpgradeLookUp.1.0.0](../reference-data/ReferenceValueUpgradeLookUp.1.0.0.md) | allOf | one |  |
+| Included by | [ReferenceValueUpgradeLookUp.2.0.0](../reference-data/ReferenceValueUpgradeLookUp.2.0.0.md) | allOf | one |  |
 | Included by | [ReportingPeriod.1.0.0](../reference-data/ReportingPeriod.1.0.0.md) | allOf | one |  |
 | Included by | [RepresentationRole.1.0.0](../reference-data/RepresentationRole.1.0.0.md) | allOf | one |  |
 | Included by | [RepresentationType.1.0.0](../reference-data/RepresentationType.1.0.0.md) | allOf | one |  |
