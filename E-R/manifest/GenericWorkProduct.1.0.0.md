@@ -133,7 +133,7 @@ An auto-generated placeholder schema representing work-product group-type record
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Included by | [Manifest.1.0.0](Manifest.1.0.0.md) | WorkProduct | one |  |
+| Included by | [Manifest.1.0.0](Manifest.1.0.0.md) | Data.WorkProduct | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

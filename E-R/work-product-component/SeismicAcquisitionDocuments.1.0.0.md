@@ -230,7 +230,7 @@ Files produced during the course of Seismic Acquisition, including observer logs
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# SeismicAcquisitionDocuments.1.0.0 Usage
+# SeismicAcquisitionDocuments.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

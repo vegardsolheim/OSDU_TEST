@@ -305,8 +305,6 @@ A legal or administrative body, person, institution, or company, or any of its d
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
-| Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWellLicenseCondition.1.0.0](../abstract/AbstractWellLicenseCondition.1.0.0.md) | ContactBusinessAssociateID | one |  |
 | Referred to by | [AbstractWellLicenseCondition.1.0.0](../abstract/AbstractWellLicenseCondition.1.0.0.md) | FulfilledBy | one |  |
 | Referred to by | [AbstractWellLicenseService.1.0.0](../abstract/AbstractWellLicenseService.1.0.0.md) | ContactBusinessAssociateID | one |  |
@@ -314,6 +312,21 @@ A legal or administrative body, person, institution, or company, or any of its d
 | Referred to by | [AbstractWellLicenseService.1.0.0](../abstract/AbstractWellLicenseService.1.0.0.md) | ServiceAgentID | one |  |
 | Referred to by | [AbstractWellLicenseService.1.0.0](../abstract/AbstractWellLicenseService.1.0.0.md) | ServiceByBusinessAssociateID | one |  |
 | Referred to by | [AbstractWellLicenseStatus.1.0.0](../abstract/AbstractWellLicenseStatus.1.0.0.md) | StatusAssignedByID | one |  |
+| Referred to by | [WellLicense.1.0.0](WellLicense.1.0.0.md) | ApprovedContractorID | one |  |
+| Referred to by | [WellLicense.1.0.0](WellLicense.1.0.0.md) | ApprovedSurveyorID | one |  |
+| Referred to by | [WellLicense.1.0.0](WellLicense.1.0.0.md) | GrantedByBusinessAssociateID | one |  |
+| Referred to by | [WellLicense.1.0.0](WellLicense.1.0.0.md) | LicenseeID | one |  |
+| Referred to by | [WellLicense.1.0.0](WellLicense.1.0.0.md) | LicenseeContactBusinessAssociateID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# BusinessAssociate.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
@@ -329,11 +342,6 @@ A legal or administrative body, person, institution, or company, or any of its d
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [WellLicense.1.0.0](WellLicense.1.0.0.md) | ApprovedContractorID | one |  |
-| Referred to by | [WellLicense.1.0.0](WellLicense.1.0.0.md) | ApprovedSurveyorID | one |  |
-| Referred to by | [WellLicense.1.0.0](WellLicense.1.0.0.md) | GrantedByBusinessAssociateID | one |  |
-| Referred to by | [WellLicense.1.0.0](WellLicense.1.0.0.md) | LicenseeID | one |  |
-| Referred to by | [WellLicense.1.0.0](WellLicense.1.0.0.md) | LicenseeContactBusinessAssociateID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

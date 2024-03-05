@@ -231,6 +231,17 @@ An interface between two geological objects, such as horizons and faults in the 
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md) | FeatureID | one |  |
 | Referred to by | [AbstractInterpretation.1.1.0](../abstract/AbstractInterpretation.1.1.0.md) | FeatureID | one |  |
+| Referred to by | [FluidBoundaryInterpretation.1.0.0](FluidBoundaryInterpretation.1.0.0.md) | FeatureID | one |  |
+| Referred to by | [FluidBoundaryInterpretation.1.1.0](FluidBoundaryInterpretation.1.1.0.md) | FeatureID | one |  |
+| Referred to by | [FluidBoundaryInterpretation.1.2.0](FluidBoundaryInterpretation.1.2.0.md) | FeatureID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# LocalBoundaryFeature.1.2.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentActivityID | one | Untyped relationship |
@@ -242,9 +253,6 @@ An interface between two geological objects, such as horizons and faults in the 
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [FluidBoundaryInterpretation.1.0.0](FluidBoundaryInterpretation.1.0.0.md) | FeatureID | one |  |
-| Referred to by | [FluidBoundaryInterpretation.1.1.0](FluidBoundaryInterpretation.1.1.0.md) | FeatureID | one |  |
-| Referred to by | [FluidBoundaryInterpretation.1.2.0](FluidBoundaryInterpretation.1.2.0.md) | FeatureID | one |  |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

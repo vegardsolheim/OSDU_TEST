@@ -333,7 +333,7 @@ It may be referred to as a field survey, acquisition survey, or field program.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# GravityMagneticAcquisitionSurvey.1.0.0 Usage
+# GravityMagneticAcquisitionSurvey.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

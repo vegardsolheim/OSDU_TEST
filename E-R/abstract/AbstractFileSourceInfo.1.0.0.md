@@ -69,10 +69,10 @@ A schema fragment to describe file source information.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Included by | [AbstractFile.1.0.0](AbstractFile.1.0.0.md) | FileSourceInfo | one |  |
-| Included by | [AbstractFileCollection.1.0.0](AbstractFileCollection.1.0.0.md) | FileSourceInfos[] | many (as array) |  |
-| Included by | [FileCollection.EPC.1.0.0](../dataset/FileCollection.EPC.1.0.0.md) | EPCFile | one |  |
-| Included by | [FileCollection.EPC.1.0.0](../dataset/FileCollection.EPC.1.0.0.md) | EPCExternalParts[] | many (as array) |  |
+| Included by | [AbstractFile.1.0.0](AbstractFile.1.0.0.md) | DatasetProperties.FileSourceInfo | one |  |
+| Included by | [AbstractFileCollection.1.0.0](AbstractFileCollection.1.0.0.md) | DatasetProperties.FileSourceInfos[] | many (as array) |  |
+| Included by | [FileCollection.EPC.1.0.0](../dataset/FileCollection.EPC.1.0.0.md) | DatasetProperties.EPCFile | one |  |
+| Included by | [FileCollection.EPC.1.0.0](../dataset/FileCollection.EPC.1.0.0.md) | DatasetProperties.EPCExternalParts[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

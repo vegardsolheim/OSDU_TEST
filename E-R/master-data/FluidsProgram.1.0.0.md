@@ -192,7 +192,7 @@ Description of the fluids program design
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# FluidsProgram.1.0.0 Usage
+# FluidsProgram.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

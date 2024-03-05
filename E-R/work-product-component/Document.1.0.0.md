@@ -220,13 +220,37 @@ A document can be any document that is required to be stored in an electronic fo
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractDecisionQualityElement.1.0.0](../abstract/AbstractDecisionQualityElement.1.0.0.md) | EvidenceDocumentID | one |  |
+| Referred to by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | RiskAssessmentDocument | one |  |
+| Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | DrillActivity[].AttachmentIDs[] | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | DrillActivity[].AttachmentIDs[] | many (as array) | Deprecated |
+| Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | OperationsActivity[].AttachmentIDs[] | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | DrillActivity[].AttachmentIDs[] | many (as array) | Deprecated |
+| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | OperationsActivity[].AttachmentIDs[] | many (as array) |  |
+| Referred to by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | DrillActivity[].AttachmentIDs[] | many (as array) | Deprecated |
+| Referred to by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | OperationsActivity[].AttachmentIDs[] | many (as array) |  |
+| Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | DrillActivity[].AttachmentIDs[] | many (as array) | Deprecated |
+| Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | OperationsActivity[].AttachmentIDs[] | many (as array) |  |
+| Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleDisposalInstructionID | one |  |
+| Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleDisposalInstructionID | one |  |
+| Referred to by | [SampleContainer.1.0.0](../master-data/SampleContainer.1.0.0.md) | ContainerCertifications[].TransportCertificateDocumentID | one |  |
+| Referred to by | [WellBarrierElementTest.1.0.0](../master-data/WellBarrierElementTest.1.0.0.md) | TestSteps[].SchematicID | one |  |
+| Referred to by | [WellBarrierElementTest.1.1.0](../master-data/WellBarrierElementTest.1.1.0.md) | TestSteps[].SchematicID | one |  |
+| Referred to by | [WellBarrierElementTest.1.2.0](../master-data/WellBarrierElementTest.1.2.0.md) | TestSteps[].SchematicID | one |  |
+| Referred to by | [WellOperationsReport.2.0.0](WellOperationsReport.2.0.0.md) | OperationsActivity[].AttachmentIDs[] | many (as array) |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Document.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | RiskAssessmentDocument | one |  |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
@@ -236,31 +260,15 @@ A document can be any document that is required to be stored in an electronic fo
 | Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | DrillActivity[].AttachmentIDs[] | many (as array) |  |
-| Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | DrillActivity[].AttachmentIDs[] | many (as array) |  |
-| Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | OperationsActivity[].AttachmentIDs[] | many (as array) |  |
-| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | DrillActivity[].AttachmentIDs[] | many (as array) |  |
-| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | OperationsActivity[].AttachmentIDs[] | many (as array) |  |
-| Referred to by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | DrillActivity[].AttachmentIDs[] | many (as array) |  |
-| Referred to by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | OperationsActivity[].AttachmentIDs[] | many (as array) |  |
-| Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | DrillActivity[].AttachmentIDs[] | many (as array) |  |
-| Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | OperationsActivity[].AttachmentIDs[] | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.2.0](ProcessedInSAR.1.2.0.md) | RawInSARID | one | Untyped relationship |
-| Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleDisposalInstructionID | one |  |
-| Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleDisposalInstructionID | one |  |
-| Referred to by | [SampleContainer.1.0.0](../master-data/SampleContainer.1.0.0.md) | ContainerCertifications[].TransportCertificateDocumentID | many (as array) |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [WellBarrierElementTest.1.0.0](../master-data/WellBarrierElementTest.1.0.0.md) | TestSteps[].SchematicID | many (as array) |  |
-| Referred to by | [WellBarrierElementTest.1.1.0](../master-data/WellBarrierElementTest.1.1.0.md) | TestSteps[].SchematicID | many (as array) |  |
-| Referred to by | [WellBarrierElementTest.1.2.0](../master-data/WellBarrierElementTest.1.2.0.md) | TestSteps[].SchematicID | many (as array) |  |
-| Referred to by | [WellOperationsReport.2.0.0](WellOperationsReport.2.0.0.md) | OperationsActivity[].AttachmentIDs[] | many (as array) |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

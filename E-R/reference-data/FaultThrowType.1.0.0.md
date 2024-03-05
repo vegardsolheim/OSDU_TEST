@@ -153,15 +153,23 @@ Classification of the fault throw type, e.g. reverse, normal etc.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [FaultInterpretation.1.0.0](../work-product-component/FaultInterpretation.1.0.0.md) | FaultThrowDescriptions[].FaultThrowTypeID | one |  |
+| Referred to by | [FaultInterpretation.1.1.0](../work-product-component/FaultInterpretation.1.1.0.md) | FaultThrowDescriptions[].FaultThrowTypeID | one |  |
+| Referred to by | [FaultInterpretation.1.2.0](../work-product-component/FaultInterpretation.1.2.0.md) | FaultThrowDescriptions[].FaultThrowTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# FaultThrowType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
-| Referred to by | [FaultInterpretation.1.0.0](../work-product-component/FaultInterpretation.1.0.0.md) | FaultThrowDescriptions[].FaultThrowTypeID | many (as array) |  |
-| Referred to by | [FaultInterpretation.1.1.0](../work-product-component/FaultInterpretation.1.1.0.md) | FaultThrowDescriptions[].FaultThrowTypeID | many (as array) |  |
-| Referred to by | [FaultInterpretation.1.2.0](../work-product-component/FaultInterpretation.1.2.0.md) | FaultThrowDescriptions[].FaultThrowTypeID | many (as array) |  |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

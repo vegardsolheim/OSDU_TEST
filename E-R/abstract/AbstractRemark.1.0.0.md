@@ -69,15 +69,15 @@ A remark object, pairing a remark text with a source, e.g. an author, and a date
 | Included by | [GravityMagneticAcquisitionSurvey.1.0.0](../master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) | EquipmentDetails[].Remarks[] | many (as array) |  |
 | Included by | [GravityMagneticAcquisitionSurvey.1.0.0](../master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [Reservoir.1.2.0](../master-data/Reservoir.1.2.0.md) | Remarks[] | many (as array) |  |
-| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | CorrectionRemarks | one |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.CorrectionRemarks | one |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleAcquisition.Remarks[] | many (as array) |  |
 | Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | Remarks[] | many (as array) |  |
-| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | Remarks[] | many (as array) |  |
-| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | Remarks[] | many (as array) |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | RecombinationSpecification.Remarks[] | many (as array) |  |
 | Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SamplePreparation[].Remarks[] | many (as array) |  |
-| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | CorrectionRemarks | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionDetail.CorrectionRemarks | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleAcquisition.Remarks[] | many (as array) |  |
 | Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | Remarks[] | many (as array) |  |
-| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | Remarks[] | many (as array) |  |
-| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | Remarks[] | many (as array) |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | RecombinationSpecification.Remarks[] | many (as array) |  |
 | Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SamplePreparation[].Remarks[] | many (as array) |  |
 | Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [SampleContainer.1.0.0](../master-data/SampleContainer.1.0.0.md) | Remarks | one |  |

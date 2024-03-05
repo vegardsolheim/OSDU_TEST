@@ -311,7 +311,7 @@ The relationship between a well license and the geographic or geopolitical areas
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# WellLicense.1.0.0 Usage
+# WellLicense.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

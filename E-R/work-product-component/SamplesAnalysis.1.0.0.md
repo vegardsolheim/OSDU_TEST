@@ -285,7 +285,7 @@ Attributes needed to find and retrieve the analysis of one particular rock or fl
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# SamplesAnalysis.1.0.0 Usage
+# SamplesAnalysis.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

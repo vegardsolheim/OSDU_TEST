@@ -62,24 +62,24 @@ The pair of absolute pressure and temperature values describing the condition fo
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | WellheadOperatingCondition | one |  |
-| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SeparatorOperatingCondition | one |  |
-| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | FormationCondition | one |  |
-| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | FacilityEquipmentOperatingCondition | one |  |
-| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | AcquisitionCondition | one |  |
-| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | RecombinationCondition | one |  |
-| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | VolumeReferenceConditionGas | one |  |
-| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | VolumeReferenceConditionOil | one |  |
-| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SamplePreparation[].SamplePreparationCondition | many (as array) |  |
-| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | WellheadOperatingCondition | one |  |
-| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SeparatorOperatingCondition | one |  |
-| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | FormationCondition | one |  |
-| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | FacilityEquipmentOperatingCondition | one |  |
-| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | AcquisitionCondition | one |  |
-| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | RecombinationCondition | one |  |
-| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | VolumeReferenceConditionGas | one |  |
-| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | VolumeReferenceConditionOil | one |  |
-| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SamplePreparation[].SamplePreparationCondition | many (as array) |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.WellheadOperatingCondition | one |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.SeparatorOperatingCondition | one |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.FormationCondition | one |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.FacilityEquipmentOperatingCondition | one |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.AcquisitionCondition | one |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | RecombinationSpecification.RecombinationCondition | one |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | RecombinationSpecification.RecombinationGasOilRatio.VolumeReferenceConditionGas | one |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | RecombinationSpecification.RecombinationGasOilRatio.VolumeReferenceConditionOil | one |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SamplePreparation[].SamplePreparationCondition | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionDetail.WellheadOperatingCondition | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionDetail.SeparatorOperatingCondition | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionDetail.FormationCondition | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionDetail.FacilityEquipmentOperatingCondition | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionDetail.AcquisitionCondition | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | RecombinationSpecification.RecombinationCondition | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | RecombinationSpecification.RecombinationGasOilRatio.VolumeReferenceConditionGas | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | RecombinationSpecification.RecombinationGasOilRatio.VolumeReferenceConditionOil | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SamplePreparation[].SamplePreparationCondition | one |  |
 | Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | TransferCondition | one |  |
 | Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | OpeningCondition | one |  |
 | Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | ClosingCondition | one |  |

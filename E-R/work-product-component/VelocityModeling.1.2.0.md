@@ -252,6 +252,18 @@ An earth model describing seismic velocities.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [SeismicHorizon.1.0.0](SeismicHorizon.1.0.0.md) | SeismicVelocityModelID | one |  |
+| Referred to by | [SeismicHorizon.1.1.0](SeismicHorizon.1.1.0.md) | SeismicVelocityModelID | one |  |
+| Referred to by | [SeismicHorizon.1.2.0](SeismicHorizon.1.2.0.md) | SeismicVelocityModelID | one |  |
+| Referred to by | [SeismicHorizon.1.3.0](SeismicHorizon.1.3.0.md) | SeismicVelocityModelID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# VelocityModeling.1.2.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentActivityID | one | Untyped relationship |
@@ -273,10 +285,6 @@ An earth model describing seismic velocities.
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.2.0](ProcessedInSAR.1.2.0.md) | RawInSARID | one | Untyped relationship |
-| Referred to by | [SeismicHorizon.1.0.0](SeismicHorizon.1.0.0.md) | SeismicVelocityModelID | one |  |
-| Referred to by | [SeismicHorizon.1.1.0](SeismicHorizon.1.1.0.md) | SeismicVelocityModelID | one |  |
-| Referred to by | [SeismicHorizon.1.2.0](SeismicHorizon.1.2.0.md) | SeismicVelocityModelID | one |  |
-| Referred to by | [SeismicHorizon.1.3.0](SeismicHorizon.1.3.0.md) | SeismicVelocityModelID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |

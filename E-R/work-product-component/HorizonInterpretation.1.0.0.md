@@ -228,6 +228,41 @@ Geologic information associated to horizon-related object types (marker, seismic
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md) | InterpretationID | one |  |
+| Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs[] | many (as array) |  |
+| Referred to by | [GridConnectionSetRepresentation.1.1.0](GridConnectionSetRepresentation.1.1.0.md) | InterpretationIDs[] | many (as array) |  |
+| Referred to by | [GridConnectionSetRepresentation.1.2.0](GridConnectionSetRepresentation.1.2.0.md) | InterpretationIDs[] | many (as array) |  |
+| Referred to by | [ReservoirCompartmentInterpretation.1.0.0](ReservoirCompartmentInterpretation.1.0.0.md) | BoundaryIDs[] | many (as array) |  |
+| Referred to by | [ReservoirCompartmentInterpretation.1.1.0](ReservoirCompartmentInterpretation.1.1.0.md) | BoundaryIDs[] | many (as array) |  |
+| Referred to by | [ReservoirCompartmentInterpretation.1.2.0](ReservoirCompartmentInterpretation.1.2.0.md) | BoundaryIDs[] | many (as array) |  |
+| Referred to by | [StratigraphicUnitInterpretation.1.0.0](StratigraphicUnitInterpretation.1.0.0.md) | ColumnStratigraphicHorizonTopID | one |  |
+| Referred to by | [StratigraphicUnitInterpretation.1.0.0](StratigraphicUnitInterpretation.1.0.0.md) | ColumnStratigraphicHorizonBaseID | one |  |
+| Referred to by | [StratigraphicUnitInterpretation.1.1.0](StratigraphicUnitInterpretation.1.1.0.md) | ColumnStratigraphicHorizonTopID | one |  |
+| Referred to by | [StratigraphicUnitInterpretation.1.1.0](StratigraphicUnitInterpretation.1.1.0.md) | ColumnStratigraphicHorizonBaseID | one |  |
+| Referred to by | [StratigraphicUnitInterpretation.1.2.0](StratigraphicUnitInterpretation.1.2.0.md) | ColumnStratigraphicHorizonTopID | one |  |
+| Referred to by | [StratigraphicUnitInterpretation.1.2.0](StratigraphicUnitInterpretation.1.2.0.md) | ColumnStratigraphicHorizonBaseID | one |  |
+| Referred to by | [StratigraphicUnitInterpretation.1.3.0](StratigraphicUnitInterpretation.1.3.0.md) | ColumnStratigraphicHorizonTopID | one |  |
+| Referred to by | [StratigraphicUnitInterpretation.1.3.0](StratigraphicUnitInterpretation.1.3.0.md) | ColumnStratigraphicHorizonBaseID | one |  |
+| Referred to by | [StructuralOrganizationInterpretation.1.0.0](StructuralOrganizationInterpretation.1.0.0.md) | HorizonInterpretationIDs[] | many (as array) |  |
+| Referred to by | [StructuralOrganizationInterpretation.1.1.0](StructuralOrganizationInterpretation.1.1.0.md) | HorizonInterpretationIDs[] | many (as array) |  |
+| Referred to by | [StructuralOrganizationInterpretation.1.2.0](StructuralOrganizationInterpretation.1.2.0.md) | HorizonInterpretationIDs[] | many (as array) |  |
+| Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | Intervals[].StartBoundaryInterpretationID | one |  |
+| Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | Intervals[].StopBoundaryInterpretationID | one |  |
+| Referred to by | [WellboreIntervalSet.1.1.0](WellboreIntervalSet.1.1.0.md) | Intervals[].StartBoundaryInterpretationID | one |  |
+| Referred to by | [WellboreIntervalSet.1.1.0](WellboreIntervalSet.1.1.0.md) | Intervals[].StopBoundaryInterpretationID | one |  |
+| Referred to by | [WellboreIntervalSet.1.2.0](WellboreIntervalSet.1.2.0.md) | Intervals[].StartBoundaryInterpretationID | one |  |
+| Referred to by | [WellboreIntervalSet.1.2.0](WellboreIntervalSet.1.2.0.md) | Intervals[].StopBoundaryInterpretationID | one |  |
+| Referred to by | [WellboreMarkerSet.1.2.0](WellboreMarkerSet.1.2.0.md) | Markers[].InterpretationID | one |  |
+| Referred to by | [WellboreMarkerSet.1.2.1](WellboreMarkerSet.1.2.1.md) | Markers[].InterpretationID | one |  |
+| Referred to by | [WellboreMarkerSet.1.3.0](WellboreMarkerSet.1.3.0.md) | Markers[].InterpretationID | one |  |
+| Referred to by | [WellboreMarkerSet.1.4.0](WellboreMarkerSet.1.4.0.md) | Markers[].InterpretationID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# HorizonInterpretation.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentActivityID | one | Untyped relationship |
@@ -243,42 +278,15 @@ Geologic information associated to horizon-related object types (marker, seismic
 | Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs[] | many (as array) |  |
-| Referred to by | [GridConnectionSetRepresentation.1.1.0](GridConnectionSetRepresentation.1.1.0.md) | InterpretationIDs[] | many (as array) |  |
-| Referred to by | [GridConnectionSetRepresentation.1.2.0](GridConnectionSetRepresentation.1.2.0.md) | InterpretationIDs[] | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.2.0](ProcessedInSAR.1.2.0.md) | RawInSARID | one | Untyped relationship |
-| Referred to by | [ReservoirCompartmentInterpretation.1.0.0](ReservoirCompartmentInterpretation.1.0.0.md) | BoundaryIDs[] | many (as array) |  |
-| Referred to by | [ReservoirCompartmentInterpretation.1.1.0](ReservoirCompartmentInterpretation.1.1.0.md) | BoundaryIDs[] | many (as array) |  |
-| Referred to by | [ReservoirCompartmentInterpretation.1.2.0](ReservoirCompartmentInterpretation.1.2.0.md) | BoundaryIDs[] | many (as array) |  |
-| Referred to by | [StratigraphicUnitInterpretation.1.0.0](StratigraphicUnitInterpretation.1.0.0.md) | ColumnStratigraphicHorizonTopID | one |  |
-| Referred to by | [StratigraphicUnitInterpretation.1.0.0](StratigraphicUnitInterpretation.1.0.0.md) | ColumnStratigraphicHorizonBaseID | one |  |
-| Referred to by | [StratigraphicUnitInterpretation.1.1.0](StratigraphicUnitInterpretation.1.1.0.md) | ColumnStratigraphicHorizonTopID | one |  |
-| Referred to by | [StratigraphicUnitInterpretation.1.1.0](StratigraphicUnitInterpretation.1.1.0.md) | ColumnStratigraphicHorizonBaseID | one |  |
-| Referred to by | [StratigraphicUnitInterpretation.1.2.0](StratigraphicUnitInterpretation.1.2.0.md) | ColumnStratigraphicHorizonTopID | one |  |
-| Referred to by | [StratigraphicUnitInterpretation.1.2.0](StratigraphicUnitInterpretation.1.2.0.md) | ColumnStratigraphicHorizonBaseID | one |  |
-| Referred to by | [StratigraphicUnitInterpretation.1.3.0](StratigraphicUnitInterpretation.1.3.0.md) | ColumnStratigraphicHorizonTopID | one |  |
-| Referred to by | [StratigraphicUnitInterpretation.1.3.0](StratigraphicUnitInterpretation.1.3.0.md) | ColumnStratigraphicHorizonBaseID | one |  |
-| Referred to by | [StructuralOrganizationInterpretation.1.0.0](StructuralOrganizationInterpretation.1.0.0.md) | HorizonInterpretationIDs[] | many (as array) |  |
-| Referred to by | [StructuralOrganizationInterpretation.1.1.0](StructuralOrganizationInterpretation.1.1.0.md) | HorizonInterpretationIDs[] | many (as array) |  |
-| Referred to by | [StructuralOrganizationInterpretation.1.2.0](StructuralOrganizationInterpretation.1.2.0.md) | HorizonInterpretationIDs[] | many (as array) |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | Intervals[].StartBoundaryInterpretationID | many (as array) |  |
-| Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | Intervals[].StopBoundaryInterpretationID | many (as array) |  |
-| Referred to by | [WellboreIntervalSet.1.1.0](WellboreIntervalSet.1.1.0.md) | Intervals[].StartBoundaryInterpretationID | many (as array) |  |
-| Referred to by | [WellboreIntervalSet.1.1.0](WellboreIntervalSet.1.1.0.md) | Intervals[].StopBoundaryInterpretationID | many (as array) |  |
-| Referred to by | [WellboreIntervalSet.1.2.0](WellboreIntervalSet.1.2.0.md) | Intervals[].StartBoundaryInterpretationID | many (as array) |  |
-| Referred to by | [WellboreIntervalSet.1.2.0](WellboreIntervalSet.1.2.0.md) | Intervals[].StopBoundaryInterpretationID | many (as array) |  |
-| Referred to by | [WellboreMarkerSet.1.2.0](WellboreMarkerSet.1.2.0.md) | Markers[].InterpretationID | many (as array) |  |
-| Referred to by | [WellboreMarkerSet.1.2.1](WellboreMarkerSet.1.2.1.md) | Markers[].InterpretationID | many (as array) |  |
-| Referred to by | [WellboreMarkerSet.1.3.0](WellboreMarkerSet.1.3.0.md) | Markers[].InterpretationID | many (as array) |  |
-| Referred to by | [WellboreMarkerSet.1.4.0](WellboreMarkerSet.1.4.0.md) | Markers[].InterpretationID | many (as array) |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

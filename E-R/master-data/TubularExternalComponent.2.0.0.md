@@ -202,7 +202,7 @@ An External Component aka Jewellery is any equipment attached to the outside of 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# TubularExternalComponent.2.0.0 Usage
+# TubularExternalComponent.2.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

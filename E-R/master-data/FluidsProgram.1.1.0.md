@@ -224,7 +224,7 @@ The planned or actual drilling fluid program per hole section or depth interval.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# FluidsProgram.1.1.0 Usage
+# FluidsProgram.1.1.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

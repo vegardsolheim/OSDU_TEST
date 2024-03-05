@@ -306,6 +306,24 @@ The activity of acquiring a core from within a wellbore. The two predominant typ
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [RockImage.1.0.0](../work-product-component/RockImage.1.0.0.md) | CoringID | one |  |
+| Referred to by | [RockImage.1.1.0](../work-product-component/RockImage.1.1.0.md) | CoringID | one |  |
+| Referred to by | [RockImage.1.2.0](../work-product-component/RockImage.1.2.0.md) | CoringID | one |  |
+| Referred to by | [RockImage.1.3.0](../work-product-component/RockImage.1.3.0.md) | CoringID | one |  |
+| Referred to by | [RockSample.1.0.0](RockSample.1.0.0.md) | CoringID | one |  |
+| Referred to by | [RockSample.1.1.0](RockSample.1.1.0.md) | CoringID | one |  |
+| Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | CoringID | one |  |
+| Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | CoringID | one |  |
+| Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | CoringID | one |  |
+| Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | CoringID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Coring.1.1.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
@@ -323,16 +341,6 @@ The activity of acquiring a core from within a wellbore. The two predominant typ
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [RockImage.1.0.0](../work-product-component/RockImage.1.0.0.md) | CoringID | one |  |
-| Referred to by | [RockImage.1.1.0](../work-product-component/RockImage.1.1.0.md) | CoringID | one |  |
-| Referred to by | [RockImage.1.2.0](../work-product-component/RockImage.1.2.0.md) | CoringID | one |  |
-| Referred to by | [RockImage.1.3.0](../work-product-component/RockImage.1.3.0.md) | CoringID | one |  |
-| Referred to by | [RockSample.1.0.0](RockSample.1.0.0.md) | CoringID | one |  |
-| Referred to by | [RockSample.1.1.0](RockSample.1.1.0.md) | CoringID | one |  |
-| Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | CoringID | one |  |
-| Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | CoringID | one |  |
-| Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | CoringID | one |  |
-| Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | CoringID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -244,7 +244,7 @@ A group of several reservoir compartments which can be associated to RockFluidOr
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# VoidageGroupInterpretation.1.2.0 Usage
+# VoidageGroupInterpretation.1.2.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

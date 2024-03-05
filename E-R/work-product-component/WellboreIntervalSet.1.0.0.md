@@ -270,7 +270,7 @@ Define the geologic unit (including stratigraphic units) or fluid intervals alon
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# WellboreIntervalSet.1.0.0 Usage
+# WellboreIntervalSet.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

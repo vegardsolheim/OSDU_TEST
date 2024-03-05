@@ -225,7 +225,7 @@ Sealed volume model representations associated to geometric elements such as fau
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# SealedVolumeFramework.1.0.0 Usage
+# SealedVolumeFramework.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

@@ -237,7 +237,29 @@ A persisted collection of objects ingested in the data platform. The collection 
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractDecisionQualityElement.1.0.0](../abstract/AbstractDecisionQualityElement.1.0.0.md) | EvidenceDataCollectionID | one |  |
 | Referred to by | [AbstractGenericReservoirUnit.1.0.0](../abstract/AbstractGenericReservoirUnit.1.0.0.md) | SectorID | one |  |
-| Referred to by | [AbstractGenericReservoirUnit.1.1.0](../abstract/AbstractGenericReservoirUnit.1.1.0.md) | SectorID | one |  |
+| Referred to by | [AbstractGenericReservoirUnit.1.1.0](../abstract/AbstractGenericReservoirUnit.1.1.0.md) | SectorID | one | Deprecated |
+| Referred to by | [EarthModelInterpretation.1.0.0](EarthModelInterpretation.1.0.0.md) | WellboreCollectionIDs[] | many (as array) |  |
+| Referred to by | [EarthModelInterpretation.1.1.0](EarthModelInterpretation.1.1.0.md) | WellboreCollectionIDs[] | many (as array) |  |
+| Referred to by | [EarthModelInterpretation.1.2.0](EarthModelInterpretation.1.2.0.md) | WellboreCollectionIDs[] | many (as array) |  |
+| Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | ParentCollectionID | one |  |
+| Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | ParentCollectionID | one |  |
+| Referred to by | [ReservoirModelScenario.1.0.0](ReservoirModelScenario.1.0.0.md) | ReservoirSegmentCollectionID | one |  |
+| Referred to by | [ReservoirSegment.1.1.0](../master-data/ReservoirSegment.1.1.0.md) | SectorID | one |  |
+| Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | RelatedRiskSetID | one |  |
+| Referred to by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | RelatedRiskSetID | one |  |
+| Referred to by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | RelatedRiskSetID | one |  |
+| Referred to by | [UnsealedSurfaceFramework.1.0.0](UnsealedSurfaceFramework.1.0.0.md) | MarkerSetCollectionID | one |  |
+| Referred to by | [UnsealedSurfaceFramework.1.1.0](UnsealedSurfaceFramework.1.1.0.md) | MarkerSetCollectionID | one |  |
+| Referred to by | [UnsealedSurfaceFramework.1.2.0](UnsealedSurfaceFramework.1.2.0.md) | MarkerSetCollectionID | one |  |
+| Referred to by | [UnsealedSurfaceFramework.1.3.0](UnsealedSurfaceFramework.1.3.0.md) | MarkerSetCollectionID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# PersistedCollection.1.2.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentActivityID | one | Untyped relationship |
@@ -249,32 +271,18 @@ A persisted collection of objects ingested in the data platform. The collection 
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [EarthModelInterpretation.1.0.0](EarthModelInterpretation.1.0.0.md) | WellboreCollectionIDs[] | many (as array) |  |
-| Referred to by | [EarthModelInterpretation.1.1.0](EarthModelInterpretation.1.1.0.md) | WellboreCollectionIDs[] | many (as array) |  |
-| Referred to by | [EarthModelInterpretation.1.2.0](EarthModelInterpretation.1.2.0.md) | WellboreCollectionIDs[] | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | ParentCollectionID | one |  |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | ParentCollectionID | one |  |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.2.0](ProcessedInSAR.1.2.0.md) | RawInSARID | one | Untyped relationship |
-| Referred to by | [ReservoirModelScenario.1.0.0](ReservoirModelScenario.1.0.0.md) | ReservoirSegmentCollectionID | one |  |
-| Referred to by | [ReservoirSegment.1.1.0](../master-data/ReservoirSegment.1.1.0.md) | SectorID | one |  |
-| Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | RelatedRiskSetID | one |  |
-| Referred to by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | RelatedRiskSetID | one |  |
-| Referred to by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | RelatedRiskSetID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [UnsealedSurfaceFramework.1.0.0](UnsealedSurfaceFramework.1.0.0.md) | MarkerSetCollectionID | one |  |
-| Referred to by | [UnsealedSurfaceFramework.1.1.0](UnsealedSurfaceFramework.1.1.0.md) | MarkerSetCollectionID | one |  |
-| Referred to by | [UnsealedSurfaceFramework.1.2.0](UnsealedSurfaceFramework.1.2.0.md) | MarkerSetCollectionID | one |  |
-| Referred to by | [UnsealedSurfaceFramework.1.3.0](UnsealedSurfaceFramework.1.3.0.md) | MarkerSetCollectionID | one |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -167,7 +167,7 @@ An 'arc' establishing a link between ActivityTemplate output and input parameter
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# ActivityTemplateArc.1.0.0 Usage
+# ActivityTemplateArc.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

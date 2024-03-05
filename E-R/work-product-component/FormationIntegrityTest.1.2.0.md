@@ -358,7 +358,7 @@ A downhole pressure test performed in open hole to measure formation strength.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# FormationIntegrityTest.1.2.0 Usage
+# FormationIntegrityTest.1.2.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

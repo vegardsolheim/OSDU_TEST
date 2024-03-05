@@ -275,7 +275,7 @@ An image representation which contains a coordinate reference system or relates 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# GeoReferencedImage.1.3.0 Usage
+# GeoReferencedImage.1.3.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

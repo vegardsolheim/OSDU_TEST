@@ -82,7 +82,7 @@ A list of alternative names for an object.  The preferred name is in a separate,
 | Included by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | OrganisationNameAliases[] | many (as array) | Deprecated |
 | Included by | [Organisation.1.1.0](../master-data/Organisation.1.1.0.md) | OrganisationNameAliases[] | many (as array) | Deprecated |
 | Included by | [Organisation.1.2.0](../master-data/Organisation.1.2.0.md) | OrganisationNameAliases[] | many (as array) | Deprecated |
-| Included by | [PhysicalMedia.1.0.0](../dataset/PhysicalMedia.1.0.0.md) | NameAliases[] | many (as array) |  |
+| Included by | [PhysicalMedia.1.0.0](../dataset/PhysicalMedia.1.0.0.md) | DatasetProperties.NameAliases[] | many (as array) |  |
 | Included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | PlayNameAliases[] | many (as array) | Deprecated |
 | Included by | [Play.1.1.0](../master-data/Play.1.1.0.md) | PlayNameAliases[] | many (as array) | Deprecated |
 | Included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | ProspectNameAliases[] | many (as array) | Deprecated |
