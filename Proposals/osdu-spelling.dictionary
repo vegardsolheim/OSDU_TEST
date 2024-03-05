@@ -2488,6 +2488,7 @@ cpco
 cpcp
 cpcr
 cpct
+cpdc
 cpdepth
 cpdo
 cpdt
@@ -16313,6 +16314,8 @@ wiki
 wikipedia
 winr
 winv
+wip
+wipacl
 wireline
 wirelinerunotheractivities
 witsml
