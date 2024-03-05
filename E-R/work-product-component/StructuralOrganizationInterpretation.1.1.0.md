@@ -242,6 +242,32 @@ Structural Model Interpretations related to geometric elements such as faults, h
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md) | InterpretationID | one |  |
+| Referred to by | [EarthModelInterpretation.1.0.0](EarthModelInterpretation.1.0.0.md) | StructuralOrganizationInterpretationIDs[] | many (as array) |  |
+| Referred to by | [EarthModelInterpretation.1.1.0](EarthModelInterpretation.1.1.0.md) | StructuralOrganizationInterpretationIDs[] | many (as array) |  |
+| Referred to by | [EarthModelInterpretation.1.2.0](EarthModelInterpretation.1.2.0.md) | StructuralOrganizationInterpretationIDs[] | many (as array) |  |
+| Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs[] | many (as array) |  |
+| Referred to by | [GridConnectionSetRepresentation.1.1.0](GridConnectionSetRepresentation.1.1.0.md) | InterpretationIDs[] | many (as array) |  |
+| Referred to by | [GridConnectionSetRepresentation.1.2.0](GridConnectionSetRepresentation.1.2.0.md) | InterpretationIDs[] | many (as array) |  |
+| Referred to by | [ReservoirSegment.1.0.0](../master-data/ReservoirSegment.1.0.0.md) | StructuralOrganizationInterpretationID | one |  |
+| Referred to by | [ReservoirSegment.1.1.0](../master-data/ReservoirSegment.1.1.0.md) | StructuralOrganizationInterpretationID | one |  |
+| Referred to by | [SealedSurfaceFramework.1.0.0](SealedSurfaceFramework.1.0.0.md) | InterpretationID | one |  |
+| Referred to by | [SealedSurfaceFramework.1.1.0](SealedSurfaceFramework.1.1.0.md) | InterpretationID | one |  |
+| Referred to by | [SealedSurfaceFramework.1.2.0](SealedSurfaceFramework.1.2.0.md) | InterpretationID | one |  |
+| Referred to by | [SealedVolumeFramework.1.0.0](SealedVolumeFramework.1.0.0.md) | InterpretationID | one |  |
+| Referred to by | [SealedVolumeFramework.1.1.0](SealedVolumeFramework.1.1.0.md) | InterpretationID | one |  |
+| Referred to by | [SealedVolumeFramework.1.2.0](SealedVolumeFramework.1.2.0.md) | InterpretationID | one |  |
+| Referred to by | [UnsealedSurfaceFramework.1.0.0](UnsealedSurfaceFramework.1.0.0.md) | InterpretationID | one |  |
+| Referred to by | [UnsealedSurfaceFramework.1.1.0](UnsealedSurfaceFramework.1.1.0.md) | InterpretationID | one |  |
+| Referred to by | [UnsealedSurfaceFramework.1.2.0](UnsealedSurfaceFramework.1.2.0.md) | InterpretationID | one |  |
+| Referred to by | [UnsealedSurfaceFramework.1.3.0](UnsealedSurfaceFramework.1.3.0.md) | InterpretationID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# StructuralOrganizationInterpretation.1.1.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentActivityID | one | Untyped relationship |
@@ -253,37 +279,19 @@ Structural Model Interpretations related to geometric elements such as faults, h
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [EarthModelInterpretation.1.0.0](EarthModelInterpretation.1.0.0.md) | StructuralOrganizationInterpretationIDs[] | many (as array) |  |
-| Referred to by | [EarthModelInterpretation.1.1.0](EarthModelInterpretation.1.1.0.md) | StructuralOrganizationInterpretationIDs[] | many (as array) |  |
-| Referred to by | [EarthModelInterpretation.1.2.0](EarthModelInterpretation.1.2.0.md) | StructuralOrganizationInterpretationIDs[] | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs[] | many (as array) |  |
-| Referred to by | [GridConnectionSetRepresentation.1.1.0](GridConnectionSetRepresentation.1.1.0.md) | InterpretationIDs[] | many (as array) |  |
-| Referred to by | [GridConnectionSetRepresentation.1.2.0](GridConnectionSetRepresentation.1.2.0.md) | InterpretationIDs[] | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.2.0](ProcessedInSAR.1.2.0.md) | RawInSARID | one | Untyped relationship |
-| Referred to by | [ReservoirSegment.1.0.0](../master-data/ReservoirSegment.1.0.0.md) | StructuralOrganizationInterpretationID | one |  |
-| Referred to by | [ReservoirSegment.1.1.0](../master-data/ReservoirSegment.1.1.0.md) | StructuralOrganizationInterpretationID | one |  |
-| Referred to by | [SealedSurfaceFramework.1.0.0](SealedSurfaceFramework.1.0.0.md) | InterpretationID | one |  |
-| Referred to by | [SealedSurfaceFramework.1.1.0](SealedSurfaceFramework.1.1.0.md) | InterpretationID | one |  |
-| Referred to by | [SealedSurfaceFramework.1.2.0](SealedSurfaceFramework.1.2.0.md) | InterpretationID | one |  |
-| Referred to by | [SealedVolumeFramework.1.0.0](SealedVolumeFramework.1.0.0.md) | InterpretationID | one |  |
-| Referred to by | [SealedVolumeFramework.1.1.0](SealedVolumeFramework.1.1.0.md) | InterpretationID | one |  |
-| Referred to by | [SealedVolumeFramework.1.2.0](SealedVolumeFramework.1.2.0.md) | InterpretationID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [UnsealedSurfaceFramework.1.0.0](UnsealedSurfaceFramework.1.0.0.md) | InterpretationID | one |  |
-| Referred to by | [UnsealedSurfaceFramework.1.1.0](UnsealedSurfaceFramework.1.1.0.md) | InterpretationID | one |  |
-| Referred to by | [UnsealedSurfaceFramework.1.2.0](UnsealedSurfaceFramework.1.2.0.md) | InterpretationID | one |  |
-| Referred to by | [UnsealedSurfaceFramework.1.3.0](UnsealedSurfaceFramework.1.3.0.md) | InterpretationID | one |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

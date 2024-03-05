@@ -220,7 +220,7 @@ FluidBoundary information  associated to Fluid boundary-related objects  (planes
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# FluidBoundaryInterpretation.1.0.0 Usage
+# FluidBoundaryInterpretation.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

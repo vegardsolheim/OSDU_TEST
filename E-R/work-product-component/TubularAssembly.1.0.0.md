@@ -226,12 +226,6 @@ Well Tubular data contains information on the tubular assemblies and their compo
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
-| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentActivityID | one | Untyped relationship |
-| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
-| Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [BHARun.1.0.0](../master-data/BHARun.1.0.0.md) | TubularID | one |  |
 | Referred to by | [BHARun.1.1.0](../master-data/BHARun.1.1.0.md) | TubularID | one |  |
 | Referred to by | [BHARun.1.2.0](../master-data/BHARun.1.2.0.md) | TubularID | one |  |
@@ -242,33 +236,21 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [CementJob.1.0.0](CementJob.1.0.0.md) | WorkStringID | one |  |
 | Referred to by | [CementJob.1.1.0](CementJob.1.1.0.md) | WellboreTubularID | one |  |
 | Referred to by | [CementJob.1.1.0](CementJob.1.1.0.md) | WorkStringID | one |  |
-| Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.1.3.0](DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].InstalledTubularAssemblyID | many (as array) |  |
-| Referred to by | [FluidsProgram.1.1.0](../master-data/FluidsProgram.1.1.0.md) | FluidIntervals[].InstalledTubularAssemblyID | many (as array) |  |
-| Referred to by | [FluidsProgram.1.2.0](../master-data/FluidsProgram.1.2.0.md) | FluidIntervals[].InstalledTubularAssemblyID | many (as array) |  |
-| Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | DrillActivity[].TubularID | many (as array) |  |
-| Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | DrillActivity[].TubularID | many (as array) |  |
-| Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | OperationsActivity[].TubularID | many (as array) |  |
-| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | DrillActivity[].TubularID | many (as array) |  |
-| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | OperationsActivity[].TubularID | many (as array) |  |
-| Referred to by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | DrillActivity[].TubularID | many (as array) |  |
-| Referred to by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | OperationsActivity[].TubularID | many (as array) |  |
-| Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | DrillActivity[].TubularID | many (as array) |  |
-| Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | OperationsActivity[].TubularID | many (as array) |  |
+| Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].InstalledTubularAssemblyID | one |  |
+| Referred to by | [FluidsProgram.1.1.0](../master-data/FluidsProgram.1.1.0.md) | FluidIntervals[].InstalledTubularAssemblyID | one |  |
+| Referred to by | [FluidsProgram.1.2.0](../master-data/FluidsProgram.1.2.0.md) | FluidIntervals[].InstalledTubularAssemblyID | one |  |
+| Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | DrillActivity[].TubularID | one |  |
+| Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | DrillActivity[].TubularID | one | Deprecated |
+| Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | OperationsActivity[].TubularID | one |  |
+| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | DrillActivity[].TubularID | one | Deprecated |
+| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | OperationsActivity[].TubularID | one |  |
+| Referred to by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | DrillActivity[].TubularID | one | Deprecated |
+| Referred to by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | OperationsActivity[].TubularID | one |  |
+| Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | DrillActivity[].TubularID | one | Deprecated |
+| Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | OperationsActivity[].TubularID | one |  |
 | Referred to by | [PerforationJob.1.0.0](../master-data/PerforationJob.1.0.0.md) | WellboreTubularID | one |  |
 | Referred to by | [PerforationJob.1.1.0](../master-data/PerforationJob.1.1.0.md) | WellboreTubularID | one |  |
 | Referred to by | [PerforationJob.1.2.0](../master-data/PerforationJob.1.2.0.md) | WellboreTubularID | one |  |
-| Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [PersistedCollection.1.2.0](PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | WorkStringID | one |  |
 | Referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | TubularAssemblyID | one |  |
 | Referred to by | [PlannedCementJob.1.1.0](../master-data/PlannedCementJob.1.1.0.md) | WorkStringID | one |  |
@@ -277,12 +259,6 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [PlannedCementJob.1.2.0](../master-data/PlannedCementJob.1.2.0.md) | TubularAssemblyID | one |  |
 | Referred to by | [PlannedCementJob.1.3.0](../master-data/PlannedCementJob.1.3.0.md) | WorkStringID | one |  |
 | Referred to by | [PlannedCementJob.1.3.0](../master-data/PlannedCementJob.1.3.0.md) | TubularAssemblyID | one |  |
-| Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
-| Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
-| Referred to by | [ProcessedInSAR.1.2.0](ProcessedInSAR.1.2.0.md) | RawInSARID | one | Untyped relationship |
-| Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [TubularAssembly.1.1.0](TubularAssembly.1.1.0.md) | ParentAssemblyID | one |  |
 | Referred to by | [TubularAssembly.1.2.0](TubularAssembly.1.2.0.md) | ParentAssemblyID | one |  |
 | Referred to by | [TubularAssembly.1.3.0](TubularAssembly.1.3.0.md) | ParentAssemblyID | one |  |
@@ -295,11 +271,43 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [TubularUmbilical.1.0.0](TubularUmbilical.1.0.0.md) | ParentAssemblyID | one |  |
 | Referred to by | [TubularUmbilical.1.1.0](TubularUmbilical.1.1.0.md) | ParentAssemblyID | one |  |
 | Referred to by | [TubularUmbilical.1.2.0](TubularUmbilical.1.2.0.md) | ParentAssemblyID | one |  |
-| Referred to by | [WellboreArchitecture.1.0.0](../master-data/WellboreArchitecture.1.0.0.md) | InstalledTubulars[].TubularAssemblyID | many (as array) |  |
-| Referred to by | [WellboreArchitecture.1.1.0](../master-data/WellboreArchitecture.1.1.0.md) | InstalledTubulars[].TubularAssemblyID | many (as array) |  |
-| Referred to by | [WellboreArchitecture.1.2.0](../master-data/WellboreArchitecture.1.2.0.md) | InstalledTubulars[].TubularAssemblyID | many (as array) |  |
-| Referred to by | [WellOperationsReport.2.0.0](WellOperationsReport.2.0.0.md) | OperationsActivity[].TubularID | many (as array) |  |
-| Referred to by | [WellOperationsReport.2.0.0](WellOperationsReport.2.0.0.md) | StatusInfo[].TubularID | many (as array) |  |
+| Referred to by | [WellboreArchitecture.1.0.0](../master-data/WellboreArchitecture.1.0.0.md) | InstalledTubulars[].TubularAssemblyID | one |  |
+| Referred to by | [WellboreArchitecture.1.1.0](../master-data/WellboreArchitecture.1.1.0.md) | InstalledTubulars[].TubularAssemblyID | one |  |
+| Referred to by | [WellboreArchitecture.1.2.0](../master-data/WellboreArchitecture.1.2.0.md) | InstalledTubulars[].TubularAssemblyID | one |  |
+| Referred to by | [WellOperationsReport.2.0.0](WellOperationsReport.2.0.0.md) | OperationsActivity[].TubularID | one |  |
+| Referred to by | [WellOperationsReport.2.0.0](WellOperationsReport.2.0.0.md) | StatusInfo[].TubularID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# TubularAssembly.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentActivityID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.2.0](PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
+| Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
+| Referred to by | [ProcessedInSAR.1.2.0](ProcessedInSAR.1.2.0.md) | RawInSARID | one | Untyped relationship |
+| Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

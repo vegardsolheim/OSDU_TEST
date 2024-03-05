@@ -230,7 +230,7 @@ Unsealed structural model representations associated to geometric elements such 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# UnsealedSurfaceFramework.1.1.0 Usage
+# UnsealedSurfaceFramework.1.1.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

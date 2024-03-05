@@ -3138,7 +3138,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0": {
-    "data.NameAlias[]": "nested"
+    "data.NameAlias[]": "nested",
+    "data.UsingKinds.AnyKind[].SearchModeID": "object",
+    "data.LookUp.AnyReferenceDataRecordID.SupersededBy": "object"
   },
   "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0": {
     "data.NameAlias[]": "nested"

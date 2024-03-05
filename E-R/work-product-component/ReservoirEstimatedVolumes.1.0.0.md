@@ -269,7 +269,7 @@ Details on hydrocarbons estimated in place or estimated ultimate technical recov
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# ReservoirEstimatedVolumes.1.0.0 Usage
+# ReservoirEstimatedVolumes.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

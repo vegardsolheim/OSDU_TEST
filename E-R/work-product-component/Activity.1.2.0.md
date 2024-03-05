@@ -279,7 +279,7 @@ Instance of a given activity
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Activity.1.2.0 Usage
+# Activity.1.2.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

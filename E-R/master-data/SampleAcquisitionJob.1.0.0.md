@@ -283,6 +283,16 @@ This provides information about the project / job responsible for managing one o
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionJobID | one |  |
+| Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionJobID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# SampleAcquisitionJob.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
@@ -300,8 +310,6 @@ This provides information about the project / job responsible for managing one o
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | SampleAcquisitionJobID | one |  |
-| Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | SampleAcquisitionJobID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

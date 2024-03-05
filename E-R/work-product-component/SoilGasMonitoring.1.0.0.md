@@ -219,7 +219,7 @@ Soil Gas Monitoring is a type of environmental monitoring. Environment monitorin
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# SoilGasMonitoring.1.0.0 Usage
+# SoilGasMonitoring.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

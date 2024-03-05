@@ -265,7 +265,7 @@ A numerical aquifer representation defines the geometry of the aquifer as IJK gr
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# IjkGridNumericalAquiferRepresentation.1.2.0 Usage
+# IjkGridNumericalAquiferRepresentation.1.2.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

@@ -392,24 +392,17 @@ Used to describe any kind of coordinate reference system. The type is identified
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalCRSID | one |  |
 | Referred to by | [AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) | coordinateReferenceSystemID | one |  |
 | Referred to by | [AbstractReferenceLevel.1.0.0](../abstract/AbstractReferenceLevel.1.0.0.md) | VerticalCoordinateReferenceSystemID | one |  |
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
-| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md) | CoordinateReferenceSystemID | one |  |
 | Referred to by | [AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md) | VerticalCoordinateReferenceSystemID | one |  |
-| Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | HorizontalCRSID | one |  |
-| Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | VerticalCRSID | one |  |
-| Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | BaseCRSID | one |  |
-| Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | SourceCRSID | one |  |
-| Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | TargetCRSID | one |  |
-| Referred to by | [CoordinateTransformation.1.0.0](CoordinateTransformation.1.0.0.md) | SourceCRSID | one |  |
-| Referred to by | [CoordinateTransformation.1.0.0](CoordinateTransformation.1.0.0.md) | TargetCRSID | one |  |
-| Referred to by | [CoordinateTransformation.1.1.0](CoordinateTransformation.1.1.0.md) | SourceCRSID | one |  |
-| Referred to by | [CoordinateTransformation.1.1.0](CoordinateTransformation.1.1.0.md) | TargetCRSID | one |  |
-| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | HorizontalCRS.HorizontalCRSID | one |  |
+| Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | VerticalCRS.VerticalCRSID | one |  |
+| Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | BaseCRS.BaseCRSID | one |  |
+| Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | SourceCRS.SourceCRSID | one |  |
+| Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | TargetCRS.TargetCRSID | one |  |
+| Referred to by | [CoordinateTransformation.1.0.0](CoordinateTransformation.1.0.0.md) | SourceCRS.SourceCRSID | one |  |
+| Referred to by | [CoordinateTransformation.1.0.0](CoordinateTransformation.1.0.0.md) | TargetCRS.TargetCRSID | one |  |
+| Referred to by | [CoordinateTransformation.1.1.0](CoordinateTransformation.1.1.0.md) | SourceCRS.SourceCRSID | one |  |
+| Referred to by | [CoordinateTransformation.1.1.0](CoordinateTransformation.1.1.0.md) | TargetCRS.TargetCRSID | one |  |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | HorizontalCRSID | one |  |
@@ -417,14 +410,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 | Referred to by | [FaultSystem.1.4.0](../work-product-component/FaultSystem.1.4.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [File.OGC.GeoTIFF.1.0.0](../dataset/File.OGC.GeoTIFF.1.0.0.md) | CoordinateReferenceSystemID | one |  |
 | Referred to by | [File.OGC.GeoTIFF.1.0.0](../dataset/File.OGC.GeoTIFF.1.0.0.md) | VerticalCoordinateReferenceSystemID | one |  |
-| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GravityMagneticAcquisitionSurvey.1.0.0](../master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) | VerticalCoordinateReferenceSystemID | one |  |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [GravityMagneticAcquisitionSurvey.1.0.0](../master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) | MovingPlatform.FlyingHeightParameters.VerticalCoordinateReferenceSystemID | one |  |
 | Referred to by | [SeismicFieldTraceData.1.0.0](../work-product-component/SeismicFieldTraceData.1.0.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [SeismicFieldTraceData.1.1.0](../work-product-component/SeismicFieldTraceData.1.1.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineGeometry.1.0.0.md) | HorizontalCRSID | one |  |
@@ -453,6 +439,27 @@ Used to describe any kind of coordinate reference system. The type is identified
 | Referred to by | [WellboreTrajectory.1.2.0](../work-product-component/WellboreTrajectory.1.2.0.md) | GeographicCRSID | one |  |
 | Referred to by | [WellboreTrajectory.1.3.0](../work-product-component/WellboreTrajectory.1.3.0.md) | ProjectedCRSID | one |  |
 | Referred to by | [WellboreTrajectory.1.3.0](../work-product-component/WellboreTrajectory.1.3.0.md) | GeographicCRSID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# CoordinateReferenceSystem.1.1.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

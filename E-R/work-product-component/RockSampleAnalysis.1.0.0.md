@@ -299,7 +299,7 @@ The meta-data about a rock sample analysis related to core or outcrop rock sampl
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# RockSampleAnalysis.1.0.0 Usage
+# RockSampleAnalysis.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

@@ -457,11 +457,13 @@ class ErDefinition(object):
                     return  # we registered an outbound relationship
         if target_dep := EntityDependencies.ENTITY_DEPENDENCIES.get(target_et):
             for dep in target_dep.get(EntityDependencies.RELATIONS, []):
+                if dep.get(EntityDependencies.IS_DEPRECATED, False):
+                    continue  # don't show deprecated properties
                 if dep.get(Constants.TYPE, '') == EntityDependencies.RELATION:
                     if kind := self.__related_kind_from_relationship(dep):
                         pfx = self.__compose_property_name(dependency, prefix)
                         self.__add_property_name_kinds(kind, dep, pfx)
-                elif not dep.get(EntityDependencies.IS_DEPRECATED, False):
+                else:
                     pfx = self.__compose_property_name(dependency, prefix)
                     self.__chase_related_kinds(dep, pfx)
         elif kind := self.__related_kind_from_relationship(dependency):

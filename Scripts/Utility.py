@@ -7,7 +7,7 @@ import re
 import hashlib
 import ssl
 from urllib import request
-from typing import Union
+from typing import Union, Tuple
 
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger
@@ -68,7 +68,7 @@ class Utility(object):
     @staticmethod
     def load_json(path: str) -> Union[dict, list]:
         """Load a JSON file given as path"""
-        if path is None:
+        if not path:
             Logger.error_abort('Error loading JSON - source schema does not exist')
         try:
             with open(str(path), "r", encoding=Constants.UTF8) as text_file:
@@ -161,6 +161,30 @@ class Utility(object):
             else:
                 name += f'.*{Constants.JSON_EXTENSION}'
         return name
+
+    @staticmethod
+    def get_group_from_entity(entity: str):
+        group = os.path.basename(os.path.dirname(entity))
+        if group and group in [Constants.ABSTRACT, *Constants.GROUP_TYPES]:
+            return group
+        elif not entity.endswith(Constants.JSON_EXTENSION):
+            entity = Utility.make_json_extension(entity)
+        path = Utility.find_file(entity, Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
+        return os.path.basename(os.path.dirname(path)) if path is not None else ''
+
+    @staticmethod
+    def get_referenced_schema(ref: str, source_schema: dict) -> Tuple[str, dict]:
+        """Load a $ref schema reference; supports relative file paths or embedded #definition references"""
+        schema = None
+        is_definition = ref.startswith(Constants.HASH_DEFINITIONS)
+        schema_fragment = ref.split('/')[-1]
+        if is_definition:
+            schema = source_schema.get(Constants.DEFINITIONS, {}).get(schema_fragment)
+        elif path := Utility.get_generated_path(schema_fragment):
+            schema = Utility.load_json(path)
+        if schema is None:
+            schema = {}
+        return schema_fragment, schema
 
     @staticmethod
     def get_template_path(name, script=False, ignore_extension=False):

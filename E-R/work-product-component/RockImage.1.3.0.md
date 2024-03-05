@@ -254,7 +254,7 @@ An image taken of a rock sample such as a core, sidewall core or thin section sl
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# RockImage.1.3.0 Usage
+# RockImage.1.3.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

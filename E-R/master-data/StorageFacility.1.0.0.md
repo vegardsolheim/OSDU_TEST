@@ -209,9 +209,22 @@ A generic storage facility for e.g., core and rock or fluid samples, seismic tap
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractStorageLocation.1.0.0](../abstract/AbstractStorageLocation.1.0.0.md) | StorageFacilityID | one |  |
+| Referred to by | [FileCollection.SEGA.1.0.0](../dataset/FileCollection.SEGA.1.0.0.md) | StorageFacilityID | one |  |
+| Referred to by | [FileCollection.SEGB.1.0.0](../dataset/FileCollection.SEGB.1.0.0.md) | StorageFacilityID | one |  |
+| Referred to by | [FileCollection.SEGD.1.0.0](../dataset/FileCollection.SEGD.1.0.0.md) | StorageFacilityID | one |  |
+| Referred to by | [FileCollection.SEGD.1.1.0](../dataset/FileCollection.SEGD.1.1.0.md) | StorageFacilityID | one |  |
+| Referred to by | [FileCollection.SEGY.1.2.0](../dataset/FileCollection.SEGY.1.2.0.md) | StorageFacilityID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# StorageFacility.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
-| Referred to by | [AbstractStorageLocation.1.0.0](../abstract/AbstractStorageLocation.1.0.0.md) | StorageFacilityID | one |  |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
@@ -220,11 +233,6 @@ A generic storage facility for e.g., core and rock or fluid samples, seismic tap
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [FileCollection.SEGA.1.0.0](../dataset/FileCollection.SEGA.1.0.0.md) | StorageFacilityID | one |  |
-| Referred to by | [FileCollection.SEGB.1.0.0](../dataset/FileCollection.SEGB.1.0.0.md) | StorageFacilityID | one |  |
-| Referred to by | [FileCollection.SEGD.1.0.0](../dataset/FileCollection.SEGD.1.0.0.md) | StorageFacilityID | one |  |
-| Referred to by | [FileCollection.SEGD.1.1.0](../dataset/FileCollection.SEGD.1.1.0.md) | StorageFacilityID | one |  |
-| Referred to by | [FileCollection.SEGY.1.2.0](../dataset/FileCollection.SEGY.1.2.0.md) | StorageFacilityID | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

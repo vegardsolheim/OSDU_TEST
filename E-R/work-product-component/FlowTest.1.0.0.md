@@ -251,7 +251,7 @@ A flow measurement captured for a discrete period using a test measurement vesse
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# FlowTest.1.0.0 Usage
+# FlowTest.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

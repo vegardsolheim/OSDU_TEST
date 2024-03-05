@@ -241,6 +241,23 @@ A rock sample retrieved from an outcrop or Well.  It can be core, sample cut fro
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [RockImage.1.0.0](../work-product-component/RockImage.1.0.0.md) | RockSampleIDs[] | many (as array) |  |
+| Referred to by | [RockImage.1.1.0](../work-product-component/RockImage.1.1.0.md) | RockSampleIDs[] | many (as array) |  |
+| Referred to by | [RockImage.1.2.0](../work-product-component/RockImage.1.2.0.md) | RockSampleIDs[] | many (as array) |  |
+| Referred to by | [RockImage.1.3.0](../work-product-component/RockImage.1.3.0.md) | RockSampleIDs[] | many (as array) |  |
+| Referred to by | [RockSample.1.0.0](RockSample.1.0.0.md) | ParentSampleID | one |  |
+| Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | RockSampleID | one |  |
+| Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | RockSampleID | one |  |
+| Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | RockSampleID | one |  |
+| Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | RockSampleID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# RockSample.1.1.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
@@ -258,15 +275,6 @@ A rock sample retrieved from an outcrop or Well.  It can be core, sample cut fro
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [RockImage.1.0.0](../work-product-component/RockImage.1.0.0.md) | RockSampleIDs[] | many (as array) |  |
-| Referred to by | [RockImage.1.1.0](../work-product-component/RockImage.1.1.0.md) | RockSampleIDs[] | many (as array) |  |
-| Referred to by | [RockImage.1.2.0](../work-product-component/RockImage.1.2.0.md) | RockSampleIDs[] | many (as array) |  |
-| Referred to by | [RockImage.1.3.0](../work-product-component/RockImage.1.3.0.md) | RockSampleIDs[] | many (as array) |  |
-| Referred to by | [RockSample.1.0.0](RockSample.1.0.0.md) | ParentSampleID | one |  |
-| Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | RockSampleID | one |  |
-| Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | RockSampleID | one |  |
-| Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | RockSampleID | one |  |
-| Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | RockSampleID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

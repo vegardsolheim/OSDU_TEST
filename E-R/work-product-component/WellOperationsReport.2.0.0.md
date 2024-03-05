@@ -586,7 +586,7 @@ A standard report of all drilling, completion or well work events conducted on a
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# WellOperationsReport.2.0.0 Usage
+# WellOperationsReport.2.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

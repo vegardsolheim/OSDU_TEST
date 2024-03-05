@@ -7,6 +7,7 @@ from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkboo
 from Scripts.SchemaUpgradeConfiguration import (CreateReferenceValueUpgradeResources, ReferenceValueUsage,
                                                 SchemaUpgradeConfiguration)
 from Scripts.IndexerHintsReport import IndexerHintsReport
+from Scripts.ExtractPropertyList import ExtractPropertyList, RelationshipCompositionChaser
 
 
 class SchemaUtilityUnitTest(object):
@@ -15,6 +16,7 @@ class SchemaUtilityUnitTest(object):
         self.__methods_in_type_catalog()
         self.__methods_in_manifest_generator_reference_catalogs()
         self.__methods_in_utility()
+        self.__extract_property_list()
         self.__ref_value_proposal_wb()
         self.__indexer_hints()
         self.__test_ref_value_upgrade()
@@ -131,6 +133,34 @@ class SchemaUtilityUnitTest(object):
         assert mode == 'flattened'
         modes = IndexerHintsReport.get_indexing_modes(kind, cumulative)
         assert modes == ['nested', 'flattened']
+
+    @staticmethod
+    def __extract_property_list():
+        nvs = ['AbstractReferenceValueUpgrade.1.0.0', 'Well.1.1.0', 'DataCollection.1.0.0', 'GeoLabelSet.1.0.0', 'RockSampleAnalysis.1.3.0']
+        gts = [Constants.ABSTRACT, Constants.MASTER_DATA_GROUP_TYPE, Constants.DATA_COLLECTION, Constants.WPC_GROUP_TYPE, Constants.WPC_GROUP_TYPE]
+        for i, nv in enumerate(nvs):
+            path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, gts[i],
+                                    nv+Constants.JSON_EXTENSION))
+            rc = RelationshipCompositionChaser(path)
+            rc_l = rc.property_list()
+            rc_r = rc.direct_relationships
+            assert rc_l
+            rc2 = RelationshipCompositionChaser(Utility.load_json(path))
+            rc2_r = rc2.direct_relationships
+            assert rc_r == rc2_r
+            pl = ExtractPropertyList(path)
+            pl_l = pl.property_list()
+            assert pl_l
+            # for j, v in enumerate(rc_l):
+            #     assert v == pl_l[j]
+        path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, Constants.ABSTRACT,
+                                'AbstractBinGrid.1.1.0.json'))
+        pl = ExtractPropertyList(path)
+        assert pl.property_list()
+        pl = ExtractPropertyList.from_entity_name('CoordinateReferenceSystem.1.1.0')
+        assert pl.property_data_list()
+        pl = ExtractPropertyList('')
+        assert not pl.property_data_list()
 
 
 if __name__ == '__main__':

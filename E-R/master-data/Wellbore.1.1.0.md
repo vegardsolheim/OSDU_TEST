@@ -294,13 +294,8 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalReferenceEntityID | one |  |
-| Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
-| Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWellLicenseStatus.1.0.0](../abstract/AbstractWellLicenseStatus.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [AbstractWellLicenseViolation.1.0.0](../abstract/AbstractWellLicenseViolation.1.0.0.md) | WellboreID | one |  |
-| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
-| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
-| Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [ActivityPlan.1.0.0](ActivityPlan.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [ActivityPlan.1.1.0](ActivityPlan.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [ActivityPlan.1.2.0](ActivityPlan.1.2.0.md) | WellboreID | one |  |
@@ -314,11 +309,6 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [Coring.1.0.0](Coring.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [Coring.1.1.0](Coring.1.1.0.md) | WellboreID | one |  |
-| Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DowntimeEvent.1.0.0](../work-product-component/DowntimeEvent.1.0.0.md) | ReportingEntityID | one |  |
 | Referred to by | [EvaluationPlan.1.0.0](EvaluationPlan.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [EvaluationPlan.1.1.0](EvaluationPlan.1.1.0.md) | WellboreID | one |  |
@@ -332,40 +322,33 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [FormationIntegrityTest.1.0.0](../work-product-component/FormationIntegrityTest.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [FormationIntegrityTest.1.1.0](../work-product-component/FormationIntegrityTest.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [FormationIntegrityTest.1.2.0](../work-product-component/FormationIntegrityTest.1.2.0.md) | WellboreID | one |  |
-| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoLabelSet.1.0.0](../work-product-component/GeoLabelSet.1.0.0.md) | LabelledEntityID | one |  |
 | Referred to by | [GeometricTargetSet.1.0.0](GeometricTargetSet.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [GeometricTargetSet.1.1.0](GeometricTargetSet.1.1.0.md) | WellboreID | one |  |
-| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [HoleSection.1.0.0](HoleSection.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [HoleSection.1.1.0](HoleSection.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [HoleSection.1.2.0](HoleSection.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [HoleSection.1.3.0](HoleSection.1.3.0.md) | WellboreID | one |  |
 | Referred to by | [IsolatedInterval.1.0.0](IsolatedInterval.1.0.0.md) | WellboreID | one |  |
-| Referred to by | [IsolatedInterval.1.0.0](IsolatedInterval.1.0.0.md) | IsolatedIntervalBases[].WellboreID | many (as array) |  |
+| Referred to by | [IsolatedInterval.1.0.0](IsolatedInterval.1.0.0.md) | IsolatedIntervalBases[].WellboreID | one |  |
 | Referred to by | [IsolatedInterval.1.1.0](IsolatedInterval.1.1.0.md) | WellboreID | one |  |
-| Referred to by | [IsolatedInterval.1.1.0](IsolatedInterval.1.1.0.md) | IsolatedIntervalBases[].WellboreID | many (as array) |  |
+| Referred to by | [IsolatedInterval.1.1.0](IsolatedInterval.1.1.0.md) | IsolatedIntervalBases[].WellboreID | one |  |
 | Referred to by | [IsolatedInterval.1.2.0](IsolatedInterval.1.2.0.md) | WellboreID | one |  |
-| Referred to by | [IsolatedInterval.1.2.0](IsolatedInterval.1.2.0.md) | IsolatedIntervalBases[].WellboreID | many (as array) |  |
+| Referred to by | [IsolatedInterval.1.2.0](IsolatedInterval.1.2.0.md) | IsolatedIntervalBases[].WellboreID | one |  |
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | WellboreID | one |  |
-| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | OperationsActivity[].WellboreID | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | OperationsActivity[].WellboreID | one |  |
 | Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | WellboreID | one |  |
-| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | OperationsActivity[].WellboreID | many (as array) |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | OperationsActivity[].WellboreID | one |  |
 | Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | WellboreID | one |  |
-| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | OperationsActivity[].WellboreID | many (as array) |  |
+| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | OperationsActivity[].WellboreID | one |  |
 | Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | WellboreID | one |  |
-| Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | OperationsActivity[].WellboreID | many (as array) |  |
+| Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | OperationsActivity[].WellboreID | one |  |
 | Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | WellboreID | one |  |
 | Referred to by | [PerforationInterval.1.0.0](PerforationInterval.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PerforationInterval.1.1.0](PerforationInterval.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [PerforationJob.1.0.0](PerforationJob.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PerforationJob.1.1.0](PerforationJob.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [PerforationJob.1.2.0](PerforationJob.1.2.0.md) | WellboreID | one |  |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | OffsetWellboreIDs[] | many (as array) |  |
 | Referred to by | [PPFGDataset.1.1.0](../work-product-component/PPFGDataset.1.1.0.md) | WellboreID | one |  |
@@ -386,21 +369,21 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | WellboreID | one |  |
-| Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | WellboreID | one |  |
-| Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | WellboreID | one |  |
-| Referred to by | [SeismicAcquisitionSurvey.1.2.0](SeismicAcquisitionSurvey.1.2.0.md) | SourceConfigurations[].SourceWellboreID | many (as array) |  |
-| Referred to by | [SeismicAcquisitionSurvey.1.2.0](SeismicAcquisitionSurvey.1.2.0.md) | ReceiverConfigurations[].WellboreID | many (as array) |  |
-| Referred to by | [SeismicAcquisitionSurvey.1.3.0](SeismicAcquisitionSurvey.1.3.0.md) | SourceConfigurations[].SourceWellboreID | many (as array) |  |
-| Referred to by | [SeismicAcquisitionSurvey.1.3.0](SeismicAcquisitionSurvey.1.3.0.md) | ReceiverConfigurations[].WellboreID | many (as array) |  |
-| Referred to by | [SeismicAcquisitionSurvey.1.4.0](SeismicAcquisitionSurvey.1.4.0.md) | SourceConfigurations[].SourceWellboreID | many (as array) |  |
-| Referred to by | [SeismicAcquisitionSurvey.1.4.0](SeismicAcquisitionSurvey.1.4.0.md) | ReceiverConfigurations[].WellboreID | many (as array) |  |
+| Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.WellboreID | one |  |
+| Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionDetail.WellboreID | one |  |
+| Referred to by | [SeismicAcquisitionSurvey.1.2.0](SeismicAcquisitionSurvey.1.2.0.md) | SourceConfigurations[].SourceWellboreID | one |  |
+| Referred to by | [SeismicAcquisitionSurvey.1.2.0](SeismicAcquisitionSurvey.1.2.0.md) | ReceiverConfigurations[].WellboreID | one |  |
+| Referred to by | [SeismicAcquisitionSurvey.1.3.0](SeismicAcquisitionSurvey.1.3.0.md) | SourceConfigurations[].SourceWellboreID | one |  |
+| Referred to by | [SeismicAcquisitionSurvey.1.3.0](SeismicAcquisitionSurvey.1.3.0.md) | ReceiverConfigurations[].WellboreID | one |  |
+| Referred to by | [SeismicAcquisitionSurvey.1.4.0](SeismicAcquisitionSurvey.1.4.0.md) | SourceConfigurations[].SourceWellboreID | one |  |
+| Referred to by | [SeismicAcquisitionSurvey.1.4.0](SeismicAcquisitionSurvey.1.4.0.md) | ReceiverConfigurations[].WellboreID | one |  |
 | Referred to by | [SoilGasMonitoring.1.0.0](../work-product-component/SoilGasMonitoring.1.0.0.md) | WellboreIDs[] | many (as array) |  |
 | Referred to by | [SoilGasMonitoring.1.1.0](../work-product-component/SoilGasMonitoring.1.1.0.md) | WellboreIDs[] | many (as array) |  |
 | Referred to by | [SurveyProgram.1.0.0](SurveyProgram.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [SurveyProgram.1.1.0](SurveyProgram.1.1.0.md) | WellboreID | one |  |
-| Referred to by | [SurveyProgram.1.1.0](SurveyProgram.1.1.0.md) | SurveySections[].WellboreID | many (as array) |  |
+| Referred to by | [SurveyProgram.1.1.0](SurveyProgram.1.1.0.md) | SurveySections[].WellboreID | one |  |
 | Referred to by | [SurveyProgram.1.2.0](SurveyProgram.1.2.0.md) | WellboreID | one |  |
-| Referred to by | [SurveyProgram.1.2.0](SurveyProgram.1.2.0.md) | SurveySections[].WellboreID | many (as array) |  |
+| Referred to by | [SurveyProgram.1.2.0](SurveyProgram.1.2.0.md) | SurveySections[].WellboreID | one |  |
 | Referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularAssembly.1.1.0](../work-product-component/TubularAssembly.1.1.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularAssembly.1.2.0](../work-product-component/TubularAssembly.1.2.0.md) | ParentWellboreID | one |  |
@@ -420,8 +403,8 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [TubularUmbilical.1.1.0](../work-product-component/TubularUmbilical.1.1.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularUmbilical.1.2.0](../work-product-component/TubularUmbilical.1.2.0.md) | ParentWellboreID | one |  |
 | Referred to by | [TubularUmbilical.2.0.0](TubularUmbilical.2.0.0.md) | ParentWellboreID | one |  |
-| Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases[].WellboreID | many (as array) |  |
-| Referred to by | [WellActivityProgram.1.1.0](WellActivityProgram.1.1.0.md) | Phases[].WellboreID | many (as array) |  |
+| Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases[].WellboreID | one |  |
+| Referred to by | [WellActivityProgram.1.1.0](WellActivityProgram.1.1.0.md) | Phases[].WellboreID | one |  |
 | Referred to by | [Wellbore.1.0.0](Wellbore.1.0.0.md) | KickOffWellbore | one |  |
 | Referred to by | [Wellbore.1.1.1](Wellbore.1.1.1.md) | KickOffWellbore | one |  |
 | Referred to by | [Wellbore.1.2.0](Wellbore.1.2.0.md) | KickOffWellbore | one |  |
@@ -455,10 +438,35 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | WellboreID | one |  |
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | WellboreID | one |  |
-| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | OperationsActivity[].WellboreID | many (as array) |  |
+| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | OperationsActivity[].WellboreID | one |  |
 | Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | WellboreID | one |  |
-| Side-Car extension | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | WellboreID | one |  |
-| Side-Car extension | [WellPlanningWellbore.1.1.0](WellPlanningWellbore.1.1.0.md) | WellboreID | one |  |
+| Referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [WellPlanningWellbore.1.1.0](WellPlanningWellbore.1.1.0.md) | WellboreID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Wellbore.1.1.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

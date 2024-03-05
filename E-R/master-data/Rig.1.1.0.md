@@ -217,6 +217,31 @@ Definition of a drilling rig.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalReferenceEntityID | one |  |
+| Referred to by | [RigUtilization.1.0.0](RigUtilization.1.0.0.md) | RigID | one |  |
+| Referred to by | [RigUtilization.1.1.0](RigUtilization.1.1.0.md) | RigID | one |  |
+| Referred to by | [Well.1.1.0](Well.1.1.0.md) | VerticalMeasurements[].RigID | one |  |
+| Referred to by | [Well.1.2.0](Well.1.2.0.md) | VerticalMeasurements[].RigID | one |  |
+| Referred to by | [Well.1.3.0](Well.1.3.0.md) | VerticalMeasurements[].RigID | one |  |
+| Referred to by | [WellActivity.1.1.0](WellActivity.1.1.0.md) | RigAssignments[].RigID | one |  |
+| Referred to by | [WellActivity.1.2.0](WellActivity.1.2.0.md) | RigAssignments[].RigID | one |  |
+| Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | RigID | one |  |
+| Referred to by | [WellActivityProgram.1.1.0](WellActivityProgram.1.1.0.md) | RigID | one |  |
+| Referred to by | [Wellbore.1.1.0](Wellbore.1.1.0.md) | VerticalMeasurements[].RigID | one |  |
+| Referred to by | [Wellbore.1.1.1](Wellbore.1.1.1.md) | VerticalMeasurements[].RigID | one |  |
+| Referred to by | [Wellbore.1.2.0](Wellbore.1.2.0.md) | VerticalMeasurements[].RigID | one |  |
+| Referred to by | [Wellbore.1.3.0](Wellbore.1.3.0.md) | VerticalMeasurements[].RigID | one |  |
+| Referred to by | [Wellbore.1.4.0](Wellbore.1.4.0.md) | VerticalMeasurements[].RigID | one |  |
+| Referred to by | [Wellbore.1.5.0](Wellbore.1.5.0.md) | VerticalMeasurements[].RigID | one |  |
+| Referred to by | [Wellbore.1.5.1](Wellbore.1.5.1.md) | VerticalMeasurements[].RigID | one |  |
+| Referred to by | [WellLicense.1.0.0](WellLicense.1.0.0.md) | ApprovedRigID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Rig.1.1.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
@@ -234,23 +259,6 @@ Definition of a drilling rig.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [RigUtilization.1.0.0](RigUtilization.1.0.0.md) | RigID | one |  |
-| Referred to by | [RigUtilization.1.1.0](RigUtilization.1.1.0.md) | RigID | one |  |
-| Referred to by | [Well.1.1.0](Well.1.1.0.md) | RigID | one |  |
-| Referred to by | [Well.1.2.0](Well.1.2.0.md) | RigID | one |  |
-| Referred to by | [Well.1.3.0](Well.1.3.0.md) | RigID | one |  |
-| Referred to by | [WellActivity.1.1.0](WellActivity.1.1.0.md) | RigAssignments[].RigID | many (as array) |  |
-| Referred to by | [WellActivity.1.2.0](WellActivity.1.2.0.md) | RigAssignments[].RigID | many (as array) |  |
-| Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | RigID | one |  |
-| Referred to by | [WellActivityProgram.1.1.0](WellActivityProgram.1.1.0.md) | RigID | one |  |
-| Referred to by | [Wellbore.1.1.0](Wellbore.1.1.0.md) | RigID | one |  |
-| Referred to by | [Wellbore.1.1.1](Wellbore.1.1.1.md) | RigID | one |  |
-| Referred to by | [Wellbore.1.2.0](Wellbore.1.2.0.md) | RigID | one |  |
-| Referred to by | [Wellbore.1.3.0](Wellbore.1.3.0.md) | RigID | one |  |
-| Referred to by | [Wellbore.1.4.0](Wellbore.1.4.0.md) | RigID | one |  |
-| Referred to by | [Wellbore.1.5.0](Wellbore.1.5.0.md) | RigID | one |  |
-| Referred to by | [Wellbore.1.5.1](Wellbore.1.5.1.md) | RigID | one |  |
-| Referred to by | [WellLicense.1.0.0](WellLicense.1.0.0.md) | ApprovedRigID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

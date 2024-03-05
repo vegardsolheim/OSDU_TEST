@@ -228,7 +228,7 @@ This provides historical information on the events that affect the physical samp
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# SampleChainOfCustodyEvent.1.0.0 Usage
+# SampleChainOfCustodyEvent.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

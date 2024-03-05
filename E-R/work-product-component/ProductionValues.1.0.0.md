@@ -290,7 +290,7 @@ The result of activities or events that result in production metric values, the 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# ProductionValues.1.0.0 Usage
+# ProductionValues.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

@@ -21,6 +21,7 @@ class Constants(object):
     ALL_OF = 'allOf'
     ONE_OF = 'oneOf'
     ANY_OF = 'anyOf'
+    ALL_ONE_ANY_OF = [ALL_OF, ONE_OF, ANY_OF]
     TYPE = 'type'
     OBJECT = 'object'
     ARRAY = 'array'
@@ -73,7 +74,8 @@ class Constants(object):
     GEO_JSON_OSDU_PROPERTIES = 'GeoJsonWithOsduProperties'
     ANY_CRS_GEO_JSON_OSDU_PROPERTIES = 'AnyCrsGeoJsonWithOsduProperties'
     RESOURCES = 'AbstractSystemProperties.1.0.0.json'
-    COMMON_RESOURCES = {D_REF: '../abstract/AbstractCommonResources.1.0.0.json'}
+    COMMON_RESOURCES_NAME = 'AbstractCommonResources.1.0.0'
+    COMMON_RESOURCES = {D_REF: f'../abstract/{COMMON_RESOURCES_NAME}.json'}
     LICENSE_TEXT = 'License.txt'
     SLIM_MASTER_TYPES = ['ReferencePoint', 'ChainedReferencePoint']
     LICENSE_KEY = 'x-osdu-license'
@@ -141,6 +143,7 @@ class Constants(object):
                       'uri', 'uri-reference', 'iri', 'iri-reference', 'uri-template', 'json-pointer',
                       'relative-json-pointer', 'regex']
     HASH_DEFINITIONS = '#/definitions/'
+    DEFINITIONS = 'definitions'
     SRN_NAMESPACE_PREFIX = 'namespace'
     SRN_NAMESPACE_PREFIX_P = '^[\\w\\-\\.]+'
     SLASH_SEPARATOR = '\\-\\-'
@@ -155,6 +158,7 @@ class Constants(object):
     ANY_KIND_PATTERN_OPT_SEMVER = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:([0-9]+)?(\\.)?([0-9]+)?(\\.)?([0-9]+)?$'
     ANY_KIND_PATTERN_MAJ_SEMVER = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.$'
     ANY_REFERENCE_DATA_KIND = '^[\\w\\-\\.]+:[\\w\\-\\.]+:reference-data--[\\w\\-\\.]+:([0-9]+)?(.[0-9]+)?(.[0-9]+)?$'
+    ANY_REFERENCE_DATA_RECORD_ID = '^[\\w\\-\\.]+:reference-data\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$'
     __KIND_PATTERN_RE = re.compile(r'^([\w\-\.]+):([\w\-\.]+):([\w\-\.]+):([0-9]+)\.([0-9]+)\.([0-9]+)$')
     __FILE_PATTERN_RE = re.compile(r'^([\w\-\.]+).([0-9]+)\.([0-9]+)\.([0-9]+)$')
     WILDCARD = '*'
@@ -609,6 +613,12 @@ class Constants(object):
                                                                              Constants.WPC_GROUP_TYPE]]
 
     @staticmethod
+    def is_generic_entity_type(kind_of_entity_name: str) -> bool:
+        if ':' in kind_of_entity_name:
+            entity_name = Constants.kind_to_entity_name(kind_of_entity_name)
+            return entity_name in Constants.generic_group_type_entity_names()
+
+    @staticmethod
     def get_proposal_path(path: str) -> Union[str, None]:
         if path.endswith(Constants.EXCEL_EXTENSION):
             return path  # we are done
@@ -617,5 +627,24 @@ class Constants(object):
         xls_path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, group_type,
                                     f'{base_name}{Constants.EXCEL_EXTENSION}'))
         return xls_path if os.path.isfile(xls_path) else None
+
+    @staticmethod
+    def extract_side_car_info(schema: dict) -> list:
+        sc = schema.get(Constants.X_SIDE_CAR)
+        if isinstance(sc, list):
+            for sci in sc:
+                if Constants.GROUP_TYPE_LABEL not in sci:
+                    sci[Constants.GROUP_TYPE_LABEL] = Constants.ANY_GROUP
+                if Constants.ENTITY_TYPE_LABEL not in sci:
+                    sci[Constants.ENTITY_TYPE_LABEL] = Constants.ANY_OBJECT
+            return sc
+        elif isinstance(sc, str) and sc.count(':') >= 3:
+            side_car_type = sc.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+            side_car_gty = sc.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
+            element = {Constants.GROUP_TYPE_LABEL: side_car_gty}
+            if side_car_type != Constants.ANY_OBJECT:
+                element[Constants.ENTITY_TYPE_LABEL] = side_car_type
+            return [element]
+
 
 

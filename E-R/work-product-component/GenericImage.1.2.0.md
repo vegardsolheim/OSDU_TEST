@@ -225,7 +225,7 @@ A generic image work-product-component, which associates an image dataset, typic
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# GenericImage.1.2.0 Usage
+# GenericImage.1.2.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

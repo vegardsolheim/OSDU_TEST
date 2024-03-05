@@ -237,7 +237,7 @@ Calculated Maximum Allowable Annulus Surface Pressures for a set of Wellhead Ann
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# WellMAASP.1.0.0 Usage
+# WellMAASP.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

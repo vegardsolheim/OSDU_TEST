@@ -103,7 +103,7 @@ An auto-generated placeholder schema representing dataset group-type records in 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Included by | [Manifest.1.0.0](Manifest.1.0.0.md) | Datasets[] | many (as array) |  |
+| Included by | [Manifest.1.0.0](Manifest.1.0.0.md) | Data.Datasets[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

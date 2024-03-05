@@ -438,7 +438,7 @@ The record of a technical or business decision capturing the context of the deci
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# BusinessDecision.1.0.0 Usage
+# BusinessDecision.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

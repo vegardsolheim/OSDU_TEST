@@ -64,8 +64,8 @@ A record about the storage location of an item, e.g. a rock or fluid sample, sei
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Included by | [PhysicalMedia.1.0.0](../dataset/PhysicalMedia.1.0.0.md) | CurrentStorageLocation | one |  |
-| Included by | [PhysicalMedia.1.0.0](../dataset/PhysicalMedia.1.0.0.md) | PreviousStorageLocations[] | many (as array) |  |
+| Included by | [PhysicalMedia.1.0.0](../dataset/PhysicalMedia.1.0.0.md) | DatasetProperties.CurrentStorageLocation | one |  |
+| Included by | [PhysicalMedia.1.0.0](../dataset/PhysicalMedia.1.0.0.md) | DatasetProperties.PreviousStorageLocations[] | many (as array) |  |
 | Included by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | SampleStorageLocations[] | many (as array) |  |
 | Included by | [RockSample.1.1.0](../master-data/RockSample.1.1.0.md) | SampleStorageLocations[] | many (as array) |  |
 | Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | PreviousStorageLocation | one |  |

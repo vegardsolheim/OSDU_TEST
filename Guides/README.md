@@ -226,6 +226,7 @@
     * [Appendix D.1.1 Known Deviations](Chapters/93-OSDU-Schemas.md#appendix-d11-known-deviations)
     * [Appendix D.1.2 Schema Resolution Recommendations](Chapters/93-OSDU-Schemas.md#appendix-d12-schema-resolution-recommendations)
     * [Appendix D.1.3 Schema Identifier `kind` Limitations](Chapters/93-OSDU-Schemas.md#appendix-d13-schema-identifier-kind-limitations)
+    * [Appendix D.1.4 Reserved Property Names](Chapters/93-OSDU-Schemas.md#appendix-d14-reserved-property-names)
   * [Appendix D.2 OSDU Schema Design Patterns](Chapters/93-OSDU-Schemas.md#appendix-d2-osdu-schema-design-patterns)
     * [Appendix D.2.1 Schema Fragments](Chapters/93-OSDU-Schemas.md#appendix-d21-schema-fragments)
     * [Appendix D.2.2 Nested Objects](Chapters/93-OSDU-Schemas.md#appendix-d22-nested-objects)

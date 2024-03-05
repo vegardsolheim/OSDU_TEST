@@ -294,7 +294,9 @@ class ReferenceValueUsage(object):
     def __find_all_usages(self, reference_data_type: str, prefix: str, all_references: dict) -> dict:
         for entity_version, dep in self.__dependencies.items():
             if dep.get(EntityDependencies.ENTITY_GROUP, '') == Constants.ABSTRACT:
-                continue
+                continue  # we reach them wherever included by composition
+            if Constants.is_generic_entity_type(dep.get(Constants.SYS_KIND, '')):
+                continue  # no instances will be created for these
             self.__scan_dependencies('', reference_data_type, prefix, dep, all_references)
         return all_references
 

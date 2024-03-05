@@ -65,7 +65,7 @@ A condition, which causes a re-evaluation of the decision and optionally the re-
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | Triggers[] | many (as array) |  |
+| Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | DecisionQualities.DoableAlternatives[].Triggers[] | many (as array) |  |
 | Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | Triggers[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

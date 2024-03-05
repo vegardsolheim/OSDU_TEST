@@ -81,7 +81,7 @@ General parameter value used in one instance of activity.
 | Included by | [AbstractProjectActivity.1.2.0](AbstractProjectActivity.1.2.0.md) | Parameters[] | many (as array) |  |
 | Included by | [AbstractWPCActivity.1.2.0](AbstractWPCActivity.1.2.0.md) | Parameters[] | many (as array) |  |
 | Included by | [AbstractWPCActivity.1.2.1](AbstractWPCActivity.1.2.1.md) | Parameters[] | many (as array) |  |
-| Included by | [ActivityTemplate.1.1.0](../master-data/ActivityTemplate.1.1.0.md) | Parameters[].DefaultValue | many (as array) |  |
+| Included by | [ActivityTemplate.1.1.0](../master-data/ActivityTemplate.1.1.0.md) | Parameters[].DefaultValue | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

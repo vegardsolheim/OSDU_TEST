@@ -244,7 +244,7 @@ The GeoLabelSet acts as an object for collecting consolidated geological propert
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# GeoLabelSet.1.0.0 Usage
+# GeoLabelSet.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

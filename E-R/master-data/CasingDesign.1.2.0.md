@@ -193,7 +193,7 @@ The design of the Casing in a wellbore
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# CasingDesign.1.2.0 Usage
+# CasingDesign.1.2.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
