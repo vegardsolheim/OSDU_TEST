@@ -33,6 +33,7 @@ abstract "AbstractProject" <<Abstraction>> {
 ActivityPlan  →  FundsAuthorizations[].CurrencyID
 BHARun  →  FundsAuthorizations[].CurrencyID
 BusinessDecision  →  FundsAuthorizations[].CurrencyID
+CollaborationProject  →  FundsAuthorizations[].CurrencyID
 ConnectedSourceDataJob  →  FundsAuthorizations[].CurrencyID
 ConnectedSourceRegistryEntry  →  FundsAuthorizations[].CurrencyID
 EvaluationPlan  →  FundsAuthorizations[].CurrencyID

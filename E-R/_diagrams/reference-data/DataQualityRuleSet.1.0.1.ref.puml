@@ -50,6 +50,8 @@ BusinessDecision  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSe
 BusinessDecision  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 CasingDesign  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
+CollaborationProject  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
+CollaborationProject  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 ConnectedSourceDataJob  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID
 ConnectedSourceDataJob  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID
 ConnectedSourceRegistryEntry  →  TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID

@@ -31,6 +31,7 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractProjectActivity" <<Abstraction>> {
 BusinessDecision  →  ActivityTemplateID
+CollaborationProject  →  ActivityTemplateID
 ConnectedSourceDataJob  →  ActivityTemplateID
 ConnectedSourceRegistryEntry  →  ActivityTemplateID
 Coring  →  ActivityTemplateID

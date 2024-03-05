@@ -33,6 +33,7 @@ abstract "AbstractAliasNames" <<abstract>> {
 ActivityPlan  →  ProjectNames[].AliasNameTypeID
 BHARun  →  ProjectNames[].AliasNameTypeID
 BusinessDecision  →  ProjectNames[].AliasNameTypeID
+CollaborationProject  →  ProjectNames[].AliasNameTypeID
 ConnectedSourceDataJob  →  ProjectNames[].AliasNameTypeID
 ConnectedSourceRegistryEntry  →  ProjectNames[].AliasNameTypeID
 EvaluationPlan  →  ProjectNames[].AliasNameTypeID
@@ -66,6 +67,7 @@ BoundaryFeature  →  NameAliases[].AliasNameTypeID
 BusinessAssociate  →  NameAliases[].AliasNameTypeID
 BusinessDecision  →  NameAliases[].AliasNameTypeID
 CasingDesign  →  NameAliases[].AliasNameTypeID
+CollaborationProject  →  NameAliases[].AliasNameTypeID
 ConnectedSourceDataJob  →  NameAliases[].AliasNameTypeID
 ConnectedSourceRegistryEntry  →  NameAliases[].AliasNameTypeID
 Coring  →  NameAliases[].AliasNameTypeID
@@ -193,6 +195,7 @@ CementTOCLocateMethod  →  NameAlias[].AliasNameTypeID
 CementToolType  →  NameAlias[].AliasNameTypeID
 ChronoStratigraphicScheme  →  NameAlias[].AliasNameTypeID
 ChronoStratigraphy  →  NameAlias[].AliasNameTypeID
+CollaborationProjectLifecycleStatus  →  NameAlias[].AliasNameTypeID
 CollectionPurpose  →  NameAlias[].AliasNameTypeID
 ColumnBasedTableType  →  NameAlias[].AliasNameTypeID
 ColumnShapeType  →  NameAlias[].AliasNameTypeID

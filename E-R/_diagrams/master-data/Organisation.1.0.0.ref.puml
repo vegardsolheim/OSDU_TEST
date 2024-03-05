@@ -95,6 +95,8 @@ BusinessDecision  →  NameAliases[].DefinitionOrganisationID
 BusinessDecision  →  TechnicalAssurances[].Reviewers[].OrganisationID
 CasingDesign  →  NameAliases[].DefinitionOrganisationID
 CasingDesign  →  TechnicalAssurances[].Reviewers[].OrganisationID
+CollaborationProject  →  NameAliases[].DefinitionOrganisationID
+CollaborationProject  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ConnectedSourceDataJob  →  NameAliases[].DefinitionOrganisationID
 ConnectedSourceDataJob  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ConnectedSourceRegistryEntry  →  NameAliases[].DefinitionOrganisationID
@@ -216,6 +218,9 @@ BHARun  →  Personnel[].CompanyOrganisationID
 BusinessDecision  →  Contractors[].ContractorOrganisationID
 BusinessDecision  →  Operator
 BusinessDecision  →  Personnel[].CompanyOrganisationID
+CollaborationProject  →  Contractors[].ContractorOrganisationID
+CollaborationProject  →  Operator
+CollaborationProject  →  Personnel[].CompanyOrganisationID
 ConnectedSourceDataJob  →  Contractors[].ContractorOrganisationID
 ConnectedSourceDataJob  →  Operator
 ConnectedSourceDataJob  →  Personnel[].CompanyOrganisationID
@@ -330,6 +335,7 @@ CementTOCLocateMethod  →  NameAlias[].DefinitionOrganisationID
 CementToolType  →  NameAlias[].DefinitionOrganisationID
 ChronoStratigraphicScheme  →  NameAlias[].DefinitionOrganisationID
 ChronoStratigraphy  →  NameAlias[].DefinitionOrganisationID
+CollaborationProjectLifecycleStatus  →  NameAlias[].DefinitionOrganisationID
 CollectionPurpose  →  NameAlias[].DefinitionOrganisationID
 ColumnBasedTableType  →  NameAlias[].DefinitionOrganisationID
 ColumnShapeType  →  NameAlias[].DefinitionOrganisationID

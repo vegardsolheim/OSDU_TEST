@@ -33,6 +33,7 @@ abstract "AbstractProject" <<Abstraction>> {
 ActivityPlan  →  ProjectStates[].ProjectStateTypeID
 BHARun  →  ProjectStates[].ProjectStateTypeID
 BusinessDecision  →  ProjectStates[].ProjectStateTypeID
+CollaborationProject  →  ProjectStates[].ProjectStateTypeID
 ConnectedSourceDataJob  →  ProjectStates[].ProjectStateTypeID
 ConnectedSourceRegistryEntry  →  ProjectStates[].ProjectStateTypeID
 EvaluationPlan  →  ProjectStates[].ProjectStateTypeID

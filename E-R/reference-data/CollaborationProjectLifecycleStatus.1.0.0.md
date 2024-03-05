@@ -8,6 +8,7 @@
 The well-known lifecycle states for a CollaborationProject.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CollaborationProjectLifecycleStatus:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [CollaborationProjectLifecycleStatus.1.0.0.xlsx](../../ReferenceValues/Authoring/CollaborationProjectLifecycleStatus.1.0.0.xlsx)

@@ -74,7 +74,7 @@
         "LifecycleStatusID": {
           "type": "string",
           "title": "Lifecycle Status ID",
-          "description": "CollaborationProject lifecyle status, determining, what operations are permitted.",
+          "description": "CollaborationProject lifecycle status, determining, what operations are permitted.",
           "example": "namespace:reference-data--CollaborationProjectLifecycleStatus:Open:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CollaborationProjectLifecycleStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },

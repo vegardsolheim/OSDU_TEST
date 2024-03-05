@@ -41,6 +41,7 @@ abstract "AbstractProject" <<Abstraction>> {
 ActivityPlan  →  ProjectSpecifications[].ParameterTypeID
 BHARun  →  ProjectSpecifications[].ParameterTypeID
 BusinessDecision  →  ProjectSpecifications[].ParameterTypeID
+CollaborationProject  →  ProjectSpecifications[].ParameterTypeID
 ConnectedSourceDataJob  →  ProjectSpecifications[].ParameterTypeID
 ConnectedSourceRegistryEntry  →  ProjectSpecifications[].ParameterTypeID
 EvaluationPlan  →  ProjectSpecifications[].ParameterTypeID

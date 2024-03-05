@@ -32,6 +32,8 @@ package "abstract Entities" as Abstract <<frame>>
 abstract "AbstractProjectActivity" <<Abstraction>> {
 BusinessDecision  →  ActivityStates[].ActivityStatusID
 BusinessDecision  →  LastActivityState.ActivityStatusID
+CollaborationProject  →  ActivityStates[].ActivityStatusID
+CollaborationProject  →  LastActivityState.ActivityStatusID
 ConnectedSourceDataJob  →  ActivityStates[].ActivityStatusID
 ConnectedSourceDataJob  →  LastActivityState.ActivityStatusID
 ConnectedSourceRegistryEntry  →  ActivityStates[].ActivityStatusID

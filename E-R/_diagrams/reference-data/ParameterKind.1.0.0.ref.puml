@@ -34,6 +34,7 @@ ActivityTemplate  →  Parameters[].DefaultValue.ParameterKindID
 }
 abstract "AbstractProjectActivity" <<Abstraction>> {
 BusinessDecision  →  Parameters[].ParameterKindID
+CollaborationProject  →  Parameters[].ParameterKindID
 ConnectedSourceDataJob  →  Parameters[].ParameterKindID
 ConnectedSourceRegistryEntry  →  Parameters[].ParameterKindID
 Coring  →  Parameters[].ParameterKindID

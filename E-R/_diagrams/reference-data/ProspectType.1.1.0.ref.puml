@@ -40,6 +40,7 @@ BoundaryFeature  →  GeoContexts[].GeoTypeID
 BusinessAssociate  →  GeoContexts[].GeoTypeID
 BusinessDecision  →  GeoContexts[].GeoTypeID
 CasingDesign  →  GeoContexts[].GeoTypeID
+CollaborationProject  →  GeoContexts[].GeoTypeID
 ConnectedSourceDataJob  →  GeoContexts[].GeoTypeID
 ConnectedSourceRegistryEntry  →  GeoContexts[].GeoTypeID
 Coring  →  GeoContexts[].GeoTypeID

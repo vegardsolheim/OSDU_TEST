@@ -33,6 +33,7 @@ abstract "AbstractProject" <<Abstraction>> {
 ActivityPlan  →  ContractIDs[]
 BHARun  →  ContractIDs[]
 BusinessDecision  →  ContractIDs[]
+CollaborationProject  →  ContractIDs[]
 ConnectedSourceDataJob  →  ContractIDs[]
 ConnectedSourceRegistryEntry  →  ContractIDs[]
 EvaluationPlan  →  ContractIDs[]
