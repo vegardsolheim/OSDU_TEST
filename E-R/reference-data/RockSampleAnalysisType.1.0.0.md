@@ -8,6 +8,7 @@
 A reference value catalog containing the names of the nested analysis objects in the work-product-component--RockSampleAnalysis. Examples are RoutineCoreAnalysis, GrainSizeAnalysis. Using these values it will be possible to query for RockSampleAnalysis records containing a specific kind of analysis. This list is fixed and governed by OSDU.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RockSampleAnalysisType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [RockSampleAnalysisType.1.0.0.xlsx](../../ReferenceValues/Published/RockSampleAnalysisType.1.0.0.xlsx)

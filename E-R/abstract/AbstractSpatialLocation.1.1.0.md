@@ -8,6 +8,7 @@
 A geographic object which can be described by a set of points.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractSpatialLocation:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * **Migration Guide (M12)** [`osdu:wks:AbstractSpatialLocation:1.0.0` &rarr; `osdu:wks:AbstractSpatialLocation:1.1.0`](../../Guides/MigrationGuides/M12/AbstractSpatialLocation.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractSpatialLocation.1.1.0.xlsx](../../Proposals/abstract/AbstractSpatialLocation.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractSpatialLocation.1.1.0.json](../../Authoring/abstract/AbstractSpatialLocation.1.1.0.json)
@@ -100,6 +101,8 @@ A geographic object which can be described by a set of points.
 | Included by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | GeographicBottomHoleLocation | one |  |
 | Included by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | ProjectedBottomHoleLocation | one |  |
 | Included by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | GeographicBottomHoleLocation | one |  |
+| Included by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | ProjectedBottomHoleLocation | one |  |
+| Included by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | GeographicBottomHoleLocation | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

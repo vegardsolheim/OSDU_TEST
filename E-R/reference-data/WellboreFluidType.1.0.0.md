@@ -8,6 +8,7 @@
 The type of fluid present in the wellbore at the time of the wellbore activity, not to be confused with WellProductType which is the produced fluid of the wellbore.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellboreFluidType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellboreFluidType.1.0.0.xlsx](../../ReferenceValues/Published/WellboreFluidType.1.0.0.xlsx)

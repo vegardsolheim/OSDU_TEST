@@ -8,6 +8,7 @@
 List of external component placement patterns which describe frequency of the equipment being installed onto the tubular assembly.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularExtCompAttachPattern:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [TubularExtCompAttachPattern.1.0.0.xlsx](../../ReferenceValues/Published/TubularExtCompAttachPattern.1.0.0.xlsx)

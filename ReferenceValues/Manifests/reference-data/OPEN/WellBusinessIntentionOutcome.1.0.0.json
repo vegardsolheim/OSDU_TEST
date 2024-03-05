@@ -26,8 +26,8 @@
         "Description": "An Outcome of Achieved means that the Business Intention was accomplished.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellBusinessIntentionOutcome.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:58:59+00:00"
       }
     },
     {
@@ -55,8 +55,8 @@
         "Description": "An Outcome of Unachieved means that the Business Intention was not accomplished.",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/WellBusinessIntentionOutcome.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T08:58:59+00:00"
       }
     }
   ]

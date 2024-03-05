@@ -3,7 +3,9 @@ import os
 import fnmatch
 import json
 import copy
-from typing import Union, Tuple
+from urllib import request
+import ssl
+from typing import Union
 
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger
@@ -12,9 +14,16 @@ from Scripts.Logger import Logger
 class Utility(object):
     """Utility methods find, load and write JSON files and a lot of other stuff."""
     EPSILON = 1e-07
+    # Milestone status
+    __MILESTONE_NEXT_TYPE = 'NextMilestoneType'
+    __MILESTONE_LAST_NAME = 'LastMilestoneName'
+    __MILESTONE_LAST_TAG = 'LastMilestoneTag'
+    __MILESTONE_LAST_DATE = 'LastMilestoneDate'
+    __MILESTONE_NEXT_NAME = 'NextMilestoneName'
+    __MILESTONE_NEXT_TAG = 'NextMilestoneTag'
 
     @staticmethod
-    def find_file(file_name, directory_parts=None, root=os.path.dirname(os.path.abspath(__file__))):
+    def find_file(file_name, directory_parts=None, root=os.path.dirname(os.path.abspath(__file__))) -> Union[str, None]:
         """Find a file with a given name in optional sub-path components and root"""
         if directory_parts is None:
             directory_parts = []
@@ -23,7 +32,7 @@ class Utility(object):
             path = os.path.join(path, part)
         for root, dirs, files in os.walk(path):
             for one_file in fnmatch.filter(files, file_name):
-                return os.path.join(root, one_file)
+                return str(os.path.join(root, one_file))
         return None
 
     @staticmethod
@@ -50,7 +59,7 @@ class Utility(object):
         if path is None:
             Logger.error_abort('Error loading JSON - source schema does not exist')
         try:
-            with open(path, "r", encoding=Constants.UTF8) as text_file:
+            with open(str(path), "r", encoding=Constants.UTF8) as text_file:
                 j_obj = json.load(text_file)
             return j_obj
         except json.decoder.JSONDecodeError as err:
@@ -82,13 +91,13 @@ class Utility(object):
         return os.path.relpath(path, base_path)
 
     @staticmethod
-    def get_target_path(path, top_path, sub_folder=None):
+    def get_target_path(path, top_path, sub_folder=None) -> str:
         rel_path = Utility.get_relative_path(path)
         parts = rel_path.split(os.sep)
         parts[0] = os.path.abspath(os.path.join(Constants.SCHEMA_ROOT, top_path))
         if sub_folder is not None:
             parts[0] = os.path.join(parts[0], sub_folder)
-        return os.path.join(*parts)
+        return str(os.path.join(*parts))
 
     @staticmethod
     def get_authoring_path(name: str, exit_on_error=True) -> Union[str, None]:
@@ -227,3 +236,65 @@ class Utility(object):
                 else:
                     return 0
 
+    @staticmethod
+    def milestone_status() -> bool:
+        if not Constants.MILESTONE_STATE:
+            if os.path.isfile(Constants.MILESTONE_STATE_FILE):
+                state = Utility.load_json(Constants.MILESTONE_STATE_FILE)
+                if Utility.__is_milestone_state_ok(state):
+                    Constants.MILESTONE_STATE = state
+                    Constants.MILESTONE_NEXT_NAME = state[Utility.__MILESTONE_NEXT_NAME]
+                    Constants.MILESTONE_NEXT_TAG = state[Utility.__MILESTONE_NEXT_TAG]
+                    Constants.MILESTONE_LAST_DATE = state[Utility.__MILESTONE_LAST_DATE]
+        return Utility.__is_milestone_state_ok(Constants.MILESTONE_STATE)
+
+    @staticmethod
+    def last_saved_milestone_tag() -> str:
+        if Utility.milestone_status():
+            return Constants.MILESTONE_STATE.get(Utility.__MILESTONE_LAST_TAG, '')
+        return ''
+
+    @staticmethod
+    def __is_milestone_state_ok(state: dict) -> bool:
+        ok = isinstance(state, dict)
+        ok = ok and Utility.__MILESTONE_NEXT_TYPE in state
+        ok = ok and Utility.__MILESTONE_NEXT_NAME in state
+        ok = ok and Utility.__MILESTONE_NEXT_TAG in state
+        ok = ok and Utility.__MILESTONE_LAST_NAME in state
+        ok = ok and Utility.__MILESTONE_LAST_TAG in state
+        ok = ok and Utility.__MILESTONE_LAST_DATE in state
+        return ok
+
+    @staticmethod
+    def save_milestone_status(m_type: str, next_name: str, next_tag: str, last_name: str, last_tag: str, last_date: str):
+        state = {}
+        if isinstance(m_type, str) and m_type:
+            state[Utility.__MILESTONE_NEXT_TYPE] = m_type
+        if isinstance(next_name, str) and next_name:
+            state[Utility.__MILESTONE_NEXT_NAME] = next_name
+        if isinstance(next_tag, str) and next_tag:
+            state[Utility.__MILESTONE_NEXT_TAG] = next_tag
+        if isinstance(last_name, str) and last_name:
+            state[Utility.__MILESTONE_LAST_NAME] = last_name
+        if isinstance(last_tag, str) and last_tag:
+            state[Utility.__MILESTONE_LAST_TAG] = last_tag
+        if isinstance(last_date, str) and last_date:
+            state[Utility.__MILESTONE_LAST_DATE] = last_date
+        if Utility.__is_milestone_state_ok(state):
+            Constants.MILESTONE_STATE = state
+            Utility.save_json(Constants.MILESTONE_STATE, Constants.MILESTONE_STATE_FILE)
+
+    @staticmethod
+    def url_retrieve_file(url: str, target_file_path: str):
+        n = 0
+        msg = ''
+        ssl._create_default_https_context = ssl._create_unverified_context
+        while n < 3:
+            try:
+                request.urlretrieve(url, target_file_path) #, context=ctx, timeout=10)
+                return
+            except Exception as err:
+                msg = str(err)
+                print(f'  Error {msg}, trying again')
+                n += 1
+        Logger.error_abort(f'Error downloading {os.path.basename(target_file_path)}: {str(msg)}.')

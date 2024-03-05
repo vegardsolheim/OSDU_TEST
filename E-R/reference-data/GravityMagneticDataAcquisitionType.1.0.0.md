@@ -9,6 +9,7 @@ The type of gravity and magnetics geophysical data acquired in this survey, for 
 This could be one or several acquisition types that were acquired simultaneously in the same survey.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [GravityMagneticDataAcquisitionType.1.0.0.xlsx](../../ReferenceValues/Published/GravityMagneticDataAcquisitionType.1.0.0.xlsx)

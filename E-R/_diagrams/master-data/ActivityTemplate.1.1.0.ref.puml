@@ -30,7 +30,7 @@ class "ActivityTemplate" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractProjectActivity" <<Abstraction>> {
-CollaborationProject  →  ActivityTemplateID
+BusinessDecision  →  ActivityTemplateID
 ConnectedSourceDataJob  →  ActivityTemplateID
 ConnectedSourceRegistryEntry  →  ActivityTemplateID
 Coring  →  ActivityTemplateID
@@ -41,6 +41,9 @@ Seismic3DInterpretationSet  →  ActivityTemplateID
 SeismicAcquisitionSurvey  →  ActivityTemplateID
 SeismicProcessingProject  →  ActivityTemplateID
 WellActivity  →  ActivityTemplateID
+}
+abstract "AbstractTrigger" <<abstract>> {
+BusinessDecision  →  Triggers[].WorkflowIDs[]
 }
 abstract "AbstractWPCActivity" <<Abstraction>> {
 Activity  →  ActivityTemplateID

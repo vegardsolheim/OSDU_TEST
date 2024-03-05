@@ -32,7 +32,7 @@ package "abstract Entities" as Abstract <<frame>>
 abstract "AbstractProject" <<Abstraction>> {
 ActivityPlan  →  FundsAuthorizations[].CurrencyID
 BHARun  →  FundsAuthorizations[].CurrencyID
-CollaborationProject  →  FundsAuthorizations[].CurrencyID
+BusinessDecision  →  FundsAuthorizations[].CurrencyID
 ConnectedSourceDataJob  →  FundsAuthorizations[].CurrencyID
 ConnectedSourceRegistryEntry  →  FundsAuthorizations[].CurrencyID
 EvaluationPlan  →  FundsAuthorizations[].CurrencyID

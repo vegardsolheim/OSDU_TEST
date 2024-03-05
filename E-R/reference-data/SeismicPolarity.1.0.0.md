@@ -8,6 +8,7 @@
 Seismic polarity describes the appearance of the seismic response to an isolated impedance contrast.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicPolarity:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: SEG
 * Reference value type, governance model: FIXED
 * Reference value workbook [SeismicPolarity.1.0.0.xlsx](../../ReferenceValues/Published/SeismicPolarity.1.0.0.xlsx)

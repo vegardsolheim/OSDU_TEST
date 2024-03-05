@@ -1,9 +1,11 @@
 {
   "AdditiveRole.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Additive_Role"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Additive_Role",
+    "https://ihsmarkit.com/products/oil-gas-reference-materials.html"
   ],
   "AdditiveType.1.0.1": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Additive_Type"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Additive_Type",
+    "https://ihsmarkit.com/products/oil-gas-reference-materials.html"
   ],
   "AgreementType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract_Type"
@@ -25,6 +27,9 @@
   ],
   "CalculationMethodType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Directional_Survey_Compute_Method"
+  ],
+  "CompressionMethodType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Compression_Method"
   ],
   "ConventionalCoreType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Conventional_Core_Type"
@@ -51,13 +56,14 @@
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Image_Lighting_Type"
   ],
   "LaheeClass.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Lahee_Class"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Lahee_Class",
+    "https://www.searchanddiscovery.com/documents/murray/index.htm"
   ],
   "MarkerType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Wellbore_Marker_Type"
   ],
   "ObligationType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname="
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract_Provision_Condition"
   ],
   "OperatingEnvironment.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Operating_Environment"
@@ -68,9 +74,21 @@
   "PerforationGunPhasingType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Perforation_Phase"
   ],
+  "PermeabilityMeasurementType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Permeability_Measurement_Method"
+  ],
+  "PermeabilityMeasurementType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Permeability_Measurement_Method"
+  ],
   "PlayType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Play_Type",
     "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx"
+  ],
+  "PorosityMeasurementType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname= Porosity_Measurement_Method"
+  ],
+  "PorosityMeasurementType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Porosity_Measurement_Method"
   ],
   "ProcessingParameterType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Processing_Parameter_Type"
@@ -78,11 +96,20 @@
   "ProspectType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Prospect_Type"
   ],
+  "ProspectType.1.1.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Prospect_Type"
+  ],
   "QualitativeSpatialAccuracyType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Qualitative_Spatial_Accuracy_Type"
   ],
   "QuantitativeAccuracyBand.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantitative_Accuracy_Band"
+  ],
+  "SampleOrientationType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Sample_Orientation_Type"
+  ],
+  "SampleOrientationType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Sample_Orientation_Type"
   ],
   "SaturationMethodType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Saturation_Method"
@@ -120,6 +147,14 @@
   "VelocityDirectionType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Velocity_Direction_Type"
   ],
+  "VelocityType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Velocity_Type",
+    "https://wiki.seg.org/wiki/Dictionary:Velocity"
+  ],
+  "VelocityType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Velocity_Type",
+    "https://wiki.seg.org/wiki/Dictionary:Velocity"
+  ],
   "VerticalMeasurementPath.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Depth_Measurement_Type"
   ],
@@ -153,6 +188,12 @@
   "WellRole.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Role",
     "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx"
+  ],
+  "WellboreOpeningType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Reservoir_Contact_Type"
+  ],
+  "WellboreOpeningType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Reservoir_Contact_Type"
   ],
   "WellboreReason.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Wellbore_Reason"

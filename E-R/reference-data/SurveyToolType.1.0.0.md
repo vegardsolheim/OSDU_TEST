@@ -8,6 +8,7 @@
 Standardized Type of survey tool used. The content is generally derived from the ISCWSA Set of Generic Tool Codes.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SurveyToolType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M8, tag v0.11.0
 * Governance Authorities: ISCWSA
 * Reference value type, governance model: OPEN
 * Reference value workbook [SurveyToolType.1.0.0.xlsx](../../ReferenceValues/Published/SurveyToolType.1.0.0.xlsx)

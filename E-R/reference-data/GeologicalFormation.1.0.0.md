@@ -8,6 +8,7 @@
 The name given to a body of rock having a consistent set of physical (litho-stratigraphic), temporal (chrono-stratigraphic) or fossil (bio-stratigraphic) characteristics that distinguishes it from adjacent bodies of rock, and which occupies a particular position in the layers of rock in a geographical region.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GeologicalFormation:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [GeologicalFormation.1.0.0.xlsx](../../ReferenceValues/Published/GeologicalFormation.1.0.0.xlsx)
@@ -170,6 +171,7 @@ The name given to a body of rock having a consistent set of physical (litho-stra
 | Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | TargetFormation | one |  |
 | Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | TargetFormation | one |  |
 | Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | TargetFormation | one |  |
+| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | TargetFormation | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

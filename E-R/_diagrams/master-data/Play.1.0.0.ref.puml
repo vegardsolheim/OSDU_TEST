@@ -38,6 +38,7 @@ BHARun  →  GeoContexts[].PlayID
 Basin  →  GeoContexts[].PlayID
 BoundaryFeature  →  GeoContexts[].PlayID
 BusinessAssociate  →  GeoContexts[].PlayID
+BusinessDecision  →  GeoContexts[].PlayID
 CasingDesign  →  GeoContexts[].PlayID
 CollaborationProject  →  GeoContexts[].PlayID
 ConnectedSourceDataJob  →  GeoContexts[].PlayID
@@ -103,14 +104,17 @@ CementJob  →  GeoContexts[].PlayID
 ColumnBasedTable  →  GeoContexts[].PlayID
 DataQuality  →  GeoContexts[].PlayID
 Document  →  GeoContexts[].PlayID
+DowntimeEvent  →  GeoContexts[].PlayID
 EarthModelInterpretation  →  GeoContexts[].PlayID
 FaultInterpretation  →  GeoContexts[].PlayID
 FaultSystem  →  GeoContexts[].PlayID
+FlowTest  →  GeoContexts[].PlayID
 FluidBoundaryInterpretation  →  GeoContexts[].PlayID
 FormationIntegrityTest  →  GeoContexts[].PlayID
 GenericImage  →  GeoContexts[].PlayID
 GenericProperty  →  GeoContexts[].PlayID
 GenericRepresentation  →  GeoContexts[].PlayID
+GeoLabelSet  →  GeoContexts[].PlayID
 GeoReferencedImage  →  GeoContexts[].PlayID
 GeobodyBoundaryInterpretation  →  GeoContexts[].PlayID
 GeobodyInterpretation  →  GeoContexts[].PlayID
@@ -129,6 +133,7 @@ PPFGDataset  →  GeoContexts[].PlayID
 PersistedCollection  →  GeoContexts[].PlayID
 PlannedLithology  →  GeoContexts[].PlayID
 ProcessedInSAR  →  GeoContexts[].PlayID
+ProductionValues  →  GeoContexts[].PlayID
 ReservoirCompartmentInterpretation  →  GeoContexts[].PlayID
 ReservoirEstimatedVolumes  →  GeoContexts[].PlayID
 ReservoirModelScenario  →  GeoContexts[].PlayID
@@ -165,6 +170,7 @@ VelocityModeling  →  GeoContexts[].PlayID
 VoidageGroupInterpretation  →  GeoContexts[].PlayID
 WellFluidsReport  →  GeoContexts[].PlayID
 WellLog  →  GeoContexts[].PlayID
+WellMAASP  →  GeoContexts[].PlayID
 WellOperationsReport  →  GeoContexts[].PlayID
 WellboreIntervalSet  →  GeoContexts[].PlayID
 WellboreMarkerSet  →  GeoContexts[].PlayID

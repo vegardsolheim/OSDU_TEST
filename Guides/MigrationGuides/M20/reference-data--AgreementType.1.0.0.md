@@ -102,7 +102,6 @@ Changes between [osdu:wks:reference-data--AgreementType:1.0.0](../../../E-R/refe
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook AgreementType.1.0.0.xlsx](../../../ReferenceValues/Published/AgreementType.1.0.0.xlsx)
 * [Manifest record AgreementType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/AgreementType.1.0.0.json)
 
 [Back to TOC](#TOC)

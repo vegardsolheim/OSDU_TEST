@@ -2,6 +2,7 @@ import os
 from typing import Tuple, Union
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
+from Scripts.PPDMLists import PPDMLists
 from Scripts.EntityDependencies import EntityDependencies
 
 
@@ -24,6 +25,8 @@ class ReferenceDataOrphanCheck(object):
                                        search_expression=f'*{Constants.EXCEL_EXTENSION}')
         workbooks.extend(Utility.find_files(['Published'], Constants.REFERENCE_VALUES_REPO,
                                             search_expression=f'*{Constants.EXCEL_EXTENSION}'))
+        for list in PPDMLists.ppdm_list_info_dict().values():
+            workbooks.append(list.path)
         self.workbooks = workbooks
         self.reference_schemas = self.__get_reference_schemas()
         self.merged_manifests = self.__get_merged_manifests()
@@ -36,8 +39,8 @@ class ReferenceDataOrphanCheck(object):
 
     def analyse(self) -> list:
         lines = []
-        unique_manifests, duplicate_manifests = self.__get_duplicates(self.manifests)
-        unique_workbooks, duplicate_workbooks = self.__get_duplicates(self.workbooks)
+        _, duplicate_manifests = self.__get_duplicates(self.manifests)
+        _, duplicate_workbooks = self.__get_duplicates(self.workbooks)
         all_entities = {}
         for entity in self.reference_schemas:
             findings = all_entities.get(entity, {})
@@ -123,6 +126,8 @@ class ReferenceDataOrphanCheck(object):
             reference_data = dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE and \
                              ReferenceDataOrphanCheck.__is_reference_type(dep)
             is_active = dep.get(Constants.SUPERSEDED_BY) is None or dep.get(Constants.SUPERSEDED_BY) == entity
+            if dep.get(EntityDependencies.ENTITY_NAME, '') in Constants.REFERENCE_DATA_WITHOUT_VALUES:
+                continue
             if reference_data and is_active:
                 entities.append(entity.split(Constants.SEPARATOR_UNESCAPED)[-1])
         return entities

@@ -319,7 +319,7 @@
     ],
     "Remark": "Example Remark",
     "ObjectiveType": "namespace:reference-data--ObjectiveType:Stacking:",
-    "VelocityType": "namespace:reference-data--VelocityType:RMS:",
+    "VelocityType": "namespace:reference-data--VelocityType:Apparent:",
     "VelocityDirectionType": "namespace:reference-data--VelocityDirectionType:DipAzimuth:",
     "AnisotropyType": "namespace:reference-data--AnisotropyType:Isotropic:",
     "DimensionType": "namespace:reference-data--DimensionType:1D:",

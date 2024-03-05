@@ -8,6 +8,7 @@
 The vendor product name of the Cementing Fluid.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementFluidProductName:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [CementFluidProductName.1.0.0.xlsx](../../ReferenceValues/Published/CementFluidProductName.1.0.0.xlsx)

@@ -8,6 +8,7 @@
 The Method used to calculate or measure bottomhole pressure during perforation job.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--BottomHolePressureType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M13, tag v0.16.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [BottomHolePressureType.1.0.0.xlsx](../../ReferenceValues/Published/BottomHolePressureType.1.0.0.xlsx)

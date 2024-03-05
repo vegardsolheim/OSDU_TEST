@@ -7,6 +7,7 @@ from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
 from Scripts.EntityDependencies import EntityDependencies
+from Scripts.CommunityRepo import CommunityRepo
 
 
 class MigrationGuideInventory(object):
@@ -133,16 +134,26 @@ class MigrationGuideInventory(object):
             self.__add_to_readme_to_dictionary(to_kind, kinds_n_md)
 
     def __add_to_readme_to_dictionary(self, to_kind: str, kinds_n_md: Union[dict, None]):
-        lst = self.kinds.get(to_kind, [])
-        lst.append(kinds_n_md)
-        self.kinds[to_kind] = lst
+        list_of_migrations = self.kinds.get(to_kind, [])
+        list_of_migrations.append(kinds_n_md)
+        if len(list_of_migrations) > 1:  # we need to sort by Milestone number, bluntly by the migration guide file name
+            temp_dict = {}
+            for item in list_of_migrations:
+                k = item.get(self.MIGRATION_MD, 'None')
+                temp_dict[k] = item
+            list_of_migrations = []
+            for k in sorted(temp_dict.keys()):
+                list_of_migrations.append(temp_dict[k])
+        self.kinds[to_kind] = list_of_migrations
 
     @staticmethod
-    def __milestone_from_md(path: str) -> int:
+    def __milestone_from_md(path: str) -> Union[int, float]:
         dir_name = os.path.dirname(path)
         while dir_name:
             base_name = os.path.basename(dir_name)
             if base_name.startswith('M') and base_name[-1].isdigit():
+                if '.' in base_name:
+                    return float(base_name[1:])
                 return int(base_name[1:])
             if dir_name == os.path.dirname(dir_name):
                 return -1
@@ -156,6 +167,9 @@ class MigrationGuideInventory(object):
                 m_info = migration_infos[-1]  # only interested in the last one
                 kind_fr = m_info.get(MigrationGuideInventory.FROM_SCHEMA, 'from kind error')
                 kind_to = m_info.get(MigrationGuideInventory.TO_SCHEMA, 'to kind error')
+                new_in_milestone = CommunityRepo.new_in_current_milestone(kind_to)
+                if not new_in_milestone and Constants.REFERENCE_DATA_GROUP_TYPE in kind_to:
+                    kind_fr = kind_to  # reference-data content change
                 msg = MigrationGuideInventory.__check_group_type_migration(kind_fr, kind_to)
                 return f'Content change in {kind_fr}' \
                     if kind_fr == kind_to and Constants.REFERENCE_DATA_GROUP_TYPE in kind_fr \

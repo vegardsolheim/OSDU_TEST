@@ -8,6 +8,7 @@
 Provide additional details on which industrial/lab method used to conduct the sample preparation.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SamplePreparationMethod:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SamplePreparationMethod.1.0.0.xlsx](../../ReferenceValues/Published/SamplePreparationMethod.1.0.0.xlsx)
@@ -165,6 +166,7 @@ Provide additional details on which industrial/lab method used to conduct the sa
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SamplePreparation[].SamplePreparationMethodID | many (as array) |  |
+| Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SamplePreparation[].SamplePreparationMethodID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

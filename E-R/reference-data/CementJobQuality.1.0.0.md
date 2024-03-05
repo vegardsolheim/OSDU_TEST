@@ -8,6 +8,7 @@
 Cement Job Quality Assessment - A post-job assessment of the quality of the cement job (open assessment method).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CementJobQuality:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [CementJobQuality.1.0.0.xlsx](../../ReferenceValues/Published/CementJobQuality.1.0.0.xlsx)

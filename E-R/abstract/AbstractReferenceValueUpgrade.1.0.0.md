@@ -8,6 +8,7 @@
 Schema for reference-value upgrade usages and value look-up tables.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractReferenceValueUpgrade:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M15, tag v0.18.1
 * Link to &rarr; Proposal workbook [AbstractReferenceValueUpgrade.1.0.0.xlsx](../../Proposals/abstract/AbstractReferenceValueUpgrade.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractReferenceValueUpgrade.1.0.0.json](../../Authoring/abstract/AbstractReferenceValueUpgrade.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractReferenceValueUpgrade.1.0.0.json](../../Generated/abstract/AbstractReferenceValueUpgrade.1.0.0.json)

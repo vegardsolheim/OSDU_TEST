@@ -8,9 +8,9 @@
 A general description of the technical or operational reason for drilling a wellbore.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellboreReason:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellboreReason.1.0.1.xlsx](../../ReferenceValues/Published/WellboreReason.1.0.1.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--WellboreReason:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--WellboreReason.1.0.1.md)
 * **Migration Guide (M18)** [`osdu:wks:reference-data--WellboreReason:1.0.0` &rarr; `osdu:wks:reference-data--WellboreReason:1.0.1`](../../Guides/MigrationGuides/M18/WellboreReason.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellboreReason.1.0.1.xlsx](../../Proposals/reference-data/schema-WellboreReason.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -132,30 +132,29 @@ A general description of the technical or operational reason for drilling a well
 
 # Reference Values for WellboreReason.1.0.1
 
-* Status: Published
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Wellbore Reason**"
   * [PPDM Association "Wellbore_Reason" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Wellbore_Reason)
 * The table below shows all 14 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellboreReason](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreReason.1.0.1.json).
-* Link to the reference value workbook for &rarr; [WellboreReason.1.0.1.xlsx](../../ReferenceValues/Published/WellboreReason.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellboreReason:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|AccidentalSidetrack|AccidentalSidetrack|Accidental sidetrack|-|Wellbore was accidentally drilled from parent wellbore - unintentional sidetrack|PPDM Association|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
-|Bypass|Bypass|Bypass|-|Recover the original trajectory|PPDM Association|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
-|CollisionRisk|CollisionRisk|Collision risk|-|Wellbore drilled to address anti-collision risk of previous wellbore. Redirected to avoid collision with an existing wellbore.|PPDM Association|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
-|DeviationControl|DeviationControl|Deviation control|-|Wellbore constructed to resolve wellbore trajectory problem e.g. off plan|PPDM Association|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
-|HoleCondition|HoleCondition|Hole condition|-|Wellbore constructed due to hole condition issues in previous wellbore|PPDM Association|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
-|LateralLeg|LateralLeg|Lateral Leg|-|Wellbore constructed as a leg in a multi-lateral well|PPDM Association|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
-|LocatorHole|LocatorHole|Locator hole|-|Wellbore drilled as subsurface locator|PPDM Association|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
-|MainWellbore|MainWellbore|Main wellbore|-|Initial Wellbore planned for the Well|PPDM Association|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
-|NewTarget|NewTarget|New target|-|Wellbore constructed to drill to changed/new subsurface target location|PPDM Association|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
-|PilotHole|PilotHole|Pilot Hole|-|Wellbore drilled as a small diameter pilot hole|PPDM Association|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
-|ProgramChange|ProgramChange|Program change|-|Wellbore constructed due to change in well programme|PPDM Association|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Programme&nbsp;change",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
-|Respud|Respud|Respud|-|Initial wellbore for re-spudded well e.g. previous well lost due to surface hole problem|PPDM Association|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|-|
-|SidetrackDueToFish|SidetrackDueToFish|Sidetrack due to fish|-|Wellbore drilled due to previous wellbore being lost due to equipment left in hole.|PPDM Association|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Bypass&nbsp;due&nbsp;to&nbsp;fish",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
-|Unspecified|Unspecified|Unspecified|-|Reason for Wellbore not known|PPDM Association|Workbook ReferenceValues/Published/WellboreReason.1.0.1.xlsx; commit SHA a9dc71fb.|2023-04-22T08:51:00+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Unknown",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|AccidentalSidetrack|AccidentalSidetrack|Accidental sidetrack|-|Wellbore was accidentally drilled from parent wellbore - unintentional sidetrack|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:21:07+00:00|-|
+|Bypass|Bypass|Bypass|-|Recover the original trajectory|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:21:07+00:00|-|
+|CollisionRisk|CollisionRisk|Collision risk|-|Wellbore drilled to address anti-collision risk of previous wellbore. Redirected to avoid collision with an existing wellbore.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:21:07+00:00|-|
+|DeviationControl|DeviationControl|Deviation control|-|Wellbore constructed to resolve wellbore trajectory problem e.g. off plan|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:21:07+00:00|-|
+|HoleCondition|HoleCondition|Hole condition|-|Wellbore constructed due to hole condition issues in previous wellbore|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:21:07+00:00|-|
+|LateralLeg|LateralLeg|Lateral Leg|-|Wellbore constructed as a leg in a multi-lateral well|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:21:07+00:00|-|
+|LocatorHole|LocatorHole|Locator hole|-|Wellbore drilled as subsurface locator|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:21:07+00:00|-|
+|MainWellbore|MainWellbore|Main wellbore|-|Initial Wellbore planned for the Well|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:21:07+00:00|-|
+|NewTarget|NewTarget|New target|-|Wellbore constructed to drill to changed/new subsurface target location|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:21:07+00:00|-|
+|PilotHole|PilotHole|Pilot Hole|-|Wellbore drilled as a small diameter pilot hole|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:21:07+00:00|-|
+|ProgramChange|ProgramChange|Program change|-|Wellbore constructed due to change in well programme|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:21:07+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Programme&nbsp;change",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|Respud|Respud|Respud|-|Initial wellbore for re-spudded well e.g. previous well lost due to surface hole problem|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:21:07+00:00|-|
+|SidetrackDueToFish|SidetrackDueToFish|Sidetrack due to fish|-|Wellbore drilled due to previous wellbore being lost due to equipment left in hole.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:21:07+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Bypass&nbsp;due&nbsp;to&nbsp;fish",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|Unspecified|Unspecified|Unspecified|-|Reason for Wellbore not known|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:21:07+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Unknown",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -181,6 +180,7 @@ A general description of the technical or operational reason for drilling a well
 | Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | WellboreReasonID | one |  |
 | Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | WellboreReasonID | one |  |
 | Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | WellboreReasonID | one |  |
+| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | WellboreReasonID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

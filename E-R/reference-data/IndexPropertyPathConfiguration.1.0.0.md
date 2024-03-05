@@ -8,6 +8,7 @@
 IndexPropertyPathConfiguration contains the de-normalization configuration settings for the Search index. The record id contains the kind so that there is a unique relationship between the kind and the kind's index extensions.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; Proposal workbook [schema-IndexPropertyPathConfiguration.1.0.0.xlsx](../../Proposals/reference-data/schema-IndexPropertyPathConfiguration.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

@@ -12,6 +12,7 @@ Conditions often have to do with regulatory compliance, environmental stewardshi
 Failure to comply with license conditions can result in fines or other penalties, and license suspension or even revocation.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWellLicenseCondition:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M22, tag v0.25.1
 * Link to &rarr; Proposal workbook [AbstractWellLicenseCondition.1.0.0.xlsx](../../Proposals/abstract/AbstractWellLicenseCondition.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractWellLicenseCondition.1.0.0.json](../../Authoring/abstract/AbstractWellLicenseCondition.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractWellLicenseCondition.1.0.0.json](../../Generated/abstract/AbstractWellLicenseCondition.1.0.0.json)

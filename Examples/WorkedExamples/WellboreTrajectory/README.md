@@ -1,11 +1,14 @@
+<a name="TOC"><b>Table of Contents</b></a>
+
+[[_TOC_]]
+
 # Trajectory Usage
 
 This usage guide describes a typical enrichment from raw and sometimes incomplete data to a wellbore trajectory
 consumable by downstream, high level apps.
 
-## `work-product-component--WellboreTrajectory:1.1.0`
+## `work-product-component--WellboreTrajectory:1.*`
 
-[[_TOC_]]
 
 ## Context, Data Source
 
@@ -94,11 +97,12 @@ Further 'columns' which are not associated with TrajectoryStationPropertyType ca
 demonstrated ([here](work-product-component/WellboreTrajectory.8816.raw.1.json#L51)).
 
 ## Completing the Trajectory
+
 ### Workflow
 
 1. Using [WellboreTrajectory.8816.1.raw](work-product-component/WellboreTrajectory.8816.raw.1.json), navigate
    via `data.WellboreID` to the [Wellbore.8816](master-data/Wellbore.8816.1.json)
-1. Complete the `VerticalMeasurement` reference by hunting context - worst case - by guessing or assuming that the
+2. Complete the `VerticalMeasurement` reference by hunting context - worst case - by guessing or assuming that the
    Wellbore's `data.DefaultVerticalMeasurementID` can be used. In this example nothing better is available as the
    well-reference point or zero depth point from the CSV file - the VerticalMeasurement is taken from the "
    Measured_From" in the parent Wellbore and de-normalized in an updated version
@@ -107,9 +111,9 @@ demonstrated ([here](work-product-component/WellboreTrajectory.8816.raw.1.json#L
    like here in [WellboreTrajectory.8816.raw.3](work-product-component/WellboreTrajectory.8816.raw.3.json#L32), 
    however, forcing every consumer to 
    hunt the Wellbore parent to get to the elevation value.
-1. Navigate via `data.WellID` to [Well.8816](master-data/Well.8816.1.json) to find the surface location
+3. Navigate via `data.WellID` to [Well.8816](master-data/Well.8816.1.json) to find the surface location
    in `data.SpatialLocation.AsIngestedCoordinates`.
-1. Convert the surface location into the CRS context of the CSV document. For this operation
+4. Convert the surface location into the CRS context of the CSV document. For this operation
    the source CRS is taken from the `AbstractAnyCrsFeatureCollection` in Well 
    `data.SpatialLocation.AsIngestedCoordinates` ([here](./master-data/Well.8816.2.json#L35)).
    The `toCRS` is derived from 
@@ -121,7 +125,7 @@ demonstrated ([here](work-product-component/WellboreTrajectory.8816.raw.1.json#L
       EPSG:23095.
    1. The [response](./crs_operations/wrp_23031001_to_23095001_response.json) delivers the horizontal
       component of the reference position.
-1. With this the zero depth point can be constructed, which is vital for the 
+5. With this the zero depth point can be constructed, which is vital for the 
    trajectory computation: </br>
 `  "referencePoint": {` </br>
 `    "x": 488817.3086979347,` </br>
@@ -132,14 +136,14 @@ demonstrated ([here](work-product-component/WellboreTrajectory.8816.raw.1.json#L
    'trajectory stations' are composed into the 
    [request to the CRS converter](./crs_operations/convert_trajectory_request.json) 
    `crs-converter/v1/convertTrajectory`    
-1. The [response](./crs_operations/convert_trajectory_response.json) delivers a 
+6. The [response](./crs_operations/convert_trajectory_response.json) delivers a 
    geo-referenced 3D-trajectory, which can also be placed on the normalized 
    WGS 84 world map.
-1. This result is reformatted into a new, enriched 
+7. This result is reformatted into a new, enriched 
    [CSV document](./datasets/8816.completed.csv). It now contains a number of additional 
    columns and values of more universal use, e.g. `azimuthTN` and _WGS 84_ coordinates
    `wgs84Latitude` and `wgs84Longitude`.
-1. The above two _WGS 84_ coordinates allow the creation of a combined
+8. The above two _WGS 84_ coordinates allow the creation of a combined
    well surface position and trajectory map path, which can be registered as an artefact 
    to the completed trajectory work product component. The GeoJSON file is presented
    [here](./datasets/8816.completed.geojson.json).
@@ -153,31 +157,31 @@ The GeoJSON artefact can be viewed in standard viewers, e.g. http://geojson.io/:
 Now the construction of the completed WellboreTrajectory remains.
 1. Register [8816.completed.csv](./datasets/8816.completed.csv) as dataset 
    [dataset--File.Generic.CSV](./datasets/File.Generic.CSV.8816.completed.json).
-1. Register [8816.completed.geojson.json](./datasets/8816.completed.geojson.json) as dataset
+2. Register [8816.completed.geojson.json](./datasets/8816.completed.geojson.json) as dataset
    [dataset--File.GeoJSON](./datasets/File.Generic.GeoJSON.8816.completed.json), 
    which will become an artefact.
-1. Register [8816](./datasets/8816.completed.geojson.3d.json) as dataset
+3. Register [8816](./datasets/8816.completed.geojson.3d.json) as dataset
    [dataset--File.GeoJSON](./datasets/File.Generic.GeoJSON.8816.completed.3d.json),
    which will also become an artefact
-1. Register the 
+4. Register the 
    [completed WellboreTrajectory record](./work-product-component/WellboreTrajectory.8816.completed.json).
    1. Establish the [lineage](./work-product-component/WellboreTrajectory.8816.completed.json#L30) 
       to the raw record in 
       1. LineageAssertions to the raw trajectory as direct lineage, as well as 
-      1. as 'legal dependency' in `"ancestry": {"parents": ["..."]}` 
+      2. as 'legal dependency' in `"ancestry": {"parents": ["..."]}` 
          [here](./work-product-component/WellboreTrajectory.8816.completed.json#L21)
-      1. Establish the lineage to the parent Well as reference since this record delivered the surface location.
-      1. Establish the lineage to the parent Wellbore as reference since this record delivered the 
+      3. Establish the lineage to the parent Well as reference since this record delivered the surface location.
+      4. Establish the lineage to the parent Wellbore as reference since this record delivered the 
          vertical reference to derive the zero depth point.
-   1. Record the dataset relationship to 
+   2. Record the dataset relationship to 
       [dataset--File.Generic.CSV](./datasets/File.Generic.CSV.8816.completed.json) in the
       [Datasets[] array](./work-product-component/WellboreTrajectory.8816.completed.json#L44)
-   1. Record the [Artefacts](./work-product-component/WellboreTrajectory.8816.completed.json#L47) 
+   3. Record the [Artefacts](./work-product-component/WellboreTrajectory.8816.completed.json#L47) 
       and link to the GeoJSON datasets [dataset--File.Generic.GeoJSON 2D](./datasets/File.Generic.GeoJSON.8816.completed.json) and
       [dataset--File.Generic.GeoJSON 3D](./datasets/File.Generic.GeoJSON.8816.completed.3d.json) 
-   1. Advertise the `AvailableTrajectoryStationProperties[]`, which are available via the Wellbore DMS in the 
+   4. Advertise the `AvailableTrajectoryStationProperties[]`, which are available via the Wellbore DMS in the 
       [AvailableTrajectoryStationProperties array](./work-product-component/WellboreTrajectory.8816.completed.json#L72)   
-   1. Record the `OperationsApplied` 
+   5. Record the `OperationsApplied` 
       [here](./work-product-component/WellboreTrajectory.8816.completed.json#L183) as delivered 
       in the [trajectory computation response](./crs_operations/convert_trajectory_response.json#L2116)
 
@@ -189,34 +193,34 @@ record is presented [here](./work-product-component/WorkProduct.8816.trj.json).
 
 With the completed trajectory ready the Wellbore record can be enriched by adding 
 1. the landing point (last station of the trajectory), and
-1. record the new WellboreTrajectory as `DefinitiveTrajectoryID`.
+2. record the new WellboreTrajectory as `DefinitiveTrajectoryID`.
 
 ### Adding the `ProjectedBottomHoleLocation`
+
 1. Extract the last point of the trajectory as the landing point or TD.
-1. The trajectory, however, used EPSG:23095, while the Well used 
+2. The trajectory, however, used EPSG:23095, while the Well used 
    EPSG:23031. To stay consistent the TD position is to be converted from EPSG:23095 &rarr; EPSG:23031. 
    The [request](./crs_operations/landing_23095001_to_23031001_request.json) to the CRS converter 
    service leads to this [response](./crs_operations/landing_23095001_to_23031001_response.json).
    The result is placed in 
    [data.ProjectedBottomHoleLocation.AsIngestedCoordinates](./master-data/Wellbore.8816.2.json#L108)
-1. The [data.ProjectedBottomHoleLocation.Wgs84Coordinates](./master-data/Wellbore.8816.2.json#127) 
+3. The [data.ProjectedBottomHoleLocation.Wgs84Coordinates](./master-data/Wellbore.8816.2.json#127) 
    can be taken from the completed WellboreTrajectory CSV. 
-1. Record the `OperationsApplied` - including the EPSG:23095 &rarr; EPSG:23031, together with the 
+4. Record the `OperationsApplied` - including the EPSG:23095 &rarr; EPSG:23031, together with the 
    _WGS 84_ transformation [here](./master-data/Wellbore.8816.2.json#L144).
    
 ### Set the `DefinitiveTrajectoryID`
+
 1. Set the `id` if the completed WellboreTrajectory work-product-component to as the
    [DefinitiveTrajectoryID](./master-data/Wellbore.8816.2.json#L151) relationship.
-   
-
 
 ## Example Records Summary
 
 1. Well and Wellbore records are located in the
    [master-data](./master-data) folder.
-1. The WellboreTrajectory records are located in the
+2. The WellboreTrajectory records are located in the
    [work-product-component](./work-product-component) folder.
-1. Datasets are located in the [datasets](./datasets) folder, including records and csv files.
-1. The relevant CRS definitions are organised as
+3. Datasets are located in the [datasets](./datasets) folder, including records and csv files.
+4. The relevant CRS definitions are organised as
    `osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0` in the
    [geomatics](./geomatics) folder.

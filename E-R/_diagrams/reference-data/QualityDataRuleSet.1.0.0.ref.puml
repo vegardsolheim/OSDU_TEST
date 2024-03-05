@@ -49,6 +49,8 @@ BoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSet
 BoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 BusinessAssociate  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 BusinessAssociate  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+BusinessDecision  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+BusinessDecision  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 CasingDesign  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 CollaborationProject  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
@@ -177,12 +179,16 @@ DataQuality  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 DataQuality  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 Document  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 Document  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+DowntimeEvent  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+DowntimeEvent  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 EarthModelInterpretation  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 EarthModelInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 FaultInterpretation  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 FaultInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 FaultSystem  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 FaultSystem  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+FlowTest  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+FlowTest  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 FluidBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 FluidBoundaryInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 FormationIntegrityTest  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
@@ -193,6 +199,8 @@ GenericProperty  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSet
 GenericProperty  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 GenericRepresentation  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 GenericRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+GeoLabelSet  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+GeoLabelSet  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 GeoReferencedImage  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 GeoReferencedImage  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 GeobodyBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
@@ -229,6 +237,8 @@ PlannedLithology  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSe
 PlannedLithology  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 ProcessedInSAR  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 ProcessedInSAR  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+ProductionValues  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+ProductionValues  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 ReservoirEstimatedVolumes  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
@@ -301,6 +311,8 @@ WellFluidsReport  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSe
 WellFluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 WellLog  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 WellLog  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
+WellMAASP  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
+WellMAASP  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID
 WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID
 WellboreIntervalSet  →  TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID

@@ -8,9 +8,9 @@
 Outcome [Well Business Intention Outcome] is the result of attempting to accomplish the Business Intention [Well Business Intention].
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellBusinessIntentionOutcome:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellBusinessIntentionOutcome.1.0.0.xlsx](../../ReferenceValues/Published/WellBusinessIntentionOutcome.1.0.0.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--WellBusinessIntentionOutcome:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--WellBusinessIntentionOutcome.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellBusinessIntentionOutcome.1.0.0.xlsx](../../Proposals/reference-data/schema-WellBusinessIntentionOutcome.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellBusinessIntentionOutcome.1.0.0.json](../../Authoring/reference-data/WellBusinessIntentionOutcome.1.0.0.json)
@@ -130,19 +130,18 @@ Outcome [Well Business Intention Outcome] is the result of attempting to accompl
 
 # Reference Values for WellBusinessIntentionOutcome.1.0.0
 
-* Status: Published
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Outcome**", PPDM Alias/Alternate Name "**Well Business Intention Outcome**", PPDM List Name "**Well Outcome**", PPDM Table Name "**R_WELL_STATUS**"
   * [PPDM Association "Well_Outcome" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Outcome)
   * [PPDM Association "Well_Status_Classification" URL _(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellBusinessIntentionOutcome](../../ReferenceValues/Manifests/reference-data/OPEN/WellBusinessIntentionOutcome.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WellBusinessIntentionOutcome.1.0.0.xlsx](../../ReferenceValues/Published/WellBusinessIntentionOutcome.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellBusinessIntentionOutcome:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Achieved|Achieved|Achieved|-|An Outcome of Achieved means that the Business Intention was accomplished.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook ReferenceValues/Published/WellBusinessIntentionOutcome.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
-|Unachieved|Unachieved|Unachieved|-|An Outcome of Unachieved means that the Business Intention was not accomplished.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook ReferenceValues/Published/WellBusinessIntentionOutcome.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
+|Achieved|Achieved|Achieved|-|An Outcome of Achieved means that the Business Intention was accomplished.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:58:59+00:00|
+|Unachieved|Unachieved|Unachieved|-|An Outcome of Unachieved means that the Business Intention was not accomplished.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:58:59+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -174,6 +173,7 @@ Outcome [Well Business Intention Outcome] is the result of attempting to accompl
 | Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | OutcomeID | one |  |
 | Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | OutcomeID | one |  |
 | Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | OutcomeID | one |  |
+| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | OutcomeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

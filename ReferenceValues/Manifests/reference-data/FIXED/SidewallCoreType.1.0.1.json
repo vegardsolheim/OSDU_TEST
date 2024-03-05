@@ -32,8 +32,8 @@
         "Code": "Percussion",
         "Description": "A hollow, retrievable, cylindrical bullet is shot into the borehole wall and retrieved with the rock sample inside.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx; commit SHA 0f29e223.",
-        "CommitDate": "2023-02-03T13:18:21+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -67,8 +67,8 @@
         "Code": "Rotary",
         "Description": "A diamond-tipped drill cuts a plug from the borehole wall. The drill and sample are retracted into the body of the tool.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx; commit SHA 0f29e223.",
-        "CommitDate": "2023-02-03T13:18:21+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -95,8 +95,8 @@
         "Code": "Pressurized",
         "Description": "A rotary sidewall core brought to surface at reservoir pressure.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx; commit SHA 0f29e223.",
-        "CommitDate": "2023-02-03T13:18:21+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -131,8 +131,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"Percussion\" with Name=\"Percussion\" instead. Cylindrical sidewall core acquired using a wireline logging tool.  Cores are explosively cut and thus generally more damaged.  Cores are typically up to 4.5cm long and 2.5cm wide.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx; commit SHA 0f29e223.",
-        "CommitDate": "2023-02-03T13:18:21+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     },
     {
@@ -160,8 +160,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"Rotary\" with Name=\"Rotary\" instead. Cylindrical sidewall core acquired using a wireline logging tool.  Cores are mechanically extracted and thus generally less damaged.  Cores are typically up to 5cm long and 2.5cm wide.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx; commit SHA 0f29e223.",
-        "CommitDate": "2023-02-03T13:18:21+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-12-15T22:25:43+00:00"
       }
     }
   ]

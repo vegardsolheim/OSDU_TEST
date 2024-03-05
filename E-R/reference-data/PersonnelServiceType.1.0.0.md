@@ -8,6 +8,7 @@
 Type of drilling service that a person can perform
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PersonnelServiceType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Reference value workbook [PersonnelServiceType.1.0.0.xlsx](../../ReferenceValues/Published/PersonnelServiceType.1.0.0.xlsx)

@@ -8,6 +8,7 @@
 Describes the level of processing each PPFG curve went through
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PPFGCurveProcessingType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [PPFGCurveProcessingType.1.0.0.xlsx](../../ReferenceValues/Published/PPFGCurveProcessingType.1.0.0.xlsx)

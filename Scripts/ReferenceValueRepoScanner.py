@@ -5,6 +5,7 @@ from typing import Tuple, Union
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
+from Scripts.PPDMLists import PPDMLists, PPDMList
 
 
 class ReferenceValueRepoScanner(object):
@@ -42,8 +43,13 @@ class ReferenceValueRepoScanner(object):
         if entity in self.books and entity in self.manifests:
             book_path = self.books[entity]
             manifest_path = self.manifests[entity]
-            state = os.path.basename( os.path.dirname(book_path))
-            governance = os.path.basename( os.path.dirname(manifest_path))
+            state = os.path.basename(os.path.dirname(book_path))
+            governance = os.path.basename(os.path.dirname(manifest_path))
+        elif entity in self.manifests:
+            governance = os.path.basename(os.path.dirname(self.manifests[entity]))
+            if _ := PPDMLists.ppdm_list_info_dict().get(entity):
+                state = 'Published by PPDM'
+                governance += ', governed by PPDM'
         return state, governance
 
     def find_latest_manifest_version(self, entity: str) -> Union[str, None]:

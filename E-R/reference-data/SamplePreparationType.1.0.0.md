@@ -8,6 +8,7 @@
 Provides extra details on any processes applied after the sample has been acquired.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SamplePreparationType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SamplePreparationType.1.0.0.xlsx](../../ReferenceValues/Published/SamplePreparationType.1.0.0.xlsx)
@@ -180,6 +181,7 @@ Provides extra details on any processes applied after the sample has been acquir
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SamplePreparation[].SamplePreparationTypeID | many (as array) |  |
+| Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SamplePreparation[].SamplePreparationTypeID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -8,6 +8,7 @@
 Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularComponentType:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [TubularComponentType.1.1.0.xlsx](../../ReferenceValues/Published/TubularComponentType.1.1.0.xlsx)
@@ -269,6 +270,7 @@ Specifies the types of components that can be used in a tubular string. These ar
 | Referred to by | [TubularComponent.1.2.0](../work-product-component/TubularComponent.1.2.0.md) | TubularComponentTypeID | one |  |
 | Referred to by | [TubularComponent.1.3.0](../work-product-component/TubularComponent.1.3.0.md) | TubularComponentTypeID | one |  |
 | Referred to by | [TubularComponent.2.0.0](../master-data/TubularComponent.2.0.0.md) | TubularComponentTypeID | one |  |
+| Referred to by | [TubularComponent.2.1.0](../master-data/TubularComponent.2.1.0.md) | TubularComponentTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

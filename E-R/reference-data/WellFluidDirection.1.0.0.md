@@ -8,9 +8,9 @@
 Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead stream. The facet value can change over the life of the well.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellFluidDirection:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellFluidDirection.1.0.0.xlsx](../../ReferenceValues/Published/WellFluidDirection.1.0.0.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--WellFluidDirection:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--WellFluidDirection.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellFluidDirection.1.0.0.xlsx](../../Proposals/reference-data/schema-WellFluidDirection.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellFluidDirection.1.0.0.json](../../Authoring/reference-data/WellFluidDirection.1.0.0.json)
@@ -130,21 +130,20 @@ Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead str
 
 # Reference Values for WellFluidDirection.1.0.0
 
-* Status: Published
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Fluid Direction**", PPDM List Name "**Well Fluid Direction**", PPDM Table Name "**R_WELL_STATUS**"
   * [PPDM Association "Well_Fluid_Direction" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Fluid_Direction)
   * [PPDM Association "Well_Status_Classification" URL _(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellFluidDirection](../../ReferenceValues/Manifests/reference-data/OPEN/WellFluidDirection.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WellFluidDirection.1.0.0.xlsx](../../ReferenceValues/Published/WellFluidDirection.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellFluidDirection:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|DualFlow|DualFlow|Dual flow|-|A Dual Flow Fluid Direction indicates that the well is capable of both inflow and outflow, either simultaneously or cyclically.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook ReferenceValues/Published/WellFluidDirection.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
-|Inflow|Inflow|Inflow|-|The Inflow Fluid Direction indicates that fluids from the surface are moved downhole.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook ReferenceValues/Published/WellFluidDirection.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
-|Outflow|Outflow|Outflow|-|The Outflow Fluid Direction indicates that fluids from downhole are moved to the surface.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook ReferenceValues/Published/WellFluidDirection.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
-|Static|Static|Static|-|A Static Fluid Direction indicates that there is no movement of fluids.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook ReferenceValues/Published/WellFluidDirection.1.0.0.xlsx; commit SHA f79b8194.|2023-02-05T17:48:53+00:00|
+|DualFlow|DualFlow|Dual flow|-|A Dual Flow Fluid Direction indicates that the well is capable of both inflow and outflow, either simultaneously or cyclically.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:01:42+00:00|
+|Inflow|Inflow|Inflow|-|The Inflow Fluid Direction indicates that fluids from the surface are moved downhole.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:01:42+00:00|
+|Outflow|Outflow|Outflow|-|The Outflow Fluid Direction indicates that fluids from downhole are moved to the surface.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:01:42+00:00|
+|Static|Static|Static|-|A Static Fluid Direction indicates that there is no movement of fluids.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:01:42+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -173,6 +172,7 @@ Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead str
 | Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | FluidDirectionID | one |  |
 | Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | FluidDirectionID | one |  |
 | Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | FluidDirectionID | one |  |
+| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | FluidDirectionID | one |  |
 | Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | FluidDirectionID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

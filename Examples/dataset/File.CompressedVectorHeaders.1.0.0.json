@@ -63,7 +63,7 @@
     },
     "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
     "LossyCompressionIndicator": true,
-    "CompressionMethodTypeID": "namespace:reference-data--CompressionMethodType:Lossy.AdvancedVideoCoding:",
+    "CompressionMethodTypeID": "namespace:reference-data--CompressionMethodType:Lossy.2DimensionalPatternMatching:",
     "CompressionLevel": 12345.6,
     "VectorHeaderMapping": [
       {

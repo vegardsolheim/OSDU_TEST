@@ -8,6 +8,7 @@
 Service Quality is the perspective of the customer on the reliability or other factors about the performance of a business associate in the context of a Well License.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLicenseServiceQualityType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: LOCAL
 * Reference value workbook [WellLicenseServiceQualityType.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseServiceQualityType.1.0.0.xlsx)

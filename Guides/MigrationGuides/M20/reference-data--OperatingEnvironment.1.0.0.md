@@ -34,7 +34,6 @@ Changes between [osdu:wks:reference-data--OperatingEnvironment:1.0.0](../../../E
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook OperatingEnvironment.1.0.0.xlsx](../../../ReferenceValues/Published/OperatingEnvironment.1.0.0.xlsx)
 * [Manifest record OperatingEnvironment.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/OperatingEnvironment.1.0.0.json)
 
 [Back to TOC](#TOC)

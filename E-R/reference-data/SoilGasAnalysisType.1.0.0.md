@@ -8,6 +8,7 @@
 Analytical method used by laboratory to complete soil gas analysis testing
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SoilGasAnalysisType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [SoilGasAnalysisType.1.0.0.xlsx](../../ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx)

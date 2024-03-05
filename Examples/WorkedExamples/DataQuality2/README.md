@@ -6,22 +6,26 @@
 
 Here the entity relationship diagram for the items involved in the use case below:
 
-![OSDU DataQuality Entities](EntityRelationships/OSDU_DataQuality_Entities.png)
+![OSDU DataQuality Entities](EntityRelationships/OSDU_DataQuality_Entities.drawio.png)
+
+[Back to TOC](#TOC)
+
+---
 
 ## Use Case Example
 
 In the following example use case, multiple data rules can be aggregated into one data rule set for `abstract--WPCGroupType.DDMSDatasets` of TOC Pyrolysis Analysis data, and how the data quality assessment results and metric scores are stored for each data rule and the integrated data rule set in `work-product-component--DataQuality` record. The data rule set results are then used in `abstract--TechnicalAssurance` to describe the Pyrolysis Analysis data suitability for Source Rock Screening.
 
-For such `abstract--WPCGroupType.DDMSDatasets`, rules of **Validity data quality dimension** and **Consistency data quality dimension** can be created to check
+For such `abstract--WPCGroupType.DDMSDatasets`, rules of **Conformance data quality dimension** and **Consistency data quality dimension** can be created to check
 for TOC Pyrolysis Analysis measurements having expected values and overall suitability for consumption in source rock screening.
 
-### 1. **Validity** DataQualityRule # 1
+### 1. Conformance DataQualityRule # 1
 
 <details>
 
-<summary markdown="span">Validity DataQualityRule # 1 to check for "Hydrogen Index HI value should not be negative" JSON Schema Fragment Example</summary>
+<summary markdown="span">Conformance DataQualityRule # 1 to check for "Hydrogen Index HI value should not be negative" JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[Validity DataQualityRule1, Full](reference-data/DataQualityRule1-Validity-HINotNegative.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[Conformance DataQualityRule1, full record](reference-data/DataQualityRule1-Validity-HINotNegative.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -35,7 +39,7 @@ for TOC Pyrolysis Analysis measurements having expected values and overall suita
     "DataRuleCreatedBy": "Example DataRuleCreatedBy",
     "DataRulePublishedOn": "2020-02-13T09:13:15.55Z",
     "DataRuleUpdatedOn": "2020-02-13T09:13:15.55Z",
-    "DataRuleDimensionTypeID": "partition_id:reference-data--DataRuleDimensionType:Validity:",
+    "DataRuleDimensionTypeID": "partition_id:reference-data--DataRuleDimensionType:Conformance:",
     "ExtensionProperties": {}
   }
 }
@@ -43,13 +47,17 @@ for TOC Pyrolysis Analysis measurements having expected values and overall suita
 
 </details>
 
-### 2. **Validity** DataQualityRule # 2
+[Back to TOC](#TOC)
+
+---
+
+### 2. Conformance DataQualityRule # 2
 
 <details>
 
-<summary markdown="span">Validity DataQualityRule # 2 to check for "Oxygen Index OI should not be outside allowed range" JSON Schema Fragment Example</summary>
+<summary markdown="span">Conformance DataQualityRule # 2 to check for "Oxygen Index OI should not be outside allowed range" JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[Validity DataQualityRule2, Full](reference-data/DataQualityRule2-Validity-OINotOutsideRange.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[Conformance DataQualityRule2, full record](reference-data/DataQualityRule2-Validity-OINotOutsideRange.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -63,7 +71,7 @@ for TOC Pyrolysis Analysis measurements having expected values and overall suita
     "DataRuleCreatedBy": "Example DataRuleCreatedBy",
     "DataRulePublishedOn": "2020-02-13T09:13:15.55Z",
     "DataRuleUpdatedOn": "2020-02-13T09:13:15.55Z",
-    "DataRuleDimensionTypeID": "partition_id:reference-data--DataRuleDimensionType:Validity:",
+    "DataRuleDimensionTypeID": "partition_id:reference-data--DataRuleDimensionType:Conformance:",
     "ExtensionProperties": {}
   }
 }
@@ -71,13 +79,13 @@ for TOC Pyrolysis Analysis measurements having expected values and overall suita
 
 </details>
 
-### 3. **Validity** DataQualityRule # 3
+### 3. Conformance DataQualityRule # 3
 
 <details>
 
-<summary markdown="span">Validity DataQualityRule # 3 to check for "Organic Matter Production Index PI value should not be outside allowed range" JSON Schema Fragment Example</summary>
+<summary markdown="span">Conformance DataQualityRule # 3 to check for "Organic Matter Production Index PI value should not be outside allowed range" JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[Validity DataQualityRule3, Full](reference-data/DataQualityRule3-Validity-PINotOutsideRange.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[Conformance DataQualityRule3, full record](reference-data/DataQualityRule3-Validity-PINotOutsideRange.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -91,7 +99,7 @@ for TOC Pyrolysis Analysis measurements having expected values and overall suita
     "DataRuleCreatedBy": "Example DataRuleCreatedBy",
     "DataRulePublishedOn": "2020-02-13T09:13:15.55Z",
     "DataRuleUpdatedOn": "2020-02-13T09:13:15.55Z",
-    "DataRuleDimensionTypeID": "partition_id:reference-data--DataRuleDimensionType:Validity:",
+    "DataRuleDimensionTypeID": "partition_id:reference-data--DataRuleDimensionType:Conformance:",
     "ExtensionProperties": {}
   }
 }
@@ -99,16 +107,20 @@ for TOC Pyrolysis Analysis measurements having expected values and overall suita
 
 </details>
 
-Similarly, rules of **Validity data quality dimension** can be created to check for S1, S2, S3, TMax and TOC having expected
+Similarly, rules of **Conformance data quality dimension** can be created to check for S1, S2, S3, TMax and TOC having expected
 values.
 
-### 4. **Consistency** DataQualityRule # 1
+[Back to TOC](#TOC)
+
+---
+
+### 4. Consistency DataQualityRule # 1
 
 <details>
 
 <summary markdown="span">Consistency DataQualityRule # 1 to check for "TOC and source potential S2 values combination should be consistent" JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[Consistency DataQualityRule1, Full](reference-data/DataQualityRule1-Consistency-SourcePotentialConsistent.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[Consistency DataQualityRule1, full record](reference-data/DataQualityRule1-Consistency-SourcePotentialConsistent.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -130,6 +142,10 @@ values.
 
 </details>
 
+[Back to TOC](#TOC)
+
+---
+
 ### 5. DataQualityRuleSet (with 9 different data quality rules)
 
 The above different data quality rules can then be aggregated into a rule-set for `data.EvaluatedKind`
@@ -139,7 +155,7 @@ The above different data quality rules can then be aggregated into a rule-set fo
 
 <summary markdown="span">DataQualityRuleSet to check for to check for the dataset score against Source Rock Screening rules JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[DataQualityRuleSet, Full](reference-data/DataQualityRuleSet1-SourceRockScreening.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[DataQualityRuleSet, full record](reference-data/DataQualityRuleSet1-SourceRockScreening.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -192,21 +208,25 @@ The above different data quality rules can then be aggregated into a rule-set fo
 
 </details>
 
-### 6. `work-product-component--DataQuality` 
+[Back to TOC](#TOC)
+
+---
+
+### 6. `work-product-component--DataQuality`
 
 A record generated with `data.DataRules`, `data.AssessmentResults` and `data.DimenstionMetrics`  from aggregating multiple data rules into a single data rule-set.
 
 When the above rules are executed for the DDMSDatasets with TOC Pyrolysis Analysis data,
 a `work-product-component--DataQuality` record is generated, which contains the details about the rules executed, the score of each rule, the aggregation rule-set and the
-overall quality score for the record as per the aggregation of those rules. 
-In this example of TOC Pyrolysis Data, let us say the following rules of validity have passed ("ValidityHI", "ValidityOI", "ValidityPI", "ValidityS1", "ValidityS2", "ValidityS3"), while the remaining rules have failed ("ValidityTMax", "ValidityTOC"). Let us also say that the consistency rule has failed ("ConsistencySourcePotential"). The weight attribute for each data rule is here important to the overall score calculations as data would have a lower quality score if S2 and TMax values are misleading, hence they were assigned higher weights. 
+overall quality score for the record as per the aggregation of those rules.
+In this example of TOC Pyrolysis Data, let us say the following rules of validity have passed ("ValidityHI", "ValidityOI", "ValidityPI", "ValidityS1", "ValidityS2", "ValidityS3"), while the remaining rules have failed ("ValidityTMax", "ValidityTOC"). Let us also say that the consistency rule has failed ("ConsistencySourcePotential"). The weight attribute for each data rule is here important to the overall score calculations as data would have a lower quality score if S2 and TMax values are misleading, hence they were assigned higher weights.
 Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePotential" that failed have a higher weight, the source rock screening `data.Score` can be then calculated with `WeightedAverageAssessment` as the `data.MethodID` to be 57.5%. The `data.DimensionMetrics.Score` for each `DataRuleDimensionTypeID` can be calculated the same way to be 0% with a weight of 0.15 for Consistency and 67.65% with a weight of 0.85 for Validity.
 
 <details>
 
 <summary markdown="span"><code>work-product-component--DataQuality</code> record generated with <code>data.Score</code> = 57.5% after rule-set execution JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[`work-product-component-DataQuality` with `data.Score` from Aggregated Single DataQualityRuleSet, Full](work-product-component/DataQuality1.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[`work-product-component-DataQuality` with `data.Score` from Aggregated Single DataQualityRuleSet, full record](work-product-component/DataQuality1.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -219,6 +239,12 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "RoleID": "namespace:reference-data--ArtefactRole:AdaptedContent:",
         "ResourceKind": "namespace:source_name:group_type--IndividualType:0.0.0",
         "ResourceID": "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
+      }
+    ],
+    "LineageAssertions": [
+      {
+        "ID": "namespace:any-group-type--work-product-component--Activity:XxxAssessmentEngineRun-bcab6f05-d832-4b52-942e-91e508bf7053:",
+        "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
     "IsExtendedLoad": true,
@@ -236,7 +262,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "HydrogenIndex should not be negative",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -250,7 +276,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "OxygenIndex should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -264,7 +290,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "ProductionIndex should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -278,7 +304,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S1 should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -292,7 +318,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S2 should not be outside allowed range",
         "Weight": 0.2,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 22.0,
         "AssessmentResults": [
           {
@@ -312,7 +338,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S3 should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -326,7 +352,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TMax should not be outside allowed range",
         "Weight": 0.2,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -340,11 +366,11 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TOC should not be negative and TOC should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Fail:",
             "ExtensionProperties": {}
           }
         ]
@@ -368,7 +394,7 @@ Since 6 rules out of 9 are passing, but "ValidityTMax" and "ConsistencySourcePot
     "TotalScore": 57.5,
     "DimensionMetrics": [
       {
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "Score": 67.65,
         "Weight": 0.85
       },
@@ -432,3 +458,109 @@ example Technical Assurance results using the Source Rock Screening data rule-se
 
 </details>
 
+[Back to TOC](#TOC)
+
+---
+
+## DataQuality
+
+The [DataQuality schema](../../../E-R/work-product-component/DataQuality.2.0.0.md) contains a number of optional
+properties, which are intended as de-normalized values derived from
+[reference-data--DataQualityRuleSet](../../../E-R/reference-data/DataQualityRuleSet.1.0.1.md)s and
+the [reference-data--DataQualityRule](../../../E-R/reference-data/DataQualityRule.1.0.0.md)s at the time of assessment.
+The `data.DataRules[].DataQualityRuleID` is mandatory for each element in the array of `data.DataRules[]`.
+
+### De-Normalizations in DataQuality
+
+The optional, de-normalized properties in question are - note the _as captured during the assessment_ in the property
+descriptions as follows (DataQuality `DeNormalizedPropertyName` &larr; SourceKind `SourcePropertyName`):
+
+1. `data.DataRules[].DataRulePurposeTypeID` &larr; [reference-data--DataQualityRuleSet](../../../E-R/reference-data/DataQualityRuleSet.1.0.1.md) `data.DataRules[].DataRulePurposeTypeID`; _this DataQualityRuleSet may be nested_.
+2. `data.DataRules[].Weight` &larr; [reference-data--DataQualityRuleSet](../../../E-R/reference-data/DataQualityRuleSet.1.0.1.md) `data.DataRules[].Weight`; _this DataQualityRuleSet may be nested_.
+3. `data.DataRules[].DataRuleStatement` &larr; [reference-data--DataRule](../../../E-R/reference-data/DataQualityRule.1.0.0.md) `data.DataRuleStatement`
+4. `data.DataRules[].DataRuleDimensionTypeID` &larr; [reference-data--DataRule](../../../E-R/reference-data/DataQualityRule.1.0.0.md) `data.DataRuleDimensionTypeID`
+5. `data.DataRules[].DataQualityRuleStatusID` &larr; [reference-data--DataRule](../../../E-R/reference-data/DataQualityRule.1.0.0.md) `data.DataRuleStatus`
+
+Note that the DataQualityRuleSet supports composition, that means, a DataQualityRuleSet can aggregate DataQualityRules
+and other DataQualityRuleSets, each of them can exist in multiple record versions.
+
+Without the business rule **"All DataQuality assessments must be re-executed if any of the rules or rule sets change"**,
+the de-normalizations help to understand the results without complex navigation from DataQuality &rarr;
+DataQualityRuleSet &rarr; DataQualityRule.
+
+[Back to TOC](#TOC)
+
+---
+
+### Absent De-Normalizations
+
+If the quality assessment engine is set up to **_always_** process **_all_** records then the de-normalized values can
+be kept absent. In such cases, the complex navigation to the source values is left to the consumer, but the values
+can be cached.
+
+> * **Recommendation**
+>   * Use an activity record work-product-component--Activity, which records the version of
+      the [reference-data--DataQualityRuleSet](../../../E-R/reference-data/DataQualityRuleSet.1.0.1.md), which was used
+      by the assessment engine together with other relevant parameters in the `data.Parameters[]` section.
+>   * Record the activity record `id` in the work-product-component--DataQuality `data.LineageAssertions[].ID` with
+      reference-data--LineageRelationshipType:Direct.
+
+Recording activities, which last updated work-product-components is always a good idea. The following example shows how this is done for DataQuality:
+
+<details>
+
+<summary markdown="span"><code>work-product-component--DataQuality</code> record with LineageAssertions to an Activity.</summary>
+
+<OsduImportJSON>[`work-product-component-DataQuality` with `data.Score` from Aggregated Single DataQualityRuleSet, full record](work-product-component/DataQuality1.json#only.data.LineageAssertions)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "LineageAssertions": [
+      {
+        "ID": "namespace:any-group-type--work-product-component--Activity:XxxAssessmentEngineRun-bcab6f05-d832-4b52-942e-91e508bf7053:",
+        "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+The activity record can also capture engine run specific parameters as shown in the snippet below:
+
+<details>
+
+<summary markdown="span"><code>work-product-component--Activity</code> record with versioned reference to DataQualityRuleSet and custom parameter.</summary>
+
+<OsduImportJSON>[`work-product-component-Activity`, full record](work-product-component/AssessmentActivity.json#only.data.Parameters)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "DataQualityRuleSet",
+        "Selection": "Selected by end-user",
+        "DataObjectParameter": "namespace:reference-data--DataQualityRuleSet:CGG.SourceRockScreening:1562066009929332",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "ChunkSize",
+        "Selection": "Selected by end-user",
+        "IntegerQuantityParameter": 500,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Integer:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+[Back to TOC](#TOC)
+
+---

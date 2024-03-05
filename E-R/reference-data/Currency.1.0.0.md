@@ -8,6 +8,7 @@
 Used to describe the type of currencies.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--Currency:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: ISO
 * Reference value type, governance model: OPEN
 * Reference value workbook [Currency.1.0.0.xlsx](../../ReferenceValues/Published/Currency.1.0.0.xlsx)

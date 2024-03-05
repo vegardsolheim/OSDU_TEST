@@ -8,6 +8,7 @@
 A list of hierarchical Well Operations Reporting Codes. OSDU Data Definition delivered content is considered a default, which can be extended by operators. Extensions should avoid re-defining OSDU codes by applying namespace prefixes; populating the AttributionAuthority is also recommended.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ActivityCode:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [ActivityCode.1.0.1.xlsx](../../ReferenceValues/Published/ActivityCode.1.0.1.xlsx)

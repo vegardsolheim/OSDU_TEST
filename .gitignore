@@ -49,10 +49,6 @@ Proposals/*/ProposalTest.xlsx
 # Opened office temporary files, Excel, Word, PowerPoint
 **/~$*
 
-# Spelling mistakes?
-/ReferenceValues/Resources/osdu-spelling-error-report.txt
-/ReferenceValues/Resources/osdu-spelling.new.dictionary
-
 # local cache for http reponses
 /ReferenceValues/Resources/IOGP/.http_cache/
 

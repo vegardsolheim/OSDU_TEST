@@ -27,7 +27,6 @@ Changes between [osdu:wks:reference-data--FacilityStateType:1.0.0](../../../E-R/
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook FacilityStateType.1.0.0.xlsx](../../../ReferenceValues/Published/FacilityStateType.1.0.0.xlsx)
 * [Manifest record FacilityStateType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/FacilityStateType.1.0.0.json)
 
 [Back to TOC](#TOC)

@@ -8,6 +8,7 @@
 Used to describe the unit of measures.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--UnitOfMeasure:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
 * Reference value workbook [UnitOfMeasure.1.0.0.xlsx](../../ReferenceValues/Published/UnitOfMeasure.1.0.0.xlsx)

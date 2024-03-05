@@ -26,11 +26,14 @@ from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
 from Scripts.WorkedExamples import WorkedExamples
 from Scripts.UserGuide import UsageGuide
 from Scripts.DomainManagement import EntityDomainAssignments, DomainAssignment
+from Scripts.CommunityRepo import CommunityRepo
+from Scripts.PPDMLists import PPDMLists, PPDMList
 
 
 class Report(object):
     ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
     __DOMAIN_ASSOC = EntityDomainAssignments()
+    __PPDM_INVENTORY = None
     CUM_NAME = 0
     PARENT_TYPE = 1
     VALUE_TYPE = 2
@@ -255,6 +258,9 @@ class Report(object):
             is_experimental = ' - Experimental schema, which will be updated in place and require re-indexing of data.' \
                 if major == "0" else ''
             lines.append(f'* Schema status: {status}{is_experimental}')
+            milestone, tag = CommunityRepo.milestone_for_kind(kind)
+            if milestone and tag and kind != Constants.SYSTEM_PROPERTIES_KIND:
+                lines.append(f'* First deployed with milestone {milestone}, tag {tag}')
         governance_model = Constants.get_governance_model(schema)
         governance_authorities = Constants.get_governance_authorities(schema)
         ref_val = Constants.is_schema_a_reference_data_type(schema)
@@ -447,7 +453,7 @@ class Report(object):
             comments.append('Deprecated')
         if 'FeatureCollection' in self.entity:
             comments.append('FeatureCollection-like structure indexed as GeoJSON')
-        if 'Manifest' in self.entity:
+        if Constants.MANIFEST.title() in self.entity:
             comments.append('Not persisted, thus not indexed')
         IndexerHintsReport.add_indexer_hint(self.kind, cumulative_name, hint, ', '.join(comments))
 
@@ -882,6 +888,7 @@ class Report(object):
     @staticmethod
     def create_e_r_readme():
         EntityDependencies()
+        Report.__PPDM_INVENTORY = PPDMLists.ppdm_list_info_dict()
         path = Constants.get_overview_readme_path()
         dir_path = os.path.dirname(path)
         Report.__create_usage_guide_documentation_lookup(dir_path)
@@ -896,6 +903,7 @@ class Report(object):
         deprecated_group = ''
         deprecated_group_lines = []
         deprecated_group_count = 0
+        ppdm_lines = []
         for file in sorted(files, key=str.casefold):
             if Report.__skip_it(file, e_r):
                 continue
@@ -934,13 +942,21 @@ class Report(object):
                     deprecated_group_lines.append(line)
                 else:
                     group_count += 1
-                    group_lines.append(line)
+                    ppdm_suffix = ''
+                    if Report.__PPDM_INVENTORY.get(entity):
+                        ppdm_lines.append(line)
+                        ppdm_suffix = ' **(PPDM governed)**'
+                    group_lines.append(line + ppdm_suffix)
         Report.__add_group_type_section(lines, group_lines, group_count)
         Report.__add_group_type_section(superseded_lines, deprecated_group_lines, deprecated_group_count)
         lines.extend(['', '---', '', Constants.BACK_TO_TOC])
         superseded_lines.extend(['', '---', '', Constants.BACK_TO_TOC])
         Utility.save_md(lines, path)
-        Utility.save_md(superseded_lines, path.replace('README.md', 'SupersededREADME.md'))
+        Utility.save_md(superseded_lines, Constants.get_superseded_readme_path())
+        ppdm_lines = [Constants.TOC_ANCHOR, '', '# List of PPDM Governed Reference Value Lists', '',
+                       f'Total number of PPDM governed reference value lists: {len(ppdm_lines)}.', '',
+                       *ppdm_lines, '', '---', '', Constants.BACK_TO_TOC]
+        Utility.save_md(ppdm_lines, Constants.get_ppdm_lists_report_path())
 
     @staticmethod
     def __add_group_type_section(lines: list[str], group_lines: list[str], group_count: int) -> Tuple[int, list[str]]:
@@ -976,6 +992,12 @@ class Report(object):
         lines.extend(['', '# Other Reports', ''])
         ref = pathlib.Path(os.path.relpath(md_path, dir_path)).as_posix()
         lines.append(Report.HDR_FMT.format(md_name, md_description, ref))
+        ref = pathlib.Path(os.path.relpath(Constants.get_manifest_report(), dir_path)).as_posix()
+        lines.append(Report.HDR_FMT.format('Reference Value Lists Manifests',
+                                           'Report of all reference value list manifests and, '
+                                           'if available, source workbooks.', ref))
+        ref = pathlib.Path(os.path.relpath(Constants.get_ppdm_lists_report_path(), dir_path)).as_posix()
+        lines.append(Report.HDR_FMT.format('PPDM Reference Value Lists', 'PPDM Governed List Report', ref))
         ref = pathlib.Path(os.path.relpath(SupportedFormatsReport.SUPPORTED_FORMATS_REPORT_PATH, dir_path)).as_posix()
         lines.append(Report.HDR_FMT.format('Example File Formats',
                                            '`work-product-component` types with example bulk file formats', ref))
@@ -1035,6 +1057,7 @@ class Report(object):
         Report.ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
         Report.__DOMAIN_ASSOC = EntityDomainAssignments()
 
-
-if __name__ == '__main__':
-    Report.create_e_r_readme()
+    @staticmethod
+    def check_missing_domain_assignments():
+        if message := Report.__DOMAIN_ASSOC.report_entities_missing_domain_assignments():
+            Logger.log_error_or_warning(message)

@@ -22,6 +22,7 @@ from Scripts.EntityInfo import EntityInfo
 from Scripts.LocalRepo import LocalRepo
 from Scripts.ChangeReport import ChangeReport, MigrationGuide
 from Scripts.ReferenceValueExamples import ReferenceValueExamples
+from Scripts.CommunityRepo import CommunityRepo
 
 
 class ErAnalyzerArguments(argparse.Namespace):
@@ -78,9 +79,7 @@ class ErAnalyzer(object):
         ProposalInventory.reset()
         EntityDependencies.reset()  # force Re-load
         Report.COMMUNITY_LINK = LocalRepo().branch_name == 'master'  # Proposal links from community to member GitLab
-        e_dep = EntityDependencies()
-        self.dependency_file = e_dep.ENTITY_DEPENDENCIES_PATH
-        self.entity_dependencies = e_dep.ENTITY_DEPENDENCIES
+        self.entity_dependencies = EntityDependencies().ENTITY_DEPENDENCIES
         self.suppressed_items = arguments.suppress.split(',')
         self.skip_filter = None
         self.main_entity = None
@@ -129,11 +128,14 @@ class ErAnalyzer(object):
                     else entity.split(Constants.SEPARATOR_UNESCAPED)[-1]
                 path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER,
                                     gt, f'{et}{Constants.EXCEL_EXTENSION}')
-                ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, path)
-                Logger.log_error_or_warning(f'Error: could not find {entity} in the E-R/DependenciesAndRelationships.json. Did the schema generation fail?')
+                ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, str(path))
+                Logger.log_error_or_warning(f'Error: could not find {entity} '
+                                            f'in the E-R/DependenciesAndRelationships.json. '
+                                            f'Did the schema generation fail?')
             Progress.increment_documentations()
 
     def __create_reports(self, entities: list):
+        CommunityRepo.reset()  # reset, re-create cache
         WorkedExamples.reset()  # reset, re-create inventory
         do_reporting = True
         count = 0
@@ -159,6 +161,7 @@ class ErAnalyzer(object):
                 Progress.DOCUMENTATIONS_RANGE += len(entities)
                 count += 1  # emergency break
         Report.create_e_r_readme()
+        Report.check_missing_domain_assignments()
         ChangeReport.update_change_report_links()  # now that we have the md files, make the missing links
 
     def __do_reporting(self, entity_version: str) -> bool:

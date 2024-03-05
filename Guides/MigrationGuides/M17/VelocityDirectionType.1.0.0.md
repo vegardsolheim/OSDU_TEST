@@ -29,7 +29,6 @@ velocity model._ One more value has been added by PPDM.
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook VelocityDirectionType.1.0.1.xlsx](../../../ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx)
 * [Manifest record VelocityDirectionType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/VelocityDirectionType.1.0.1.json)
 
 [Back to TOC](#TOC)

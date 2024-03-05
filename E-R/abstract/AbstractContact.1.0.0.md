@@ -8,6 +8,7 @@
 An object with properties that describe a specific person or other point-of-contact (like an email distribution list) that is relevant in this context (like a given data set or business project). The contact specified may be either internal or external to the organisation (something denoted via the Organisation object that is referenced). Note that some properties contain personally identifiable information, so it might not be appropriate to populate all properties in all scenarios.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractContact:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * **Superseded by** &rarr; [`osdu:wks:AbstractContact:1.1.0`](AbstractContact.1.1.0.md)
 * **Migration Guide (M17)** [`osdu:wks:AbstractContact:1.0.0` &rarr; `osdu:wks:AbstractContact:1.1.0`](../../Guides/MigrationGuides/M17/AbstractContact.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractContact.1.0.0.xlsx](../../Proposals/abstract/AbstractContact.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

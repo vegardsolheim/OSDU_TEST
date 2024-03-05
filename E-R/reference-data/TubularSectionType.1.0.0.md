@@ -8,6 +8,7 @@
 Used to describe the type of tubular sections.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularSectionType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: None
 * Reference value type, governance model: OPEN
 * Reference value workbook [TubularSectionType.1.0.0.xlsx](../../ReferenceValues/Published/TubularSectionType.1.0.0.xlsx)
@@ -169,6 +170,7 @@ Used to describe the type of tubular sections.
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [TubularComponent.1.3.0](../work-product-component/TubularComponent.1.3.0.md) | SectionTypeID | one |  |
 | Referred to by | [TubularComponent.2.0.0](../master-data/TubularComponent.2.0.0.md) | SectionTypeID | one |  |
+| Referred to by | [TubularComponent.2.1.0](../master-data/TubularComponent.2.1.0.md) | SectionTypeID | one |  |
 | Referred to by | [TubularComponentType.1.1.0](TubularComponentType.1.1.0.md) | SectionTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -3122,7 +3122,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--DepositionalEnvironment:MarineSubaqueousVolcaniclastic.Reworked.",
+      "id": "{{NAMESPACE}}:reference-data--DepositionalEnvironment:MarineSubaqueousVolcaniclastic.Reworked",
       "kind": "osdu:wks:reference-data--DepositionalEnvironment:1.0.0",
       "acl": {
         "owners": [
@@ -3153,12 +3153,13 @@
           }
         ],
         "Description": "Depositional environment composed of reworked volcanic rocks -  in subaqueous conditions within a   marine/deeper marine setting -Volcaniclastics are materials composed of broken fragments (clasts) of volcanic rock. These encompass all clastic volcanic materials, regardless of what process fragmented the rock, how it was subsequently transported, what environment it was deposited in, or whether nonvolcanic material is mingled with the volcanic clasts. it includes secondary mass-flows carrying redeposited lava fragments and pyroclastic debris",
-        "Code": "MarineSubaqueousVolcaniclastic.Reworked.",
+        "Code": "MarineSubaqueousVolcaniclastic.Reworked",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
         "DepositionalGrossEnvironmentID": "{{NAMESPACE}}:reference-data--DepositionalGrossEnvironment:IgneousVolcanic:",
-        "Source": "Workbook Published/DepositionalEnvironment.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "(COMPANY: insert comment)": "Removed trailing dot, which is not supported in Azure record ids.",
+        "Source": "Workbook ReferenceValues/Published/DepositionalEnvironment.1.0.0.xlsx; commit SHA 4230ec65.",
+        "CommitDate": "2024-01-25T15:19:35+00:00"
       }
     },
     {

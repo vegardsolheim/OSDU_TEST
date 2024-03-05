@@ -8,6 +8,7 @@
 A qualification of a mapping between catalog items. Mappings can be between 'identical' items, similar but not identical items or not supported.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CatalogMapStateType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M11, tag v0.14.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [CatalogMapStateType.1.0.0.xlsx](../../ReferenceValues/Published/CatalogMapStateType.1.0.0.xlsx)

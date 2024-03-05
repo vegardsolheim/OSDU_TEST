@@ -42,6 +42,7 @@ BHARun  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 Basin  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 BoundaryFeature  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 BusinessAssociate  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
+BusinessDecision  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 CasingDesign  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 CollaborationProject  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
 ConnectedSourceDataJob  →  SpatialLocation.QualitativeSpatialAccuracyTypeID
@@ -130,12 +131,16 @@ DataQuality  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 DataQuality  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 Document  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 Document  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+DowntimeEvent  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+DowntimeEvent  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 EarthModelInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 EarthModelInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 FaultInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 FaultInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 FaultSystem  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 FaultSystem  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+FlowTest  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+FlowTest  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 FluidBoundaryInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 FluidBoundaryInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 FormationIntegrityTest  →  SpatialArea.QualitativeSpatialAccuracyTypeID
@@ -146,6 +151,8 @@ GenericProperty  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 GenericProperty  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 GenericRepresentation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 GenericRepresentation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+GeoLabelSet  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+GeoLabelSet  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 GeoReferencedImage  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 GeoReferencedImage  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 GeobodyBoundaryInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
@@ -182,6 +189,8 @@ PlannedLithology  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 PlannedLithology  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 ProcessedInSAR  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 ProcessedInSAR  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+ProductionValues  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+ProductionValues  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 ReservoirCompartmentInterpretation  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 ReservoirCompartmentInterpretation  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 ReservoirEstimatedVolumes  →  SpatialArea.QualitativeSpatialAccuracyTypeID
@@ -254,6 +263,8 @@ WellFluidsReport  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 WellFluidsReport  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 WellLog  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 WellLog  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
+WellMAASP  →  SpatialArea.QualitativeSpatialAccuracyTypeID
+WellMAASP  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 WellOperationsReport  →  SpatialArea.QualitativeSpatialAccuracyTypeID
 WellOperationsReport  →  SpatialPoint.QualitativeSpatialAccuracyTypeID
 WellboreIntervalSet  →  SpatialArea.QualitativeSpatialAccuracyTypeID

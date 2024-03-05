@@ -8,6 +8,7 @@
 The classification of rock samples.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RockSampleType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [RockSampleType.1.0.0.xlsx](../../ReferenceValues/Published/RockSampleType.1.0.0.xlsx)
@@ -186,6 +187,7 @@ The classification of rock samples.
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | SampleTypeID | one |  |
 | Referred to by | [RockSample.1.1.0](../master-data/RockSample.1.1.0.md) | SampleTypeID | one |  |
+| Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

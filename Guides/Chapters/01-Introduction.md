@@ -54,7 +54,7 @@ should help to inform users of the platform of those who can provide that protec
   * Technical Assurance — this is a sophisticated method to tag data records for usage by specific personas and
     workflows, for more details, see [6.3 Technical Assurance](06-LifecycleProperties.md#63-technical-assurance).
   * Data Quality Assessments — [DataQualityRule](../../E-R/reference-data/DataQualityRule.1.0.0.md) aggregated in
-    [DataQualityRuleSet](../../E-R/reference-data/DataQualityRuleSet.1.0.0.md) supply the rules, which can be required
+    [DataQualityRuleSet](../../E-R/reference-data/DataQualityRuleSet.1.0.1.md) supply the rules, which can be required
     for data to become consumable according to company standards and application requirements. Results can be captured
     by [DataQuality](../../E-R/work-product-component/DataQuality.2.0.0.md) records associated to the assessed objects.
 
@@ -72,7 +72,7 @@ JSON schemas may restrict the creation of additional properties in JSON records.
 > 1. **_Do not_** add additional properties to records referring to well-known OSDU kinds, which are not defined in the
      corresponding OSDU schemas. Such additional values are not indexed and therefore not discoverable via Search.
 >    * Exception: If a future OSDU schema version is published but not yet registered on the platform instance, it is
-       acceptable to create records referring to an older schema version kind but populate records with content defined 
+       acceptable to create records referring to an older schema version kind but populate records with content defined
        by future schema versions.
 > 2. Place additional content in `data.ExtensionProperties`. This is the designated extension point for Storage records.
      All OSDU schemas subject to Storage service interaction have this property defined as `object` with no further

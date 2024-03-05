@@ -8,6 +8,7 @@
 The type of loss experienced. This may include fuel spills from a vehicle, gas emissions from a wellhead or feeder line, or any other substance.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLicenseSubstanceLossType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellLicenseSubstanceLossType.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseSubstanceLossType.1.0.0.xlsx)

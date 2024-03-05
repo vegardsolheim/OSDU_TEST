@@ -8,6 +8,7 @@
 A reference list containing the different types of sampling points. It refers to the information associated with specific locations or points where samples are collected
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SamplingPointType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SamplingPointType.1.0.0.xlsx](../../ReferenceValues/Published/SamplingPointType.1.0.0.xlsx)
@@ -162,6 +163,7 @@ A reference list containing the different types of sampling points. It refers to
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SamplingPointTypeID | one |  |
+| Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SamplingPointTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

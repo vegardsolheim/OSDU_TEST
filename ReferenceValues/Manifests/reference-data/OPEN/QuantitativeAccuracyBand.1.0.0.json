@@ -21,7 +21,7 @@
         ]
       },
       "data": {
-        "Name": "length.Less than 1 m",
+        "Name": "Less than 1 meter",
         "NameAlias": [
           {
             "AliasName": "Less than 1 m",
@@ -42,8 +42,8 @@
         "Code": "Length.LessThan1m",
         "Description": "The true length is not known exactly but is believed to be (statistically) within less than 1 meter of the reported value.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -66,7 +66,7 @@
         ]
       },
       "data": {
-        "Name": "length.1 m",
+        "Name": "1 meter",
         "NameAlias": [
           {
             "AliasName": "1 m",
@@ -82,8 +82,8 @@
         "Code": "Length.1m",
         "Description": "The true length is not known exactly but is believed to be (statistically) within 1 meter of the reported value.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -106,7 +106,7 @@
         ]
       },
       "data": {
-        "Name": "length.2 m",
+        "Name": "2 meters",
         "NameAlias": [
           {
             "AliasName": "2 m",
@@ -121,8 +121,8 @@
         ],
         "Code": "Length.2m",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -145,7 +145,7 @@
         ]
       },
       "data": {
-        "Name": "length.3 m",
+        "Name": "3 meters",
         "NameAlias": [
           {
             "AliasName": "3 m",
@@ -160,8 +160,8 @@
         ],
         "Code": "Length.3m",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -184,7 +184,7 @@
         ]
       },
       "data": {
-        "Name": "length.4 m",
+        "Name": "4 meters",
         "NameAlias": [
           {
             "AliasName": "4 m",
@@ -199,8 +199,8 @@
         ],
         "Code": "Length.4m",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -223,7 +223,7 @@
         ]
       },
       "data": {
-        "Name": "length.5 m",
+        "Name": "5 meters",
         "NameAlias": [
           {
             "AliasName": "5 m",
@@ -238,8 +238,8 @@
         ],
         "Code": "Length.5m",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -262,7 +262,7 @@
         ]
       },
       "data": {
-        "Name": "length.10 m",
+        "Name": "10 meters",
         "NameAlias": [
           {
             "AliasName": "10 m",
@@ -277,8 +277,8 @@
         ],
         "Code": "Length.10m",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -301,7 +301,7 @@
         ]
       },
       "data": {
-        "Name": "length.20 m",
+        "Name": "20 meters",
         "NameAlias": [
           {
             "AliasName": "20 m",
@@ -316,8 +316,8 @@
         ],
         "Code": "Length.20m",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -340,7 +340,7 @@
         ]
       },
       "data": {
-        "Name": "length.50 m",
+        "Name": "50 meters",
         "NameAlias": [
           {
             "AliasName": "50 m",
@@ -355,8 +355,8 @@
         ],
         "Code": "Length.50m",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -379,7 +379,7 @@
         ]
       },
       "data": {
-        "Name": "length.100 m",
+        "Name": "100 meters",
         "NameAlias": [
           {
             "AliasName": "100 m",
@@ -394,8 +394,8 @@
         ],
         "Code": "Length.100m",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -418,7 +418,7 @@
         ]
       },
       "data": {
-        "Name": "length.150 m",
+        "Name": "150 meters",
         "NameAlias": [
           {
             "AliasName": "150 m",
@@ -433,8 +433,8 @@
         ],
         "Code": "Length.150m",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -457,7 +457,7 @@
         ]
       },
       "data": {
-        "Name": "length.200 m",
+        "Name": "200 meters",
         "NameAlias": [
           {
             "AliasName": "200 m",
@@ -472,8 +472,8 @@
         ],
         "Code": "Length.200m",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -496,7 +496,7 @@
         ]
       },
       "data": {
-        "Name": "length.Greater than 200 m",
+        "Name": "Greater than 200 meters",
         "NameAlias": [
           {
             "AliasName": "Greater than 200 m",
@@ -516,8 +516,8 @@
         ],
         "Code": "Length.GreaterThan200m",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -540,7 +540,7 @@
         ]
       },
       "data": {
-        "Name": "mass.1 g",
+        "Name": "1 gram",
         "NameAlias": [
           {
             "AliasName": "1 g",
@@ -550,8 +550,8 @@
         ],
         "Code": "Mass.1g",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -574,7 +574,7 @@
         ]
       },
       "data": {
-        "Name": "mass.1 kg",
+        "Name": "1 kilogram",
         "NameAlias": [
           {
             "AliasName": "1 kg",
@@ -584,8 +584,8 @@
         ],
         "Code": "Mass.1kg",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -608,7 +608,7 @@
         ]
       },
       "data": {
-        "Name": "mass.10 g",
+        "Name": "10 grams",
         "NameAlias": [
           {
             "AliasName": "10 g",
@@ -618,8 +618,8 @@
         ],
         "Code": "Mass.10g",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -642,7 +642,7 @@
         ]
       },
       "data": {
-        "Name": "time.Less than 1 min",
+        "Name": "Less than 1 minute",
         "NameAlias": [
           {
             "AliasName": "Less than 1 min",
@@ -657,8 +657,8 @@
         ],
         "Code": "Time.LessThan1min",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -681,7 +681,7 @@
         ]
       },
       "data": {
-        "Name": "time.1 min",
+        "Name": "1 minute",
         "NameAlias": [
           {
             "AliasName": "1 min",
@@ -692,8 +692,8 @@
         "Code": "Time.1min",
         "Description": "The true time duration is not known exactly but is believed to be (statistically) within 1 minute of the reported value.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -716,7 +716,7 @@
         ]
       },
       "data": {
-        "Name": "time.Less than 1 s",
+        "Name": "Less than 1 second",
         "NameAlias": [
           {
             "AliasName": "Less than 1 s",
@@ -731,8 +731,8 @@
         ],
         "Code": "Time.LessThan1s",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -755,7 +755,7 @@
         ]
       },
       "data": {
-        "Name": "time.1 s",
+        "Name": "1 second",
         "NameAlias": [
           {
             "AliasName": "1 s",
@@ -765,8 +765,8 @@
         ],
         "Code": "Time.1s",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -789,7 +789,7 @@
         ]
       },
       "data": {
-        "Name": "time.1 ms",
+        "Name": "1 millisecond",
         "NameAlias": [
           {
             "AliasName": "1 ms",
@@ -799,8 +799,8 @@
         ],
         "Code": "Time.1ms",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -823,7 +823,7 @@
         ]
       },
       "data": {
-        "Name": "time.2 ms",
+        "Name": "2 milliseconds",
         "NameAlias": [
           {
             "AliasName": "2 ms",
@@ -833,8 +833,8 @@
         ],
         "Code": "Time.2ms",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -857,7 +857,7 @@
         ]
       },
       "data": {
-        "Name": "time.2 s",
+        "Name": "2 seconds",
         "NameAlias": [
           {
             "AliasName": "2 s",
@@ -867,8 +867,8 @@
         ],
         "Code": "Time.2s",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -891,7 +891,7 @@
         ]
       },
       "data": {
-        "Name": "time.10 ms",
+        "Name": "10 milliseconds",
         "NameAlias": [
           {
             "AliasName": "10 ms",
@@ -901,8 +901,8 @@
         ],
         "Code": "Time.10ms",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -925,7 +925,7 @@
         ]
       },
       "data": {
-        "Name": "time.10 s",
+        "Name": "10 seconds",
         "NameAlias": [
           {
             "AliasName": "10 s",
@@ -935,8 +935,8 @@
         ],
         "Code": "Time.10s",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -959,7 +959,7 @@
         ]
       },
       "data": {
-        "Name": "Mass.1 g",
+        "Name": "1 Gram",
         "NameAlias": [
           {
             "AliasName": "1 g",
@@ -970,9 +970,9 @@
         "Code": "Mass.1gram",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Mass.1g\" with Name=\"Mass.1g\" instead. ",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Description": "DEPRECATED: Please use Code=\"Mass.1g\" with Name=\"1 gram\" instead. ",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -995,7 +995,7 @@
         ]
       },
       "data": {
-        "Name": "Mass.1 kg",
+        "Name": "1 Kilogram",
         "NameAlias": [
           {
             "AliasName": "1 kg",
@@ -1006,9 +1006,9 @@
         "Code": "Mass.1kilogram",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Mass.1kg\" with Name=\"Mass.1kg\" instead. ",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Description": "DEPRECATED: Please use Code=\"Mass.1kg\" with Name=\"1 kilogram\" instead. ",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -1031,7 +1031,7 @@
         ]
       },
       "data": {
-        "Name": "Mass.10 g",
+        "Name": "10 Grams",
         "NameAlias": [
           {
             "AliasName": "10 g",
@@ -1042,9 +1042,9 @@
         "Code": "Mass.10grams",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Mass.10g\" with Name=\"Mass.10g\" instead. ",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Description": "DEPRECATED: Please use Code=\"Mass.10g\" with Name=\"10 grams\" instead. ",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -1067,7 +1067,7 @@
         ]
       },
       "data": {
-        "Name": "Time.< 1 min",
+        "Name": "Less Than 1 Minute",
         "NameAlias": [
           {
             "AliasName": "< 1 min",
@@ -1078,9 +1078,9 @@
         "Code": "Time.LessThan1Minute",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Time.LessThan1min\" with Name=\"Time.LessThan1min\" instead. ",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Description": "DEPRECATED: Please use Code=\"Time.LessThan1min\" with Name=\"Less than 1 minute\" instead. ",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -1103,7 +1103,7 @@
         ]
       },
       "data": {
-        "Name": "Time.1 min",
+        "Name": "1 Minute",
         "NameAlias": [
           {
             "AliasName": "1 min",
@@ -1114,9 +1114,9 @@
         "Code": "Time.1minute",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Time.1min\" with Name=\"Time.1min\" instead. ",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Description": "DEPRECATED: Please use Code=\"Time.1min\" with Name=\"1 minute\" instead. ",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -1139,7 +1139,7 @@
         ]
       },
       "data": {
-        "Name": "Time.< 1 s",
+        "Name": "Less Than 1 Second",
         "NameAlias": [
           {
             "AliasName": "< 1 s",
@@ -1150,9 +1150,9 @@
         "Code": "Time.LessThan1Second",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Time.LessThan1s\" with Name=\"Time.LessThan1s\" instead. ",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Description": "DEPRECATED: Please use Code=\"Time.LessThan1s\" with Name=\"Less than 1 second\" instead. ",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -1175,7 +1175,7 @@
         ]
       },
       "data": {
-        "Name": "Time.1 s",
+        "Name": "1 Second",
         "NameAlias": [
           {
             "AliasName": "1 s",
@@ -1186,9 +1186,9 @@
         "Code": "Time.1second",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Time.1s\" with Name=\"Time.1s\" instead. ",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Description": "DEPRECATED: Please use Code=\"Time.1s\" with Name=\"1 second\" instead. ",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -1211,7 +1211,7 @@
         ]
       },
       "data": {
-        "Name": "Time.1 ms",
+        "Name": "1 Millisecond",
         "NameAlias": [
           {
             "AliasName": "1 ms",
@@ -1222,9 +1222,9 @@
         "Code": "Time.1millisecond",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Time.1ms\" with Name=\"Time.1ms\" instead. ",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Description": "DEPRECATED: Please use Code=\"Time.1ms\" with Name=\"1 millisecond\" instead. ",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -1247,7 +1247,7 @@
         ]
       },
       "data": {
-        "Name": "Time.2 ms",
+        "Name": "2 Milliseconds",
         "NameAlias": [
           {
             "AliasName": "2 ms",
@@ -1258,9 +1258,9 @@
         "Code": "Time.2millisecond",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Time.2ms\" with Name=\"Time.2ms\" instead. ",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Description": "DEPRECATED: Please use Code=\"Time.2ms\" with Name=\"2 milliseconds\" instead. ",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -1283,7 +1283,7 @@
         ]
       },
       "data": {
-        "Name": "Time.2 s",
+        "Name": "2 Seconds",
         "NameAlias": [
           {
             "AliasName": "2 s",
@@ -1294,9 +1294,9 @@
         "Code": "Time.2second",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Time.2s\" with Name=\"Time.2s\" instead. ",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Description": "DEPRECATED: Please use Code=\"Time.2s\" with Name=\"2 seconds\" instead. ",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -1319,7 +1319,7 @@
         ]
       },
       "data": {
-        "Name": "Time.10 ms",
+        "Name": "10 Milliseconds",
         "NameAlias": [
           {
             "AliasName": "10 ms",
@@ -1330,9 +1330,9 @@
         "Code": "Time.10millisecond",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Time.10ms\" with Name=\"Time.10ms\" instead. ",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Description": "DEPRECATED: Please use Code=\"Time.10ms\" with Name=\"10 milliseconds\" instead. ",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     },
     {
@@ -1355,7 +1355,7 @@
         ]
       },
       "data": {
-        "Name": "Time.10 s",
+        "Name": "10 Seconds",
         "NameAlias": [
           {
             "AliasName": "10 s",
@@ -1366,9 +1366,9 @@
         "Code": "Time.10second",
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
-        "Description": "DEPRECATED: Please use Code=\"Time.10s\" with Name=\"Time.10s\" instead. ",
-        "Source": "Workbook ReferenceValues/Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA 2bb45625.",
-        "CommitDate": "2023-05-05T06:57:53+00:00"
+        "Description": "DEPRECATED: Please use Code=\"Time.10s\" with Name=\"10 seconds\" instead. ",
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-11-09T08:21:37+00:00"
       }
     }
   ]

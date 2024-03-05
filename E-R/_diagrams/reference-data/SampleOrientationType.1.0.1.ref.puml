@@ -1,0 +1,54 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "SampleOrientationType Referenced-by View" <<rectangle>>
+{
+class "<size:16>SampleOrientationType</size>" as SampleOrientationType <<reference-data>>
+left to right direction
+class "SampleOrientationType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractSampleProperties" <<abstract>> {
+Sample  →  SampleProperties.SampleOrientationTypeID
+}
+}
+package "master-data Entities" as MasterData <<frame>>
+{
+class "RockSample" <<master-data>> {
+SampleOrientationID
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "RockSampleAnalysis" <<work-product-component>> {
+SampleOrientationID
+}
+}
+"Abstract" -->  "SampleOrientationType"
+"MasterData" -->  "SampleOrientationType"
+"WorkProductComponent" -->  "SampleOrientationType"
+abstract "AbstractReferenceType" <<Abstraction>>
+"SampleOrientationType" -right-|>  "AbstractReferenceType"
+}
+@enduml

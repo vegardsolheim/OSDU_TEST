@@ -8,6 +8,7 @@
 Used to describe the OSDU regions.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--OSDURegion:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [OSDURegion.1.0.0.xlsx](../../ReferenceValues/Published/OSDURegion.1.0.0.xlsx)

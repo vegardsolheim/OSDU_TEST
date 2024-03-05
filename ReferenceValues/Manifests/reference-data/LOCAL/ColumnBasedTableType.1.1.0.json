@@ -1,0 +1,127 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ColumnBasedTableType:Facies",
+      "kind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Facies",
+        "Description": "A table consisting of a lookup between an integer code and a facies",
+        "Code": "Facies",
+        "AttributionAuthority": "OSDU Data Definitions subcommittee",
+        "Columns": [
+          {
+            "PropertyType": {
+              "Name": "facies type",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:838b1a9b-2fca-4e2e-aae3-323ef1bc59c7:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:non-dimensional:",
+            "ValueCount": 1,
+            "ValueType": "string"
+          }
+        ],
+        "KeyColumns": [
+          {
+            "PropertyType": {
+              "Name": "ordinal number",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:323df361-784e-4062-a346-ff4ba80a78f0:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:non-dimensional:",
+            "ValueCount": 1,
+            "ValueType": "integer"
+          }
+        ],
+        "Source": "Workbook ReferenceValues/Published/ColumnBasedTableType.1.1.0.xlsx; commit SHA 2f6330a5.",
+        "CommitDate": "2024-01-22T16:32:12+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ColumnBasedTableType:SaturationFunction",
+      "kind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Saturation Function",
+        "NameAlias": [
+          {
+            "AliasName": "KrPc"
+          }
+        ],
+        "Description": "Relative permeability and capillary pressure as a function of saturation. The table is defined with one key column 'saturation' and three value columns, two 'relative permeability' columns and one 'capillary pressure' column. The fluid/gas types involved are not prescribed in the data.Columns[].FacetIDs; this definition is left to the individual table instantiations.",
+        "Code": "SaturationFunction",
+        "Columns": [
+          {
+            "PropertyType": {
+              "Name": "relative permeability",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8e3c5579-7efd-40d0-ab03-bc79452dd2db:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:permeability%20rock:",
+            "ValueCount": 1,
+            "ValueType": "number"
+          },
+          {
+            "PropertyType": {
+              "Name": "relative permeability",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8e3c5579-7efd-40d0-ab03-bc79452dd2db:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:permeability%20rock:",
+            "ValueCount": 1,
+            "ValueType": "number"
+          },
+          {
+            "PropertyType": {
+              "Name": "capillary pressure",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a816a113-1544-4f58-bc6d-7c030b65627b:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
+            "ValueCount": 1,
+            "ValueType": "number"
+          }
+        ],
+        "KeyColumns": [
+          {
+            "PropertyType": {
+              "Name": "saturation",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:cfe9293f-d5a9-486d-815a-a957cace90b6:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+            "ValueCount": 1,
+            "ValueType": "number"
+          }
+        ],
+        "Source": "Workbook ReferenceValues/Published/ColumnBasedTableType.1.1.0.xlsx; commit SHA bfcb68bb.",
+        "CommitDate": "2024-01-24T12:21:56+00:00"
+      }
+    }
+  ]
+}

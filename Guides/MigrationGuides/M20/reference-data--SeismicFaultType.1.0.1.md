@@ -28,7 +28,6 @@ Changes between [osdu:wks:reference-data--SeismicFaultType:1.0.1](../../../E-R/r
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook SeismicFaultType.1.0.1.xlsx](../../../ReferenceValues/Published/SeismicFaultType.1.0.1.xlsx)
 * [Manifest record SeismicFaultType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicFaultType.1.0.1.json)
 
 [Back to TOC](#TOC)

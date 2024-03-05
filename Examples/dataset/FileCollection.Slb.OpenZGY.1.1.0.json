@@ -79,7 +79,7 @@
     },
     "Compression": {
       "LossyCompressionIndicator": true,
-      "CompressionMethodTypeID": "namespace:reference-data--CompressionMethodType:Lossy.AdvancedVideoCoding:",
+      "CompressionMethodTypeID": "namespace:reference-data--CompressionMethodType:Lossy.2DimensionalPatternMatching:",
       "CompressionLevel": 12345.6,
       "CompressedByteCount": "13378823127",
       "UncompressedByteCount": "15032385536"

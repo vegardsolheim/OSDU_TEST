@@ -8,6 +8,7 @@
 Schema fragment holding properties common for all datasets.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractDataset:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Link to &rarr; Proposal workbook [AbstractDataset.1.0.0.xlsx](../../Proposals/abstract/AbstractDataset.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractDataset.1.0.0.json](../../Authoring/abstract/AbstractDataset.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractDataset.1.0.0.json](../../Generated/abstract/AbstractDataset.1.0.0.json)

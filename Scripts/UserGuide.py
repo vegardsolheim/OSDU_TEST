@@ -51,7 +51,7 @@ class Header(object):
 class UsageGuide(object):
     GUIDE_CHAPTERS = ['Guides', 'Chapters']
     USAGE_GUIDE = os.path.join(Constants.SCHEMA_ROOT, *GUIDE_CHAPTERS)
-    GUIDE_TOC = os.path.join(Constants.SCHEMA_ROOT, GUIDE_CHAPTERS[0], 'README.md')
+    GUIDE_TOC = os.path.join(Constants.SCHEMA_ROOT, GUIDE_CHAPTERS[0], Constants.README_MD)
     INLINE_LINK_RE = re.compile(r'\[([^\]]+)\]\(([^)]+)\)')
     TOC_ANCHOR = '<a name="TOC"></a>'
     GUIDE_TOC_TITLE = 'Schema Usage Guide Table of Contents'
@@ -307,6 +307,8 @@ class GlossaryItem(object):
             if k in self.PRP:
                 if isinstance(v, str):
                     v = v.replace('\r\n', '\n')  # Windows text file exception
+                    if v.endswith('\n'):
+                        v = v[:-1] + '<br>'  # preserve this line break
                 self.__setattr__(self.PRP[k], v)
 
     def term(self) -> Union[str, None]:
@@ -450,7 +452,15 @@ class Glossary(object):
         for i, line in enumerate(lines):
             lines[i] = lines[i].replace(self.LINK_TO_INDEX, toc_line)
         lines.extend(self.__get_footer())
+        lines = self.__treat_line_breaks(lines)
         Utility.save_md(lines, self.GLOSSARY_PATH)
+
+    @staticmethod
+    def __treat_line_breaks(lines: list[str]) -> list[str]:
+        new_lines = []
+        for line in lines:
+            new_lines.extend(re.split('[\n\r]', line))
+        return new_lines
 
     @staticmethod
     def get_guide_chapters() -> dict:

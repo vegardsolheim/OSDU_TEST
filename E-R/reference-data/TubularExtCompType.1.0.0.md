@@ -8,6 +8,7 @@
 List of tubular assembly external component (equipment) types for drilling, casing/liner and completion assemblies.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularExtCompType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [TubularExtCompType.1.0.0.xlsx](../../ReferenceValues/Published/TubularExtCompType.1.0.0.xlsx)

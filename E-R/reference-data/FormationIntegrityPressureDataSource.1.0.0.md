@@ -8,6 +8,7 @@
 The data source location of the measured values acquired during a Formation Integrity Test.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FormationIntegrityPressureDataSource:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [FormationIntegrityPressureDataSource.1.0.0.xlsx](../../ReferenceValues/Published/FormationIntegrityPressureDataSource.1.0.0.xlsx)

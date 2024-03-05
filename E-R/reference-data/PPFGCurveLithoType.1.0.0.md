@@ -8,6 +8,7 @@
 Reflects the lithological unit a PPFG curve is representing
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PPFGCurveLithoType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [PPFGCurveLithoType.1.0.0.xlsx](../../ReferenceValues/Published/PPFGCurveLithoType.1.0.0.xlsx)

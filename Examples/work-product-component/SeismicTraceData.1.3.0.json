@@ -501,7 +501,7 @@
     },
     "ProcessingParameters": [
       {
-        "ProcessingParameterTypeID": "namespace:reference-data--ProcessingParameterType:CMPInterval:",
+        "ProcessingParameterTypeID": "namespace:reference-data--ProcessingParameterType:BinSize:",
         "ProcessingParameterValue": "Example ProcessingParameterValue"
       }
     ],

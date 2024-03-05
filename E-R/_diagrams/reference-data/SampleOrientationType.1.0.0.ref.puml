@@ -27,6 +27,12 @@ package "SampleOrientationType Referenced-by View" <<rectangle>>
 class "<size:16>SampleOrientationType</size>" as SampleOrientationType <<reference-data>>
 left to right direction
 class "SampleOrientationType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractSampleProperties" <<abstract>> {
+Sample  →  SampleProperties.SampleOrientationTypeID
+}
+}
 package "master-data Entities" as MasterData <<frame>>
 {
 class "RockSample" <<master-data>> {
@@ -39,8 +45,9 @@ class "RockSampleAnalysis" <<work-product-component>> {
 SampleOrientationID
 }
 }
-"MasterData" -->  "SampleOrientationType" 
-"WorkProductComponent" -->  "SampleOrientationType" 
+"Abstract" -->  "SampleOrientationType"
+"MasterData" -->  "SampleOrientationType"
+"WorkProductComponent" -->  "SampleOrientationType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "SampleOrientationType" -right-|>  "AbstractReferenceType"
 }

@@ -8,6 +8,7 @@
 An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not monotonic.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--KDirectionType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [KDirectionType.1.0.0.xlsx](../../ReferenceValues/Published/KDirectionType.1.0.0.xlsx)

@@ -429,10 +429,10 @@
     },
     "BusinessIntentionID": "namespace:reference-data--WellBusinessIntention:Appraise:",
     "RoleID": "namespace:reference-data--WellRole:Inject.MultipleProducts:",
-    "InterestTypeID": "namespace:reference-data--WellInterestType:Yes:",
+    "InterestTypeID": "namespace:reference-data--WellInterestType:Yes.FinancialNonOperated:",
     "HistoricalInterests": [
       {
-        "InterestTypeID": "namespace:reference-data--WellInterestType:Yes:",
+        "InterestTypeID": "namespace:reference-data--WellInterestType:Yes.FinancialNonOperated:",
         "EffectiveDateTime": "2020-02-13",
         "TerminationDateTime": "2020-02-13"
       }

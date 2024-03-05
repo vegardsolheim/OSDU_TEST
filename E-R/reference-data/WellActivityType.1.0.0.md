@@ -8,6 +8,7 @@
 The type of well activity being conducted.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellActivityType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Reference value workbook [WellActivityType.1.0.0.xlsx](../../ReferenceValues/Published/WellActivityType.1.0.0.xlsx)
@@ -175,6 +176,7 @@ The type of well activity being conducted.
 | Referred to by | [WellActivity.1.1.0](../master-data/WellActivity.1.1.0.md) | WellActivityType | one |  |
 | Referred to by | [WellActivity.1.2.0](../master-data/WellActivity.1.2.0.md) | WellActivityType | one |  |
 | Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | WellboreCosts[].ActivityTypeID | many (as array) |  |
+| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | WellboreCosts[].ActivityTypeID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

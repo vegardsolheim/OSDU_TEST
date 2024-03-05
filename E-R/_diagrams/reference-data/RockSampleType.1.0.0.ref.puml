@@ -32,8 +32,11 @@ package "master-data Entities" as MasterData <<frame>>
 class "RockSample" <<master-data>> {
 SampleTypeID
 }
+class "Sample" <<master-data>> {
+SampleTypeID
 }
-"MasterData" -->  "RockSampleType" 
+}
+"MasterData" -->  "RockSampleType"
 abstract "AbstractReferenceType" <<Abstraction>>
 "RockSampleType" -right-|>  "AbstractReferenceType"
 }

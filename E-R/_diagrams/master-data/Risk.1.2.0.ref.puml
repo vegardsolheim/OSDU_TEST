@@ -32,6 +32,9 @@ package "master-data Entities" as MasterData <<frame>>
 class "ActivityPlan" <<master-data>> {
 WellPlanningActivities[].RiskIDs[]
 }
+class "BusinessDecision" <<master-data>> {
+RiskIDs[]
+}
 class "WellActivityProgram" <<master-data>> {
 Phases[].RiskIDs[]
 RiskIDs[]

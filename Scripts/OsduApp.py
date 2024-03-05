@@ -32,6 +32,8 @@ from Scripts.ManifestGenerator import ManifestGenerator, WorkbookReader
 from Scripts.SchemaServiceBootstrapper import SchemaServiceBootstrapper
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.DomainManagement import EntityDomainAssignments, DomainDescriptions
+from Scripts.OsduSpellChecker import OsduSpellChecker
+from Scripts.CommunityRepo import CommunityRepo
 
 
 class PairedRepos(object):
@@ -149,6 +151,92 @@ class HintsDialog(wx.Dialog):
     def update_actions():
         for key in HintsDialog.ACTIONS.keys():
             HintsDialog.ACTIONS[key] = ItemsRequiringUpdates.get_action_state(key)
+
+
+class NewMilestone(wx.Dialog):
+    def __init__(self, parent: wx.Panel, repo: CommunityRepo):
+        self.repo = repo
+        ti = repo.last_milestone_tag()
+        last_milestone = f'Name: {ti.milestone} Tag: {ti.tag_name}'
+        self.milestone_name, self.milestone_tag = self.repo.next_milestone_default(None)
+        title = 'New Milestone type required'
+        size = wx.Size(350, 230)
+        super().__init__(parent=parent, title=title,
+                         size=size,
+                         style=wx.DEFAULT_DIALOG_STYLE | wx.RESIZE_BORDER)
+        self.SetMinSize(size)
+        self.panel = wx.Panel(self)
+        self.buttonOk = wx.Button(self, wx.ID_OK)
+        self.buttonCancel = wx.Button(self, wx.ID_CANCEL)
+        self.sizerB = wx.StdDialogButtonSizer()
+        self.sizerB.AddButton(self.buttonOk)
+        self.sizerB.AddButton(self.buttonCancel)
+        self.sizerB.Realize()
+        self.sizer = wx.BoxSizer(wx.VERTICAL)
+        panel_sizer = wx.BoxSizer(wx.VERTICAL)
+        # Milestone-type Combo
+        bs0 = wx.BoxSizer(wx.HORIZONTAL)
+        label_name = wx.StaticText(self.panel, label="Milestone Name:", style=wx.ALIGN_RIGHT)
+        l_size = label_name.GetSize()
+        style = 0 if OsduApp.on_windows() else wx.CB_READONLY
+        combo = wx.Choice(self.panel, choices=Constants.MILESTONE_TYPES, style=style, name='MilestoneType')
+        self.milestone_type = Constants.MILESTONE_TYPES[0]
+        combo.SetSelection(0)
+        bs0.Add(combo, 2, wx.EXPAND | wx.ALL, 5)
+        panel_sizer.Add(bs0, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+        combo.Bind(wx.EVT_CHOICE, self.__on_milestone_type_select)
+        # Milestone Last
+        bs1 = wx.BoxSizer(wx.HORIZONTAL)
+        label_last = wx.StaticText(self.panel, label="Last Milestone:", style=wx.ALIGN_RIGHT, size=l_size)
+        bs1.Add(label_last, 1, wx.EXPAND | wx.ALL, 5)
+        self.last_txt_ctrl = wx.TextCtrl(self.panel, id=-1, value=last_milestone, pos=wx.DefaultPosition,
+                                        style=wx.SUNKEN_BORDER | wx.TE_READONLY)
+        bs1.Add(self.last_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
+        panel_sizer.Add(bs1, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+
+        # Milestone Name
+        bs2 = wx.BoxSizer(wx.HORIZONTAL)
+        bs2.Add(label_name, 1, wx.EXPAND | wx.ALL, 5)
+        self.nam_txt_ctrl = wx.TextCtrl(self.panel, id=-1, value=self.milestone_name, pos=wx.DefaultPosition,
+                                        style=wx.SUNKEN_BORDER | wx.TE_READONLY)
+        bs2.Add(self.nam_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
+        panel_sizer.Add(bs2, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+
+        label_tag = wx.StaticText(self.panel, label="Milestone Tag:", style=wx.ALIGN_RIGHT, size=l_size)
+        bs3 = wx.BoxSizer(wx.HORIZONTAL)
+        bs3.Add(label_tag, 1, wx.EXPAND | wx.ALL, 5)
+        self.tag_txt_ctrl = wx.TextCtrl(self.panel, id=-1, value=self.milestone_tag, pos=wx.DefaultPosition,
+                                        style=wx.SUNKEN_BORDER | wx.TE_READONLY)
+        bs3.Add(self.tag_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
+        panel_sizer.Add(bs3, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+
+        self.sizer.Add(self.panel, border=5, flag=wx.EXPAND | wx.ALIGN_LEFT | wx.ALL)
+        self.panel.SetSizer(panel_sizer)
+        self.sizer.Add(self.sizerB, border=5, flag=wx.ALIGN_RIGHT | wx.ALL)
+        self.SetSizer(self.sizer)
+
+    def __on_milestone_type_select(self, event):
+        self.milestone_type = Constants.MILESTONE_TYPES[event.EventObject.CurrentSelection]
+        self.milestone_name, self.milestone_tag = self.repo.next_milestone_default(self.milestone_type)
+        print(f'Got {self.milestone_type}:  Updating {self.milestone_name} {self.milestone_tag}')
+        self.nam_txt_ctrl.ChangeValue(self.milestone_name)
+        self.tag_txt_ctrl.ChangeValue(self.milestone_tag)
+
+    @staticmethod
+    def launch(parent: wx.Panel, repo: CommunityRepo) -> bool:
+        popup = not Utility.milestone_status()
+        ti = repo.last_milestone_tag()
+        popup = popup or ti.tag_name != Utility.last_saved_milestone_tag()
+        if popup:
+            with NewMilestone(parent, repo) as dlg:
+                if dlg.ShowModal() == wx.ID_OK:
+                    if dlg.milestone_name and dlg.milestone_tag:
+                        Utility.save_milestone_status(dlg.milestone_type,
+                                                      dlg.milestone_name, dlg.milestone_tag,
+                                                      ti.milestone, ti.tag_name, ti.date)
+                        return True
+            return False
+        return True
 
 
 class ProposalSelector(wx.Dialog):
@@ -329,6 +417,11 @@ class OsduApp(wx.Frame):
         self.__guide_examples_gauge(size)
         self.__upgrade_resources_gauge(size)
         self.__log_window()
+        repo = CommunityRepo()
+        if repo.ok:
+            ok = NewMilestone.launch(self.panel, repo)
+            if not ok:
+                exit('The next milestone type must be set. Exit')
 
     @staticmethod
     def on_windows() -> bool:
@@ -566,6 +659,16 @@ class OsduApp(wx.Frame):
         self._schema_repo_sid = combo.GetId()
         self.schema_repo_branch = self.schema_repo.branch_name
 
+    def __update_branch_name(self):
+        if isinstance(self.schema_branch_combo, wx.ComboBox):
+            previous_branch = self.schema_repo.branch_name
+            self.schema_repo = LocalRepo()
+            self.schema_branch_combo.ChangeValue(self.schema_repo.branch_name)
+            if previous_branch != self.schema_repo.branch_name:
+                print(f'Changed branch from {previous_branch} to {self.schema_repo.branch_name}')
+                self.schema_branch_combo.SetValue(self.schema_repo.branch_name)
+                ItemsRequiringUpdates.change_branch(self.schema_repo.branch_name)
+
     def __community_repo(self):
         bs = wx.BoxSizer(wx.HORIZONTAL)
         btn = wx.Button(self.panel, label='Local OSDU Community Mirror Repository...')
@@ -743,7 +846,7 @@ class OsduApp(wx.Frame):
                 try:
                     repo = LocalRepo(path=pathname)
                     os.environ['COMMUNITY_SCHEMA_REPO'] = pathname
-                    readme = os.path.join('E-R', 'README.md')
+                    readme = os.path.join('E-R', Constants.README_MD)
                     sha, time = repo.last_commit(readme)
                     if sha is None:
                         msg = "The repository doesn't seem to be correct."
@@ -751,6 +854,10 @@ class OsduApp(wx.Frame):
                         self.community.Clear()
                         self.community.AppendText(pathname)
                         self.paired_repos.set_community_mirror(pathname)
+                        community_repo = CommunityRepo(pathname)
+                        ok = NewMilestone.launch(self.panel, community_repo)
+                        if not ok:
+                            exit('The next milestone type must be set. Exit')
                 except git.InvalidGitRepositoryError as err:
                     msg = f'GitLab error:\n{str(err)}'
             if msg is not None:
@@ -758,8 +865,11 @@ class OsduApp(wx.Frame):
                     message.ShowModal()
 
     def __on_start(self, event):
+        OsduSpellChecker.reset()  # clear the word list
         Progress.reset()
         Logger.reset()
+        status = Utility.milestone_status()
+        self.__update_branch_name()
         self.__start_and_finish_logging(start=True)
         if isinstance(Logger.WIDGET, wx.TextCtrl):
             Logger.WIDGET.Clear()
@@ -791,7 +901,6 @@ class OsduApp(wx.Frame):
             Logger.stage_info_push('Reference Value Manifests')
             arguments = self.__manifest_generator_arguments()
             ManifestGenerator(arguments)
-            self.__manifest_generator_community_compare(self.__manifest_generator_option_widgets['CommunityCompare'])
             Logger.stage_info_pop()
         if self.example_to_run.GetValue():
             Logger.stage_info_push('Examples')
@@ -1003,11 +1112,10 @@ class OsduApp(wx.Frame):
             args = ManifestGenerator.external_arguments()
             args.report_community = path
             ManifestGenerator(args)
-            result = f'Output to the following JSON file:\n{ManifestGenerator.CHANGE_DETAILS_PATH}.'
             Logger.stage_info_pop()
         else:
             result = 'No comparison possible. No path to the "Local OSDU Community Mirror Repository" selected.'
-        return result
+        return ''
 
     def __schema_generator_arguments(self) -> argparse.Namespace:
         args = OsduSchemaComposer.arguments() if self.ARGUMENTS is None else self.ARGUMENTS

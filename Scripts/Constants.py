@@ -24,6 +24,8 @@ class Constants(object):
     OBJECT = 'object'
     ARRAY = 'array'
     BASE_TYPES = [STRING, INTEGER, NUMBER, BOOLEAN]
+    # Keep below up to date with Schema Usage Guide Appendix "Reserved Property Names":
+    RESERVED_PROPERTY_NAMES = ['VirtualProperties', 'AssociatedIdentities']
     FORMAT = 'format'
     EXAMPLE = 'example'
     PROPERTIES = 'properties'
@@ -53,6 +55,7 @@ class Constants(object):
     REFERENCE_VALUES = 'ReferenceValues'
     REFERENCE_VALUES_REPO = os.path.join(SCHEMA_ROOT, REFERENCE_VALUES)
     REFERENCE_VALUES_RESOURCES = 'Resources'
+    REFERENCE_DATA_WITHOUT_VALUES = ['IndexPropertyPathConfiguration', 'QualityDataRuleSet']
     WORKED_EXAMPLES_FOLDER = ['Examples', 'WorkedExamples']
     WORKED_EXAMPLES_GUIDE_FOLDER = [*WORKED_EXAMPLES_FOLDER, '_Guide']
     MIGRATION_FOLDER = ['Guides', 'MigrationGuides']
@@ -166,6 +169,7 @@ class Constants(object):
                                      "is defined by the 'kind', resolvable via the Schema Service."}
     DEPRECATED = 'DEPRECATED'
     SUPERSEDING = 'SupersedingKind'
+    AUTHORITY_VARIABLE = '{{schema-authority}}'
     # Manifest constants
     LEGAL_TAGS = ['{{LEGAL_TAG}}']
     OTHER_RELEVANT_COUNTRIES = [
@@ -233,6 +237,7 @@ class Constants(object):
     JOLT_CONFIGURATIONS = 'JoltConfigurations'
     EXPECTED = 'ExpectedResults'
     # frequently used
+    README_MD = 'README.md'
     TOC_ANCHOR = '<a name="TOC"></a>'
     BACK_TO_TOC = '[Back to TOC](#TOC)'
     ARROW_LINK = '&rarr; [{}]({})'
@@ -244,7 +249,13 @@ class Constants(object):
     LOAD_SEQUENCE = 'load_sequence.1.0.0.json'  # schema registration resource file - containing all schemas
     REPORT_COLUMNS = ['Cumulative Name', 'Parent Type', 'Value Type', 'Required?', 'Title', 'Description', 'Pattern',
                       'Format', 'Frame of Reference', 'Indexing hint', 'Derived', 'Natural key', 'Example']
-
+    # Milestone related constants
+    MILESTONE_STATE_FILE = os.path.join(SCHEMA_ROOT, '_doc','_MilestoneSettings.json')
+    MILESTONE_TYPES = ['Incremental Milestone', 'Platform Milestone']
+    MILESTONE_STATE = {}
+    MILESTONE_NEXT_NAME = ''
+    MILESTONE_NEXT_TAG = ''
+    MILESTONE_LAST_DATE = ''
 
     @staticmethod
     def create_virtual_property_structure(p_type: str, priority: list) -> dict:
@@ -396,11 +407,21 @@ class Constants(object):
 
     @staticmethod
     def get_overview_readme_path():
-        return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, 'README.md')
+        return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.README_MD)
 
     @staticmethod
     def get_superseded_readme_path():
         return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, 'SupersededREADME.md')
+
+    @staticmethod
+    def get_ppdm_lists_report_path():
+        return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, 'PPDM_Lists_Report.md')
+
+    @staticmethod
+    def get_manifest_report():
+        return  os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, *Constants.MANIFESTS_FOLDER,
+                             Constants.README_MD)
+
 
     @staticmethod
     def formatted_comma_separated_list(schema: dict) -> str:

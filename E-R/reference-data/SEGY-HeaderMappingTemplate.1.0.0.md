@@ -8,6 +8,7 @@
 The template for SEG-Y trace header mappings to facilitate SEG-Y trace header parsing and trace header value extraction, for, e.g., navigation.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M15, tag v0.18.1
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [SEGY-HeaderMappingTemplate.1.0.0.xlsx](../../ReferenceValues/Published/SEGY-HeaderMappingTemplate.1.0.0.xlsx)

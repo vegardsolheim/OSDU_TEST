@@ -8,6 +8,7 @@
 A schema fragment, which can hold explicit contact information (contact by value) and a relationship to a UserProfile (contact by reference). Both ways of capturing contact information can be used simultaneously : the 'by value' may capture the state of the contact at the time of recording, while the 'by reference' relationship to UserProfile captures the current state of the contact.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractContactUserProfile:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M21, tag v0.24.1
 * Link to &rarr; Proposal workbook [AbstractContactUserProfile.1.0.0.xlsx](../../Proposals/abstract/AbstractContactUserProfile.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractContactUserProfile.1.0.0.json](../../Authoring/abstract/AbstractContactUserProfile.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractContactUserProfile.1.0.0.json](../../Generated/abstract/AbstractContactUserProfile.1.0.0.json)
@@ -77,6 +78,9 @@ A schema fragment, which can hold explicit contact information (contact by value
 | Included by | [BusinessAssociate.1.0.0](../master-data/BusinessAssociate.1.0.0.md) | Addresses[].PrimaryContact | many (as array) |  |
 | Included by | [BusinessAssociate.1.0.0](../master-data/BusinessAssociate.1.0.0.md) | Contacts[] | many (as array) |  |
 | Included by | [BusinessAssociate.1.0.0](../master-data/BusinessAssociate.1.0.0.md) | Person | one |  |
+| Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | Contributors[] | many (as array) |  |
+| Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | DecisionOwners[] | many (as array) |  |
+| Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | DecisionMakers[] | many (as array) |  |
 | Included by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | JobContact[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

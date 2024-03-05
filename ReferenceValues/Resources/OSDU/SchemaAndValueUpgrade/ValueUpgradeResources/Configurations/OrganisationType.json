@@ -1,0 +1,11 @@
+{
+  "{{NAMESPACE}}:reference-data--OrganisationType:AcademicInstitution:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--OrganisationType:Academy:"
+  },
+  "{{NAMESPACE}}:reference-data--OrganisationType:GovernmentAgency:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--OrganisationType:Government:"
+  },
+  "{{NAMESPACE}}:reference-data--OrganisationType:IndustryOrganization:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--OrganisationType:Association:"
+  }
+}

@@ -8,9 +8,10 @@
 The technique to preserve or stabilize the core sample on removal from the core barrel or at the time of sample extraction.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CorePreservationType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [CorePreservationType.1.0.1.xlsx](../../ReferenceValues/Published/CorePreservationType.1.0.1.xlsx)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--CorePreservationType:1.0.1`](../../Guides/MigrationGuides/M23.0/reference-data--CorePreservationType.1.0.1.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--CorePreservationType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--CorePreservationType.1.0.1.md)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--CorePreservationType:1.0.0` &rarr; `osdu:wks:reference-data--CorePreservationType:1.0.1`](../../Guides/MigrationGuides/M17/CorePreservationType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-CorePreservationType.1.0.1.xlsx](../../Proposals/reference-data/schema-CorePreservationType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -131,35 +132,34 @@ The technique to preserve or stabilize the core sample on removal from the core 
 
 # Reference Values for CorePreservationType.1.0.1
 
-* Status: Published
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Core Preservation Method**", PPDM Table Name "**R_CORE_HANDLING**"
   * [PPDM Association "Core_Preservation_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Core_Preservation_Method)
 * The table below shows all 19 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [CorePreservationType](../../ReferenceValues/Manifests/reference-data/OPEN/CorePreservationType.1.0.1.json).
-* Link to the reference value workbook for &rarr; [CorePreservationType.1.0.1.xlsx](../../ReferenceValues/Published/CorePreservationType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CorePreservationType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|ClingWrapAndWaxSeal|ClingWrapAndWaxSeal|Cling wrap and wax seal|-|Combination of cling-wrap and wax-sealed. Will be cling-wrapped first such as plastic cling-wrap.|-|PPDM Association|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|ClingWrapWaxSealed|~~ClingWrapWaxSealed~~|~~Cling-wrap and Wax-sealed~~|~~-~~|~~DEPRECATED: Please use Code=&quot;ClingWrapAndWaxSeal&quot; with Name=&quot;ClingWrapAndWaxSeal&quot; instead. Combination of cling-wrap and wax-sealed. Will be cling-wrapped first such as plastic cling-wrap.~~|~~-~~|~~PPDM Association~~|~~Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
-|ClingWrap|ClingWrap|Cling-wrap|-|Core wrapped in plastic or cling wrap|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Cling&nbsp;wrap",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|Cryogenic|~~Cryogenic~~|~~Cryogenic~~|~~-~~|~~Core is maintained at a freezing condition typically for saturated fluids.~~|~~-~~|~~PPDM Association~~|~~Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
-|FiberglassSleeve|FiberglassSleeve|Fiberglass sleeve|-|The core is wrapped in glass-reinforced plastic.|-|PPDM Association|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|FoamInjected|~~FoamInjected~~|~~Foam-injected~~|~~-~~|~~DEPRECATED: Please use Code=&quot;FoamInjection&quot; with Name=&quot;FoamInjection&quot; instead. Core injected with foam~~|~~-~~|~~PPDM Association~~|~~Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
-|FoamInjection|FoamInjection|Foam injection|-|Core injected with foam|-|PPDM Association|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|FoilWrapAndWaxSeal|FoilWrapAndWaxSeal|Foil wrap and wax seal|-|Combination of foil-wrap and wax-sealed. Will be foil-wrapped first such as aluminum foil.|-|PPDM Association|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|FoilWrapWaxSealed|~~FoilWrapWaxSealed~~|~~Foil-wrap and Wax-sealed~~|~~-~~|~~DEPRECATED: Please use Code=&quot;FoilWrapAndWaxSeal&quot; with Name=&quot;FoilWrapAndWaxSeal&quot; instead. Combination of foil-wrap and wax-sealed. Will be foil-wrapped first such as aluminum foil.~~|~~-~~|~~PPDM Association~~|~~Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
-|Gypsum|Gypsum|Gypsum|-|Core injected with Gypsum.|-|PPDM Association|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|MineralOilCoat|MineralOilCoat|Mineral oil coat|-|Preserved in mineral oil typically for shale samples reserved for rock mechanics|-|PPDM Association|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|MineralOil|~~MineralOil~~|~~Mineral Oil~~|~~-~~|~~DEPRECATED: Please use Code=&quot;MineralOilCoat&quot; with Name=&quot;MineralOilCoat&quot; instead. Preserved in mineral oil typically for shale samples reserved for rock mechanics~~|~~-~~|~~PPDM Association~~|~~Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
-|NoPreservation|NoPreservation|No preservation|-|Non-preserved, standard core.|-|PPDM Association|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|ResinCoated|~~ResinCoated~~|~~Resin-coated~~|~~-~~|~~DEPRECATED: Please use Code=&quot;ResinCoat&quot; with Name=&quot;ResinCoat&quot; instead. Core coated in resin~~|~~-~~|~~PPDM Association~~|~~Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
-|ResinCoat|ResinCoat|Resin coat|-|Core coated in resin|-|PPDM Association|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|Standard|~~Standard~~|~~Standard~~|~~-~~|~~DEPRECATED: Please use Code=&quot;NoPreservation&quot; with Name=&quot;NoPreservation&quot; instead. Non-preserved, standard core.~~|~~-~~|~~PPDM Association~~|~~Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
-|TeflonEncapsulation|TeflonEncapsulation|Teflon encapsulation|-|Sample is wrapped in a teflon sleeve with a screen on one or both ends.|-|PPDM Association|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
-|WaxSealed|~~WaxSealed~~|~~Wax-sealed~~|~~-~~|~~DEPRECATED: Please use Code=&quot;WaxSeal&quot; with Name=&quot;WaxSeal&quot; instead. Core sealed in wax, either with or without inner barrel.~~|~~-~~|~~PPDM Association~~|~~Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.~~|~~2023-02-09T08:31:51+00:00~~|~~True~~|
-|WaxSeal|WaxSeal|Wax seal|-|Core sealed in wax, either with or without inner barrel.|-|PPDM Association|Workbook ReferenceValues/Published/CorePreservationType.1.0.1.xlsx; commit SHA 2ead62c2.|2023-02-09T08:31:51+00:00|-|
+|ClingWrapAndWaxSeal|ClingWrapAndWaxSeal|Cling wrap and wax seal|-|Combination of cling-wrap and wax-sealed. Will be cling-wrapped first such as plastic cling-wrap.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:17:50+00:00|-|
+|ClingWrapWaxSealed|~~ClingWrapWaxSealed~~|~~Cling-wrap and Wax-sealed~~|~~-~~|~~DEPRECATED: Please use Code=&quot;ClingWrapAndWaxSeal&quot; with Name=&quot;Cling wrap and wax seal&quot; instead. Combination of cling-wrap and wax-sealed. Will be cling-wrapped first such as plastic cling-wrap.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-11-09T08:17:50+00:00~~|~~True~~|
+|ClingWrap|ClingWrap|Cling-wrap|-|Core wrapped in plastic or cling wrap|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Cling&nbsp;wrap",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:17:50+00:00|-|
+|Cryogenic|~~Cryogenic~~|~~Cryogenic~~|~~-~~|~~Core is maintained at a freezing condition typically for saturated fluids.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-11-09T08:17:50+00:00~~|~~True~~|
+|FiberglassSleeve|FiberglassSleeve|Fiberglass sleeve|-|The core is wrapped in glass-reinforced plastic.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:17:50+00:00|-|
+|FoamInjected|~~FoamInjected~~|~~Foam-injected~~|~~-~~|~~DEPRECATED: Please use Code=&quot;FoamInjection&quot; with Name=&quot;Foam injection&quot; instead. Core injected with foam~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-11-09T08:17:50+00:00~~|~~True~~|
+|FoamInjection|FoamInjection|Foam injection|-|Core injected with foam|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:17:50+00:00|-|
+|FoilWrapAndWaxSeal|FoilWrapAndWaxSeal|Foil wrap and wax seal|-|Combination of foil-wrap and wax-sealed. Will be foil-wrapped first such as aluminum foil.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:17:50+00:00|-|
+|FoilWrapWaxSealed|~~FoilWrapWaxSealed~~|~~Foil-wrap and wax-sealed~~|~~-~~|~~DEPRECATED: Please use Code=&quot;FoilWrapAndWaxSeal&quot; with Name=&quot;Foil wrap and wax seal&quot; instead. Combination of foil-wrap and wax-sealed. Will be foil-wrapped first such as aluminum foil.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-11-09T08:17:50+00:00~~|~~True~~|
+|Gypsum|Gypsum|Gypsum|-|Core injected with Gypsum.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:17:50+00:00|-|
+|MineralOilCoat|MineralOilCoat|Mineral oil coat|-|Preserved in mineral oil typically for shale samples reserved for rock mechanics|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:17:50+00:00|-|
+|MineralOil|~~MineralOil~~|~~Mineral Oil~~|~~-~~|~~DEPRECATED: Please use Code=&quot;MineralOilCoat&quot; with Name=&quot;Mineral oil coat&quot; instead. Preserved in mineral oil typically for shale samples reserved for rock mechanics~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-11-09T08:17:50+00:00~~|~~True~~|
+|NoPreservation|NoPreservation|No preservation|-|Non-preserved, standard core.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:17:50+00:00|-|
+|ResinCoated|~~ResinCoated~~|~~Resin-coated~~|~~-~~|~~DEPRECATED: Please use Code=&quot;ResinCoat&quot; with Name=&quot;Resin coat&quot; instead. Core coated in resin~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-11-09T08:17:50+00:00~~|~~True~~|
+|ResinCoat|ResinCoat|Resin coat|-|Core coated in resin|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:17:50+00:00|-|
+|Standard|~~Standard~~|~~Standard~~|~~-~~|~~DEPRECATED: Please use Code=&quot;NoPreservation&quot; with Name=&quot;No preservation&quot; instead. Non-preserved, standard core.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-11-09T08:17:50+00:00~~|~~True~~|
+|TeflonEncapsulation|TeflonEncapsulation|Teflon encapsulation|-|Sample is wrapped in a teflon sleeve with a screen on one or both ends.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:17:50+00:00|-|
+|WaxSealed|~~WaxSealed~~|~~Wax-sealed~~|~~-~~|~~DEPRECATED: Please use Code=&quot;WaxSeal&quot; with Name=&quot;Wax seal&quot; instead. Core sealed in wax, either with or without inner barrel.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-11-09T08:17:50+00:00~~|~~True~~|
+|WaxSeal|WaxSeal|Wax seal|-|Core sealed in wax, either with or without inner barrel.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:17:50+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -187,6 +187,7 @@ The technique to preserve or stabilize the core sample on removal from the core 
 | Referred to by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | PreservationTypeID | one |  |
 | Referred to by | [RockSample.1.1.0](../master-data/RockSample.1.1.0.md) | PreservationTypeID | one |  |
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | PreservationTypeID | one |  |
+| Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | PreservationTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

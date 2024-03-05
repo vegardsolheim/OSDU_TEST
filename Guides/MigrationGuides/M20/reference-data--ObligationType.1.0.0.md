@@ -42,7 +42,6 @@ Changes between [osdu:wks:reference-data--ObligationType:1.0.0](../../../E-R/ref
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook ObligationType.1.0.0.xlsx](../../../ReferenceValues/Published/ObligationType.1.0.0.xlsx)
 * [Manifest record ObligationType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/ObligationType.1.0.0.json)
 
 [Back to TOC](#TOC)

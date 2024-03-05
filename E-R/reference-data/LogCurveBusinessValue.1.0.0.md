@@ -8,6 +8,7 @@
 Used to describe the log curve business values.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LogCurveBusinessValue:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [LogCurveBusinessValue.1.0.0.xlsx](../../ReferenceValues/Published/LogCurveBusinessValue.1.0.0.xlsx)

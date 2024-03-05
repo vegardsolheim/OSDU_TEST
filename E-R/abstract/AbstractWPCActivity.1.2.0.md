@@ -8,6 +8,7 @@
 The activity abstraction included by projects (master-data) and work-product-component group-type specialisations.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWPCActivity:1.2.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * **Superseded by** &rarr; [`osdu:wks:AbstractWPCActivity:1.2.1`](AbstractWPCActivity.1.2.1.md)
 * **Migration Guide (M20)** [`osdu:wks:AbstractWPCActivity:1.2.0` &rarr; `osdu:wks:AbstractWPCActivity:1.2.1`](../../Guides/MigrationGuides/M20/abstract--AbstractWPCActivity.1.2.0.md)
 * **Migration Guide (M18)** [`osdu:wks:AbstractWPCActivity:1.1.0` &rarr; `osdu:wks:AbstractWPCActivity:1.2.0`](../../Guides/MigrationGuides/M18/AbstractWPCActivity.1.1.0.md)

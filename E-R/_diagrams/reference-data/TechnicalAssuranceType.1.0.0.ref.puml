@@ -58,6 +58,8 @@ BoundaryFeature  →  TechnicalAssuranceTypeID
 BoundaryFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 BusinessAssociate  →  TechnicalAssuranceTypeID
 BusinessAssociate  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+BusinessDecision  →  TechnicalAssuranceTypeID
+BusinessDecision  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 CasingDesign  →  TechnicalAssuranceTypeID
 CasingDesign  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 CollaborationProject  →  TechnicalAssuranceTypeID
@@ -184,14 +186,17 @@ CementJob  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ColumnBasedTable  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 DataQuality  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 Document  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+DowntimeEvent  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 EarthModelInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 FaultInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 FaultSystem  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+FlowTest  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 FluidBoundaryInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 FormationIntegrityTest  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GenericImage  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GenericProperty  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GenericRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+GeoLabelSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GeoReferencedImage  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GeobodyBoundaryInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GeobodyInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
@@ -210,6 +215,7 @@ PPFGDataset  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 PersistedCollection  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 PlannedLithology  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ProcessedInSAR  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+ProductionValues  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ReservoirEstimatedVolumes  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ReservoirModelScenario  →  TechnicalAssurances[].TechnicalAssuranceTypeID
@@ -246,6 +252,7 @@ VelocityModeling  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 VoidageGroupInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellFluidsReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellLog  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+WellMAASP  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellOperationsReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellboreIntervalSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 WellboreMarkerSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID

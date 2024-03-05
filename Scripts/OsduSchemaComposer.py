@@ -120,6 +120,7 @@ class OsduSchemaComposer(object):
                         self.__customize()
                         self.__add_resources()
                         self.__merge_data()
+                    self.__validate_property_names()
                     self.__test_patterns()
                     self.__test_uom_hints()
                     self.__test_derived_properties()
@@ -355,15 +356,14 @@ class OsduSchemaComposer(object):
         }
 
     def __save_dependencies(self):
-        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
+        path = EntityDependencies.ENTITY_DEPENDENCIES_PATH
         if not self.__force and os.path.exists(path):  # file exists, merge
             dependencies = self.entity_dependencies  # park
             self.entity_dependencies = Utility.load_json(path)  # load all
             for key, value in dependencies.items():
                 self.entity_dependencies[key] = value  # merge freshly processed
         self.__mark_superseded_types()
-        Utility.save_json(self.entity_dependencies, path, sort_keys=True)  # save
-        EntityDependencies.ENTITY_DEPENDENCIES = self.entity_dependencies  # update with latest
+        EntityDependencies.save_dependencies(self.entity_dependencies)
 
     def __mark_superseded_types(self):
         names = {}
@@ -861,6 +861,28 @@ class OsduSchemaComposer(object):
         elif isinstance(schema, list):
             for item in schema:
                 OsduSchemaComposer.__find_uom_hints(item, cumulative_key, uom_hints)
+
+    def __validate_property_names(self):
+        names = []
+        self.__scan_property_names(self.schema, names)
+        for name in names:
+            if name in Constants.RESERVED_PROPERTY_NAMES:
+                Logger.error_abort(f'Error: {name} is a reserved name and cannot be used as property name.')
+
+    @staticmethod
+    def __scan_property_names(schema, names: list[str]):
+        if isinstance(schema, dict):
+            OsduSchemaComposer.__scan_property_names_in_dict(schema, names)
+        elif isinstance(schema, list):
+            for item in schema:
+                OsduSchemaComposer.__scan_property_names(item, names)
+
+    @staticmethod
+    def __scan_property_names_in_dict(schema, names: list[str]):
+        for key, value in schema.items():
+            if OsduSchemaComposer.__is_a_relation_candidate(value):  # type string
+                names.append(key)
+            OsduSchemaComposer.__scan_property_names(value, names)
 
     @staticmethod
     def __find_uom_hints_in_dict(schema: dict, cumulative_key: str, uom_hints: dict):

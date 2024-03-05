@@ -8,6 +8,7 @@
 Energistics Packaging Convention  (EPC) supports complex, multi-file datasets. This file collection allows to keep the EPC file with its external parts (in most cases a single HDF5 file) all together.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--FileCollection.EPC:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: Energistics
 * Link to &rarr; Proposal workbook [FileCollection.EPC.1.0.0.xlsx](../../Proposals/dataset/FileCollection.EPC.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.EPC.1.0.0.json](../../Authoring/dataset/FileCollection.EPC.1.0.0.json)

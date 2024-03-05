@@ -8,6 +8,7 @@
 Isolated interval isolation mechanism, for example, Swellable Packers, Cement, Hydraulic Swell Packers, Inflatable Packers, etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--IsolatedIntervalIsolationMechanism:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [IsolatedIntervalIsolationMechanism.1.0.0.xlsx](../../ReferenceValues/Published/IsolatedIntervalIsolationMechanism.1.0.0.xlsx)

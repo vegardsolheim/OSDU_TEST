@@ -5,8 +5,6 @@ auto-appended when the community schema mirror site changes (new snapshot). The 
 https://community.opengroup.org/osdu/data/data-definitions/-/tree/master. Additional comments can be added after the
 link to the auto-generated change report.
 
----
-
 # Snapshot 2021-04-01
 
 Detailed report of changes _after_ [2021-04-01](./_ChangeReports/ChangeReport-2021-04-01.md).
@@ -18,8 +16,6 @@ Detailed report of changes _after_ [2021-04-01](./_ChangeReports/ChangeReport-20
        CompanyName:CurveMnemonic leaving 392 records out because they were dropped. Now duplicate records with the same
        CompanyName:CurveMnemonic are suffixed by a counter, e.g. CompanyName:CurveMnemonic:3 for the third occurrence of
        this CompanyName:CurveMnemonic in the incoming raw "PWLS v3.0 Logs.xlsx" Curves sheet
-
----
 
 # Snapshot 2021-04-29
 
@@ -78,9 +74,7 @@ Detailed report of changes _after_ [2021-04-29](./_ChangeReports/ChangeReport-20
    persistence mechanism. See
    [`osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0`](../E-R/reference-data/UnitOfMeasureConfiguration.1.0.0.md).
 
----
-
-# Snapshot 2021-07-29 (towards M09)
+# Milestone M9 Tag v0.12.0
 
 Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-2021-07-29.md).
 
@@ -154,9 +148,7 @@ Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-20
        [`osdu:wks:master-data--ActivityTemplateArc:1.0.0`](./master-data/ActivityTemplateArc.1.0.0.md). It is expected
        that this type is not in widespread use; therefore the minor version is not incremented.
 
----
-
-# Snapshot 2021-11-09 (towards M10)
+# Milestone M10 Tag v0.13.0
 
 Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-2021-11-09.md).
 
@@ -411,9 +403,7 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
         27. [`osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0`](./work-product-component/UnstructuredColumnLayerGridRepresentation.1.0.0.md)
         28. [`osdu:wks:work-product-component--UnstructuredGridRepresentation:1.0.0`](./work-product-component/UnstructuredGridRepresentation.1.0.0.md)
 
----
-
-# Snapshot 2022-01-14 (towards M11)
+# Milestone M11 Tag v0.14.0
 
 Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-2022-01-14.md).
 
@@ -528,9 +518,7 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
     4. [WellboreTrajectory.1.1.0](../Examples/WorkedExamples/WellboreTrajectory/README.md)
     5. [WellLog.1.1.0](../Examples/WorkedExamples/WellLog/README.md)
 
----
-
-# Snapshot 2022-03-18 (towards M12)
+# Milestone M12 Tag v0.15.0
 
 Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-2022-03-18.md).
 
@@ -719,9 +707,7 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
            storage location of an item, e.g. a rock or fluid sample, seismic tape, where (facility), by whom
            (organisation), when (dates) and how (description)._
 
----
-
-# Snapshot 2022-05-20 (towards M13)
+# Milestone M13 Tag v0.16.0
 
 Detailed report of changes _after_ [2022-05-20](./_ChangeReports/ChangeReport-2022-05-20.md).
 
@@ -853,7 +839,7 @@ Detailed report of changes _after_ [2022-05-20](./_ChangeReports/ChangeReport-20
             Liquid pill pumped to optimise perforation job, e.g., debris prevention.
 
 
-# Snapshot 2022-07-22 (towards M14)
+# Milestone M14 Tag v0.17.1
 
 Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-2022-07-22.md).
 
@@ -958,7 +944,7 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
 
 
 
-# Snapshot 2022-09-23 (towards M15)
+# Milestone M15 Tag v0.18.1
 
 Detailed report of changes _after_ [2022-09-23](./_ChangeReports/ChangeReport-2022-09-23.md).
 
@@ -1079,7 +1065,7 @@ Changes to entity schemas:
          is a new, FIXED reference list enumerating the discoverability of a given property in the UsingKinds of
          reference-data--ReferenceValueUpgradeLookUp.
 
-# Snapshot 2022-11-09 (towards M16)
+# Milestone M16 Tag v0.19.0
 
 Detailed report of changes _after_ [2022-11-09](./_ChangeReports/ChangeReport-2022-11-09.md).
 
@@ -1161,7 +1147,7 @@ Changes to entity schemas:
        subject to change and reviewed by PPDM.
 
 
-# Snapshot 2023-01-27 (towards M17)
+# Milestone M17 Tag v0.20.0
 
 Detailed report of changes _after_ [2023-01-27](./_ChangeReports/ChangeReport-2023-01-27.md).
 
@@ -1235,7 +1221,7 @@ Changes to entity schemas:
        disclose mud/fluid and conveyance method during
        logging. [Migration guide for WellLog:1.3.0](../Guides/MigrationGuides/M17/WellLog.1.2.0.md).
 
-# Snapshot 2023-03-17 (towards M18)
+# Milestone M18 Tag v0.21.0
 
 Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-2023-03-17.md).
 
@@ -1320,8 +1306,7 @@ Detailed report of changes _after_ [2023-03-17](./_ChangeReports/ChangeReport-20
     5. Additional reference values for `EncodingFormatType` to support `application/json`, `application/x-hdf5`
        and `application/x-epc+zip`
 
-
-# Snapshot 2023-05-05 (towards M19)
+# Milestone M19 Tag v0.22.0
 
 Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-2023-05-05.md).
 
@@ -1491,7 +1476,7 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
        5. [`osdu:wks:reference-data--ReservoirType:1.0.0`](./reference-data/ReservoirType.1.0.0.md) _The type of hydrocarbon reservoir described (Could be conventional or oil sands deposit - Could also refers to the reason: administrative reasons or for geologic definitions._
 
 
-# Snapshot 2023-06-30 (towards M20)
+# Milestone M20 Tag v0.23.0
 
 Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-2023-06-30.md).
 
@@ -1587,7 +1572,7 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
        [Details here](../Guides/MigrationGuides/M20/README.md#changes-in-attributionauthority-only).
 
 
-# Snapshot 2023-08-18 (towards M21)
+# Milestone M21 Tag v0.24.1
 
 Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-2023-08-18.md).
 
@@ -1680,7 +1665,7 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
        CompartmentInterpretationID and further identifying a CompartmentMemberIdentifier. Changes are
        [detailed here](../Guides/MigrationGuides/M21/master-data--ReservoirSegment.1.0.0.md).
 
-# Snapshot 2023-10-06 (towards M22)
+# Milestone M22 Tag v0.25.1
 
 Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-2023-10-06.md).
 
@@ -1777,14 +1762,110 @@ Detailed report of changes _after_ [2023-10-06](./_ChangeReports/ChangeReport-20
          &rarr; [reference-data--WellFluidRole](./reference-data/WellFluidRole.1.0.0.md). Types previously referring to
          FluidRole are updated to also permit relationships to the new WellFluidRole.
 
+<a name="snapshot-2023-11-24-towards-m23"></a>
 
-# Snapshot 2023-11-24 (towards M23)
+# Milestone M23.0 Tag v0.26.0
 
 Detailed report of changes _after_ [2023-11-24](./_ChangeReports/ChangeReport-2023-11-24.md).
 
 1. Reference Value Lists
     1. [SeismicPhase](./reference-data/SeismicPhase.1.0.0.md) received improved value descriptions aas well as one more
-       value. Details in the [migration report](../Guides/MigrationGuides/M23/reference-data--SeismicPhase.1.0.0.md).
+       value. Details in the [migration report](../Guides/MigrationGuides/M23.0/reference-data--SeismicPhase.1.0.0.md).
     2. Governance for [TubularMaterialType](./reference-data/TubularMaterialType.1.0.0.md) is transferred back to OSDU.
        No changes in the reference values themselves except for setting the
-       [attribution authority back to OSDU](../Guides/MigrationGuides/M23/reference-data--TubularMaterialType.1.0.0.md).
+       [attribution authority back to OSDU](../Guides/MigrationGuides/M23.0/reference-data--TubularMaterialType.1.0.0.md).
+    3. Patched description for [DataQualityRuleSet](../Guides/MigrationGuides/M23.0/reference-data--DataQualityRuleSet.1.0.0.md).
+    4. Reference values for
+       [CementConstantGasMethod](../Guides/MigrationGuides/M23.0/reference-data--CementConstantGasMethod.1.0.0.md).
+    5. **Full revision of all PPDM curated and governed reference value lists.** PPDM resources are not replicated in
+       OSDU's GitLab. The procedure is explained in [Member GitLab resource](../ReferenceValues/Resources/PPDM/README.md).
+       [All PPDM curated reference value lists.](PPDM_Lists_Report.md)
+   6. Deprecations and additional values for
+      [FacetRole](../Guides/MigrationGuides/M23.0/reference-data--FacetRole.1.1.0.md).
+   7. Related to [Storage issue #213](https://community.opengroup.org/osdu/platform/system/storage/-/issues/213):
+       1. "reference-data--DepositionalEnvironment:MarineSubaqueousVolcaniclastic.Reworked." removed, replaced by
+          "reference-data--DepositionalEnvironment:MarineSubaqueousVolcaniclastic.Reworked", see
+          [details](../Guides/MigrationGuides/M23.0/reference-data--DepositionalEnvironment.1.0.0.md)
+       2. "reference-data--LogCurveType:BakerHughesInteq:OVAL." removed. no replacement because
+          "reference-data--LogCurveType:BakerHughesInteq:OVAL" was already defined with the same properties, but
+          different descriptions, see [details](../Guides/MigrationGuides/M23.0/reference-data--LogCurveType.1.1.0.md).
+       3. reference-data--PreferredSchemaVersion:1.0.0: all record ids had a trailing dot; all are removed and replaced
+          with the same ids stripped by the trailing dot, see
+          [details](../Guides/MigrationGuides/M23.0/reference-data--PreferredSchemaVersion.1.0.0.md)
+       4. reference-data--QualityDataRule:1.1.1 - already a deprecated list replaced by DataQualityRule - contained a
+          number of record ids with trailing dots. All such values were removed and replaced by stripped values, see
+          [details](../Guides/MigrationGuides/M23.0/reference-data--QualityDataRule.1.1.1.md)
+2. **Rock and Fluid Analysis**
+    1. [AbstractSampleProperties](./abstract/AbstractSampleProperties.1.1.0.md) - correcting an accidentally empty
+       fragment to the original intent.
+    2. [master-data--Sample](./master-data/Sample.2.1.0.md) including the corrected AbstractSampleProperties and
+       permitting [RockSampleType](./reference-data/RockSampleType.1.0.0.md) as `SampleTypeID`. For all details, see
+       the [migration document](../Guides/MigrationGuides/M23.0/master-data--Sample.2.0.0.md).
+3. **Reservoir Management**<br>
+   Introduction of geo-labels to summarise characteristic basin, field, prospect, reservoir, reservoir segment, well or
+   wellbore properties. The usage is demonstrated in the
+   [worked examples section](../Examples/WorkedExamples/ReservoirManagement/GeoLabels/README.md). The main
+   components are:
+    1. [work-product-component--GeoLabelSet](./work-product-component/GeoLabelSet.1.0.0.md), the container of the
+       labels, with
+    2. [AbstractLabelAndValue](./abstract/AbstractLabelAndValue.1.0.0.md), the `data.LabelAndValues[]` element schema
+       fragment.
+    3. [reference-data--GeoLabelType](./reference-data/GeoLabelType.1.0.0.md), the GeoLabel specification providing
+       value type and value context. These records can use FacetType/FacetRole facets. A number of values have been
+       added to FacetRole, see [change details](../Guides/MigrationGuides/M23.0/reference-data--FacetRole.1.1.0.md).
+4. **Well Delivery/Well Domain**
+    1. New properties were added to
+       [osdu:wks:master-data--TubularAssembly:2.1.0](./master-data/TubularAssembly.2.0.0.md); changes are summarised
+       [here](../Guides/MigrationGuides/M23.0/master-data--TubularAssembly.2.0.0.md).
+    2. Similarly, new properties were added to
+       [osdu:wks:master-data--TubularComponent:2.1.0](./master-data/TubularComponent.2.1.0.md); changes are summarized
+       [here](../Guides/MigrationGuides/M23.0/master-data--TubularComponent.2.0.0.md).
+5. **Generic Domain**
+    1. **New [master-data--BusinessDecision:1.0.0](./master-data/BusinessDecision.1.0.0.md)** capturing the
+       data foundation of business decisions and decision quality. Please refer to
+       the [worked examples section](../Examples/WorkedExamples/BusinessDecisions/README.md). The entity comes with
+       three sets of reference value lists:
+    2. Business Decision specific reference-data entities:
+        1. [reference-data--AssessedDecisionQuality:1.0.0](./reference-data/AssessedDecisionQuality.1.0.0.md)
+           _It is a measure of how well a decision is made, taking into account factors such as the information
+           available, the logic applied, and the potential consequences._
+        2. [reference-data--DecisionApprovalStatus:1.0.0](./reference-data/DecisionApprovalStatus.1.0.0.md)
+           _The technical approval level for decisions, e.g., Peer Review, Discipline Expert, Holistic Integration._
+        3. [reference-data--DecisionLevel:1.0.0](./reference-data/DecisionLevel.1.0.0.md) _The business
+           authority level, e.g., Manager, Portfolio, Strategic._
+6. **Production MVP 1**<br>
+   Supporting [Production Reporting (worked examples)](../Examples/WorkedExamples/Production/README.md) the following
+   production related entities are added:
+    1. [work-product-component--ProductionValues:1.0.0](./work-product-component/ProductionValues.1.0.0.md)
+    2. [work-product-component--DowntimeEvent:1.0.0](./work-product-component/DowntimeEvent.1.0.0.md)
+    3. [work-product-component--FlowTest:1.0.0](./work-product-component/FlowTest.1.0.0.md)
+    4. Associated reference data lists:
+        1. [reference-data--AmendReason:1.0.0](./reference-data/AmendReason.1.0.0.md)
+        2. [reference-data--DispositionType:1.0.0](./reference-data/DispositionType.1.0.0.md)
+        3. [reference-data--DowntimeComponentType:1.0.0](./reference-data/DowntimeComponentType.1.0.0.md)
+        4. [reference-data--DowntimeEventStatus:1.0.0](./reference-data/DowntimeEventStatus.1.0.0.md)
+        5. [reference-data--DowntimeReasonDetailType:1.0.0](./reference-data/DowntimeReasonDetailType.1.0.0.md)
+        6. [reference-data--DowntimeReasonType:1.0.0](./reference-data/DowntimeReasonType.1.0.0.md)
+        7. [reference-data--DownTimeType:1.0.0](./reference-data/DownTimeType.1.0.0.md)
+        8. [reference-data--DurationContext:1.0.0](./reference-data/DurationContext.1.0.0.md)
+        9. [reference-data--ProductionPropertyType:1.0.0](./reference-data/ProductionPropertyType.1.0.0.md)
+        10. [reference-data--ProductKind:1.0.0](./reference-data/ProductKind.1.0.0.md)
+        11. [reference-data--QuantityMethod:1.0.0](./reference-data/QuantityMethod.1.0.0.md)
+        12. [reference-data--ReportingPeriod:1.0.0](./reference-data/ReportingPeriod.1.0.0.md)
+        13. [reference-data--VolumeFlowMeasurementType:1.0.0](./reference-data/VolumeFlowMeasurementType.1.0.0.md)
+
+
+# Milestone M23.1 Tag v0.26.1
+
+Detailed report of changes _after_ [2024-02-02](./_ChangeReports/ChangeReport-2024-02-02.md).
+
+1. **Reference Value Lists**
+    1. [WellboreOpeningType:1.0.1](./reference-data/WellboreOpeningType.1.0.1.md) is now moved under PPDM Governance
+       using the PPDM description and PPDM curated reference values,
+       [migration instructions](../Guides/MigrationGuides/M23.1/reference-data--WellboreOpeningType.1.0.0.md).
+    2. [FluidContactType:1.0.0](./reference-data/FluidContactType.1.0.0.md) migration from
+       [WaterOilContact to OilWaterContact](../Guides/MigrationGuides/M23.1/reference-data--FluidContactType.1.0.0.md)
+       for consistency.
+    3. [HeaderKeyName:1.0.0](./reference-data/HeaderKeyName.1.0.0.md) extensions for SEG-Y rev 1 extensions for
+       fractional shot point number codes, e.g., SPSCALED. No deprecations, only augmentations and one additional value
+       SPSCALED, see [migration information](../Guides/MigrationGuides/M23.1/reference-data--HeaderKeyName.1.0.0.md).

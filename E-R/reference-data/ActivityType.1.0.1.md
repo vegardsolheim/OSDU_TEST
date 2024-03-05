@@ -9,6 +9,7 @@ DEPRECATED: please use TubularAssemblyActivityType instead. Used to describe the
 * **_Warning: Stop using this entity._**
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ActivityType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [ActivityType.1.0.1.xlsx](../../ReferenceValues/Published/ActivityType.1.0.1.xlsx)

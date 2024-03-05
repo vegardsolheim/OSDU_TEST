@@ -8,6 +8,7 @@
 A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--FileCollection.SEGY:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:dataset--FileCollection.SEGY:1.1.0`](FileCollection.SEGY.1.1.0.md); **latest version**  &rarr; [`osdu:wks:dataset--FileCollection.SEGY:1.2.0`](FileCollection.SEGY.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:dataset--FileCollection.SEGY:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.SEGY:1.1.0`](../../Guides/MigrationGuides/M19/dataset--FileCollection.SEGY.1.0.0.md)

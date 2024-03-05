@@ -8,6 +8,7 @@
 The status of the Bottom Hole Assembly. Proposed reference values: final, progress, plan, unknown
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--BhaStatus:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Reference value workbook [BhaStatus.1.0.0.xlsx](../../ReferenceValues/Published/BhaStatus.1.0.0.xlsx)

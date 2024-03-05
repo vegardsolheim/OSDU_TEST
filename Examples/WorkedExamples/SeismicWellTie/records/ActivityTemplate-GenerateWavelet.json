@@ -77,7 +77,7 @@
         "DefaultValue": {
           "Title": "Wavelet Number of Samples",
           "Selection": "Default from ActivityTemplate",
-          "DataQuantityParameter": 256,
+          "IntegerQuantityParameter": 256,
           "ParameterKindID": "partition-id:reference-data--ParameterKind:Integer:",
           "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
         }

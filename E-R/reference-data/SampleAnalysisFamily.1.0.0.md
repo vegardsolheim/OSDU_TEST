@@ -8,6 +8,7 @@
 The higher level of the hierarchy in organising sample analysis data for the purpose of ingestion and discovery. Family sometimes represents the trait measured. In other cases, Family represents a general method or suite of analysis, such as those where there are many traits measured, like "compositional analysis". The key considerations for adding to this list are (a) whether this information is relevant for searching and discovering the data record, and (b) keeping items on this list mutually exclusive.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleAnalysisFamily:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SampleAnalysisFamily.1.0.0.xlsx](../../ReferenceValues/Published/SampleAnalysisFamily.1.0.0.xlsx)

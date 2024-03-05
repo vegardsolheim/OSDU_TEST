@@ -5,7 +5,7 @@
 # Seismic Line Geometry 'Content'
 
 This user story is based on original Volve data. The data in the published manifests for test data loading show
-interesting, real-life data management challenges - read inconsistencies - which need to be resolved before the date can
+interesting, real-life data management challenges - read inconsistencies - which need to be resolved before the data can
 be consumed by applications. The data have been copied into this example area because the original open test data
 manifests contain artefacts confusing in this user story context and may get corrected. 
 

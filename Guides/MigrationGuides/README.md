@@ -1,22 +1,26 @@
+[//]: # "This page is automatically generated and overwritten during schema generation."
 # Migration Guides
 
-This section presents schema migration guides per OSDU milestone release.
+This section presents schema changes and reference value list content changes to aid data migration per OSDU milestone release.
 
-* [Milestone 7](M07/README.md)
-* [Milestone 9](M09/README.md)
-* [Milestone 10](M10/README.md)
-* [Milestone 11](M11/README.md)
-* [Milestone 12](M12/README.md)
-* [Milestone 13](M13/README.md)
-* [Milestone 14](M14/README.md)
-* [Milestone 15](M15/README.md)
-* [Milestone 16](M16/README.md)
-* [Milestone 17](M17/README.md)
-* [Milestone 18](M18/README.md)
-* [Milestone 19](M19/README.md)
-* [Milestone 20](M20/README.md)
-* [Milestone 21](M21/README.md)
+* [Milestone M07](./M07/README.md)
+* [Milestone M09](./M09/README.md)
+* [Milestone M10](./M10/README.md)
+* [Milestone M11](./M11/README.md)
+* [Milestone M12](./M12/README.md)
+* [Milestone M13](./M13/README.md)
+* [Milestone M14](./M14/README.md)
+* [Milestone M15](./M15/README.md)
+* [Milestone M16](./M16/README.md)
+* [Milestone M17](./M17/README.md)
+* [Milestone M18](./M18/README.md)
+* [Milestone M19](./M19/README.md)
+* [Milestone M20](./M20/README.md)
+* [Milestone M21](./M21/README.md)
+* [Milestone M22](./M22/README.md)
+* [Milestone M23.0](./M23.0/README.md)
+* [Milestone M23.1](./M23.1/README.md)
 
-# Links
+---
 
-* [Back to Guides](../README.md)
+* [Back to Schema Guide](../README.md)

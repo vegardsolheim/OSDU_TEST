@@ -151,7 +151,7 @@ class SchemaUpgradeConfiguration(object):
     TEMP_PATH = os.path.join(RESOURCE_PATH, TEMP_PATH_NAME)
     CONFIGURATION_FILE = os.path.join(RESOURCE_PATH, 'SchemaUpgradeConfiguration.json')
     REF_USAGE_FILE = os.path.join(RESOURCE_PATH, 'ReferenceDataUsage.json')
-    READ_ME_FILE = os.path.join(RESOURCE_PATH, 'README.md')
+    READ_ME_FILE = os.path.join(RESOURCE_PATH, Constants.README_MD)
 
     def __init__(self):
         self.__incrementer_func = Progress.increment_schema_upgrade

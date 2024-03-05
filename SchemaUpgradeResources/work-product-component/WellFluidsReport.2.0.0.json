@@ -1,6 +1,6 @@
 {
   "SourceKind": "osdu:wks:master-data--FluidsReport:1.2.0",
-  "TargetKind": "osdu:wks:work-product-component--WellFluidsReport:1.0.0",
+  "TargetKind": "osdu:wks:work-product-component--WellFluidsReport:2.0.0",
   "JoltConfigurations": [
     {
       "operation": "remove",
@@ -11,12 +11,15 @@
     {
       "operation": "shift",
       "spec": {
+        "data": {
+          "*": "&1.ExtensionProperties.&"
+        },
         "*": "&",
-        "#osdu:wks:work-product-component--WellFluidsReport:1\\.0\\.0": "kind"
+        "#osdu:wks:work-product-component--WellFluidsReport:2\\.0\\.0": "kind"
       }
     }
   ],
   "ExpectedResults": {
-    "kind": "osdu:wks:work-product-component--WellFluidsReport:1.0.0"
+    "kind": "osdu:wks:work-product-component--WellFluidsReport:2.0.0"
   }
 }

@@ -8,6 +8,7 @@
 A structure describing the numeric precision of a seismic dataset.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractSeismicPrecision:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Link to &rarr; Proposal workbook [AbstractSeismicPrecision.1.0.0.xlsx](../../Proposals/abstract/AbstractSeismicPrecision.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractSeismicPrecision.1.0.0.json](../../Authoring/abstract/AbstractSeismicPrecision.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractSeismicPrecision.1.0.0.json](../../Generated/abstract/AbstractSeismicPrecision.1.0.0.json)

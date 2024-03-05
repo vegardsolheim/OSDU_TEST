@@ -8,6 +8,7 @@
 Identifies the status of a well component in a way that may combine and-or summarize concepts found in other status facets. For example, a Well Status Summary of Gas Injector Shut-in, which contains commonly desired business information, combines concepts from Product Type, Fluid Direction, and Condition.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellStatusSummary:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [WellStatusSummary.1.0.0.xlsx](../../ReferenceValues/Published/WellStatusSummary.1.0.0.xlsx)
@@ -190,6 +191,7 @@ Identifies the status of a well component in a way that may combine and-or summa
 | Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | StatusSummaryID | one |  |
 | Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | StatusSummaryID | one |  |
 | Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | StatusSummaryID | one |  |
+| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | StatusSummaryID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

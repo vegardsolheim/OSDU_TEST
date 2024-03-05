@@ -8,6 +8,7 @@
 LogCurveMainFamily is the Geological Physical Quantity Measured - such as porosity
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LogCurveMainFamily:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [LogCurveMainFamily.1.0.0.xlsx](../../ReferenceValues/Published/LogCurveMainFamily.1.0.0.xlsx)

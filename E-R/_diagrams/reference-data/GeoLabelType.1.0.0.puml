@@ -1,0 +1,50 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "GeoLabelType Outgoing Relationships View" <<rectangle>>
+{
+class "<size:16>GeoLabelType</size>" as GeoLabelType <<reference-data>>
+class "Organisation" <<master-data>>
+abstract "NameAlias[]" <<nested array>>
+"GeoLabelType" *-- "*" "NameAlias[]"
+"NameAlias[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.FacetIDs[].FacetRoleID" → FacetRole
+"data.FacetIDs[].FacetTypeID" → FacetType
+==
+"data.NameAlias[].AliasNameTypeID" → AliasNameType
+"data.NameAlias[].DefinitionOrganisationID" → StandardsOrganisation
+==
+"data.PropertyType.PropertyTypeID" → PropertyType
+==
+"data.UnitOfMeasureID" → UnitOfMeasure
+"data.UnitQuantityID" → UnitQuantity
+}
+"GeoLabelType" .up.> "Reference Data Relationships"
+abstract "AbstractReferenceType" <<Abstraction>>
+"GeoLabelType" -right-|>  "AbstractReferenceType"
+}
+@enduml

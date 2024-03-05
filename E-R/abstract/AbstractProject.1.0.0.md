@@ -8,6 +8,7 @@
 A Project is a business activity that consumes financial and human resources and produces (digital) work products.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractProject:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * **Migration Guide (M10)** [`osdu:wks:AbstractProject:1.0.0`](../../Guides/MigrationGuides/M10/AbstractProject.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractProject.1.0.0.xlsx](../../Proposals/abstract/AbstractProject.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractProject.1.0.0.json](../../Authoring/abstract/AbstractProject.1.0.0.json)
@@ -103,9 +104,11 @@ A Project is a business activity that consumes financial and human resources and
 | Included by | [BHARun.1.0.0](../master-data/BHARun.1.0.0.md) | allOf | one |  |
 | Included by | [BHARun.1.1.0](../master-data/BHARun.1.1.0.md) | allOf | one |  |
 | Included by | [BHARun.1.2.0](../master-data/BHARun.1.2.0.md) | allOf | one |  |
-| Included by | [CollaborationProject.1.0.0](../master-data/CollaborationProject.1.0.0.md) | allOf | one |  |
+| Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceDataJob.1.4.0](../master-data/ConnectedSourceDataJob.1.4.0.md) | allOf | one |  |
+| Included by | [ConnectedSourceDataJob.1.5.0](../master-data/ConnectedSourceDataJob.1.5.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceRegistryEntry.1.3.0](../master-data/ConnectedSourceRegistryEntry.1.3.0.md) | allOf | one |  |
+| Included by | [ConnectedSourceRegistryEntry.1.4.0](../master-data/ConnectedSourceRegistryEntry.1.4.0.md) | allOf | one |  |
 | Included by | [EvaluationPlan.1.0.0](../master-data/EvaluationPlan.1.0.0.md) | allOf | one |  |
 | Included by | [EvaluationPlan.1.1.0](../master-data/EvaluationPlan.1.1.0.md) | allOf | one |  |
 | Included by | [GravityMagneticAcquisitionSurvey.1.0.0](../master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) | allOf | one |  |

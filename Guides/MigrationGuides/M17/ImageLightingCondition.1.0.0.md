@@ -31,7 +31,6 @@ Changes between [osdu:wks:reference-data--ImageLightingCondition:1.0.0](../../..
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook ImageLightingCondition.1.0.1.xlsx](../../../ReferenceValues/Published/ImageLightingCondition.1.0.1.xlsx)
 * [Manifest record ImageLightingCondition.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/ImageLightingCondition.1.0.1.json)
 
 [Back to TOC](#TOC)

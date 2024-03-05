@@ -1,6 +1,6 @@
 [
   {
-    "id": "opendes:reference-data--IndexPropertyPathConfiguration:work-product-component--WellLog:1.",
+    "id": "opendes:reference-data--IndexPropertyPathConfiguration:work-product-component--WellLog:1",
     "kind": "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0",
     "acl": {
       "owners": [
@@ -31,19 +31,19 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "data.WellboreID"
+                "RelatedObjectID": "WellboreID"
               },
               "ValueExtraction": {
-                "ValuePath": "data.VirtualProperties.DefaultName"
+                "ValuePath": "VirtualProperties.DefaultName"
               }
             },
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "data.WellboreID"
+                "RelatedObjectID": "WellboreID"
               },
               "ValueExtraction": {
-                "ValuePath": "data.FacilityName"
+                "ValuePath": "FacilityName"
               }
             }
           ],
@@ -56,37 +56,37 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "data.WellboreID"
+                "RelatedObjectID": "WellboreID"
               },
               "ValueExtraction": {
-                "ValuePath": "data.VirtualProperties.DefaultLocation"
+                "ValuePath": "VirtualProperties.DefaultLocation"
               }
             },
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "data.WellboreID"
+                "RelatedObjectID": "WellboreID"
               },
               "ValueExtraction": {
-                "ValuePath": "data.ProjectedBottomHoleLocation"
+                "ValuePath": "ProjectedBottomHoleLocation"
               }
             },
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "data.WellboreID"
+                "RelatedObjectID": "WellboreID"
               },
               "ValueExtraction": {
-                "ValuePath": "data.GeographicBottomHoleLocation"
+                "ValuePath": "GeographicBottomHoleLocation"
               }
             },
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "data.WellboreID"
+                "RelatedObjectID": "WellboreID"
               },
               "ValueExtraction": {
-                "ValuePath": "data.SpatialLocation"
+                "ValuePath": "SpatialLocation"
               }
             }
           ],
@@ -98,7 +98,7 @@
           "Paths": [
             {
               "ValueExtraction": {
-                "ValuePath": "data.TechnicalAssurances[].Reviewers[].Name"
+                "ValuePath": "TechnicalAssurances[].Reviewers[].Name"
               }
             }
           ],
@@ -111,10 +111,10 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Organisation:1.",
-                "RelatedObjectID": "data.TechnicalAssurances[].Reviewers[].OrganisationID"
+                "RelatedObjectID": "TechnicalAssurances[].Reviewers[].OrganisationID"
               },
               "ValueExtraction": {
-                "ValuePath": "data.OrganisationName"
+                "ValuePath": "OrganisationName"
               }
             }
           ],
@@ -124,7 +124,7 @@
     }
   },
   {
-    "id": "opendes:reference-data--IndexPropertyPathConfiguration:work-product-component--WellboreTrajectory:1.",
+    "id": "opendes:reference-data--IndexPropertyPathConfiguration:work-product-component--WellboreTrajectory:1",
     "kind": "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0",
     "acl": {
       "owners": [
@@ -155,19 +155,19 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "data.WellboreID"
+                "RelatedObjectID": "WellboreID"
               },
               "ValueExtraction": {
-                "ValuePath": "data.VirtualProperties.DefaultName"
+                "ValuePath": "VirtualProperties.DefaultName"
               }
             },
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "data.WellboreID"
+                "RelatedObjectID": "WellboreID"
               },
               "ValueExtraction": {
-                "ValuePath": "data.FacilityName"
+                "ValuePath": "FacilityName"
               }
             }
           ],
@@ -180,37 +180,37 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "data.WellboreID"
+                "RelatedObjectID": "WellboreID"
               },
               "ValueExtraction": {
-                "ValuePath": "data.VirtualProperties.DefaultLocation"
+                "ValuePath": "VirtualProperties.DefaultLocation"
               }
             },
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "data.WellboreID"
+                "RelatedObjectID": "WellboreID"
               },
               "ValueExtraction": {
-                "ValuePath": "data.ProjectedBottomHoleLocation"
+                "ValuePath": "ProjectedBottomHoleLocation"
               }
             },
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "data.WellboreID"
+                "RelatedObjectID": "WellboreID"
               },
               "ValueExtraction": {
-                "ValuePath": "data.GeographicBottomHoleLocation"
+                "ValuePath": "GeographicBottomHoleLocation"
               }
             },
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "data.WellboreID"
+                "RelatedObjectID": "WellboreID"
               },
               "ValueExtraction": {
-                "ValuePath": "data.SpatialLocation"
+                "ValuePath": "SpatialLocation"
               }
             }
           ],
@@ -220,7 +220,7 @@
     }
   },
   {
-    "id": "opendes:reference-data--IndexPropertyPathConfiguration:work-product-component--WellboreMarkerSet:1.",
+    "id": "opendes:reference-data--IndexPropertyPathConfiguration:work-product-component--WellboreMarkerSet:1",
     "kind": "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0",
     "acl": {
       "owners": [
@@ -251,19 +251,19 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "data.WellboreID"
+                "RelatedObjectID": "WellboreID"
               },
               "ValueExtraction": {
-                "ValuePath": "data.VirtualProperties.DefaultName"
+                "ValuePath": "VirtualProperties.DefaultName"
               }
             },
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "data.WellboreID"
+                "RelatedObjectID": "WellboreID"
               },
               "ValueExtraction": {
-                "ValuePath": "data.FacilityName"
+                "ValuePath": "FacilityName"
               }
             }
           ],
@@ -276,33 +276,33 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "data.WellboreID"
+                "RelatedObjectID": "WellboreID"
               },
               "ValueExtraction": {
-                "ValuePath": "data.VirtualProperties.DefaultLocation"
+                "ValuePath": "VirtualProperties.DefaultLocation"
               }
             },
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "data.WellboreID"
+                "RelatedObjectID": "WellboreID"
               },
               "ValueExtraction": {
-                "ValuePath": "data.ProjectedBottomHoleLocation"
+                "ValuePath": "ProjectedBottomHoleLocation"
               }
             },
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "data.WellboreID"
+                "RelatedObjectID": "WellboreID"
               },
               "ValueExtraction": {
-                "ValuePath": "data.GeographicBottomHoleLocation"
+                "ValuePath": "GeographicBottomHoleLocation"
               }
             },
             {
               "ValueExtraction": {
-                "ValuePath": "data.SpatialLocation"
+                "ValuePath": "SpatialLocation"
               }
             }
           ],
@@ -312,7 +312,7 @@
     }
   },
   {
-    "id": "opendes:reference-data--IndexPropertyPathConfiguration:wks:master-data--Well:1.",
+    "id": "opendes:reference-data--IndexPropertyPathConfiguration:wks:master-data--Well:1",
     "kind": "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0",
     "acl": {
       "owners": [
@@ -342,15 +342,15 @@
           "Paths": [
             {
               "RelatedObjectsSpec": {
-                "RelatedObjectID": "data.GeoContexts[].GeoPoliticalEntityID",
+                "RelatedObjectID": "GeoContexts[].GeoPoliticalEntityID",
                 "RelatedObjectKind": "osdu:wks:master-data--GeoPoliticalEntity:1.",
                 "RelatedConditionMatches": [
                   "^[\\w\\-\\.]+:reference-data--GeoPoliticalEntityType:Country:"
                 ],
-                "RelatedConditionProperty": "data.GeoContexts[].GeoTypeID"
+                "RelatedConditionProperty": "GeoContexts[].GeoTypeID"
               },
               "ValueExtraction": {
-                "ValuePath": "data.GeoPoliticalEntityName"
+                "ValuePath": "GeoPoliticalEntityName"
               }
             }
           ],
@@ -369,8 +369,8 @@
                   "^[\\w\\-\\.]+:reference-data--AliasNameType:CommonName:$",
                   "^[\\w\\-\\.]+:reference-data--AliasNameType:ShortName:$"
                 ],
-                "RelatedConditionProperty": "data.NameAliases[].AliasNameTypeID",
-                "ValuePath": "data.NameAliases[].AliasName"
+                "RelatedConditionProperty": "NameAliases[].AliasNameTypeID",
+                "ValuePath": "NameAliases[].AliasName"
               }
             }
           ],

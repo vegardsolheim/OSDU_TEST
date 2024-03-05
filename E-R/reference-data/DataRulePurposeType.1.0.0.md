@@ -8,6 +8,7 @@
 Reference value used by QualityDataRule to indicate the purpose and expected reaction on pass or failure.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DataRulePurposeType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [DataRulePurposeType.1.0.0.xlsx](../../ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx)
@@ -157,6 +158,7 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | DataRules[].DataRulePurposeTypeID | many (as array) |  |
 | Referred to by | [DataQualityRuleSet.1.0.0](DataQualityRuleSet.1.0.0.md) | DataRules[].DataRulePurposeTypeID | many (as array) |  |
+| Referred to by | [DataQualityRuleSet.1.0.1](DataQualityRuleSet.1.0.1.md) | DataRules[].DataRulePurposeTypeID | many (as array) |  |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
 | Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

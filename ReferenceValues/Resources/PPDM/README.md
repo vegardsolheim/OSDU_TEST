@@ -14,6 +14,13 @@ governed lists is shared via direct communication. This workbook contains, among
 2. the reference-list download URL
 3. the last update of the reference-list.
 
+The workbook is typically delivered by PPDM staff as workbook, e.g., `referencelist_2023_11_09.xlsm`. OSDU places the
+workbook in the [./ReferenceValues/Resources/PPDM/InventoryOfLists](./InventoryOfLists) folder **_renamed_**
+as [ReferenceLists.xlsm](./InventoryOfLists/ReferenceLists.xlsm). The OsduSchemaComposer loads this file for processing.
+
+The folder  [./ReferenceValues/Resources/PPDM/InventoryOfLists](./InventoryOfLists) should only contain one workbook as 
+member. If there are multiple files, the one with the latest modification date is selected for processing.
+
 ## PPDM Staging Area
 
 When executing the Reference Value Manifest generation, the PPDM workbook containing the original PPDM reference value

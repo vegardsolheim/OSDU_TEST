@@ -9,6 +9,7 @@ DEPRECATED: This security classification is merely decorative; the security clas
 * **_Warning: Stop using this entity._**
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ResourceSecurityClassification:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [ResourceSecurityClassification.1.0.1.xlsx](../../ReferenceValues/Published/ResourceSecurityClassification.1.0.1.xlsx)

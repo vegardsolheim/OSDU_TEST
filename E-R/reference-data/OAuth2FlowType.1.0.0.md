@@ -8,6 +8,7 @@
 Flows, or grants, supported within the OAuth 2.0 authorization framework.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--OAuth2FlowType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M13, tag v0.16.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [OAuth2FlowType.1.0.0.xlsx](../../ReferenceValues/Published/OAuth2FlowType.1.0.0.xlsx)
@@ -156,6 +157,7 @@ Flows, or grants, supported within the OAuth 2.0 authorization framework.
 | Referred to by | [ConnectedSourceRegistryEntry.1.1.0](../master-data/ConnectedSourceRegistryEntry.1.1.0.md) | SecuritySchemes[].FlowTypeID | many (as array) |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.2.0](../master-data/ConnectedSourceRegistryEntry.1.2.0.md) | SecuritySchemes[].FlowTypeID | many (as array) |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.3.0](../master-data/ConnectedSourceRegistryEntry.1.3.0.md) | SecuritySchemes[].FlowTypeID | many (as array) |  |
+| Referred to by | [ConnectedSourceRegistryEntry.1.4.0](../master-data/ConnectedSourceRegistryEntry.1.4.0.md) | SecuritySchemes[].FlowTypeID | many (as array) |  |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |

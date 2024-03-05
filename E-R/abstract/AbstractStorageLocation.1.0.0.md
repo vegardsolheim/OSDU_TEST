@@ -8,6 +8,7 @@
 A record about the storage location of an item, e.g. a rock or fluid sample, seismic tape, where (facility), by whom (organisation), when (dates) and how (description).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractStorageLocation:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Link to &rarr; Proposal workbook [AbstractStorageLocation.1.0.0.xlsx](../../Proposals/abstract/AbstractStorageLocation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractStorageLocation.1.0.0.json](../../Authoring/abstract/AbstractStorageLocation.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractStorageLocation.1.0.0.json](../../Generated/abstract/AbstractStorageLocation.1.0.0.json)

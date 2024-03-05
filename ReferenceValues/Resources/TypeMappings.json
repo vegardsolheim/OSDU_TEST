@@ -31,6 +31,10 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "BitType"
   },
+  "Bit-rate Reduction": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "CompressionMethodType"
+  },
   "Business Intention": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellBusinessIntention"
@@ -42,6 +46,10 @@
   "Calculation Method Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "CalculationMethodType"
+  },
+  "Compression Method": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "CompressionMethodType"
   },
   "Condition": {
     "AliasName": "PPDM Alias/Alternate Name",
@@ -67,6 +75,14 @@
     "AliasName": "PPDM List Name",
     "OSDU": "CorePreservationType"
   },
+  "Data Compression": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "CompressionMethodType"
+  },
+  "Data Quality Dimensions": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "DataRuleDimensionType"
+  },
   "Data quality dimensions": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "DataRuleDimensionType"
@@ -86,6 +102,10 @@
   "Drilling Reason Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "DrillingReasonType"
+  },
+  "Encoding Type": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "CompressionMethodType"
   },
   "Environment": {
     "AliasName": "PPDM Alias/Alternate Name",
@@ -143,13 +163,25 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellBusinessIntentionOutcome"
   },
+  "Perforating Phase Angle": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "PerforationGunPhasingType"
+  },
   "Perforation Phase": {
     "AliasName": "PPDM List Name",
     "OSDU": "PerforationGunPhasingType"
   },
+  "Permeability Measurement Method": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "PermeabilityMeasurementType"
+  },
   "Play Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "PlayType"
+  },
+  "Porosity Measurement Method": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "PorosityMeasurementType"
   },
   "Processing Parameter Type": {
     "AliasName": "PPDM List Name",
@@ -215,6 +247,10 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "BitType"
   },
+  "R_ENCODING_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "CompressionMethodType"
+  },
   "R_ENVIRONMENT": {
     "AliasName": "PPDM Table Name",
     "OSDU": "OperatingEnvironment"
@@ -231,6 +267,10 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "AzimuthReferenceType"
   },
+  "R_PERFORATION_METHOD": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "WellboreOpeningType"
+  },
   "R_PPDM_QC_QUALITY": {
     "AliasName": "PPDM Table Name",
     "OSDU": "QuantitativeAccuracyBand"
@@ -238,6 +278,10 @@
   "R_PPDM_RULE_CLASS": {
     "AliasName": "PPDM Table Name",
     "OSDU": "DataRuleDimensionType"
+  },
+  "R_SEIS_DIMENSION": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "SeismicGeometryType"
   },
   "R_SEIS_ENERGY_TYPE": {
     "AliasName": "PPDM Table Name",
@@ -271,6 +315,10 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "VerticalMeasurementType"
   },
+  "R_Velocity_Type": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "VelocityType"
+  },
   "R_WELL_PROFILE_TYPE": {
     "AliasName": "PPDM Table Name",
     "OSDU": "WellboreTrajectoryType"
@@ -283,6 +331,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "AzimuthReferenceType"
   },
+  "Reservoir Contact Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "WellboreOpeningType"
+  },
   "Resource Play Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "PlayType"
@@ -290,6 +342,10 @@
   "Role": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellRole"
+  },
+  "Sample Orientation Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "SampleOrientationType"
   },
   "Saturation Method": {
     "AliasName": "PPDM List Name",
@@ -346,6 +402,10 @@
   "Seismic Velocity Direction Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "VelocityDirectionType"
+  },
+  "Seismic Velocity Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "VelocityType"
   },
   "Seismic Wave Type": {
     "AliasName": "PPDM List Name",

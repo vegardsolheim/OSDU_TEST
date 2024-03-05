@@ -8,6 +8,7 @@
 A single, typed geo-political entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGeoPoliticalContext:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Link to &rarr; Proposal workbook [AbstractGeoPoliticalContext.1.0.0.xlsx](../../Proposals/abstract/AbstractGeoPoliticalContext.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractGeoPoliticalContext.1.0.0.json](../../Authoring/abstract/AbstractGeoPoliticalContext.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractGeoPoliticalContext.1.0.0.json](../../Generated/abstract/AbstractGeoPoliticalContext.1.0.0.json)

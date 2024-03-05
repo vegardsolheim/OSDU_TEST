@@ -38,6 +38,7 @@ BHARun  →  GeoContexts[].BasinID
 Basin  →  GeoContexts[].BasinID
 BoundaryFeature  →  GeoContexts[].BasinID
 BusinessAssociate  →  GeoContexts[].BasinID
+BusinessDecision  →  GeoContexts[].BasinID
 CasingDesign  →  GeoContexts[].BasinID
 CollaborationProject  →  GeoContexts[].BasinID
 ConnectedSourceDataJob  →  GeoContexts[].BasinID
@@ -103,14 +104,17 @@ CementJob  →  GeoContexts[].BasinID
 ColumnBasedTable  →  GeoContexts[].BasinID
 DataQuality  →  GeoContexts[].BasinID
 Document  →  GeoContexts[].BasinID
+DowntimeEvent  →  GeoContexts[].BasinID
 EarthModelInterpretation  →  GeoContexts[].BasinID
 FaultInterpretation  →  GeoContexts[].BasinID
 FaultSystem  →  GeoContexts[].BasinID
+FlowTest  →  GeoContexts[].BasinID
 FluidBoundaryInterpretation  →  GeoContexts[].BasinID
 FormationIntegrityTest  →  GeoContexts[].BasinID
 GenericImage  →  GeoContexts[].BasinID
 GenericProperty  →  GeoContexts[].BasinID
 GenericRepresentation  →  GeoContexts[].BasinID
+GeoLabelSet  →  GeoContexts[].BasinID
 GeoReferencedImage  →  GeoContexts[].BasinID
 GeobodyBoundaryInterpretation  →  GeoContexts[].BasinID
 GeobodyInterpretation  →  GeoContexts[].BasinID
@@ -129,6 +133,7 @@ PPFGDataset  →  GeoContexts[].BasinID
 PersistedCollection  →  GeoContexts[].BasinID
 PlannedLithology  →  GeoContexts[].BasinID
 ProcessedInSAR  →  GeoContexts[].BasinID
+ProductionValues  →  GeoContexts[].BasinID
 ReservoirCompartmentInterpretation  →  GeoContexts[].BasinID
 ReservoirEstimatedVolumes  →  GeoContexts[].BasinID
 ReservoirModelScenario  →  GeoContexts[].BasinID
@@ -165,6 +170,7 @@ VelocityModeling  →  GeoContexts[].BasinID
 VoidageGroupInterpretation  →  GeoContexts[].BasinID
 WellFluidsReport  →  GeoContexts[].BasinID
 WellLog  →  GeoContexts[].BasinID
+WellMAASP  →  GeoContexts[].BasinID
 WellOperationsReport  →  GeoContexts[].BasinID
 WellboreIntervalSet  →  GeoContexts[].BasinID
 WellboreMarkerSet  →  GeoContexts[].BasinID
@@ -177,8 +183,15 @@ class "Basin" <<master-data>> {
 ParentBasinID
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "GeoLabelSet" <<work-product-component>> {
+LabelledEntityID
+}
+}
 "Abstract" -->  "Basin"
 "MasterData" -->  "Basin"
+"WorkProductComponent" -->  "Basin"
 abstract "AbstractMaster" <<Abstraction>>
 "Basin" -right-|>  "AbstractMaster"
 }

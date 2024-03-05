@@ -8,6 +8,7 @@
 Generic quality metric schema fragment containing the universal properties for data profiling and data metrics of OSDU objects.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractQualityMetric:1.1.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * **Migration Guide (M12)** [`osdu:wks:AbstractQualityMetric:1.0.0` &rarr; `osdu:wks:AbstractQualityMetric:1.1.0`](../../Guides/MigrationGuides/M12/AbstractQualityMetric.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractQualityMetric.1.1.0.xlsx](../../Proposals/abstract/AbstractQualityMetric.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractQualityMetric.1.1.0.json](../../Authoring/abstract/AbstractQualityMetric.1.1.0.json)

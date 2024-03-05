@@ -8,6 +8,7 @@
 Key milestones in a well activity program, usually based on the major sections of the well or non well-related work
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellActivityPhaseType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellActivityPhaseType.1.0.0.xlsx](../../ReferenceValues/Published/WellActivityPhaseType.1.0.0.xlsx)
@@ -192,6 +193,7 @@ Key milestones in a well activity program, usually based on the major sections o
 | Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | WellboreCosts[].ActivityTypeID | many (as array) |  |
 | Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | WellboreCosts[].ActivityTypeID | many (as array) |  |
 | Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | WellboreCosts[].ActivityTypeID | many (as array) |  |
+| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | WellboreCosts[].ActivityTypeID | many (as array) |  |
 | Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | Cost[].ActivityPhaseID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

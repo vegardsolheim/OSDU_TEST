@@ -27,6 +27,13 @@ package "ReservoirModelScenario Referenced-by View" <<rectangle>>
 class "<size:16>ReservoirModelScenario</size>" as ReservoirModelScenario <<work-product-component>>
 left to right direction
 class "ReservoirModelScenario" <<work-product-component>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "ProductionValues" <<work-product-component>> {
+ReservoirModelScenarioID
+}
+}
+"WorkProductComponent" -->  "ReservoirModelScenario"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "ReservoirModelScenario" -right-|>  "AbstractWPCGroupType"
 }

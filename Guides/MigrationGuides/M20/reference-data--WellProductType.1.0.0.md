@@ -65,7 +65,6 @@ Changes between [osdu:wks:reference-data--WellProductType:1.0.0](../../../E-R/re
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook WellProductType.1.0.0.xlsx](../../../ReferenceValues/Published/WellProductType.1.0.0.xlsx)
 * [Manifest record WellProductType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/WellProductType.1.0.0.json)
 
 [Back to TOC](#TOC)

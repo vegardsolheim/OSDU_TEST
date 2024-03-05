@@ -26,3 +26,147 @@
 |4D|2023-05-16|Do not use this value, instead please use the specific geometry types for the survey.|
 
 [Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--PlayType:1.0.0`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|CarbonCaptureStorage|2023-09-13|Do not use.|CarbonCaptureAndStorage|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|PulseDecay|2023-06-07|New value|
+|PressureDecay|2023-06-07|New value|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--PorosityMeasurementType:1.0.0`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|SummationOfFluids|2023-08-04|New value|
+|Other|2023-08-04|New value|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--PermeabilityMeasurementType:1.0.1`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|PulseDecay|2023-06-07|New value|
+|PressureDecay|2023-06-07|New value|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--PorosityMeasurementType:1.0.1`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|SummationOfFluids|2023-08-04|New value|
+|Other|2023-08-04|New value|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--VelocityType:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Apparent|2023-10-17|Updated definition and added the source| |
+|Average|2023-10-17|Updated definition and added the source| |
+|Instantaneous|2023-10-17|Updated definition and added the source| |
+|Interval|2023-10-17|Updated definition and added the source| |
+|NormalMoveout|2023-10-17|Updated definition, added source and NAME3| |
+|RootMeanSquare|2023-10-17|Updated definition, added source and NAME3| |
+|Dix|2023-10-17|Do not use this value it is a computing formula and does not belong on this list.| |
+|Migration|2023-10-17|This value is a purpose not a type| |
+|NMO|2023-10-17|Do not use, use the superseded value|NormalMoveout|
+|RMS|2023-10-17|Do not use, use the superseded value|RootMeanSquare|
+|Stacking|2023-10-17|This value is a purpose not a type| |
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--CompressionMethodType:1.0.0`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Lossy.DimensionalPatternMatching|2023-12-12|Another variant earlier in use by OSDU|Lossy.2DimensionalPatternMatching|
+|Lossy.SubbandCoding|2023-12-12|Another variant earlier in use by OSDU|Lossy.SubBandCoding|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--SampleOrientationType:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Axial|2023-11-27|Suggestion to use the superseded value|VerticalToBorehole|
+|AxialPerpendicular|2023-11-27|Suggestion to use the superseded values|VerticalToBedding|VerticalToBorehole|
+|Horizontal|2023-11-27|Suggestion to use the superseded values|HorizontalToBedding| HorizontalToBorehole|
+|Vertical|2023-11-27|Suggestion to use the superseded values|VerticalToBedding|VerticalToBorehole|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--ProspectType:1.0.0`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Structural.Duplex|2024-01-26|New value added| |
+|Structural.Horst|2024-01-26|New value added| |
+|Structural.NormalFault|2024-01-26|New value added| |
+|Structural.SaltWall|2024-01-26|New value added| |
+|Structural.StrikeSlipFault|2024-01-26|New value added| |
+|Structural.Syncline|2024-01-26|New value added| |
+|Structural.ThrustFault|2024-01-26|New value added| |
+|Structural.ThrustSheet|2024-01-26|New value added| |
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--ProspectType:1.1.0`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Structural.Duplex|2024-01-26|New value added| |
+|Structural.Horst|2024-01-26|New value added| |
+|Structural.NormalFault|2024-01-26|New value added| |
+|Structural.SaltWall|2024-01-26|New value added| |
+|Structural.StrikeSlipFault|2024-01-26|New value added| |
+|Structural.Syncline|2024-01-26|New value added| |
+|Structural.ThrustFault|2024-01-26|New value added| |
+|Structural.ThrustSheet|2024-01-26|New value added| |
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--WellboreOpeningType:1.0.0`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|OpenHole|2024-01-29|Revised the definition| |
+|Perforation|2024-01-29|New value| |
+|Preperforated|2024-01-29|New value| |
+|Punch|2024-01-29|New value| |
+|Perforated|2024-01-29|-|Perforation|
+|Screen|2024-01-29|Does not create the reservoir contact| |
+|SlidingSleeve|2024-01-29|Does not create the reservoir contact| |
+|Slotted|2024-01-29|Use superseded value and values in alias.|Preperforated|
+|TubingPunch|2024-01-19|Use superseded value|Punch|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--WellboreOpeningType:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|OpenHole|2024-01-29|Revised the definition| |
+|Perforation|2024-01-29|New value| |
+|Preperforated|2024-01-29|New value| |
+|Punch|2024-01-29|New value| |
+|Perforated|2024-01-29|-|Perforation|
+|Screen|2024-01-29|Does not create the reservoir contact| |
+|SlidingSleeve|2024-01-29|Does not create the reservoir contact| |
+|Slotted|2024-01-29|Use superseded value and values in alias.|Preperforated|
+|TubingPunch|2024-01-19|Use superseded value|Punch|
+
+[Back to TOC](#TOC)

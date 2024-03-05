@@ -8,6 +8,7 @@
 Isolated interval classification, for example, Single Completion, Dual Completion, Mixed Water Injection, Produced Water Injection, Reservoir Surveillance, Sour Gas Producer, Sour Oil Producer, Sweet Gas Producer, Sweet Oil Producer.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--IsolatedIntervalClassification:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [IsolatedIntervalClassification.1.0.0.xlsx](../../ReferenceValues/Published/IsolatedIntervalClassification.1.0.0.xlsx)

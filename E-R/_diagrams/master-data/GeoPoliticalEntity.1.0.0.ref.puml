@@ -43,6 +43,7 @@ BHARun  →  GeoContexts[].GeoPoliticalEntityID
 Basin  →  GeoContexts[].GeoPoliticalEntityID
 BoundaryFeature  →  GeoContexts[].GeoPoliticalEntityID
 BusinessAssociate  →  GeoContexts[].GeoPoliticalEntityID
+BusinessDecision  →  GeoContexts[].GeoPoliticalEntityID
 CasingDesign  →  GeoContexts[].GeoPoliticalEntityID
 CollaborationProject  →  GeoContexts[].GeoPoliticalEntityID
 ConnectedSourceDataJob  →  GeoContexts[].GeoPoliticalEntityID
@@ -108,14 +109,17 @@ CementJob  →  GeoContexts[].GeoPoliticalEntityID
 ColumnBasedTable  →  GeoContexts[].GeoPoliticalEntityID
 DataQuality  →  GeoContexts[].GeoPoliticalEntityID
 Document  →  GeoContexts[].GeoPoliticalEntityID
+DowntimeEvent  →  GeoContexts[].GeoPoliticalEntityID
 EarthModelInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 FaultInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 FaultSystem  →  GeoContexts[].GeoPoliticalEntityID
+FlowTest  →  GeoContexts[].GeoPoliticalEntityID
 FluidBoundaryInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 FormationIntegrityTest  →  GeoContexts[].GeoPoliticalEntityID
 GenericImage  →  GeoContexts[].GeoPoliticalEntityID
 GenericProperty  →  GeoContexts[].GeoPoliticalEntityID
 GenericRepresentation  →  GeoContexts[].GeoPoliticalEntityID
+GeoLabelSet  →  GeoContexts[].GeoPoliticalEntityID
 GeoReferencedImage  →  GeoContexts[].GeoPoliticalEntityID
 GeobodyBoundaryInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 GeobodyInterpretation  →  GeoContexts[].GeoPoliticalEntityID
@@ -134,6 +138,7 @@ PPFGDataset  →  GeoContexts[].GeoPoliticalEntityID
 PersistedCollection  →  GeoContexts[].GeoPoliticalEntityID
 PlannedLithology  →  GeoContexts[].GeoPoliticalEntityID
 ProcessedInSAR  →  GeoContexts[].GeoPoliticalEntityID
+ProductionValues  →  GeoContexts[].GeoPoliticalEntityID
 ReservoirCompartmentInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 ReservoirEstimatedVolumes  →  GeoContexts[].GeoPoliticalEntityID
 ReservoirModelScenario  →  GeoContexts[].GeoPoliticalEntityID
@@ -170,6 +175,7 @@ VelocityModeling  →  GeoContexts[].GeoPoliticalEntityID
 VoidageGroupInterpretation  →  GeoContexts[].GeoPoliticalEntityID
 WellFluidsReport  →  GeoContexts[].GeoPoliticalEntityID
 WellLog  →  GeoContexts[].GeoPoliticalEntityID
+WellMAASP  →  GeoContexts[].GeoPoliticalEntityID
 WellOperationsReport  →  GeoContexts[].GeoPoliticalEntityID
 WellboreIntervalSet  →  GeoContexts[].GeoPoliticalEntityID
 WellboreMarkerSet  →  GeoContexts[].GeoPoliticalEntityID

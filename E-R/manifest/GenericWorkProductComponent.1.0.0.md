@@ -8,6 +8,7 @@
 An auto-generated placeholder schema representing work-product-component group-type records in data loading/ingestion/creation manifests. Do not use this kind for actual records.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Link to &rarr; [Authoring Schema GenericWorkProductComponent.1.0.0.json](../../Authoring/manifest/GenericWorkProductComponent.1.0.0.json)
 * Link to &rarr; [Generated Schema GenericWorkProductComponent.1.0.0.json](../../Generated/manifest/GenericWorkProductComponent.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource GenericWorkProductComponent.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/manifest/GenericWorkProductComponent.1.0.0.json)

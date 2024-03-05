@@ -8,6 +8,7 @@
 List of brief reservoir segment description such as intent/purpose/use
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReservoirSegmentType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Reference value workbook [ReservoirSegmentType.1.0.0.xlsx](../../ReferenceValues/Published/ReservoirSegmentType.1.0.0.xlsx)

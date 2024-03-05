@@ -8,6 +8,7 @@
 Describes geometrically where in a discretised cell representation of a velocity number field the value applies, such as vertex, cell center, average across cell.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DiscretisationSchemeType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [DiscretisationSchemeType.1.0.0.xlsx](../../ReferenceValues/Published/DiscretisationSchemeType.1.0.0.xlsx)

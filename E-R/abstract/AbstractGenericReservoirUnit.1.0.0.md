@@ -8,6 +8,7 @@
 This abstract entity gathers all the properties universally required to describe any kind of reservoir - at any level considered (Reservoir, Reservoir Segment,….)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGenericReservoirUnit:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M19, tag v0.22.0
 * **Superseded by** &rarr; [`osdu:wks:AbstractGenericReservoirUnit:1.1.0`](AbstractGenericReservoirUnit.1.1.0.md)
 * **Migration Guide (M21)** [`osdu:wks:AbstractGenericReservoirUnit:1.0.0` &rarr; `osdu:wks:AbstractGenericReservoirUnit:1.1.0`](../../Guides/MigrationGuides/M21/abstract--AbstractGenericReservoirUnit.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractGenericReservoirUnit.1.0.0.xlsx](../../Proposals/abstract/AbstractGenericReservoirUnit.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

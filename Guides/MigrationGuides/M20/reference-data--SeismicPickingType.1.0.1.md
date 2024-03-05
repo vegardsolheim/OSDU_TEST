@@ -28,7 +28,6 @@ Changes between [osdu:wks:reference-data--SeismicPickingType:1.0.1](../../../E-R
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook SeismicPickingType.1.0.1.xlsx](../../../ReferenceValues/Published/SeismicPickingType.1.0.1.xlsx)
 * [Manifest record SeismicPickingType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicPickingType.1.0.1.json)
 
 [Back to TOC](#TOC)

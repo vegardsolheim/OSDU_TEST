@@ -1,5 +1,5 @@
 {
-  "id": "opendes:reference-data--IndexPropertyPathConfiguration:work-product-component--Document:1.",
+  "id": "opendes:reference-data--IndexPropertyPathConfiguration:work-product-component--Document:1",
   "kind": "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0",
   "acl": {
     "owners": [
@@ -30,27 +30,27 @@
           {
             "RelatedObjectsSpec": {
               "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "data.LineageAssertions[].ID",
+              "RelatedObjectID": "LineageAssertions[].ID",
               "RelatedConditionMatches": [
                 "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+$"
               ],
-              "RelatedConditionProperty": "data.LineageAssertions[].ID"
+              "RelatedConditionProperty": "LineageAssertions[].ID"
             },
             "ValueExtraction": {
-              "ValuePath": "data.FacilityName"
+              "ValuePath": "FacilityName"
             }
           },
           {
             "RelatedObjectsSpec": {
               "RelatedObjectKind": "osdu:wks:master-data--Well:1.",
-              "RelatedObjectID": "data.LineageAssertions[].ID",
+              "RelatedObjectID": "LineageAssertions[].ID",
               "RelatedConditionMatches": [
                 "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+$"
               ],
-              "RelatedConditionProperty": "data.LineageAssertions[].ID"
+              "RelatedConditionProperty": "LineageAssertions[].ID"
             },
             "ValueExtraction": {
-              "ValuePath": "data.FacilityName"
+              "ValuePath": "FacilityName"
             }
           }
         ],

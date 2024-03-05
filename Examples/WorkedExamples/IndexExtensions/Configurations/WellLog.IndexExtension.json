@@ -1,5 +1,5 @@
 {
-  "id": "partition-id:reference-data--IndexPropertyPathConfiguration:work-product-component--WellLog:1.",
+  "id": "partition-id:reference-data--IndexPropertyPathConfiguration:work-product-component--WellLog:1",
   "kind": "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0",
   "acl": {
     "owners": [
@@ -31,7 +31,7 @@
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
               "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "data.WellboreID"
+              "RelatedObjectID": "WellboreID"
             },
             "ValueExtraction": {
               "RelatedConditionMatches": [
@@ -48,17 +48,17 @@
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
               "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "data.WellboreID"
+              "RelatedObjectID": "WellboreID"
             },
             "ValueExtraction": {
-              "ValuePath": "data.VirtualProperties.DefaultName"
+              "ValuePath": "VirtualProperties.DefaultName"
             }
           },
           {
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
               "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "data.WellboreID"
+              "RelatedObjectID": "WellboreID"
             },
             "ValueExtraction": {
               "ValuePath": "FacilityName"
@@ -73,7 +73,7 @@
         "Paths": [
           {
             "ValueExtraction": {
-              "ValuePath": "data.TechnicalAssurances[].Reviewers[].Name"
+              "ValuePath": "TechnicalAssurances[].Reviewers[].Name"
             }
           }
         ],
@@ -87,10 +87,10 @@
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
               "RelatedObjectKind": "osdu:wks:master-data--Organisation:1.",
-              "RelatedObjectID": "data.TechnicalAssurances[].Reviewers[].OrganisationID"
+              "RelatedObjectID": "TechnicalAssurances[].Reviewers[].OrganisationID"
             },
             "ValueExtraction": {
-              "ValuePath": "data.OrganisationName"
+              "ValuePath": "OrganisationName"
             }
           }
         ],

@@ -30,6 +30,122 @@
 ![4D_BLAcq.png](Illustrations/4D_BLAcq.png)
 The Acquisition Report and Navigation have Lineage showing that the relation to the Acquisition Survey and to the seismic field traces is Indirect.
 
+The location or outline can be approximated by a simplified polygon, both in original, acquisition CRS context or in
+world map WGS 84 coordinates in GeoJSON.
+
+<details>
+
+<summary markdown="span">Outline of Baseline Survey in original coordinates (in manifest).</summary>
+
+<OsduImportJSON>[Baseline survey, full record](manifests/Baseline_acquisition_survey.json#only.MasterData[0].data.SpatialLocation.AsIngestedCoordinates)</OsduImportJSON>
+
+```json
+{
+  "MasterData": {
+    "data": {
+      "SpatialLocation": {
+        "AsIngestedCoordinates": {
+          "type": "AnyCrsFeatureCollection",
+          "CoordinateReferenceSystemID": "osdu:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::23031_EPSG::1613:",
+          "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031024\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * EPSG-Nor S62 2001 / UTM zone 31N [23031,1613]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1613\"},\"name\":\"ED_1950_To_WGS_1984_24\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_24\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-90.365],PARAMETER[\\\"Y_Axis_Translation\\\",-101.13],PARAMETER[\\\"Z_Axis_Translation\\\",-123.384],PARAMETER[\\\"X_Axis_Rotation\\\",0.333],PARAMETER[\\\"Y_Axis_Rotation\\\",0.077],PARAMETER[\\\"Z_Axis_Rotation\\\",0.894],PARAMETER[\\\"Scale_Difference\\\",1.994],AUTHORITY[\\\"EPSG\\\",1613]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
+          "features": [
+            {
+              "type": "AnyCrsFeature",
+              "properties": {},
+              "geometry": {
+                "type": "AnyCrsPolygon",
+                "coordinates": [
+                  [
+                    [
+                      438727.125,
+                      6475514.5
+                    ],
+                    [
+                      439888.34375,
+                      6480172.0
+                    ],
+                    [
+                      432562.59375,
+                      6481998.5
+                    ],
+                    [
+                      431401.375,
+                      6477341.0
+                    ],
+                    [
+                      438727.125,
+                      6475514.5
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">Outline of Baseline Survey in WGS 84 longitude, latitude coordinates (in manifest).</summary>
+
+<OsduImportJSON>[Baseline survey, full record](manifests/Baseline_acquisition_survey.json#only.MasterData[0].data.SpatialLocation.Wgs84Coordinates)</OsduImportJSON>
+
+```json
+{
+  "MasterData": {
+    "data": {
+      "SpatialLocation": {
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      1.9496878,
+                      58.4141503
+                    ],
+                    [
+                      1.9683366,
+                      58.4561357
+                    ],
+                    [
+                      1.8422866,
+                      58.4714655
+                    ],
+                    [
+                      1.8237804,
+                      58.4294624
+                    ],
+                    [
+                      1.9496878,
+                      58.4141503
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}
+```
+
+</details>
+
+
 [Back to TOC](#TOC)
 
 ## Baseline Processing

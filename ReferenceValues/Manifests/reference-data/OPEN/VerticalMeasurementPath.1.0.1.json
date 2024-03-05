@@ -21,7 +21,7 @@
         ]
       },
       "data": {
-        "Name": "Measured Depth",
+        "Name": "Measured depth",
         "NameAlias": [
           {
             "AliasName": "MD",
@@ -33,8 +33,8 @@
         "Description": "Measured depth is the measured distance along a wellbore path from the reference point. Unless the wellbore is perfectly aligned to the vertical plane, measured depth is not strictly a vertical measurement.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Depth_in_a_well",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:51:24+00:00"
       }
     },
     {
@@ -57,7 +57,7 @@
         ]
       },
       "data": {
-        "Name": "True Vertical Depth",
+        "Name": "True vertical depth",
         "NameAlias": [
           {
             "AliasName": "TVD",
@@ -69,8 +69,8 @@
         "Description": "True vertical depth is the distance in the vertical plane from the horizontal plane of the reference datum to a point within a wellbore. TVD is not reported for wells that are deemed to be vertical and/or have no wellbore directional survey.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Depth_in_a_well",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:51:24+00:00"
       }
     },
     {
@@ -93,7 +93,7 @@
         ]
       },
       "data": {
-        "Name": "True Vertical Height",
+        "Name": "True vertical height",
         "NameAlias": [
           {
             "AliasName": "ELEV",
@@ -109,8 +109,8 @@
         "Code": "TrueVerticalHeight",
         "Description": "True vertical height is the distance (upwards positive) in the vertical plane above the horizontal plane of the reference datum.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:51:24+00:00"
       }
     },
     {
@@ -143,10 +143,10 @@
         ],
         "Code": "ELEV",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"TrueVerticalHeight\" with Name=\"TrueVerticalHeight\" instead. Measurement is in the positive vertical direction and therefore represents an elevation",
+        "Description": "DEPRECATED: Please use Code=\"TrueVerticalHeight\" with Name=\"True vertical height\" instead. Measurement is in the positive vertical direction and therefore represents an elevation",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:51:24+00:00"
       }
     },
     {
@@ -169,7 +169,7 @@
         ]
       },
       "data": {
-        "Name": "Measured Depth",
+        "Name": "Measured depth",
         "NameAlias": [
           {
             "AliasName": "MD",
@@ -179,11 +179,11 @@
         ],
         "Code": "MD",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"MeasuredDepth\" with Name=\"MeasuredDepth\" instead. Measured depth is the measured distance along a wellbore path from the reference point. Unless the wellbore is perfectly aligned to the vertical plane, measured depth is not strictly a vertical measurement.",
+        "Description": "DEPRECATED: Please use Code=\"MeasuredDepth\" with Name=\"Measured depth\" instead. Measured depth is the measured distance along a wellbore path from the reference point. Unless the wellbore is perfectly aligned to the vertical plane, measured depth is not strictly a vertical measurement.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Depth_in_a_well",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:51:24+00:00"
       }
     },
     {
@@ -206,7 +206,7 @@
         ]
       },
       "data": {
-        "Name": "True Vertical Depth",
+        "Name": "True vertical depth",
         "NameAlias": [
           {
             "AliasName": "TVD",
@@ -216,11 +216,11 @@
         ],
         "Code": "TVD",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"TrueVerticalDepth\" with Name=\"TrueVerticalDepth\" instead. True vertical depth is the distance in the vertical plane from the horizontal plane of the reference datum to a point within a wellbore. TVD is not reported for wells that are deemed to be vertical and/or have no wellbore directional survey.",
+        "Description": "DEPRECATED: Please use Code=\"TrueVerticalDepth\" with Name=\"True vertical depth\" instead. True vertical depth is the distance in the vertical plane from the horizontal plane of the reference datum to a point within a wellbore. TVD is not reported for wells that are deemed to be vertical and/or have no wellbore directional survey.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Depth_in_a_well",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-24T13:51:24+00:00"
       }
     }
   ]

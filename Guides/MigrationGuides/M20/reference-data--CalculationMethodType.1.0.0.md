@@ -45,7 +45,6 @@ Changes between [osdu:wks:reference-data--CalculationMethodType:1.0.0](../../../
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook CalculationMethodType.1.0.0.xlsx](../../../ReferenceValues/Published/CalculationMethodType.1.0.0.xlsx)
 * [Manifest record CalculationMethodType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/CalculationMethodType.1.0.0.json)
 
 [Back to TOC](#TOC)

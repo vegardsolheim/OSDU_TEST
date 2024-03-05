@@ -8,6 +8,7 @@
 The types of sorting orders for pre-stack seismic datasets. It describes the trace order of the persisted dataset.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SeismicTraceSortOrder.1.0.0.xlsx](../../ReferenceValues/Published/SeismicTraceSortOrder.1.0.0.xlsx)

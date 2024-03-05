@@ -33,7 +33,7 @@ abstract "AbstractActivityParameter" <<abstract>> {
 ActivityTemplate  →  Parameters[].DefaultValue.ParameterRoleID
 }
 abstract "AbstractProjectActivity" <<Abstraction>> {
-CollaborationProject  →  Parameters[].ParameterRoleID
+BusinessDecision  →  Parameters[].ParameterRoleID
 ConnectedSourceDataJob  →  Parameters[].ParameterRoleID
 ConnectedSourceRegistryEntry  →  Parameters[].ParameterRoleID
 Coring  →  Parameters[].ParameterRoleID

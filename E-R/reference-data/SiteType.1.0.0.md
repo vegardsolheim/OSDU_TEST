@@ -8,6 +8,7 @@
 The reference value list containing site classification.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SiteType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SiteType.1.0.0.xlsx](../../ReferenceValues/Published/SiteType.1.0.0.xlsx)

@@ -8,6 +8,7 @@
 Fluid density measurement methods whether downhole or surface, automatic or manual.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidDensityMeasurementMethod:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [FluidDensityMeasurementMethod.1.0.0.xlsx](../../ReferenceValues/Published/FluidDensityMeasurementMethod.1.0.0.xlsx)

@@ -8,6 +8,7 @@
 An enumeration of the face of a cell in an IJK grid.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--IjkCellFace:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M11, tag v0.14.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [IjkCellFace.1.0.0.xlsx](../../ReferenceValues/Published/IjkCellFace.1.0.0.xlsx)

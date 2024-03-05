@@ -587,7 +587,7 @@ These are:
       {
         "Title": "Wavelet Number of Samples",
         "Selection": "Default from ActivityTemplate",
-        "DataQuantityParameter": 256,
+        "IntegerQuantityParameter": 256,
         "ParameterKindID": "partition-id:reference-data--ParameterKind:Integer:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       },
@@ -595,7 +595,7 @@ These are:
         "Title": "Wavelet Sample Interval",
         "Selection": "Selected by end-user",
         "DataQuantityParameter": 0.5,
-        "ParameterKindID": "partition-id:reference-data--ParameterKind:Integer:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:Double:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:",
         "DataQuantityParameterUOMID": "partition-id:reference-data--UnitOfMeasure:ms:"
       },
@@ -763,7 +763,7 @@ which includes defaults:
         "DefaultValue": {
           "Title": "Wavelet Number of Samples",
           "Selection": "Default from ActivityTemplate",
-          "DataQuantityParameter": 256,
+          "IntegerQuantityParameter": 256,
           "ParameterKindID": "partition-id:reference-data--ParameterKind:Integer:",
           "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
         }

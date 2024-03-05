@@ -8,6 +8,7 @@
 The soil gas application or situational setting that the data is being used for or acquired within. Examples include carbon capture & storage, depleted oil or gas field, water reservoir, producing oil or gas, fracking, etc
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SoilGasApplication:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SoilGasApplication.1.0.0.xlsx](../../ReferenceValues/Published/SoilGasApplication.1.0.0.xlsx)

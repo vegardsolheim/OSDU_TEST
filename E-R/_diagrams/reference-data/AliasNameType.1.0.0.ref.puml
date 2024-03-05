@@ -32,7 +32,7 @@ package "abstract Entities" as Abstract <<frame>>
 abstract "AbstractAliasNames" <<abstract>> {
 ActivityPlan  →  ProjectNames[].AliasNameTypeID
 BHARun  →  ProjectNames[].AliasNameTypeID
-CollaborationProject  →  ProjectNames[].AliasNameTypeID
+BusinessDecision  →  ProjectNames[].AliasNameTypeID
 ConnectedSourceDataJob  →  ProjectNames[].AliasNameTypeID
 ConnectedSourceRegistryEntry  →  ProjectNames[].AliasNameTypeID
 EvaluationPlan  →  ProjectNames[].AliasNameTypeID
@@ -64,8 +64,8 @@ BHARun  →  NameAliases[].AliasNameTypeID
 Basin  →  NameAliases[].AliasNameTypeID
 BoundaryFeature  →  NameAliases[].AliasNameTypeID
 BusinessAssociate  →  NameAliases[].AliasNameTypeID
+BusinessDecision  →  NameAliases[].AliasNameTypeID
 CasingDesign  →  NameAliases[].AliasNameTypeID
-CollaborationProject  →  NameAliases[].AliasNameTypeID
 ConnectedSourceDataJob  →  NameAliases[].AliasNameTypeID
 ConnectedSourceRegistryEntry  →  NameAliases[].AliasNameTypeID
 Coring  →  NameAliases[].AliasNameTypeID
@@ -137,10 +137,13 @@ AirborneClearanceMethod  →  NameAlias[].AliasNameTypeID
 AirborneInstrumentation  →  NameAlias[].AliasNameTypeID
 AliasNameType  →  NameAlias[].AliasNameTypeID
 AliasNameTypeClass  →  NameAlias[].AliasNameTypeID
+AmendReason  →  NameAlias[].AliasNameTypeID
 AnisotropyType  →  NameAlias[].AliasNameTypeID
 AnnularFluidType  →  NameAlias[].AliasNameTypeID
+AquiferStrengthType  →  NameAlias[].AliasNameTypeID
 ArtefactRole  →  NameAlias[].AliasNameTypeID
 ArtificialLiftType  →  NameAlias[].AliasNameTypeID
+AssessedDecisionQuality  →  NameAlias[].AliasNameTypeID
 AuthorityType  →  NameAlias[].AliasNameTypeID
 AzimuthReferenceType  →  NameAlias[].AliasNameTypeID
 BasinType  →  NameAlias[].AliasNameTypeID
@@ -190,7 +193,6 @@ CementTOCLocateMethod  →  NameAlias[].AliasNameTypeID
 CementToolType  →  NameAlias[].AliasNameTypeID
 ChronoStratigraphicScheme  →  NameAlias[].AliasNameTypeID
 ChronoStratigraphy  →  NameAlias[].AliasNameTypeID
-CollaborationProjectLifecycleStatus  →  NameAlias[].AliasNameTypeID
 CollectionPurpose  →  NameAlias[].AliasNameTypeID
 ColumnBasedTableType  →  NameAlias[].AliasNameTypeID
 ColumnShapeType  →  NameAlias[].AliasNameTypeID
@@ -211,6 +213,8 @@ DataQualityRuleSet  →  NameAlias[].AliasNameTypeID
 DataQualityRuleStatus  →  NameAlias[].AliasNameTypeID
 DataRuleDimensionType  →  NameAlias[].AliasNameTypeID
 DataRulePurposeType  →  NameAlias[].AliasNameTypeID
+DecisionApprovalStatus  →  NameAlias[].AliasNameTypeID
+DecisionLevel  →  NameAlias[].AliasNameTypeID
 DepositionGeometryType  →  NameAlias[].AliasNameTypeID
 DepositionalEnvironment  →  NameAlias[].AliasNameTypeID
 DepositionalGrossEnvironment  →  NameAlias[].AliasNameTypeID
@@ -218,10 +222,17 @@ DepositionalSubEnvironment  →  NameAlias[].AliasNameTypeID
 DimensionType  →  NameAlias[].AliasNameTypeID
 DiscoverabilityBySearch  →  NameAlias[].AliasNameTypeID
 DiscretisationSchemeType  →  NameAlias[].AliasNameTypeID
+DispositionType  →  NameAlias[].AliasNameTypeID
 DocumentType  →  NameAlias[].AliasNameTypeID
 DomainType  →  NameAlias[].AliasNameTypeID
+DownTimeType  →  NameAlias[].AliasNameTypeID
+DowntimeComponentType  →  NameAlias[].AliasNameTypeID
+DowntimeEventStatus  →  NameAlias[].AliasNameTypeID
+DowntimeReasonDetailType  →  NameAlias[].AliasNameTypeID
+DowntimeReasonType  →  NameAlias[].AliasNameTypeID
 DrillingActivityClassType  →  NameAlias[].AliasNameTypeID
 DrillingReasonType  →  NameAlias[].AliasNameTypeID
+DurationContext  →  NameAlias[].AliasNameTypeID
 EncodingFormatType  →  NameAlias[].AliasNameTypeID
 ExistenceKind  →  NameAlias[].AliasNameTypeID
 ExternalCatalogNamespace  →  NameAlias[].AliasNameTypeID
@@ -235,6 +246,8 @@ FacilityStateType  →  NameAlias[].AliasNameTypeID
 FacilityType  →  NameAlias[].AliasNameTypeID
 FaultThrowType  →  NameAlias[].AliasNameTypeID
 FeatureType  →  NameAlias[].AliasNameTypeID
+FlowTestMeasurementType  →  NameAlias[].AliasNameTypeID
+FlowTestType  →  NameAlias[].AliasNameTypeID
 FluidAdditiveConcUnitOfMeasure  →  NameAlias[].AliasNameTypeID
 FluidAdditiveConcentrationType  →  NameAlias[].AliasNameTypeID
 FluidAdditiveFormulationType  →  NameAlias[].AliasNameTypeID
@@ -257,6 +270,7 @@ FormationPressureTestType  →  NameAlias[].AliasNameTypeID
 FossilPreservation  →  NameAlias[].AliasNameTypeID
 FossilRecovery  →  NameAlias[].AliasNameTypeID
 GasReadingType  →  NameAlias[].AliasNameTypeID
+GeoLabelType  →  NameAlias[].AliasNameTypeID
 GeoPoliticalEntityType  →  NameAlias[].AliasNameTypeID
 GeoReferencedImageType  →  NameAlias[].AliasNameTypeID
 GeologicUnitShapeType  →  NameAlias[].AliasNameTypeID
@@ -268,6 +282,7 @@ GrainSizeClassificationScheme  →  NameAlias[].AliasNameTypeID
 GravityMagneticAcquisitionPlatform  →  NameAlias[].AliasNameTypeID
 GravityMagneticDataAcquisitionType  →  NameAlias[].AliasNameTypeID
 HeaderKeyName  →  NameAlias[].AliasNameTypeID
+HydrocarbonSealType  →  NameAlias[].AliasNameTypeID
 IjkCellFace  →  NameAlias[].AliasNameTypeID
 ImageLightingCondition  →  NameAlias[].AliasNameTypeID
 InSARApplication  →  NameAlias[].AliasNameTypeID
@@ -284,6 +299,7 @@ IsolatedIntervalIsolationMechanism  →  NameAlias[].AliasNameTypeID
 IsolatedIntervalType  →  NameAlias[].AliasNameTypeID
 IsolatedIntervalZoneAccessMechanism  →  NameAlias[].AliasNameTypeID
 KDirectionType  →  NameAlias[].AliasNameTypeID
+KerogenType  →  NameAlias[].AliasNameTypeID
 LaheeClass  →  NameAlias[].AliasNameTypeID
 LegalStatus  →  NameAlias[].AliasNameTypeID
 LicenseState  →  NameAlias[].AliasNameTypeID
@@ -350,6 +366,8 @@ PorosityMeasurementType  →  NameAlias[].AliasNameTypeID
 PreferredSchemaVersion  →  NameAlias[].AliasNameTypeID
 PressureMeasurementType  →  NameAlias[].AliasNameTypeID
 ProcessingParameterType  →  NameAlias[].AliasNameTypeID
+ProductKind  →  NameAlias[].AliasNameTypeID
+ProductionPropertyType  →  NameAlias[].AliasNameTypeID
 ProjectRole  →  NameAlias[].AliasNameTypeID
 ProjectStateType  →  NameAlias[].AliasNameTypeID
 PropertyFieldRepresentationType  →  NameAlias[].AliasNameTypeID
@@ -363,14 +381,18 @@ QualityAssessmentState  →  NameAlias[].AliasNameTypeID
 QualityDataRule  →  NameAlias[].AliasNameTypeID
 QualityDataRuleSet  →  NameAlias[].AliasNameTypeID
 QuantitativeAccuracyBand  →  NameAlias[].AliasNameTypeID
+QuantityMethod  →  NameAlias[].AliasNameTypeID
 ReasonTripType  →  NameAlias[].AliasNameTypeID
 ReferenceValueUpgradeLookUp  →  NameAlias[].AliasNameTypeID
+ReportingPeriod  →  NameAlias[].AliasNameTypeID
 RepresentationRole  →  NameAlias[].AliasNameTypeID
 RepresentationType  →  NameAlias[].AliasNameTypeID
+ReservoirDriveMechanismType  →  NameAlias[].AliasNameTypeID
 ReservoirEstimatedVolumePropertyType  →  NameAlias[].AliasNameTypeID
 ReservoirEstimatedVolumeType  →  NameAlias[].AliasNameTypeID
 ReservoirSegmentType  →  NameAlias[].AliasNameTypeID
 ReservoirStatusType  →  NameAlias[].AliasNameTypeID
+ReservoirTrappingMechanismType  →  NameAlias[].AliasNameTypeID
 ReservoirType  →  NameAlias[].AliasNameTypeID
 ResourceCurationStatus  →  NameAlias[].AliasNameTypeID
 ResourceLifecycleStatus  →  NameAlias[].AliasNameTypeID
@@ -444,11 +466,13 @@ StratigraphicColumnRankUnitType  →  NameAlias[].AliasNameTypeID
 StratigraphicColumnValidityAreaType  →  NameAlias[].AliasNameTypeID
 StratigraphicRoleType  →  NameAlias[].AliasNameTypeID
 StringClass  →  NameAlias[].AliasNameTypeID
+SubjectiveClassificationRating  →  NameAlias[].AliasNameTypeID
 SurveyToolType  →  NameAlias[].AliasNameTypeID
 TargetShape  →  NameAlias[].AliasNameTypeID
 TargetType  →  NameAlias[].AliasNameTypeID
 TechnicalAssuranceType  →  NameAlias[].AliasNameTypeID
 TectonicSettingType  →  NameAlias[].AliasNameTypeID
+TestApprovalStatus  →  NameAlias[].AliasNameTypeID
 TestSubType  →  NameAlias[].AliasNameTypeID
 TestType  →  NameAlias[].AliasNameTypeID
 TrajectoryStationPropertyType  →  NameAlias[].AliasNameTypeID
@@ -477,6 +501,7 @@ VelocityType  →  NameAlias[].AliasNameTypeID
 VerticalMeasurementPath  →  NameAlias[].AliasNameTypeID
 VerticalMeasurementSource  →  NameAlias[].AliasNameTypeID
 VerticalMeasurementType  →  NameAlias[].AliasNameTypeID
+VolumeFlowMeasurementType  →  NameAlias[].AliasNameTypeID
 WeatherType  →  NameAlias[].AliasNameTypeID
 WellActivityPhaseType  →  NameAlias[].AliasNameTypeID
 WellActivityProgramType  →  NameAlias[].AliasNameTypeID
@@ -523,14 +548,17 @@ CementJob  →  NameAliases[].AliasNameTypeID
 ColumnBasedTable  →  NameAliases[].AliasNameTypeID
 DataQuality  →  NameAliases[].AliasNameTypeID
 Document  →  NameAliases[].AliasNameTypeID
+DowntimeEvent  →  NameAliases[].AliasNameTypeID
 EarthModelInterpretation  →  NameAliases[].AliasNameTypeID
 FaultInterpretation  →  NameAliases[].AliasNameTypeID
 FaultSystem  →  NameAliases[].AliasNameTypeID
+FlowTest  →  NameAliases[].AliasNameTypeID
 FluidBoundaryInterpretation  →  NameAliases[].AliasNameTypeID
 FormationIntegrityTest  →  NameAliases[].AliasNameTypeID
 GenericImage  →  NameAliases[].AliasNameTypeID
 GenericProperty  →  NameAliases[].AliasNameTypeID
 GenericRepresentation  →  NameAliases[].AliasNameTypeID
+GeoLabelSet  →  NameAliases[].AliasNameTypeID
 GeoReferencedImage  →  NameAliases[].AliasNameTypeID
 GeobodyBoundaryInterpretation  →  NameAliases[].AliasNameTypeID
 GeobodyInterpretation  →  NameAliases[].AliasNameTypeID
@@ -549,6 +577,7 @@ PPFGDataset  →  NameAliases[].AliasNameTypeID
 PersistedCollection  →  NameAliases[].AliasNameTypeID
 PlannedLithology  →  NameAliases[].AliasNameTypeID
 ProcessedInSAR  →  NameAliases[].AliasNameTypeID
+ProductionValues  →  NameAliases[].AliasNameTypeID
 ReservoirCompartmentInterpretation  →  NameAliases[].AliasNameTypeID
 ReservoirEstimatedVolumes  →  NameAliases[].AliasNameTypeID
 ReservoirModelScenario  →  NameAliases[].AliasNameTypeID
@@ -585,6 +614,7 @@ VelocityModeling  →  NameAliases[].AliasNameTypeID
 VoidageGroupInterpretation  →  NameAliases[].AliasNameTypeID
 WellFluidsReport  →  NameAliases[].AliasNameTypeID
 WellLog  →  NameAliases[].AliasNameTypeID
+WellMAASP  →  NameAliases[].AliasNameTypeID
 WellOperationsReport  →  NameAliases[].AliasNameTypeID
 WellboreIntervalSet  →  NameAliases[].AliasNameTypeID
 WellboreMarkerSet  →  NameAliases[].AliasNameTypeID

@@ -1,0 +1,236 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/BusinessDecision.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "BusinessDecision",
+  "description": "The record of a technical or business decision capturing the context of the decision.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.ProjectName"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.2.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractProject.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractProjectActivity.1.2.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "The project name this decision is associated with to be used for discovery."
+        },
+        "RiskAssessmentDocument": {
+          "type": "string",
+          "title": "Risk Assessment Document",
+          "description": "The document containing the risk assessment.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Document:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "RiskIDs": {
+          "type": "array",
+          "title": "Risk IDs",
+          "description": "The list of identified risks.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Risk:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "ApprovalStatusID": {
+          "type": "string",
+          "title": "Approval Status ID",
+          "description": "The relationship to the current DecisionApprovalStatus.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DecisionApprovalStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "DecisionLevelID": {
+          "type": "string",
+          "title": "Decision Level ID",
+          "description": "The relationship to the current DecisionLevel.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DecisionLevel:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "DecisionDueDate": {
+          "type": "string",
+          "title": "Decision Due Date",
+          "description": "The planned due date for the decision to be taken.",
+          "format": "date",
+          "x-osdu-frame-of-reference": "DateTime"
+        },
+        "DecisionDate": {
+          "type": "string",
+          "title": "Decision Date",
+          "description": "The actual date when the decision was taken.",
+          "format": "date",
+          "x-osdu-frame-of-reference": "DateTime"
+        },
+        "DecisionSummary": {
+          "type": "string",
+          "title": "Decision Summary",
+          "description": "A text summarizing decision highlights and the reasoning behind the decision."
+        },
+        "Contributors": {
+          "type": "array",
+          "title": "Contributors",
+          "description": "Individuals involved in the decision, including those who might not be decision makers or owners. Decision contributors might gather alternatives, data points, and decision criteria that are ultimately used by decision makers.",
+          "x-osdu-indexing": {
+            "type": "nested"
+          },
+          "items": {
+            "$ref": "../abstract/AbstractContactUserProfile.1.0.0.json"
+          }
+        },
+        "DecisionOwners": {
+          "type": "array",
+          "title": "DecisionOwners",
+          "description": "Individuals who are responsible for taking action based on the decision that was made and defending the option chosen, or reviewing it in the future if change is needed.",
+          "x-osdu-indexing": {
+            "type": "nested"
+          },
+          "items": {
+            "$ref": "../abstract/AbstractContactUserProfile.1.0.0.json"
+          }
+        },
+        "DecisionMakers": {
+          "type": "array",
+          "title": "Decision Makers",
+          "description": "Individuals who decide on one option upon which to take action, usually by comparison with other option alternatives. Decision makers are usually responsible for the decision date and weighing decision alternatives.",
+          "x-osdu-indexing": {
+            "type": "nested"
+          },
+          "items": {
+            "$ref": "../abstract/AbstractContactUserProfile.1.0.0.json"
+          }
+        },
+        "DecisionQualities": {
+          "type": "object",
+          "title": "Decision Qualities",
+          "description": "The 6-component decision quality object.",
+          "properties": {
+            "AppropriateFrame": {
+              "$ref": "../abstract/AbstractDecisionQualityElement.1.0.0.json",
+              "title": "Appropriate Frame",
+              "description": "Context about the decision quality 'appropriate frame' element."
+            },
+            "DoableAlternatives": {
+              "type": "array",
+              "title": "Doable Alternatives",
+              "description": "Context about the decision quality 'creative, doable alternatives' elements.",
+              "x-osdu-indexing": {
+                "type": "nested"
+              },
+              "items": {
+                "allOf": [
+                  {
+                    "type": "object",
+                    "title": "OneAlternative",
+                    "properties": {
+                      "SequenceNumber": {
+                        "type": "integer",
+                        "title": "Sequence Number",
+                        "description": "The sequence number as key into the array of  DoableAlternatives. The sequence number stays invariant in the life of the record. The SequenceNumber is mandatory."
+                      },
+                      "Triggers": {
+                        "type": "array",
+                        "title": "Triggers",
+                        "description": "The optional list of ActivityTemplates to trigger activities if the DoableAlternatives element is selected.",
+                        "x-osdu-indexing": {
+                          "type": "flattened"
+                        },
+                        "items": {
+                          "$ref": "../abstract/AbstractTrigger.1.0.0.json"
+                        }
+                      }
+                    },
+                    "required": [
+                      "SequenceNumber"
+                    ]
+                  },
+                  {
+                    "$ref": "../abstract/AbstractDecisionQualityElement.1.0.0.json"
+                  }
+                ],
+                "title": "OneAlternative",
+                "description": "A condition, which causes a re-evaluation of the decision and optionally the re-execution of a workflow."
+              }
+            },
+            "InformationReliability": {
+              "$ref": "../abstract/AbstractDecisionQualityElement.1.0.0.json",
+              "title": "Information Reliability",
+              "description": "Context about the decision quality 'meaningful, reliable information' element."
+            },
+            "TradeOffAnalysis": {
+              "$ref": "../abstract/AbstractDecisionQualityElement.1.0.0.json",
+              "title": "Trade-Off Analysis",
+              "description": "Context about the decision quality 'clear values and trade-off' element."
+            },
+            "ReasoningCorrectness": {
+              "$ref": "../abstract/AbstractDecisionQualityElement.1.0.0.json",
+              "title": "Reasoning Correctness",
+              "description": "Context about the decision quality 'logically correct reasoning' element."
+            },
+            "CommitmentToAction": {
+              "$ref": "../abstract/AbstractDecisionQualityElement.1.0.0.json",
+              "title": "Commitment to Action",
+              "description": "Context about the decision quality 'commitment to action' element."
+            }
+          }
+        },
+        "Remarks": {
+          "type": "array",
+          "title": "Remarks",
+          "description": "An array of free remarks or annotations.",
+          "x-osdu-indexing": {
+            "type": "flattened"
+          },
+          "items": {
+            "$ref": "../abstract/AbstractRemark.1.0.0.json"
+          }
+        },
+        "Triggers": {
+          "type": "array",
+          "title": "Triggers",
+          "description": "Any events, that may cause a re-evaluation of the decision.",
+          "x-osdu-indexing": {
+            "type": "nested"
+          },
+          "items": {
+            "$ref": "../abstract/AbstractTrigger.1.0.0.json"
+          }
+        },
+        "SelectedAlternativeSequenceNumber": {
+          "type": "integer",
+          "title": "Selected Alternative Sequence Number",
+          "description": "If multiple DecisionQualities.DoableAlternatives[] are recorded, this property holds the SequenceNumber decided as the selected alternative."
+        },
+        "PriorActivityIDs": {
+          "type": "array",
+          "title": "Prior Activity IDs",
+          "description": "The relationships to potential multiple preceding activity or projects.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        }
+      }
+    }
+  ]
+}

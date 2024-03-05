@@ -8,6 +8,7 @@
 A classification of kinds of violations. This is a broad grouping of violations that can be used for metrics and other analysis.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLicenseViolationResolutionMethodClass:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellLicenseViolationResolutionMethodClass.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseViolationResolutionMethodClass.1.0.0.xlsx)

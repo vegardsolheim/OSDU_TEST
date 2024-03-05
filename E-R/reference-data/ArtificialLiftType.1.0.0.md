@@ -8,6 +8,7 @@
 Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 'Submersible Pump',...
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ArtificialLiftType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [ArtificialLiftType.1.0.0.xlsx](../../ReferenceValues/Published/ArtificialLiftType.1.0.0.xlsx)
@@ -160,6 +161,7 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
 | Referred to by | [TubularAssembly.1.2.0](../work-product-component/TubularAssembly.1.2.0.md) | ArtificialLiftTypeID | one |  |
 | Referred to by | [TubularAssembly.1.3.0](../work-product-component/TubularAssembly.1.3.0.md) | ArtificialLiftTypeID | one |  |
 | Referred to by | [TubularAssembly.2.0.0](../master-data/TubularAssembly.2.0.0.md) | ArtificialLiftTypeID | one |  |
+| Referred to by | [TubularAssembly.2.1.0](../master-data/TubularAssembly.2.1.0.md) | ArtificialLiftTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

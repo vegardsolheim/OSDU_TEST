@@ -8,6 +8,7 @@
 The conveyance method captures the method used to acquire and convey the log information.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ConveyanceMethod:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [ConveyanceMethod.1.0.0.xlsx](../../ReferenceValues/Published/ConveyanceMethod.1.0.0.xlsx)

@@ -8,6 +8,7 @@
 Reflects the Geological Physical Quantity measured within the PPFG Curve - can be 'Pore Pressure', 'FractureGradient', 'HorizontalStress'...
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PPFGCurveMainFamily:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [PPFGCurveMainFamily.1.0.0.xlsx](../../ReferenceValues/Published/PPFGCurveMainFamily.1.0.0.xlsx)

@@ -8,6 +8,7 @@
 A nested object holding the relationship to a PropertyType by id (uuid) and a derived, human-readable name.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractPropertyType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M8, tag v0.11.0
 * Link to &rarr; Proposal workbook [AbstractPropertyType.1.0.0.xlsx](../../Proposals/abstract/AbstractPropertyType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractPropertyType.1.0.0.json](../../Authoring/abstract/AbstractPropertyType.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractPropertyType.1.0.0.json](../../Generated/abstract/AbstractPropertyType.1.0.0.json)
@@ -64,8 +65,10 @@ A nested object holding the relationship to a PropertyType by id (uuid) and a de
 | Included by | [AbstractReferencePropertyType.1.2.0](AbstractReferencePropertyType.1.2.0.md) | PropertyType | one |  |
 | Included by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | Parameters[].PropertyType | many (as array) |  |
 | Included by | [ActivityTemplate.1.1.0](../master-data/ActivityTemplate.1.1.0.md) | Parameters[].PropertyType | many (as array) |  |
+| Included by | [FlowTestMeasurementType.1.0.0](../reference-data/FlowTestMeasurementType.1.0.0.md) | PropertyType | one |  |
 | Included by | [LogCurveFamily.1.1.0](../reference-data/LogCurveFamily.1.1.0.md) | PropertyType | one |  |
 | Included by | [LogCurveType.1.1.0](../reference-data/LogCurveType.1.1.0.md) | PropertyType | one |  |
+| Included by | [ProductionPropertyType.1.0.0](../reference-data/ProductionPropertyType.1.0.0.md) | PropertyType | one |  |
 | Included by | [UnitOfMeasureConfiguration.1.0.0](../reference-data/UnitOfMeasureConfiguration.1.0.0.md) | Configurations[].PropertyType | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -36,14 +36,17 @@ CementJob  →  LineageAssertions[].LineageRelationshipType
 ColumnBasedTable  →  LineageAssertions[].LineageRelationshipType
 DataQuality  →  LineageAssertions[].LineageRelationshipType
 Document  →  LineageAssertions[].LineageRelationshipType
+DowntimeEvent  →  LineageAssertions[].LineageRelationshipType
 EarthModelInterpretation  →  LineageAssertions[].LineageRelationshipType
 FaultInterpretation  →  LineageAssertions[].LineageRelationshipType
 FaultSystem  →  LineageAssertions[].LineageRelationshipType
+FlowTest  →  LineageAssertions[].LineageRelationshipType
 FluidBoundaryInterpretation  →  LineageAssertions[].LineageRelationshipType
 FormationIntegrityTest  →  LineageAssertions[].LineageRelationshipType
 GenericImage  →  LineageAssertions[].LineageRelationshipType
 GenericProperty  →  LineageAssertions[].LineageRelationshipType
 GenericRepresentation  →  LineageAssertions[].LineageRelationshipType
+GeoLabelSet  →  LineageAssertions[].LineageRelationshipType
 GeoReferencedImage  →  LineageAssertions[].LineageRelationshipType
 GeobodyBoundaryInterpretation  →  LineageAssertions[].LineageRelationshipType
 GeobodyInterpretation  →  LineageAssertions[].LineageRelationshipType
@@ -62,6 +65,7 @@ PPFGDataset  →  LineageAssertions[].LineageRelationshipType
 PersistedCollection  →  LineageAssertions[].LineageRelationshipType
 PlannedLithology  →  LineageAssertions[].LineageRelationshipType
 ProcessedInSAR  →  LineageAssertions[].LineageRelationshipType
+ProductionValues  →  LineageAssertions[].LineageRelationshipType
 ReservoirCompartmentInterpretation  →  LineageAssertions[].LineageRelationshipType
 ReservoirEstimatedVolumes  →  LineageAssertions[].LineageRelationshipType
 ReservoirModelScenario  →  LineageAssertions[].LineageRelationshipType
@@ -98,6 +102,7 @@ VelocityModeling  →  LineageAssertions[].LineageRelationshipType
 VoidageGroupInterpretation  →  LineageAssertions[].LineageRelationshipType
 WellFluidsReport  →  LineageAssertions[].LineageRelationshipType
 WellLog  →  LineageAssertions[].LineageRelationshipType
+WellMAASP  →  LineageAssertions[].LineageRelationshipType
 WellOperationsReport  →  LineageAssertions[].LineageRelationshipType
 WellboreIntervalSet  →  LineageAssertions[].LineageRelationshipType
 WellboreMarkerSet  →  LineageAssertions[].LineageRelationshipType

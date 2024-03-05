@@ -8,6 +8,7 @@
 A namespace for a group of catalog records. This is used in conjunction with external catalogs to group records of a particular kind belonging together to achieve unique code and name look-ups.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ExternalCatalogNamespace:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M11, tag v0.14.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [ExternalCatalogNamespace.1.0.0.xlsx](../../ReferenceValues/Published/ExternalCatalogNamespace.1.0.0.xlsx)

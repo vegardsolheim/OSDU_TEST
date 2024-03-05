@@ -8,9 +8,11 @@
 The sample orientation direction, which describes the core sample's relationship to the bedding or drilling direction.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleOrientationType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [SampleOrientationType.1.0.0.xlsx](../../ReferenceValues/Published/SampleOrientationType.1.0.0.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--SampleOrientationType:1.0.1`](SampleOrientationType.1.0.1.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--SampleOrientationType:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--SampleOrientationType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SampleOrientationType.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleOrientationType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleOrientationType.1.0.0.json](../../Authoring/reference-data/SampleOrientationType.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleOrientationType.1.0.0.json](../../Generated/reference-data/SampleOrientationType.1.0.0.json)
@@ -127,20 +129,27 @@ The sample orientation direction, which describes the core sample's relationship
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SampleOrientationType.1.0.0
+# Reference Values for SampleOrientationType.1.0.1
 
-* Status: Published
-* Governance: FIXED
-* The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SampleOrientationType](../../ReferenceValues/Manifests/reference-data/FIXED/SampleOrientationType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SampleOrientationType.1.0.0.xlsx](../../ReferenceValues/Published/SampleOrientationType.1.0.0.xlsx).
+* **Note:** The example records refer to a newer schema version SampleOrientationType.1.0.1.
+* Status: Published by PPDM
+* Governance: FIXED, governed by PPDM
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Sample Orientation Type**"
+  * [PPDM Association "Sample_Orientation_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Sample_Orientation_Type)
+* The table below shows all 9 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SampleOrientationType](../../ReferenceValues/Manifests/reference-data/FIXED/SampleOrientationType.1.0.1.json).
 
-|`id` with prefix `namespace:reference-data--SampleOrientationType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|AxialPerpendicular|AxialPerpendicular|Axial Perpendicular|-|The rock sample is oriented perpendicular to the drilling direction, not aligned with the bedding plane as in Horizontal and Vertical.|OSDU Petrophysics|Workbook Published/SampleOrientationType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|Axial|Axial|Axial|-|The rock sample is oriented along the drilling direction, not aligned with the bedding plane as in Horizontal and Vertical.|OSDU Petrophysics|Workbook Published/SampleOrientationType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|Horizontal|Horizontal|Horizontal|-|The rock sample is oriented parallel to bedding plane.|OSDU Petrophysics|Workbook Published/SampleOrientationType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|Vertical|Vertical|Vertical|-|The rock sample is oriented perpendicular to the bedding plane.|OSDU Petrophysics|Workbook Published/SampleOrientationType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|`id` with prefix `namespace:reference-data--SampleOrientationType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Angle|Angle|Angle|-|Samples cut at an angle other than horizontal or perpendicular usually for purposes of geomechanical testing. Commonly applies to &#x27;Angle to bedding.&#x27;|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Other",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-15T22:25:43+00:00|-|
+|AxialPerpendicular|~~AxialPerpendicular~~|~~Axial perpendicular~~|~~-~~|~~The rock sample is oriented perpendicular to the drilling direction, not aligned with the bedding plane as in Horizontal and Vertical.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-12-15T22:25:43+00:00~~|~~True~~|
+|Axial|~~Axial~~|~~Axial~~|~~-~~|~~DEPRECATED: Please use Code=&quot;VerticalToBorehole&quot; with Name=&quot;Vertical to borehole&quot; instead. The rock sample is oriented along the drilling direction, not aligned with the bedding plane as in Horizontal and Vertical.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-12-15T22:25:43+00:00~~|~~True~~|
+|HorizontalToBedding|HorizontalToBedding|Horizontal to bedding|-|Samples including plugs that are cut parallel to the bedding planes evident in the core.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-15T22:25:43+00:00|-|
+|HorizontalToBorehole|HorizontalToBorehole|Horizontal to borehole|-|Samples including plugs cut horizontally to the long axis of a conventional core and all rotary sidewall cores which are collected horizontal to borehole.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Axial&nbsp;Perpendicular",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-15T22:25:43+00:00|-|
+|Horizontal|~~Horizontal~~|~~Horizontal~~|~~-~~|~~-~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-12-15T22:25:43+00:00~~|~~True~~|
+|VerticalToBedding|VerticalToBedding|Vertical to bedding|-|Samples including plugs that are cut perpendicular to the bedding planes evident in the core.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-15T22:25:43+00:00|-|
+|VerticalToBorehole|VerticalToBorehole|Vertical to borehole|-|Samples including plugs that are cut parallel to the long axis of a conventional core or mini plugs that are cut from horizontal rotary sidewall core plugs.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Axial",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-15T22:25:43+00:00|-|
+|Vertical|~~Vertical~~|~~Vertical~~|~~-~~|~~-~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-12-15T22:25:43+00:00~~|~~True~~|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -151,6 +160,7 @@ The sample orientation direction, which describes the core sample's relationship
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractSampleProperties.1.1.0](../abstract/AbstractSampleProperties.1.1.0.md) | SampleOrientationTypeID | one |  |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |

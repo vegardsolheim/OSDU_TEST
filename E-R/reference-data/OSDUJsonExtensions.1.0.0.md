@@ -8,6 +8,7 @@
 These records build the catalog of OSDU JSON extensions tags, which are known to the system.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--OSDUJsonExtensions:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [OSDUJsonExtensions.1.0.0.xlsx](../../ReferenceValues/Published/OSDUJsonExtensions.1.0.0.xlsx)

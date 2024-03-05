@@ -9,6 +9,7 @@ DEPRECATED: (not used anywhere) Describes the physical dimension a curve index i
 * **_Warning: Stop using this entity._**
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CurveIndexDimensionType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [CurveIndexDimensionType.1.0.0.xlsx](../../ReferenceValues/Published/CurveIndexDimensionType.1.0.0.xlsx)

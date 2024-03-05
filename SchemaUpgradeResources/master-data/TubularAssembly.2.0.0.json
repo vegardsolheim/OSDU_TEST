@@ -1,6 +1,6 @@
 {
   "SourceKind": "osdu:wks:work-product-component--TubularAssembly:1.3.0",
-  "TargetKind": "osdu:wks:master-data--TubularAssembly:1.0.0",
+  "TargetKind": "osdu:wks:master-data--TubularAssembly:2.0.0",
   "JoltConfigurations": [
     {
       "operation": "remove",
@@ -12,11 +12,11 @@
       "operation": "shift",
       "spec": {
         "*": "&",
-        "#osdu:wks:master-data--TubularAssembly:1\\.0\\.0": "kind"
+        "#osdu:wks:master-data--TubularAssembly:2\\.0\\.0": "kind"
       }
     }
   ],
   "ExpectedResults": {
-    "kind": "osdu:wks:master-data--TubularAssembly:1.0.0"
+    "kind": "osdu:wks:master-data--TubularAssembly:2.0.0"
   }
 }

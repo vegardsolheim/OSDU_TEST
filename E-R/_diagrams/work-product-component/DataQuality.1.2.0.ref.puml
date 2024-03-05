@@ -46,6 +46,8 @@ BoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 BoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 BusinessAssociate  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 BusinessAssociate  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+BusinessDecision  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+BusinessDecision  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 CasingDesign  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 CasingDesign  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 CollaborationProject  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
@@ -174,12 +176,16 @@ DataQuality  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 DataQuality  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 Document  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 Document  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+DowntimeEvent  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+DowntimeEvent  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 EarthModelInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 EarthModelInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 FaultInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 FaultInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 FaultSystem  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 FaultSystem  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+FlowTest  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+FlowTest  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 FluidBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 FluidBoundaryInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 FormationIntegrityTest  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
@@ -190,6 +196,8 @@ GenericProperty  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 GenericProperty  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 GenericRepresentation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 GenericRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+GeoLabelSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+GeoLabelSet  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 GeoReferencedImage  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 GeoReferencedImage  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 GeobodyBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
@@ -226,6 +234,8 @@ PlannedLithology  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 PlannedLithology  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 ProcessedInSAR  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 ProcessedInSAR  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+ProductionValues  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+ProductionValues  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 ReservoirEstimatedVolumes  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
@@ -298,6 +308,8 @@ WellFluidsReport  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 WellFluidsReport  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 WellLog  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 WellLog  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+WellMAASP  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+WellMAASP  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 WellOperationsReport  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 WellOperationsReport  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 WellboreIntervalSet  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID

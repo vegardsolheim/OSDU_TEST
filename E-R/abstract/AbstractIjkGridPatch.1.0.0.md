@@ -8,6 +8,7 @@
 Definition of a collection of hexahedra which are organized and indexable by means of 3 (almost orthogonal) directions and called I, J and K. Only an abstract group type in order to be reused in GPGrid.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractIjkGridPatch:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Link to &rarr; Proposal workbook [AbstractIjkGridPatch.1.0.0.xlsx](../../Proposals/abstract/AbstractIjkGridPatch.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractIjkGridPatch.1.0.0.json](../../Authoring/abstract/AbstractIjkGridPatch.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractIjkGridPatch.1.0.0.json](../../Generated/abstract/AbstractIjkGridPatch.1.0.0.json)

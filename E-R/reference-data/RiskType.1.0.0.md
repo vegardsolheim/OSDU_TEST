@@ -8,6 +8,7 @@
 Proposed reference values: risk, event, near miss, best practice, lessons learned, other, unknown
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Reference value workbook [RiskType.1.0.0.xlsx](../../ReferenceValues/Published/RiskType.1.0.0.xlsx)

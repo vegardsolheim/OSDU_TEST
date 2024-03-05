@@ -367,7 +367,7 @@ at [here](../../E-R/abstract/AbstractProject.1.0.0.md#table-of-abstractproject-p
   OSDU Forum Member GitLab).
 
 Data types such as [`master-data--Well`](../../E-R/master-data/Well.1.3.0.md)
-and [`master-data--Wellbore`](../../E-R/master-data/Wellbore.1.5.0.md)
+and [`master-data--Wellbore`](../../E-R/master-data/Wellbore.1.5.1.md)
 are of well-known master-data Group Type in OSDU. They are often used in a shared context for interoperability with
 other data types across multiple domains. Some domains may have a requirement to create domain-specific data types that
 extend the definition of an existing data type in a specific functional area without necessarily having to modify the
@@ -1101,14 +1101,14 @@ The figure below shows an example.
 
 ![Proposal.IncludedFragments.png](Illustrations/92/Proposal.IncludedFragments.png)
 
-The example above shows the result of a proposal derived from an existing schema, here using the schema composer with 
+The example above shows the result of a proposal derived from an existing schema, here using the schema composer with
 user interface
 
 ```shell
 python OsduSchemaComposer.py -app
 ```
 
-and running menu "Proposals" with option "Create new version proposal from an existing schema" with 
+and running menu "Proposals" with option "Create new version proposal from an existing schema" with
 
 > * Group Type: master-data
 > * Entity Name and Version: Wellbore.1.0.0
@@ -1147,17 +1147,60 @@ In both cases it is expected that the object is defined as [nested object](#appe
 
 In order to achieve strict validation, it is necessary to add restrictions by defining `"additionalProperties": false`
 (the default is true). This setting can be added via the Example column in the representation as JSON, see the next
-chapter [Appendix C.11 Special Cases, Tricks](#appendix-c11-special-cases-tricks).
+chapter [Appendix C.12 Special Cases, Tricks](#appendix-c12-special-cases-tricks).
 
 ---
 
-## Appendix C.11 Special Cases, Tricks
+## Appendix C.11 Fixed, Constant Values `const`
+
+OSDU Proposal Workbooks come with a dedicated column for constant definitions (Column H). The JSON schema
+keyword `const` is valid in the JSON schema standard. However, OSDU JSON schemas can/should also be used to create code
+or API request/response payloads. Many code generators and some Open API Spec versions do not support `const`.
+
+An effective workaround, which is also employed by GeoJSON (see
+[FeatureCollection](../../Authoring/abstract/AbstractFeatureCollection.1.0.0.json)), is to use an `enum` with a single
+array element.
+
+> **Recommendation**<br>
+> In this case,
+> * leave the Const cell (Column H) empty
+> * populate the Example (Column I) with the `text enum:{{constant-value}}`<br>
+>   where {{constant-value}} is the value intended as const.
+
+
+<details>
+
+<summary markdown="span">An example of a single value <code>enum</code> can be found in AbstractDowntimeEvent.</summary>
+
+<OsduImportJSON>[full generated schema](../../Generated/abstract/AbstractDowntimeContext.1.0.0.json#only.properties.ContextType)</OsduImportJSON>
+
+```json
+{
+  "properties": {
+    "ContextType": {
+      "type": "string",
+      "title": "Context Type",
+      "description": "The fixed type 'Downtime Event' for this AbstractDowntimeContext",
+      "enum": [
+        "Downtime Event"
+      ]
+    }
+  }
+}
+```
+
+</details>
+
+
+---
+
+## Appendix C.12 Special Cases, Tricks
 
 In some exceptional cases it is necessary to convey extra payload to be included in the generated JSON schemas. This is
 achieved by encoding the additional specifications as JSON structure in the **Example** column associated to the
 property or object.
 
-### Appendix C.11.1 `pattern`
+### Appendix C.12.1 `pattern`
 
 An example for a pattern combined with an example is given in the
 [AbstractFileSourceInfo](../../Generated/abstract/AbstractFileSourceInfo.1.0.0.json#L78-84):
@@ -1181,7 +1224,7 @@ and `example`, however need to be turned into a JSON structure and added into th
 |---------------|-------------------------------------------------------------------------------------|
 | `Checksum`    | `{"pattern": "^([0-9a-fA-F]{2})+$", "example": "d41d8cd98f00b204e9800998ecf8427e"}` |
 
-### Appendix C.11.2 `enum`
+### Appendix C.12.2 `enum`
 
 Generally, enumerations with keyword `enum`are **_not_** used in OSDU. Instead, properties refer to reference-data
 record ids, typically with human-readable codes (natural keys).
@@ -1210,7 +1253,7 @@ The resulting JSON structure is then (as in
 }
 ```
 
-### Appendix C.11.3 `additionalProperties`
+### Appendix C.12.3 `additionalProperties`
 
 For dictionaries (not used frequently in OSDU) it is often necessary to constrain the value content. This can be
 achieved by adding the instruction `"additionalProperties": false`.
@@ -1227,12 +1270,12 @@ Note the combination of the `additionalProperties` and `example` keywords in the
 
 ---
 
-## Appendix C.12 Deprecation
+## Appendix C.13 Deprecation
 
 OSDU Data Definitions may discourage usage of properties or entire entity types by declaring them **_DEPRECATED_**. The
 properties are still indexed and the schemas are still including the definitions.
 
-### Appendix C.12.1 Property Deprecation
+### Appendix C.13.1 Property Deprecation
 
 Properties in higher semantic versions are deprecated by prefixing the `description` with DEPRECATED in capital letters,
 typically followed by a colon and an instruction, which property to use instead.
@@ -1267,7 +1310,7 @@ Deprecated properties are
 * listed in the schema documentation in strike-through font, e.g.: ~~data.ShotpointIncrementDistance~~,
 * omitted in auto-generated example records.
 
-### Appendix C.12.2 Entity Type Deprecation
+### Appendix C.13.2 Entity Type Deprecation
 
 Similar to property deprecation, entity types deprecations works the same way: The entity type `description` property is
 prefixed by the string DEPRECATED.
@@ -1309,7 +1352,7 @@ strike-through font, see ActualIndicatorType.1.0.0.
 
 ---
 
-### Appendix C.12.3 Group Type Migration
+### Appendix C.13.3 Group Type Migration
 
 From time to time the initial group-type classification may turn out to be incorrect/inconvenient. Such group-type
 migrations are implying braking changes. Typically, one wants to keep the original schema untouched. In order to do so,

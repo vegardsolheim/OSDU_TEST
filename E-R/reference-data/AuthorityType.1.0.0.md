@@ -8,6 +8,7 @@
 The type of authority given to a business associate, often an employee of a company. Authority may be extended for purchase authorizations, to sign contracts or to enter into negotiations etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AuthorityType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [AuthorityType.1.0.0.xlsx](../../ReferenceValues/Authoring/AuthorityType.1.0.0.xlsx)

@@ -8,6 +8,7 @@
 The type of gathers represented in seismic pre-stack datasets.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicGatherType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: SomeAuthority
 * Reference value type, governance model: OPEN
 * Reference value workbook [SeismicGatherType.1.0.0.xlsx](../../ReferenceValues/Published/SeismicGatherType.1.0.0.xlsx)

@@ -1,6 +1,6 @@
 {
   "SourceKind": "osdu:wks:work-product-component--TubularExternalComponent:1.1.0",
-  "TargetKind": "osdu:wks:master-data--TubularExternalComponent:1.0.0",
+  "TargetKind": "osdu:wks:master-data--TubularExternalComponent:2.0.0",
   "JoltConfigurations": [
     {
       "operation": "remove",
@@ -11,12 +11,15 @@
     {
       "operation": "shift",
       "spec": {
+        "data": {
+          "*": "&1.ExtensionProperties.&"
+        },
         "*": "&",
-        "#osdu:wks:master-data--TubularExternalComponent:1\\.0\\.0": "kind"
+        "#osdu:wks:master-data--TubularExternalComponent:2\\.0\\.0": "kind"
       }
     }
   ],
   "ExpectedResults": {
-    "kind": "osdu:wks:master-data--TubularExternalComponent:1.0.0"
+    "kind": "osdu:wks:master-data--TubularExternalComponent:2.0.0"
   }
 }

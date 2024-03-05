@@ -8,6 +8,7 @@
 A reference value type for Sidewall Cores.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SidewallCoreType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * **Superseded by** &rarr; [`osdu:wks:reference-data--SidewallCoreType:1.0.1`](SidewallCoreType.1.0.1.md)
@@ -131,21 +132,20 @@ A reference value type for Sidewall Cores.
 # Reference Values for SidewallCoreType.1.0.1
 
 * **Note:** The example records refer to a newer schema version SidewallCoreType.1.0.1.
-* Status: Published
-* Governance: FIXED
+* Status: Published by PPDM
+* Governance: FIXED, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Sidewall Core Type**"
   * [PPDM Association "Sidewall_Core_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Sidewall_Core_Type)
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SidewallCoreType](../../ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.0.1.json).
-* Link to the reference value workbook for &rarr; [SidewallCoreType.1.0.1.xlsx](../../ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SidewallCoreType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|PercussionSidewallCore|~~PercussionSidewallCore~~|~~Percussion sidewall core~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Percussion&quot; with Name=&quot;Percussion&quot; instead. Cylindrical sidewall core acquired using a wireline logging tool.  Cores are explosively cut and thus generally more damaged.  Cores are typically up to 4.5cm long and 2.5cm wide.~~|~~[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PSWC",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]~~|~~PPDM Association~~|~~Workbook ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx; commit SHA 0f29e223.~~|~~2023-02-03T13:18:21+00:00~~|~~True~~|
-|Percussion|Percussion|Percussion|-|A hollow, retrievable, cylindrical bullet is shot into the borehole wall and retrieved with the rock sample inside.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PSWC",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx; commit SHA 0f29e223.|2023-02-03T13:18:21+00:00|-|
-|Pressurized|Pressurized|Pressurized|-|A rotary sidewall core brought to surface at reservoir pressure.|-|PPDM Association|Workbook ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx; commit SHA 0f29e223.|2023-02-03T13:18:21+00:00|-|
-|RotarySidewallCore|~~RotarySidewallCore~~|~~Rotary sidewall core~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Rotary&quot; with Name=&quot;Rotary&quot; instead. Cylindrical sidewall core acquired using a wireline logging tool.  Cores are mechanically extracted and thus generally less damaged.  Cores are typically up to 5cm long and 2.5cm wide.~~|~~-~~|~~PPDM Association~~|~~Workbook ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx; commit SHA 0f29e223.~~|~~2023-02-03T13:18:21+00:00~~|~~True~~|
-|Rotary|Rotary|Rotary|-|A diamond-tipped drill cuts a plug from the borehole wall. The drill and sample are retracted into the body of the tool.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"RSWC",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook ReferenceValues/Published/SidewallCoreType.1.0.1.xlsx; commit SHA 0f29e223.|2023-02-03T13:18:21+00:00|-|
+|PercussionSidewallCore|~~PercussionSidewallCore~~|~~Percussion sidewall core~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Percussion&quot; with Name=&quot;Percussion&quot; instead. Cylindrical sidewall core acquired using a wireline logging tool.  Cores are explosively cut and thus generally more damaged.  Cores are typically up to 4.5cm long and 2.5cm wide.~~|~~[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PSWC",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-12-15T22:25:43+00:00~~|~~True~~|
+|Percussion|Percussion|Percussion|-|A hollow, retrievable, cylindrical bullet is shot into the borehole wall and retrieved with the rock sample inside.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PSWC",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-15T22:25:43+00:00|-|
+|Pressurized|Pressurized|Pressurized|-|A rotary sidewall core brought to surface at reservoir pressure.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-15T22:25:43+00:00|-|
+|RotarySidewallCore|~~RotarySidewallCore~~|~~Rotary sidewall core~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Rotary&quot; with Name=&quot;Rotary&quot; instead. Cylindrical sidewall core acquired using a wireline logging tool.  Cores are mechanically extracted and thus generally less damaged.  Cores are typically up to 5cm long and 2.5cm wide.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-12-15T22:25:43+00:00~~|~~True~~|
+|Rotary|Rotary|Rotary|-|A diamond-tipped drill cuts a plug from the borehole wall. The drill and sample are retracted into the body of the tool.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"RSWC",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-15T22:25:43+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -171,6 +171,7 @@ A reference value type for Sidewall Cores.
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleTypeID | one |  |
+| Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

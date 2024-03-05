@@ -1,0 +1,230 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/ProductionValues.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Production Values",
+  "description": "The result of activities or events that result in production metric values, the distinct instances of which reside within the DDMS and/or dataset itself.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.2.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "ReportingEntityID": {
+          "type": "string",
+          "title": "Reporting Entity",
+          "description": "Parent reporting entity which provides the reference to the master entity production values are recording against, and optional parent entity from which values may be allocated down from.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-Field|master-data\\-\\-Reservoir|master-data\\-\\-ReservoirSegment|master-data\\-\\-Well|master-data\\-\\-Wellbore|master-data\\-\\-IsolatedInterval|master-data\\-\\-WellboreOpening):[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "StartDateTime": {
+          "type": "string",
+          "title": "Start Datetime",
+          "description": "The start date and time for the presence of any production related data in the associated datasets for the work product component.",
+          "format": "date",
+          "x-osdu-frame-of-reference": "DateTime",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "EndDateTime": {
+          "type": "string",
+          "title": "End Datetime",
+          "description": "The last date and time for the presence of any production related data in the associated datasets for the work product component. If production is ongoing this value is to remain null.",
+          "format": "date",
+          "x-osdu-frame-of-reference": "DateTime",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "NominalPeriodIDs": {
+          "type": "array",
+          "title": "Nominal Periods",
+          "description": "The nominal time periods covered by the records. Examples include Day, Month, Year.",
+          "example": [
+            "namespace:reference-data--ReportingPeriod:Month:",
+            "namespace:reference-data--ReportingPeriod:Day:"
+          ],
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ReportingPeriod:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "QuantityMethodIDs": {
+          "type": "array",
+          "title": "Quantity Methods",
+          "description": "The context as to how the values were captured or created and the appropriateness of their use for analytics and reporting.",
+          "example": [
+            "namespace:reference-data--QuantityMethod:Allocated:",
+            "namespace:reference-data--QuantityMethod:Estimated:"
+          ],
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "x-osdu-existing-standard": "PRODML enum QuantityMethod",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QuantityMethod:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "DurationContextIDs": {
+          "type": "array",
+          "title": "Duration Contexts",
+          "description": "The explicit duration of activity within the nominal reporting period.",
+          "example": [
+            "namespace:reference-data--DurationContext:UptimeHours:",
+            "namespace:reference-data--DurationContext:DowntimeDays:"
+          ],
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DurationContext:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "PropertyIDs": {
+          "type": "array",
+          "title": "Properties",
+          "description": "The kinds of quantities being recorded for the products.",
+          "example": [
+            "namespace:reference-data--ProductionPropertyType:Volume:",
+            "namespace:reference-data--ProductionPropertyType:Mass:"
+          ],
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ProductionPropertyType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "ProductIDs": {
+          "type": "array",
+          "title": "Products",
+          "description": "The kinds of fluids or substances values are recorded for.",
+          "example": [
+            "namespace:reference-data--ProductKind:Oil:",
+            "namespace:reference-data--ProductKind:Water:"
+          ],
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "x-osdu-existing-standard": "PPDM Well Status and Classification",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ProductKind:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "VolumeFlowMeasurementTypeIDs": {
+          "type": "array",
+          "title": "Volume Flow Measurement Type IDs",
+          "description": "The directions of flow into, or out of the entity to which the values recorded are associated.",
+          "example": [
+            "namespace:reference-data--VolumeFlowMeasurementType:Production:",
+            "namespace:reference-data--VolumeFlowMeasurementType:Injection:"
+          ],
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "x-osdu-existing-standard": "PPDM Well Status and Classification",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-VolumeFlowMeasurementType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "DispositionIDs": {
+          "type": "array",
+          "title": "Dispositions",
+          "description": "Describes the interim or final stages of movement, or use, of the products within the value stream.",
+          "example": [
+            "namespace:reference-data--DispositionType:Sold:",
+            "namespace:reference-data--DispositionType:Flared:",
+            "namespace:reference-data--DispositionType:Transferred:"
+          ],
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "x-osdu-existing-standard": "PRODML",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DispositionType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "ValueContexts": {
+          "type": "array",
+          "title": "Value Contexts",
+          "description": "Array of IDs to the event based entities which describe the details of the occurrences which resulted in the recorded production values.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "items": {
+            "$ref": "../abstract/AbstractDowntimeContext.1.0.0.json"
+          }
+        },
+        "ReservoirModelScenarioID": {
+          "type": "string",
+          "title": "Reservoir Model Scenario ID",
+          "description": "Identifier of the Model Deck used to run forecasts",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-ReservoirModelScenario:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "AmendReasonID": {
+          "type": "string",
+          "title": "Amend Reason ID",
+          "description": "Identifier of the entity capturing the reason why a production amendment was posted.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AmendReason:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "MeasurementConditions": {
+          "$ref": "../abstract/AbstractPTCondition.1.1.0.json",
+          "title": "Measurement Conditions",
+          "description": "Used to capture the conditions at which measurement have been made/computed"
+        },
+        "ProductionValuesObservationDescription": {
+          "$ref": "../abstract/AbstractColumnBasedTable.1.1.0.json",
+          "title": "Production Values Observation Stream Description",
+          "description": "Table describing the observations (estimations or measurements) captured from this WPC. \nIt can either be restricted to \"Properties Descriptions\" only when we have a separated content storage OR used to capture the stream content itself whenever required"
+        },
+        "ObservationInterval": {
+          "type": "string",
+          "title": "Observation Interval",
+          "description": "Used to capture the interval of observations (forecasted estimations or measurements), such as seconds, minutes, hours as well as day, week, month\u2026."
+        }
+      },
+      "required": [
+        "ReportingEntityID",
+        "StartDateTime",
+        "NominalPeriodIDs",
+        "PropertyIDs",
+        "ProductIDs"
+      ]
+    }
+  ]
+}

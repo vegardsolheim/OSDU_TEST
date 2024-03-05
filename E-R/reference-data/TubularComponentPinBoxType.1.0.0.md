@@ -8,6 +8,7 @@
 The type of collar used to couple the tubular with another tubing string.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularComponentPinBoxType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [TubularComponentPinBoxType.1.0.0.xlsx](../../ReferenceValues/Published/TubularComponentPinBoxType.1.0.0.xlsx)
@@ -158,6 +159,7 @@ The type of collar used to couple the tubular with another tubing string.
 | Referred to by | [TubularComponent.1.2.0](../work-product-component/TubularComponent.1.2.0.md) | TubularComponentBoxPinConfigID | one |  |
 | Referred to by | [TubularComponent.1.3.0](../work-product-component/TubularComponent.1.3.0.md) | TubularComponentBoxPinConfigID | one |  |
 | Referred to by | [TubularComponent.2.0.0](../master-data/TubularComponent.2.0.0.md) | TubularComponentBoxPinConfigID | one |  |
+| Referred to by | [TubularComponent.2.1.0](../master-data/TubularComponent.2.1.0.md) | TubularComponentBoxPinConfigID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

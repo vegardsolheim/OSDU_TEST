@@ -150839,48 +150839,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--LogCurveType:BakerHughesInteq:OVAL.",
-      "kind": "osdu:wks:reference-data--LogCurveType:1.1.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "BakerHughesInteq:OVAL.",
-        "NameAlias": [
-          {
-            "AliasName": "OVAL.",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
-          }
-        ],
-        "Description": "Ovality; Company: Baker Hughes Inteq (15); PropertyTypeName: length; UnitQuantity: length",
-        "Code": "BakerHughesInteq:OVAL.",
-        "AttributionAuthority": "Energistics PWLS-3",
-        "AttributionRevision": "2021-02-25T12:00:00Z",
-        "AcquisitionCompanyID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:",
-        "PropertyType": {
-          "Name": "length",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:ea947ae3-ea41-4d3b-b89d-525e6854af93:"
-        },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
-        "Source": "Workbook Published/LogCurveType.1.1.0.xlsx; commit SHA a4743f15.",
-        "CommitDate": "2021-11-22T16:45:54+01:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--LogCurveType:BakerHughesInteq:OVDR",
       "kind": "osdu:wks:reference-data--LogCurveType:1.1.0",
       "acl": {
@@ -843889,8 +843847,13 @@
         "AttributionAuthority": "Energistics PWLS-3",
         "AttributionRevision": "2021-02-25T12:00:00Z",
         "AcquisitionCompanyID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Schlumberger:",
-        "Source": "Workbook Published/LogCurveType.1.1.0.xlsx; commit SHA a4743f15.",
-        "CommitDate": "2021-11-22T16:45:54+01:00"
+        "PropertyType": {
+          "Name": "none",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a48c9c25-1e3a-43c8-be6a-044224cc69cb:"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "Source": "Workbook ReferenceValues/Published/LogCurveType.1.1.0.xlsx; commit SHA 4230ec65.",
+        "CommitDate": "2024-01-25T15:19:35+00:00"
       }
     },
     {
@@ -912092,12 +912055,12 @@
         "AttributionRevision": "2021-02-25T12:00:00Z",
         "AcquisitionCompanyID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Schlumberger:",
         "PropertyType": {
-          "Name": "attenuation gain",
-          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:9001db23-0fc4-48bc-a4b3-da9cf67fbe88:"
+          "Name": "amount",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:5239c8a9-e6d1-4e15-978d-33f6a53e1d06:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:potential%20difference%20per%20power%20drop:",
-        "Source": "Workbook Published/LogCurveType.1.1.0.xlsx; commit SHA a4743f15.",
-        "CommitDate": "2021-11-22T16:45:54+01:00"
+        "Source": "Workbook ReferenceValues/Published/LogCurveType.1.1.0.xlsx; commit SHA 4230ec65.",
+        "CommitDate": "2024-01-25T15:19:35+00:00"
       }
     },
     {

@@ -8,6 +8,7 @@
 Some status information is permanent or semipermanent. Other status information may indicate where a specific data object is on a life cycle, workflow or business process.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLicenseStatusType:1.0.0`
 * Schema status: DEVELOPMENT
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellLicenseStatusType.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseStatusType.1.0.0.xlsx)

@@ -8,6 +8,7 @@
 Reference object to offer a list of values to describe the Tectonic Setting - which is a scenario used for Planning and Pore Pressure Practitioners - such as 'Strike Slip'
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TectonicSettingType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [TectonicSettingType.1.0.0.xlsx](../../ReferenceValues/Published/TectonicSettingType.1.0.0.xlsx)

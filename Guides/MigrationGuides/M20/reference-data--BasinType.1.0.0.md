@@ -52,7 +52,6 @@ Changes between [osdu:wks:reference-data--BasinType:1.0.0](../../../E-R/referenc
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook BasinType.1.0.0.xlsx](../../../ReferenceValues/Published/BasinType.1.0.0.xlsx)
 * [Manifest record BasinType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/BasinType.1.0.0.json)
 
 [Back to TOC](#TOC)

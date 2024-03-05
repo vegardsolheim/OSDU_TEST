@@ -56,6 +56,33 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--FluidContactType:OilWaterContact",
+      "kind": "osdu:wks:reference-data--FluidContactType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Oil Water Contact",
+        "Description": "The separation level between oil and water.",
+        "Code": "OilWaterContact",
+        "Source": "Workbook ReferenceValues/Published/FluidContactType.1.0.0.xlsx; commit SHA 51c893fe.",
+        "CommitDate": "2024-02-06T16:07:03+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--FluidContactType:GasWaterContact",
       "kind": "osdu:wks:reference-data--FluidContactType:1.0.0",
       "acl": {
@@ -130,10 +157,11 @@
       },
       "data": {
         "Name": "Water Oil Contact",
-        "Description": "The separation level between water and oil.",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"OilWaterContact\" with Name=\"Oil Water Contact\" instead. The separation level between water and oil.",
         "Code": "WaterOilContact",
-        "Source": "Workbook Published/FluidContactType.1.0.0.xlsx; commit SHA 192570de.",
-        "CommitDate": "2023-01-27T11:34:12+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidContactType.1.0.0.xlsx; commit SHA 51c893fe.",
+        "CommitDate": "2024-02-06T16:07:03+00:00"
       }
     }
   ]

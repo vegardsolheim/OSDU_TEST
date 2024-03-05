@@ -8,6 +8,7 @@
 The activity abstraction for projects and surveys (master-data).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractProjectActivity:1.2.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * **Migration Guide (M18)** [`osdu:wks:AbstractProjectActivity:1.1.0` &rarr; `osdu:wks:AbstractProjectActivity:1.2.0`](../../Guides/MigrationGuides/M18/AbstractProjectActivity.1.1.0.md)
 * Link to &rarr; Proposal workbook [AbstractProjectActivity.1.2.0.xlsx](../../Proposals/abstract/AbstractProjectActivity.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractProjectActivity.1.2.0.json](../../Authoring/abstract/AbstractProjectActivity.1.2.0.json)
@@ -89,9 +90,11 @@ The activity abstraction for projects and surveys (master-data).
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Included by | [CollaborationProject.1.0.0](../master-data/CollaborationProject.1.0.0.md) | allOf | one |  |
+| Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceDataJob.1.4.0](../master-data/ConnectedSourceDataJob.1.4.0.md) | allOf | one |  |
+| Included by | [ConnectedSourceDataJob.1.5.0](../master-data/ConnectedSourceDataJob.1.5.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceRegistryEntry.1.3.0](../master-data/ConnectedSourceRegistryEntry.1.3.0.md) | allOf | one |  |
+| Included by | [ConnectedSourceRegistryEntry.1.4.0](../master-data/ConnectedSourceRegistryEntry.1.4.0.md) | allOf | one |  |
 | Included by | [GravityMagneticAcquisitionSurvey.1.0.0](../master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) | allOf | one |  |
 | Included by | [SampleAcquisitionJob.1.0.0](../master-data/SampleAcquisitionJob.1.0.0.md) | allOf | one |  |
 | Included by | [Seismic2DInterpretationSet.1.2.0](../master-data/Seismic2DInterpretationSet.1.2.0.md) | allOf | one |  |

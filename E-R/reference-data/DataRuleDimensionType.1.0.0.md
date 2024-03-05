@@ -8,9 +8,9 @@
 A set of data quality rules to assess a specific aspect in the trustworthiness of data.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DataRuleDimensionType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [DataRuleDimensionType.1.0.0.xlsx](../../ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--DataRuleDimensionType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--DataRuleDimensionType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-DataRuleDimensionType.1.0.0.xlsx](../../Proposals/reference-data/schema-DataRuleDimensionType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DataRuleDimensionType.1.0.0.json](../../Authoring/reference-data/DataRuleDimensionType.1.0.0.json)
@@ -131,25 +131,24 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 
 # Reference Values for DataRuleDimensionType.1.0.0
 
-* Status: Published
-* Governance: OPEN
-* This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Data quality dimensions**", PPDM List Name "**Quality Data Rule Set**", PPDM Table Name "**R_PPDM_RULE_CLASS**"
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
+* This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Data Quality Dimensions**", PPDM Alias/Alternate Name "**Data quality dimensions**", PPDM List Name "**Quality Data Rule Set**", PPDM Table Name "**R_PPDM_RULE_CLASS**"
   * [PPDM Association "Quality_Data_Rule_Set" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quality_Data_Rule_Set)
 * The table below shows all 9 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DataRuleDimensionType](../../ReferenceValues/Manifests/reference-data/OPEN/DataRuleDimensionType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DataRuleDimensionType.1.0.0.xlsx](../../ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx).
 
 |`id` with prefix `namespace:reference-data--DataRuleDimensionType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Accuracy|Accuracy|Accuracy|-|is the data correctly representing the real world entity or event?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|
-|Availability|Availability|Availability|-|Can the data be accessed now and over time?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|
-|Completeness|Completeness|Completeness|-|Does the date include all the data items representing an entity or event?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|
-|Conformance|Conformance|Conformance|-|Is the data following accepted standards?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|
-|Consistency|Consistency|Consistency|-|Is the data not containing contradictions?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|
-|Processability|Processability|Processability|-|Is the data machine readable?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|
-|Relevance|Relevance|Relevance|-|Does the dataset include an appropriate amount of data?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|
-|Statistics|Statistics|Statistics|-|Data assessment is based on a statistical analysis (outliers are identified).|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|
-|Timeliness|Timeliness|Timeliness|-|is the data representing the actual situation and is it published soon enough?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook ReferenceValues/Published/DataRuleDimensionType.1.0.0.xlsx; commit SHA 788bdcfd.|2023-02-09T15:51:32+00:00|
+|Accuracy|Accuracy|Accuracy|-|is the data correctly representing the real world entity or event?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:41:50+00:00|
+|Availability|Availability|Availability|-|Can the data be accessed now and over time?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:41:50+00:00|
+|Completeness|Completeness|Completeness|-|Does the date include all the data items representing an entity or event?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:41:50+00:00|
+|Conformance|Conformance|Conformance|-|Is the data following accepted standards?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:41:50+00:00|
+|Consistency|Consistency|Consistency|-|Is the data not containing contradictions?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:41:50+00:00|
+|Processability|Processability|Processability|-|Is the data machine readable?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:41:50+00:00|
+|Relevance|Relevance|Relevance|-|Does the dataset include an appropriate amount of data?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:41:50+00:00|
+|Statistics|Statistics|Statistics|-|Data assessment is based on a statistical analysis (outliers are identified).|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:41:50+00:00|
+|Timeliness|Timeliness|Timeliness|-|is the data representing the actual situation and is it published soon enough?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:41:50+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

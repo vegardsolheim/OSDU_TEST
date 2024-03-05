@@ -8,6 +8,7 @@
 Possible outcomes from a drilling activity
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ActivityOutcome:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Reference value workbook [ActivityOutcome.1.0.0.xlsx](../../ReferenceValues/Published/ActivityOutcome.1.0.0.xlsx)

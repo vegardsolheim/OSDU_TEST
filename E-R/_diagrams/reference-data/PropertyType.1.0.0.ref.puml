@@ -30,6 +30,8 @@ class "PropertyType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractColumnBasedTable" <<abstract>> {
+ProductionValues  →  ProductionValuesObservationDescription.Columns[].PropertyType.PropertyTypeID
+ProductionValues  →  ProductionValuesObservationDescription.KeyColumns[].PropertyType.PropertyTypeID
 ReservoirEstimatedVolumes  →  Volumes.Columns[].PropertyType.PropertyTypeID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].PropertyType.PropertyTypeID
 WellboreIntervalSet  →  IntervalProperties.Columns[].PropertyType.PropertyTypeID
@@ -37,8 +39,10 @@ WellboreIntervalSet  →  IntervalProperties.KeyColumns[].PropertyType.PropertyT
 }
 abstract "AbstractPropertyType" <<abstract>> {
 ActivityTemplate  →  Parameters[].PropertyType.PropertyTypeID
+FlowTestMeasurementType  →  PropertyType.PropertyTypeID
 LogCurveFamily  →  PropertyType.PropertyTypeID
 LogCurveType  →  PropertyType.PropertyTypeID
+ProductionPropertyType  →  PropertyType.PropertyTypeID
 UnitOfMeasureConfiguration  →  Configurations[].PropertyType.PropertyTypeID
 }
 abstract "AbstractReferencePropertyType" <<abstract>> {
@@ -47,6 +51,7 @@ ColumnBasedTable  →  KeyColumns[].PropertyType.PropertyTypeID
 ColumnBasedTableType  →  Columns[].PropertyType.PropertyTypeID
 ColumnBasedTableType  →  KeyColumns[].PropertyType.PropertyTypeID
 GenericProperty  →  PropertyType.PropertyTypeID
+GeoLabelType  →  PropertyType.PropertyTypeID
 MarkerPropertyType  →  PropertyType.PropertyTypeID
 TrajectoryStationPropertyType  →  PropertyType.PropertyTypeID
 }

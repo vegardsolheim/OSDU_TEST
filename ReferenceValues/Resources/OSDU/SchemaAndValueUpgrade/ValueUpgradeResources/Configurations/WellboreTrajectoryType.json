@@ -1,0 +1,5 @@
+{
+  "{{NAMESPACE}}:reference-data--WellboreTrajectoryType:Directional:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellboreTrajectoryType:Inclined:"
+  }
+}

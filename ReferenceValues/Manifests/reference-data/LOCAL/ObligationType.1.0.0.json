@@ -21,12 +21,12 @@
         ]
       },
       "data": {
-        "Name": "Data Confidentiality",
+        "Name": "Data confidentiality",
         "Code": "DataConfidentiality",
         "Description": "A requirement, specified in a data sale or data sharing agreement, or a joint venture agreement, to hold confidential all data obtained pursuant to the agreement.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ObligationType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:24:12+00:00"
       }
     },
     {
@@ -49,12 +49,12 @@
         ]
       },
       "data": {
-        "Name": "Data Security",
+        "Name": "Data security",
         "Code": "DataSecurity",
         "Description": "A specified duty to secure the data against unauthorized or unlawful access.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ObligationType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:24:12+00:00"
       }
     },
     {
@@ -77,12 +77,12 @@
         ]
       },
       "data": {
-        "Name": "Data Sharing",
+        "Name": "Data sharing",
         "Code": "DataSharing",
         "Description": "A duty, specified in a JOA or other agreement, to share with all parties the data obtained during the life the agreement.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ObligationType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:24:12+00:00"
       }
     },
     {
@@ -105,12 +105,12 @@
         ]
       },
       "data": {
-        "Name": "Delete Data",
+        "Name": "Delete data",
         "Code": "DeleteData",
         "Description": "A requirement to destroy all data, obtained through an agreement for data sharing or data subscription, after a specified period of time or other conditions.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ObligationType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:24:12+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Code": "Drilling",
         "Description": "As set out in an agreement, a requirement to spud or complete a well or wells before a specified date, in specified locations or according to other conditions in the agreement.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ObligationType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:24:12+00:00"
       }
     },
     {
@@ -161,13 +161,13 @@
         ]
       },
       "data": {
-        "Name": "Export Restriction",
+        "Name": "Export restriction",
         "Code": "ExportRestriction",
         "Description": "A limitation on the quantity of product exported to a specific country or countries by a Government.",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Export_restriction",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ObligationType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:24:12+00:00"
       }
     },
     {
@@ -194,8 +194,8 @@
         "Code": "Financial",
         "Description": "Obligations for financial payments and accounting are specified in a Joint Operating Agreement, Lease, Purchase and Sale Agreement or other contract.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ObligationType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:24:12+00:00"
       }
     },
     {
@@ -218,12 +218,12 @@
         ]
       },
       "data": {
-        "Name": "Intended Use of Data",
+        "Name": "Intended use of data",
         "Code": "IntendedUseOfData",
         "Description": "A requirement that data shared or delivered according to the agreement is used only for specified purposes.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ObligationType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:24:12+00:00"
       }
     },
     {
@@ -246,12 +246,12 @@
         ]
       },
       "data": {
-        "Name": "Lease Termination",
+        "Name": "Lease termination",
         "Code": "LeaseTermination",
         "Description": "A requirement to give advance notice to the lessor (permitter) or partners whereby the lessee (permittee) indicates the intention to terminate all or part of the lease.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ObligationType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:24:12+00:00"
       }
     },
     {
@@ -274,12 +274,12 @@
         ]
       },
       "data": {
-        "Name": "Limitation On Derivatives",
+        "Name": "Limitation on derivatives",
         "Code": "LimitationOnDerivatives",
         "Description": "A restriction on the use of certain products derived from data obtained through purchase or subscription from a third party.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ObligationType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:24:12+00:00"
       }
     },
     {
@@ -307,8 +307,8 @@
         "Description": "An obligation in some leases that requires the holder of the mineral rights, by virtue of the terms of lease, to drill or take some other action on lands that offset [are adjacent to] acreage found to be productive. The lessor usually issues this obligation.",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ObligationType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:24:12+00:00"
       }
     },
     {
@@ -331,13 +331,13 @@
         ]
       },
       "data": {
-        "Name": "Operations Notice",
+        "Name": "Operations notice",
         "Code": "OperationsNotice",
         "Description": "[A requirement to issue advance notice] of a proposed operation by a party in writing (usually the Operator) pursuant to an operating agreement to participate or not in the joint operation. The notice has a date in which responses must be received.",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ObligationType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:24:12+00:00"
       }
     },
     {
@@ -365,8 +365,8 @@
         "Description": "[Period payments, usually] including royalties, dues, fees, rates or charges other than money... but does not include money payable as the whole or part of a purchase price.",
         "AttributionPublication": "https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ObligationType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:24:12+00:00"
       }
     },
     {
@@ -393,8 +393,8 @@
         "Code": "Reporting",
         "Description": "A requirement to submit interim, periodic or final reports to other parties in an agreement.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ObligationType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:24:12+00:00"
       }
     },
     {
@@ -417,12 +417,12 @@
         ]
       },
       "data": {
-        "Name": "Reporting Data",
+        "Name": "Reporting data",
         "Code": "ReportingData",
         "Description": "A requirement to submit data to another party to the agreement. The agreement may define the data types, formats, quality, timing of delivery, etc.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ObligationType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:24:12+00:00"
       }
     },
     {
@@ -445,12 +445,12 @@
         ]
       },
       "data": {
-        "Name": "Returning Data",
+        "Name": "Returning data",
         "Code": "ReturningData",
         "Description": "A requirement to return all data, obtained through an agreement for data sharing or data subscription, after a specified period of time or other conditions.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ObligationType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:24:12+00:00"
       }
     },
     {
@@ -477,8 +477,8 @@
         "Code": "Royalty",
         "Description": "A requirement to pay money to a lessor (government or private) or the holder of a non-working interest. The royalty is based on the value of the produced resource. The rate and payment schedule are set out in an agreement (e.g. lease.)",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ObligationType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:24:12+00:00"
       }
     },
     {
@@ -501,12 +501,12 @@
         ]
       },
       "data": {
-        "Name": "Surrender Notice",
+        "Name": "Surrender notice",
         "Code": "SurrenderNotice",
         "Description": "An application to the lessor (permitter) whereby the lessee (permittee) indicates the intention to terminate all or part of the lease.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ObligationType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:24:12+00:00"
       }
     },
     {
@@ -529,12 +529,12 @@
         ]
       },
       "data": {
-        "Name": "Suspension Notice",
+        "Name": "Suspension notice",
         "Code": "SuspensionNotice",
         "Description": "Notice given to the lessor that a previously completed well is no longer being produced.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ObligationType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:24:12+00:00"
       }
     },
     {
@@ -557,12 +557,12 @@
         ]
       },
       "data": {
-        "Name": "Work Commitment",
+        "Name": "Work commitment",
         "Code": "WorkCommitment",
         "Description": "Activities and/or expenditures specified in an agreement. These are usually associated with start and/or end dates.",
         "AttributionAuthority": "PPDM Association",
-        "Source": "Workbook ReferenceValues/Published/ObligationType.1.0.0.xlsx; commit SHA f79b8194.",
-        "CommitDate": "2023-02-05T17:48:53+00:00"
+        "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
+        "CommitDate": "2023-10-19T09:24:12+00:00"
       }
     }
   ]

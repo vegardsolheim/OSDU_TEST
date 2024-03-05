@@ -8,6 +8,7 @@
 Methodology used  for counting fossil occurrences.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--BiostratigraphicCountMethods:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [BiostratigraphicCountMethods.1.0.0.xlsx](../../ReferenceValues/Published/BiostratigraphicCountMethods.1.0.0.xlsx)

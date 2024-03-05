@@ -8,6 +8,7 @@
 Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: Platform Operators
 * Reference value type, governance model: LOCAL
 * **Superseded by** &rarr; [`osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0`](ParentMatchingRuleSets.1.1.0.md); **latest version**  &rarr; [`osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0`](ParentMatchingRuleSets.1.2.0.md)

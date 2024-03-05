@@ -1,0 +1,11 @@
+{
+  "{{NAMESPACE}}:reference-data--CompressionMethodType:DimensionalPatternMatching:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossy.2DimensionalPatternMatching:"
+  },
+  "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossy.DimensionalPatternMatching:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossy.2DimensionalPatternMatching:"
+  },
+  "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossy.SubbandCoding:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossy.SubBandCoding:"
+  }
+}

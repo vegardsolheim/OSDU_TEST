@@ -8,9 +8,9 @@
 The assumed direction of the stacking geometry in a velocity model.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--VelocityDirectionType:1.0.1`
 * Schema status: PUBLISHED
+* First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU, PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [VelocityDirectionType.1.0.1.xlsx](../../ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--VelocityDirectionType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--VelocityDirectionType.1.0.1.md)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--VelocityDirectionType:1.0.0` &rarr; `osdu:wks:reference-data--VelocityDirectionType:1.0.1`](../../Guides/MigrationGuides/M17/VelocityDirectionType.1.0.0.md)
 * Link to &rarr; [Authoring Schema VelocityDirectionType.1.0.1.json](../../Authoring/reference-data/VelocityDirectionType.1.0.1.json)
@@ -121,19 +121,18 @@ The assumed direction of the stacking geometry in a velocity model.
 
 # Reference Values for VelocityDirectionType.1.0.1
 
-* Status: Published
-* Governance: OPEN
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Velocity Direction Type**", PPDM Table Name "**R_VELOCITY_TYPE**"
   * [PPDM Association "Seismic_Velocity_Direction_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Velocity_Direction_Type)
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [VelocityDirectionType](../../ReferenceValues/Manifests/reference-data/OPEN/VelocityDirectionType.1.0.1.json).
-* Link to the reference value workbook for &rarr; [VelocityDirectionType.1.0.1.xlsx](../../ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--VelocityDirectionType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|DipAzimuth|DipAzimuth|Dip-Azimuth|-|The velocity follows the Dip-Azimuth direction|PPDM Association|Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 5d3daef7.|2023-02-10T07:08:45+00:00|
-|Horizontal|Horizontal|Horizontal|-|The velocity follows the horizontal direction|PPDM Association|Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 5d3daef7.|2023-02-10T07:08:45+00:00|
-|Vertical|Vertical|Vertical|-|The velocity follows the vertical direction|PPDM Association|Workbook ReferenceValues/Published/VelocityDirectionType.1.0.1.xlsx; commit SHA 5d3daef7.|2023-02-10T07:08:45+00:00|
+|DipAzimuth|DipAzimuth|Dip-Azimuth|-|The velocity follows the Dip-Azimuth direction|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-18T13:52:33+00:00|
+|Horizontal|Horizontal|Horizontal|-|The velocity follows the horizontal direction|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-18T13:52:33+00:00|
+|Vertical|Vertical|Vertical|-|The velocity follows the vertical direction|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-18T13:52:33+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

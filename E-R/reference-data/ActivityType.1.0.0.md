@@ -8,6 +8,7 @@
 Used to describe the type of activity the data results - such as RunActivity, PullActivity,...
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ActivityType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * **Superseded by** &rarr; [`osdu:wks:reference-data--ActivityType:1.0.1`](ActivityType.1.0.1.md)

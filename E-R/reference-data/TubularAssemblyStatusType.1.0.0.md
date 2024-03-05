@@ -8,6 +8,7 @@
 Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.....
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [TubularAssemblyStatusType.1.0.0.xlsx](../../ReferenceValues/Published/TubularAssemblyStatusType.1.0.0.xlsx)
@@ -161,6 +162,8 @@ Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.
 | Referred to by | [TubularAssembly.1.3.0](../work-product-component/TubularAssembly.1.3.0.md) | TubularAssemblyStates[].StatusTypeID | many (as array) |  |
 | Referred to by | [TubularAssembly.2.0.0](../master-data/TubularAssembly.2.0.0.md) | StatusTypeID | one |  |
 | Referred to by | [TubularAssembly.2.0.0](../master-data/TubularAssembly.2.0.0.md) | TubularAssemblyStates[].StatusTypeID | many (as array) |  |
+| Referred to by | [TubularAssembly.2.1.0](../master-data/TubularAssembly.2.1.0.md) | StatusTypeID | one |  |
+| Referred to by | [TubularAssembly.2.1.0](../master-data/TubularAssembly.2.1.0.md) | TubularAssemblyStates[].StatusTypeID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

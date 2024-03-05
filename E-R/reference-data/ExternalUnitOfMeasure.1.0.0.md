@@ -8,9 +8,11 @@
 A unit of measure description belonging to an external system, which is intended to be mapped or related to a platform-standard UnitOfMeasure record. Mappings can be exact or not. This is expressed by he MapStatus. MapStatus:identical means that the external unit reference can be swapped out by the platform standard reference. MapStatus:corrected indicates same concept but differences in the conversion parameters. Data must be treated or re-labeled; the decision can only be taken on a case by case basis. Finally  MapStatus:unsupported means that there is no equivalent platform standard reference. An ExternalUnitOfMeasure record can be seen as an 'alias' for the UnitOfMeasureID it refers to. Adding NameAliases to UnitOfMeasure is, however, not recommended because local overrides may be lost when new OSDU updates are shipped.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0`
 * Schema status: PUBLISHED
+* First deployed with milestone M11, tag v0.14.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [ExternalUnitOfMeasure.1.0.0.xlsx](../../ReferenceValues/Published/ExternalUnitOfMeasure.1.0.0.xlsx)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--ExternalUnitOfMeasure.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ExternalUnitOfMeasure.1.0.0.xlsx](../../Proposals/reference-data/schema-ExternalUnitOfMeasure.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ExternalUnitOfMeasure.1.0.0.json](../../Authoring/reference-data/ExternalUnitOfMeasure.1.0.0.json)
 * Link to &rarr; [Generated Schema ExternalUnitOfMeasure.1.0.0.json](../../Generated/reference-data/ExternalUnitOfMeasure.1.0.0.json)
@@ -146,7 +148,7 @@ A unit of measure description belonging to an external system, which is intended
 
 * Status: Published
 * Governance: LOCAL
-* The table below **is truncated** and shows only 100 of total 589 values in the reference-values repository's manifest.
+* The table below **is truncated** and shows only 100 of total 588 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ExternalUnitOfMeasure](../../ReferenceValues/Manifests/reference-data/LOCAL/ExternalUnitOfMeasure.1.0.0.json).
 * Link to the reference value workbook for &rarr; [ExternalUnitOfMeasure.1.0.0.xlsx](../../ReferenceValues/Published/ExternalUnitOfMeasure.1.0.0.xlsx).
 

@@ -9,7 +9,7 @@ from Scripts.Logger import Logger
 class SupportedFormatsReport(object):
     WPC = 'work-product-component'
     GENERATED_WPC = [Constants.GENERATED_FOLDER[0], WPC]
-    SUPPORTED_FORMATS_REPORT_PATH = os.path.join(Constants.SCHEMA_ROOT, Constants.ER_FOLDER[0], WPC, 'README.md')
+    SUPPORTED_FORMATS_REPORT_PATH = os.path.join(Constants.SCHEMA_ROOT, Constants.ER_FOLDER[0], WPC, Constants.README_MD)
 
     def __init__(self):
         self.generated = sorted(Utility.find_files(self.GENERATED_WPC, Constants.SCHEMA_ROOT))

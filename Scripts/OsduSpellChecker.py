@@ -8,13 +8,22 @@ from Scripts.Constants import Constants
 
 class OsduSpellChecker(object):
     SYMBOLS = [',', '.', ';', '[', ']', '{', '}', '(', ')', '-', '_', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
-               "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '0', '1', '2', '3', '4', '5', '6', '7', '8',
-               '9', '’', '^', '`']
+               "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '–', '~', '^', '’', '‘', '`']
+    GUID = '[a-fA-F0-9]{8}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{12}'
+    KNOWN_MISTAKES = {'DataRuleDimensionType': ['dimentsions'],
+                      'ResourceLifecycleStatus': ['recieved'],
+                      'LogCurveType': ['reciever', 'receiverd'],
+                      'ImageLightingCondition': ['dpolarisation']  # part of a URL
+                      }
+    __NEW_WORDS = set()
 
     def __init__(self):
+        self.guid_removal = re.compile(OsduSpellChecker.GUID)
+        for i in range(10):
+            self.SYMBOLS.append(str(i))
         self.context = ''
         self.spell = SpellChecker(language='en', case_sensitive=False)
-        self.word_list = set()
+        self.word_list = OsduSpellChecker.__NEW_WORDS
         self.curated_word_list = set()
         self.dictionary_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, Constants.DICTIONARY)
         self.rx = '[' + re.escape(''.join(self.SYMBOLS)) + ']'
@@ -27,6 +36,10 @@ class OsduSpellChecker(object):
             with open(self.dictionary_path, "w", encoding=Constants.UTF8) as text_file:
                 text_file.write('\n'.join(self.curated_word_list))
 
+    @staticmethod
+    def reset():
+        OsduSpellChecker.__NEW_WORDS = set()
+
     def check_text(self, text):
         errors = set()
         if isinstance(text, str):
@@ -37,19 +50,29 @@ class OsduSpellChecker(object):
                 if len(word) > 1:  # ignore single letters
                     split_words.extend(OsduSpellChecker.__camel_case_split(word))
             errors = self.spell.unknown(split_words)
+            errors = self.__filter_known_errors(errors)
             self.word_list.update(errors)
         return errors
 
+    def __filter_known_errors(self, errors: set) -> set:
+        if not errors:
+            return errors
+        for k, known_errors in self.KNOWN_MISTAKES.items():
+            if k in self.context:
+                for ke in known_errors:
+                    if ke in errors:
+                        errors.remove(ke)
+        return errors
+
     def __remove_symbols(self, text):
-        return re.sub(self.rx, ' ', text)
+        txt = re.sub(self.guid_removal, ' ', text)
+        return re.sub(self.rx, ' ', txt)
 
     def export(self):
-        new_words = {
-            word for word in self.word_list if word not in self.curated_word_list
-        }
-
+        new_words = {word for word in self.word_list if word not in self.curated_word_list}
         new_words = sorted(new_words)
         new_path = self.dictionary_path.replace(Constants.DICTIONARY_EXT, Constants.DICTIONARY_NEW_WORDS_EXT)
+        OsduSpellChecker.__NEW_WORDS = set(new_words)
         with open(new_path, "w", encoding=Constants.UTF8) as text_file:
             text_file.write('\n'.join(new_words))
 
