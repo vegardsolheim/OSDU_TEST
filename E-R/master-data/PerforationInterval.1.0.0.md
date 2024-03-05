@@ -231,6 +231,7 @@ A Perforation Interval is associated to a Perforation Job. An interval is the To
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [StimulationStage.1.0.0](../work-product-component/StimulationStage.1.0.0.md) | PerforationSet[] | many (as array) |  |
 | Referred to by | [WellboreOpening.1.0.0](WellboreOpening.1.0.0.md) | PerforationIntervalID | one |  |
 | Referred to by | [WellboreOpening.1.1.0](WellboreOpening.1.1.0.md) | PerforationIntervalID | one |  |
 | Referred to by | [WellboreOpening.1.2.0](WellboreOpening.1.2.0.md) | PerforationIntervalID | one |  |
