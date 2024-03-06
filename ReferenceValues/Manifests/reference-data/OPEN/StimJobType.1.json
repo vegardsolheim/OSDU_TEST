@@ -1,0 +1,653 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:Acid",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Acid Job",
+        "Code": "Acid",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.",
+        "CommitDate": "2024-03-06T09:23:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:Chemical",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Chemical Job",
+        "Code": "Chemical",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.",
+        "CommitDate": "2024-03-06T09:23:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:Fracture",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fracture Job",
+        "Code": "Fracture",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.",
+        "CommitDate": "2024-03-06T09:23:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:Fracture.Acid",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Acid Frac",
+        "Code": "Fracture.Acid",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.",
+        "CommitDate": "2024-03-06T09:23:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:Fracture.Chemical",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Chemical Frac",
+        "Code": "Fracture.Chemical",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.",
+        "CommitDate": "2024-03-06T09:23:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:Fracture.Slickwater",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Slickwater Frac",
+        "Code": "Fracture.Slickwater",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.",
+        "CommitDate": "2024-03-06T09:23:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:Fracture.Water",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Water Frac",
+        "Code": "Fracture.Water",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.",
+        "CommitDate": "2024-03-06T09:23:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:Fracture.Zipper",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Zipper Frac",
+        "Code": "Fracture.Zipper",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.",
+        "CommitDate": "2024-03-06T09:23:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:Fracture.Simultaneous",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Simultaneous Frac",
+        "Code": "Fracture.Simultaneous",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.",
+        "CommitDate": "2024-03-06T09:23:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:Fracture.N2Energized",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Nitrogen Energized Slickwater Frac",
+        "Code": "Fracture.N2Energized",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.",
+        "CommitDate": "2024-03-06T09:23:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:Fracture.NitrifiedXLinkGel",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Nitrified X-Link Gel Frac",
+        "Code": "Fracture.NitrifiedXLinkGel",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.",
+        "CommitDate": "2024-03-06T09:23:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:Acid.Wash",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Acid Wash",
+        "Code": "Acid.Wash",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.",
+        "CommitDate": "2024-03-06T09:23:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:Acid.Matrix",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Matrix Acid",
+        "Code": "Acid.Matrix",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.",
+        "CommitDate": "2024-03-06T09:23:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:Chemical.Matrix",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Matrix Chemical",
+        "Code": "Chemical.Matrix",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.",
+        "CommitDate": "2024-03-06T09:23:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:Acid.WashSqueeze",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Acid Wash/Squeeze",
+        "Code": "Acid.WashSqueeze",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.",
+        "CommitDate": "2024-03-06T09:23:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:Chemical.SolventSqueeze",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Solvent Squeeze",
+        "Code": "Chemical.SolventSqueeze",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.",
+        "CommitDate": "2024-03-06T09:23:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:Acid.ScaleRemoval",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Acid Scale Removal",
+        "Code": "Acid.ScaleRemoval",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.",
+        "CommitDate": "2024-03-06T09:23:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:Chemical.WaxInhibit",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wax Inhibit",
+        "Code": "Chemical.WaxInhibit",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.",
+        "CommitDate": "2024-03-06T09:23:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:Acid.WellKill",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Well Kill",
+        "Code": "Acid.WellKill",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.",
+        "CommitDate": "2024-03-06T09:23:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:CorrosionInhibitor",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Corrosion Inhibitor",
+        "Code": "CorrosionInhibitor",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 4803b7d2.",
+        "CommitDate": "2024-03-06T09:33:22+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:FracOil",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Frac Oil",
+        "Code": "FracOil",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 4803b7d2.",
+        "CommitDate": "2024-03-06T09:33:22+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:HotOil",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hot Oil",
+        "Code": "HotOil",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 4803b7d2.",
+        "CommitDate": "2024-03-06T09:33:22+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:InjectionTest",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Injection Test",
+        "Code": "InjectionTest",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 4803b7d2.",
+        "CommitDate": "2024-03-06T09:33:22+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobType:InjectionWellCleanup",
+      "kind": "osdu:wks:reference-data--StimJobType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Injection Well Cleanup",
+        "Code": "InjectionWellCleanup",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 4803b7d2.",
+        "CommitDate": "2024-03-06T09:33:22+00:00"
+      }
+    }
+  ]
+}

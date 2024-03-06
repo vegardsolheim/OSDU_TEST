@@ -11,6 +11,7 @@ PIDX Commodity Codes associated to a Stimulation Job.
 * First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [StimPIDXCommodityCode.1.xlsx](../../ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-StimPIDXCommodityCode.1.0.0.xlsx](../../Proposals/reference-data/schema-StimPIDXCommodityCode.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema StimPIDXCommodityCode.1.0.0.json](../../Authoring/reference-data/StimPIDXCommodityCode.1.0.0.json)
 * Link to &rarr; [Generated Schema StimPIDXCommodityCode.1.0.0.json](../../Generated/reference-data/StimPIDXCommodityCode.1.0.0.json)
@@ -96,6 +97,52 @@ PIDX Commodity Codes associated to a Stimulation Job.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for StimPIDXCommodityCode
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 31 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [StimPIDXCommodityCode](../../ReferenceValues/Manifests/reference-data/OPEN/StimPIDXCommodityCode.1.json).
+* Link to the reference value workbook for &rarr; [StimPIDXCommodityCode.1.xlsx](../../ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--StimPIDXCommodityCode:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|71131000|71131000|71131000|-|Well fracturing services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131001|71131001|71131001|-|Acid based fluid well fracturing services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131002|71131002|71131002|-|Emulsion based fluid well fracturing services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131003|71131003|71131003|-|Foam based fluid well fracturing services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131004|71131004|71131004|-|Oil well fracturing services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131005|71131005|71131005|-|Oil well scale control services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131006|71131006|71131006|-|Well fracture testing services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131007|71131007|71131007|-|Well fracturing downhole evaluation services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131008|71131008|71131008|-|Well fracturing height control services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131009|71131009|71131009|-|Well fracturing monitoring services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131010|71131010|71131010|-|Well fracturing service design services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131011|71131011|71131011|-|Well fracturing service evaluation services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131012|71131012|71131012|-|Well fracturing surface evaluation services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131013|71131013|71131013|-|Well fracturing treatment quality control services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131014|71131014|71131014|-|Oil based fluid well fracturing services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131015|71131015|71131015|-|Other well fracturing services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131016|71131016|71131016|-|Well fracturing stress management services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131018|71131018|71131018|-|Water based linear fluid well fracturing services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131019|71131019|71131019|-|Water based cross linked fluid well fracturing services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131100|71131100|71131100|-|Matrix stimulation services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131101|71131101|71131101|-|Acid based matrix stimulation services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131102|71131102|71131102|-|Formation sealer matrix stimulation services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131103|71131103|71131103|-|Matrix organic cleanup services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131104|71131104|71131104|-|Matrix organic inhibition services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131105|71131105|71131105|-|Matrix scale cleanup services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131106|71131106|71131106|-|Matrix scale inhibition services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131107|71131107|71131107|-|Matrix treatment design services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131108|71131108|71131108|-|Matrix treatment diversion services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131109|71131109|71131109|-|Matrix treatment evaluation services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131110|71131110|71131110|-|Matrix treatment quality control services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+|71131111|71131111|71131111|-|Non acid based matrix stimulation services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
+
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -11,6 +11,7 @@ Stimulation Job Types and associated Sub-types.
 * First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [StimJobType.1.xlsx](../../ReferenceValues/Authoring/StimJobType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-StimJobType.1.0.0.xlsx](../../Proposals/reference-data/schema-StimJobType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema StimJobType.1.0.0.json](../../Authoring/reference-data/StimJobType.1.0.0.json)
 * Link to &rarr; [Generated Schema StimJobType.1.0.0.json](../../Generated/reference-data/StimJobType.1.0.0.json)
@@ -96,6 +97,45 @@ Stimulation Job Types and associated Sub-types.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for StimJobType
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 24 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [StimJobType](../../ReferenceValues/Manifests/reference-data/OPEN/StimJobType.1.json).
+* Link to the reference value workbook for &rarr; [StimJobType.1.xlsx](../../ReferenceValues/Authoring/StimJobType.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--StimJobType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Acid.Matrix|Acid.Matrix|Matrix Acid|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|Acid.ScaleRemoval|Acid.ScaleRemoval|Acid Scale Removal|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|Acid.WashSqueeze|Acid.WashSqueeze|Acid Wash/Squeeze|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|Acid.Wash|Acid.Wash|Acid Wash|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|Acid.WellKill|Acid.WellKill|Well Kill|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|Acid|Acid|Acid Job|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|Chemical.Matrix|Chemical.Matrix|Matrix Chemical|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|Chemical.SolventSqueeze|Chemical.SolventSqueeze|Solvent Squeeze|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|Chemical.WaxInhibit|Chemical.WaxInhibit|Wax Inhibit|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|Chemical|Chemical|Chemical Job|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|CorrosionInhibitor|CorrosionInhibitor|Corrosion Inhibitor|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 4803b7d2.|2024-03-06T09:33:22+00:00|
+|FracOil|FracOil|Frac Oil|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 4803b7d2.|2024-03-06T09:33:22+00:00|
+|Fracture.Acid|Fracture.Acid|Acid Frac|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|Fracture.Chemical|Fracture.Chemical|Chemical Frac|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|Fracture.N2Energized|Fracture.N2Energized|Nitrogen Energized Slickwater Frac|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|Fracture.NitrifiedXLinkGel|Fracture.NitrifiedXLinkGel|Nitrified X-Link Gel Frac|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|Fracture.Simultaneous|Fracture.Simultaneous|Simultaneous Frac|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|Fracture.Slickwater|Fracture.Slickwater|Slickwater Frac|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|Fracture.Water|Fracture.Water|Water Frac|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|Fracture.Zipper|Fracture.Zipper|Zipper Frac|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|Fracture|Fracture|Fracture Job|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|HotOil|HotOil|Hot Oil|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 4803b7d2.|2024-03-06T09:33:22+00:00|
+|InjectionTest|InjectionTest|Injection Test|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 4803b7d2.|2024-03-06T09:33:22+00:00|
+|InjectionWellCleanup|InjectionWellCleanup|Injection Well Cleanup|-|-|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 4803b7d2.|2024-03-06T09:33:22+00:00|
+
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

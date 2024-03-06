@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# StimulationJob [Status: Pending]
+# StimulationJob [Status: Accepted]
 Parent object for all the information for one Frac / Stimulation Job. A Stimulation Job can be associated to one or more Stimulation Stages with each Stage having one or more Job Steps.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--StimulationJob:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`

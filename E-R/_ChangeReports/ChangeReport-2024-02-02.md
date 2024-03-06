@@ -1040,7 +1040,7 @@
 |&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.5.1`](../work-product-component/SeismicTraceData.1.5.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SoilGasMonitoring:1.0.0`](../work-product-component/SoilGasMonitoring.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SoilGasMonitoring:1.1.0`](../work-product-component/SoilGasMonitoring.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--StimulationJob:1.0.0`](../work-product-component/StimulationJob.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--StimulationJob:1.0.0`](../work-product-component/StimulationJob.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--StimulationStage:1.0.0`](../work-product-component/StimulationStage.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--StratigraphicColumn:1.0.0`](../work-product-component/StratigraphicColumn.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--StratigraphicColumn:1.1.0`](../work-product-component/StratigraphicColumn.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1143,5 +1143,5 @@
 |&rarr; [`osdu:wks:reference-data--StimPIDXCommodityCode:1.0.0`](../reference-data/StimPIDXCommodityCode.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--StimProppantAgentType:1.0.0`](../reference-data/StimProppantAgentType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellboreOpeningType:1.0.1`](../reference-data/WellboreOpeningType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|&rarr; [`osdu:wks:work-product-component--StimulationJob:1.0.0`](../work-product-component/StimulationJob.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--StimulationJob:1.0.0`](../work-product-component/StimulationJob.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--StimulationStage:1.0.0`](../work-product-component/StimulationStage.1.0.0.md)|**New schema**|DEVELOPMENT|-|

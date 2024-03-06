@@ -2756,6 +2756,54 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Step"></a>
 * **Step**<br>
   (PPDM) A step is a particular activity or event in an organized set of activities or events that are part of a workflow. Example: Stage, Phase.
+<a name="Stim-Additive-Type"></a>
+* **Stim Additive Type**<br>
+  (OSDU entity type **StimAdditiveType** in group-type reference-data) Description: _The types of fluid additives that may be added to a Stimulation Fluid._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--StimAdditiveType](../../E-R/reference-data/StimAdditiveType.1.0.0.md)
+<a name="Stim-FE-Test-Analysis-Method"></a>
+* **Stim FE Test Analysis Method**<br>
+  (OSDU entity type **StimFETestAnalysisMethod** in group-type reference-data) Description: _The analysis methods used in a Fluid Efficiency Test for a Stimulation Job Pumping Diagnostic Session._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--StimFETestAnalysisMethod](../../E-R/reference-data/StimFETestAnalysisMethod.1.0.0.md)
+<a name="Stim-Flow-Path-Type"></a>
+* **Stim Flow Path Type**<br>
+  (OSDU entity type **StimFlowPathType** in group-type reference-data) Description: _The fluid flow path type used during a Stimulation Job which describes how where fluid is pumped from surface to the stimulated interval._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--StimFlowPathType](../../E-R/reference-data/StimFlowPathType.1.0.0.md)
+<a name="Stim-Job-Diversion-Method"></a>
+* **Stim Job Diversion Method**<br>
+  (OSDU entity type **StimJobDiversionMethod** in group-type reference-data) Description: _The Diversion Method used within a Stimulation Stage._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--StimJobDiversionMethod](../../E-R/reference-data/StimJobDiversionMethod.1.0.0.md)
+<a name="Stim-Job-Fluid-Type"></a>
+* **Stim Job Fluid Type**<br>
+  (OSDU entity type **StimJobFluidType** in group-type reference-data) Description: _The Fluid Types and associated Sub-types which may be pumped during a Stimulation Job/Stage._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--StimJobFluidType](../../E-R/reference-data/StimJobFluidType.1.0.0.md)
+<a name="Stim-Job-Step-Type"></a>
+* **Stim Job Step Type**<br>
+  (OSDU entity type **StimJobStepType** in group-type reference-data) Description: _The pumping schedule Step Type that may be performed within a Simulation Stage._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--StimJobStepType](../../E-R/reference-data/StimJobStepType.1.0.0.md)
+<a name="Stim-Job-Type"></a>
+* **Stim Job Type**<br>
+  (OSDU entity type **StimJobType** in group-type reference-data) Description: _Stimulation Job Types and associated Sub-types._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--StimJobType](../../E-R/reference-data/StimJobType.1.0.0.md)
+<a name="Stim-Material-Type"></a>
+* **Stim Material Type**<br>
+  (OSDU entity type **StimMaterialType** in group-type reference-data) Description: _The types of materials that may be pumped during a Stimulation Job/Stage._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--StimMaterialType](../../E-R/reference-data/StimMaterialType.1.0.0.md)
+<a name="Stim-PIDX-Commodity-Code"></a>
+* **Stim PIDX Commodity Code**<br>
+  (OSDU entity type **StimPIDXCommodityCode** in group-type reference-data) Description: _PIDX Commodity Codes associated to a Stimulation Job._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--StimPIDXCommodityCode](../../E-R/reference-data/StimPIDXCommodityCode.1.0.0.md)
+<a name="Stim-Proppant-Agent-Type"></a>
+* **Stim Proppant Agent Type**<br>
+  (OSDU entity type **StimProppantAgentType** in group-type reference-data) Description: _The types of proppant used within a Stimulation Job/Stage._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--StimProppantAgentType](../../E-R/reference-data/StimProppantAgentType.1.0.0.md)
+<a name="Stimulation-Job"></a>
+* **Stimulation Job**<br>
+  (OSDU entity type **StimulationJob** in group-type work-product-component) Description: _Parent object for all the information for one Frac / Stimulation Job. A Stimulation Job can be associated to one or more Stimulation Stages with each Stage having one or more Job Steps._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--StimulationJob](../../E-R/work-product-component/StimulationJob.1.0.0.md)
+<a name="Stimulation-Stage"></a>
+* **Stimulation Stage**<br>
+  (OSDU entity type **StimulationStage** in group-type work-product-component) Description: _A stage treated during a Stimulation Job._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--StimulationStage](../../E-R/work-product-component/StimulationStage.1.0.0.md)
 <a name="Storage-Facility"></a>
 * **Storage Facility**<br>
   (OSDU entity type **StorageFacility** in group-type master-data) Description: _A generic storage facility for e.g., core and rock or fluid samples, seismic tapes, etc._<br>

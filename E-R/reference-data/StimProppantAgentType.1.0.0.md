@@ -11,6 +11,7 @@ The types of proppant used within a Stimulation Job/Stage.
 * First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [StimProppantAgentType.1.xlsx](../../ReferenceValues/Authoring/StimProppantAgentType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-StimProppantAgentType.1.0.0.xlsx](../../Proposals/reference-data/schema-StimProppantAgentType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema StimProppantAgentType.1.0.0.json](../../Authoring/reference-data/StimProppantAgentType.1.0.0.json)
 * Link to &rarr; [Generated Schema StimProppantAgentType.1.0.0.json](../../Generated/reference-data/StimProppantAgentType.1.0.0.json)
@@ -96,6 +97,26 @@ The types of proppant used within a Stimulation Job/Stage.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for StimProppantAgentType
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [StimProppantAgentType](../../ReferenceValues/Manifests/reference-data/OPEN/StimProppantAgentType.1.json).
+* Link to the reference value workbook for &rarr; [StimProppantAgentType.1.xlsx](../../ReferenceValues/Authoring/StimProppantAgentType.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--StimProppantAgentType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Ceramic|Ceramic|Ceramic|-|Man-made engineered ceramic proppant|OSDU|Workbook ReferenceValues/Authoring/StimProppantAgentType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|ResinCoatedCeramic|ResinCoatedCeramic|Resin Coated Ceramic|-|Man-made engineered resin coated ceramic proppant|OSDU|Workbook ReferenceValues/Authoring/StimProppantAgentType.1.xlsx; commit SHA 4803b7d2.|2024-03-06T09:33:22+00:00|
+|ResinCoatedSand|ResinCoatedSand|Resin Coated Sand|-|Resin Coated Natural Sand|OSDU|Workbook ReferenceValues/Authoring/StimProppantAgentType.1.xlsx; commit SHA 4803b7d2.|2024-03-06T09:33:22+00:00|
+|Sand|Sand|Sand|-|Natural Sand|OSDU|Workbook ReferenceValues/Authoring/StimProppantAgentType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|SinteredBauxite|SinteredBauxite|Sintered Bauxite|-|High strength artificial proppant is made from  bauxite as the main raw material sintered at high temperatures.|OSDU|Workbook ReferenceValues/Authoring/StimProppantAgentType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

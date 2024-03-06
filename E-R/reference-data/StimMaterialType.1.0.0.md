@@ -117,7 +117,7 @@ The types of materials that may be pumped during a Stimulation Job/Stage.
 |Gel|Gel|Gel|-|Gel to suspend and transport proppant|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|-|
 |N2|N2|N2|-|Nitrogen gas for foam fracs|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Nitrogen"<br>&nbsp;&nbsp;}<br>]|
 |Other|Other|Other|-|Other|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|-|
-|Proppant%20Agent|Proppant Agent|Proppant Agent|-|Proppant agent|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|-|
+|ProppantAgent|ProppantAgent|Proppant Agent|-|Proppant agent|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA 4803b7d2.|2024-03-06T09:33:22+00:00|-|
 |Water|Water|Water|-|Water|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|-|
 
 

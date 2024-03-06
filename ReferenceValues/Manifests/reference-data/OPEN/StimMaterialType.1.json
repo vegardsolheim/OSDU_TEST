@@ -180,7 +180,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--StimMaterialType:Proppant%20Agent",
+      "id": "{{NAMESPACE}}:reference-data--StimMaterialType:ProppantAgent",
       "kind": "osdu:wks:reference-data--StimMaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -201,10 +201,10 @@
       "data": {
         "Name": "Proppant Agent",
         "Description": "Proppant agent",
-        "Code": "Proppant Agent",
+        "Code": "ProppantAgent",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA 4803b7d2.",
+        "CommitDate": "2024-03-06T09:33:22+00:00"
       }
     },
     {

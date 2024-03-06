@@ -527,7 +527,7 @@
             "MassAbsorptionCoefficient": 12345.6,
             "MeshSizeHigh": 2,
             "MeshSizeLow": 2,
-            "ProppantTypeID": "namespace:reference-data--StimProppantAgentType:SomeUniqueStimProppantAgentTypeID:",
+            "ProppantTypeID": "namespace:reference-data--StimProppantAgentType:Ceramic:",
             "UnconfinedCompressiveStrength": 12345.6,
             "ISO13503_2Properties": [
               {
@@ -590,7 +590,7 @@
     "JobTotalVolume": 12345.6,
     "OperatorRepresentative": "Example Operator Representative",
     "OperatorRepresentativeRemarks": "Example Operator Representative Remarks",
-    "PIDXCommodityCodeID": "namespace:reference-data--StimPIDXCommodityCode:SomeUniqueStimPIDXCommodityCodeID:",
+    "PIDXCommodityCodeID": "namespace:reference-data--StimPIDXCommodityCode:71131000:",
     "ProppantInFormationTotal": 12345.6,
     "ProppantUsedTotal": 12345.6,
     "PumpTimeTotal": 12345.6,
