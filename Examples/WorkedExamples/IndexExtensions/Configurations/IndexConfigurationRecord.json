@@ -31,7 +31,7 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "WellboreID"
+                "RelatedObjectID": "data.WellboreID"
               },
               "ValueExtraction": {
                 "ValuePath": "VirtualProperties.DefaultName"
@@ -40,7 +40,7 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "WellboreID"
+                "RelatedObjectID": "data.WellboreID"
               },
               "ValueExtraction": {
                 "ValuePath": "FacilityName"
@@ -56,7 +56,7 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "WellboreID"
+                "RelatedObjectID": "data.WellboreID"
               },
               "ValueExtraction": {
                 "ValuePath": "VirtualProperties.DefaultLocation"
@@ -65,7 +65,7 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "WellboreID"
+                "RelatedObjectID": "data.WellboreID"
               },
               "ValueExtraction": {
                 "ValuePath": "ProjectedBottomHoleLocation"
@@ -74,7 +74,7 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "WellboreID"
+                "RelatedObjectID": "data.WellboreID"
               },
               "ValueExtraction": {
                 "ValuePath": "GeographicBottomHoleLocation"
@@ -83,7 +83,7 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "WellboreID"
+                "RelatedObjectID": "data.WellboreID"
               },
               "ValueExtraction": {
                 "ValuePath": "SpatialLocation"
@@ -155,7 +155,7 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "WellboreID"
+                "RelatedObjectID": "data.WellboreID"
               },
               "ValueExtraction": {
                 "ValuePath": "VirtualProperties.DefaultName"
@@ -164,7 +164,7 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "WellboreID"
+                "RelatedObjectID": "data.WellboreID"
               },
               "ValueExtraction": {
                 "ValuePath": "FacilityName"
@@ -180,7 +180,7 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "WellboreID"
+                "RelatedObjectID": "data.WellboreID"
               },
               "ValueExtraction": {
                 "ValuePath": "VirtualProperties.DefaultLocation"
@@ -189,7 +189,7 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "WellboreID"
+                "RelatedObjectID": "data.WellboreID"
               },
               "ValueExtraction": {
                 "ValuePath": "ProjectedBottomHoleLocation"
@@ -198,7 +198,7 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "WellboreID"
+                "RelatedObjectID": "data.WellboreID"
               },
               "ValueExtraction": {
                 "ValuePath": "GeographicBottomHoleLocation"
@@ -207,7 +207,7 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "WellboreID"
+                "RelatedObjectID": "data.WellboreID"
               },
               "ValueExtraction": {
                 "ValuePath": "SpatialLocation"
@@ -251,7 +251,7 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "WellboreID"
+                "RelatedObjectID": "data.WellboreID"
               },
               "ValueExtraction": {
                 "ValuePath": "VirtualProperties.DefaultName"
@@ -260,7 +260,7 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "WellboreID"
+                "RelatedObjectID": "data.WellboreID"
               },
               "ValueExtraction": {
                 "ValuePath": "FacilityName"
@@ -276,7 +276,7 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "WellboreID"
+                "RelatedObjectID": "data.WellboreID"
               },
               "ValueExtraction": {
                 "ValuePath": "VirtualProperties.DefaultLocation"
@@ -285,7 +285,7 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "WellboreID"
+                "RelatedObjectID": "data.WellboreID"
               },
               "ValueExtraction": {
                 "ValuePath": "ProjectedBottomHoleLocation"
@@ -294,7 +294,7 @@
             {
               "RelatedObjectsSpec": {
                 "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-                "RelatedObjectID": "WellboreID"
+                "RelatedObjectID": "data.WellboreID"
               },
               "ValueExtraction": {
                 "ValuePath": "GeographicBottomHoleLocation"
@@ -347,7 +347,7 @@
                 "RelatedConditionMatches": [
                   "^[\\w\\-\\.]+:reference-data--GeoPoliticalEntityType:Country:"
                 ],
-                "RelatedConditionProperty": "GeoContexts[].GeoTypeID"
+                "RelatedConditionProperty": "data.GeoContexts[].GeoTypeID"
               },
               "ValueExtraction": {
                 "ValuePath": "GeoPoliticalEntityName"
@@ -369,7 +369,7 @@
                   "^[\\w\\-\\.]+:reference-data--AliasNameType:CommonName:$",
                   "^[\\w\\-\\.]+:reference-data--AliasNameType:ShortName:$"
                 ],
-                "RelatedConditionProperty": "NameAliases[].AliasNameTypeID",
+                "RelatedConditionProperty": "data.NameAliases[].AliasNameTypeID",
                 "ValuePath": "NameAliases[].AliasName"
               }
             }

@@ -32,7 +32,7 @@
               "RelatedConditionMatches": [
                 "^[\\w\\-\\.]+:reference-data--FacilityEventType:Spud:$"
               ],
-              "RelatedConditionProperty": "FacilityEvents[].FacilityEventTypeID",
+              "RelatedConditionProperty": "data.FacilityEvents[].FacilityEventTypeID",
               "ValuePath": "FacilityEvents[].EffectiveDateTime"
             }
           }
@@ -52,7 +52,7 @@
                 "^[\\w\\-\\.]+:reference-data--AliasNameType:CommonName:$",
                 "^[\\w\\-\\.]+:reference-data--AliasNameType:ShortName:$"
               ],
-              "RelatedConditionProperty": "NameAliases[].AliasNameTypeID",
+              "RelatedConditionProperty": "data.NameAliases[].AliasNameTypeID",
               "ValuePath": "NameAliases[].AliasName"
             }
           }
@@ -66,12 +66,12 @@
           {
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
-              "RelatedObjectID": "GeoContexts[].GeoPoliticalEntityID",
+              "RelatedObjectID": "data.GeoContexts[].GeoPoliticalEntityID",
               "RelatedObjectKind": "osdu:wks:master-data--GeoPoliticalEntity:1.",
               "RelatedConditionMatches": [
                 "^[\\w\\-\\.]+:reference-data--GeoPoliticalEntityType:Country:$"
               ],
-              "RelatedConditionProperty": "GeoContexts[].GeoTypeID"
+              "RelatedConditionProperty": "data.GeoContexts[].GeoTypeID"
             },
             "ValueExtraction": {
               "ValuePath": "GeoPoliticalEntityName"
