@@ -5,17 +5,20 @@ import functools
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
-from Scripts.CommunityRepo import CommunityRepo, TagInfo
+from Scripts.CommunityRepo import CommunityRepo
 from Scripts.SchemaInfo import SchemaInfo
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
+from Scripts.EntityDependencies import EntityDependencies
 from Scripts.Logger import Logger
 
 
 class SchemaServiceBootstrapper(object):
     PUBLISHED_SEQUENCES = [*Constants.LOAD_PATH[:2], '_PublishedLoadSequences']
     INCREMENTAL_SEQUENCES = [*Constants.LOAD_PATH, '_IncrementalLoadSequences']
-    SKIP = ['abstract--AbstractSystemProperties.1.0.0.json', 'AbstractSystemProperties.1.0.0.json',
-            'SchemaStatus.json', 'Proposal_Template.1.0.0.json']
+    SKIP = ['abstract--AbstractSystemProperties.1.0.0.json',
+            'AbstractSystemProperties.1.0.0.json',
+            'SchemaStatus.json',
+            'Proposal_Template.1.0.0.json']
 
     def __init__(self, arguments=None):
         if arguments is None:
@@ -32,21 +35,18 @@ class SchemaServiceBootstrapper(object):
             arguments = parser.parse_args()
         SchemaInfo.reset()
         SchemaInfo.set_schema_authority(arguments.a)
+        self.community_repo = CommunityRepo()
         self.custom_wks = f'{arguments.a}:wks:'
         self.load_seq_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.LOAD_PATH,
                                           f'load_sequence.{arguments.l}.json')
 
-        dp = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
+        dp = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES))
         self.dependencies = Utility.load_json(dp)
 
         Logger.stage_info_push('Creating Schema Bootstrap Registration Resources')
         paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT)  # all .json
         for path in paths:
-            if self.__do_not_skip_me(os.path.basename(path)):
-                schema = Utility.load_json(path)
-                self.__swap_file_reference_with_kind(schema)
-                schema_info = self.__make_schema_info(schema)
-                self.__save_bootstrap_file(schema_info, schema, path)
+            self.__process_one_generated_schema(path)
         Logger.stage_info_pop()
         Logger.stage_info_push('Creating Schema Bootstrap dependency list')
         self.__build_dependency_list()
@@ -55,6 +55,28 @@ class SchemaServiceBootstrapper(object):
         self.__build_incremental_bootstrap_sequences()
         Logger.stage_info_pop()
         Logger.report(False)
+
+    def __process_one_generated_schema(self, path):
+        """Process one generated schema given as path; special handling of Generic types,
+        which need to stay unchanged."""
+        if self.__do_not_skip_me(os.path.basename(path)):
+            schema = Utility.load_json(path)
+            kind = schema.get(Constants.X_SCHEMA_SOURCE, '')
+            if Constants.is_generic_entity_type(kind):
+                self.__copy_bootstrap_file_from_community(path)
+            else:
+                self.__swap_file_reference_with_kind(schema)
+                schema_info = self.__make_schema_info(schema)
+                self.__save_bootstrap_file(schema_info, schema, path)
+
+    def __copy_bootstrap_file_from_community(self, path: str):
+        gt = os.path.basename(os.path.dirname(path))
+        en = os.path.basename(path)
+        source = str(os.path.join(self.community_repo.path, *Constants.LOAD_PATH, gt, en))
+        target = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.LOAD_PATH, gt, en))
+        if os.path.isfile(source):
+            content = Utility.load_json(source)
+            Utility.save_json(content, target)
 
     @staticmethod
     def external_arguments() -> argparse.Namespace:
@@ -85,28 +107,27 @@ class SchemaServiceBootstrapper(object):
         Logger.stage_info_pop()
 
     def __build_incremental_bootstrap_sequences(self):
-        published_dir = os.path.join(Constants.SCHEMA_ROOT, *SchemaServiceBootstrapper.PUBLISHED_SEQUENCES)
-        community_repo = CommunityRepo()
-        if community_repo.ok:
-            tag_infos = community_repo.copy_load_sequences(published_dir)
+        published_dir = str(os.path.join(Constants.SCHEMA_ROOT, *SchemaServiceBootstrapper.PUBLISHED_SEQUENCES))
+        if self.community_repo.ok:
+            tag_infos = self.community_repo.copy_load_sequences(published_dir)
             previous = None
             for tag_info in tag_infos:
                 if previous:
                     self.__save_incremental_sequence(previous.sequence_file_name, tag_info.sequence_file_name)
                 previous = tag_info
             if previous:
-                current_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.LOAD_PATH, Constants.LOAD_SEQUENCE)
+                current_path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.LOAD_PATH, Constants.LOAD_SEQUENCE))
                 self.__save_incremental_sequence(previous.sequence_file_name, current_path,
                                                  next_milestone=previous.next_version_tag_name())
         else:
             Logger.log_error_or_warning('Error: No access to local Community Mirror clone.')
 
     def __save_incremental_sequence(self, pre_file: str, nex_file: str, next_milestone=''):
-        pre_path = os.path.join(Constants.SCHEMA_ROOT,
-                                *SchemaServiceBootstrapper.PUBLISHED_SEQUENCES, pre_file)
+        pre_path = str(os.path.join(Constants.SCHEMA_ROOT,
+                                    *SchemaServiceBootstrapper.PUBLISHED_SEQUENCES, pre_file))
         fn = next_milestone or nex_file
-        nex_path = os.path.join(Constants.SCHEMA_ROOT,
-                                *SchemaServiceBootstrapper.PUBLISHED_SEQUENCES, nex_file)
+        nex_path = str(os.path.join(Constants.SCHEMA_ROOT,
+                                    *SchemaServiceBootstrapper.PUBLISHED_SEQUENCES, nex_file))
         if os.path.isfile(pre_path) and os.path.isfile(nex_path):
             pre_seq_list = Utility.load_json(pre_path)
             nex_seq_list = Utility.load_json(nex_path)
@@ -169,13 +190,23 @@ class SchemaServiceBootstrapper(object):
     def __insert_one_schema(dep_info: dict, key: str, done: list):
         etv = SchemaServiceBootstrapper.__make_entity_type_name_version(key)
         idx = done.index(etv) if etv in done else len(done)
-        for dep in dep_info["dependencies"]:
+        for dep in dep_info.get(EntityDependencies.ED_DEPENDENCIES, []):
+            if SchemaServiceBootstrapper.__is_internal_dependency(dep_info, dep):
+                continue
             d_etv = SchemaServiceBootstrapper.__make_entity_type_name_version(dep)
             if d_etv not in done and SchemaServiceBootstrapper.__do_not_skip_me(d_etv):
                 done.insert(idx, d_etv)
                 idx = idx + 1
         if etv not in done:
             done.append(etv)
+
+    @staticmethod
+    def __is_internal_dependency(dep_info: dict, dep: str) -> bool:
+        for rel in dep_info.get(EntityDependencies.RELATIONS, []):
+            if (rel.get(EntityDependencies.TARGET_ENTITY, '') == dep and
+                    rel.get(EntityDependencies.TARGET_GROUP, 'None') == ''):
+                return True
+        return False
 
     @staticmethod
     def __do_not_skip_me(file_name_wo_ext: str) -> bool:
@@ -208,8 +239,10 @@ class SchemaServiceBootstrapper(object):
             give_up += 1
             for i, key in enumerate(done):
                 etv = SchemaServiceBootstrapper.__make_entity_type_name_version(key)
-                dep_info = self.dependencies.get(etv)
-                for dep in dep_info["dependencies"]:
+                dep_info = self.dependencies.get(etv, {})
+                for dep in dep_info.get(EntityDependencies.ED_DEPENDENCIES, []):
+                    if SchemaServiceBootstrapper.__is_internal_dependency(dep_info, dep):
+                        continue
                     d_etv = SchemaServiceBootstrapper.__make_entity_type_name_version(dep)
                     if d_etv not in done[:i]:
                         n_done.append(d_etv)

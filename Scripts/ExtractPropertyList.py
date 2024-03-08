@@ -232,7 +232,8 @@ class RelationshipCompositionChaser(object):
     def __augment_with_common_resources(self, cumulative_path: str):
         if (not self.__in_main_schema() or
                 cumulative_path or  # we are deeper in the schema hierarchy, skip this
-                self.__group_type in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES):  # not relevant
+                self.__group_type in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES or
+                Constants.is_generic_entity_type(self.__entity_name)):  # not relevant
             return
         # all other entity types get AbstractCommonResources programmatically injected
         self.direct_dependencies.append(Constants.COMMON_RESOURCES_NAME)

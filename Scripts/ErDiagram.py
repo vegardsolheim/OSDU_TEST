@@ -81,7 +81,7 @@ class PumlHelper(object):
 
     @staticmethod
     def legend_png_path() -> str:
-        return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DIAGRAMS_FOLDER, 'Legend.puml')
+        return str(os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DIAGRAMS_FOLDER, 'Legend.puml'))
 
     @staticmethod
     def class_definition_from_kind(kind: str, main=False, size=0) -> Tuple[str, str]:
@@ -143,7 +143,8 @@ class PumlHelper(object):
 
     @staticmethod
     def puml_relation(entity, relation, name, cardinality=None, rel_type=None, direction='') -> str:
-        arrow = f'*-{direction}-' if rel_type is not None and rel_type == EntityDependencies.COMPOSITION else f'-{direction}->'
+        arrow = f'*-{direction}-' if (rel_type is not None and
+                                      rel_type == EntityDependencies.COMPOSITION) else f'-{direction}->'
         if '.' in relation:
             relation = relation.split('.')[0]
         cardinality = '*' if '[]' in name else cardinality
@@ -308,6 +309,7 @@ class ErDefinition(object):
         self.__main_entity_type = None
         self.__main_group_type = None
         self.__file_name = None
+        self.__prefix = ''
         for entity, dep in self.__all_entity_dependencies.items():
             if e_kind := dep.get(Constants.SYS_KIND):
                 if e_kind == kind:
@@ -318,11 +320,15 @@ class ErDefinition(object):
                     self.__main_group_type = self.__main_entity_dep.get(EntityDependencies.ENTITY_GROUP)
                     self.__main_entity_type = self.__name
                     self.__file_name = entity.split(Constants.SEPARATOR_UNESCAPED)[-1]
+                    self.__prefix = '' if self.kind.startswith(Constants.MANIFEST_KIND) else Constants.SYS_DATA
                     break
         self.__abstractions = {}
         self.__out_going_kinds = {}
         self.__referencing_abstracts = {}
         self.__referencing_kinds = {}
+
+    def is_ok(self) -> bool:
+        return self.__main_entity_kind is not None
 
     @staticmethod
     def reset():
@@ -349,6 +355,8 @@ class ErDefinition(object):
         return self.__main_group_type
 
     def build_abstractions(self):
+        if not self.__main_entity_dep:
+            return
         for inheritance in self.__main_entity_dep.get('inherited_from', []):
             if kind := inheritance.get(Constants.SYS_KIND):
                 self.__abstractions[kind] = inheritance.get(Constants.NAME, kind)
@@ -361,7 +369,7 @@ class ErDefinition(object):
 
     def build_outgoing_relationships(self):
         for dep in self.__main_entity_dep.get(EntityDependencies.RELATIONS, []):
-            self.__chase_related_kinds(dep, 'data')
+            self.__chase_related_kinds(dep, self.__prefix)
 
     def build_referencing_relationships(self):
         abstract_entities = []
@@ -374,7 +382,7 @@ class ErDefinition(object):
                 for rel in r_def.get(EntityDependencies.RELATIONS, []):
                     if rel.get(EntityDependencies.IS_DEPRECATED, False):
                         continue
-                    self.__chase_referencing_relationships_in_composition(key, rel, abstract_entities, 'data')
+                    self.__chase_referencing_relationships_in_composition(key, rel, abstract_entities, self.__prefix)
 
     def __chase_abstract(self, prefix: Union[str, None], key: str, r_def: dict, abstract_entities: list):
         for rel in r_def.get(EntityDependencies.RELATIONS, []):
@@ -418,7 +426,8 @@ class ErDefinition(object):
             et = f'{f_group}{Constants.SEPARATOR_UNESCAPED}{f_entity}'
             if o_rel_def := self.__all_entity_dependencies.get(et):
                 for o_rel in o_rel_def.get(EntityDependencies.RELATIONS, []):
-                    if rel.get(EntityDependencies.IS_DEPRECATED, False):
+                    if (rel.get(EntityDependencies.IS_DEPRECATED, False) or
+                            o_rel.get(EntityDependencies.IS_DEPRECATED, False)):
                         continue
                     self.__chase_referencing_relationships_in_composition(referring, o_rel, abstract_entities,
                                                                           cumulative_name)
@@ -470,7 +479,8 @@ class ErDefinition(object):
             pfx = prefix if Constants.ANY_OBJECT in kind else self.__compose_property_name(dependency, prefix)
             self.__add_property_name_kinds(kind, dependency, pfx)
 
-    def __related_kind_from_relationship(self, relationship: dict) -> str:
+    @staticmethod
+    def __related_kind_from_relationship(relationship: dict) -> str:
         target_rel = relationship.get(EntityDependencies.TARGET_ENTITY)
         target_grp = relationship.get(EntityDependencies.TARGET_GROUP)
         if target_rel == Constants.ANY_OBJECT or target_grp == Constants.ANY_GROUP:
@@ -505,7 +515,8 @@ class ErDefinition(object):
     @staticmethod
     def __compose_property_name(rel_def: dict, prefix: str) -> str:
         name = rel_def.get(Constants.NAME, '').split('.all')[0]
-        return prefix if name in [Constants.ONE_OF, Constants.ALL_OF, 'anyOf'] else f'{prefix}.{name}'
+        prefixed_name = f'{prefix}.{name}' if prefix else name
+        return prefix if name in [Constants.ONE_OF, Constants.ALL_OF, 'anyOf'] else prefixed_name
 
     @staticmethod
     def __build_entity_name_to_version() -> dict:
@@ -536,13 +547,18 @@ class SimpleErDiagram(object):
 
     def __init__(self, data_domain: str, title: str,
                  e_r: ErDefinition, configuration: DiagramConfiguration):
+        self.records = []
+        self.__ok = e_r.is_ok()
+        if not self.__ok:
+            self.file_name = ''
+            return
+        self.__abstraction_names = list(Constants.doc_abstractions().keys())
         self.__all_entity_dependencies = EntityDependencies().ENTITY_DEPENDENCIES
         self.__configuration = configuration
         self.data_domain = data_domain
         self.title = title
         self.file_name = SimpleErDiagram.__puml_file_path(e_r, configuration)
         self.current_class = None
-        self.records = []
         self.__puml_diagram_prelude()
         self.__puml_body_new(e_r)
         self.records.extend(PumlHelper.post_lude(False))
@@ -551,19 +567,29 @@ class SimpleErDiagram(object):
     def related_entities(cls, kind: str):
         configuration = DiagramConfiguration(add_generalisations=True, show_outgoing=True, show_referred_by=False)
         e_r = ErDefinition(kind)
-        e_r.build_outgoing_relationships()
-        if configuration.add_generalisations:
-            e_r.build_abstractions()
-        return cls('', e_r.name, e_r, configuration)
+        name = ''
+        if e_r.is_ok():
+            e_r.build_outgoing_relationships()
+            name = e_r.name
+            if configuration.add_generalisations:
+                e_r.build_abstractions()
+        return cls('', name, e_r, configuration)
 
     @classmethod
     def referencing_entities(cls, kind: str):
         configuration = DiagramConfiguration(add_generalisations=True, show_outgoing=False, show_referred_by=True)
         e_r = ErDefinition(kind)
-        e_r.build_referencing_relationships()
-        if configuration.add_generalisations:
-            e_r.build_abstractions()
-        return cls('', e_r.name, e_r, configuration)
+        name = ''
+        if e_r.is_ok():
+            e_r.build_referencing_relationships()
+            name = e_r.name
+            if configuration.add_generalisations:
+                e_r.build_abstractions()
+        return cls('', name, e_r, configuration)
+
+    def is_ok(self) -> bool:
+        """This SimpleErDiagram is ready for use or not"""
+        return self.__ok
 
     @staticmethod
     def __puml_file_path(e_r, configuration):
@@ -622,7 +648,7 @@ class SimpleErDiagram(object):
 
     def __outgoing_relationships(self, main_name: str, e_r: ErDefinition):
         for kind, properties in e_r.get_outgoing_relationships().items():
-            class_def, name = PumlHelper.class_definition_from_kind(kind)
+            class_def, _ = PumlHelper.class_definition_from_kind(kind)
             if class_def not in self.records:
                 self.records.append(class_def)
             PumlHelper.relationships_from_properties(main_name, kind, properties, self.records)
@@ -636,7 +662,7 @@ class SimpleErDiagram(object):
             self.records.extend(['}', f'"{et}" .up.> "Reference Data Relationships"'])
 
     def __referencing_relationships(self, main_name: str, e_r: ErDefinition):
-        class_def, name = PumlHelper.class_definition_from_kind(e_r.kind)
+        class_def, _ = PumlHelper.class_definition_from_kind(e_r.kind)
         if class_def not in self.records:
             self.records.append(class_def)
         abstract_refs, kind_refs = self.__consolidate_referencing_relationships(e_r)
@@ -653,15 +679,30 @@ class SimpleErDiagram(object):
                     package_code = ''.join(part.title() for part in last_group.split('-'))
                     packages.append(package_code)
                     self.records.extend([f'package "{last_group} Entities" as {package_code} <<frame>>', '{'])
-                class_def, name = PumlHelper.class_definition_from_kind(kind)
+                class_def, _ = PumlHelper.class_definition_from_kind(kind)
                 self.records.append(class_def + ' {')
-                self.records.extend(kcp.properties)
+                self.__add_property_references(kcp)
                 self.records.append('}')
         if packages:
             self.records.append('}')
         for package in packages:
             rel = PumlHelper.puml_relation(package, main_name, ' ', direction=direction)
             self.records.append(rel)
+
+    def __add_property_references(self, kcp: KindClassWithProperties):
+        if kcp.group_type == Constants.ABSTRACT and kcp.name in self.__abstraction_names:
+            short_list = []
+            ncn = f'All Entities including {kcp.name}'
+            for prp in kcp.properties:
+                cn = prp.split()[0]
+                n_prp = prp.replace(cn, ncn)
+                if n_prp not in short_list:
+                    short_list.append(n_prp)
+                else:
+                    break
+            self.records.extend(short_list)
+        else:
+            self.records.extend(kcp.properties)
 
     def __consolidate_referencing_relationships(self, e_r: ErDefinition) -> Tuple[dict, dict]:
         abstract_refs = {}
@@ -699,12 +740,12 @@ class SimpleErDiagram(object):
         return self.__file_path('png')
 
     def __file_path(self, extension: str) -> str:
-        return f'{self.file_name}.{extension}'
+        return f'{self.file_name}.{extension}' if self.file_name else ''
 
     def save_puml(self):
-        path = self.puml_path()
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        PumlHelper.save_and_generate_png(path, self.records)
+        if path := self.puml_path():
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            PumlHelper.save_and_generate_png(path, self.records)
 
     @property
     def configuration(self) -> DiagramConfiguration:

@@ -156,7 +156,7 @@ class OsduSchemaComposer(object):
         self.__save_type_repo()
         if arguments.orphans:
             self.__check_for_orphans()
-        ChangeReport(self.entity_dependencies, self.__force)
+        ChangeReport(self.entity_dependencies)
         if not arguments.speculative:
             EntityDependencies.report_non_approved_schemas(Progress.increment_schemas)
         Logger.report()
@@ -531,7 +531,8 @@ class OsduSchemaComposer(object):
             e_name = Constants.ANY_ENTITY_PATTERN
         else:
             e_name = self.entity_info.entity_type
-        return f'{Constants.SRN_NAMESPACE_PREFIX_P}:{self.entity_info.group_type}{Constants.SLASH_SEPARATOR}{e_name}:{Constants.ANY_PATTERN}$'
+        return (f'{Constants.SRN_NAMESPACE_PREFIX_P}:'
+                f'{self.entity_info.group_type}{Constants.SLASH_SEPARATOR}{e_name}:{Constants.ANY_PATTERN}$')
 
     def __set_id_example(self):
         # deterministic guid
@@ -888,12 +889,7 @@ class OsduSchemaComposer(object):
             self.__customize_manifest_component_headers()
             self.__add_resources()
             self.__add_common_resources()
-            if group_type == 'work-product':
-                self.__customize_work_product()
-            elif group_type == 'work-product-component':
-                self.__customize_work_product_component()
-            elif group_type == 'dataset':
-                self.__customize_dataset()
+            self.__customize_generic(group_type)
             self.__set_alternative_surrogate_key_pattern(self.schema)
             pattern = self.schema[Constants.PROPERTIES][Constants.SYS_ID][Constants.PATTERN]
             pattern = pattern.replace(self.entity_info.entity_type, Constants.ANY_ENTITY_PATTERN)
@@ -916,26 +912,18 @@ class OsduSchemaComposer(object):
             folder,
         ]
 
-    def __customize_dataset(self):
+    def __customize_generic(self, group_type: str):
         wp_path = self.__authoring_folder_path('abstract')
-        candidate = Utility.find_file('AbstractDataset.1.0.0.json', directory_parts=wp_path)
-        if candidate is not None:
-            wp = Utility.load_json(candidate)
-            self.__copy_properties_block(wp)
-
-    def __customize_work_product_component(self):
-        wp_path = self.__authoring_folder_path('abstract')
-        candidate = Utility.find_file('AbstractWPCGroupType.1.0.0.json', directory_parts=wp_path)
-        if candidate is not None:
-            wp = Utility.load_json(candidate)
-            self.__copy_properties_block(wp)
-
-    def __customize_work_product(self):
-        wp_path = self.__authoring_folder_path('work-product')
-        candidates = sorted(Utility.find_files(wp_path, Constants.SCHEMA_ROOT), reverse=True)
-        if len(candidates) > 0:
-            wp = Utility.load_json(candidates[0])
-            self.__copy_properties_block(wp)
+        wps = ['AbstractWPCGroupType.1.0.0.json', 'AbstractWorkProductComponent.1.0.0.json']
+        lup = {Constants.MASTER_DATA_GROUP_TYPE: ['AbstractMaster.1.0.0.json'],
+               Constants.REFERENCE_DATA_GROUP_TYPE: ['AbstractReferenceType.1.0.0.json'],
+               Constants.WPC_GROUP_TYPE: wps,
+               Constants.DATASET_DATA_GROUP_TYPE: ['AbstractDataset.1.0.0.json'],
+               Constants.WP_GROUP_TYPE: wps}
+        for fragment in lup.get(group_type, []):
+            if candidate := Utility.find_file(fragment, directory_parts=wp_path):
+                wp = Utility.load_json(candidate)
+                self.__copy_properties_block(wp)
 
     @staticmethod
     def __set_alternative_surrogate_key_pattern(schema):
@@ -982,8 +970,9 @@ class OsduSchemaComposer(object):
         ei.major_version = '1'
         ei.minor_version = '0'
         ei.patch_version = '0'
-        ei.description = f'An auto-generated placeholder schema representing {ei.group_type} group-type records in data loading/ingestion/creation manifests. Do not use this kind for actual records.'
-
+        ei.description = (f'An auto-generated placeholder schema representing {ei.group_type}'
+                          f' group-type records in data loading/ingestion/creation manifests. '
+                          f'Do not use this kind for actual records.')
         return ei
 
     @staticmethod
@@ -1016,9 +1005,9 @@ class OsduSchemaComposer(object):
         ref_value_types = [
             fn
             for fn, dep in self.entity_dependencies.items()
-            if dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE
-               and self.__is_reference_data_type(dep)
-               and self.__is_highest_version_in_major(dep, fn)  # only use the latest major semantic version
+            if (dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE and
+                self.__is_reference_data_type(dep) and
+                self.__is_highest_version_in_major(dep, fn))  # only use the latest major semantic version
         ]
         increment = self.__nof_schemas / (5 * len(ref_value_types))
         ref_value_types = sorted(ref_value_types)  # deterministic start sequence

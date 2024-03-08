@@ -597,6 +597,8 @@ class Constants(object):
     def doc_abstractions() -> dict:
         abstractions = copy.deepcopy(Constants.ABSTRACTIONS)
         abstractions['AbstractMaster'] = 'MasterData'
+        abstractions['AbstractWorkProductComponent'] = 'WorkProductComponent'
+        abstractions['AbstractCommonResources'] = 'CommonResources'
         return abstractions
 
     @staticmethod
@@ -613,10 +615,12 @@ class Constants(object):
                                                                              Constants.WPC_GROUP_TYPE]]
 
     @staticmethod
-    def is_generic_entity_type(kind_of_entity_name: str) -> bool:
-        if ':' in kind_of_entity_name:
-            entity_name = Constants.kind_to_entity_name(kind_of_entity_name)
-            return entity_name in Constants.generic_group_type_entity_names()
+    def is_generic_entity_type(kind_or_entity_name: str) -> bool:
+        if ':' in kind_or_entity_name:
+            entity_name = Constants.kind_to_entity_name(kind_or_entity_name)
+        else:
+            entity_name = Constants.entity_name_from_entity_version(kind_or_entity_name)
+        return entity_name in Constants.generic_group_type_entity_names()
 
     @staticmethod
     def get_proposal_path(path: str) -> Union[str, None]:
