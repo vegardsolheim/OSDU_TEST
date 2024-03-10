@@ -25,7 +25,7 @@ skinparam class {
 package "AbstractCollaborationLifecycleEvent Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractCollaborationLifecycleEvent</size>" as AbstractCollaborationLifecycleEvent <<abstract>>
-class "AnyGroupTypeObject" <<any-group-type>>
-"AbstractCollaborationLifecycleEvent" --> "*" "AnyGroupTypeObject" : "Resources[]\nWIPResources[]"
+class "CollaborationProjectCollection" <<work-product-component>>
+"AbstractCollaborationLifecycleEvent" --> "1" "CollaborationProjectCollection" : "ResourceCollectionID\nWIPResourceCollectionID"
 }
 @enduml

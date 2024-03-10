@@ -183,6 +183,7 @@ abstract "AbstractWPCGroupType" <<Abstraction>> {
 Activity  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 AquiferInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 CementJob  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+CollaborationProjectCollection  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ColumnBasedTable  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 DataQuality  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 Document  →  TechnicalAssurances[].TechnicalAssuranceTypeID

@@ -33,6 +33,7 @@ abstract "AbstractWorkProductComponent" <<abstract>> {
 Activity  →  LineageAssertions[].LineageRelationshipType
 AquiferInterpretation  →  LineageAssertions[].LineageRelationshipType
 CementJob  →  LineageAssertions[].LineageRelationshipType
+CollaborationProjectCollection  →  LineageAssertions[].LineageRelationshipType
 ColumnBasedTable  →  LineageAssertions[].LineageRelationshipType
 DataQuality  →  LineageAssertions[].LineageRelationshipType
 Document  →  LineageAssertions[].LineageRelationshipType

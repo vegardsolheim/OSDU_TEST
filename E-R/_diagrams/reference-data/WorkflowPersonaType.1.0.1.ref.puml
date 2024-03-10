@@ -399,6 +399,11 @@ CementJob  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 CementJob  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
 CementJob  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 CementJob  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
+CollaborationProjectCollection  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+CollaborationProjectCollection  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
+CollaborationProjectCollection  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID
+CollaborationProjectCollection  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+CollaborationProjectCollection  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID
 ColumnBasedTable  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 ColumnBasedTable  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID
 ColumnBasedTable  →  TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID

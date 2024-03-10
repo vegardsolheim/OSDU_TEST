@@ -33,6 +33,7 @@ abstract "AbstractWPCGroupType" <<Abstraction>> {
 Activity  →  Artefacts[].RoleID
 AquiferInterpretation  →  Artefacts[].RoleID
 CementJob  →  Artefacts[].RoleID
+CollaborationProjectCollection  →  Artefacts[].RoleID
 ColumnBasedTable  →  Artefacts[].RoleID
 DataQuality  →  Artefacts[].RoleID
 Document  →  Artefacts[].RoleID

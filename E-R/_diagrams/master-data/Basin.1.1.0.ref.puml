@@ -101,6 +101,7 @@ abstract "AbstractWorkProductComponent" <<abstract>> {
 Activity  →  GeoContexts[].BasinID
 AquiferInterpretation  →  GeoContexts[].BasinID
 CementJob  →  GeoContexts[].BasinID
+CollaborationProjectCollection  →  GeoContexts[].BasinID
 ColumnBasedTable  →  GeoContexts[].BasinID
 DataQuality  →  GeoContexts[].BasinID
 Document  →  GeoContexts[].BasinID

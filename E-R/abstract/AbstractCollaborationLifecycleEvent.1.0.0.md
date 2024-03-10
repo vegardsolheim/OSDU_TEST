@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # AbstractCollaborationLifecycleEvent [Status: Pending]
-Enter a meaningful description for AbstractCollaborationLifecycleEvent.
+An event in the lifecycle of a CollaborationProject containing references to the CollaborationProjectCollections involved at the time of the event.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractCollaborationLifecycleEvent:1.0.0`
 * Schema status: DEVELOPMENT
 * First deployed with milestone M23.1, tag v0.26.1
@@ -53,8 +53,8 @@ Enter a meaningful description for AbstractCollaborationLifecycleEvent.
 |Name| |string|optional|Name|A user-given event name.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |DateTime| |string|optional|Date and Time|The date and time of the event.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |Remark| |string|optional|Remark|A user defined remark associated with this event.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|Resources[]| |string|optional|Resources|List of System of Record Resources loaded or referenced by publishing WIP.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|WIPResources[]| |string|optional|WIP Resources|List of WIP resources published.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|ResourceCollectionID<br> &rarr; [CollaborationProjectCollection](../work-product-component/CollaborationProjectCollection.1.0.0.md)| |string|optional|Resource Collection ID|The relationship to a CollaborationProjectCollection containing the System of Record resources used by the project.|<code>^[\w\-\.]+:work-product-component\-\-CollaborationProjectCollection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CollaborationProjectCollection](../work-product-component/CollaborationProjectCollection.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|WIPResourceCollectionID<br> &rarr; [CollaborationProjectCollection](../work-product-component/CollaborationProjectCollection.1.0.0.md)| |string|optional|WIP Resource Collection ID|The relationship to a CollaborationProjectCollection containing the Work in Progress resources published in the context of the project.|<code>^[\w\-\.]+:work-product-component\-\-CollaborationProjectCollection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CollaborationProjectCollection](../work-product-component/CollaborationProjectCollection.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -91,5 +91,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 # Copyright Notice
-_**Copyright 2023, The Open Group**_ <br/>
+_**Copyright 2024, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

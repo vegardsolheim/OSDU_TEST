@@ -176,29 +176,21 @@
               "description": "Human-readable project description.",
               "example": "Find all the hydrocarbons on the moon"
             },
-            "Resources": {
-              "type": "array",
-              "title": "Resources",
+            "TrustedCollectionID": {
+              "type": "string",
+              "title": "Trusted Collection ID",
               "description": "Data Platform System of Record trusted (input) resources that make up the Collaboration Project Data Collection.",
-              "example": [
-                "namespace:work-product-component--SeismicHorizon:a7a81843-9bea-5ce4-913c-f67e4ea154ff:321",
-                "namespace:master-data--Well:6c60ceb0-3521-57b7-9bd8-e1d7c9f66230:432",
-                "namespace:master-data--Wellbore:c7c421a7-f496-5aef-8093-298c32bfdea9:543",
-                "namespace:master-data--WellboreOpening:0e3c8b85-f442-5239-89ad-9d933a1c562e:654",
-                "namespace:master-data--Basin:SomeUniqueBasinID:765",
-                "namespace:master-data--Field:SomeUniqueFieldID:876",
-                "namespace:master-data--Play:SomeUniquePlayID:987",
-                "namespace:master-data--Prospect:SomeUniqueProspectID:123"
-              ],
-              "items": {
-                "type": "string",
-                "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                "x-osdu-relationship": []
-              }
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-CollaborationProjectCollection:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "work-product-component",
+                  "EntityType": "CollaborationProjectCollection"
+                }
+              ]
             },
             "LifecycleEvents": {
               "type": "array",
-              "title": "LifecycleEvents",
+              "title": "Lifecycle Events",
               "description": "Recorded lifecycle events, like lifecycle status transitions and publish WIP events.",
               "x-osdu-indexing": {
                 "type": "nested"

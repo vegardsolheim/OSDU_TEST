@@ -364,17 +364,17 @@
     "kind": "osdu:wks:AbstractCollaborationLifecycleEvent:1.0.0",
     "relations": [
       {
-        "cardinality": "*",
-        "name": "Resources[]",
-        "targetEntity": "AnyObject",
-        "targetGroup": "any-group-type",
+        "cardinality": "1",
+        "name": "ResourceCollectionID",
+        "targetEntity": "CollaborationProjectCollection",
+        "targetGroup": "work-product-component",
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "WIPResources[]",
-        "targetEntity": "AnyObject",
-        "targetGroup": "any-group-type",
+        "cardinality": "1",
+        "name": "WIPResourceCollectionID",
+        "targetEntity": "CollaborationProjectCollection",
+        "targetGroup": "work-product-component",
         "type": "relation"
       }
     ]
@@ -8046,10 +8046,10 @@
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "Resources[]",
-        "targetEntity": "AnyObject",
-        "targetGroup": "any-group-type",
+        "cardinality": "1",
+        "name": "TrustedCollectionID",
+        "targetEntity": "CollaborationProjectCollection",
+        "targetGroup": "work-product-component",
         "type": "relation"
       },
       {
@@ -33827,6 +33827,44 @@
       }
     ],
     "superseded_by_latest": "work-product-component--CementJob.1.1.0"
+  },
+  "work-product-component--CollaborationProjectCollection.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0"
+    ],
+    "entity_name": "CollaborationProjectCollection",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--CollaborationProjectCollection:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "ResourceIDs[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "any-group-type",
+        "type": "relation"
+      }
+    ]
   },
   "work-product-component--ColumnBasedTable.1.0.0": {
     "dependencies": [

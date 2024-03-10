@@ -702,6 +702,8 @@ AquiferInterpretation  →  NameAliases[].DefinitionOrganisationID
 AquiferInterpretation  →  TechnicalAssurances[].Reviewers[].OrganisationID
 CementJob  →  NameAliases[].DefinitionOrganisationID
 CementJob  →  TechnicalAssurances[].Reviewers[].OrganisationID
+CollaborationProjectCollection  →  NameAliases[].DefinitionOrganisationID
+CollaborationProjectCollection  →  TechnicalAssurances[].Reviewers[].OrganisationID
 ColumnBasedTable  →  NameAliases[].DefinitionOrganisationID
 ColumnBasedTable  →  TechnicalAssurances[].Reviewers[].OrganisationID
 DataQuality  →  NameAliases[].DefinitionOrganisationID

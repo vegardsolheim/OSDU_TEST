@@ -170,6 +170,8 @@ AquiferInterpretation  →  TechnicalAssurances[].AcceptableUsage[].DataQualityI
 AquiferInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 CementJob  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 CementJob  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
+CollaborationProjectCollection  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
+CollaborationProjectCollection  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 ColumnBasedTable  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID
 ColumnBasedTable  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 DataQuality  →  TechnicalAssurances[].AcceptableUsage[].DataQualityID

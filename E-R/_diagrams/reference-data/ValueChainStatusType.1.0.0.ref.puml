@@ -170,6 +170,8 @@ AquiferInterpretation  →  TechnicalAssurances[].AcceptableUsage[].ValueChainSt
 AquiferInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 CementJob  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 CementJob  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
+CollaborationProjectCollection  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
+CollaborationProjectCollection  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 ColumnBasedTable  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID
 ColumnBasedTable  →  TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID
 DataQuality  →  TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID

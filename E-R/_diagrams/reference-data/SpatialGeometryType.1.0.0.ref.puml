@@ -125,6 +125,8 @@ AquiferInterpretation  →  SpatialArea.SpatialGeometryTypeID
 AquiferInterpretation  →  SpatialPoint.SpatialGeometryTypeID
 CementJob  →  SpatialArea.SpatialGeometryTypeID
 CementJob  →  SpatialPoint.SpatialGeometryTypeID
+CollaborationProjectCollection  →  SpatialArea.SpatialGeometryTypeID
+CollaborationProjectCollection  →  SpatialPoint.SpatialGeometryTypeID
 ColumnBasedTable  →  SpatialArea.SpatialGeometryTypeID
 ColumnBasedTable  →  SpatialPoint.SpatialGeometryTypeID
 DataQuality  →  SpatialArea.SpatialGeometryTypeID

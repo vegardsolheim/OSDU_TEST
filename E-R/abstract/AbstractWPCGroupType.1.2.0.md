@@ -108,6 +108,7 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [AquiferInterpretation.1.2.0](../work-product-component/AquiferInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | allOf | one |  |
 | Included by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | allOf | one |  |
+| Included by | [CollaborationProjectCollection.1.0.0](../work-product-component/CollaborationProjectCollection.1.0.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTable.1.2.0](../work-product-component/ColumnBasedTable.1.2.0.md) | allOf | one |  |
 | Included by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | allOf | one |  |
 | Included by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | allOf | one |  |

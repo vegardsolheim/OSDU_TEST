@@ -264,6 +264,10 @@ CementJob  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 CementJob  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 CementJob  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
 CementJob  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+CollaborationProjectCollection  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+CollaborationProjectCollection  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+CollaborationProjectCollection  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+CollaborationProjectCollection  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 ColumnBasedTable  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 ColumnBasedTable  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 ColumnBasedTable  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID

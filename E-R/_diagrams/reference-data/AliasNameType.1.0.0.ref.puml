@@ -548,6 +548,7 @@ abstract "AbstractWPCGroupType" <<Abstraction>> {
 Activity  →  NameAliases[].AliasNameTypeID
 AquiferInterpretation  →  NameAliases[].AliasNameTypeID
 CementJob  →  NameAliases[].AliasNameTypeID
+CollaborationProjectCollection  →  NameAliases[].AliasNameTypeID
 ColumnBasedTable  →  NameAliases[].AliasNameTypeID
 DataQuality  →  NameAliases[].AliasNameTypeID
 Document  →  NameAliases[].AliasNameTypeID

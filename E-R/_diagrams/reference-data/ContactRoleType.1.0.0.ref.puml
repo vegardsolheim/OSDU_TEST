@@ -121,6 +121,7 @@ abstract "AbstractWPCGroupType" <<Abstraction>> {
 Activity  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 AquiferInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 CementJob  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+CollaborationProjectCollection  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ColumnBasedTable  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 DataQuality  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 Document  →  TechnicalAssurances[].Reviewers[].RoleTypeID

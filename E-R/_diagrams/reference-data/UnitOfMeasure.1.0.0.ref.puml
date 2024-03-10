@@ -232,6 +232,8 @@ AquiferInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 AquiferInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 CementJob  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 CementJob  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+CollaborationProjectCollection  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+CollaborationProjectCollection  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 ColumnBasedTable  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 ColumnBasedTable  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 DataQuality  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
