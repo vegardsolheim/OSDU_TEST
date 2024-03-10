@@ -40,6 +40,7 @@ class PumlHelper(object):
                  '    BackgroundColor<<abstract>> #97ccf6',
                  '    BackgroundColor<<dataset>> #ddddff',
                  '    BackgroundColor<<reference-data>> #79dfdf',
+                 '    BackgroundColor<<any-group-type>> #ddffee',
                  '    BackgroundColor<<Abstraction>> #97ccf6',
                  '    BackgroundColor<<error>> Red']
         for abstraction in Constants.doc_abstractions().values():
@@ -130,10 +131,11 @@ class PumlHelper(object):
         return f'{c_type} "{entity}" <<{stereotype}>>', entity
 
     @staticmethod
-    def create_reference_relationship_list(property_to_kind: dict) -> list:
+    def create_reference_relationship_list(property_to_kind: dict, all_reference_data: bool) -> list:
         lines = []
         for name in sorted(property_to_kind.keys()):
-            if not PumlHelper.is_abstract_reference_data_relationship(name):
+            if (all_reference_data or
+                    not PumlHelper.is_abstract_reference_data_relationship(name)):
                 lines.extend(f'{name}{PumlHelper.ARROW}{kind}' for kind in sorted(property_to_kind[name]))
         result = PumlHelper.prettify_reference_data_list(lines)
         return result
@@ -352,7 +354,8 @@ class ErDefinition(object):
                     self.__main_group_type = self.__main_entity_dep.get(EntityDependencies.ENTITY_GROUP)
                     self.__main_entity_type = self.__name
                     self.__file_name = entity.split(Constants.SEPARATOR_UNESCAPED)[-1]
-                    self.__prefix = '' if self.kind.startswith(Constants.MANIFEST_KIND) else Constants.SYS_DATA
+                    self.__prefix = '' if self.__main_group_type in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES \
+                        else Constants.SYS_DATA
                     break
         self.__abstractions = {}
         self.__out_going_kinds = {}
@@ -693,8 +696,10 @@ class SimpleErDiagram(object):
     def __get_abstract_sections(generated_json_path: str, md_path: str) -> list[str]:
         key = Constants.path_to_entity_dependency_key(generated_json_path)
         lines = []
-        abstractions = EntityDependencies.ENTITY_DEPENDENCIES.get(key, {}).get(EntityDependencies.ED_DEPENDENCIES, [])
-        if abstractions:
+        dep_info = EntityDependencies.ENTITY_DEPENDENCIES.get(key, {})
+        abstractions = dep_info.get(EntityDependencies.ED_DEPENDENCIES, [])
+        group_type = dep_info.get(EntityDependencies.ENTITY_GROUP, Constants.ABSTRACT)
+        if group_type not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
             sp = Constants.kind_to_entity_dependency_key(
                 Constants.SYSTEM_PROPERTIES_KIND_SCHEMA).split(Constants.SEPARATOR_UNESCAPED)[-1]
             abstractions = [sp, *abstractions]
@@ -752,6 +757,7 @@ class SimpleErDiagram(object):
             PumlHelper.abstractions(main_name, kind, name, self.records)
 
     def __outgoing_relationships(self, main_name: str, e_r: ErDefinition):
+        all_reference_data = e_r.main_group_type == Constants.ABSTRACT
         for kind, properties in e_r.get_outgoing_relationships().items():
             class_def, _ = PumlHelper.class_definition_from_kind(kind)
             if class_def not in self.records:
@@ -759,7 +765,7 @@ class SimpleErDiagram(object):
             PumlHelper.relationships_from_properties(main_name, kind, properties, self.records)
 
         if ref_data := PumlHelper.create_reference_relationship_list(
-                e_r.get_outgoing_reference_data_relationships_by_property_path()):
+                e_r.get_outgoing_reference_data_relationships_by_property_path(), all_reference_data):
             self.records.extend(['', 'class "Reference Data Relationships" <<reference-data>> {'])
             self.records.extend(ref_data)
             et = e_r.name

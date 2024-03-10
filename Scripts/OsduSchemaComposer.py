@@ -156,7 +156,7 @@ class OsduSchemaComposer(object):
         self.__save_type_repo()
         if arguments.orphans:
             self.__check_for_orphans()
-        ChangeReport(self.entity_dependencies)
+        ChangeReport(self.entity_dependencies, self.__force)
         if not arguments.speculative:
             EntityDependencies.report_non_approved_schemas(Progress.increment_schemas)
         Logger.report()
