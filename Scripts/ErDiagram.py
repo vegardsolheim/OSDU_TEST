@@ -2,7 +2,7 @@ import os
 import re
 import pathlib
 import subprocess
-from typing import Tuple, Union
+from typing import Tuple, Union, Callable
 
 from Scripts.Logger import FatalOsduComposerException, Logger
 from Scripts.Constants import Constants
@@ -12,26 +12,43 @@ from Scripts.EntityInfo import EntityInfo
 
 
 class PumlHelper(object):
+    ARROW = ' → '
     __LEGEND = 'Legend'
+    __IS_ABSTRACT_REFERENCE_DATA_RELATIONSHIP = None
 
     @staticmethod
-    def colors() -> list:
+    def set_is_abstract_reference_data_relationship(method: Callable[[str], bool]):
+        """Dependency injection: register the callback to figure out whether a
+        property is part of an inherited schema fragment."""
+        PumlHelper.__IS_ABSTRACT_REFERENCE_DATA_RELATIONSHIP = method
+
+    @staticmethod
+    def is_abstract_reference_data_relationship(property_name: str) -> bool:
+        """Invoke the injected method to check whether a
+        property is part of an inherited schema fragment.
+        :return True if it can be omitted from the outgoing relationship E-R diagram"""
+        if PumlHelper.__IS_ABSTRACT_REFERENCE_DATA_RELATIONSHIP:
+            return PumlHelper.__IS_ABSTRACT_REFERENCE_DATA_RELATIONSHIP(property_name)
+        return False
+
+    @staticmethod
+    def colors() -> list[str]:
         lines = ['    ArrowColor Black',
                  '    BorderColor Black',
-                 '    BackgroundColor<<master-data>> LightSalmon',
-                 '    BackgroundColor<<work-product-component>> Gold',
-                 '    BackgroundColor<<abstract>> LightSteelBlue',
-                 '    BackgroundColor<<dataset>> Ivory',
-                 '    BackgroundColor<<reference-data>> Turquoise',
-                 '    BackgroundColor<<Abstraction>> LightSkyBlue',
+                 '    BackgroundColor<<master-data>> #ffa080',
+                 '    BackgroundColor<<work-product-component>> #f9d949',
+                 '    BackgroundColor<<abstract>> #97ccf6',
+                 '    BackgroundColor<<dataset>> #ddddff',
+                 '    BackgroundColor<<reference-data>> #79dfdf',
+                 '    BackgroundColor<<Abstraction>> #97ccf6',
                  '    BackgroundColor<<error>> Red']
         for abstraction in Constants.doc_abstractions().values():
             if abstraction == Constants.DATASET_DATA_GROUP_TYPE.title():  # this overrides the dataset colour
                 continue
-            line = f'    BackgroundColor<<{abstraction}>> LightSkyBlue'
+            line = f'    BackgroundColor<<{abstraction}>> #97ccf6'
             if line not in lines:
                 lines.append(line)
-        lines.extend(['    BackgroundColor<<nested array>> WhiteSmoke', '    BackgroundColor<<nested>> WhiteSmoke'])
+        lines.extend(['    BackgroundColor<<nested array>> #f1f1f1', '    BackgroundColor<<nested>> #f1f1f1'])
         return lines
 
     @staticmethod
@@ -48,22 +65,23 @@ class PumlHelper(object):
 
     @staticmethod
     def post_lude(add_legend=True) -> list:
-        legend = ['package "Legend"  <<rectangle>> #EEEEEE {',
+        legend = ['package "Legend"  <<rectangle>> #ffffff {',
                   '   abstract class "Super Type" <<Abstraction>>',
                   '   class MasterDataEntity <<master-data>>',
                   '   class WorkProductComponent <<work-product-component>>',
+#                  '   class ReferenceEntity <<reference-data>>',
                   '   abstract class AbstractEntity <<nested>>',
                   '   "Super Type" <|-- MasterDataEntity',
-                  '   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\n'
-                  'AbstractEntity or nested object',
-                  '   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\n'
-                  'AbstractEntities or nested objects',
+                  '   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\\nis composed of one\\n'
+                  'AbstractEntity or\\n nested object',
+                  '   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\\nis composed of many\\n'
+                  'AbstractEntities or\\n nested objects',
                   '   MasterDataEntity "1" <-- WorkProductComponent : Relationship\\nto one',
                   '   class UnspecifiedEntity <<any-group-type>>',
                   '   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\\nto many',
                   '   class Dataset <<dataset>>',
-                  '   WorkProductComponent --> "*" Dataset: Datasets[]\nArtefacts[]'
-                  '   class ReferenceEntity << reference-data >>',
+                  '   WorkProductComponent --> "*" Dataset: Datasets[]\\nArtefacts[]',
+                  '   class ReferenceEntity <<reference-data>>',
                   '   WorkProductComponent --> "1" ReferenceEntity: Named relationship\\nto one',
                   '}'] if add_legend else []
         return [
@@ -113,10 +131,11 @@ class PumlHelper(object):
 
     @staticmethod
     def create_reference_relationship_list(property_to_kind: dict) -> list:
-        arrow = ' → '
+        arrow = PumlHelper.ARROW
         lines = []
         for name in sorted(property_to_kind.keys()):
-            lines.extend(f'{name}{arrow}{kind}' for kind in sorted(property_to_kind[name]))
+            if not PumlHelper.is_abstract_reference_data_relationship(name):
+                lines.extend(f'{name}{arrow}{kind}' for kind in sorted(property_to_kind[name]))
         lines = sorted(lines)
         previous = ''
         result = []
@@ -139,7 +158,8 @@ class PumlHelper(object):
     @staticmethod
     def swap_dots_remove_version_no(name: str) -> str:
         parts = name.split('.')
-        return '·'.join(parts[:len(parts) - 3]) if len(parts) >= 4 else '·'.join(parts)
+        # return '·'.join(parts[:len(parts) - 3]) if len(parts) >= 4 else '·'.join(parts)
+        return '·'.join(parts)
 
     @staticmethod
     def puml_relation(entity, relation, name, cardinality=None, rel_type=None, direction='') -> str:
@@ -275,10 +295,14 @@ class KindClassWithProperties(object):
 
 
 class DiagramConfiguration(object):
-    def __init__(self, add_generalisations: bool, show_outgoing: bool, show_referred_by: bool):
+    def __init__(self, add_generalisations=False,
+                 show_outgoing=False,
+                 show_referred_by=False,
+                 show_only_reference_data_relations=False):
         self.__add_generalisations = add_generalisations
         self.__show_outgoing = show_outgoing
         self.__show_referred_by = show_referred_by
+        self.__show_only_reference_data_relations = show_only_reference_data_relations
 
     @property
     def add_generalisations(self) -> bool:
@@ -291,6 +315,10 @@ class DiagramConfiguration(object):
     @property
     def show_referred_by(self) -> bool:
         return self.__show_referred_by
+
+    @property
+    def show_only_reference_data_relations(self) -> bool:
+        return self.__show_only_reference_data_relations
 
 
 class ErDefinition(object):
@@ -310,9 +338,10 @@ class ErDefinition(object):
         self.__main_group_type = None
         self.__file_name = None
         self.__prefix = ''
+        self.__reference_data_properties = []
         for entity, dep in self.__all_entity_dependencies.items():
             if e_kind := dep.get(Constants.SYS_KIND):
-                if e_kind == kind:
+                if self.__does_kind_match(e_kind, kind):
                     ei = EntityInfo.from_kind(kind)
                     self.__main_entity_dep = dep
                     self.__main_entity_kind = kind
@@ -326,6 +355,12 @@ class ErDefinition(object):
         self.__out_going_kinds = {}
         self.__referencing_abstracts = {}
         self.__referencing_kinds = {}
+
+    @staticmethod
+    def __does_kind_match(kind_in_er: str, desired_kind: str) -> bool:
+        return (kind_in_er == desired_kind or
+                (desired_kind == 'osdu:wks:AbstractSystemProperties:1.0.0' and
+                 kind_in_er == 'schema-namespace:source-context:entity-type:0.0.0'))
 
     def is_ok(self) -> bool:
         return self.__main_entity_kind is not None
@@ -383,6 +418,13 @@ class ErDefinition(object):
                     if rel.get(EntityDependencies.IS_DEPRECATED, False):
                         continue
                     self.__chase_referencing_relationships_in_composition(key, rel, abstract_entities, self.__prefix)
+
+    def set_abstract_reference_value_list(self, reference_data_properties: list[str]):
+        self.__reference_data_properties = reference_data_properties
+
+    @property
+    def get_abstract_reference_value_list(self) -> list[str]:
+        return self.__reference_data_properties
 
     def __chase_abstract(self, prefix: Union[str, None], key: str, r_def: dict, abstract_entities: list):
         for rel in r_def.get(EntityDependencies.RELATIONS, []):
@@ -587,19 +629,41 @@ class SimpleErDiagram(object):
                 e_r.build_abstractions()
         return cls('', name, e_r, configuration)
 
+    @classmethod
+    def schema_fragments(cls, kind: str, fragment_relations: dict[str, set[str], ]):
+        configuration = DiagramConfiguration(show_only_reference_data_relations=True)
+        e_r = ErDefinition(kind)
+        name = ''
+        if e_r.is_ok():
+            reference_data_properties = []
+            for key in sorted(fragment_relations.keys()):
+                reference_data = []
+                for rel in sorted(fragment_relations[key]):
+                    if rel.startswith(Constants.REFERENCE_DATA_GROUP_TYPE):
+                        reference_data.append(rel)
+                if reference_data:
+                    for item in reference_data:
+                        reference_data_properties.append(f'{key}{PumlHelper.ARROW}{item}')
+            e_r.set_abstract_reference_value_list(reference_data_properties)
+        return cls('', kind, e_r, configuration)
+
     def is_ok(self) -> bool:
         """This SimpleErDiagram is ready for use or not"""
         return self.__ok
 
     @staticmethod
     def __puml_file_path(e_r, configuration):
-        base_file_name = f'{e_r.base_file_name}' if configuration.show_outgoing else \
-            f'{e_r.base_file_name}.ref'
+        base_file_name = f'{e_r.base_file_name}.ref' if configuration.show_referred_by else \
+            f'{e_r.base_file_name}'
+        folder = Constants.FRAGMENT_RELATIONS if configuration.show_only_reference_data_relations \
+            else e_r.main_group_type
         return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DIAGRAMS_FOLDER,
-                            e_r.main_group_type, base_file_name)
+                            folder, base_file_name)
 
     @staticmethod
-    def get_image_references(title: str, generated_json_path: str, md_path: str) -> list:
+    def get_image_references(title: str, generated_json_path: str, md_path: str) -> list[list[str]]:
+        """Given a title string, generated_json_path (schema), and the md_path to create relative posix paths,
+        :return a list of sections of markdown expressions to include the pictures"""
         lines = []
         path = Utility.get_target_path(generated_json_path, Constants.ER_FOLDER[0], Constants.DIAGRAMS_FOLDER)
         for title_fmt, ext in SimpleErDiagram.__DIAGRAMS.items():
@@ -607,7 +671,11 @@ class SimpleErDiagram(object):
             if os.path.exists(png_path):
                 rel_path = pathlib.Path(os.path.relpath(png_path, os.path.dirname(md_path))).as_posix()
                 hdr = title_fmt.format(title)
-                lines.append(['', f'## {hdr}', '', f'![{title}]({rel_path})', ''])
+                section = ['', f'## {hdr}', '']
+                if not ext:  # reference value table only for outgoing relationships
+                    section.extend(SimpleErDiagram.__get_abstract_sections(generated_json_path, md_path))
+                section.extend([f'![{title}]({rel_path})', ''])
+                lines.append(section)
         if lines:
             png_path = PumlHelper.legend_png_path().replace('.puml', '.png')
             if not os.path.exists(png_path):
@@ -618,9 +686,41 @@ class SimpleErDiagram(object):
             lines[0] = ['', f'# E-R Diagrams {title}', '', *lines[0]]
         return lines
 
+    @staticmethod
+    def __get_abstract_sections(generated_json_path: str, md_path: str) -> list[str]:
+        key = Constants.path_to_entity_dependency_key(generated_json_path)
+        lines = []
+        abstractions = EntityDependencies.ENTITY_DEPENDENCIES.get(key, {}).get(EntityDependencies.ED_DEPENDENCIES, [])
+        if abstractions:
+            sp = Constants.kind_to_entity_dependency_key(
+                Constants.SYSTEM_PROPERTIES_KIND_SCHEMA).split(Constants.SEPARATOR_UNESCAPED)[-1]
+            abstractions = [sp, *abstractions]
+            fragment_path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DIAGRAMS_FOLDER,
+                                         Constants.FRAGMENT_RELATIONS))
+            lines.extend(['<details><summary>Expand for Outgoing reference-data Relationships for included Fragments'
+                          '</summary>',
+                          '',
+                          '| Outgoing reference-data Relationships for included Fragments |',
+                          '|:----:|'])
+            for abstraction in abstractions:
+                png_path = str(os.path.join(fragment_path, f'{abstraction}.png'))
+                name = Constants.entity_name_from_entity_version(f'{Constants.ABSTRACT}'
+                                                                 f'{Constants.SEPARATOR_UNESCAPED}{abstraction}')
+                if os.path.isfile(png_path):
+                    rel_path = pathlib.Path(os.path.relpath(png_path, os.path.dirname(md_path))).as_posix()
+                    lines.append(f'| ![{name}]({rel_path}) |')
+            lines.extend(['','</details>', ''])
+        return lines
+
     def __puml_diagram_prelude(self):
         data_domain = f'Data Domain {self.data_domain} - ' if self.data_domain else ''
-        view = ' Outgoing Relationships View' if self.configuration.show_outgoing else ' Referenced-by View'
+        view = ''
+        if self.configuration.show_outgoing:
+            view = ' Outgoing Relationships View'
+        elif self.configuration.show_only_reference_data_relations:
+            view = ' Outgoing reference-data Relationships View'
+        else:
+            view = ' Referenced-by View'
         title = self.title or ''
         package = f'package "{data_domain}{title}{view}" <<rectangle>>'
         package = PumlHelper.swap_dots_remove_version_no(package)
@@ -638,6 +738,8 @@ class SimpleErDiagram(object):
             self.__referencing_relationships(main_name, e_r)
         if self.configuration.add_generalisations:
             self.__abstractions(main_name, e_r)
+        if self.configuration.show_only_reference_data_relations:
+            self.__reference_data_relations(e_r)
 
     def __abstractions(self, main_name: str, e_r: ErDefinition):
         for kind, name in e_r.get_abstractions().items():
@@ -660,6 +762,10 @@ class SimpleErDiagram(object):
             et = e_r.name
             et = PumlHelper.swap_dots_remove_version_no(et)
             self.records.extend(['}', f'"{et}" .up.> "Reference Data Relationships"'])
+
+    def __reference_data_relations(self, e_r: ErDefinition):
+        self.records.extend(['', 'class "Reference Data Relationships" <<reference-data>> {'])
+        self.records.extend(e_r.get_abstract_reference_value_list)
 
     def __referencing_relationships(self, main_name: str, e_r: ErDefinition):
         class_def, _ = PumlHelper.class_definition_from_kind(e_r.kind)
@@ -707,7 +813,7 @@ class SimpleErDiagram(object):
     def __consolidate_referencing_relationships(self, e_r: ErDefinition) -> Tuple[dict, dict]:
         abstract_refs = {}
         kind_refs = {}
-        arrow = ' → '
+        arrow = PumlHelper.ARROW
         for e_v, properties in e_r.get_referring_relationships().items():
             if e_v.startswith(Constants.ABSTRACT):
                 last_v = e_v
@@ -750,3 +856,9 @@ class SimpleErDiagram(object):
     @property
     def configuration(self) -> DiagramConfiguration:
         return self.__configuration
+
+    @staticmethod
+    def set_is_abstract_reference_data_relationship(method: Callable[[str], bool]):
+        """Dependency injection: register the callback to figure out whether a
+        property is part of an inherited schema fragment"""
+        PumlHelper.set_is_abstract_reference_data_relationship(method)

@@ -7,6 +7,57 @@ from Scripts.Logger import Logger
 from Scripts.EntityDependencies import EntityDependencies
 
 
+class SchemaPropertyDef(object):
+    def __init__(self, property_name: str, value_type: str, related_types: set[str]):
+        self.__name = property_name
+        self.__value_type = value_type
+        self.__related_types = related_types
+
+    def merge_related_types(self, related_types: set[str]):
+        for rt in related_types:
+            self.__related_types.add(rt)
+
+    @property
+    def property_name(self) -> str:
+        return self.__name
+
+    @property
+    def value_type(self) -> str:
+        return self.__value_type
+
+    @property
+    def related_types(self) -> set[str]:
+        return self.__related_types
+
+    def __str__(self):
+        return f'{self.__name} | {self.__value_type} | {" ".join(self.__related_types)}'
+
+
+class SchemaPropertyList(object):
+    def __init__(self, kind: str):
+        self.__kind = kind
+        self.__property_list = {}  # dict[str, SchemaPropertyDef]
+
+    def add_property_def(self, property_def: SchemaPropertyDef):
+        if isinstance(property_def, SchemaPropertyDef):
+            if property_def.property_name not in self.__property_list:
+                self.__property_list[property_def.property_name] = property_def
+            else:
+                previous = self.__property_list.get(property_def.property_name)
+                previous.merge_related_types(property_def.related_types)
+
+    @property
+    def kind(self) -> str:
+        return self.__kind
+
+    @property
+    def property_list(self) -> dict[str, SchemaPropertyDef]:
+        return self.__property_list
+
+    def __str__(self):
+        return f'{self.__kind}: ({len(self.__property_list)}) {" ".join(sorted(self.__property_list.keys()))}'
+
+
 class ExtractPropertyList(object):
     """Given a reference entity type name/version like XyzType.1.0.0 extract the list of properties
     as defined by the schema. Main deliverable property_data_list."""
@@ -138,9 +189,16 @@ class RelationshipCompositionChaser(object):
         if self.schema:
             self._sidecar_info = Constants.extract_side_car_info(self.schema)
             self.__current_entity_name = self.__entity_name
+        self.__kind = Constants.path_to_kind(f'{self.__group_type}{os.path.sep}'
+                                             f'{self.__entity_name}{Constants.JSON_EXTENSION}')
+        self.__schema_properties = SchemaPropertyList(self.__kind)
         cumulative_path = ''
         deprecated = self.schema.get(Constants.DESCRIPTION, '').startswith(Constants.DEPRECATED)
         self.__process_schema_dict(self.schema, cumulative_path, deprecated)
+
+    @property
+    def schema_properties(self) -> SchemaPropertyList:
+        return self.__schema_properties
 
     def __process_schema_dict(self, schema: dict, cumulative_path: str, deprecated: bool):
         if isinstance(schema, dict):
@@ -178,10 +236,12 @@ class RelationshipCompositionChaser(object):
         typ = schema.get(Constants.TYPE)
         if typ in Constants.BASE_TYPES or Constants.CONST in schema:
             self.__add_relationships(cumulative_path, schema, deprecated)
-            rel = schema.get(Constants.OSDU_RELATIONSHIP)[0].get(Constants.ENTITY_TYPE_LABEL, "") if \
-                schema.get(Constants.OSDU_RELATIONSHIP) else ''
+            target_types = Constants.unpack_pattern_to_type_list(schema.get(Constants.PATTERN))
+            rel = ' '.join(target_types) if target_types else ''
             to_add = f'{self.__get_instance_path(cumulative_path)}|{typ}|{rel}'
             self.property_set.add(to_add)
+            pd = SchemaPropertyDef(self.__get_instance_path(cumulative_path), typ, set(target_types))
+            self.__schema_properties.add_property_def(pd)
         elif typ == Constants.ARRAY:
             items = schema[Constants.ITEMS]
             cumulative_path = self.__make_cumulative_path(cumulative_path, Constants.ITEMS)
@@ -206,6 +266,8 @@ class RelationshipCompositionChaser(object):
             self.__process_schema_properties(cumulative_path, schema, deprecated)
         else:
             self.property_set.add(f'{self.__get_instance_path(cumulative_path)}||')
+            pd = SchemaPropertyDef(self.__get_instance_path(cumulative_path), '', set())
+            self.__schema_properties.add_property_def(pd)
 
     def __process_schema_properties(self, cumulative_name: str, schema: dict, in_deprecated: bool):
         for key, value in schema[Constants.PROPERTIES].items():
@@ -339,9 +401,60 @@ class RelationshipCompositionChaser(object):
     def __in_main_schema(self) -> bool:
         return self.__entity_name == self.__current_entity_name
 
-    def property_list(self) -> list:
-        return sorted(list(self.property_set))
-
     def property_data_list(self) -> list:
         data_only = [x for x in self.property_set if x.startswith(Constants.SYS_DATA)]
         return sorted(data_only)
+
+
+class AbstractSchemaFragments(object):
+    ABSTRACT_REFERENCE_VALUE_PROPERTIES = set()
+
+    def __init__(self):
+        self.__dependencies = EntityDependencies().ENTITY_DEPENDENCIES
+        fragments = list(Constants.doc_abstractions().keys())
+        fragments.append(Constants.RESOURCES.split('.')[0])
+        paths = []
+        for fragment in fragments:
+            paths.extend(self.__find_fragment_paths(fragment))
+        self.__fragment_relations = {}
+        for path in paths:
+            prefix = '' if Constants.RESOURCES in path else f'{Constants.SYS_DATA}.'
+            rcc = RelationshipCompositionChaser(path)
+            key = (f'{os.path.basename(os.path.dirname(path))}{Constants.SEPARATOR_UNESCAPED}'
+                   f'{os.path.splitext(os.path.basename(path))[0]}')
+            relationships = {}
+            for pd in rcc.schema_properties.property_list.values():
+                if pd.related_types:
+                    pn = f'{prefix}{pd.property_name}'
+                    relationships[pn] = pd.related_types
+                    for rt in pd.related_types:
+                        if rt.startswith(Constants.REFERENCE_DATA_GROUP_TYPE):
+                            AbstractSchemaFragments.ABSTRACT_REFERENCE_VALUE_PROPERTIES.add(pn)
+            if relationships:
+                self.__fragment_relations[key] = relationships
+
+    @staticmethod
+    def is_abstract_reference_value_property(property_name: str) -> bool:
+        """Query whether a property name is covered by a *commonly shared* abstract schema fragment."""
+        if not AbstractSchemaFragments.ABSTRACT_REFERENCE_VALUE_PROPERTIES:
+            AbstractSchemaFragments()
+        return property_name in AbstractSchemaFragments.ABSTRACT_REFERENCE_VALUE_PROPERTIES
+
+    @property
+    def fragment_relations(self) -> dict[str, dict[str, set[str]]]:
+        return self.__fragment_relations
+
+    def __find_fragment_paths(self, fragment: str) -> list[str]:
+        result = []
+        for e_key, dep_def in self.__dependencies.items():
+            if (dep_def.get(EntityDependencies.ENTITY_NAME, '') == fragment and
+                    dep_def.get(EntityDependencies.ENTITY_GROUP, '')):
+                fn = f'{e_key.split(Constants.SEPARATOR_UNESCAPED)[-1]}{Constants.JSON_EXTENSION}'
+                path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, Constants.ABSTRACT, fn))
+                if os.path.isfile(path):
+                    result.append(str(path))
+        return result
+
+    @staticmethod
+    def reset():
+        AbstractSchemaFragments.ABSTRACT_REFERENCE_VALUE_PROPERTIES = set()

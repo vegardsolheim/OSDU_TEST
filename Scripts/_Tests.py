@@ -8,8 +8,9 @@ from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkboo
 from Scripts.SchemaUpgradeConfiguration import (CreateReferenceValueUpgradeResources, ReferenceValueUsage,
                                                 SchemaUpgradeConfiguration)
 from Scripts.IndexerHintsReport import IndexerHintsReport
-from Scripts.ExtractPropertyList import ExtractPropertyList, RelationshipCompositionChaser
-from Scripts.ErDiagram import SimpleErDiagram
+from Scripts.ExtractPropertyList import ExtractPropertyList, RelationshipCompositionChaser, AbstractSchemaFragments
+from Scripts.ErDiagram import SimpleErDiagram, PumlHelper
+from Scripts.Report import Report
 
 
 class SchemaUtilityUnitTest(unittest.TestCase):
@@ -141,17 +142,12 @@ class SchemaUtilityUnitTest(unittest.TestCase):
             path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, gts[i],
                                     nv + Constants.JSON_EXTENSION))
             rc = RelationshipCompositionChaser(path)
-            rc_l = rc.property_list()
+            rc_l = rc.schema_properties.property_list
             rc_r = rc.direct_relationships
             self.assertIsNotNone(rc_l)
             rc2 = RelationshipCompositionChaser(Utility.load_json(path))
             rc2_r = rc2.direct_relationships
             self.assertListEqual(rc_r, rc2_r)
-            pl = ExtractPropertyList(path)
-            pl_l = pl.property_list()
-            self.assertIsNotNone(pl_l)
-            # for j, v in enumerate(rc_l):
-            #     assert v == pl_l[j]
         path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, Constants.ABSTRACT,
                                 'AbstractBinGrid.1.1.0.json'))
         pl = ExtractPropertyList(path)
@@ -161,7 +157,36 @@ class SchemaUtilityUnitTest(unittest.TestCase):
         pl = ExtractPropertyList('')
         self.assertEqual(pl.property_data_list(), [])
 
+    def test_extract_shared_abstract_relationships(self):
+        asf = AbstractSchemaFragments()
+        self.assertTrue(asf.fragment_relations)
+        self.assertEqual(len(asf.fragment_relations), len(Constants.doc_abstractions()) + 1)
+
     def test_methods_in_er_diagram(self):
+        PumlHelper.create_legend()
+        PumlHelper.set_is_abstract_reference_data_relationship(AbstractSchemaFragments.is_abstract_reference_value_property)
+        kind = 'osdu:wks:work-product-component--GenericRepresentation:1.2.0'
+        p = 'GenericRepresentation.1.2.0'
+        sed = SimpleErDiagram.related_entities(kind)
+        self.assertTrue(sed.is_ok())
+        self.assertIsNone(sed.save_puml())
+        js_path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, Constants.WPC_GROUP_TYPE,
+                                  p + Constants.JSON_EXTENSION))
+        md_path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.WPC_GROUP_TYPE,
+                                  p + '.md'))
+        sections = sed.get_image_references(sed.title, js_path, md_path)
+        self.assertTrue(sections)
+        lines = []
+        for section in sections:
+            lines.extend(section)
+        print('\n'.join(lines))
+        fragments = AbstractSchemaFragments()
+        asf = fragments
+        for key, value in asf.fragment_relations.items():
+            kind = Constants.kind_from_entity_version(key)
+            sed = SimpleErDiagram.schema_fragments(kind, value)
+            self.assertTrue(sed.is_ok())
+            self.assertIsNone(sed.save_puml())
         kind = f'{Constants.MANIFEST_KIND}:1.0.0'
         sed = SimpleErDiagram.referencing_entities(kind)
         self.assertTrue(sed.is_ok())
@@ -171,4 +196,5 @@ class SchemaUtilityUnitTest(unittest.TestCase):
         self.assertIsNone(sed.save_puml())
         sed = SimpleErDiagram.related_entities('fail')
         self.assertFalse(sed.is_ok())
+
 
