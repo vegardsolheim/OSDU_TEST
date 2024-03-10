@@ -181,11 +181,11 @@
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
-|&rarr; [`osdu:wks:dataset--GenericDataset:1.0.0`](../manifest/GenericDataset.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:master-data--GenericMasterData:1.0.0`](../manifest/GenericMasterData.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:reference-data--GenericReferenceData:1.0.0`](../manifest/GenericReferenceData.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product--GenericWorkProduct:1.0.0`](../manifest/GenericWorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0`](../manifest/GenericWorkProductComponent.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--GenericDataset:1.0.0`](../manifest/GenericDataset.1.0.0.md)|Original version 1.0.0 frozen|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--GenericMasterData:1.0.0`](../manifest/GenericMasterData.1.0.0.md)|Original version 1.0.0 frozen|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--GenericReferenceData:1.0.0`](../manifest/GenericReferenceData.1.0.0.md)|Original version 1.0.0 frozen|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product--GenericWorkProduct:1.0.0`](../manifest/GenericWorkProduct.1.0.0.md)|Original version 1.0.0 frozen|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0`](../manifest/GenericWorkProductComponent.1.0.0.md)|Original version 1.0.0 frozen|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:Manifest:1.0.0`](../manifest/Manifest.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 
 # `master-data` Schemas

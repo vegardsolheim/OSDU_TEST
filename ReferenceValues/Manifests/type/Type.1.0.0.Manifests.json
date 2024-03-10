@@ -1996,7 +1996,11 @@
         "SchemaKind": "osdu:wks:reference-data--GenericReferenceData:1.0.0",
         "GroupType": "manifest",
         "IsReferenceValueType": false,
-        "GovernanceAuthorities": []
+        "GovernanceAuthorities": [],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ]
       }
     },
     {
@@ -2026,7 +2030,11 @@
         "SchemaKind": "osdu:wks:reference-data--GenericReferenceData:1.0.0",
         "GroupType": "manifest",
         "IsReferenceValueType": false,
-        "GovernanceAuthorities": []
+        "GovernanceAuthorities": [],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ]
       }
     },
     {
@@ -2178,6 +2186,10 @@
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
           "OSDU"
+        ],
+        "NaturalKeys": [
+          "ReferenceData.items.data.Code",
+          "ReferenceData.items.data.Name"
         ]
       }
     },
@@ -2210,6 +2222,10 @@
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
           "OSDU"
+        ],
+        "NaturalKeys": [
+          "ReferenceData.items.data.Code",
+          "ReferenceData.items.data.Name"
         ]
       }
     },
