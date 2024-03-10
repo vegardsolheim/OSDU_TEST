@@ -33,6 +33,7 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractReferenceValueUpgrade" <<abstract>> {
 ReferenceValueUpgradeLookUp  →  UsingKinds.AnyKind[].SearchModeID
+ReferenceValueUpgradeLookUp  →  UsingKinds.AnyKind[].SearchModeIDs[]
 }
 }
 "Abstract" -->  "DiscoverabilityBySearch"
