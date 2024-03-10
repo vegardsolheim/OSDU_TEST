@@ -69,7 +69,7 @@ class PumlHelper(object):
                   '   abstract class "Super Type" <<Abstraction>>',
                   '   class MasterDataEntity <<master-data>>',
                   '   class WorkProductComponent <<work-product-component>>',
-#                  '   class ReferenceEntity <<reference-data>>',
+                  #                  '   class ReferenceEntity <<reference-data>>',
                   '   abstract class AbstractEntity <<nested>>',
                   '   "Super Type" <|-- MasterDataEntity',
                   '   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\\nis composed of one\\n'
@@ -131,24 +131,28 @@ class PumlHelper(object):
 
     @staticmethod
     def create_reference_relationship_list(property_to_kind: dict) -> list:
-        arrow = PumlHelper.ARROW
         lines = []
         for name in sorted(property_to_kind.keys()):
             if not PumlHelper.is_abstract_reference_data_relationship(name):
-                lines.extend(f'{name}{arrow}{kind}' for kind in sorted(property_to_kind[name]))
+                lines.extend(f'{name}{PumlHelper.ARROW}{kind}' for kind in sorted(property_to_kind[name]))
+        result = PumlHelper.prettify_reference_data_list(lines)
+        return result
+
+    @staticmethod
+    def prettify_reference_data_list(lines: list[str]) -> list[str]:
         lines = sorted(lines)
         previous = ''
         result = []
         for line in lines:
-            parts = line.split(arrow)
+            parts = line.split(PumlHelper.ARROW)
             prp = parts[0]
-            et = parts[1].split(':')[2].replace(
-                f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}', '')
+            et = parts[1].split(':')[2] if ':' in parts[1] else parts[1]  # strip osdu:wks: if kind style et
+            et = et.replace(f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}', '')
             prefix = '.'.join(prp.split('.')[:-1]) if '.' in prp else ''
-            if prefix != previous:
+            if prefix != previous and previous:
                 result.append('==')
-                previous = prefix
-            result.append(f'"{prp}"{arrow}{et}')
+            previous = prefix
+            result.append(f'"{prp}"{PumlHelper.ARROW}{et}')
         return result
 
     @staticmethod
@@ -158,7 +162,6 @@ class PumlHelper(object):
     @staticmethod
     def swap_dots_remove_version_no(name: str) -> str:
         parts = name.split('.')
-        # return '·'.join(parts[:len(parts) - 3]) if len(parts) >= 4 else '·'.join(parts)
         return '·'.join(parts)
 
     @staticmethod
@@ -630,10 +633,9 @@ class SimpleErDiagram(object):
         return cls('', name, e_r, configuration)
 
     @classmethod
-    def schema_fragments(cls, kind: str, fragment_relations: dict[str, set[str], ]):
+    def schema_fragments(cls, kind: str, fragment_relations: dict[str, set[str],]):
         configuration = DiagramConfiguration(show_only_reference_data_relations=True)
         e_r = ErDefinition(kind)
-        name = ''
         if e_r.is_ok():
             reference_data_properties = []
             for key in sorted(fragment_relations.keys()):
@@ -644,6 +646,7 @@ class SimpleErDiagram(object):
                 if reference_data:
                     for item in reference_data:
                         reference_data_properties.append(f'{key}{PumlHelper.ARROW}{item}')
+            reference_data_properties = PumlHelper.prettify_reference_data_list(reference_data_properties)
             e_r.set_abstract_reference_value_list(reference_data_properties)
         return cls('', kind, e_r, configuration)
 
@@ -696,7 +699,7 @@ class SimpleErDiagram(object):
                 Constants.SYSTEM_PROPERTIES_KIND_SCHEMA).split(Constants.SEPARATOR_UNESCAPED)[-1]
             abstractions = [sp, *abstractions]
             fragment_path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DIAGRAMS_FOLDER,
-                                         Constants.FRAGMENT_RELATIONS))
+                                             Constants.FRAGMENT_RELATIONS))
             lines.extend(['<details><summary>Expand for Outgoing reference-data Relationships for included Fragments'
                           '</summary>',
                           '',
@@ -709,7 +712,7 @@ class SimpleErDiagram(object):
                 if os.path.isfile(png_path):
                     rel_path = pathlib.Path(os.path.relpath(png_path, os.path.dirname(md_path))).as_posix()
                     lines.append(f'| ![{name}]({rel_path}) |')
-            lines.extend(['','</details>', ''])
+            lines.extend(['', '</details>', ''])
         return lines
 
     def __puml_diagram_prelude(self):
